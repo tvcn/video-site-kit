@@ -1,7 +1,8 @@
 param(
   [string]$Site = 'all',
   [switch]$Push,
-  [switch]$SkipAudit
+  [switch]$SkipAudit,
+  [string]$TokenFile = 'C:\Users\chenhua\.config\tvcn\github.env'
 )
 $ErrorActionPreference = 'Stop'
 $root = 'C:\Users\chenhua\Desktop\tvcn'
@@ -37,8 +38,14 @@ foreach ($id in $targets) {
   else { Write-Output "NO_CHANGES=$id" }
 
   if ($Push) {
-    $envFile = 'C:\Users\chenhua\.config\tvcn\github.env'
-    $token = (Get-Content -LiteralPath $envFile | Where-Object { $_ -match '^(ghp_|github_pat_)' } | Select-Object -First 1).Trim()
+    if (-not (Test-Path -LiteralPath $TokenFile)) { throw "token file not found: $TokenFile" }
+    $envLines = @(Get-Content -LiteralPath $TokenFile)
+    $kvLine = @($envLines | Where-Object { $_ -match '^\s*(?:GH_TOKEN|GITHUB_TOKEN|TOKEN|PAT)\s*=' } | Select-Object -First 1)
+    if ($kvLine.Count -gt 0) {
+      $token = ($kvLine[0] -replace '^\s*[A-Za-z_]+\s*=\s*', '').Trim().Trim('"', "'")
+    } else {
+      $token = (@($envLines | Where-Object { $_ -match '^(ghp_|github_pat_)' } | Select-Object -First 1)).Trim()
+    }
     if (-not $token) { throw 'GitHub token not found' }
     $basic = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("x-access-token:$token"))
     & $git -C $dst -c "http.extraheader=Authorization: Basic $basic" -c 'http.proxy=' -c 'https.proxy=' push -u origin main
