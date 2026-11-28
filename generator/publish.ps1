@@ -6,7 +6,13 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $root = 'C:\Users\chenhua\Desktop\tvcn'
-$git = 'C:\Program Files\Git\cmd\git.exe'
+$git = (Get-Command git -ErrorAction SilentlyContinue).Source
+if (-not $git) {
+  $git = Get-ChildItem 'C:\Program Files\WorkBuddy\versions\*\resources\vendor\PortableGit\mingw64\bin\git.exe' -ErrorAction SilentlyContinue |
+    Select-Object -First 1 -ExpandProperty FullName
+}
+if (-not $git) { $git = 'C:\Program Files\Git\cmd\git.exe' }
+if (-not (Test-Path -LiteralPath $git)) { throw 'git executable not found' }
 $sites = @('main','story','shoot','post','ai','animation','formats','tools','context')
 
 if (-not $SkipAudit) {
