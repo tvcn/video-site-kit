@@ -1,0 +1,32 @@
+# Multicam: sync, coverage, blocking · work record
+
+> Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
+
+## Condition sheet
+| Input or condition | Where to confirm | Not applicable / common error | This run |
+|---|---|---|---|
+| Multicam Sync: Timecode and a Camera Map | Single page and material list | Do not put two cameras on the same size; multicam is not duplicat… |  |
+| Coverage: Do Not Shoot One Angle | Single page and project file | Do not shoot the whole scene in one size; that is repetition, not… |  |
+| Blocking: Let the Body Tell the Story | Single page and reviewer | Do not pose people like a poster; a false body makes a false rela… |  |
+
+## A/B variable log
+| Version | Only change | Before | After | Observable signal | Keep/revert |
+|---|---|---|---|---|---|
+| Fallback A | Baseline |  |  |  |  |
+| Candidate B |  |  |  |  |  |
+
+## Three gates
+- [ ] The map shows what A, B, and C each cover with no duplicate size
+- [ ] All three angles align frame-accurately on the timeline
+- [ ] Each angle offers different information, so cuts have a reason
+
+## Failure record
+| Failed version | Symptom | Real cause | Fix | Repeat result |
+|---|---|---|---|---|
+|  |  |  |  |  |
+
+## Acceptance
+- [ ] The two versions differ in one variable
+- [ ] Failed version archived
+- [ ] Another person repeated the run from the record
+- [ ] Keep/revert decision has a written reason

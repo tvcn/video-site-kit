@@ -17,14 +17,14 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE / "content"))
 
 from schema import SITE_URL, DATE, load_cards, card_by_id, article_page, simple_page, site_header, site_footer, esc  # noqa: E402
-import pages_start, pages_drama, pages_drama2, pages_short, pages_ext, pages_kb, pages_kb2, pages_fix, pages_lab, pages_en, pages_en_hubs, home  # noqa: E402
+import pages_start, pages_drama, pages_drama2, pages_short, pages_ext, pages_kb, pages_kb2, pages_fix, pages_lab, pages_en, pages_en_drama, pages_en_short, pages_en_hubs, home  # noqa: E402
 
 PAGES = (
     pages_start.PAGES + pages_drama.PAGES + pages_drama2.PAGES + pages_short.PAGES
     + pages_ext.PAGES + pages_kb.PAGES + pages_kb2.PAGES + pages_fix.PAGES
     + pages_lab.PAGES
 )
-EN_PAGES = pages_en.PAGES + pages_lab.EN_PAGES + pages_en_hubs.PAGES
+EN_PAGES = pages_en.PAGES + pages_lab.EN_PAGES + pages_en_hubs.PAGES + pages_en_drama.PAGES + pages_en_short.PAGES
 
 
 def out_path(site_root, url_path):
@@ -57,11 +57,11 @@ def build_search_body(lang):
     idx = "/en/search-index.json" if lang == "en" else "/search-index.json"
     if lang == "en":
         title, deck, placeholder, btn, empty, fail = (
-            "Search the field guide", "Search 14 English pages. Try “H3”, “Kling”, “15s”, “QC”.",
+            "Search the field guide", f"Search {len(EN_PAGES)} English pages. Try “H3”, “Kling”, “15s”, “QC”.",
             "Search a tool, model, or task", "Search", "Type a keyword to start.", "Index could not load. Try again.")
     else:
         title, deck, placeholder, btn, empty, fail = (
-            "搜索全站", "搜索 29 个中文页。试试“H3”“可灵”“15 秒”“验收”。",
+            "搜索全站", f"搜索 {len(PAGES)} 个中文页。试试“H3”“可灵”“15 秒”“验收”。",
             "搜工具、模型或任务", "搜索", "输入关键词开始。", "索引加载失败，请刷新重试。")
     return f'''<div class="wrap">
 <header class="article-hero"><p class="eyebrow">{"Search" if lang == "en" else "搜索"} / TVCN AI Desk</p><h1>{title}</h1><p class="article-deck">{deck}</p></header>
@@ -180,16 +180,18 @@ def main():
     shutil.copytree(HERE / "templates", site_root / "assets" / "templates", dirs_exist_ok=True)
     shutil.copytree(HERE / "evidence", site_root / "assets" / "evidence", dirs_exist_ok=True)
     shutil.copytree(HERE / "samples", site_root / "assets" / "samples", dirs_exist_ok=True)
+    if (HERE / "diagrams").exists():
+        shutil.copytree(HERE / "diagrams", site_root / "assets" / "diagrams", dirs_exist_ok=True)
 
     # Homepages
     zh_home = home.home_zh(PAGES, cards)
     en_home = home.home_en(EN_PAGES, cards)
     (site_root / "index.html").write_text(
-        simple_page("zh", "AI 视频工作库", "29 个中文页 + 14 个英文页：短剧、短视频、产品、口播、工具与模型、排障交付。零装饰图，按任务选工具。", "/", zh_home, section="AI 视频", page_type="website", section_key="start", en_path="/en/", zh_path="/"),
+        simple_page("zh", "AI 视频工作库", f"{len(PAGES)+1} 个中文页 + {len(EN_PAGES)+1} 个英文页：短剧、短视频、产品、口播、工具与模型、排障交付。只用解释性图解，按任务选工具。", "/", zh_home, section="AI 视频", page_type="website", section_key="start", en_path="/en/", zh_path="/"),
         encoding="utf-8")
     (site_root / "en" / "index.html").parent.mkdir(parents=True, exist_ok=True)
     (site_root / "en" / "index.html").write_text(
-        simple_page("en", "AI Video Field Guide", "Fourteen English pages for AI video: drama, short-form, tools, models, ComfyUI, H3, Seedance, Kling, fix desk and delivery.", "/en/", en_home, section="AI Video", page_type="website", section_key="start", zh_path="/"),
+        simple_page("en", "AI Video Field Guide", f"{len(EN_PAGES)+1} English pages for AI video: drama, short-form, tools, models, ComfyUI, H3, Seedance, Kling, fix desk and delivery.", "/en/", en_home, section="AI Video", page_type="website", section_key="start", zh_path="/"),
         encoding="utf-8")
 
     # About and a complete article index. These are shell pages, not task pages.
@@ -258,7 +260,7 @@ def main():
     # Deployment note for the repo
     (site_root / "README-DEPLOY.md").write_text(
         "# AI video site v6\n\n"
-        "Static build: 29 Chinese pages + 14 English pages. Six captioned official-page screenshots and two free commercial-use real reference clips on the tool hub; no decorative images.\n\n"
+        f"Static build: {len(PAGES)+1} Chinese pages + {len(EN_PAGES)+1} English pages. Six captioned official-page screenshots and two free commercial-use real reference clips on the tool hub; task pages may include registered explanatory diagrams, never decorative images.\n\n"
         "- Build: `python generator/ai6/build_site.py --out generator/ai6/site`\n"
         "- QA: `python generator/ai6/qa_site.py --site generator/ai6/site`\n"
         "- Publish: `node generator/build-all.mjs`, then `generator/publish.ps1 -Site ai`.\n"

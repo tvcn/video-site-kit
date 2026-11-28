@@ -1,12 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Subtitle delivery: SDH, multilingual, audio description">
-<rect width="1280" height="720" fill="#f2eee6"/>
-<rect x="48" y="40" width="1184" height="640" fill="none" stroke="#d9d1c3" stroke-width="2"/>
-<text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">DEEP NOTE / TVCN</text>
-<text x="96" y="132" font-family="Georgia, serif" font-size="42" fill="#1e2a24">Subtitle delivery: SDH, mu</text><text x="96" y="184" font-family="Georgia, serif" font-size="42" fill="#1e2a24">ltilingual, audio descript</text>
-<text x="620" y="132" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">CONDITION → ACTION → ACCEPTANCE</text>
-<rect x="96" y="260" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">01  sdh</text><path d="M306 346 L306 380" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="380" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">02  multilingual-subtitles</text><path d="M306 466 L306 500" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="500" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">03  audio-description</text>
-<text x="620" y="446" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">ONE VARIABLE AT A TIME</text>
-<text x="620" y="480" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">WRITE THE FAILURE DOWN</text>
-<text x="620" y="514" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">REPEAT WITH THE NEXT PERSON</text>
-<text x="96" y="646" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · FIELD NOTE · 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Subtitle delivery: separate tracks, then verify in the player</title>
+  <desc id="desc">After locking the master and timebase, author SDH, multilingual subtitles and audio description separately, then verify format, safe area and playback paths for the release region.</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#3d6d8a"/>
+  <text x="54" y="52" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / POST / ACCESSIBLE DELIVERY</text>
+  <text x="54" y="102" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">Separate tracks, then verify in the player</text>
+  <text x="54" y="134" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="15">One locked master · three audience tasks · one traceable delivery record</text>
+
+  <rect x="54" y="166" width="284" height="438" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+  <text x="80" y="202" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">01 / LOCK</text>
+  <text x="80" y="238" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">Freeze the timing basis</text>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#413d37">
+    <text x="80" y="292">Master filename and version</text>
+    <text x="80" y="336">Frame rate and start timecode</text>
+    <text x="80" y="380">Duration and aspect ratio</text>
+    <text x="80" y="424">Release region and player</text>
+  </g>
+  <g fill="#2f7658"><circle cx="84" cy="284" r="4"/><circle cx="84" cy="328" r="4"/><circle cx="84" cy="372" r="4"/><circle cx="84" cy="416" r="4"/></g>
+  <rect x="80" y="474" width="232" height="94" rx="10" fill="#eaf2f6"/>
+  <text x="98" y="506" fill="#3d6d8a" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">No lock, no final timing</text>
+  <text x="98" y="534" fill="#3d6d8a" font-family="Arial,Helvetica,sans-serif" font-size="12">Late drift forces every track</text>
+  <text x="98" y="554" fill="#3d6d8a" font-family="Arial,Helvetica,sans-serif" font-size="12">back through revision.</text>
+
+  <path d="M338 385 H366 V306 H390" fill="none" stroke="#3d6d8a" stroke-width="3"/>
+  <path d="M366 385 V412 H390" fill="none" stroke="#3d6d8a" stroke-width="3"/>
+  <path d="M366 385 V525 H390" fill="none" stroke="#3d6d8a" stroke-width="3"/>
+
+  <rect x="390" y="166" width="520" height="438" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+  <text x="416" y="202" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">02 / SEPARATE</text>
+  <text x="416" y="236" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">Author by audience task</text>
+
+  <rect x="416" y="260" width="468" height="92" rx="10" fill="#eaf2f6"/>
+  <text x="436" y="292" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">A / SDH</text>
+  <text x="436" y="320" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">Dialogue + speakers + key sounds</text>
+  <text x="436" y="341" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="12">Translation cannot replace sound information</text>
+
+  <rect x="416" y="366" width="468" height="92" rx="10" fill="#fff3e8"/>
+  <text x="436" y="398" fill="#9a4f20" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">B / LANGUAGES</text>
+  <text x="436" y="426" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">One complete subtitle track per language</text>
+  <text x="436" y="447" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="12">Never squeeze two languages into tiny lines</text>
+
+  <rect x="416" y="472" width="468" height="106" rx="10" fill="#eaf6ef"/>
+  <text x="436" y="504" fill="#2f7658" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">C / DESCRIPTION</text>
+  <text x="436" y="532" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700">Visual information + playback path</text>
+  <text x="436" y="554" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="12">No key dialogue masked; a script is not a mix</text>
+
+  <path d="M910 385 H944" fill="none" stroke="#3d6d8a" stroke-width="3"/>
+  <path d="M936 377 L944 385 L936 393" fill="none" stroke="#3d6d8a" stroke-width="3"/>
+
+  <rect x="944" y="166" width="282" height="438" rx="14" fill="#171513"/>
+  <text x="970" y="202" fill="#c7dce8" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">03 / VERIFY</text>
+  <text x="970" y="238" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">Verify at destination</text>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#c7c1b8">
+    <text x="970" y="292">Format imports</text>
+    <text x="970" y="336">Language labels match</text>
+    <text x="970" y="380">Safe area and readability</text>
+    <text x="970" y="424">Description entry point</text>
+  </g>
+  <line x1="970" y1="452" x2="1200" y2="452" stroke="#fffdf8" stroke-opacity=".16"/>
+  <text x="970" y="486" fill="#9bd4b8" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">Upload success ≠ acceptance</text>
+  <text x="970" y="520" fill="#c7c1b8" font-family="Arial,Helvetica,sans-serif" font-size="12">Platform rules apply by account</text>
+  <text x="970" y="542" fill="#c7c1b8" font-family="Arial,Helvetica,sans-serif" font-size="12">and release region. Recheck first.</text>
+  <text x="970" y="574" fill="#c7dce8" font-family="ui-monospace,Consolas,monospace" font-size="11">REVIEW DATE → RECORD</text>
+
+  <rect x="54" y="624" width="1172" height="46" rx="10" fill="#e8e2d8"/>
+  <text x="76" y="653" fill="#413d37" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Decision: split tracks when possible; otherwise split main and described versions and document the entry path.</text>
+
+  <line x1="54" y1="694" x2="1226" y2="694" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="712" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="10">TVCN ORIGINAL DIAGRAM · PROCESS, NOT A PLATFORM INTERFACE</text>
 </svg>

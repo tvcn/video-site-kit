@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">纪录短片：让变化成为可追溯的证据链</title>
+  <desc id="desc">六个环节依次是人物、时限与阻碍、同意、过程覆盖、证据组装和无旁白验收。底部显示三种退出路线：变化未发生则继续等待或换人物，证据不足则补拍，权利不清则停止发布。</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#bf4f2a"/>
+  <text x="54" y="54" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / DOCUMENTARY / EVIDENCE CHAIN</text>
+  <text x="54" y="112" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="700">纪录不是解释生活，是拍到一次选择</text>
+  <text x="54" y="150" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18">人物 → 限制 → 同意 → 过程 → 前后证据 → 观众复述</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#bf4f2a"/></marker>
+  </defs>
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+    <rect x="54" y="194" width="176" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="76" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">01 / PERSON</text>
+    <text x="76" y="276" fill="#171513" font-size="25" font-weight="700">找到人物</text>
+    <text x="76" y="320" fill="#514b43" font-size="16"><tspan x="76" dy="0">正在做决定</tspan><tspan x="76" dy="27">任务可以看见</tspan><tspan x="76" dy="27">不只听回忆</tspan></text>
+
+    <rect x="254" y="194" width="176" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="276" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">02 / LIMIT</text>
+    <text x="276" y="276" fill="#171513" font-size="25" font-weight="700">写清限制</text>
+    <text x="276" y="320" fill="#514b43" font-size="16"><tspan x="276" dy="0">截止时间</tspan><tspan x="276" dy="27">真实阻碍</tspan><tspan x="276" dy="27">可推翻假设</tspan></text>
+
+    <rect x="454" y="194" width="176" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="476" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">03 / CONSENT</text>
+    <text x="476" y="276" fill="#171513" font-size="25" font-weight="700">先讲边界</text>
+    <text x="476" y="320" fill="#514b43" font-size="16"><tspan x="476" dy="0">用途与渠道</tspan><tspan x="476" dy="27">可识别信息</tspan><tspan x="476" dy="27">撤回方式</tspan></text>
+
+    <rect x="654" y="194" width="176" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="676" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">04 / PROCESS</text>
+    <text x="676" y="276" fill="#171513" font-size="25" font-weight="700">覆盖过程</text>
+    <text x="676" y="320" fill="#514b43" font-size="16"><tspan x="676" dy="0">动作与反应</tspan><tspan x="676" dy="27">环境与声音</tspan><tspan x="676" dy="27">失败与重来</tspan></text>
+
+    <rect x="854" y="194" width="176" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="876" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">05 / PROOF</text>
+    <text x="876" y="276" fill="#171513" font-size="25" font-weight="700">按证据组片</text>
+    <text x="876" y="320" fill="#514b43" font-size="16"><tspan x="876" dy="0">起点—阻碍</tspan><tspan x="876" dy="27">选择—结果</tspan><tspan x="876" dy="27">采访只补信息</tspan></text>
+
+    <rect x="1054" y="194" width="172" height="196" rx="14" fill="#e9efe7" stroke="#47624f" stroke-width="2"/>
+    <text x="1076" y="230" fill="#47624f" font-family="Consolas,monospace" font-size="14" font-weight="700">06 / REVIEW</text>
+    <text x="1076" y="276" fill="#171513" font-size="25" font-weight="700">无旁白看</text>
+    <text x="1076" y="320" fill="#514b43" font-size="16"><tspan x="1076" dy="0">变化在哪</tspan><tspan x="1076" dy="27">前后做了什么</tspan><tspan x="1076" dy="27">记录原话</tspan></text>
+
+    <line x1="230" y1="292" x2="248" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="430" y1="292" x2="448" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="630" y1="292" x2="648" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="830" y1="292" x2="848" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="1030" y1="292" x2="1048" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="54" y="438" width="410" height="178" rx="14" fill="#171513"/>
+    <text x="78" y="474" fill="#f4f1eb" font-size="19" font-weight="700">唯一验收问题</text>
+    <text x="78" y="512" fill="#e8a18b" font-size="17">观众能否指出变化发生的时间码？</text>
+    <text x="78" y="548" fill="#f4f1eb" font-size="16"><tspan x="78" dy="0">能：证据链成立，再检查权利与安全。</tspan><tspan x="78" dy="28">不能：定位缺口，不加旁白补造因果。</tspan></text>
+
+    <path d="M1140 390 V424 H1082" fill="none" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="500" y="438" width="222" height="178" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="524" y="474" fill="#bf4f2a" font-size="17" font-weight="700">变化未发生</text>
+    <text x="524" y="512" fill="#171513" font-size="16"><tspan x="524" dy="0">继续等待真实任务</tspan><tspan x="524" dy="28">窗口结束则换人物</tspan><tspan x="524" dy="28">或记录“不成立”</tspan></text>
+
+    <rect x="746" y="438" width="222" height="178" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="770" y="474" fill="#bf4f2a" font-size="17" font-weight="700">证据不足</text>
+    <text x="770" y="512" fill="#171513" font-size="16"><tspan x="770" dy="0">回日志找缺口</tspan><tspan x="770" dy="28">补真实动作与声音</tspan><tspan x="770" dy="28">不能补则缩小结论</tspan></text>
+
+    <rect x="992" y="438" width="234" height="178" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="1016" y="474" fill="#bf4f2a" font-size="17" font-weight="700">权利或安全不清</text>
+    <text x="1016" y="512" fill="#171513" font-size="16"><tspan x="1016" dy="0">停止拍摄或发布</tspan><tspan x="1016" dy="28">记录撤回与影响</tspan><tspan x="1016" dy="28">交相应人员复核</tspan></text>
+  </g>
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".16"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">TVCN 原创流程示意 · 不是实拍、客户复盘或观众测试</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">先证明变化，再解释意义</text>
+</svg>

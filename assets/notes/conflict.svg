@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>冲突四格关系图</title>
+  <desc>双方目标被同一阻力挡住，选项逐轮减少，后果升级，最后由选择兑现代价。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+  <style>
+    .bg{fill:#0f172a}.panel{fill:#17243b;stroke:#334766;stroke-width:2}.title{font:700 34px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#f8fafc}.sub{font:400 18px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#a9bad2}.h{font:700 23px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#f8fafc}.b{font:400 17px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#dbe7f5}.small{font:400 15px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#a9bad2}.accent{fill:#fbbf24}.teal{fill:#5eead4}.coral{fill:#fb7185}.line{stroke:#7dd3fc;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="62">冲突：不是吵得更响，是选择变窄</text>
+  <text class="sub" x="64" y="100">先写清双方目标，再用同一阻力逐轮拿走选项；结尾必须有人付账。</text>
+  <g>
+    <rect class="panel" x="64" y="180" width="264" height="330" rx="18"/>
+    <circle class="accent" cx="94" cy="214" r="9"/>
+    <text class="h" x="114" y="222">目标与阻力</text>
+    <text class="b" x="84" y="270">甲方要：交还钥匙</text>
+    <text class="b" x="84" y="304">理由：停止担保</text>
+    <text class="b" x="84" y="352">乙方要：保留钥匙</text>
+    <text class="b" x="84" y="386">理由：守住托付</text>
+    <line x1="84" y1="414" x2="308" y2="414" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="84" y="446">共同阻力：十分钟后</text>
+    <text class="small" x="84" y="472">钥匙与账本一起交接</text>
+  </g>
+  <path class="line" d="M 334 345 L 352 345"/>
+  <g>
+    <rect class="panel" x="360" y="180" width="264" height="330" rx="18"/>
+    <circle class="teal" cx="390" cy="214" r="9"/>
+    <text class="h" x="410" y="222">收回选项</text>
+    <text class="b" x="380" y="276">开局：拖、协商、交还</text>
+    <text class="b" x="380" y="326">第一轮：拖不了</text>
+    <text class="b" x="380" y="376">第二轮：协商失效</text>
+    <text class="b" x="380" y="426">第三轮：必须交还</text>
+    <text class="small" x="380" y="478">每轮只改变一个变量</text>
+  </g>
+  <path class="line" d="M 630 345 L 648 345"/>
+  <g>
+    <rect class="panel" x="656" y="180" width="264" height="330" rx="18"/>
+    <circle class="coral" cx="686" cy="214" r="9"/>
+    <text class="h" x="706" y="222">后果升级</text>
+    <text class="b" x="676" y="276">便利 → 时间损失</text>
+    <text class="b" x="676" y="326">信任 → 关系损失</text>
+    <text class="b" x="676" y="376">承诺 → 公开账目</text>
+    <text class="b" x="676" y="426">选择 → 不可逆</text>
+    <text class="small" x="676" y="478">音量不构成升级</text>
+  </g>
+  <path class="line" d="M 926 345 L 944 345"/>
+  <g>
+    <rect class="panel" x="952" y="180" width="264" height="330" rx="18"/>
+    <circle class="accent" cx="982" cy="214" r="9"/>
+    <text class="h" x="1002" y="222">选择与代价</text>
+    <text class="b" x="972" y="276">动作：把钥匙</text>
+    <text class="b" x="972" y="310">放到账本上</text>
+    <text class="b" x="972" y="360">她停止担保</text>
+    <text class="b" x="972" y="410">他保住店铺</text>
+    <text class="b" x="972" y="460">两人分担债务</text>
+  </g>
+  <rect class="panel" x="64" y="556" width="1152" height="104" rx="18"/>
+  <text class="h" x="88" y="594">看哪里、据此做什么</text>
+  <text class="b" x="88" y="628">看箭头：每向后一格，都应少一个选项或多一项损失。</text>
+  <text class="small" x="830" y="628">删空转对白，用动作结账。</text>
+</svg>

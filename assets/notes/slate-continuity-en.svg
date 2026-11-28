@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Slate and continuity: one identity chain connects every take state</title>
+  <desc id="desc">Scene, shoot day, shot, setup, take, camera and file form an identity chain. Reference, pre-entry and post-exit checks lead to preferred ranges, match status and change write-back.</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#3d6d8a"/>
+  <text x="54" y="48" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#3d6d8a">TVCN / SLATE AND CONTINUITY / ORIGINAL DIAGRAM</text>
+  <text x="54" y="103" font-family="Arial,sans-serif" font-size="37" font-weight="700" fill="#171513">Slate and continuity: make every take traceable</text>
+  <text x="54" y="139" font-family="Arial,sans-serif" font-size="17" fill="#6f675d">The slate gives identity; continuity gives state. Card and file identifiers form a separate index that must match.</text>
+
+  <text x="54" y="190" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#6f675d">01 / UNIQUE IDENTITY CHAIN</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="54" y="210" width="148" height="78" rx="10" fill="#e2eff2" stroke="#3d6d8a"/>
+    <text x="128" y="240" font-size="13" fill="#3d6d8a">SCENE</text><text x="128" y="269" font-size="22" font-weight="700" fill="#171513">S2</text>
+    <path d="M205 249 L225 249" stroke="#3d6d8a" stroke-width="2"/><path d="M219 243 L225 249 L219 255 Z" fill="#3d6d8a"/>
+    <rect x="229" y="210" width="148" height="78" rx="10" fill="#e2eff2" stroke="#3d6d8a"/>
+    <text x="303" y="240" font-size="13" fill="#3d6d8a">SHOOT DAY</text><text x="303" y="269" font-size="22" font-weight="700" fill="#171513">D1</text>
+    <path d="M380 249 L400 249" stroke="#3d6d8a" stroke-width="2"/><path d="M394 243 L400 249 L394 255 Z" fill="#3d6d8a"/>
+    <rect x="404" y="210" width="148" height="78" rx="10" fill="#e2eff2" stroke="#3d6d8a"/>
+    <text x="478" y="240" font-size="13" fill="#3d6d8a">SHOT</text><text x="478" y="269" font-size="22" font-weight="700" fill="#171513">M3</text>
+    <path d="M555 249 L575 249" stroke="#3d6d8a" stroke-width="2"/><path d="M569 243 L575 249 L569 255 Z" fill="#3d6d8a"/>
+    <rect x="579" y="210" width="148" height="78" rx="10" fill="#e6e9df" stroke="#66735c"/>
+    <text x="653" y="240" font-size="13" fill="#4f5d47">SETUP</text><text x="653" y="269" font-size="22" font-weight="700" fill="#171513">A</text>
+    <path d="M730 249 L750 249" stroke="#66735c" stroke-width="2"/><path d="M744 243 L750 249 L744 255 Z" fill="#66735c"/>
+    <rect x="754" y="210" width="148" height="78" rx="10" fill="#e6e9df" stroke="#66735c"/>
+    <text x="828" y="240" font-size="13" fill="#4f5d47">TAKE</text><text x="828" y="269" font-size="22" font-weight="700" fill="#171513">T02</text>
+    <path d="M905 249 L925 249" stroke="#66735c" stroke-width="2"/><path d="M919 243 L925 249 L919 255 Z" fill="#66735c"/>
+    <rect x="929" y="210" width="148" height="78" rx="10" fill="#f6e8d8" stroke="#b56e36"/>
+    <text x="1003" y="240" font-size="13" fill="#9a572a">CAMERA</text><text x="1003" y="269" font-size="22" font-weight="700" fill="#171513">A</text>
+    <path d="M1080 249 L1100 249" stroke="#b56e36" stroke-width="2"/><path d="M1094 243 L1100 249 L1094 255 Z" fill="#b56e36"/>
+    <rect x="1104" y="210" width="122" height="78" rx="10" fill="#f6e8d8" stroke="#b56e36"/>
+    <text x="1165" y="240" font-size="13" fill="#9a572a">FILE</text><text x="1165" y="266" font-size="14" font-weight="700" fill="#171513">C003</text><text x="1165" y="282" font-size="11" fill="#6f675d">_1128_002</text>
+  </g>
+
+  <rect x="54" y="316" width="1172" height="212" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <text x="78" y="349" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#6f675d">02 / CHECK THREE STATES FOR EVERY TAKE</text>
+  <line x1="118" y1="389" x2="825" y2="389" stroke="#3d6d8a" stroke-width="3"/>
+  <circle cx="180" cy="389" r="9" fill="#3d6d8a"/><circle cx="472" cy="389" r="9" fill="#66735c"/><circle cx="764" cy="389" r="9" fill="#b56e36"/>
+  <text x="180" y="421" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#171513">Reference state</text>
+  <text x="180" y="448" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Person / wardrobe / props / background / light</text>
+  <text x="180" y="470" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#3d6d8a">Stills need scene, day, shot, setup and version</text>
+  <text x="472" y="421" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#171513">Before entry → action</text>
+  <text x="472" y="448" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Hands / cup level / first line</text>
+  <text x="472" y="470" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#4f5d47">Preferred entries need concrete start/end points</text>
+  <text x="764" y="421" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#171513">After exit</text>
+  <text x="764" y="448" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Prop placement / eyeline / feet / body state</text>
+  <text x="764" y="470" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#9a572a">Mark match candidate, pickup need or alternate only</text>
+
+  <rect x="858" y="340" width="344" height="165" rx="10" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="882" y="370" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#3d6d8a">03 / STATUS CONCLUSION</text>
+  <text x="882" y="400" font-family="Arial,sans-serif" font-size="15" fill="#171513">Match: boundaries and reference agree</text>
+  <text x="882" y="430" font-family="Arial,sans-serif" font-size="15" fill="#171513">Pickup: missing action or state conflict</text>
+  <text x="882" y="460" font-family="Arial,sans-serif" font-size="15" fill="#171513">Alternate: retain, but do not cut directly</text>
+  <text x="882" y="487" font-family="Arial,sans-serif" font-size="12" fill="#6f675d">Every conclusion names a specific take or file</text>
+
+  <rect x="54" y="554" width="1172" height="102" rx="12" fill="#171513"/>
+  <text x="78" y="585" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#9fc7d6">WRITE BACK BEFORE WRAP</text>
+  <text x="78" y="616" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fffdf8">Old state → new state → new reference → affected shots → department acknowledgement</text>
+  <text x="78" y="642" font-family="Arial,sans-serif" font-size="14" fill="#d9d4cb">Write back to camera, art/props, wardrobe/makeup and editorial; list unconfirmed items before wrap.</text>
+  <text x="1226" y="694" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Teaching diagram · all IDs and files are fictional</text>
+</svg>

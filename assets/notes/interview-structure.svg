@@ -1,21 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="访谈结构：问题比机位重要">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(111,125,74,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#6f7d4a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#6f7d4a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#6f7d4a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 06 / INTERVIEW</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">171 / 348</text>
-<rect x="880" y="190" width="210" height="118" fill="none" stroke="#6f7d4a" stroke-width="1.2"/>
-<rect x="940" y="340" width="260" height="146" fill="none" stroke="#6f7d4a" stroke-width="1.2"/>
-<rect x="840" y="220" width="110" height="62" fill="none" stroke="#6f7d4a" stroke-width="1.2"/>
-<line x1="820" y1="520" x2="1200" y2="520" stroke="#f3efe7" stroke-opacity=".3"/>
-<text x="72" y="330" fill="#f3efe7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="56" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">访谈结构：问题比机位重要</tspan></text>
-<text x="72" y="411.6" fill="#f3efe7" fill-opacity=".62" font-family="ui-sans-serif,system-ui,sans-serif" font-size="24" letter-spacing="-.3"><tspan x="72" dy="0">Interview Structure: The</tspan><tspan x="72" dy="22">Question Matters More</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#6f7d4a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">INTERVIEW-STRUCTURE</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">现场手册 / FIELD NOTE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">访谈问题、机位与现场记录决策流程</title>
+  <desc id="desc">先把空泛问题改成带时间、动作和对象的具体经历，再按动作是否必须同时记录选择单机或双机。现场用原问题、时间码、动作、停顿和同意范围约束剪辑；证据不足时补问，AI、截图和摆拍必须标注。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 Z" fill="#6f7d4a"/></marker>
+    <style>.sans{font-family:"Noto Sans SC","Microsoft YaHei",Arial,sans-serif}.serif{font-family:Georgia,"Noto Serif SC",serif}.label{font-family:Arial,sans-serif;font-weight:700;letter-spacing:2px}.small{font-family:Arial,"Noto Sans SC",sans-serif}</style>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1e9"/>
+  <rect x="0" y="0" width="1280" height="10" fill="#6f7d4a"/>
+  <text x="56" y="58" class="label" font-size="15" fill="#6f7d4a">TVCN / ORIGINAL FIELD DECISION</text>
+  <text x="56" y="116" class="serif" font-size="42" font-weight="700" fill="#171513">访谈结构：先决定证据，再决定机位</text>
+  <text x="1224" y="62" text-anchor="end" class="small" font-size="14" fill="#6f675d">问题 → 动作 → 镜头 → 上下文</text>
+
+  <rect x="56" y="176" width="304" height="336" rx="18" fill="#fffdf8" stroke="#171513" stroke-width="2"/>
+  <rect x="56" y="176" width="304" height="58" rx="18" fill="#171513"/>
+  <rect x="56" y="216" width="304" height="18" fill="#171513"/>
+  <text x="82" y="213" class="label" font-size="15" fill="#fff">01 / REWRITE</text>
+  <text x="82" y="272" class="small" font-size="14" fill="#9a3b2e">空泛问题</text>
+  <text x="82" y="302" class="sans" font-size="21" fill="#6f675d">“介绍一下你自己”</text>
+  <line x1="82" y1="326" x2="334" y2="326" stroke="#171513" stroke-opacity=".15"/>
+  <text x="82" y="362" class="small" font-size="14" fill="#6f7d4a">具体经历</text>
+  <text x="82" y="394" class="sans" font-size="20" font-weight="700" fill="#171513">“上一次失误，</text>
+  <text x="82" y="424" class="sans" font-size="20" font-weight="700" fill="#171513">你第一步做了什么？”</text>
+  <text x="82" y="474" class="small" font-size="14" fill="#6f675d">追问：时间 / 在场者 / 原话</text>
+
+  <line x1="360" y1="344" x2="404" y2="344" stroke="#6f7d4a" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="414" y="164" width="374" height="360" rx="18" fill="#e7ecdd" stroke="#6f7d4a" stroke-width="2"/>
+  <text x="442" y="205" class="label" font-size="15" fill="#6f7d4a">02 / CAMERA DECISION</text>
+  <text x="442" y="244" class="sans" font-size="21" font-weight="700" fill="#171513">动作必须同时被记录吗？</text>
+  <line x1="602" y1="267" x2="602" y2="292" stroke="#6f7d4a" stroke-width="2"/>
+  <line x1="510" y1="292" x2="694" y2="292" stroke="#6f7d4a" stroke-width="2"/>
+  <line x1="510" y1="292" x2="510" y2="318" stroke="#6f7d4a" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="694" y1="292" x2="694" y2="318" stroke="#6f7d4a" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="438" y="330" width="146" height="142" rx="12" fill="#fffdf8"/>
+  <rect x="620" y="330" width="144" height="142" rx="12" fill="#fffdf8"/>
+  <text x="462" y="366" class="small" font-size="13" fill="#6f7d4a">NO / 以叙述为主</text>
+  <text x="462" y="401" class="sans" font-size="23" font-weight="700" fill="#171513">单机</text>
+  <text x="462" y="432" class="small" font-size="13" fill="#6f675d">连续回答</text>
+  <text x="462" y="454" class="small" font-size="13" fill="#6f675d">事后补动作</text>
+  <text x="644" y="366" class="small" font-size="13" fill="#6f7d4a">YES / 手部是证据</text>
+  <text x="644" y="401" class="sans" font-size="23" font-weight="700" fill="#171513">双机</text>
+  <text x="644" y="432" class="small" font-size="13" fill="#6f675d">人物 + 手部</text>
+  <text x="644" y="454" class="small" font-size="13" fill="#6f675d">同步并检查</text>
+
+  <line x1="788" y1="344" x2="832" y2="344" stroke="#6f7d4a" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="842" y="176" width="382" height="336" rx="18" fill="#fffdf8" stroke="#171513" stroke-width="2"/>
+  <rect x="842" y="176" width="382" height="58" rx="18" fill="#171513"/>
+  <rect x="842" y="216" width="382" height="18" fill="#171513"/>
+  <text x="868" y="213" class="label" font-size="15" fill="#fff">03 / LOG THE EVIDENCE</text>
+  <text x="868" y="272" class="sans" font-size="20" font-weight="700" fill="#171513">现场记录表</text>
+  <line x1="868" y1="292" x2="1198" y2="292" stroke="#171513" stroke-opacity=".15"/>
+  <text x="868" y="326" class="small" font-size="15" fill="#6f675d">原问题 + 时间码 + take</text>
+  <text x="868" y="360" class="small" font-size="15" fill="#6f675d">动作 / 细节 / 停顿</text>
+  <text x="868" y="394" class="small" font-size="15" fill="#6f675d">声音问题 + 同意范围</text>
+  <text x="868" y="428" class="small" font-size="15" fill="#6f675d">同步素材 / 补拍 / 待办</text>
+  <rect x="868" y="454" width="330" height="36" rx="8" fill="#e7ecdd"/>
+  <text x="1033" y="478" text-anchor="middle" class="small" font-size="14" font-weight="700" fill="#6f7d4a">剪辑必须能回到原问题与上下文</text>
+
+  <path d="M1034 516 L1034 548 L256 548 L256 520" fill="none" stroke="#9a3b2e" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+  <rect x="358" y="526" width="574" height="48" rx="12" fill="#f4f1e9"/>
+  <text x="645" y="548" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#9a3b2e">证据不足：先补问，不用 AI 或截图冒充实拍</text>
+  <text x="645" y="568" text-anchor="middle" class="small" font-size="13" fill="#6f675d">摆拍与生成画面必须标注来源、授权和性质</text>
+
+  <line x1="56" y1="610" x2="1224" y2="610" stroke="#171513" stroke-opacity=".18"/>
+  <text x="56" y="650" class="label" font-size="14" fill="#6f7d4a">EDIT DECISION</text>
+  <text x="220" y="650" class="sans" font-size="20" font-weight="700" fill="#171513">有上下文就保留；缺证据就补问；有特殊来源就明确披露。</text>
+  <text x="56" y="686" class="small" font-size="13" fill="#6f675d">TVCN 原创流程示意 · 不是实拍 · 不表示单一客户案例</text>
+  <text x="1224" y="686" text-anchor="end" class="small" font-size="13" fill="#6f675d">2026-11-28</text>
 </svg>

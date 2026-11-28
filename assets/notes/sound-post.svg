@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">终混交付：从锁定预混到接收回执</title>
+  <desc id="desc">上方是锁定预混、核对路由声道、制作母版和测量。下方是实际编码文件、接收解码与设备播放，并列出四段故障排查顺序。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101c31"/><stop offset="1" stop-color="#07101f"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2b45"/><stop offset="1" stop-color="#132238"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#6ee7c8"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1160" cy="60" r="170" fill="#1d3b52" opacity="0.35"/>
+  <text x="64" y="60" fill="#6ee7c8" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">AUDIO / FINAL-MIX DELIVERY</text>
+  <text x="64" y="110" fill="#f4f8ff" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700">终混交付：数字来自 brief，结果来自实际文件</text>
+  <text x="64" y="146" fill="#a9bad0" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18">响度与真峰值同时核对；母版通过不等于编码和接收端通过。</text>
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <g><rect x="64" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="88" y="220" fill="#f4c76a" font-size="15" font-weight="700">01 / LOCK</text><text x="88" y="264" fill="#f4f8ff" font-size="27" font-weight="700">锁定预混</text><text x="88" y="304" fill="#b9c8db" font-size="18">画面、分轨、版本</text><text x="88" y="338" fill="#b9c8db" font-size="17">不重做声音分层</text><text x="88" y="362" fill="#6ee7c8" font-size="16">记录起始码与总帧数</text></g>
+    <line x1="332" y1="286" x2="350" y2="286" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <g><rect x="352" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="376" y="220" fill="#f4c76a" font-size="15" font-weight="700">02 / ROUTING</text><text x="376" y="264" fill="#f4f8ff" font-size="27" font-weight="700">路由与声道</text><text x="376" y="304" fill="#b9c8db" font-size="18">源轨跟到主输出</text><text x="376" y="338" fill="#b9c8db" font-size="17">识别、单声道、相位</text><text x="376" y="362" fill="#6ee7c8" font-size="16">不只数声道数量</text></g>
+    <line x1="620" y1="286" x2="638" y2="286" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <g><rect x="640" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="664" y="220" fill="#f4c76a" font-size="15" font-weight="700">03 / MASTER</text><text x="664" y="264" fill="#f4f8ff" font-size="27" font-weight="700">母版</text><text x="664" y="304" fill="#b9c8db" font-size="18">最小总线处理</text><text x="664" y="338" fill="#b9c8db" font-size="17">按 brief 导出无损文件</text><text x="664" y="362" fill="#6ee7c8" font-size="16">保留绕过与旧版本</text></g>
+    <line x1="908" y1="286" x2="926" y2="286" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <g><rect x="928" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="952" y="220" fill="#f4c76a" font-size="15" font-weight="700">04 / MEASURE</text><text x="952" y="264" fill="#f4f8ff" font-size="27" font-weight="700">同时测量</text><text x="952" y="304" fill="#b9c8db" font-size="18">整片积分响度</text><text x="952" y="338" fill="#b9c8db" font-size="17">最大真峰值与容差</text><text x="952" y="362" fill="#6ee7c8" font-size="16">不凭耳朵或片段峰值</text></g>
+    <rect x="64" y="420" width="1152" height="204" rx="18" fill="#17273d" stroke="#3b4e68"/>
+    <text x="92" y="460" fill="#f4c76a" font-size="21" font-weight="700">看哪里：实际交付文件与接收端，不只看工程播放</text>
+    <g font-size="16" font-weight="700">
+      <rect x="92" y="490" width="236" height="66" rx="13" fill="#1d3049"/><text x="210" y="530" text-anchor="middle" fill="#6ee7c8">实际编码文件</text>
+      <rect x="370" y="490" width="236" height="66" rx="13" fill="#1d3049"/><text x="488" y="530" text-anchor="middle" fill="#6ee7c8">下载完整性</text>
+      <rect x="648" y="490" width="236" height="66" rx="13" fill="#1d3049"/><text x="766" y="530" text-anchor="middle" fill="#6ee7c8">设备与解码</text>
+      <rect x="926" y="490" width="262" height="66" rx="13" fill="#153a39" stroke="#3f8c7d"/><text x="1057" y="530" text-anchor="middle" fill="#6ee7c8">播放路由与回执</text>
+    </g>
+    <line x1="328" y1="523" x2="368" y2="523" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="606" y1="523" x2="646" y2="523" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="884" y1="523" x2="924" y2="523" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="92" y="588" fill="#f4f8ff" font-size="17">母版与编码分别复测</text>
+    <text x="476" y="588" fill="#f4f8ff" font-size="17">平台处理版能取得就另测</text>
+    <text x="928" y="588" fill="#6ee7c8" font-size="17">故障沿链路逐段隔离</text>
+  </g>
+  <line x1="64" y1="662" x2="1216" y2="662" stroke="#2b4059"/>
+  <text x="64" y="692" fill="#71869f" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15">TVCN 原创流程图 · 目标数字必须以当前项目书面规范为准</text>
+  <text x="1216" y="692" text-anchor="end" fill="#71869f" font-family="Arial, sans-serif" font-size="15">DIAGRAM / SOUND POST</text>
+</svg>

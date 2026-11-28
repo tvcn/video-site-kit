@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">轴线决策：先锁左右，再决定跨轴</title>
+  <desc id="desc">顶视图显示甲乙连线和同侧主机位、反打，另一侧机位用虚线表示。人物移动、摄影机移动和中立镜头可作为桥接，之后重画轴线并拍新全景。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3d6d8a"/></marker>
+    <marker id="arrowWarm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b56e36"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#3d6d8a"/>
+  <text x="54" y="49" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#3d6d8a">TVCN / AXIS DECISION / ORIGINAL DIAGRAM</text>
+  <text x="54" y="105" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="700" fill="#171513">轴线决策：先锁左右，再决定跨轴</text>
+  <text x="54" y="141" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="17" fill="#6f675d">摄影机所在侧不是唯一问题；关键是观众是否看见人物关系改变。</text>
+
+  <rect x="54" y="171" width="840" height="301" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <text x="80" y="204" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#6f675d">顶视图 / 以参考全景锁定甲左、乙右</text>
+  <rect x="920" y="171" width="306" height="301" rx="16" fill="#14242e"/>
+  <text x="944" y="207" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="16" font-weight="700" fill="#b9fff7">屏幕方向记录</text>
+  <rect x="944" y="231" width="258" height="88" rx="8" fill="#203844"/>
+  <circle cx="992" cy="275" r="18" fill="#7ed6d0"/>
+  <circle cx="1154" cy="275" r="18" fill="#f0a35e"/>
+  <text x="992" y="281" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#14242e">甲</text>
+  <text x="1154" y="281" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#14242e">乙</text>
+  <path d="M1036 275 L1110 275" stroke="#ffffff" stroke-opacity=".55" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="944" y="350" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" fill="#d7e9e8">甲看画面右，乙看画面左</text>
+  <text x="944" y="378" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" fill="#d7e9e8">每次走位后重拍参考全景</text>
+  <text x="944" y="419" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#f0a35e">不要用摄影机左右代替</text>
+  <text x="944" y="443" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#f0a35e">人物屏幕左右</text>
+
+  <line x1="512" y1="311" x2="752" y2="311" stroke="#b56e36" stroke-width="4" stroke-dasharray="10 7"/>
+  <circle cx="512" cy="311" r="36" fill="#7ed6d0"/>
+  <circle cx="752" cy="311" r="36" fill="#f0a35e"/>
+  <text x="512" y="320" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="700" fill="#14242e">甲</text>
+  <text x="752" y="320" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="24" font-weight="700" fill="#14242e">乙</text>
+  <text x="632" y="294" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#9a572a">人物连线 / 当前轴线</text>
+  <path d="M548 308 L716 308" stroke="#ffffff" stroke-opacity=".7" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M716 314 L548 314" stroke="#ffffff" stroke-opacity=".7" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <path d="M407 409 L480 347" stroke="#3d6d8a" stroke-width="2" stroke-dasharray="5 5"/>
+    <rect x="366" y="403" width="82" height="46" rx="6" fill="#e2eff2" stroke="#3d6d8a" stroke-width="2"/>
+    <path d="M448 414 L473 425 L448 437 Z" fill="#3d6d8a"/>
+    <text x="407" y="465" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#3d6d8a">主机位 / 南侧</text>
+  </g>
+  <g>
+    <path d="M806 409 L784 347" stroke="#3d6d8a" stroke-width="2" stroke-dasharray="5 5"/>
+    <rect x="806" y="403" width="82" height="46" rx="6" fill="#e2eff2" stroke="#3d6d8a" stroke-width="2"/>
+    <path d="M806 414 L781 425 L806 437 Z" fill="#3d6d8a"/>
+    <text x="847" y="465" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#3d6d8a">反打 / 南侧</text>
+  </g>
+  <g>
+    <path d="M632 224 L632 267" stroke="#b56e36" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrowWarm)"/>
+    <rect x="591" y="211" width="82" height="46" rx="6" fill="#f6e8d8" stroke="#b56e36" stroke-width="2"/>
+    <path d="M591 222 L566 234 L591 245 Z" fill="#b56e36"/>
+    <text x="632" y="199" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#9a572a">未桥接的北侧机位</text>
+  </g>
+
+  <rect x="54" y="501" width="366" height="139" rx="12" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="78" y="535" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#3d6d8a">BRIDGE 01</text>
+  <text x="78" y="568" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">人物移动换位</text>
+  <text x="78" y="598" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" fill="#6f675d">保留完整走过、绕行或交换位置</text>
+  <text x="78" y="621" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#3d6d8a">看见关系变化后再切新反打</text>
+
+  <rect x="457" y="501" width="366" height="139" rx="12" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="481" y="535" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#3d6d8a">BRIDGE 02</text>
+  <text x="481" y="568" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">摄影机连续越线</text>
+  <text x="481" y="598" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" fill="#6f675d">观众跟随摄影机穿过人物连线</text>
+  <text x="481" y="621" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#3d6d8a">移动段必须出现在新侧镜头之前</text>
+
+  <rect x="860" y="501" width="366" height="139" rx="12" fill="#f6e8d8" stroke="#b56e36"/>
+  <text x="884" y="535" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#9a572a">BRIDGE 03</text>
+  <text x="884" y="568" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">真正中立的镜头</text>
+  <text x="884" y="598" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" fill="#6f675d">手、物件或动作，不透露人物左右</text>
+  <text x="884" y="621" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#9a572a">仍看不懂：回同侧补拍，不翻转</text>
+
+  <text x="54" y="686" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#6f675d">决策：没有可见桥接，就保留同侧；桥接之后重画轴线并记录新的参考全景。</text>
+  <text x="1226" y="706" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#3d6d8a">ESTABLISH → BRIDGE → REDRAW → VERIFY</text>
+</svg>

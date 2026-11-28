@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Sixteen shots to a deliverable editing package</title>
+  <desc id="desc">Sixteen final clips and four audio stems enter the rough cut to lock information and rhythm in ninety seconds. The fine cut adds reactions pauses subtitles mix and unified color before quality control. Passing QC produces an MP4 SRT EDL export preset project and QC record. Failures return to picture audio subtitle or export work.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#111d33"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#67e8f9"/></marker>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <g font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+    <text x="64" y="58" fill="#67e8f9" font-size="18" font-weight="700" letter-spacing="3">EDIT / DELIVERABLE CUT</text>
+    <text x="64" y="108" fill="#f8fafc" font-size="38" font-weight="750">One timeline links picture, sound and delivery files</text>
+    <text x="64" y="142" fill="#a8b5ca" font-size="18">16 finals + four audio stems → rough cut → fine cut → subtitles / mix → QC → release package</text>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="184" width="260" height="138" rx="18"/>
+      <rect x="364" y="184" width="260" height="138" rx="18"/>
+      <rect x="664" y="184" width="260" height="138" rx="18"/>
+      <rect x="964" y="184" width="252" height="138" rx="18"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="88" y="214">01 / ROUGH CUT</text><text x="388" y="214">02 / FINE CUT</text><text x="688" y="214">03 / FINISH</text><text x="988" y="214">04 / GATE</text></g>
+    <g fill="#f8fafc" font-size="25" font-weight="700"><text x="88" y="251">Information / rhythm</text><text x="388" y="251">Reactions / pauses</text><text x="688" y="251">Subtitles / mix</text><text x="988" y="251">Full QC</text></g>
+    <g fill="#a8b5ca" font-size="16"><text x="88" y="281">Understand ≥70% on mute</text><text x="388" y="281">Action / eyeline / cuts</text><text x="688" y="281">Unified color, no gimmicks</text><text x="988" y="281">Length · safe area · upload</text></g>
+    <g stroke="#67e8f9" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M324 253 H355"/><path d="M624 253 H655"/><path d="M924 253 H955"/></g>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="394" width="260" height="128" rx="18"/>
+      <rect x="364" y="394" width="260" height="128" rx="18"/>
+      <rect x="664" y="394" width="260" height="128" rx="18"/>
+      <rect x="964" y="394" width="252" height="128" rx="18"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="88" y="424">VIDEO</text><text x="388" y="424">TEXT</text><text x="688" y="424">EDIT DATA</text><text x="988" y="424">ARCHIVE</text></g>
+    <g fill="#f8fafc" font-size="25" font-weight="700"><text x="88" y="461">Release MP4</text><text x="388" y="461">SRT subtitles</text><text x="688" y="461">EDL cut list</text><text x="988" y="461">Project / preset / QC</text></g>
+    <g fill="#a8b5ca" font-size="16"><text x="88" y="491">1080×1920 · 30fps</text><text x="388" y="491">Proofread + safe area</text><text x="688" y="491">Source / record in-out</text><text x="988" y="491">Matched versions, rollback</text></g>
+    <g stroke="#67e8f9" stroke-width="2.5" fill="none" marker-end="url(#arrow)"><path d="M194 322 V385"/><path d="M494 322 V385"/><path d="M794 322 V385"/><path d="M1090 322 V385"/></g>
+
+    <rect x="64" y="568" width="1152" height="84" rx="18" fill="#182b43" stroke="#37506f"/>
+    <text x="92" y="600" fill="#f8fafc" font-size="20" font-weight="750">Target: 90s ±2s · clear subtitles · audible dialogue · continuous identity / light · upload works</text>
+    <text x="92" y="631" fill="#67e8f9" font-size="16">Picture → P08 · sound → P09 · subtitle / export issues → timeline</text>
+    <text x="778" y="631" fill="#a8b5ca" font-size="15">EDL does not replace project + stems</text>
+    <path d="M1090 522 V548 H1188 V253 H1225" stroke="#f59e0b" stroke-width="2" stroke-dasharray="7 6" fill="none" marker-end="url(#arrow)"/>
+    <text x="64" y="690" fill="#71829b" font-size="14">TVCN original editorial workflow illustration · Example timecodes and settings, not platform approval or measurements</text>
+  </g>
+</svg>

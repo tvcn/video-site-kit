@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">镜头三遍生成与批次记录关系图</title>
+  <desc id="desc">镜头清单和角色 refs 进入四百八十像素草稿，检查构图动作与角色；通过后进入七百二十像素选中，验证表演连续性；终版只对选中素材运行一千零八十像素。每个阶段都写 A B C 批次记录，失败按单变量复测或改分镜，最终画面与记录交给声音和剪辑。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#111d33"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#67e8f9"/></marker>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <g font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+    <text x="64" y="58" fill="#67e8f9" font-size="18" font-weight="700" letter-spacing="3">SHOTS / 三遍法</text>
+    <text x="64" y="108" fill="#f8fafc" font-size="38" font-weight="750">分辨率逐级提高，错误在低成本阶段排除</text>
+    <text x="64" y="142" fill="#a8b5ca" font-size="18">Shot List + 角色 refs → 草稿 → 选中 → 终版；每一遍都留下可复盘的批次记录</text>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="184" width="352" height="168" rx="20"/>
+      <rect x="464" y="184" width="352" height="168" rx="20"/>
+      <rect x="864" y="184" width="352" height="168" rx="20"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="92" y="216">PASS 1 / 草稿</text><text x="492" y="216">PASS 2 / 选中</text><text x="892" y="216">PASS 3 / 终版</text></g>
+    <g fill="#f8fafc" font-size="31" font-weight="750"><text x="92" y="262">480p · 1 条 / 镜</text><text x="492" y="262">720p · 2 条 / 镜</text><text x="892" y="262">1080p · 2–3 条 / 镜</text></g>
+    <g fill="#a8b5ca" font-size="17"><text x="92" y="298">构图 · 动作 · 角色</text><text x="92" y="326">排除脸、手、物理错误</text><text x="492" y="298">表演 · 连续性 · 接戏</text><text x="492" y="326">A 保留 / B 淘汰</text><text x="892" y="298">稳定性 · 纹理 · 可交付</text><text x="892" y="326">只处理已通过的 select</text></g>
+    <g stroke="#67e8f9" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M416 268 H455"/><path d="M816 268 H855"/></g>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="410" width="352" height="136" rx="20"/>
+      <rect x="464" y="410" width="352" height="136" rx="20"/>
+      <rect x="864" y="410" width="352" height="136" rx="20"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="92" y="442">输入</text><text x="492" y="442">每阶段记录</text><text x="892" y="442">交接</text></g>
+    <g fill="#f8fafc" font-size="24" font-weight="700"><text x="92" y="480">Shot List + C01 / C02</text><text x="492" y="480">A / B / C 批次日志</text><text x="892" y="480">final + 记录</text></g>
+    <g fill="#a8b5ca" font-size="16"><text x="92" y="512">镜号 · 时长 · refs · 模型</text><text x="492" y="512">参数 · 文件 · 失败类型 · 金额</text><text x="892" y="512">P09 对白 / P10 剪辑</text></g>
+    <g stroke="#67e8f9" stroke-width="2.5" fill="none" marker-end="url(#arrow)"><path d="M240 352 V401"/><path d="M640 352 V401"/><path d="M1040 352 V401"/></g>
+
+    <rect x="64" y="582" width="1152" height="72" rx="18" fill="#182b43" stroke="#37506f"/>
+    <text x="92" y="614" fill="#f59e0b" font-size="18" font-weight="750">失败回路</text>
+    <text x="208" y="614" fill="#f8fafc" font-size="18">改一个变量 → 回到草稿复测；两轮仍失败 → 改分镜 / 换模型 / 实拍</text>
+    <text x="208" y="638" fill="#a8b5ca" font-size="15">不用 4K 掩盖构图错误，不把“模型支持”当成账号实际输出。</text>
+    <path d="M464 546 H395 V615 H361" stroke="#f59e0b" stroke-width="2" stroke-dasharray="7 6" fill="none" marker-end="url(#arrow)"/>
+    <text x="64" y="690" fill="#71829b" font-size="14">TVCN 原创编辑流程示意 · 非生成实测或价格承诺</text>
+  </g>
+</svg>

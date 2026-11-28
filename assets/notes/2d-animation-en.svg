@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">2D animation: key poses, breakdowns and loop seams</title>
+  <desc id="desc">Five key poses state the beginning, anticipation, contact, follow-through and end. Breakdowns between them change speed before inbetweens are added. A loop needs a separate check of velocity, balance and layer lag from the last frame into the first.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 Z" fill="#9a3b2e"/></marker>
+    <style>
+      .sans{font-family:Arial,"Helvetica Neue",sans-serif}.label{font-family:Arial,sans-serif;font-weight:700;letter-spacing:2px}.small{font-family:Arial,sans-serif}.serif{font-family:Georgia,serif}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="#f3efe6"/>
+  <rect width="1280" height="10" fill="#9a3b2e"/>
+  <text x="56" y="58" class="label" font-size="15" fill="#9a3b2e">TVCN / ORIGINAL ANIMATION DIAGRAM</text>
+  <text x="56" y="116" class="serif" font-size="42" font-weight="700" fill="#1e2a24">Poses state the action. Spacing controls time.</text>
+  <text x="1224" y="62" text-anchor="end" class="small" font-size="14" fill="#6f6a60">Keys → Breakdowns → Inbetweens → Seam</text>
+
+  <rect x="56" y="156" width="820" height="404" rx="20" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/>
+  <text x="84" y="194" class="label" font-size="14" fill="#9a3b2e">01 / FIVE KEY POSES</text>
+  <text x="844" y="194" text-anchor="end" class="small" font-size="14" fill="#6f6a60">Read the action before refining line</text>
+
+  <g stroke="#1e2a24" stroke-width="5" stroke-linecap="round" fill="none">
+    <g transform="translate(84 214)"><rect width="136" height="138" rx="14" fill="#f7f1e7"/><circle cx="68" cy="34" r="13" fill="#1e2a24" stroke="none"/><path d="M68 49 L68 91 M68 60 L42 77 M68 60 L93 70 M68 91 L49 119 M68 91 L88 119"/><text x="68" y="160" text-anchor="middle" class="sans" font-size="15" fill="#1e2a24" stroke="none">f1 start</text></g>
+    <g transform="translate(240 214)"><rect width="136" height="138" rx="14" fill="#f7f1e7"/><circle cx="60" cy="34" r="13" fill="#1e2a24" stroke="none"/><path d="M60 49 L66 91 M63 60 L39 70 M63 60 L87 78 M66 91 L49 119 M66 91 L88 119"/><text x="68" y="160" text-anchor="middle" class="sans" font-size="15" fill="#1e2a24" stroke="none">f9 anticipate</text></g>
+    <g transform="translate(396 214)"><rect width="136" height="138" rx="14" fill="#e4eadf"/><circle cx="66" cy="34" r="13" fill="#9a3b2e" stroke="none"/><path d="M66 49 L70 91 M68 60 L101 67 M68 60 L45 79 M70 91 L94 119 M70 91 L49 119"/><rect x="99" y="61" width="25" height="16" rx="3" fill="#d9b8a8" stroke="none"/><text x="68" y="160" text-anchor="middle" class="sans" font-size="15" fill="#1e2a24" stroke="none">f17 contact</text></g>
+    <g transform="translate(552 214)"><rect width="136" height="138" rx="14" fill="#f7f1e7"/><circle cx="62" cy="34" r="13" fill="#1e2a24" stroke="none"/><path d="M62 49 L68 91 M65 60 L99 57 M65 60 L46 79 M68 91 L91 119 M68 91 L48 119"/><rect x="96" y="49" width="25" height="16" rx="3" fill="#d9b8a8" stroke="none"/><text x="68" y="160" text-anchor="middle" class="sans" font-size="15" fill="#1e2a24" stroke="none">f29 follow</text></g>
+    <g transform="translate(708 214)"><rect width="136" height="138" rx="14" fill="#f7f1e7"/><circle cx="66" cy="34" r="13" fill="#1e2a24" stroke="none"/><path d="M66 49 L68 91 M67 60 L92 73 M67 60 L45 76 M68 91 L50 119 M68 91 L88 119"/><rect x="88" y="66" width="28" height="16" rx="3" fill="#d9b8a8" stroke="none"/><text x="68" y="160" text-anchor="middle" class="sans" font-size="15" fill="#1e2a24" stroke="none">f48 end</text></g>
+  </g>
+  <line x1="220" y1="282" x2="240" y2="282" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="376" y1="282" x2="396" y2="282" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="532" y1="282" x2="552" y2="282" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="688" y1="282" x2="708" y2="282" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <text x="84" y="418" class="label" font-size="14" fill="#9a3b2e">02 / BREAKDOWNS SHAPE THE PASSAGE</text>
+  <line x1="106" y1="465" x2="826" y2="465" stroke="#bdb5a7" stroke-width="4"/>
+  <g fill="#9a3b2e"><circle cx="110" cy="465" r="10"/><circle cx="282" cy="465" r="10"/><circle cx="470" cy="465" r="10"/><circle cx="680" cy="465" r="10"/><circle cx="822" cy="465" r="10"/></g>
+  <g fill="#1e2a24"><circle cx="176" cy="465" r="6"/><circle cx="388" cy="465" r="6"/><circle cx="596" cy="465" r="6"/><circle cx="770" cy="465" r="6"/></g>
+  <text x="110" y="497" text-anchor="middle" class="small" font-size="13" fill="#6f6a60">f1</text><text x="282" y="497" text-anchor="middle" class="small" font-size="13" fill="#6f6a60">f9</text><text x="470" y="497" text-anchor="middle" class="small" font-size="13" fill="#6f6a60">f17</text><text x="680" y="497" text-anchor="middle" class="small" font-size="13" fill="#6f6a60">f29</text><text x="822" y="497" text-anchor="middle" class="small" font-size="13" fill="#6f6a60">f48</text>
+  <text x="110" y="532" class="small" font-size="14" fill="#9a3b2e">Large dot = key pose</text><text x="470" y="532" class="small" font-size="14" fill="#1e2a24">Small dot = breakdown</text><text x="826" y="532" text-anchor="end" class="small" font-size="14" fill="#6f6a60">Then fill inbetweens</text>
+
+  <rect x="900" y="156" width="324" height="404" rx="20" fill="#1e2a24"/>
+  <text x="928" y="194" class="label" font-size="14" fill="#d9b8a8">03 / LOOP SEAM</text>
+  <path d="M1000 250 A86 86 0 1 1 932 342" fill="none" stroke="#d9b8a8" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="946" y="246" width="108" height="62" rx="12" fill="#fffdf8"/>
+  <text x="1000" y="273" text-anchor="middle" class="label" font-size="13" fill="#9a3b2e">LAST</text><text x="1000" y="295" text-anchor="middle" class="sans" font-size="18" fill="#1e2a24">frame f48</text>
+  <rect x="946" y="370" width="108" height="62" rx="12" fill="#dbe5d7"/>
+  <text x="1000" y="397" text-anchor="middle" class="label" font-size="13" fill="#1e2a24">FIRST</text><text x="1000" y="419" text-anchor="middle" class="sans" font-size="18" fill="#1e2a24">frame f1</text>
+  <text x="928" y="474" class="sans" font-size="17" fill="#fffdf8">Velocity direction</text><text x="928" y="502" class="sans" font-size="17" fill="#fffdf8">Balance and deformation</text><text x="928" y="530" class="sans" font-size="17" fill="#fffdf8">Secondary-layer lag</text>
+
+  <rect x="56" y="586" width="1168" height="88" rx="18" fill="#e4eadf"/>
+  <text x="84" y="618" class="label" font-size="14" fill="#1e2a24">DECISION / MAKE THIS JUDGEMENT FIRST</text>
+  <text x="84" y="650" class="sans" font-size="21" font-weight="700" fill="#9a3b2e">Unclear when muted → redraw keys</text>
+  <text x="545" y="650" class="sans" font-size="21" font-weight="700" fill="#1e2a24">Clear → add breakdowns → fill inbetweens → test the seam</text>
+</svg>

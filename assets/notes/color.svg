@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">调色顺序：先统一管线与镜头，再应用风格</title>
+  <desc id="desc">先确认输入、工作、显示和交付空间，再用灰卡区域区分偏色和亮度；偏色回白平衡，亮度回曝光，镜头匹配后共享一个风格节点并按交付条件复验。</desc>
+  <rect width="1280" height="720" fill="#f6f3ed"/>
+  <rect width="1280" height="8" fill="#8d6a3f"/>
+  <text x="54" y="50" fill="#8d6a3f" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / COLOR / MATCH FIRST</text>
+  <text x="54" y="98" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="700">先统一，再风格；先诊断，再补偿</text>
+  <text x="54" y="130" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15">每个箭头都是一次判断 · 不用更重的 LUT 掩盖上游错误</text>
+
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+    <rect x="54" y="158" width="204" height="92" rx="14" fill="#171513"/>
+    <text x="76" y="188" fill="#d8c3ab" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">01 / INPUT</text>
+    <text x="76" y="222" fill="#fffdf8" font-size="19" font-weight="700">确认输入变换</text>
+    <rect x="290" y="158" width="204" height="92" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+    <text x="312" y="188" fill="#8d6a3f" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">02 / WORKING</text>
+    <text x="312" y="222" fill="#171513" font-size="19" font-weight="700">统一工作空间</text>
+    <rect x="526" y="158" width="204" height="92" rx="14" fill="#eaf2f6" stroke="#3d6d8a" stroke-opacity=".3"/>
+    <text x="548" y="188" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">03 / DISPLAY</text>
+    <text x="548" y="222" fill="#171513" font-size="19" font-weight="700">校准显示变换</text>
+    <rect x="762" y="158" width="204" height="92" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+    <text x="784" y="188" fill="#8d6a3f" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">04 / DELIVERY</text>
+    <text x="784" y="222" fill="#171513" font-size="19" font-weight="700">写明交付空间</text>
+    <rect x="998" y="158" width="204" height="92" rx="14" fill="#eaf6ef" stroke="#2f7658" stroke-opacity=".3"/>
+    <text x="1020" y="188" fill="#2f7658" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">05 / VERIFY</text>
+    <text x="1020" y="222" fill="#171513" font-size="19" font-weight="700">按输出复验</text>
+  </g>
+  <g fill="none" stroke="#8d6a3f" stroke-width="3"><path d="M264 204 H282"/><path d="M500 204 H518"/><path d="M736 204 H754"/><path d="M972 204 H990"/></g>
+  <g fill="#8d6a3f"><path d="M282 198 L290 204 L282 210 Z"/><path d="M518 198 L526 204 L518 210 Z"/><path d="M754 198 L762 204 L754 210 Z"/><path d="M990 198 L998 204 L990 210 Z"/></g>
+
+  <rect x="54" y="278" width="500" height="242" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+  <text x="80" y="312" fill="#8d6a3f" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">NEUTRAL ROI / FICTIONAL VALUES</text>
+  <text x="80" y="342" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">同一块灰卡，先看通道关系</text>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="12">
+    <text x="80" y="374" fill="#6f675d">SHOT</text><text x="158" y="374" fill="#6f675d">R / G / B</text><text x="352" y="374" fill="#6f675d">READ</text>
+  </g>
+  <line x1="80" y1="384" x2="528" y2="384" stroke="#171513" stroke-opacity=".12"/>
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">
+    <text x="80" y="410" fill="#2f7658" font-weight="700">A 参考</text><text x="158" y="410" fill="#171513" font-family="ui-monospace,Consolas,monospace">.50 / .50 / .50</text><text x="352" y="410" fill="#2f7658">中性</text>
+    <text x="80" y="440" fill="#3d6d8a" font-weight="700">B</text><text x="158" y="440" fill="#171513" font-family="ui-monospace,Consolas,monospace">.43 / .45 / .49</text><text x="352" y="440" fill="#3d6d8a">偏冷 + 偏暗</text>
+    <text x="80" y="470" fill="#b95c32" font-weight="700">C</text><text x="158" y="470" fill="#171513" font-family="ui-monospace,Consolas,monospace">.47 / .45 / .43</text><text x="352" y="470" fill="#b95c32">偏暖 + 偏暗</text>
+    <text x="80" y="500" fill="#8d5b86" font-weight="700">D</text><text x="158" y="500" fill="#171513" font-family="ui-monospace,Consolas,monospace">.52 / .48 / .49</text><text x="352" y="500" fill="#8d5b86">偏品红</text>
+  </g>
+
+  <rect x="586" y="278" width="640" height="242" rx="16" fill="#171513"/>
+  <text x="612" y="312" fill="#d8c3ab" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">DIAGNOSE BEFORE COMPENSATING</text>
+  <text x="612" y="344" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">通道一起动，还是只有一部分动？</text>
+  <line x1="906" y1="360" x2="906" y2="494" stroke="#fffdf8" stroke-opacity=".2"/>
+  <text x="612" y="388" fill="#c7dce8" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">CHANNEL DIFFERENCE</text>
+  <text x="612" y="422" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700">偏色 → 白平衡</text>
+  <text x="612" y="458" fill="#d5d0c7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">先让中性 ROI 的通道关系合理。</text>
+  <text x="612" y="486" fill="#d5d0c7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">不要用饱和或对比同时补两个问题。</text>
+  <text x="940" y="388" fill="#e7b49b" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">OVERALL LIGHTNESS</text>
+  <text x="940" y="422" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700">亮度 → 曝光</text>
+  <text x="940" y="458" fill="#d5d0c7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">再比较波形中间调与高光。</text>
+  <text x="940" y="486" fill="#d5d0c7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">旋钮数值是起点，不是测量结论。</text>
+
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+    <rect x="54" y="548" width="370" height="110" rx="14" fill="#eaf2f6" stroke="#3d6d8a" stroke-opacity=".3"/>
+    <text x="78" y="580" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">MATCH</text>
+    <text x="78" y="614" fill="#171513" font-size="21" font-weight="700">并排匹配镜头</text>
+    <text x="78" y="642" fill="#6f675d" font-size="14">人脸、灰卡、黑白位、光向。</text>
+    <rect x="455" y="548" width="370" height="110" rx="14" fill="#fff3e8" stroke="#b95c32" stroke-opacity=".3"/>
+    <text x="479" y="580" fill="#b95c32" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">ONE SHARED LOOK</text>
+    <text x="479" y="614" fill="#171513" font-size="21" font-weight="700">只共享一个风格方向</text>
+    <text x="479" y="642" fill="#6f675d" font-size="14">例外必须对应叙事转折。</text>
+    <rect x="856" y="548" width="370" height="110" rx="14" fill="#eaf6ef" stroke="#2f7658" stroke-opacity=".3"/>
+    <text x="880" y="580" fill="#2f7658" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">EXPORT + VERIFY</text>
+    <text x="880" y="614" fill="#171513" font-size="21" font-weight="700">按交付条件复验</text>
+    <text x="880" y="642" fill="#6f675d" font-size="14">连续播放、肤色、品牌色、裁切。</text>
+  </g>
+  <line x1="54" y1="692" x2="1226" y2="692" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="712" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="10">TVCN ORIGINAL DIAGRAM · FICTIONAL ROI VALUES, NOT MEASURED FOOTAGE</text>
+</svg>

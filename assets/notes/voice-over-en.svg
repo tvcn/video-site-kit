@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en" role="img" aria-labelledby="title desc">
+  <title id="title">Voice-over decision: watch silently before deciding to speak</title>
+  <desc id="desc">A person holds a key at a door on the left, representing the silent-picture test. Three middle rows separate visible repetition, necessary fact and character judgment. The right panel checks speaker, timing and recording version. The final rule removes any line the scene does not need.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111f32"/><stop offset="1" stop-color="#07121f"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4055"/><stop offset="1" stop-color="#15283a"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#69c9cf"/></marker>
+    <style>
+      text{font-family:"Segoe UI",Arial,sans-serif;fill:#edf5fa}
+      .kicker{font-size:15px;letter-spacing:3px;fill:#69c9cf;font-weight:700}
+      .title{font-size:36px;font-weight:700}
+      .sub{font-size:17px;fill:#aac0d0}
+      .label{font-size:18px;font-weight:700}
+      .small{font-size:15px;fill:#adc2d1}
+      .gold{fill:#f2b65d;font-weight:700}
+      .cyan{fill:#69c9cf;font-weight:700}
+      .panel{fill:#14293d;stroke:#3b556c;stroke-width:1.5}
+      .line{stroke:#6d8597;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="42" y="34" width="6" height="82" rx="3" fill="#f2b65d"/>
+  <text x="68" y="59" class="kicker">TVCN / WRITING METHOD / ORIGINAL DIAGRAM</text>
+  <text x="68" y="105" class="title">Voice-over: watch silently before deciding to speak</text>
+  <text x="68" y="138" class="sub">Do not repeat picture. Use sound for necessary facts or a character's judgment.</text>
+
+  <rect x="76" y="194" width="330" height="374" rx="16" class="panel"/>
+  <text x="102" y="230" class="cyan">Step 1: silent picture</text>
+  <rect x="102" y="252" width="278" height="216" rx="10" fill="url(#frame)" stroke="#637d91"/>
+  <rect x="306" y="272" width="52" height="164" rx="4" fill="#0b1928" stroke="#f2b65d"/>
+  <circle cx="323" cy="303" r="4" fill="#f2b65d"/>
+  <circle cx="214" cy="330" r="32" fill="#e5bea0"/>
+  <path d="M190 318 Q214 294 239 318 L234 333 Q214 323 193 337 Z" fill="#172638"/>
+  <path d="M185 398 Q214 374 243 398 L256 438 H172 Z" fill="#69c9cf"/>
+  <path d="M231 370L268 348" stroke="#e5bea0" stroke-width="14" stroke-linecap="round"/>
+  <rect x="262" y="332" width="13" height="30" rx="3" fill="#f2b65d" transform="rotate(-28 268 347)"/>
+  <path d="M150 256V180" stroke="#69c9cf" stroke-width="5"/>
+  <path d="M132 196L150 178L168 196" fill="none" stroke="#69c9cf" stroke-width="5"/>
+  <text x="102" y="495" class="label">Visible: key, pause, no entry</text>
+  <text x="102" y="526" class="small">Do not narrate these details again.</text>
+  <rect x="102" y="544" width="278" height="44" rx="9" fill="#0b1928"/>
+  <text x="118" y="572" class="cyan">What does picture already say?</text>
+
+  <path d="M418 380H470" class="line" marker-end="url(#arrow)"/>
+  <text x="484" y="196" class="label">Step 2: classify each line</text>
+  <rect x="482" y="216" width="452" height="102" rx="12" class="panel"/>
+  <circle cx="515" cy="254" r="16" fill="#526a7d"/><text x="515" y="260" text-anchor="middle" font-size="18" fill="#102033" font-weight="700">×</text>
+  <text x="547" y="251" class="label">Visible repetition</text>
+  <text x="547" y="282" class="small">“He stops at the door and does not enter.”</text>
+  <text x="908" y="241" text-anchor="end" class="gold">DELETE</text>
+
+  <rect x="482" y="332" width="452" height="102" rx="12" class="panel"/>
+  <circle cx="515" cy="370" r="16" fill="#69c9cf"/><text x="515" y="376" text-anchor="middle" font-size="18" fill="#102033" font-weight="700">+</text>
+  <text x="547" y="367" class="cyan">Necessary fact</text>
+  <text x="547" y="398" class="small">“The key came from his missing brother.”</text>
+  <text x="908" y="357" text-anchor="end" class="gold">ADD FACT</text>
+
+  <rect x="482" y="448" width="452" height="102" rx="12" class="panel"/>
+  <circle cx="515" cy="486" r="16" fill="#f2b65d"/><text x="515" y="492" text-anchor="middle" font-size="18" fill="#102033" font-weight="700">!</text>
+  <text x="547" y="483" class="gold">Character judgment</text>
+  <text x="547" y="514" class="small">“He did not wait for me. Neither did I.”</text>
+  <text x="908" y="473" text-anchor="end" class="gold">KEEP VIEW</text>
+
+  <path d="M946 380H994" class="line" marker-end="url(#arrow)"/>
+  <rect x="1006" y="216" width="198" height="334" rx="12" class="panel"/>
+  <text x="1028" y="253" class="kicker">BEFORE RECORDING</text>
+  <text x="1028" y="302" class="label">Who speaks?</text>
+  <text x="1028" y="330" class="small">Author / character / inner</text>
+  <line x1="1028" y1="352" x2="1182" y2="352" stroke="#3b556c"/>
+  <text x="1028" y="392" class="label">When?</text>
+  <text x="1028" y="420" class="small">Match picture and action</text>
+  <line x1="1028" y1="442" x2="1182" y2="442" stroke="#3b556c"/>
+  <text x="1028" y="482" class="label">Which take?</text>
+  <text x="1028" y="510" class="small">File / line / timecode</text>
+
+  <rect x="76" y="600" width="1128" height="90" rx="12" fill="#193149" stroke="#456278"/>
+  <text x="98" y="634" class="gold">FINAL DECISION</text>
+  <text x="98" y="668" font-size="18">If the scene still works without a line, delete it. Check perspective and timing for every line kept.</text>
+  <text x="1180" y="634" text-anchor="end" class="cyan">IF IT CAN BE FILMED, DO NOT SAY IT</text>
+</svg>

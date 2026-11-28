@@ -1,28 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="You Only Have a Phone">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / METHOD CARD</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">302 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="320" fill="#f3efe7" font-family="ui-sans-serif,system-ui,sans-serif" font-size="50" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">You Only Have a Phone</tspan></text>
-<text x="72" y="398.0" fill="#f3efe7" fill-opacity=".62" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" letter-spacing="-.3"><tspan x="72" dy="0">只有手机</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">METHOD-PHONE-ONLY</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">FIELD NOTE / 现场手册</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Seven-control phone workflow">
+<rect width="1280" height="720" fill="#f4f1eb"/><rect width="1280" height="8" fill="#bf4f2a"/>
+<text x="54" y="58" font-family="sans-serif" font-size="14" fill="#bf4f2a" letter-spacing="2">TVCN / FIELD CONTROL</text>
+<text x="54" y="116" font-family="sans-serif" font-size="36" font-weight="700" fill="#171513">Only a phone: seven controls, not a quality promise</text>
+<text x="54" y="152" font-family="sans-serif" font-size="18" fill="#6f675d">Check resources, verify each variable, then accept the actual file.</text>
+<g font-family="sans-serif"><rect x="54" y="202" width="272" height="366" rx="12" fill="#fffdf8" stroke="#171513"/><rect x="328" y="202" width="272" height="366" rx="12" fill="#fffdf8" stroke="#171513"/><rect x="602" y="202" width="272" height="366" rx="12" fill="#fffdf8" stroke="#171513"/><rect x="876" y="202" width="350" height="366" rx="12" fill="#171513"/>
+<text x="78" y="244" font-size="15" font-weight="700" fill="#bf4f2a">01 / RESOURCES</text><text x="78" y="294" font-size="22" font-weight="700" fill="#171513"><tspan x="78" dy="0">Storage: test file</tspan><tspan x="78" dy="30">size plus pickups</tspan><tspan x="78" dy="48">Heat: watch limits</tspan><tspan x="78" dy="30">and stop prompts</tspan><tspan x="78" dy="48">Power: plan breaks</tspan><tspan x="78" dy="30">capture key shots first</tspan></text><text x="78" y="520" font-size="16" fill="#6f675d">Use real headroom</text>
+<text x="352" y="244" font-size="15" font-weight="700" fill="#bf4f2a">02 / TEST ONE VARIABLE</text><text x="352" y="294" font-size="22" font-weight="700" fill="#171513"><tspan x="352" dy="0">Focus: replay action</tspan><tspan x="352" dy="48">Stabilize: compare</tspan><tspan x="352" dy="30">the actual crop</tspan><tspan x="352" dy="48">Sound: headphone</tspan><tspan x="352" dy="30">monitoring</tspan><tspan x="352" dy="48">Support: avoid digital</tspan><tspan x="352" dy="30">shake correction</tspan></text><text x="352" y="520" font-size="16" fill="#6f675d">One change per test</text>
+<text x="626" y="244" font-size="15" font-weight="700" fill="#bf4f2a">03 / PLAYBACK PROOF</text><text x="626" y="294" font-size="22" font-weight="700" fill="#171513"><tspan x="626" dy="0">Watch both ends</tspan><tspan x="626" dy="48">Hear full sentences</tspan><tspan x="352" dy="0"></tspan><tspan x="626" dy="48">Check clipped highlights</tspan><tspan x="626" dy="30">and framing loss</tspan><tspan x="626" dy="48">Log the file version</tspan><tspan x="626" dy="48">Pick up any failure</tspan></text><text x="626" y="520" font-size="16" fill="#6f675d">Preview is not delivery</text>
+<text x="906" y="244" font-size="15" font-weight="700" fill="#f3b29c">04 / DELIVERY GATE</text><text x="906" y="300" font-size="27" font-weight="700" fill="#fff"><tspan x="906" dy="0">Two independent copies</tspan><tspan x="906" dy="42">Matching file counts</tspan><tspan x="906" dy="42">Samples open correctly</tspan></text><text x="906" y="448" font-size="20" fill="#f3b29c"><tspan x="906" dy="0">Full target-player review</tspan><tspan x="906" dy="32">before delivery</tspan></text><text x="906" y="526" font-size="16" fill="#d8d2c9">Bad audio needs a pickup</text></g>
+<line x1="306" y1="385" x2="326" y2="385" stroke="#bf4f2a" stroke-width="3"/><line x1="580" y1="385" x2="600" y2="385" stroke="#bf4f2a" stroke-width="3"/><line x1="854" y1="385" x2="874" y2="385" stroke="#bf4f2a" stroke-width="3"/>
+<text x="54" y="636" font-family="sans-serif" font-size="17" fill="#6f675d">Teaching assumptions only: resolution, lens count and stabilization level do not guarantee image quality.</text><text x="54" y="680" font-family="sans-serif" font-size="13" fill="#6f675d">TVCN / ORIGINAL DIAGRAM / NOT A DEVICE TEST</text></svg>

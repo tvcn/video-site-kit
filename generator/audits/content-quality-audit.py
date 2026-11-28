@@ -12,6 +12,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 import yaml
+import markdown
 
 ROOT = Path(r"C:\Users\chenhua\Desktop\tvcn")
 CONTENT = ROOT / "content"
@@ -43,6 +44,7 @@ def parse(path: Path):
     if not m:
         return {}, text
     raw, body = m.group(1), text[m.end():]
+    body = markdown.markdown(body, extensions=["extra", "sane_lists"])
     try:
         meta = yaml.safe_load(raw) or {}
     except yaml.YAMLError:

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="en" role="img" aria-labelledby="title desc">
+  <title id="title">Composition decision diagram: subject, eyeline, layers and frame limits</title>
+  <desc id="desc">In the sixteen-by-nine frame on the left, a person stands left of centre and looks into open space on the right. Foreground, middle ground and background are separated. Three decisions on the right cover competing attention, blocked direction and delivery-frame limits. A three-second test runs along the bottom.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b2d"/>
+      <stop offset="1" stop-color="#07101e"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#24364d"/>
+      <stop offset="1" stop-color="#142235"/>
+    </linearGradient>
+    <linearGradient id="lead" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f4b860" stop-opacity=".03"/>
+      <stop offset="1" stop-color="#f4b860" stop-opacity=".20"/>
+    </linearGradient>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#f4b860"/>
+    </marker>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#a9c4d6" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <style>
+      text{font-family:"Segoe UI",Arial,sans-serif;fill:#edf5fa}
+      .kicker{font-size:15px;letter-spacing:3px;fill:#67c7d4;font-weight:700}
+      .title{font-size:36px;font-weight:700}
+      .sub{font-size:17px;fill:#a9bdcc}
+      .label{font-size:16px;fill:#c6d7e2}
+      .small{font-size:14px;fill:#9fb5c5}
+      .gold{fill:#f4b860;font-weight:700}
+      .cyan{fill:#67c7d4;font-weight:700}
+      .panel{fill:#112237;stroke:#30465b;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="42" y="34" width="6" height="80" rx="3" fill="#f4b860"/>
+  <text x="68" y="59" class="kicker">TVCN / SHOOTING METHOD / ORIGINAL DIAGRAM</text>
+  <text x="68" y="104" class="title">Composition: set the subject, then the viewing order</text>
+  <text x="68" y="136" class="sub">Judge subject, direction, layers and limits in that order; thirds are a tool, not an answer.</text>
+
+  <text x="78" y="183" class="label">Frame: person left of centre, looking right into reserved movement space</text>
+  <rect x="76" y="202" width="746" height="420" rx="16" fill="url(#frame)" stroke="#6b8499" stroke-width="2"/>
+  <rect x="91" y="217" width="716" height="390" rx="8" fill="url(#grid)"/>
+  <path d="M330 217V607 M568 217V607" stroke="#d9e7ee" stroke-opacity=".24" stroke-dasharray="7 9"/>
+  <path d="M91 347H807 M91 477H807" stroke="#d9e7ee" stroke-opacity=".24" stroke-dasharray="7 9"/>
+
+  <rect x="112" y="266" width="162" height="268" rx="8" fill="#0c1725" fill-opacity=".75" stroke="#67c7d4" stroke-opacity=".7"/>
+  <path d="M133 286H251V500H133Z" fill="none" stroke="#67c7d4" stroke-opacity=".28"/>
+  <text x="125" y="302" class="small">Foreground separates space</text>
+
+  <rect x="370" y="278" width="336" height="250" rx="8" fill="url(#lead)" stroke="#f4b860" stroke-opacity=".42" stroke-dasharray="7 7"/>
+  <text x="388" y="306" class="gold">LEAD ROOM</text>
+  <text x="388" y="331" class="small">Reserve direction, do not fill every gap</text>
+  <path d="M352 412H671" stroke="#f4b860" stroke-width="4" marker-end="url(#arrowGold)"/>
+  <text x="474" y="395" class="small">Gaze / movement</text>
+
+  <circle cx="283" cy="374" r="42" fill="#e8c8a4"/>
+  <path d="M247 354Q283 318 320 353L315 375Q283 358 250 378Z" fill="#182637"/>
+  <path d="M263 439Q283 419 303 439L323 536H242Z" fill="#67c7d4"/>
+  <path d="M255 537L247 594H270L284 544L299 594H323L312 537Z" fill="#17283b"/>
+  <circle cx="305" cy="373" r="4" fill="#142235"/>
+  <path d="M316 390L327 396L316 402Z" fill="#e8c8a4"/>
+  <text x="196" y="626" class="cyan">SUBJECT</text>
+
+  <rect x="92" y="510" width="105" height="78" rx="8" fill="#23394d"/>
+  <rect x="109" y="526" width="72" height="46" rx="4" fill="#dce8ed" fill-opacity=".75"/>
+  <text x="144" y="555" text-anchor="middle" font-size="16" fill="#142235">EXIT</text>
+
+  <path d="M445 225H771V582H445Z" fill="none" stroke="#8fa7b8" stroke-opacity=".38"/>
+  <text x="605" y="574" text-anchor="middle" class="small">Background keeps one useful cue</text>
+
+  <rect x="854" y="202" width="350" height="420" rx="16" class="panel"/>
+  <text x="882" y="239" class="kicker">DECISIONS</text>
+  <circle cx="891" cy="283" r="15" fill="#f4b860"/>
+  <text x="891" y="289" text-anchor="middle" font-size="16" fill="#101b2d" font-weight="700">1</text>
+  <text x="920" y="279" class="gold">Who competes for look one?</text>
+  <text x="920" y="304" class="small">Lower background, clear clutter, add action</text>
+  <line x1="882" y1="329" x2="1176" y2="329" stroke="#30465b"/>
+
+  <circle cx="891" cy="371" r="15" fill="#67c7d4"/>
+  <text x="891" y="377" text-anchor="middle" font-size="16" fill="#101b2d" font-weight="700">2</text>
+  <text x="920" y="367" class="cyan">Is direction blocked?</text>
+  <text x="920" y="392" class="small">Move subject or camera before cropping</text>
+  <line x1="882" y1="417" x2="1176" y2="417" stroke="#30465b"/>
+
+  <circle cx="891" cy="459" r="15" fill="#dbe7ee"/>
+  <text x="891" y="465" text-anchor="middle" font-size="16" fill="#101b2d" font-weight="700">3</text>
+  <text x="920" y="455" class="label">Does the delivery frame work?</text>
+  <text x="920" y="480" class="small">Check vertical, subtitles, edges and safe area</text>
+  <rect x="880" y="518" width="298" height="76" rx="10" fill="#0b1726"/>
+  <text x="898" y="546" class="small">DECISION</text>
+  <text x="898" y="574" font-size="18" font-weight="700">Guide the eye before adding style</text>
+
+  <rect x="76" y="650" width="1128" height="44" rx="10" fill="#14283a"/>
+  <text x="96" y="679" font-size="17">Three-second test: subject first, one useful cue second, no unrelated third look.</text>
+  <text x="1184" y="679" text-anchor="end" class="gold">Move, do not stack settings</text>
+</svg>

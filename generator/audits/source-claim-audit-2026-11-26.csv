@@ -1,8 +1,8 @@
 ﻿translation_key,station,type,source_kind,front_sources,visible_sources,claim_headings,has_claim_phrase,generic_opening_claim,status
-animation.2d.2d-animation,animation,article,sourced,S63;S62;S59,[S59];[S62];[S63],参考与延伸阅读,True,False,A
+animation.2d.2d-animation,animation,article,sourced,S63;S62;S59,[S59];[S62];[S63],来源与方法说明,True,False,A
 animation.2d.2d-camera,animation,article,sourced,S63;S62;S59,[S59];[S62];[S63],参考与延伸阅读,True,False,A
 animation.2d.2d-compositing,animation,article,sourced,S63;S62;S59,[S59];[S62];[S63],参考与延伸阅读,True,False,A
-animation.2d.animation-lip-sync,animation,article,sourced,S63;S62;S59;S59,[S59];[S62];[S63],参考与延伸阅读,True,False,A
+animation.2d.animation-lip-sync,animation,article,sourced,S63;S62;S59,[S59];[S62];[S63],参考与延伸阅读,True,False,A
 animation.2d.animation-walk,animation,article,sourced,S63;S62;S59,[S59];[S62];[S63],参考与延伸阅读,True,False,A
 animation.2d.loop-cycle,animation,article,sourced,S63;S62;S59,[S59];[S62];[S63],参考与延伸阅读,True,False,A
 animation.2d.run-cycle,animation,article,sourced,S63;S62;S59;S63,[S59];[S62];[S63],参考与延伸阅读,True,False,A
@@ -19,7 +19,7 @@ animation.deep-animation-acting,animation,article,sourced,S62;S42,[S42];[S62],�
 animation.deep-motion-graphics,animation,article,sourced,S59;S62,[S59];[S62],参考与延伸阅读,True,False,A
 animation.deep.deep-2d-layer-depth,animation,article,sourced,S63;S62;S59,[S59];[S62];[S63],参考与延伸阅读,True,False,A
 animation.deep.deep-3d-light-material,animation,article,sourced,S62;S59,[S59];[S62],参考与延伸阅读,True,False,A
-animation.deep.deep-animation-qc,animation,article,sourced,S62;S63;S59,[S59];[S62];[S63],参考与延伸阅读,True,False,A
+animation.deep.deep-animation-qc,animation,article,sourced,S62;S63;S59,[S59];[S62];[S63],参考与延伸阅读 / 方法依据,True,False,A
 animation.deep.deep-blockout-to-animatic,animation,article,sourced,S62;S59,[S59];[S62],参考与延伸阅读,True,False,A
 animation.deep.deep-compositing-2d3d,animation,article,sourced,S63;S62;S59,[S59];[S62];[S63],参考与延伸阅读,True,False,A
 animation.deep.deep-loop-cycle-design,animation,article,sourced,S62;S63;S59,[S59];[S62];[S63],参考与延伸阅读,True,False,A
@@ -35,10 +35,10 @@ animation.principles.animation-principles,animation,article,sourced,S12;S62,[S12
 animation.principles.anticipation,animation,article,sourced,S12;S62;S62,[S12];[S62],参考与延伸阅读,True,False,A
 animation.principles.weight,animation,article,sourced,S12;S62,[S12];[S62],参考与延伸阅读,True,False,A
 animation.stop-motion.armature,animation,article,sourced,S50;S62;S12;S63,[S12];[S50];[S62],参考与延伸阅读,True,False,A
-animation.stop-motion.stop-motion,animation,article,sourced,S50;S62;S12,[S12];[S50];[S62],参考与延伸阅读,True,False,A
+animation.stop-motion.stop-motion,animation,article,sourced,S50;S62;S12,[S12];[S50];[S62],来源与方法说明,True,False,A
 animation.stop-motion.stop-motion-motion-blur,animation,article,sourced,S50;S62;S12;S50,[S12];[S50];[S62],参考与延伸阅读,True,False,A
 animation.stop-motion.stop-motion-set,animation,article,sourced,S50;S62;S12;S50,[S12];[S50];[S62],参考与延伸阅读,True,False,A
-animation.timing.animation-timing,animation,article,sourced,S12;S62,[S12];[S62],参考与延伸阅读,True,False,A
+animation.timing.animation-timing,animation,article,sourced,S12;S62,[S12];[S62],来源与方法说明,True,False,A
 context.deep-archive-ethics,context,article,sourced,S43;S44,[S43];[S44],参考与延伸阅读,True,False,A
 context.deep-platform-history,context,article,sourced,S10;S14,[S10];[S14],参考与延伸阅读,True,False,A
 context.deep.deep-ai-regulation,context,article,sourced,S04;S05,[S04];[S05],参考与延伸阅读,True,False,A
@@ -46,13 +46,13 @@ context.deep.deep-copyright-chain,context,article,sourced,S02;S03;S22,[S02];[S03
 context.deep.deep-image-history,context,article,sourced,S10;S11;S50,[S10];[S11];[S50],参考与延伸阅读,True,False,A
 context.deep.deep-media-literacy,context,article,sourced,S01;S16;S17,[S01];[S16];[S17],参考与延伸阅读,True,False,A
 context.history.16mm,context,history,sourced,S10;S11;S50,[S10];[S11];[S50],参考与延伸阅读,True,False,A
-context.history.ai-video-history,context,history,sourced,S19;S20,[S19];[S20],参考与延伸阅读,True,False,A
-context.history.animation.animation-history,context,article,sourced,S12,[S12],参考与延伸阅读,True,False,A
+context.history.ai-video-history,context,history,sourced,S19;S20,[S19];[S20],参考与延伸阅读 / 经验说明,True,False,A
+context.history.animation.animation-history,context,article,sourced,S12;S43;S62;S63,[S12];[S43];[S62];[S63],参考与延伸阅读 / 经验说明,True,False,A
 context.history.camera-obscura,context,history,sourced,S11,[S11],参考与延伸阅读,True,False,A
 context.history.digital-cinema,context,history,sourced,S13,[S13],参考与延伸阅读,True,False,A
 context.history.dslr-video,context,history,sourced,S10;S11;S50,[S10];[S11];[S50],参考与延伸阅读,True,False,A
 context.history.edison-kinetoscope,context,history,sourced,S10;S11;S50,[S10];[S11];[S50],参考与延伸阅读,True,False,A
-context.history.film.1895,context,article,sourced,S09;S10,[S09];[S10],参考与延伸阅读,True,False,A
+context.history.film.1895,context,article,sourced,S09;S10,[S09];[S10],参考与延伸阅读 / 经验说明,True,False,A
 context.history.lumiere,context,history,sourced,S09;S10,[S09];[S10],参考与延伸阅读,True,False,A
 context.history.montage,context,history,sourced,S10;S11;S50,[S10];[S11];[S50],参考与延伸阅读,True,False,A
 context.history.muybridge,context,history,sourced,S10;S11;S50,[S10];[S11];[S50],参考与延伸阅读,True,False,A
@@ -65,11 +65,11 @@ context.history.technicolor,context,history,sourced,S10;S11;S50,[S10];[S11];[S50
 context.history.vfx-history,context,history,sourced,S10;S11;S50,[S10];[S11];[S50],参考与延伸阅读,True,False,A
 context.history.video-tape,context,history,sourced,S10;S11;S50,[S10];[S11];[S50],参考与延伸阅读,True,False,A
 context.law.accessibility-caption,context,literacy,sourced,S06;S39,[S06];[S39],参考与延伸阅读,True,False,A
-context.law.ai-label-law,context,article,sourced,S04;S05,[S04];[S05],参考与延伸阅读,True,False,A
+context.law.ai-label-law,context,article,sourced,S04;S05;S85,[S04];[S05];[S85],参考与延伸阅读,True,False,A
 context.law.contract-scope,context,article,sourced,S02;S03;S22,[S02];[S03];[S22],参考与延伸阅读,True,False,A
 context.law.data-security,context,literacy,sourced,S02;S03;S22,[S02];[S03];[S22],参考与延伸阅读,True,False,A
 context.law.documentary-ethics,context,literacy,sourced,S18;S16,[S16];[S18],参考与延伸阅读,True,False,A
-context.law.insurance-equipment,context,article,sourced,S02;S03;S22,[S02];[S03];[S22],参考与延伸阅读,True,False,A
+context.law.insurance-equipment,context,article,experience,,,经验说明,True,False,A
 context.law.invoice-tax-cross-border,context,article,sourced,S38;S22,[S22];[S38],参考与延伸阅读,True,False,A
 context.law.location-release,context,literacy,sourced,S02;S03;S22,[S02];[S03];[S22],参考与延伸阅读,True,False,A
 context.law.music-license,context,article,sourced,S02;S03;S22,[S02];[S03];[S22],参考与延伸阅读,True,False,A
@@ -82,12 +82,12 @@ context.literacy.edit-manipulation,context,literacy,sourced,S01;S16;S17,[S01];[S
 context.literacy.media-literacy,context,article,sourced,S01;S16;S17,[S01];[S16];[S17],参考与延伸阅读,True,False,A
 context.literacy.news-video,context,literacy,sourced,S01;S16;S17,[S01];[S16];[S17],参考与延伸阅读,True,False,A
 context.literacy.platform-rules,context,literacy,sourced,S01;S16;S17,[S01];[S16];[S17],参考与延伸阅读,True,False,A
-context.literacy.source-check,context,literacy,sourced,S01;S16;S17,[S01];[S16];[S17],参考与延伸阅读,True,False,A
+context.literacy.source-check,context,literacy,sourced,S01;S16;S17,[S16];[S17],参考与延伸阅读,True,False,A
 context.literacy.sponsorship-disclosure,context,literacy,sourced,S01;S16;S17,[S01];[S16];[S17],参考与延伸阅读,True,False,A
 context.literacy.statistics-video,context,literacy,sourced,S01;S16;S17,[S01];[S16];[S17],参考与延伸阅读,True,False,A
-context.rights.copyright,context,article,sourced,S02;S03;S22,[S02];[S03];[S22],参考与延伸阅读,True,False,A
-context.viewing.screen-size,context,article,sourced,S10;S11,[S10];[S11],参考与延伸阅读,True,False,A
-formats.ad.product-ad,formats,article,sourced,S14;S15;S29,[S14];[S15];[S29],参考与延伸阅读,True,False,A
+context.rights.copyright,context,article,sourced,S02;S03;S22,[S02];[S03];[S22],参考与延伸阅读 / 经验说明,True,False,A
+context.viewing.screen-size,context,article,experience,,,经验说明,False,False,A
+formats.ad.product-ad,formats,article,sourced,S14;S15;S29,[S14];[S15];[S29],参考与延伸阅读 / 经验说明,True,False,A
 formats.brand-film.brand-film-breakdown,formats,article,sourced,S16;S42;S43,[S16];[S42],参考与延伸阅读,True,False,A
 formats.brand-film.brand-film-template,formats,article,sourced,S16;S42,[S16];[S42],参考与延伸阅读,True,False,A
 formats.brand.brand-film,formats,article,sourced,S16;S42,[S16];[S42],参考与延伸阅读,True,False,A
@@ -104,7 +104,7 @@ formats.deep.deep-short-drama,formats,article,sourced,S14;S15;S29,[S14];[S15];[S
 formats.documentary.documentary,formats,article,sourced,S43;S16,[S16];[S43],参考与延伸阅读,True,False,A
 formats.documentary.documentary-breakdown,formats,article,sourced,S43;S16;S16,[S16];[S43],参考与延伸阅读,True,False,A
 formats.documentary.documentary-template,formats,article,sourced,S43;S16,[S16];[S43],参考与延伸阅读,True,False,A
-formats.drama.vertical-drama,formats,article,sourced,S14;S15;S29,[S14];[S15];[S29],参考与延伸阅读,True,False,A
+formats.drama.vertical-drama,formats,article,sourced,S14;S15;S29,[S14];[S15];[S29],参考与延伸阅读 / 经验说明,True,False,A
 formats.event.event-breakdown,formats,article,sourced,S43;S16;S43,[S16];[S43],参考与延伸阅读,True,False,A
 formats.event.event-structure,formats,article,sourced,S43;S16,[S16];[S43],参考与延伸阅读,True,False,A
 formats.event.event-template,formats,article,experience,,,经验说明,False,False,A
@@ -117,7 +117,7 @@ formats.food.food-video-breakdown,formats,article,sourced,S16;S14,[S14];[S16],�
 formats.food.food-video-structure,formats,article,sourced,S16;S14,[S14];[S16],参考与延伸阅读,True,False,A
 formats.food.food-video-template,formats,article,sourced,S16;S14,[S14];[S16],参考与延伸阅读,True,False,A
 formats.interview.interview-breakdown,formats,article,experience,,,经验说明,False,False,A
-formats.interview.interview-structure,formats,article,sourced,S16;S14,[S14];[S16],参考与延伸阅读,True,False,A
+formats.interview.interview-structure,formats,article,sourced,S16;S14,[S14];[S16],参考与延伸阅读 / 方法依据,True,False,A
 formats.interview.interview-template,formats,article,experience,,,经验说明,False,False,A
 formats.live-podcast.live-podcast-breakdown,formats,article,sourced,S14;S15;S29,[S14];[S15];[S29],参考与延伸阅读,True,False,A
 formats.live-podcast.live-podcast-structure,formats,article,sourced,S14;S15;S29,[S14];[S15];[S29],参考与延伸阅读,True,False,A
@@ -139,7 +139,7 @@ formats.short-drama.short-drama-template,formats,article,experience,,,经验说�
 formats.sports.sports-video-breakdown,formats,article,sourced,S16;S14,[S14];[S16],参考与延伸阅读,True,False,A
 formats.sports.sports-video-structure,formats,article,sourced,S16;S14,[S14];[S16],参考与延伸阅读,True,False,A
 formats.sports.sports-video-template,formats,article,sourced,S16;S14,[S14];[S16],参考与延伸阅读,True,False,A
-formats.talk.talking-head,formats,article,sourced,S14;S15;S29,[S14];[S15];[S29],参考与延伸阅读,True,False,A
+formats.talk.talking-head,formats,article,sourced,S14;S15;S29,[S14];[S15];[S29],参考与延伸阅读 / 经验说明,True,False,A
 formats.talking-head.talking-head-breakdown,formats,article,sourced,S14;S15;S29;S29,[S14];[S15];[S29],参考与延伸阅读,True,False,A
 formats.talking-head.talking-head-template,formats,article,sourced,S14;S15;S29;S16,[S14];[S15];[S29],参考与延伸阅读,True,False,A
 formats.tutorial.tutorial-breakdown,formats,article,sourced,S42;S29;S42,[S29];[S42],参考与延伸阅读,True,False,A
@@ -162,7 +162,7 @@ main.case.case-music-performance-composite,main,case,experience,,,经验说明,F
 main.case.case-music-video,main,case,experience,,,经验说明,False,False,A
 main.case.case-news,main,case,experience,,,经验说明,False,False,A
 main.case.case-short-drama-composite,main,case,experience,,,经验说明,False,False,A
-main.case.case-sports-composite,main,case,experience,,,经验说明,False,False,A
+main.case.case-sports-composite,main,case,experience,,,经验说明,True,False,A
 main.case.case-vertical-series-composite,main,case,experience,,,经验说明,False,False,A
 main.case.case-vlog,main,case,experience,,,经验说明,False,False,A
 main.case.case-wedding,main,case,experience,,,经验说明,False,False,A
@@ -171,20 +171,20 @@ main.deep-delivery-risk,main,article,sourced,S28;S29,[S28];[S29],参考与延伸
 main.deep.deep-client-career,main,article,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
 main.deep.deep-first-film,main,article,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
 main.method.method-actor-stiff,main,template,experience,,,经验说明,False,False,A
-main.method.method-ai-consistency,main,template,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
-main.method.method-ai-rights,main,template,experience,,,经验说明,False,False,A
+main.method.method-ai-consistency,main,template,experience,,,经验说明,False,False,A
+main.method.method-ai-rights,main,template,experience,,,经验说明,True,False,A
 main.method.method-ai-uncanny,main,template,experience,,,经验说明,False,False,A
 main.method.method-audio-hiss,main,template,experience,,,经验说明,False,False,A
 main.method.method-axis-jump,main,template,experience,,,经验说明,False,False,A
 main.method.method-budget-overrun,main,template,experience,,,经验说明,False,False,A
 main.method.method-client-revision,main,template,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
 main.method.method-color-cast,main,template,experience,,,经验说明,False,False,A
-main.method.method-continuity-break,main,template,experience,,,经验说明,False,False,A
+main.method.method-continuity-break,main,template,experience,,,经验说明,True,False,A
 main.method.method-crew-conflict,main,template,experience,,,经验说明,False,False,A
 main.method.method-dark-footage,main,template,experience,,,经验说明,False,False,A
 main.method.method-deadline,main,template,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
 main.method.method-ending-weak,main,template,experience,,,经验说明,False,False,A
-main.method.method-first-client,main,template,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
+main.method.method-first-client,main,template,experience,,,经验说明,False,False,A
 main.method.method-first-idea,main,template,experience,,,经验说明,False,False,A
 main.method.method-flat-image,main,template,experience,,,经验说明,False,False,A
 main.method.method-line-flat,main,template,experience,,,经验说明,False,False,A
@@ -202,7 +202,7 @@ main.method.method-platform-reject,main,template,experience,,,经验说明,False
 main.method.method-portfolio-empty,main,template,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
 main.method.method-quote-low,main,template,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
 main.method.method-scene-boring,main,template,experience,,,经验说明,False,False,A
-main.method.method-shoot-alone,main,template,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
+main.method.method-shoot-alone,main,template,sourced,S31;S16,[S16];[S31],参考与延伸阅读 / 经验说明,True,False,A
 main.method.method-story-slow,main,template,experience,,,经验说明,False,False,A
 main.method.method-subtitle-bad,main,template,experience,,,经验说明,False,False,A
 main.method.method-thumbnail-weak,main,template,experience,,,经验说明,False,False,A
@@ -216,7 +216,7 @@ main.path.path-history,main,path,experience,,,经验说明,False,False,A
 main.path.path-literacy,main,path,experience,,,经验说明,False,False,A
 main.path.path-live-film,main,path,experience,,,经验说明,False,False,A
 main.path.path-post,main,path,experience,,,经验说明,False,False,A
-main.path.path-producing,main,path,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
+main.path.path-producing,main,path,experience,,,经验说明,False,False,A
 main.path.path-story,main,path,experience,,,经验说明,False,False,A
 main.paths.first-film,main,path,experience,,,经验说明,False,False,A
 main.tool.tool-card-accessibility,main,tool,experience,,,经验说明,False,False,A
@@ -264,8 +264,8 @@ post.editing.mix-dialogue,post,article,experience,,,经验说明,False,False,A
 post.editing.parallel-editing,post,article,sourced,S34;S60;S30;S60,[S30];[S34];[S60],参考与延伸阅读,True,False,A
 post.editing.proxy-workflow,post,article,sourced,S70;S35;S29,[S29];[S35];[S70],参考与延伸阅读,True,False,A
 post.editing.rough-cut,post,article,sourced,S34;S60;S30,[S30];[S34];[S60],参考与延伸阅读,True,False,A
-post.editing.sound-bridge,post,article,sourced,S27;S35;S27,[S27];[S35],参考与延伸阅读,True,False,A
-post.editing.subtitles,post,article,sourced,S68;S06;S29,[S06];[S68],参考与延伸阅读,True,False,A
+post.editing.sound-bridge,post,article,sourced,S27;S35,[S27];[S35],参考与延伸阅读,True,False,A
+post.editing.subtitles,post,article,sourced,S68;S06;S29,[S06];[S29];[S68],参考与延伸阅读,True,False,A
 post.editing.transitions,post,article,experience,,,经验说明,False,False,A
 post.editing.versioning,post,article,sourced,S34;S60;S30,[S30];[S34];[S60],参考与延伸阅读,True,False,A
 post.sound.foley,post,article,sourced,S27;S35,[S27];[S35],参考与延伸阅读,True,False,A
@@ -273,7 +273,7 @@ post.sound.loudness,post,article,sourced,S27;S35,[S27];[S35],参考与延伸阅�
 post.sound.music-editing,post,article,sourced,S27;S35,[S27];[S35],参考与延伸阅读,True,False,A
 post.sound.room-tone,post,article,experience,,,经验说明,False,False,A
 post.sound.sound,post,article,sourced,S27;S35,[S27];[S35],参考与延伸阅读,True,False,A
-post.sound.sound-post,post,article,experience,,,经验说明,False,False,A
+post.sound.sound-post,post,article,sourced,S27;S35,[S27];[S35],参考与延伸阅读,True,False,A
 post.sound.sound-post-workflow,post,article,sourced,S27;S35,[S27];[S35],参考与延伸阅读,True,False,A
 post.titles.title-design,post,article,sourced,S34;S60;S30;S30,[S30];[S34];[S60],参考与延伸阅读,True,False,A
 post.vfx.cg-integration,post,article,experience,,,经验说明,False,False,A
@@ -285,12 +285,12 @@ post.vfx.vfx-composite,post,article,experience,,,经验说明,False,False,A
 shoot.art.prop-continuity,shoot,article,sourced,S31;S23;S31,[S23];[S31],参考与延伸阅读,True,False,A
 shoot.art.set-dressing,shoot,article,sourced,S31;S23;S23,[S23];[S31],参考与延伸阅读,True,False,A
 shoot.blocking.blocking,shoot,article,sourced,S31;S23,[S23];[S31],参考与延伸阅读,True,False,A
-shoot.camera.axis-line,shoot,article,sourced,S31;S52;S53;S31,[S31];[S52];[S53],参考与延伸阅读,True,False,A
-shoot.camera.camera-move,shoot,article,experience,,,经验说明,False,False,A
-shoot.camera.composition,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读,True,False,A
-shoot.camera.exposure,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读,True,False,A
+shoot.camera.axis-line,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读,True,False,A
+shoot.camera.camera-move,shoot,article,experience,,,参考与延伸阅读 / 经验说明,False,False,A
+shoot.camera.composition,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读 / 经验说明,True,False,A
+shoot.camera.exposure,shoot,article,sourced,S53,[S53],参考与延伸阅读,True,False,A
 shoot.camera.frame-rate,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读,True,False,A
-shoot.camera.lens-distance,shoot,article,experience,,,经验说明,False,False,A
+shoot.camera.lens-distance,shoot,article,experience,,,参考与延伸阅读 / 经验说明,True,False,A
 shoot.camera.nd-filter,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读,True,False,A
 shoot.camera.sensor-size,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读,True,False,A
 shoot.camera.shot-size,shoot,article,experience,,,经验说明,False,False,A
@@ -312,18 +312,18 @@ shoot.lighting.lighting-style,shoot,article,sourced,S31;S23,[S23];[S31],参考�
 shoot.lighting.mixed-light,shoot,article,sourced,S31;S23;S25,[S23];[S31],参考与延伸阅读,True,False,A
 shoot.lighting.night-interior,shoot,article,sourced,S31;S23,[S23];[S31],参考与延伸阅读,True,False,A
 shoot.lighting.practical-light,shoot,article,sourced,S31;S23;S25,[S23];[S31],参考与延伸阅读,True,False,A
-shoot.lighting.ratio,shoot,article,sourced,S31;S23,[S23];[S31],参考与延伸阅读,True,False,A
-shoot.lighting.window-light,shoot,article,sourced,S31;S23;S25,[S23];[S31],参考与延伸阅读,True,False,A
+shoot.lighting.ratio,shoot,article,experience,,,经验说明,False,False,A
+shoot.lighting.window-light,shoot,article,sourced,S31;S23;S25,[S23];[S25];[S31],参考与延伸阅读 / 经验说明,True,False,A
 shoot.live.live-encoding,shoot,article,sourced,S67;S28;S23;S28,[S23];[S28];[S67],参考与延伸阅读,True,False,A
 shoot.movement.handheld,shoot,article,sourced,S31;S23;S31,[S23];[S31],参考与延伸阅读,True,False,A
 shoot.movement.stabilizer,shoot,article,sourced,S31;S23,[S23];[S31],参考与延伸阅读,True,False,A
 shoot.multicam.multicam-live,shoot,article,sourced,S67;S28;S23,[S23];[S28];[S67],参考与延伸阅读,True,False,A
 shoot.multicam.multicam-sync,shoot,article,sourced,S67;S28;S23;S53,[S23];[S28];[S67],参考与延伸阅读,True,False,A
-shoot.production.b-roll,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读,True,False,A
-shoot.production.camera-height,shoot,article,sourced,S31;S52;S53;S23,[S31];[S52];[S53],参考与延伸阅读,True,False,A
-shoot.production.scene-space,shoot,article,sourced,S31;S52;S53;S23,[S31];[S52];[S53],参考与延伸阅读,True,False,A
+shoot.production.b-roll,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读 / 经验说明,True,False,A
+shoot.production.camera-height,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读,True,False,A
+shoot.production.scene-space,shoot,article,experience,,,经验说明,False,False,A
 shoot.production.shot-list,shoot,article,sourced,S31;S52;S53;S31,[S31];[S52];[S53],参考与延伸阅读,True,False,A
-shoot.production.slate-continuity,shoot,article,sourced,S31;S52;S53;S31,[S31];[S52];[S53],参考与延伸阅读,True,False,A
+shoot.production.slate-continuity,shoot,article,experience,,,经验说明,True,False,A
 shoot.safety.permit,shoot,article,sourced,S18;S36;S23,[S18];[S36],参考与延伸阅读,True,False,A
 shoot.safety.risk-assessment,shoot,article,sourced,S18;S36;S31,[S18];[S36],参考与延伸阅读,True,False,A
 shoot.safety.set-safety,shoot,article,sourced,S18;S36,[S18];[S36],参考与延伸阅读,True,False,A
@@ -336,7 +336,7 @@ story.deep-scene-object,story,article,sourced,S42;S41,[S41];[S42],参考与延�
 story.deep-silent-scene,story,article,sourced,S42;S16,[S16];[S42],参考与延伸阅读,True,False,A
 story.deep.deep-coverage-board,story,article,sourced,S42;S43,[S42];[S43],参考与延伸阅读,True,False,A
 story.deep.deep-dialogue-subtext,story,article,sourced,S42;S43,[S42];[S43],参考与延伸阅读,True,False,A
-story.deep.deep-performance-direction,story,article,sourced,S42;S43,[S42];[S43],参考与延伸阅读,True,False,A
+story.deep.deep-performance-direction,story,article,sourced,S84,[S84],参考与延伸阅读 / 经验说明,True,False,A
 story.deep.deep-scene-engine,story,article,sourced,S42;S43,[S42];[S43],参考与延伸阅读,True,False,A
 story.deep.deep-scene-stitch,story,article,sourced,S42;S43,[S42];[S43],参考与延伸阅读,True,False,A
 story.deep.deep-structure-turn,story,article,sourced,S42;S43,[S42];[S43],参考与延伸阅读,True,False,A
@@ -344,17 +344,17 @@ story.directing.actor-adjustment,story,article,sourced,S42;S16;S41,[S16];[S42],�
 story.directing.casting-callback,story,article,sourced,S42;S16;S41,[S16];[S42],参考与延伸阅读,True,False,A
 story.directing.child-actors,story,article,sourced,S42;S16;S16,[S16];[S42],参考与延伸阅读,True,False,A
 story.directing.directing-debut,story,article,sourced,S42;S16;S41,[S16];[S42],参考与延伸阅读,True,False,A
-story.directing.directing-nonactors,story,article,experience,,,经验说明,False,False,A
+story.directing.directing-nonactors,story,article,experience,,,经验说明,True,False,A
 story.directing.ensemble-scene,story,article,sourced,S42;S16;S10,[S16];[S42],参考与延伸阅读,True,False,A
 story.directing.notes-to-actor,story,article,experience,,,经验说明,False,False,A
 story.directing.performance-scale,story,article,sourced,S42;S16;S10,[S16];[S42],参考与延伸阅读,True,False,A
 story.directing.rehearsal,story,article,sourced,S42;S16,[S16];[S42],参考与延伸阅读,True,False,A
-story.interview.interview-questions,story,article,experience,,,经验说明,False,False,A
+story.interview.interview-questions,story,article,sourced,S16,[S16],参考与延伸阅读 / 经验说明,True,False,A
 story.screenplay.adaptation,story,article,sourced,S41;S42;S41,[S41];[S42],参考与延伸阅读,True,False,A
-story.screenplay.character-arc,story,article,experience,,,经验说明,False,False,A
+story.screenplay.character-arc,story,article,sourced,S42,[S42],参考与经验说明,True,False,A
 story.screenplay.comedy-writing,story,article,sourced,S41;S42;S41,[S41];[S42],参考与延伸阅读,True,False,A
-story.screenplay.conflict,story,article,experience,,,经验说明,False,False,A
-story.screenplay.dialogue,story,article,experience,,,经验说明,False,False,A
+story.screenplay.conflict,story,article,sourced,S42,[S42],参考与经验说明,True,False,A
+story.screenplay.dialogue,story,article,sourced,S84,[S84],参考与延伸阅读 / 经验说明,True,False,A
 story.screenplay.logline,story,article,sourced,S41;S42,[S41];[S42],参考与延伸阅读,True,False,A
 story.screenplay.monologue,story,article,experience,,,经验说明,False,False,A
 story.screenplay.rewrite-pass,story,article,sourced,S41;S42;S42,[S41];[S42],参考与延伸阅读,True,False,A
@@ -364,8 +364,8 @@ story.screenplay.script-format,story,article,sourced,S41;S42,[S41];[S42],参考�
 story.screenplay.short-drama-script,story,article,experience,,,经验说明,False,False,A
 story.screenplay.subtext,story,article,sourced,S41;S42,[S41];[S42],参考与延伸阅读,True,False,A
 story.screenplay.table-read,story,article,sourced,S41;S42;S42,[S41];[S42],参考与延伸阅读,True,False,A
-story.screenplay.three-act,story,article,sourced,S41;S42,[S41];[S42],参考与延伸阅读,True,False,A
-story.screenplay.voice-over,story,article,sourced,S41;S42;S10,[S41];[S42],参考与延伸阅读,True,False,A
+story.screenplay.three-act,story,article,sourced,S42,[S42],参考与经验说明,True,False,A
+story.screenplay.voice-over,story,article,sourced,S42,[S42],参考与延伸阅读 / 经验说明,True,False,A
 story.story.ending-choice,story,article,sourced,S41;S42,[S41];[S42],参考与延伸阅读,True,False,A
 story.story.midpoint-turn,story,article,sourced,S41;S42,[S41];[S42],参考与延伸阅读,True,False,A
 story.story.obstacle-escalation,story,article,experience,,,经验说明,False,False,A
@@ -379,9 +379,9 @@ story.storyboard.board-review,story,article,sourced,S42;S43;S43,[S42];[S43],参�
 story.storyboard.insert-shot,story,article,sourced,S42;S43;S10,[S42];[S43],参考与延伸阅读,True,False,A
 story.storyboard.sequence-board,story,article,sourced,S42;S43;S43,[S42];[S43],参考与延伸阅读,True,False,A
 story.storyboard.shot-sheet,story,article,sourced,S42;S43,[S42];[S43],参考与延伸阅读,True,False,A
-story.storyboard.storyboard,story,article,sourced,S42;S43,[S42];[S43],参考与延伸阅读,True,False,A
-tools.audio.audio-position,tools,article,sourced,S27;S23,[S23];[S27],参考与延伸阅读,True,False,A
-tools.calculator.aspect-calculator,tools,calculator,experience,,,经验说明,False,False,A
+story.storyboard.storyboard,story,article,sourced,S42;S43,[S42];[S43],参考与延伸阅读 / 经验说明,True,False,A
+tools.audio.audio-position,tools,article,sourced,S27;S23,[S23];[S27],参考与延伸阅读 / 经验说明,True,False,A
+tools.calculator.aspect-calculator,tools,calculator,experience,,,经验说明,True,False,A
 tools.calculator.bitrate-calculator,tools,calculator,experience,,,经验说明,False,False,A
 tools.calculator.budget-calculator,tools,calculator,experience,,,经验说明,False,False,A
 tools.calculator.dof-calculator,tools,calculator,experience,,,经验说明,False,False,A
@@ -389,7 +389,7 @@ tools.calculator.nd-calculator,tools,calculator,experience,,,经验说明,False,
 tools.calculator.storage-calculator,tools,calculator,experience,,,经验说明,False,False,A
 tools.calculator.subtitle-cps,tools,calculator,experience,,,经验说明,False,False,A
 tools.calculators.fov,tools,calculator,experience,,,经验说明,False,False,A
-tools.camera.camera-choice,tools,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读,True,False,A
+tools.camera.camera-choice,tools,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读 / 经验说明,True,False,A
 tools.capability.ai-audio-tool,tools,tool,experience,,,经验说明,False,False,A
 tools.capability.ai-video-tool,tools,tool,experience,,,经验说明,False,False,A
 tools.capability.anamorphic,tools,tool,experience,,,经验说明,False,False,A
@@ -418,7 +418,7 @@ tools.capability.nle-compare,tools,tool,experience,,,经验说明,False,False,A
 tools.capability.practical-bulb,tools,tool,experience,,,经验说明,False,False,A
 tools.capability.prime-lens,tools,tool,experience,,,经验说明,False,False,A
 tools.capability.reflector,tools,tool,experience,,,经验说明,False,False,A
-tools.capability.scope-monitor,tools,tool,experience,,,经验说明,False,False,A
+tools.capability.scope-monitor,tools,tool,experience,,,参考与延伸阅读 / 经验说明,True,False,A
 tools.capability.shotgun-mic,tools,tool,experience,,,经验说明,False,False,A
 tools.capability.slider,tools,tool,experience,,,经验说明,False,False,A
 tools.capability.softbox,tools,tool,experience,,,经验说明,False,False,A
@@ -439,8 +439,8 @@ tools.deep.deep-location-sound-chain,tools,article,sourced,S27;S23,[S23];[S27],�
 tools.deep.deep-one-light-kit,tools,article,sourced,S31;S23,[S23];[S31],参考与延伸阅读,True,False,A
 tools.deep.deep-post-workstation,tools,article,sourced,S23;S29,[S23];[S29],参考与延伸阅读,True,False,A
 tools.deep.deep-storage-chain,tools,article,sourced,S70;S29;S57,[S29];[S57];[S70],参考与延伸阅读,True,False,A
-tools.delivery.delivery-specs,tools,article,sourced,S29;S28,[S28];[S29],参考与延伸阅读,True,False,A
-tools.delivery.publish-checklist,tools,article,sourced,S29;S28,[S28];[S29],参考与延伸阅读,True,False,A
+tools.delivery.delivery-specs,tools,article,sourced,S29;S28,[S28];[S29],参考与延伸阅读 / 经验说明,True,False,A
+tools.delivery.publish-checklist,tools,article,sourced,S02;S22;S14;S15;S27;S29;S28,[S02];[S14];[S15];[S22];[S27];[S28];[S29],参考与延伸阅读,True,False,A
 tools.guide.audio-noise-fix,tools,article,experience,,,经验说明,False,False,A
 tools.guide.budget-quote,tools,article,sourced,S41;S22,[S22];[S41],参考与延伸阅读,True,False,A
 tools.guide.buy-audio-field,tools,article,sourced,S27;S23,[S23];[S27],参考与延伸阅读,True,False,A
@@ -454,7 +454,7 @@ tools.guide.buy-lens-zoom,tools,article,sourced,S31;S52;S53,[S31];[S52];[S53],�
 tools.guide.buy-light-kit,tools,article,sourced,S31;S23,[S23];[S31],参考与延伸阅读,True,False,A
 tools.guide.buy-light-led,tools,article,sourced,S31;S23,[S23];[S31],参考与延伸阅读,True,False,A
 tools.guide.buy-monitor,tools,article,sourced,S24;S26,[S24];[S26],参考与延伸阅读,True,False,A
-tools.guide.buy-monitor-hdr,tools,article,sourced,S24;S26,[S24];[S26],参考与延伸阅读,True,False,A
+tools.guide.buy-monitor-hdr,tools,article,experience,,,经验说明,True,False,A
 tools.guide.buy-nas-raid,tools,article,sourced,S70;S29;S57,[S29];[S57];[S70],参考与延伸阅读,True,False,A
 tools.guide.buy-post-software,tools,article,sourced,S34;S60;S35,[S34];[S35];[S60],参考与延伸阅读,True,False,A
 tools.guide.buy-storage,tools,article,sourced,S70;S29;S57,[S29];[S57];[S70],参考与延伸阅读,True,False,A
@@ -471,12 +471,12 @@ tools.guide.overheat-fix,tools,article,sourced,S58;S57;S53;S58,[S53];[S57];[S58]
 tools.guide.rent-camera,tools,article,sourced,S31;S52;S53;S33,[S31];[S52];[S53],参考与延伸阅读,True,False,A
 tools.guide.rent-lighting,tools,article,sourced,S31;S23;S32,[S23];[S31],参考与延伸阅读,True,False,A
 tools.guide.used-gear-check,tools,article,experience,,,经验说明,False,False,A
-tools.producing.budget-contingency,tools,article,sourced,S41;S22;S41,[S22];[S41],参考与延伸阅读,True,False,A
+tools.producing.budget-contingency,tools,article,experience,,,经验说明,False,False,A
 tools.producing.budget-map,tools,article,sourced,S41;S22;S35,[S22];[S41],参考与延伸阅读,True,False,A
-tools.producing.call-sheet,tools,article,sourced,S41;S22,[S22];[S41],参考与延伸阅读,True,False,A
+tools.producing.call-sheet,tools,article,sourced,S41;S22,[S22];[S41],参考与延伸阅读 / 经验说明,True,False,A
 tools.producing.casting,tools,article,experience,,,经验说明,False,False,A
-tools.producing.location-scout,tools,article,sourced,S41;S22;S22,[S22];[S41],参考与延伸阅读,True,False,A
-tools.producing.stripboard,tools,article,sourced,S41;S22;S35,[S22];[S41],参考与延伸阅读,True,False,A
+tools.producing.location-scout,tools,article,experience,,,经验说明,False,False,A
+tools.producing.stripboard,tools,article,experience,,,经验说明,False,False,A
 tools.proposal.treatment,tools,article,sourced,S41;S22;S42,[S22];[S41],参考与延伸阅读,True,False,A
 tools.test.test-protocols,tools,article,sourced,S23;S31,[S23];[S31],参考与延伸阅读,True,False,A
 tools.tutorial.backup-3-2-1,tools,article,sourced,S70;S29;S57,[S29];[S57];[S70],参考与延伸阅读,True,False,A

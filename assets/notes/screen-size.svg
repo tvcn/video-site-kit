@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">屏幕尺寸、观看距离与 UI 裁切计算关系</title>
+  <desc id="desc">对角线和分辨率计算像素密度与物理画面；观看距离和主体占比计算视角；UI 遮挡缩小可见区。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f3f7fb}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.title{font:700 34px sans-serif;fill:#0f172a}.sub{font:400 19px sans-serif;fill:#475569}.head{font:700 22px sans-serif;fill:#0f172a}.body{font:400 18px sans-serif;fill:#334155}.mono{font:400 19px monospace;fill:#1d4ed8}.line{stroke:#64748b;stroke-width:3;fill:none}.tag{font:700 16px sans-serif;fill:#1d4ed8}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <text x="64" y="66" class="title">先算几何，再决定景别</text>
+  <text x="64" y="102" class="sub">英寸与 PPI 都不是画质分数；观看距离会改变同一个构图的大小</text>
+  <rect x="64" y="145" width="302" height="242" rx="18" class="card"/>
+  <text x="88" y="184" class="tag">输入</text>
+  <text x="88" y="224" class="head">测量四项</text>
+  <text x="88" y="261" class="body">对角线 d（英寸）</text>
+  <text x="88" y="294" class="body">像素宽高 Wpx × Hpx</text>
+  <text x="88" y="327" class="body">观看距离 D（cm）</text>
+  <text x="88" y="360" class="body">主体占画幅高度 f</text>
+  <path d="M366 266 H424" class="line" marker-end="url(#arrow)"/>
+  <rect x="424" y="145" width="370" height="76" rx="16" class="card"/>
+  <text x="448" y="178" class="head">像素密度</text>
+  <text x="448" y="205" class="mono">PPI = √(Wpx²+Hpx²) / d</text>
+  <rect x="424" y="239" width="370" height="76" rx="16" class="card"/>
+  <text x="448" y="272" class="head">物理画面</text>
+  <text x="448" y="299" class="mono">16:9：Hs = d×2.54×9/√337</text>
+  <rect x="424" y="333" width="370" height="76" rx="16" class="card"/>
+  <text x="448" y="366" class="head">主体视角</text>
+  <text x="448" y="393" class="mono">θ = 2atan(f×Hs / 2D)</text>
+  <path d="M794 370 H850" class="line" marker-end="url(#arrow)"/>
+  <rect x="850" y="145" width="366" height="264" rx="18" fill="#e0edff" stroke="#2563eb" stroke-width="2"/>
+  <text x="874" y="184" class="tag">输出</text>
+  <text x="874" y="224" class="head">比较目标设备</text>
+  <text x="874" y="262" class="body">相同 θ：主体看起来等大</text>
+  <text x="874" y="295" class="body">不同 D：重新计算 f</text>
+  <text x="874" y="328" class="body">UI 遮挡：重算可见区</text>
+  <text x="874" y="361" class="body">最后才裁切或重剪</text>
+  <rect x="64" y="464" width="1152" height="184" rx="18" class="card"/>
+  <text x="88" y="503" class="head">UI 可见区示例：1080 × 2400</text>
+  <rect x="88" y="530" width="174" height="92" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="111" y="564" class="body">上遮 180 px</text>
+  <text x="111" y="594" class="body">下遮 300 px</text>
+  <path d="M280 576 H342" class="line" marker-end="url(#arrow)"/>
+  <text x="366" y="562" class="mono">可见高 = 2400 − 180 − 300 = 1440 px</text>
+  <text x="366" y="602" class="body">高度保留 60%；主体与字幕必须进入可见区</text>
+</svg>

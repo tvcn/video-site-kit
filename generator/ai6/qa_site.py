@@ -7,6 +7,8 @@ import sys
 from html.parser import HTMLParser
 from pathlib import Path
 
+from build_site import EN_PAGES, PAGES
+
 ROOT = Path(__file__).resolve().parent.parent.parent
 SITE_URL = "https://ai.tvcn.org"
 
@@ -79,20 +81,21 @@ def resolve(site, href):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--site", default=str(ROOT / "build" / "ai6" / "site"))
+    ap.add_argument("--site", default=str(ROOT / "generator" / "ai6" / "site"))
     args = ap.parse_args()
     site = Path(args.site).resolve()
     failures, warnings = [], []
 
     htmls = sorted(site.rglob("*.html"))
-    if len(htmls) != 50:
-        failures.append(f"expected 50 html files (45 pages + 4 shell pages + 404), got {len(htmls)}")
+    expected_html = len(PAGES) + len(EN_PAGES) + 9
+    if len(htmls) != expected_html:
+        failures.append(f"expected {expected_html} html files, got {len(htmls)}")
     zh_pages = [p for p in htmls if "/en/" not in p.as_posix() and "/search/" not in p.as_posix() and p.name == "index.html"]
     en_pages = [p for p in htmls if "/en/" in p.as_posix() and "/search/" not in p.as_posix() and p.name == "index.html"]
-    if len(zh_pages) != 31:
-        failures.append(f"expected 31 zh index pages, got {len(zh_pages)}")
-    if len(en_pages) != 16:
-        failures.append(f"expected 16 en index pages, got {len(en_pages)}")
+    if len(zh_pages) != len(PAGES) + 3:
+        failures.append(f"expected {len(PAGES) + 3} zh index pages, got {len(zh_pages)}")
+    if len(en_pages) != len(EN_PAGES) + 3:
+        failures.append(f"expected {len(EN_PAGES) + 3} en index pages, got {len(en_pages)}")
 
     shell_pages = {
         site / "about" / "index.html",
@@ -108,11 +111,23 @@ def main():
         p = Parser()
         p.feed(f.read_text(encoding="utf-8"))
         parsed[f] = p
-        if p.imgs or p.figures or p.videos:
-            if f not in evidence_pages:
-                failures.append(f"{f}: unexpected {p.imgs} <img> / {p.figures} <figure> / {p.videos} <video> tags")
-            elif p.imgs != 6 or p.figures != 8 or p.videos != 2:
-                failures.append(f"{f}: evidence expected 6 imgs / 8 figures / 2 videos, got {p.imgs}/{p.figures}/{p.videos}")
+        content = f.read_text(encoding="utf-8")
+        task_figures = re.findall(r'<figure class="ai6-task-figure"[^>]*>.*?</figure>', content, re.S)
+        if p.videos and f not in evidence_pages:
+            failures.append(f"{f}: unexpected {p.videos} <video> tags")
+        if p.imgs > len(task_figures) and f not in evidence_pages:
+            failures.append(f"{f}: unexpected {p.imgs} <img> tags outside task figures")
+        if f in evidence_pages and (p.imgs != 6 or p.figures != 8 or p.videos != 2):
+            failures.append(f"{f}: evidence expected 6 imgs / 8 figures / 2 videos, got {p.imgs}/{p.figures}/{p.videos}")
+        for figure in task_figures:
+            if 'data-media-id="' not in figure or 'data-image-nature="' not in figure:
+                failures.append(f"{f}: task figure missing media id or nature")
+            if not re.search(r'<img\b[^>]*alt="[^"]+"', figure, re.I):
+                failures.append(f"{f}: task figure missing alt")
+            if not re.search(r'<figcaption\b[^>]*>[\s\S]*?\S[\s\S]*?</figcaption>', figure, re.I):
+                failures.append(f"{f}: task figure missing caption")
+            if 'media-credit' not in figure:
+                failures.append(f"{f}: task figure missing visible credit")
         for src in p.video_srcs + p.video_posters:
             target = resolve(site, src)
             if target is not None and not target.exists():
@@ -174,15 +189,16 @@ def main():
 
     idx = json.loads((site / "search-index.json").read_text(encoding="utf-8"))
     enidx = json.loads((site / "en" / "search-index.json").read_text(encoding="utf-8"))
-    if len(idx) != 29:
-        failures.append(f"zh search index expected 29, got {len(idx)}")
-    if len(enidx) != 14:
-        failures.append(f"en search index expected 14, got {len(enidx)}")
+    if len(idx) != len(PAGES) + 1:
+        failures.append(f"zh search index expected {len(PAGES) + 1}, got {len(idx)}")
+    if len(enidx) != len(EN_PAGES) + 1:
+        failures.append(f"en search index expected {len(EN_PAGES) + 1}, got {len(enidx)}")
 
     sitemap = (site / "sitemap.xml").read_text(encoding="utf-8")
     locs = re.findall(r"<loc>([^<]+)</loc>", sitemap)
-    if len(locs) != 47:
-        failures.append(f"sitemap expected 47 urls, got {len(locs)}")
+    expected_sitemap = len(PAGES) + len(EN_PAGES) + 6
+    if len(locs) != expected_sitemap:
+        failures.append(f"sitemap expected {expected_sitemap} urls, got {len(locs)}")
     for name in ("comfyui.png", "minimax-h3.png", "kling-40.png", "seedance-25.png", "heygen.png", "runway.png"):
         if not (site / "assets" / "evidence" / name).exists():
             failures.append(f"missing evidence image {name}")

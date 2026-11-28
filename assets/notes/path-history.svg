@@ -1,28 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="影像史">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / PATH</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">290 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="330" fill="#f3efe7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="68" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">影像史</tspan></text>
-<text x="72" y="424.8" fill="#f3efe7" fill-opacity=".62" font-family="ui-sans-serif,system-ui,sans-serif" font-size="24" letter-spacing="-.3"><tspan x="72" dy="0">Image History</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">PATH-HISTORY</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">现场手册 / FIELD NOTE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">影像史：从作品到可执行判断</title>
+  <desc id="desc">四步依次选择作品、观察细节、比较旧办法新能力新限制、迁移到今天。下方用同步声音和数字剪辑两行示范；没有证据的格子写待核，不把年代先后当成进步排名。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f1e8}.ink{fill:#191713}.muted{fill:#665f55}.accent{fill:#166a72}.card{fill:#fffdf8;stroke:#191713;stroke-opacity:.18}.grid{stroke:#191713;stroke-opacity:.16;fill:none}.sans{font-family:"Microsoft YaHei","Noto Sans SC",sans-serif}.mono{font-family:Consolas,monospace}.label{font-size:13px;font-weight:700;letter-spacing:1px}.body{font-size:15px}.small{font-size:13px}.head{font-size:21px;font-weight:700}.title{font-size:36px;font-weight:700}
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#166a72"/></marker>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <rect width="1280" height="9" fill="#166a72"/>
+  <text x="54" y="55" class="accent mono label">TVCN / IMAGE HISTORY / EVIDENCE BEFORE DATES</text>
+  <text x="54" y="107" class="ink sans title">影像史：不是背年份，是解释变化</text>
+  <text x="1226" y="105" text-anchor="end" class="muted sans body">产出：四张“旧办法—新能力—新限制”对照表</text>
+  <line x1="54" y1="137" x2="1226" y2="137" class="grid"/>
+
+  <g class="sans">
+    <rect x="54" y="164" width="271" height="157" rx="12" class="card"/>
+    <text x="76" y="200" class="accent mono label">STEP 01 / SELECT</text>
+    <text x="76" y="242" class="ink head">选四件作品</text>
+    <text x="76" y="278" class="ink body"><tspan x="76">照片 · 有声电影 · 电视 · 生成视频</tspan><tspan x="76" dy="25">写版本、时长与来源，不先贴年代标签</tspan></text>
+
+    <rect x="351" y="164" width="271" height="157" rx="12" class="card"/>
+    <text x="373" y="200" class="accent mono label">STEP 02 / OBSERVE</text>
+    <text x="373" y="242" class="ink head">先看五分钟</text>
+    <text x="373" y="278" class="ink body"><tspan x="373">记录画面、动作、声音与观看方式</tspan><tspan x="373" dy="25">用“人物不能离开固定区域”式细节</tspan></text>
+
+    <rect x="648" y="164" width="271" height="157" rx="12" class="card"/>
+    <text x="670" y="200" class="accent mono label">STEP 03 / COMPARE</text>
+    <text x="670" y="242" class="ink head">写三栏因果</text>
+    <text x="670" y="278" class="ink body"><tspan x="670">旧办法 → 新能力 → 新限制</tspan><tspan x="670" dy="25">反向问：没有它，人还能怎么做？</tspan></text>
+
+    <rect x="945" y="164" width="281" height="157" rx="12" fill="#e3eeee" stroke="#166a72" stroke-opacity=".35"/>
+    <text x="967" y="200" class="accent mono label">STEP 04 / APPLY</text>
+    <text x="967" y="242" class="ink head">搬到今天</text>
+    <text x="967" y="278" class="ink body"><tspan x="967">选一条历史限制，改成一个动作</tspan><tspan x="967" dy="25">例：采访前录 20 秒房间底噪</tspan></text>
+  </g>
+  <g stroke="#166a72" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="327" y1="242" x2="348" y2="242"/><line x1="624" y1="242" x2="645" y2="242"/><line x1="921" y1="242" x2="942" y2="242"/>
+  </g>
+
+  <text x="54" y="366" class="accent sans label">示例结构 / 作品细节支撑能力，资料不足就写待核</text>
+  <g class="sans">
+    <rect x="54" y="384" width="1172" height="246" rx="12" class="card"/>
+    <rect x="54" y="384" width="1172" height="44" rx="12" fill="#191713"/>
+    <rect x="54" y="416" width="1172" height="12" fill="#191713"/>
+    <text x="74" y="413" fill="#fffdf8" class="small">作品节点</text>
+    <text x="253" y="413" fill="#fffdf8" class="small">旧办法</text>
+    <text x="446" y="413" fill="#fffdf8" class="small">新能力</text>
+    <text x="659" y="413" fill="#fffdf8" class="small">新增限制</text>
+    <text x="892" y="413" fill="#fffdf8" class="small">今天的决定</text>
+    <line x1="233" y1="384" x2="233" y2="630" class="grid"/><line x1="426" y1="384" x2="426" y2="630" class="grid"/>
+    <line x1="639" y1="384" x2="639" y2="630" class="grid"/><line x1="862" y1="384" x2="862" y2="630" class="grid"/>
+    <line x1="54" y1="462" x2="1226" y2="462" class="grid"/><line x1="54" y1="546" x2="1226" y2="546" class="grid"/>
+
+    <text x="74" y="459" class="ink head"><tspan x="74">同步声音</tspan><tspan x="74" dy="25" class="muted small">1920 年代后期片段</tspan></text>
+    <text x="253" y="459" class="ink body"><tspan x="253">同期、后期或替代方式</tspan><tspan x="253" dy="25">需制作资料确认</tspan></text>
+    <text x="446" y="459" class="ink body"><tspan x="446">连续声音可组织</tspan><tspan x="446" dy="25">表演与镜头切换</tspan></text>
+    <text x="659" y="459" class="ink body"><tspan x="659">声音连续性约束</tspan><tspan x="659" dy="25">机位与表演</tspan></text>
+    <text x="892" y="459" fill="#166a72" class="body"><tspan x="892">采访前录底噪</tspan><tspan x="892" dy="25">给剪辑一个参照</tspan></text>
+
+    <text x="74" y="543" class="ink head"><tspan x="74">数字剪辑</tspan><tspan x="74" dy="25" class="muted small">2000 年代工作流</tspan></text>
+    <text x="253" y="543" class="ink body"><tspan x="253">机房、胶片与</tspan><tspan x="253" dy="25">线性编辑流程</tspan></text>
+    <text x="446" y="543" class="ink body"><tspan x="446">笔记本电脑可反复</tspan><tspan x="446" dy="25">修改与组合镜头</tspan></text>
+    <text x="659" y="543" class="ink body"><tspan x="659">成本转向存储、</tspan><tspan x="659" dy="25">备份与版本管理</tspan></text>
+    <text x="892" y="543" fill="#166a72" class="body"><tspan x="892">导出前核对版本</tspan><tspan x="892" dy="25">并验证备份可打开</tspan></text>
+
+    <text x="74" y="606" class="muted small">原则：年代只定位，不排名。新旧方式可能长期并存；结论只覆盖已查看的版本。</text>
+  </g>
+  <line x1="54" y1="659" x2="1226" y2="659" class="grid"/>
+  <text x="54" y="691" class="muted mono small">ORIGINAL TVCN DIAGRAM · NOT HISTORICAL FOOTAGE</text>
+  <text x="1226" y="691" text-anchor="end" class="muted sans small">验收：另一人能复述前后关系</text>
 </svg>

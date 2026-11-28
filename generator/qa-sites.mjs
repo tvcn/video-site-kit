@@ -146,7 +146,10 @@ if (!fs.existsSync(ai)) fail('ai', 'missing output');
 else {
   const aiSitemap = fs.readFileSync(path.join(ai, 'sitemap.xml'), 'utf8');
   const aiLocs = [...aiSitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].length;
-  if (aiLocs !== 47) fail('ai', `sitemap ${aiLocs} != 47`);
+  const aiZhSearch = JSON.parse(fs.readFileSync(path.join(ai, 'search-index.json'), 'utf8'));
+  const aiEnSearch = JSON.parse(fs.readFileSync(path.join(ai, 'en', 'search-index.json'), 'utf8'));
+  const aiExpectedSitemap = aiZhSearch.length + aiEnSearch.length + 4;
+  if (aiLocs !== aiExpectedSitemap) fail('ai', `sitemap ${aiLocs} != ${aiExpectedSitemap}`);
   if (!fs.existsSync(path.join(ai, 'CNAME'))) fail('ai', 'missing CNAME');
   console.log(`ai: html=${walk(ai, '.html').length} sitemap=${aiLocs}`);
 }

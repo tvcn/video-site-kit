@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>三幕功能因果图</title>
+  <desc>第一幕建立目标与触发，第二幕加压、尝试、失败并改变方法，第三幕用既有选择兑现后果。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+  <style>
+    .bg{fill:#0f172a}.panel{fill:#17243b;stroke:#334766;stroke-width:2}.band{fill:#1e3352}.title{font:700 34px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#f8fafc}.sub{font:400 18px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#a9bad2}.h{font:700 24px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#f8fafc}.b{font:400 18px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#dbe7f5}.small{font:400 16px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#a9bad2}.accent{fill:#fbbf24}.teal{fill:#5eead4}.coral{fill:#fb7185}.line{stroke:#7dd3fc;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="62">三幕结构：按功能与因果，不按分钟</text>
+  <text class="sub" x="64" y="100">每一幕只回答一个任务；转折必须由前因触发，结尾必须由前两幕逼出。</text>
+  <g>
+    <rect class="panel" x="64" y="180" width="352" height="354" rx="18"/>
+    <circle class="accent" cx="98" cy="216" r="10"/>
+    <text class="h" x="120" y="225">第一幕 · 出发</text>
+    <text class="b" x="88" y="286">起点：重速度，不公开缺陷</text>
+    <text class="b" x="88" y="336">目标：保住订单与店铺</text>
+    <text class="b" x="88" y="386">触发：次日内修好二十把椅子</text>
+    <line x1="88" y1="418" x2="392" y2="418" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="88" y="456">转折问题：为何现在必须行动？</text>
+    <text class="small" x="88" y="494">结束状态：旧办法已不够用</text>
+  </g>
+  <path class="line" d="M 422 357 L 442 357"/>
+  <g>
+    <rect class="panel" x="448" y="180" width="352" height="354" rx="18"/>
+    <circle class="coral" cx="482" cy="216" r="10"/>
+    <text class="h" x="504" y="225">第二幕 · 加压</text>
+    <text class="b" x="472" y="286">尝试：赶工，先完成十把</text>
+    <text class="b" x="472" y="336">中点：测试再次开裂</text>
+    <text class="b" x="472" y="386">改变：公开缺陷，请师傅</text>
+    <line x1="472" y1="418" x2="776" y2="418" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="472" y="456">转折问题：方法为何必须改变？</text>
+    <text class="small" x="472" y="494">最低点：超预算，退路被撤回</text>
+  </g>
+  <path class="line" d="M 806 357 L 826 357"/>
+  <g>
+    <rect class="panel" x="832" y="180" width="352" height="354" rx="18"/>
+    <circle class="teal" cx="866" cy="216" r="10"/>
+    <text class="h" x="888" y="225">第三幕 · 结账</text>
+    <text class="b" x="856" y="286">选择：诚实报价或继续欺骗</text>
+    <text class="b" x="856" y="336">行动：公开裂纹，低价重修</text>
+    <text class="b" x="856" y="386">结果：保住店铺，损失利润</text>
+    <line x1="856" y1="418" x2="1160" y2="418" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="856" y="456">转折问题：选择由什么逼出？</text>
+    <text class="small" x="856" y="494">只用已建立的人、物与规则</text>
+  </g>
+  <rect class="band" x="64" y="576" width="1152" height="88" rx="18"/>
+  <text class="h" x="88" y="614">因为……所以……</text>
+  <text class="b" x="322" y="614">要求耐久 → 快修失败 → 旧假设失效 → 必须诚实并付代价。</text>
+  <text class="small" x="322" y="644">删掉只按分钟摆放的桥段；因果链断在哪，就回补哪一场。</text>
+</svg>

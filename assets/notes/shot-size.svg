@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">景别：信息任务决定画幅裁切，观看条件决定是否可读</title>
+  <desc id="desc">五种画幅分别承担处境、动作、关系、表情和单一细节任务，并标出教学人物高度占比。下方要求检查动作边界、字幕和衍生画幅，最后按目标屏幕与距离验收。</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#3d6d8a"/>
+  <text x="54" y="48" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#3d6d8a">TVCN / SHOT SIZE / ORIGINAL DIAGRAM</text>
+  <text x="54" y="103" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="700" fill="#171513">景别：先定信息，再定裁切与观看条件</text>
+  <text x="54" y="139" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="17" fill="#6f675d">人物占比是教学记录辅助，不是跨画幅固定的审美标准。</text>
+
+  <g>
+    <rect x="54" y="172" width="216" height="292" rx="12" fill="#fffdf8" stroke="#3d6d8a"/>
+    <text x="74" y="201" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="700" fill="#3d6d8a">远景 / 约 20%</text>
+    <rect x="70" y="218" width="184" height="157" fill="#e2eff2" stroke="#171513" stroke-opacity=".25"/>
+    <rect x="76" y="258" width="35" height="94" fill="#b9c6cb"/>
+    <line x1="70" y1="352" x2="254" y2="352" stroke="#6f675d"/>
+    <circle cx="157" cy="315" r="8" fill="#35596b"/>
+    <path d="M149 327 L165 327 L169 351 L145 351 Z" fill="#35596b"/>
+    <text x="74" y="400" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#171513">任务：他在哪里</text>
+    <text x="74" y="424" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">门、路与人物同时成立</text>
+    <text x="74" y="447" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">检查：人物是否认得出</text>
+  </g>
+  <g>
+    <rect x="290" y="172" width="216" height="292" rx="12" fill="#fffdf8" stroke="#3d6d8a"/>
+    <text x="310" y="201" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="700" fill="#3d6d8a">全景 / 约 50%</text>
+    <rect x="306" y="218" width="184" height="157" fill="#e2eff2" stroke="#171513" stroke-opacity=".25"/>
+    <line x1="306" y1="352" x2="490" y2="352" stroke="#6f675d"/>
+    <circle cx="398" cy="253" r="17" fill="#35596b"/>
+    <path d="M375 278 Q398 266 421 278 L431 351 L365 351 Z" fill="#35596b"/>
+    <text x="310" y="400" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#171513">任务：他做什么</text>
+    <text x="310" y="424" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">全身、动作与环境参照</text>
+    <text x="310" y="447" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">检查：手脚是否完整</text>
+  </g>
+  <g>
+    <rect x="526" y="172" width="216" height="292" rx="12" fill="#fffdf8" stroke="#3d6d8a"/>
+    <text x="546" y="201" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="700" fill="#3d6d8a">中景 / 约 65%</text>
+    <rect x="542" y="218" width="184" height="157" fill="#e2eff2" stroke="#171513" stroke-opacity=".25"/>
+    <circle cx="634" cy="254" r="24" fill="#35596b"/>
+    <path d="M596 289 Q634 269 672 289 L692 374 L576 374 Z" fill="#35596b"/>
+    <text x="546" y="400" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#171513">任务：动作与关系</text>
+    <text x="546" y="424" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">脸、手与道具接触点</text>
+    <text x="546" y="447" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">检查：伸手是否出画</text>
+  </g>
+  <g>
+    <rect x="762" y="172" width="216" height="292" rx="12" fill="#fffdf8" stroke="#3d6d8a"/>
+    <text x="782" y="201" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="700" fill="#3d6d8a">近景 / 约 90%</text>
+    <rect x="778" y="218" width="184" height="157" fill="#e2eff2" stroke="#171513" stroke-opacity=".25"/>
+    <circle cx="870" cy="283" r="42" fill="#35596b"/>
+    <path d="M807 344 Q870 308 933 344 L956 375 L784 375 Z" fill="#35596b"/>
+    <circle cx="856" cy="279" r="4" fill="#fffdf8"/>
+    <circle cx="884" cy="279" r="4" fill="#fffdf8"/>
+    <text x="782" y="400" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#171513">任务：表情变化</text>
+    <text x="782" y="424" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">肩线以上，减少同屏信息</text>
+    <text x="782" y="447" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">检查：目标屏幕能读吗</text>
+  </g>
+  <g>
+    <rect x="998" y="172" width="228" height="292" rx="12" fill="#fffdf8" stroke="#b56e36"/>
+    <text x="1018" y="201" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="700" fill="#9a572a">特写 / 单一细节</text>
+    <rect x="1014" y="218" width="196" height="157" fill="#f6e8d8" stroke="#171513" stroke-opacity=".25"/>
+    <circle cx="1112" cy="290" r="48" fill="#e8d2bd" stroke="#9a572a" stroke-width="2"/>
+    <path d="M1083 271 Q1112 251 1141 271" fill="none" stroke="#171513" stroke-width="3"/>
+    <circle cx="1112" cy="287" r="9" fill="#171513"/>
+    <circle cx="1112" cy="287" r="3" fill="#fffdf8"/>
+    <text x="1018" y="400" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#171513">任务：只读一个信息</text>
+    <text x="1018" y="424" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">眼睛、手或关键道具</text>
+    <text x="1018" y="447" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">检查：是否值得如此之大</text>
+  </g>
+
+  <rect x="54" y="492" width="372" height="148" rx="12" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="78" y="524" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#3d6d8a">01 / FRAME</text>
+  <text x="78" y="556" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">先写信息与必要边界</text>
+  <text x="78" y="585" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#6f675d">测人物高度占比，标头顶、手与道具</text>
+  <text x="78" y="609" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#6f675d">固定机位、焦距、曝光与画幅拍基线</text>
+  <text x="78" y="631" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" fill="#3d6d8a">不要先报名称，再倒推任务</text>
+
+  <rect x="454" y="492" width="372" height="148" rx="12" fill="#e6e9df" stroke="#66735c"/>
+  <text x="478" y="524" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#4f5d47">02 / ACTION</text>
+  <text x="478" y="556" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">再测动作与裁切极值</text>
+  <text x="478" y="585" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#6f675d">伸手、坐下、转身都不能丢必要信息</text>
+  <text x="478" y="609" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#6f675d">叠加字幕、UI 与竖屏重裁切预览</text>
+  <text x="478" y="631" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" fill="#4f5d47">横屏通过，不等于衍生画幅通过</text>
+
+  <rect x="854" y="492" width="372" height="148" rx="12" fill="#f6e8d8" stroke="#b56e36"/>
+  <text x="878" y="524" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#9a572a">03 / VIEW</text>
+  <text x="878" y="556" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">最后按观看条件验收</text>
+  <text x="878" y="585" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#6f675d">目标屏幕尺寸与距离决定细节是否可读</text>
+  <text x="878" y="609" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#6f675d">与前后镜头连播，确认空间和动作关系</text>
+  <text x="878" y="631" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" fill="#9a572a">读不清时，减少同屏信息或扩大关键区域</text>
+
+  <text x="54" y="694" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">原创教学示意 · 占比为假设值，需按最终交付画幅重新记录</text>
+</svg>

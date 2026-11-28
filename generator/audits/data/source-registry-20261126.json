@@ -9,7 +9,7 @@
     "use_zh": "媒介素养的定义、教师模块与批判性问题。",
     "use_en": "Definitions, teacher modules and critical questions.",
     "tier": "B",
-    "access_date": "2026-11-26"
+    "access_date": "2026-11-28"
   },
   "S02": {
     "id": "S02",
@@ -45,7 +45,7 @@
     "use_zh": "面向境内公众提供生成式 AI 服务的备案、标识与内容责任。",
     "use_en": "Filing, labelling and content duties for generative AI services offered to the public in China.",
     "tier": "A",
-    "access_date": "2026-11-26"
+    "access_date": "2026-11-28"
   },
   "S05": {
     "id": "S05",
@@ -57,7 +57,7 @@
     "use_zh": "风险分级、透明度义务与合成内容标识的官方入口。",
     "use_en": "Official entry point for risk tiers, transparency duties and synthetic-content labelling.",
     "tier": "A",
-    "access_date": "2026-11-26"
+    "access_date": "2026-11-28"
   },
   "S06": {
     "id": "S06",
@@ -201,7 +201,7 @@
     "use_zh": "通讯社对独立、准确与不带偏见的公开承诺。",
     "use_en": "The agency's public commitment to independence, accuracy and freedom from bias.",
     "tier": "B",
-    "access_date": "2026-11-26"
+    "access_date": "2026-11-28"
   },
   "S18": {
     "id": "S18",
@@ -706,5 +706,17 @@
     "use_en": "Wire-service standards for accuracy, fairness and sourcing.",
     "tier": "B",
     "access_date": "2026-11-26"
+  },
+  "S85": {
+    "id": "S85",
+    "publisher_zh": "国家互联网信息办公室 / Cyberspace Administration of China",
+    "publisher_en": "人工智能生成合成内容标识办法 / Measures for Labeling AI-Generated and Synthetic Content",
+    "title_zh": "人工智能生成合成内容标识办法",
+    "title_en": "Measures for Labeling AI-Generated and Synthetic Content",
+    "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+    "use_zh": "中国大陆显式与隐式标识、服务提供者和传播平台义务及施行日期。",
+    "use_en": "China mainland explicit and implicit labels, provider and dissemination-platform duties, and effective date.",
+    "tier": "A",
+    "access_date": "2026-11-28"
   }
 }

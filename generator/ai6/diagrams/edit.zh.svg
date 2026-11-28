@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">十六镜头到交付包的剪辑关系图</title>
+  <desc id="desc">十六条终版画面与对白环境音效音乐四条分轨进入粗剪，先锁定九十秒信息与节奏；精剪补反应停顿后完成字幕混音和统一调色。质量检查通过后输出 MP4 SRT EDL 导出预设工程和 QC；失败按画面声音字幕或导出问题回到对应工序。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#111d33"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#67e8f9"/></marker>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <g font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+    <text x="64" y="58" fill="#67e8f9" font-size="18" font-weight="700" letter-spacing="3">EDIT / 可交付剪辑</text>
+    <text x="64" y="108" fill="#f8fafc" font-size="38" font-weight="750">同一时间线，串起画面、声音与交付文件</text>
+    <text x="64" y="142" fill="#a8b5ca" font-size="18">16 条 final + 四条声音轨 → 粗剪 → 精剪 → 字幕 / 混音 → QC → 发布版与记录</text>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="184" width="260" height="138" rx="18"/>
+      <rect x="364" y="184" width="260" height="138" rx="18"/>
+      <rect x="664" y="184" width="260" height="138" rx="18"/>
+      <rect x="964" y="184" width="252" height="138" rx="18"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="88" y="214">01 / 粗剪</text><text x="388" y="214">02 / 精剪</text><text x="688" y="214">03 / 完成</text><text x="988" y="214">04 / 闸门</text></g>
+    <g fill="#f8fafc" font-size="25" font-weight="700"><text x="88" y="251">信息与节奏</text><text x="388" y="251">反应与停顿</text><text x="688" y="251">字幕 / 混音</text><text x="988" y="251">完整 QC</text></g>
+    <g fill="#a8b5ca" font-size="16"><text x="88" y="281">静音看懂 ≥70%</text><text x="388" y="281">动作 / 视线 / 切点</text><text x="688" y="281">统一调色，不做花活</text><text x="988" y="281">时长 · 安全区 · 上传</text></g>
+    <g stroke="#67e8f9" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M324 253 H355"/><path d="M624 253 H655"/><path d="M924 253 H955"/></g>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="394" width="260" height="128" rx="18"/>
+      <rect x="364" y="394" width="260" height="128" rx="18"/>
+      <rect x="664" y="394" width="260" height="128" rx="18"/>
+      <rect x="964" y="394" width="252" height="128" rx="18"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="88" y="424">VIDEO</text><text x="388" y="424">TEXT</text><text x="688" y="424">EDIT DATA</text><text x="988" y="424">ARCHIVE</text></g>
+    <g fill="#f8fafc" font-size="25" font-weight="700"><text x="88" y="461">MP4 发布版</text><text x="388" y="461">SRT 字幕</text><text x="688" y="461">EDL 剪点</text><text x="988" y="461">工程 / 预设 / QC</text></g>
+    <g fill="#a8b5ca" font-size="16"><text x="88" y="491">1080×1920 · 30fps</text><text x="388" y="491">逐句校对与安全区</text><text x="688" y="491">源 / 节目入出点</text><text x="988" y="491">版本对应，可回退</text></g>
+    <g stroke="#67e8f9" stroke-width="2.5" fill="none" marker-end="url(#arrow)"><path d="M194 322 V385"/><path d="M494 322 V385"/><path d="M794 322 V385"/><path d="M1090 322 V385"/></g>
+
+    <rect x="64" y="568" width="1152" height="84" rx="18" fill="#182b43" stroke="#37506f"/>
+    <text x="92" y="600" fill="#f8fafc" font-size="20" font-weight="750">目标：90 秒 ±2 秒 · 字幕不挡脸 · 对白清楚 · 角色 / 光向连续 · 文件能上传</text>
+    <text x="92" y="631" fill="#67e8f9" font-size="16">画面问题回 P08 · 声音问题回 P09 · 字幕 / 导出问题回时间线</text>
+    <text x="799" y="631" fill="#a8b5ca" font-size="15">EDL 不替代工程与分轨</text>
+    <path d="M1090 522 V548 H1188 V253 H1225" stroke="#f59e0b" stroke-width="2" stroke-dasharray="7 6" fill="none" marker-end="url(#arrow)"/>
+    <text x="64" y="690" fill="#71829b" font-size="14">TVCN 原创编辑流程示意 · 时间码与参数为示例，非平台审核或实测</text>
+  </g>
+</svg>

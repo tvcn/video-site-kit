@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Rough cut: test shot purpose before recording changes</title>
+  <desc id="desc">A one-sentence story supplies protagonist, goal and obstacle. Test each assembly shot for repetition and causality, then keep, trim, move or delete it while recording source and new timeline timecodes.</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#b96a35"/>
+  <text x="54" y="52" fill="#b96a35" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / EDIT / ROUGH CUT</text>
+  <text x="54" y="102" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">Test shot purpose before recording changes</text>
+  <text x="54" y="134" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="15">Structure before pacing · new information before length · records before memory</text>
+
+  <rect x="54" y="166" width="1172" height="90" rx="14" fill="#171513"/>
+  <text x="78" y="198" fill="#c7dce8" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">ONE-SENTENCE STORY</text>
+  <text x="78" y="232" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">Who wants what</text>
+  <text x="318" y="232" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">What blocks them</text>
+  <text x="580" y="232" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">What they must do</text>
+  <text x="866" y="232" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700">Outcome and cost</text>
+  <g stroke="#f0a79f" stroke-width="2"><line x1="284" y1="211" x2="304" y2="211"/><line x1="546" y1="211" x2="566" y2="211"/><line x1="832" y1="211" x2="852" y2="211"/></g>
+  <g fill="#f0a79f"><path d="M304 205 L312 211 L304 217 Z"/><path d="M566 205 L574 211 L566 217 Z"/><path d="M852 205 L860 211 L852 217 Z"/></g>
+
+  <rect x="54" y="282" width="292" height="220" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+  <text x="80" y="318" fill="#9a4f20" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">V0 / ASSEMBLY</text>
+  <text x="80" y="354" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">Assemble by shot plan</text>
+  <text x="80" y="392" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="14">Complete first, then mark:</text>
+  <text x="80" y="422" fill="#b4473c" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Repeat · decoration</text>
+  <text x="80" y="446" fill="#b4473c" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700">Explanation · wait</text>
+  <text x="80" y="478" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="11">DO NOT DELETE ON IMPULSE</text>
+
+  <path d="M346 392 H380" fill="none" stroke="#b96a35" stroke-width="3"/>
+  <path d="M372 384 L380 392 L372 400" fill="none" stroke="#b96a35" stroke-width="3"/>
+
+  <rect x="380" y="282" width="520" height="220" rx="14" fill="#fff3e8" stroke="#b96a35" stroke-opacity=".35"/>
+  <text x="406" y="318" fill="#9a4f20" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">PER-SHOT DECISION</text>
+  <text x="406" y="350" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700">Does it add information or causality?</text>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">
+    <rect x="406" y="374" width="104" height="42" rx="8" fill="#eaf6ef"/><text x="458" y="401" text-anchor="middle" fill="#246348">Keep</text>
+    <rect x="522" y="374" width="104" height="42" rx="8" fill="#eaf2f6"/><text x="574" y="401" text-anchor="middle" fill="#3d6d8a">Trim</text>
+    <rect x="638" y="374" width="104" height="42" rx="8" fill="#fffdf8"/><text x="690" y="401" text-anchor="middle" fill="#413d37">Move</text>
+    <rect x="754" y="374" width="120" height="42" rx="8" fill="#fff0ed"/><text x="814" y="401" text-anchor="middle" fill="#9c3028">Cut / pickup</text>
+  </g>
+  <text x="406" y="450" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="13">If uncertain, build A/B versions that differ only here.</text>
+  <text x="406" y="476" fill="#9a4f20" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700">Never use a transition to hide missing causality.</text>
+
+  <path d="M900 392 H934" fill="none" stroke="#b96a35" stroke-width="3"/>
+  <path d="M926 384 L934 392 L926 400" fill="none" stroke="#b96a35" stroke-width="3"/>
+
+  <rect x="934" y="282" width="292" height="220" rx="14" fill="#eaf6ef" stroke="#2f7658" stroke-opacity=".35"/>
+  <text x="960" y="318" fill="#2f7658" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">V1 / STRUCTURAL CUT</text>
+  <text x="960" y="354" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">Make the story work</text>
+  <text x="960" y="398" fill="#246348" font-family="Arial,Helvetica,sans-serif" font-size="14">Goal and obstacle retellable</text>
+  <text x="960" y="432" fill="#246348" font-family="Arial,Helvetica,sans-serif" font-size="15">Outcome and cost remain</text>
+  <text x="960" y="466" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">READY FOR PACING REVIEW</text>
+
+  <rect x="54" y="528" width="1172" height="134" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+  <text x="78" y="562" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">TIMECODE CHANGE LOG</text>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="13">
+    <text x="78" y="602" fill="#6f675d">SOURCE IN–OUT</text><text x="330" y="602" fill="#6f675d">ACTION</text><text x="518" y="602" fill="#6f675d">NEW TIMELINE IN–OUT</text><text x="866" y="602" fill="#6f675d">REASON</text>
+  </g>
+  <line x1="78" y1="616" x2="1202" y2="616" stroke="#171513" stroke-opacity=".12"/>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#171513">
+    <text x="78" y="642">Source in–out</text><text x="330" y="642">Cut / trim / move / keep</text><text x="518" y="642">New timeline in–out</text><text x="866" y="642">New information and causality</text>
+  </g>
+
+  <line x1="54" y1="694" x2="1226" y2="694" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="712" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="10">TVCN ORIGINAL DIAGRAM · DECISION RECORD, NOT AN EDITING INTERFACE</text>
+</svg>

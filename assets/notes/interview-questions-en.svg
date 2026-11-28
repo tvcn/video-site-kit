@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Interview: replace feelings with locatable action</title>
+  <desc id="desc">A broad feeling becomes a scene with time, place, first action and people present. Follow a real noun from the answer. Detail and consent then decide whether to keep, follow up, remove or mark a passage pending.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 Z" fill="#b96a35"/></marker>
+    <style>.sans{font-family:Arial,Helvetica,sans-serif}.label{font-family:Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:2px}.small{font-family:Arial,Helvetica,sans-serif}</style>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="10" fill="#b96a35"/>
+  <text x="56" y="56" class="label" font-size="15" fill="#b96a35">TVCN / INTERVIEW / ORIGINAL QUESTION FLOW</text>
+  <text x="56" y="112" class="sans" font-size="42" font-weight="700" fill="#171513">Replace feelings with locatable action</text>
+  <text x="56" y="146" class="small" font-size="16" fill="#6f675d">Open a scene, follow concrete detail, then let consent decide what stays</text>
+  <text x="1224" y="58" text-anchor="end" class="small" font-size="14" fill="#6f675d">Question → timecode → consent</text>
+
+  <rect x="56" y="184" width="300" height="188" rx="16" fill="#fff0ed" stroke="#b4473c" stroke-opacity=".35"/>
+  <text x="82" y="220" class="label" font-size="14" fill="#9a3b2e">01 / TOO BROAD</text>
+  <text x="82" y="266" class="sans" font-size="23" font-weight="700" fill="#171513">“How did you feel?”</text>
+  <line x1="82" y1="288" x2="330" y2="288" stroke="#171513" stroke-opacity=".12"/>
+  <text x="82" y="320" class="small" font-size="15" fill="#6f675d">Usual answer: awful / happy</text>
+  <text x="82" y="348" class="small" font-size="14" fill="#9a3b2e">No scene for memory to enter</text>
+
+  <path d="M356 278 H384" fill="none" stroke="#b96a35" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="394" y="184" width="390" height="188" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <text x="420" y="220" class="label" font-size="14" fill="#b96a35">02 / OPEN THE SCENE</text>
+  <text x="420" y="262" class="sans" font-size="22" font-weight="700" fill="#171513">Which day? Where were you?</text>
+  <text x="420" y="298" class="sans" font-size="22" font-weight="700" fill="#171513">What first? Who was there?</text>
+  <text x="420" y="342" class="small" font-size="14" fill="#6f675d">One item at a time, not five at once</text>
+
+  <path d="M784 278 H812" fill="none" stroke="#b96a35" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="822" y="184" width="402" height="188" rx="16" fill="#fff3e8" stroke="#b96a35" stroke-opacity=".4"/>
+  <text x="848" y="220" class="label" font-size="14" fill="#b96a35">03 / FOLLOW A REAL NOUN</text>
+  <text x="848" y="262" class="sans" font-size="21" font-weight="700" fill="#171513">“That key you mentioned…”</text>
+  <text x="848" y="298" class="sans" font-size="21" font-weight="700" fill="#171513">Where was it? Who spoke first?</text>
+  <text x="848" y="342" class="small" font-size="14" fill="#6f675d">Follow the answer; do not invent the story</text>
+
+  <path d="M1022 372 V398" fill="none" stroke="#b96a35" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="56" y="408" width="1168" height="72" rx="14" fill="#171513"/>
+  <text x="84" y="450" class="label" font-size="14" fill="#f0b78f">DETAIL TEST</text>
+  <text x="272" y="452" class="sans" font-size="23" font-weight="700" fill="#fffdf8">Is there time, action, object or exact wording?</text>
+  <text x="1198" y="452" text-anchor="end" class="small" font-size="14" fill="#c9c3b8">Then check consent</text>
+
+  <path d="M248 480 V510" fill="none" stroke="#2f7658" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M640 480 V510" fill="none" stroke="#b96a35" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M1032 480 V510" fill="none" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="56" y="520" width="360" height="142" rx="16" fill="#eaf6ef" stroke="#2f7658" stroke-opacity=".35"/>
+  <text x="82" y="556" class="label" font-size="14" fill="#2f7658">YES / KEEP</text>
+  <text x="82" y="592" class="sans" font-size="22" font-weight="700" fill="#171513">Locatable candidate</text>
+  <text x="82" y="622" class="small" font-size="14" fill="#6f675d">Log question, timecode and take</text>
+  <text x="82" y="646" class="small" font-size="14" fill="#6f675d">Include consent scope and context</text>
+
+  <rect x="460" y="520" width="360" height="142" rx="16" fill="#fff3e8" stroke="#b96a35" stroke-opacity=".4"/>
+  <text x="486" y="556" class="label" font-size="14" fill="#b96a35">NO / FOLLOW UP</text>
+  <text x="486" y="592" class="sans" font-size="22" font-weight="700" fill="#171513">Ask for one detail</text>
+  <text x="486" y="622" class="small" font-size="14" fill="#6f675d">Wait three seconds, follow a real noun</text>
+  <text x="486" y="646" class="small" font-size="14" fill="#9a3b2e">Visible distress: stop probing</text>
+
+  <rect x="864" y="520" width="360" height="142" rx="16" fill="#fff0ed" stroke="#9a3b2e" stroke-opacity=".35"/>
+  <text x="890" y="556" class="label" font-size="14" fill="#9a3b2e">CONSENT / REMOVE</text>
+  <text x="890" y="592" class="sans" font-size="21" font-weight="700" fill="#171513">Private or unverified</text>
+  <text x="890" y="622" class="small" font-size="14" fill="#6f675d">Remove, mark pending or ask process only</text>
+  <text x="890" y="646" class="small" font-size="14" fill="#6f675d">Never pass pickups or AI off as location</text>
+
+  <line x1="56" y1="692" x2="1224" y2="692" stroke="#171513" stroke-opacity=".18"/>
+  <text x="56" y="714" class="small" font-size="12" fill="#6f675d">TVCN ORIGINAL PROCESS DIAGRAM · WRITTEN SAMPLE ANSWERS · NOT A SET PHOTOGRAPH</text>
+  <text x="1224" y="714" text-anchor="end" class="small" font-size="12" fill="#6f675d">2026-11-28</text>
+</svg>

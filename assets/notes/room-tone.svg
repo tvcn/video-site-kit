@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">环境音：条件匹配、切点连续与转换任务</title>
+  <desc id="desc">上方依次确认许可、匹配录音条件、保持切点共同底噪和设计场景转换。下方波形示意环境声跨过画面切点，并在转场时建立新空间。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101c31"/><stop offset="1" stop-color="#07101f"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2b45"/><stop offset="1" stop-color="#132238"/></linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1160" cy="60" r="170" fill="#1d3b52" opacity="0.35"/>
+  <text x="64" y="60" fill="#6ee7c8" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">AUDIO / ROOM-TONE CONTINUITY</text>
+  <text x="64" y="110" fill="#f4f8ff" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700">环境音：先匹配空间，再设计变化</text>
+  <text x="64" y="146" fill="#a9bad0" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18">共同底噪跨过切点；场景转换必须有声音任务。</text>
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <g><rect x="64" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="88" y="220" fill="#f4c76a" font-size="15" font-weight="700">01 / PERMISSION</text><text x="88" y="264" fill="#f4f8ff" font-size="27" font-weight="700">先有许可</text><text x="88" y="304" fill="#b9c8db" font-size="18">说明用途与设备调整</text><text x="88" y="338" fill="#b9c8db" font-size="17">保护私人谈话</text><text x="88" y="362" fill="#6ee7c8" font-size="16">不擅自关现场设备</text></g>
+    <g><rect x="352" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="376" y="220" fill="#f4c76a" font-size="15" font-weight="700">02 / MATCH</text><text x="376" y="264" fill="#f4f8ff" font-size="27" font-weight="700">同条件录音</text><text x="376" y="304" fill="#b9c8db" font-size="18">空间、麦位、指向、增益</text><text x="376" y="338" fill="#b9c8db" font-size="17">排除说话和事件声</text><text x="376" y="362" fill="#6ee7c8" font-size="16">长度按稳定程度决定</text></g>
+    <g><rect x="640" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="664" y="220" fill="#f4c76a" font-size="15" font-weight="700">03 / CUT</text><text x="664" y="264" fill="#f4f8ff" font-size="27" font-weight="700">切点连续</text><text x="664" y="304" fill="#b9c8db" font-size="18">共同底噪跨过画面</text><text x="664" y="338" fill="#b9c8db" font-size="17">不归零、不跳音色</text><text x="664" y="362" fill="#6ee7c8" font-size="16">仅声音听切口前后</text></g>
+    <g><rect x="928" y="188" width="268" height="198" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="952" y="220" fill="#f4c76a" font-size="15" font-weight="700">04 / TRANSITION</text><text x="952" y="264" fill="#f4f8ff" font-size="27" font-weight="700">转换有任务</text><text x="952" y="304" fill="#b9c8db" font-size="18">延续、对比或断开</text><text x="952" y="338" fill="#b9c8db" font-size="17">先让无音乐版成立</text><text x="952" y="362" fill="#6ee7c8" font-size="16">再判断音乐是否进入</text></g>
+    <rect x="64" y="420" width="1152" height="204" rx="18" fill="#17273d" stroke="#3b4e68"/>
+    <text x="92" y="460" fill="#f4c76a" font-size="21" font-weight="700">看哪里：切点前后是否有同一条“房间底”</text>
+    <rect x="92" y="486" width="708" height="108" rx="14" fill="#0e1b2c"/>
+    <text x="116" y="514" fill="#a9bad0" font-size="15">办公室 / 共同环境声</text>
+    <path d="M116 546 C132 538 144 554 160 546 S188 538 204 546 S232 554 248 546 S276 538 292 546 S320 554 336 546 S364 538 380 546 S408 554 424 546 S452 538 468 546 S496 554 512 546 S540 538 556 546 S584 554 600 546 S628 538 644 546 S672 554 688 546 S716 538 732 546 S760 554 776 546" fill="none" stroke="#6ee7c8" stroke-width="3"/>
+    <line x1="446" y1="500" x2="446" y2="578" stroke="#f4c76a" stroke-width="3" stroke-dasharray="6 5"/>
+    <text x="446" y="578" text-anchor="middle" fill="#f4c76a" font-size="14">画面切点</text>
+    <rect x="828" y="486" width="360" height="108" rx="14" fill="#1d3049"/>
+    <text x="852" y="522" fill="#6ee7c8" font-size="20" font-weight="700">据此做什么</text>
+    <text x="852" y="556" fill="#b9c8db" font-size="17">延伸底噪并淡化重叠</text>
+    <text x="852" y="580" fill="#a9bad0" font-size="15">转场时再建立新空间</text>
+  </g>
+  <line x1="64" y1="662" x2="1216" y2="662" stroke="#2b4059"/>
+  <text x="64" y="692" fill="#71869f" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15">TVCN 原创示意图 · 波形与录音时长均为教学示意</text>
+  <text x="1216" y="692" text-anchor="end" fill="#71869f" font-family="Arial, sans-serif" font-size="15">DIAGRAM / ROOM TONE</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>非职业演员工作流程图</title>
+  <desc>先确认同意与安全边界，再给动作任务、排练、低压力拍摄，最后核对剪辑原意；停止条件贯穿全程。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+  <style>
+    .bg{fill:#0f172a}.panel{fill:#17243b;stroke:#334766;stroke-width:2}.band{fill:#3b2534;stroke:#9f4b63;stroke-width:2}.title{font:700 34px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#f8fafc}.sub{font:400 18px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#a9bad2}.h{font:700 21px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#f8fafc}.b{font:400 16px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#dbe7f5}.small{font:400 15px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#a9bad2}.teal{fill:#5eead4}.coral{fill:#fb7185}.accent{fill:#fbbf24}.line{stroke:#7dd3fc;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="62">拍非职业演员：先边界，后任务</text>
+  <text class="sub" x="64" y="100">不用“自然一点”施压；用同意、停止方式和低风险动作组织拍摄。</text>
+  <rect class="band" x="64" y="140" width="1152" height="62" rx="16"/>
+  <text class="h" x="88" y="179">全程边界：可拒绝 · 可暂停 · 不偷拍 · 不做高风险动作</text>
+  <g>
+    <rect class="panel" x="56" y="242" width="192" height="292" rx="18"/>
+    <circle class="accent" cx="86" cy="276" r="9"/>
+    <text class="h" x="106" y="284">同意</text>
+    <text class="b" x="76" y="334">说明用途</text>
+    <text class="b" x="76" y="370">发布范围</text>
+    <text class="b" x="76" y="406">撤回窗口</text>
+    <text class="b" x="76" y="442">停止词</text>
+    <text class="small" x="76" y="492">先复述范围</text>
+  </g>
+  <path class="line" d="M 254 388 L 292 388"/>
+  <g>
+    <rect class="panel" x="300" y="242" width="192" height="292" rx="18"/>
+    <circle class="teal" cx="330" cy="276" r="9"/>
+    <text class="h" x="350" y="284">动作</text>
+    <text class="b" x="320" y="334">一个任务</text>
+    <text class="b" x="320" y="370">一个终点</text>
+    <text class="b" x="320" y="406">日常物品</text>
+    <text class="b" x="320" y="442">低风险</text>
+    <text class="small" x="320" y="492">不给情绪口令</text>
+  </g>
+  <path class="line" d="M 498 388 L 536 388"/>
+  <g>
+    <rect class="panel" x="544" y="242" width="192" height="292" rx="18"/>
+    <circle class="teal" cx="574" cy="276" r="9"/>
+    <text class="h" x="594" y="284">排练</text>
+    <text class="b" x="564" y="334">先走位</text>
+    <text class="b" x="564" y="370">再排练</text>
+    <text class="b" x="564" y="406">确认声音</text>
+    <text class="b" x="564" y="442">确认结束</text>
+    <text class="small" x="564" y="492">减少即兴风险</text>
+  </g>
+  <path class="line" d="M 742 388 L 780 388"/>
+  <g>
+    <rect class="panel" x="788" y="242" width="192" height="292" rx="18"/>
+    <circle class="teal" cx="818" cy="276" r="9"/>
+    <text class="h" x="838" y="284">拍摄</text>
+    <text class="b" x="808" y="334">较远机位</text>
+    <text class="b" x="808" y="370">先听声音</text>
+    <text class="b" x="808" y="406">少重拍</text>
+    <text class="b" x="808" y="442">随时可停</text>
+    <text class="small" x="808" y="492">不逼“再真一点”</text>
+  </g>
+  <path class="line" d="M 986 388 L 1024 388"/>
+  <g>
+    <rect class="panel" x="1032" y="242" width="192" height="292" rx="18"/>
+    <circle class="accent" cx="1062" cy="276" r="9"/>
+    <text class="h" x="1082" y="284">剪辑</text>
+    <text class="b" x="1052" y="334">标记同意</text>
+    <text class="b" x="1052" y="370">保留上下文</text>
+    <text class="b" x="1052" y="406">核对原意</text>
+    <text class="b" x="1052" y="442">排除撤回</text>
+    <text class="small" x="1052" y="492">不制造相反含义</text>
+  </g>
+  <rect class="panel" x="64" y="574" width="1152" height="90" rx="18"/>
+  <text class="h" x="88" y="612">看哪里、据此做什么</text>
+  <text class="b" x="390" y="612">顶部边界覆盖所有步骤；任何一步越界，立即暂停。</text>
+  <text class="small" x="390" y="642">先解决同意与安全，再要求动作；最后用原意核对剪辑。</text>
+</svg>

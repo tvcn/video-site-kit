@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Three-pass shot generation and batch records</title>
+  <desc id="desc">The shot list and character refs feed a 480 pixel draft for composition action and identity checks. Passing drafts move to two 720 pixel selects for performance and continuity. Only selects receive 1080 pixel finals. Every pass records A B and C takes parameters files failure types and cost before final files and records pass to audio and editing.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#111d33"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#67e8f9"/></marker>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <g font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+    <text x="64" y="58" fill="#67e8f9" font-size="18" font-weight="700" letter-spacing="3">SHOTS / THREE PASSES</text>
+    <text x="64" y="108" fill="#f8fafc" font-size="38" font-weight="750">Raise resolution only after cheap errors are gone</text>
+    <text x="64" y="142" fill="#a8b5ca" font-size="18">Shot List + character refs → draft → select → final; keep a reviewable batch record at every pass</text>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="184" width="352" height="168" rx="20"/>
+      <rect x="464" y="184" width="352" height="168" rx="20"/>
+      <rect x="864" y="184" width="352" height="168" rx="20"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="92" y="216">PASS 1 / DRAFT</text><text x="492" y="216">PASS 2 / SELECT</text><text x="892" y="216">PASS 3 / FINAL</text></g>
+    <g fill="#f8fafc" font-size="31" font-weight="750"><text x="92" y="262">480p · 1 take / shot</text><text x="492" y="262">720p · 2 takes / shot</text><text x="892" y="262">1080p · 2–3 takes / shot</text></g>
+    <g fill="#a8b5ca" font-size="17"><text x="92" y="298">Composition · action · identity</text><text x="92" y="326">Remove face, hand and physics errors</text><text x="492" y="298">Performance · continuity · match</text><text x="492" y="326">Keep A / reject B</text><text x="892" y="298">Stability · texture · delivery</text><text x="892" y="326">Only passing selects proceed</text></g>
+    <g stroke="#67e8f9" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M416 268 H455"/><path d="M816 268 H855"/></g>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="410" width="352" height="136" rx="20"/>
+      <rect x="464" y="410" width="352" height="136" rx="20"/>
+      <rect x="864" y="410" width="352" height="136" rx="20"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="92" y="442">INPUTS</text><text x="492" y="442">RECORD EACH PASS</text><text x="892" y="442">HANDOFF</text></g>
+    <g fill="#f8fafc" font-size="24" font-weight="700"><text x="92" y="480">Shot List + C01 / C02</text><text x="492" y="480">A / B / C batch log</text><text x="892" y="480">final + records</text></g>
+    <g fill="#a8b5ca" font-size="16"><text x="92" y="512">ID · duration · refs · model</text><text x="492" y="512">Settings · files · failure · cost</text><text x="892" y="512">P09 audio / P10 editing</text></g>
+    <g stroke="#67e8f9" stroke-width="2.5" fill="none" marker-end="url(#arrow)"><path d="M240 352 V401"/><path d="M640 352 V401"/><path d="M1040 352 V401"/></g>
+
+    <rect x="64" y="582" width="1152" height="72" rx="18" fill="#182b43" stroke="#37506f"/>
+    <text x="92" y="614" fill="#f59e0b" font-size="18" font-weight="750">FAILURE LOOP</text>
+    <text x="240" y="614" fill="#f8fafc" font-size="18">Change one variable → retest the draft; after two failed rounds, redesign, switch model or shoot</text>
+    <text x="240" y="638" fill="#a8b5ca" font-size="15">4K cannot hide composition errors. Advertised model support is not the account's actual output.</text>
+    <path d="M464 546 H395 V615 H361" stroke="#f59e0b" stroke-width="2" stroke-dasharray="7 6" fill="none" marker-end="url(#arrow)"/>
+    <text x="64" y="690" fill="#71829b" font-size="14">TVCN original editorial workflow illustration · Not a generation benchmark or price promise</text>
+  </g>
+</svg>

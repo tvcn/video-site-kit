@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">曝光决策：先锁运动，再测光，最后调感光度</title>
+  <desc id="desc">五步曝光流程：锁定帧率与快门，测主体高光和暗部，按景深选光圈，用 ND 或补光控制反差，最后设置 ISO 并回放。底部列出爆光、拖影和暗部噪声的修复方向。</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#bf4f2a"/>
+  <text x="54" y="54" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / EXPOSURE / DECISION FLOW</text>
+  <text x="54" y="112" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="700">曝光三角：不是三个平等旋钮</text>
+  <text x="54" y="150" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18">先锁运动 → 再测光 → 光圈服务景深 → ND 或补光服务反差 → ISO 最后</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#bf4f2a"/></marker>
+  </defs>
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+    <rect x="54" y="194" width="214" height="220" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="76" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">01 / MOTION</text>
+    <text x="76" y="276" fill="#171513" font-size="25" font-weight="700">锁运动</text>
+    <text x="76" y="320" fill="#514b43" font-size="16"><tspan x="76" dy="0">帧率与快门</tspan><tspan x="76" dy="27">180° 是起点</tspan><tspan x="76" dy="27">先测灯光频闪</tspan></text>
+
+    <rect x="294" y="194" width="214" height="220" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="316" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">02 / METER</text>
+    <text x="316" y="276" fill="#171513" font-size="25" font-weight="700">测三处</text>
+    <text x="316" y="320" fill="#514b43" font-size="16"><tspan x="316" dy="0">主体中间调</tspan><tspan x="316" dy="27">重要高光</tspan><tspan x="316" dy="27">需可见暗部</tspan></text>
+
+    <rect x="534" y="194" width="214" height="220" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="556" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">03 / DEPTH</text>
+    <text x="556" y="276" fill="#171513" font-size="25" font-weight="700">定光圈</text>
+    <text x="556" y="320" fill="#514b43" font-size="16"><tspan x="556" dy="0">先满足景深</tspan><tspan x="556" dy="27">电影镜头看 T 值</tspan><tspan x="556" dy="27">记录镜头与距离</tspan></text>
+
+    <rect x="774" y="194" width="214" height="220" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="796" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">04 / CONTRAST</text>
+    <text x="796" y="276" fill="#171513" font-size="23" font-weight="700">ND 或补光</text>
+    <text x="796" y="320" fill="#514b43" font-size="16"><tspan x="796" dy="0">ND 抵多余进光</tspan><tspan x="796" dy="27">补光救暗部</tspan><tspan x="796" dy="27">遮窗改变反差</tspan></text>
+
+    <rect x="1014" y="194" width="212" height="220" rx="14" fill="#e9efe7" stroke="#47624f" stroke-width="2"/>
+    <text x="1036" y="230" fill="#47624f" font-family="Consolas,monospace" font-size="14" font-weight="700">05 / VERIFY</text>
+    <text x="1036" y="276" fill="#171513" font-size="25" font-weight="700">ISO 最后</text>
+    <text x="1036" y="320" fill="#514b43" font-size="16"><tspan x="1036" dy="0">选基准感光度</tspan><tspan x="1036" dy="27">拍 10 秒回放</tspan><tspan x="1036" dy="27">记录单变量</tspan></text>
+
+    <line x1="268" y1="304" x2="286" y2="304" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="508" y1="304" x2="526" y2="304" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="748" y1="304" x2="766" y2="304" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="988" y1="304" x2="1006" y2="304" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="54" y="464" width="770" height="174" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="78" y="502" fill="#171513" font-size="19" font-weight="700">回放出现症状时，回到对应环节</text>
+    <text x="78" y="542" fill="#bf4f2a" font-size="17" font-weight="700">高光裁切</text>
+    <text x="216" y="542" fill="#171513" font-size="17">加 ND、调暗高光源或遮窗</text>
+    <text x="78" y="578" fill="#bf4f2a" font-size="17" font-weight="700">运动拖影</text>
+    <text x="216" y="578" fill="#171513" font-size="17">恢复快门，用光量而不是快门压曝光</text>
+    <text x="78" y="614" fill="#bf4f2a" font-size="17" font-weight="700">暗部噪声</text>
+    <text x="216" y="614" fill="#171513" font-size="17">补光或换基准感光度，再看回放</text>
+
+    <rect x="854" y="464" width="372" height="174" rx="14" fill="#171513"/>
+    <text x="878" y="502" fill="#f4f1eb" font-size="18" font-weight="700">用档数记账，不凭屏幕猜</text>
+    <text x="878" y="540" fill="#f4f1eb" font-family="Consolas,monospace" font-size="16">exposure change =</text>
+    <text x="878" y="570" fill="#f4f1eb" font-family="Consolas,monospace" font-size="16">aperture + shutter + ISO/EI</text>
+    <text x="878" y="600" fill="#e8a18b" font-family="Consolas,monospace" font-size="16">− ND stops</text>
+    <text x="878" y="626" fill="#c9c1b5" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">正数表示更多进光</text>
+  </g>
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".16"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">TVCN 原创流程示意 · 不是实拍或逐档测试</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">最终以目标观看链回放验收</text>
+</svg>

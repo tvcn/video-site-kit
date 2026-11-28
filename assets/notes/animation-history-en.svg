@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Animation timeline and contemporary production migration</title>
+  <desc id="desc">The timeline runs from 1830s optical toys and 1908 paper animation through 1910s cels, synchronized sound in 1928, feature production in the 1930s, the 1995 fully CG feature and today's real-time hybrid workflows, emphasising accumulation and coexistence. Timing, layers and scene migrate into blockout while an evidence gate decides whether to cite, qualify or remove a claim.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#a44732"/></marker>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#18231f}
+      .kicker{font-size:13px;font-weight:700;letter-spacing:2px;fill:#a44732}
+      .small{font-size:15px;fill:#5f6b65}
+      .label{font-size:13px;font-weight:700;letter-spacing:1.2px;fill:#39584c}
+      .cardTitle{font-size:20px;font-weight:700}
+      .body{font-size:16px}
+      .white{fill:#fffdf8}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="#f2efe7"/>
+  <rect width="1280" height="10" fill="#a44732"/>
+  <text x="48" y="46" class="kicker">TVCN / ANIMATION HISTORY / ACCUMULATION, NOT REPLACEMENT</text>
+  <text x="48" y="94" font-size="36" font-weight="700">Tools change; time and space remain active</text>
+  <text x="48" y="128" class="small">A date is an evidence node, not proof that a new tool erased the old one</text>
+
+  <rect x="48" y="154" width="1184" height="224" rx="18" class="white" stroke="#d6d0c3"/>
+  <text x="72" y="188" class="label">01 / TIMELINE: SEPARATE EXPERIMENT, ADOPTION, RELEASE AND POPULARISATION</text>
+  <line x1="80" y1="248" x2="1160" y2="248" stroke="#a44732" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <g>
+    <line x1="80" y1="236" x2="80" y2="260" stroke="#a44732" stroke-width="3"/>
+    <circle cx="80" cy="248" r="8" fill="#a44732"/>
+    <text x="80" y="224" text-anchor="middle" font-size="19" font-weight="700" fill="#a44732">1830s</text>
+    <text x="80" y="292" text-anchor="middle" class="cardTitle">Optical toys</text>
+    <text x="80" y="318" text-anchor="middle" class="small">sequential images</text>
+    <text x="80" y="340" text-anchor="middle" class="small">not cinema</text>
+  </g>
+  <g>
+    <line x1="260" y1="236" x2="260" y2="260" stroke="#a44732" stroke-width="3"/>
+    <circle cx="260" cy="248" r="8" fill="#a44732"/>
+    <text x="260" y="224" text-anchor="middle" font-size="19" font-weight="700" fill="#a44732">1908</text>
+    <text x="260" y="292" text-anchor="middle" class="cardTitle">Paper animation</text>
+    <text x="260" y="318" text-anchor="middle" class="small">frame-by-frame control</text>
+    <text x="260" y="340" text-anchor="middle" class="small">important node</text>
+  </g>
+  <g>
+    <line x1="440" y1="236" x2="440" y2="260" stroke="#a44732" stroke-width="3"/>
+    <circle cx="440" cy="248" r="8" fill="#a44732"/>
+    <text x="440" y="224" text-anchor="middle" font-size="19" font-weight="700" fill="#a44732">1910s–20s</text>
+    <text x="440" y="292" text-anchor="middle" class="cardTitle">Cels</text>
+    <text x="440" y="318" text-anchor="middle" class="small">character / background</text>
+    <text x="440" y="340" text-anchor="middle" class="small">gradual adoption</text>
+  </g>
+  <g>
+    <line x1="620" y1="236" x2="620" y2="260" stroke="#a44732" stroke-width="3"/>
+    <circle cx="620" cy="248" r="8" fill="#a44732"/>
+    <text x="620" y="224" text-anchor="middle" font-size="19" font-weight="700" fill="#a44732">1928</text>
+    <text x="620" y="292" text-anchor="middle" class="cardTitle">Sync sound</text>
+    <text x="620" y="318" text-anchor="middle" class="small">action meets sound</text>
+    <text x="620" y="340" text-anchor="middle" class="small">not the first experiment</text>
+  </g>
+  <g>
+    <line x1="800" y1="236" x2="800" y2="260" stroke="#a44732" stroke-width="3"/>
+    <circle cx="800" cy="248" r="8" fill="#a44732"/>
+    <text x="800" y="224" text-anchor="middle" font-size="19" font-weight="700" fill="#a44732">1930s</text>
+    <text x="800" y="292" text-anchor="middle" class="cardTitle">Feature production</text>
+    <text x="800" y="318" text-anchor="middle" class="small">labour and distribution</text>
+    <text x="800" y="340" text-anchor="middle" class="small">shorts continue</text>
+  </g>
+  <g>
+    <line x1="980" y1="236" x2="980" y2="260" stroke="#a44732" stroke-width="3"/>
+    <circle cx="980" cy="248" r="8" fill="#a44732"/>
+    <text x="980" y="224" text-anchor="middle" font-size="19" font-weight="700" fill="#a44732">1995</text>
+    <text x="980" y="292" text-anchor="middle" class="cardTitle">Fully CG feature</text>
+    <text x="980" y="318" text-anchor="middle" class="small">Toy Story</text>
+    <text x="980" y="340" text-anchor="middle" class="small">not the origin of 3D</text>
+  </g>
+  <g>
+    <line x1="1160" y1="236" x2="1160" y2="260" stroke="#a44732" stroke-width="3"/>
+    <circle cx="1160" cy="248" r="8" fill="#a44732"/>
+    <text x="1160" y="224" text-anchor="middle" font-size="19" font-weight="700" fill="#a44732">TODAY</text>
+    <text x="1160" y="292" text-anchor="middle" class="cardTitle">Real-time hybrid</text>
+    <text x="1160" y="318" text-anchor="middle" class="small">2D / 3D coexist</text>
+    <text x="1160" y="340" text-anchor="middle" class="small">describe the pipeline</text>
+  </g>
+
+  <text x="48" y="416" class="label">02 / MIGRATE HISTORICAL QUESTIONS INTO A CONTEMPORARY BLOCKOUT</text>
+  <rect x="48" y="438" width="248" height="154" rx="14" fill="#e4eee7" stroke="#547664"/>
+  <text x="72" y="472" class="cardTitle">Timing</text>
+  <text x="72" y="504" class="body">rate / key poses</text>
+  <text x="72" y="532" class="body">spacing / contact / stop</text>
+  <text x="72" y="566" class="small">make the action read first</text>
+
+  <rect x="316" y="438" width="248" height="154" rx="14" fill="#fffdf8" stroke="#547664"/>
+  <text x="340" y="472" class="cardTitle">Layers</text>
+  <text x="340" y="504" class="body">character / background / FX</text>
+  <text x="340" y="532" class="body">reuse / occlusion / order</text>
+  <text x="340" y="566" class="small">layers serve spatial relations</text>
+
+  <rect x="584" y="438" width="248" height="154" rx="14" fill="#f8e8e2" stroke="#a44732"/>
+  <text x="608" y="472" class="cardTitle">Scene</text>
+  <text x="608" y="504" class="body">object / camera / light</text>
+  <text x="608" y="532" class="body">proxy before material</text>
+  <text x="608" y="566" class="small">detail does not replace acting</text>
+
+  <rect x="880" y="414" width="352" height="190" rx="14" fill="#18231f"/>
+  <text x="904" y="448" font-size="19" font-weight="700" fill="#fffdf8">03 / EVIDENCE GATE</text>
+  <text x="904" y="482" font-size="16" fill="#fffdf8">Specific item supports it → cite with limits</text>
+  <text x="904" y="516" font-size="16" fill="#fffdf8">Overview only → qualify, avoid “first”</text>
+  <text x="904" y="550" font-size="16" fill="#fffdf8">No material → remove or ask a question</text>
+  <text x="904" y="582" font-size="14" fill="#b9c7c0">Films, patents, catalogues and objects prove different things</text>
+
+  <line x1="48" y1="634" x2="1232" y2="634" stroke="#c7c0b3"/>
+  <text x="48" y="668" class="label">TIMING + LAYERS + SCENE + EVIDENCE = A CHECKABLE HISTORY</text>
+  <text x="1232" y="668" text-anchor="end" class="small">Original timeline · not historical footage · facts return to specific items</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">转场决策：先硬切，再按任务选择</title>
+  <desc id="desc">先问硬切能否交代时间、地点和人物；能则保留硬切，不能则写清变化任务，按时间拉长、空间连接、段落边界或画面地理不清分别选择叠化、声音桥、淡入淡出或回修画面。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151b2d"/>
+      <stop offset="1" stop-color="#090f1c"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#b8a1ff"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1140" cy="80" r="180" fill="#352650" opacity="0.38"/>
+  <text x="64" y="60" fill="#b8a1ff" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">TRANSITIONS / DECISION TREE</text>
+  <text x="64" y="110" fill="#f6f7ff" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700">转场决策：先硬切，再按任务选择</text>
+  <text x="64" y="144" fill="#aeb9cd" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18">效果只回答一个变化：过了多久、去了哪里、谁还在，或这一幕是否结束。</text>
+
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <polygon points="640,178 894,254 640,330 386,254" fill="#2a2343" stroke="#8f78d1" stroke-width="2"/>
+    <text x="640" y="247" text-anchor="middle" fill="#f6f7ff" font-size="24" font-weight="700">硬切能否交代变化？</text>
+    <text x="640" y="279" text-anchor="middle" fill="#beb0e8" font-size="17">时间 · 地点 · 人物关系</text>
+
+    <path d="M386 254 H250 V364" fill="none" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="196" y="296" width="72" height="34" rx="17" fill="#153b37"/>
+    <text x="232" y="319" text-anchor="middle" fill="#6ee7c8" font-size="16" font-weight="700">能</text>
+    <rect x="64" y="374" width="352" height="92" rx="16" fill="#153b37" stroke="#3f8c7d"/>
+    <text x="92" y="412" fill="#6ee7c8" font-size="15" font-weight="700">DEFAULT</text>
+    <text x="92" y="446" fill="#f6f7ff" font-size="25" font-weight="700">保留硬切</text>
+
+    <path d="M894 254 H1030 V364" fill="none" stroke="#b8a1ff" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="996" y="296" width="72" height="34" rx="17" fill="#33284f"/>
+    <text x="1032" y="319" text-anchor="middle" fill="#cab9ff" font-size="16" font-weight="700">不能</text>
+    <rect x="864" y="374" width="352" height="92" rx="16" fill="#2a2343" stroke="#7562a8"/>
+    <text x="892" y="412" fill="#cab9ff" font-size="15" font-weight="700">NEXT</text>
+    <text x="892" y="446" fill="#f6f7ff" font-size="25" font-weight="700">写清变化任务</text>
+
+    <path d="M1040 466 V500 H640 V524" fill="none" stroke="#b8a1ff" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="640" y1="524" x2="188" y2="524" stroke="#b8a1ff" stroke-width="3"/>
+    <line x1="188" y1="524" x2="1092" y2="524" stroke="#b8a1ff" stroke-width="3"/>
+
+    <g>
+      <line x1="188" y1="524" x2="188" y2="548" stroke="#b8a1ff" stroke-width="3" marker-end="url(#arrow)"/>
+      <rect x="64" y="558" width="248" height="102" rx="16" fill="#1c2941" stroke="#405675"/>
+      <text x="88" y="590" fill="#cab9ff" font-size="15" font-weight="700">时间被拉长</text>
+      <text x="88" y="626" fill="#f6f7ff" font-size="24" font-weight="700">短叠化</text>
+      <text x="88" y="650" fill="#aeb9cd" font-size="14">共享构图、动作或颜色</text>
+    </g>
+    <g>
+      <line x1="489" y1="524" x2="489" y2="548" stroke="#b8a1ff" stroke-width="3" marker-end="url(#arrow)"/>
+      <rect x="365" y="558" width="248" height="102" rx="16" fill="#1c2941" stroke="#405675"/>
+      <text x="389" y="590" fill="#cab9ff" font-size="15" font-weight="700">空间需要连接</text>
+      <text x="389" y="626" fill="#f6f7ff" font-size="24" font-weight="700">声音桥</text>
+      <text x="389" y="650" fill="#aeb9cd" font-size="14">只提前或保留必要声音</text>
+    </g>
+    <g>
+      <line x1="790" y1="524" x2="790" y2="548" stroke="#b8a1ff" stroke-width="3" marker-end="url(#arrow)"/>
+      <rect x="666" y="558" width="248" height="102" rx="16" fill="#1c2941" stroke="#405675"/>
+      <text x="690" y="590" fill="#cab9ff" font-size="15" font-weight="700">整段开始或结束</text>
+      <text x="690" y="626" fill="#f6f7ff" font-size="24" font-weight="700">淡入淡出</text>
+      <text x="690" y="650" fill="#aeb9cd" font-size="14">让结构边界清楚</text>
+    </g>
+    <g>
+      <line x1="1092" y1="524" x2="1092" y2="548" stroke="#f4c76a" stroke-width="3" marker-end="url(#arrow)"/>
+      <rect x="968" y="558" width="248" height="102" rx="16" fill="#352e25" stroke="#8a7040"/>
+      <text x="992" y="590" fill="#f4c76a" font-size="15" font-weight="700">画面地理不清</text>
+      <text x="992" y="626" fill="#f6f7ff" font-size="24" font-weight="700">回修画面</text>
+      <text x="992" y="650" fill="#aeb9cd" font-size="14">不用效果遮住缺镜头</text>
+    </g>
+  </g>
+  <text x="64" y="692" fill="#71869f" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15">TVCN 原创决策图 · 不是效果预设或统一转场比例</text>
+  <text x="1216" y="692" text-anchor="end" fill="#71869f" font-family="Arial, sans-serif" font-size="15">DIAGRAM / TRANSITIONS</text>
+</svg>

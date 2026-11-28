@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">声音分层：先对白，再音乐</title>
+  <desc id="desc">五步流程从对白可懂度开始，经过环境声连续性和无音乐结构，再进入音乐，最后进行有声、静音和仅声音复查；任何一层盖住上一层就退回该层。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101c31"/>
+      <stop offset="1" stop-color="#07101f"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2b45"/>
+      <stop offset="1" stop-color="#132238"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#6ee7c8"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1160" cy="70" r="170" fill="#1d3b52" opacity="0.35"/>
+  <circle cx="80" cy="680" r="150" fill="#143c3a" opacity="0.28"/>
+  <text x="64" y="62" fill="#6ee7c8" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">SOUND / LAYER ORDER</text>
+  <text x="64" y="112" fill="#f4f8ff" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700">声音分层：先对白，再音乐</text>
+  <text x="64" y="146" fill="#a9bad0" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18">后一层可以改变情绪，不能掩盖前一层的故障。</text>
+
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <g>
+      <rect x="64" y="196" width="208" height="184" rx="18" fill="url(#card)" stroke="#34506f"/>
+      <circle cx="94" cy="228" r="17" fill="#6ee7c8"/>
+      <text x="94" y="234" text-anchor="middle" fill="#07101f" font-size="16" font-weight="700">1</text>
+      <text x="88" y="278" fill="#f4f8ff" font-size="25" font-weight="700">对白</text>
+      <text x="88" y="312" fill="#b9c8db" font-size="17">不靠字幕</text>
+      <text x="88" y="338" fill="#b9c8db" font-size="17">也能听懂</text>
+    </g>
+    <line x1="278" y1="288" x2="306" y2="288" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <g>
+      <rect x="316" y="196" width="208" height="184" rx="18" fill="url(#card)" stroke="#34506f"/>
+      <circle cx="346" cy="228" r="17" fill="#6ee7c8"/>
+      <text x="346" y="234" text-anchor="middle" fill="#07101f" font-size="16" font-weight="700">2</text>
+      <text x="340" y="278" fill="#f4f8ff" font-size="25" font-weight="700">环境声</text>
+      <text x="340" y="312" fill="#b9c8db" font-size="17">空间连续</text>
+      <text x="340" y="338" fill="#b9c8db" font-size="17">切点不断底噪</text>
+    </g>
+    <line x1="530" y1="288" x2="558" y2="288" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <g>
+      <rect x="568" y="196" width="208" height="184" rx="18" fill="url(#card)" stroke="#34506f"/>
+      <circle cx="598" cy="228" r="17" fill="#6ee7c8"/>
+      <text x="598" y="234" text-anchor="middle" fill="#07101f" font-size="16" font-weight="700">3</text>
+      <text x="592" y="278" fill="#f4f8ff" font-size="25" font-weight="700">无音乐</text>
+      <text x="592" y="312" fill="#b9c8db" font-size="17">信息与停顿</text>
+      <text x="592" y="338" fill="#b9c8db" font-size="17">先独立成立</text>
+    </g>
+    <line x1="782" y1="288" x2="810" y2="288" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <g>
+      <rect x="820" y="196" width="208" height="184" rx="18" fill="url(#card)" stroke="#34506f"/>
+      <circle cx="850" cy="228" r="17" fill="#f4c76a"/>
+      <text x="850" y="234" text-anchor="middle" fill="#07101f" font-size="16" font-weight="700">4</text>
+      <text x="844" y="278" fill="#f4f8ff" font-size="25" font-weight="700">音乐</text>
+      <text x="844" y="312" fill="#b9c8db" font-size="17">只承担一个任务</text>
+      <text x="844" y="338" fill="#b9c8db" font-size="17">不盖住字头</text>
+    </g>
+    <line x1="1034" y1="288" x2="1062" y2="288" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <g>
+      <rect x="1072" y="196" width="144" height="184" rx="18" fill="#153a39" stroke="#3f8c7d"/>
+      <circle cx="1102" cy="228" r="17" fill="#6ee7c8"/>
+      <text x="1102" y="234" text-anchor="middle" fill="#07101f" font-size="16" font-weight="700">5</text>
+      <text x="1096" y="278" fill="#f4f8ff" font-size="25" font-weight="700">复查</text>
+      <text x="1096" y="312" fill="#b9c8db" font-size="16">有声 · 静音</text>
+      <text x="1096" y="338" fill="#b9c8db" font-size="16">仅声音</text>
+    </g>
+
+    <rect x="64" y="424" width="552" height="194" rx="18" fill="#17273d" stroke="#3b4e68"/>
+    <text x="92" y="464" fill="#f4c76a" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="21" font-weight="700">退回规则</text>
+    <path d="M94 506 H152 L176 530 L152 554 H94 Z" fill="#f4c76a" opacity="0.16" stroke="#f4c76a"/>
+    <text x="135" y="537" text-anchor="middle" fill="#f4c76a" font-size="18" font-weight="700">故障</text>
+    <text x="202" y="516" fill="#f4f8ff" font-size="19">音乐盖住辅音 → 退音乐</text>
+    <text x="202" y="551" fill="#f4f8ff" font-size="19">切点房间中断 → 退环境声</text>
+    <text x="202" y="586" fill="#f4f8ff" font-size="19">台词听不清 → 退对白</text>
+
+    <rect x="640" y="424" width="576" height="194" rx="18" fill="#17273d" stroke="#3b4e68"/>
+    <text x="668" y="464" fill="#6ee7c8" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="21" font-weight="700">三遍复查</text>
+    <g>
+      <circle cx="690" cy="516" r="20" fill="#244a55"/>
+      <text x="690" y="522" text-anchor="middle" fill="#6ee7c8" font-size="17" font-weight="700">1</text>
+      <text x="722" y="510" fill="#f4f8ff" font-size="18">闭眼听</text>
+      <text x="722" y="536" fill="#a9bad0" font-size="16">人物、地点、动作、顺序</text>
+    </g>
+    <g>
+      <circle cx="952" cy="516" r="20" fill="#244a55"/>
+      <text x="952" y="522" text-anchor="middle" fill="#6ee7c8" font-size="17" font-weight="700">2</text>
+      <text x="984" y="510" fill="#f4f8ff" font-size="18">只看画面</text>
+      <text x="984" y="536" fill="#a9bad0" font-size="16">口型与动作同步</text>
+    </g>
+    <g>
+      <circle cx="690" cy="576" r="20" fill="#244a55"/>
+      <text x="690" y="582" text-anchor="middle" fill="#6ee7c8" font-size="17" font-weight="700">3</text>
+      <text x="722" y="570" fill="#f4f8ff" font-size="18">正常观看</text>
+      <text x="722" y="596" fill="#a9bad0" font-size="16">记录想调音量的时间码</text>
+    </g>
+  </g>
+  <line x1="64" y1="660" x2="1216" y2="660" stroke="#2b4059"/>
+  <text x="64" y="692" fill="#71869f" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15">TVCN 原创流程图 · 不是实测界面或统一参数</text>
+  <text x="1216" y="692" text-anchor="end" fill="#71869f" font-family="Arial, sans-serif" font-size="15">DIAGRAM / SOUND</text>
+</svg>

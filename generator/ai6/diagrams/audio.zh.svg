@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">对白口型与四轨混音关系图</title>
+  <desc id="desc">台词 CSV 锁定角色文本情绪和时间，生成对白 WAV 并驱动口型。环境动作音乐三条轨随后叠加到对白轨，原生参考音保持静音。最终混音经过响度真峰值和手机外放验收，导出成片与对白环境音效音乐分轨。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#111d33"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#67e8f9"/></marker>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <g font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+    <text x="64" y="58" fill="#67e8f9" font-size="18" font-weight="700" letter-spacing="3">AUDIO / 声音顺序</text>
+    <text x="64" y="108" fill="#f8fafc" font-size="38" font-weight="750">先让对白成立，再让声音有层次</text>
+    <text x="64" y="142" fill="#a8b5ca" font-size="18">台词 CSV → DX 对白 → 口型；AMB / FX / MX 随后叠加 → 实测响度与听感 QC</text>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="184" width="260" height="138" rx="18"/>
+      <rect x="364" y="184" width="260" height="138" rx="18"/>
+      <rect x="664" y="184" width="260" height="138" rx="18"/>
+      <rect x="964" y="184" width="252" height="138" rx="18"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="88" y="214">01 / 文本</text><text x="388" y="214">02 / 第一层</text><text x="688" y="214">03 / 音画</text><text x="988" y="214">04 / 约束</text></g>
+    <g fill="#f8fafc" font-size="25" font-weight="700"><text x="88" y="251">台词 CSV</text><text x="388" y="251">DX 对白轨</text><text x="688" y="251">口型处理</text><text x="988" y="251">侧脸 / 遮挡</text></g>
+    <g fill="#a8b5ca" font-size="16"><text x="88" y="281">镜号 · 角色 · 情绪</text><text x="388" y="281">WAV 48kHz · 先独奏 QC</text><text x="688" y="281">按实际 WAV 起止对齐</text><text x="988" y="281">先改分镜，不硬修</text></g>
+    <g stroke="#67e8f9" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M324 253 H355"/><path d="M624 253 H655"/><path d="M924 253 H955"/></g>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="394" width="260" height="128" rx="18"/>
+      <rect x="364" y="394" width="260" height="128" rx="18"/>
+      <rect x="664" y="394" width="260" height="128" rx="18"/>
+      <rect x="964" y="394" width="252" height="128" rx="18"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="88" y="424">A2 / AMB</text><text x="388" y="424">A3 / FX</text><text x="688" y="424">A4 / MX</text><text x="988" y="424">A5 / REF</text></g>
+    <g fill="#f8fafc" font-size="25" font-weight="700"><text x="88" y="461">环境底噪</text><text x="388" y="461">动作音效</text><text x="688" y="461">音乐</text><text x="988" y="461">原生参考音</text></g>
+    <g fill="#a8b5ca" font-size="16"><text x="88" y="491">跨镜头连续，不断层</text><text x="388" y="491">对准画面事件</text><text x="688" y="491">最后加入，对白 duck</text><text x="988" y="491">静音，避免双对白</text></g>
+    <g stroke="#67e8f9" stroke-width="2.5" fill="none" marker-end="url(#arrow)"><path d="M194 322 V385"/><path d="M494 322 V385"/><path d="M794 322 V385"/><path d="M1090 322 V385"/></g>
+
+    <rect x="64" y="568" width="1152" height="84" rx="18" fill="#182b43" stroke="#37506f"/>
+    <text x="92" y="600" fill="#f8fafc" font-size="20" font-weight="750">最终混音 → 完整文件实测 + 手机外放 / 耳机 → 成片与四条分轨</text>
+    <text x="92" y="631" fill="#67e8f9" font-size="16">项目起点：-14 LUFS integrated · true peak ≤ -1 dBTP · 未测量写“待测”</text>
+    <text x="790" y="631" fill="#a8b5ca" font-size="15">DX / AMB / FX / MX 同起点导出</text>
+    <path d="M324 522 V548 H640 V559" stroke="#67e8f9" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+    <path d="M624 522 V548 H640" stroke="#67e8f9" stroke-width="2.5" fill="none"/>
+    <path d="M924 522 V548 H640" stroke="#67e8f9" stroke-width="2.5" fill="none"/>
+    <text x="64" y="690" fill="#71829b" font-size="14">TVCN 原创编辑流程示意 · 响度为项目目标，非实测结果</text>
+  </g>
+</svg>

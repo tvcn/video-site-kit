@@ -1,28 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="AI 版权不清">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / METHOD CARD</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">331 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="330" fill="#f3efe7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="68" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">AI 版权不清</tspan></text>
-<text x="72" y="424.8" fill="#f3efe7" fill-opacity=".62" font-family="ui-sans-serif,system-ui,sans-serif" font-size="24" letter-spacing="-.3"><tspan x="72" dy="0">AI Rights Are Unclear</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">METHOD-AI-RIGHTS</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">现场手册 / FIELD NOTE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+<title>六项证据齐了才商用</title>
+<desc>本页是流程核对，不提供法律意见 任一关口缺证据就暂停交付，让权利方重新确认，不以猜测代替。</desc>
+<rect width="1280" height="720" fill="#f4f1eb"/><rect width="1280" height="8" fill="#3d6d8a"/>
+<text x="54" y="54" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" fill="#3d6d8a" letter-spacing="2">TVCN / BATCH 06 / ORIGINAL DIAGRAM</text>
+<text x="54" y="110" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="31" font-weight="700" fill="#171513">六项证据齐了才商用</text>
+<text x="54" y="145" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" fill="#59605c">本页是流程核对，不提供法律意见</text>
+<rect x="54" y="172" width="360" height="202" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".22"/><text x="74" y="212" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="21" font-weight="700" fill="#171513">输入端</text><text x="74" y="250" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">原始素材来源</text><text x="74" y="282" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">生成工具版本</text><text x="74" y="314" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">提示与参数</text><text x="74" y="346" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">可导出记录</text><text x="74" y="348" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#bf4f2a">不清楚就暂停</text>
+<rect x="460" y="172" width="360" height="202" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".22"/><text x="480" y="212" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="21" font-weight="700" fill="#171513">人物端</text><text x="480" y="250" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">肖像与声音授权</text><text x="480" y="282" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">使用地域和期限</text><text x="480" y="314" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">员工与第三方素材</text><text x="480" y="346" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">撤回联系窗口</text><text x="480" y="348" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#bf4f2a">同意范围必须落到成品</text>
+<rect x="866" y="172" width="360" height="202" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".22"/><text x="886" y="212" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="21" font-weight="700" fill="#171513">商用端</text><text x="886" y="250" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">服务条款范围</text><text x="886" y="282" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">训练与许可声明</text><text x="886" y="314" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">署名与标识</text><text x="886" y="346" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="17" fill="#4e4942">渠道与证据归档</text><text x="886" y="348" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#bf4f2a">披露与权利分别核对</text>
+<path d="M414 273 H454" stroke="#bf4f2a" stroke-width="3"/><path d="M820 273 H860" stroke="#bf4f2a" stroke-width="3"/>
+<rect x="54" y="430" width="178" height="94" rx="12" fill="#e8eef2" stroke="#171513" stroke-opacity=".16"/><text x="68" y="464" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#171513">输入</text><text x="68" y="495" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#4e4942">可追溯</text>
+<rect x="252" y="430" width="178" height="94" rx="12" fill="#e8eef2" stroke="#171513" stroke-opacity=".16"/><text x="266" y="464" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#171513">肖像</text><text x="266" y="495" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#4e4942">有授权</text>
+<rect x="450" y="430" width="178" height="94" rx="12" fill="#e8eef2" stroke="#171513" stroke-opacity=".16"/><text x="464" y="464" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#171513">声音</text><text x="464" y="495" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#4e4942">有授权</text>
+<rect x="648" y="430" width="178" height="94" rx="12" fill="#e8eef2" stroke="#171513" stroke-opacity=".16"/><text x="662" y="464" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#171513">条款</text><text x="662" y="495" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#4e4942">可商用</text>
+<rect x="846" y="430" width="178" height="94" rx="12" fill="#e8eef2" stroke="#171513" stroke-opacity=".16"/><text x="860" y="464" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#171513">范围</text><text x="860" y="495" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#4e4942">渠道期限</text>
+<rect x="1044" y="430" width="178" height="94" rx="12" fill="#e8eef2" stroke="#171513" stroke-opacity=".16"/><text x="1058" y="464" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" font-weight="700" fill="#171513">披露</text><text x="1058" y="495" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="15" fill="#4e4942">按规定</text>
+<text x="54" y="568" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="20" font-weight="700" fill="#171513">核查路径</text>
+<rect x="54" y="586" width="1172" height="64" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+<text x="74" y="625" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="18" fill="#171513">任一关口缺证据就暂停交付，让权利方重新确认，不以猜测代替。</text>
+<text x="54" y="684" font-family="'Noto Sans SC','Microsoft YaHei',sans-serif" font-size="14" fill="#6f675d">原创教学示意，不是实拍或产品实测</text>
 </svg>

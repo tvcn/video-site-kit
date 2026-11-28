@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Screen size, viewing distance and UI crop relationships</title>
+  <desc id="desc">Diagonal and resolution calculate pixel density and physical dimensions; distance and subject fraction calculate angle; UI overlays reduce visible area.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f3f7fb}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.title{font:700 34px sans-serif;fill:#0f172a}.sub{font:400 19px sans-serif;fill:#475569}.head{font:700 22px sans-serif;fill:#0f172a}.body{font:400 18px sans-serif;fill:#334155}.mono{font:400 19px monospace;fill:#1d4ed8}.line{stroke:#64748b;stroke-width:3;fill:none}.tag{font:700 16px sans-serif;fill:#1d4ed8}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <text x="64" y="66" class="title">Calculate geometry before framing</text>
+  <text x="64" y="102" class="sub">Inches and PPI are not quality scores; viewing distance changes apparent subject size</text>
+  <rect x="64" y="145" width="302" height="242" rx="18" class="card"/>
+  <text x="88" y="184" class="tag">INPUTS</text>
+  <text x="88" y="224" class="head">Measure four values</text>
+  <text x="88" y="261" class="body">Diagonal d (inches)</text>
+  <text x="88" y="294" class="body">Pixel width and height</text>
+  <text x="88" y="327" class="body">Viewing distance D (cm)</text>
+  <text x="88" y="360" class="body">Subject height fraction f</text>
+  <path d="M366 266 H424" class="line" marker-end="url(#arrow)"/>
+  <rect x="424" y="145" width="370" height="76" rx="16" class="card"/>
+  <text x="448" y="178" class="head">Pixel density</text>
+  <text x="448" y="205" class="mono">PPI = √(Wpx²+Hpx²) / d</text>
+  <rect x="424" y="239" width="370" height="76" rx="16" class="card"/>
+  <text x="448" y="272" class="head">Physical screen</text>
+  <text x="448" y="299" class="mono">16:9: Hs = d×2.54×9/√337</text>
+  <rect x="424" y="333" width="370" height="76" rx="16" class="card"/>
+  <text x="448" y="366" class="head">Subject angle</text>
+  <text x="448" y="393" class="mono">θ = 2atan(f×Hs / 2D)</text>
+  <path d="M794 370 H850" class="line" marker-end="url(#arrow)"/>
+  <rect x="850" y="145" width="366" height="264" rx="18" fill="#e0edff" stroke="#2563eb" stroke-width="2"/>
+  <text x="874" y="184" class="tag">OUTPUTS</text>
+  <text x="874" y="224" class="head">Compare target devices</text>
+  <text x="874" y="262" class="body">Same θ: equal apparent size</text>
+  <text x="874" y="295" class="body">Different D: recalculate f</text>
+  <text x="874" y="328" class="body">UI overlay: recalculate area</text>
+  <text x="874" y="361" class="body">Only then crop or re-edit</text>
+  <rect x="64" y="464" width="1152" height="184" rx="18" class="card"/>
+  <text x="88" y="503" class="head">UI-visible area example: 1080 × 2400</text>
+  <rect x="88" y="530" width="174" height="92" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="111" y="564" class="body">Top 180 px</text>
+  <text x="111" y="594" class="body">Bottom 300 px</text>
+  <path d="M280 576 H342" class="line" marker-end="url(#arrow)"/>
+  <text x="366" y="562" class="mono">Visible H = 2400 − 180 − 300 = 1440 px</text>
+  <text x="366" y="602" class="body">60% height remains; subject and captions must fit</text>
+</svg>

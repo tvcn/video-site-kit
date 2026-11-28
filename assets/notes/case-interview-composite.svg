@@ -1,12 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="访谈案例：四十五分钟一个人">
-<rect width="1280" height="720" fill="#f2eee6"/>
-<rect x="48" y="40" width="1184" height="640" fill="none" stroke="#d9d1c3" stroke-width="2"/>
-<text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">FIELD CASE / TVCN</text>
-<text x="96" y="132" font-family="Georgia, serif" font-size="42" fill="#1e2a24">访谈案例：四十五分钟一个人</text>
-<text x="620" y="132" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">CONDITION → ACTION → ACCEPTANCE</text>
-<rect x="96" y="260" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">01  任务</text><path d="M306 346 L306 380" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="380" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">02  限制</text><path d="M306 466 L306 500" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="500" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">03  结果</text>
-<text x="620" y="446" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">ONE VARIABLE AT A TIME</text>
-<text x="620" y="480" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">WRITE THE FAILURE DOWN</text>
-<text x="620" y="514" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">REPEAT WITH THE NEXT PERSON</text>
-<text x="96" y="646" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · FIELD NOTE · 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">访谈问题链、隐私门与双机记录</title>
+  <desc id="desc">七段问题共四十五分钟，从当前工作到收尾。授权在开录前确认，隐私与事实门位于采集和剪辑之间。A B 双机连续记录，声音主备分离。</desc>
+  <rect width="1280" height="720" fill="#f3efe7"/>
+  <rect x="40" y="36" width="1200" height="648" rx="22" fill="#fffdf8" stroke="#d9d1c3" stroke-width="2"/>
+  <text x="80" y="82" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18" letter-spacing="3" fill="#9a3b2e">INTERVIEW / PERMISSION BEFORE EDIT</text>
+  <text x="80" y="132" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700" fill="#1e2a24">七段问题链，双机不打断，授权先于剪辑</text>
+  <text x="80" y="168" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="20" fill="#6f6a60">教学设定：45 分钟记录 → 隐私与事实门 → 8 分钟成片</text>
+
+  <text x="80" y="214" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#9a3b2e">01 / 问题链：每段要一个具体证据</text>
+  <rect x="80" y="232" width="150" height="92" rx="12" fill="#e7eee8"/>
+  <rect x="230" y="232" width="190" height="92" rx="12" fill="#dce7df"/>
+  <rect x="420" y="232" width="190" height="92" rx="12" fill="#dce7df"/>
+  <rect x="610" y="232" width="190" height="92" rx="12" fill="#f1e3d8"/>
+  <rect x="800" y="232" width="190" height="92" rx="12" fill="#dce7df"/>
+  <rect x="990" y="232" width="100" height="92" rx="12" fill="#e9e5ef"/>
+  <rect x="1090" y="232" width="110" height="92" rx="12" fill="#1e2a24"/>
+  <text x="96" y="267" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#1e2a24">Q1 当前</text>
+  <text x="96" y="299" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="16" fill="#4e5b53">5 min · 对象</text>
+  <text x="246" y="267" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#1e2a24">Q2 过程</text>
+  <text x="246" y="299" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="16" fill="#4e5b53">7 min · 步骤</text>
+  <text x="436" y="267" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#1e2a24">Q3 选择</text>
+  <text x="436" y="299" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="16" fill="#4e5b53">8 min · 替代</text>
+  <text x="626" y="267" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#1e2a24">Q4 失败</text>
+  <text x="626" y="299" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="16" fill="#4e5b53">8 min · 代价</text>
+  <text x="816" y="267" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="700" fill="#1e2a24">Q5 方法</text>
+  <text x="816" y="299" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="16" fill="#4e5b53">7 min · 改变</text>
+  <text x="1002" y="267" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#1e2a24">Q6 复盘</text>
+  <text x="1002" y="299" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15" fill="#4e5b53">7 min · 判断</text>
+  <text x="1104" y="267" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#fffdf8">Q7 收尾</text>
+  <text x="1104" y="299" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15" fill="#dce7df">3 min · 更正</text>
+
+  <path d="M640 340 V382" stroke="#9a3b2e" stroke-width="4"/>
+  <path d="M628 372 L640 384 L652 372" fill="none" stroke="#9a3b2e" stroke-width="4"/>
+  <rect x="160" y="388" width="960" height="86" rx="16" fill="#9a3b2e"/>
+  <text x="192" y="423" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="23" font-weight="700" fill="#fffdf8">02 / 隐私与事实门：按时间码删除、改写或保留</text>
+  <text x="192" y="455" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18" fill="#f8e7df">身份 · 第三方信息 · 屏幕与文件 · 暂停 / 撤回 · 最终确认</text>
+
+  <text x="80" y="518" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#9a3b2e">03 / 连续采集与独立备份</text>
+  <rect x="80" y="536" width="352" height="98" rx="14" fill="#1e2a24"/>
+  <rect x="456" y="536" width="352" height="98" rx="14" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/>
+  <rect x="832" y="536" width="368" height="98" rx="14" fill="#e7eee8"/>
+  <text x="104" y="572" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="23" font-weight="700" fill="#fffdf8">A 机 / 35 mm 中景</text>
+  <text x="104" y="608" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="17" fill="#dce7df">45 分钟不中断</text>
+  <text x="480" y="572" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="23" font-weight="700" fill="#1e2a24">B 机 / 50 mm 近景</text>
+  <text x="480" y="608" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="17" fill="#4e5b53">持续覆盖 + 独立备份声</text>
+  <text x="856" y="572" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700" fill="#1e2a24">主录音 + B 机备份</text>
+  <text x="856" y="608" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="17" fill="#4e5b53">25 fps 下同步 ≤ 1 帧</text>
+  <text x="80" y="670" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15" fill="#6f6a60">TVCN 原创教学示意 · 时间为设定；授权与隐私须按实际项目确认</text>
 </svg>

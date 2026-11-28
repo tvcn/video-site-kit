@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Product ad: from product truth to an acceptable final cut</title>
+  <desc id="desc">Product references and the truth table feed keyframes and three-shot candidates. Only after product identity passes can approved package artwork be composited onto a clean plate, followed by claim review and export. Identity failures return to more references, simpler motion, or live action.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f7fb}.panel{fill:#fff;stroke:#d7e0eb;stroke-width:2}.head{fill:#10233f;font:700 34px Arial,sans-serif}.sub{fill:#52647b;font:18px Arial,sans-serif}.box{fill:#fff;stroke:#b9c8da;stroke-width:2}.gate{fill:#e9f7f2;stroke:#16836b;stroke-width:3}.num{fill:#2463a7;font:700 16px Arial,sans-serif}.bt{fill:#172b45;font:700 20px Arial,sans-serif}.bs{fill:#53667e;font:16px Arial,sans-serif}.small{fill:#344a65;font:16px Arial,sans-serif}.label{fill:#8b3a2f;font:700 16px Arial,sans-serif}.arrow{fill:none;stroke:#2463a7;stroke-width:3;marker-end:url(#arrow)}.back{fill:none;stroke:#b24a3c;stroke-width:3;stroke-dasharray:8 6;marker-end:url(#back-arrow)}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#2463a7"/></marker>
+    <marker id="back-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#b24a3c"/></marker>
+  </defs>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="head" x="60" y="58">Product ad: lock identity before adding package text</text>
+  <text class="sub" x="60" y="96">Same package version → same lighting → same truth table; never hide identity drift with subtitles</text>
+  <text class="small" x="60" y="140">Normal production path</text>
+  <line class="arrow" x1="210" y1="134" x2="270" y2="134"/>
+  <text class="small" x="290" y="140">Failure return</text>
+  <line class="back" x1="415" y1="134" x2="475" y2="134"/>
+
+  <rect class="box" x="60" y="180" width="200" height="150" rx="14"/>
+  <text class="num" x="82" y="210">01 · INPUT</text>
+  <text class="bt" x="82" y="244">References + truth</text>
+  <text class="bs" x="82" y="275">REF-P1–P4, one version</text>
+  <text class="bs" x="82" y="302">Shape / label / material</text>
+
+  <rect class="box" x="300" y="180" width="200" height="150" rx="14"/>
+  <text class="num" x="322" y="210">02 · PLAN</text>
+  <text class="bt" x="322" y="244">Keyframes + takes</text>
+  <text class="bs" x="322" y="275">Macro / pick up / hold</text>
+  <text class="bs" x="322" y="302">A/B/C per shot; keep one</text>
+
+  <rect class="gate" x="540" y="180" width="200" height="150" rx="14"/>
+  <text class="num" x="562" y="210" fill="#16836b">03 · HARD GATE</text>
+  <text class="bt" x="562" y="244">Product identity QC</text>
+  <text class="bs" x="562" y="275">Outline / label / logo</text>
+  <text class="bs" x="562" y="302">Material / color continuity</text>
+
+  <rect class="box" x="780" y="180" width="200" height="150" rx="14"/>
+  <text class="num" x="802" y="210">04 · COMPOSITE</text>
+  <text class="bt" x="802" y="244">Clean plate → text</text>
+  <text class="bs" x="802" y="275">Approved LBL-MASTER</text>
+  <text class="bs" x="802" y="302">Track / corner-pin</text>
+
+  <rect class="box" x="1020" y="180" width="200" height="150" rx="14"/>
+  <text class="num" x="1042" y="210">05 · RELEASE</text>
+  <text class="bt" x="1042" y="244">Check claim; export</text>
+  <text class="bs" x="1042" y="275">Separate label and captions</text>
+  <text class="bs" x="1042" y="302">Re-capture three QC frames</text>
+
+  <path class="arrow" d="M260 255 H296"/>
+  <path class="arrow" d="M500 255 H536"/>
+  <path class="arrow" d="M740 255 H776"/>
+  <path class="arrow" d="M980 255 H1016"/>
+  <path class="back" d="M540 310 V386 H400 V334"/>
+  <text class="label" x="416" y="374">Identity fails: add refs / reduce motion / shoot real</text>
+  <text class="small" x="60" y="415">Only bad package text with a stable product plane may go to compositing; bad identity returns immediately.</text>
+
+  <rect class="panel" x="60" y="452" width="550" height="208" rx="14"/>
+  <text class="bt" x="84" y="486">Align references and final frames by fixed IDs</text>
+  <text class="small" x="84" y="520">REF-P1 front → outline, shoulder, label top edge</text>
+  <text class="small" x="84" y="550">REF-P3 detail → text area, logo direction, required fields</text>
+  <text class="small" x="84" y="580">FINAL 01.5 / 06.0 / 12.0s → re-capture from the export</text>
+  <text class="small" x="84" y="616">Write: match / mismatch / unclear + visible evidence</text>
+  <text class="bs" x="84" y="644">Never substitute a generation preview for a final frame</text>
+
+  <rect class="panel" x="640" y="452" width="580" height="208" rx="14"/>
+  <text class="bt" x="664" y="486">Three composite layers: do not hide one with another</text>
+  <rect x="664" y="510" width="150" height="52" rx="8" fill="#eef4fb" stroke="#b9c8da"/>
+  <text class="small" x="682" y="542">Clean product plate</text>
+  <rect x="854" y="510" width="150" height="52" rx="8" fill="#eef4fb" stroke="#b9c8da"/>
+  <text class="small" x="872" y="542">Product-plane warp</text>
+  <rect x="1044" y="510" width="150" height="52" rx="8" fill="#e9f7f2" stroke="#16836b"/>
+  <text class="small" x="1062" y="542">Approved label art</text>
+  <path class="arrow" d="M814 536 H850"/>
+  <path class="arrow" d="M1004 536 H1040"/>
+  <text class="small" x="664" y="596">Selling-point captions use a separate layer: one verified fact</text>
+  <text class="small" x="664" y="626">Inspect actual frames; log rights, label area, and drift</text>
+  <text class="bs" x="664" y="648">Workflow illustration, not a measured model output</text>
+</svg>

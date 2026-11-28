@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">封面检查：从母版比例到小样辨识与裁切</title>
+  <desc id="desc">左侧展示 1280×720 母版按 200÷1280 缩成 200 像素宽小样。中间用 16:9、1:1、9:16 裁切框说明主体边界。右侧列出两秒辨识问题和发布前检查；底部提醒参考边距不是平台规范。</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#bf4f2a"/>
+  <text x="54" y="54" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / THUMBNAIL / SCALE AND CROP</text>
+  <text x="54" y="112" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="700">先锁主体，再让尺寸说话</text>
+  <text x="54" y="150" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18">1280×720 母版 → 200 像素宽黑白稿 → 当前发布裁切 → 实际列表验收</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#bf4f2a"/></marker>
+  </defs>
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+    <text x="54" y="202" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">01 / MASTER</text>
+    <rect x="54" y="222" width="356" height="200" rx="12" fill="#d7d0c4" stroke="#171513" stroke-width="2"/>
+    <rect x="54" y="222" width="356" height="156" rx="12" fill="#32483f"/>
+    <path d="M54 356 L140 290 L216 344 L292 274 L410 356 V378 H54 Z" fill="#6f8b7c"/>
+    <circle cx="164" cy="284" r="34" fill="#f0d2b6"/>
+    <path d="M108 378 Q116 306 164 306 Q216 306 226 378 Z" fill="#bf4f2a"/>
+    <path d="M142 344 L178 320 L214 344" fill="none" stroke="#f4f1eb" stroke-width="7" stroke-linecap="round"/>
+    <rect x="183" y="226" width="224" height="148" fill="none" stroke="#f4f1eb" stroke-width="2" stroke-dasharray="8 6"/>
+    <text x="68" y="246" fill="#fffdf8" font-family="Consolas,monospace" font-size="14">1280 × 720</text>
+    <rect x="54" y="378" width="356" height="44" fill="#171513"/>
+    <text x="68" y="406" fill="#f4f1eb" font-size="16">主体边界：x 470–810 / y 140–580</text>
+
+    <line x1="422" y1="320" x2="486" y2="320" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <text x="450" y="296" text-anchor="middle" fill="#bf4f2a" font-family="Consolas,monospace" font-size="13">×0.15625</text>
+
+    <text x="510" y="202" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">02 / SMALL PROOF</text>
+    <rect x="510" y="222" width="200" height="112.5" rx="8" fill="#32483f" stroke="#171513" stroke-width="2"/>
+    <path d="M510 306 L553 272 L584 298 L615 264 L710 306 V326 H510 Z" fill="#9baaa2"/>
+    <circle cx="572" cy="266" r="12" fill="#f4f1eb"/>
+    <path d="M548 326 Q552 288 572 288 Q596 288 600 326 Z" fill="#bf4f2a"/>
+    <text x="524" y="246" fill="#fffdf8" font-family="Consolas,monospace" font-size="12">200 px wide</text>
+    <rect x="510" y="352" width="200" height="70" rx="10" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="526" y="380" fill="#171513" font-size="16" font-weight="700">不看字，先认轮廓</text>
+    <text x="526" y="406" fill="#514b43" font-size="14">小样约 200×112.5 像素</text>
+
+    <text x="750" y="202" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">03 / CROPS</text>
+    <rect x="750" y="222" width="150" height="200" rx="10" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <rect x="774" y="246" width="102" height="102" fill="#e9efe7" stroke="#47624f" stroke-width="2"/>
+    <circle cx="825" cy="282" r="13" fill="#32483f"/>
+    <path d="M797 328 Q800 292 825 292 Q850 292 853 328 Z" fill="#bf4f2a"/>
+    <text x="825" y="376" text-anchor="middle" fill="#171513" font-size="16" font-weight="700">1:1 / 720×720</text>
+    <text x="825" y="402" text-anchor="middle" fill="#514b43" font-size="13">x=280–1000</text>
+
+    <rect x="922" y="222" width="126" height="200" rx="10" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <rect x="957" y="240" width="56" height="100" fill="#e9efe7" stroke="#47624f" stroke-width="2"/>
+    <circle cx="985" cy="274" r="11" fill="#32483f"/>
+    <path d="M963 322 Q965 286 985 286 Q1005 286 1007 322 Z" fill="#bf4f2a"/>
+    <text x="985" y="376" text-anchor="middle" fill="#171513" font-size="16" font-weight="700">9:16 / 405×720</text>
+    <text x="985" y="402" text-anchor="middle" fill="#514b43" font-size="13">x≈437.5–842.5</text>
+
+    <rect x="1070" y="222" width="156" height="200" rx="10" fill="#171513"/>
+    <text x="1088" y="252" fill="#e8a18b" font-family="Consolas,monospace" font-size="13" font-weight="700">MARGIN</text>
+    <text x="1088" y="288" fill="#f4f1eb" font-size="16"><tspan x="1088" dy="0">8% 仅为参考</tspan><tspan x="1088" dy="27">母版约 102×58</tspan><tspan x="1088" dy="27">界面遮挡另测</tspan></text>
+    <text x="1088" y="382" fill="#c9c1b5" font-size="13">不是平台安全区</text>
+
+    <rect x="54" y="462" width="740" height="154" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="78" y="498" fill="#171513" font-size="19" font-weight="700">两秒无提示复述，而不是问“哪个好看”</text>
+    <text x="78" y="536" fill="#bf4f2a" font-size="17" font-weight="700">01 看到谁或什么？</text>
+    <text x="410" y="536" fill="#bf4f2a" font-size="17" font-weight="700">02 正在发生什么？</text>
+    <text x="78" y="574" fill="#bf4f2a" font-size="17" font-weight="700">03 以为正片讲什么？</text>
+    <text x="410" y="574" fill="#514b43" font-size="15">逐字记录；无测试就留空</text>
+
+    <rect x="818" y="462" width="408" height="154" rx="14" fill="#e9efe7" stroke="#47624f" stroke-width="2"/>
+    <text x="842" y="498" fill="#171513" font-size="19" font-weight="700">发布前四项验收</text>
+    <text x="842" y="534" fill="#514b43" font-size="16"><tspan x="842" dy="0">当前规格 · 实际裁切</tspan><tspan x="842" dy="28">正片承诺有时间码 · 权利已确认</tspan></text>
+  </g>
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".16"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">TVCN 原创尺寸示意 · 虚构母版 · 不是平台界面或实测截图</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">喜好、辨识与流量不能互相替代</text>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Storyboard task map: fifteen fields drive sixteen executable rows</title>
+  <desc id="desc">An accepted script enters a fifteen-field storyboard grouped into content, craft, routing and tracking. Each row is generated with a candidate model and references, then updated with real status. Only accepted select or final rows reach editing. The lower bar allocates sixteen shots as one plus three plus six plus three plus three across ninety seconds.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#8fe3c2"/></marker>
+    <style>
+      .bg{fill:#0d1513}.panel{fill:#15211e;stroke:#2e443d}.card{fill:#182823;stroke:#3b5b50}.accent{fill:#8fe3c2}.muted{fill:#a8bdb5}.text{fill:#f2f6f4}.small{font-size:15px}.body{font-size:18px}.label{font-size:14px;font-weight:700;letter-spacing:2px}.title{font-size:32px;font-weight:700}.sub{font-size:18px}.flow{fill:none;stroke:#8fe3c2;stroke-width:3;marker-end:url(#arrow)}text{font-family:Inter,"Segoe UI",Arial,sans-serif}
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="label accent" x="56" y="48">DRAMA STORYBOARD / TASK MAP</text>
+  <text class="title text" x="56" y="94">How 15 fields control 16 rows of generation and selection</text>
+  <text class="sub muted" x="56" y="130">The script supplies facts; the storyboard adds craft, references and tracking; only accepted select/final rows reach edit.</text>
+
+  <rect class="card" x="56" y="170" width="214" height="136" rx="16"/>
+  <text class="label accent" x="78" y="202">01 / UPSTREAM</text>
+  <text class="body text" x="78" y="238">Frozen script</text>
+  <text class="small muted" x="78" y="269">S01–S16 + fact table</text>
+  <text class="small muted" x="78" y="294">90s + fixed dialogue</text>
+
+  <path class="flow" d="M274 238 H292"/>
+  <rect class="card" x="298" y="170" width="214" height="136" rx="16"/>
+  <text class="label accent" x="320" y="202">02 / PLAN</text>
+  <text class="body text" x="320" y="238">16 rows × 15 fields</text>
+  <text class="small muted" x="320" y="269">Content, craft, route, track</text>
+  <text class="small muted" x="320" y="294">Planning state todo / T00</text>
+
+  <path class="flow" d="M516 238 H534"/>
+  <rect class="card" x="540" y="170" width="214" height="136" rx="16"/>
+  <text class="label accent" x="562" y="202">03 / ROUTE</text>
+  <text class="body text" x="562" y="238">Candidate + refs</text>
+  <text class="small muted" x="562" y="269">At most 3 references per row</text>
+  <text class="small muted" x="562" y="294">Fallback for hard actions</text>
+
+  <path class="flow" d="M758 238 H776"/>
+  <rect class="card" x="782" y="170" width="214" height="136" rx="16"/>
+  <text class="label accent" x="804" y="202">04 / PRODUCE</text>
+  <text class="body text" x="804" y="238">Generate row by row</text>
+  <text class="small muted" x="804" y="269">Never overwrite a take</text>
+  <text class="small muted" x="804" y="294">Keep the reason for fail</text>
+
+  <path class="flow" d="M1000 238 H1018"/>
+  <rect class="card" x="1024" y="170" width="200" height="136" rx="16"/>
+  <text class="label accent" x="1046" y="202">05 / HANDOFF</text>
+  <text class="body text" x="1046" y="238">select / final</text>
+  <text class="small muted" x="1046" y="269">Check continuity per row</text>
+  <text class="small muted" x="1046" y="294">No failed takes in edit</text>
+
+  <text class="label accent" x="56" y="356">FIELD GROUPS / EACH ROW ANSWERS WHAT, HOW, WITH WHAT AND HOW TO TRACK</text>
+
+  <rect class="panel" x="56" y="378" width="274" height="160" rx="14"/>
+  <text class="body accent" x="78" y="414">Content · 5 fields</text>
+  <text class="small text" x="78" y="448">shot_id · scene · start</text>
+  <text class="small text" x="78" y="477">duration · subject</text>
+  <text class="small muted" x="78" y="511">Lock ID, time and subject</text>
+
+  <rect class="panel" x="354" y="378" width="274" height="160" rx="14"/>
+  <text class="body accent" x="376" y="414">Craft · 5 fields</text>
+  <text class="small text" x="376" y="448">shot_size · action · dialogue</text>
+  <text class="small text" x="376" y="477">camera · light</text>
+  <text class="small muted" x="376" y="511">Turn information into action</text>
+
+  <rect class="panel" x="652" y="378" width="274" height="160" rx="14"/>
+  <text class="body accent" x="674" y="414">Routing · 2 fields</text>
+  <text class="small text" x="674" y="448">model · refs</text>
+  <text class="small muted" x="674" y="480">Candidate + real reference files</text>
+  <text class="small muted" x="674" y="511">No success or access promise</text>
+
+  <rect class="panel" x="950" y="378" width="274" height="160" rx="14"/>
+  <text class="body accent" x="972" y="414">Tracking · 3 fields</text>
+  <text class="small text" x="972" y="448">status · take · notes</text>
+  <text class="small muted" x="972" y="480">State, take, risk and next step</text>
+  <text class="small muted" x="972" y="511">Reproducible fails, filterable edit</text>
+
+  <text class="label accent" x="56" y="584">90-SECOND SHOT BUDGET / NUMBERS ARE SHOTS, NOT GENERATED TAKES</text>
+  <rect x="56" y="604" width="26.13" height="42" fill="#244b40"/>
+  <rect x="82.13" y="604" width="78.4" height="42" fill="#2d6655"/>
+  <rect x="160.53" y="604" width="156.8" height="42" fill="#3c8570"/>
+  <rect x="317.33" y="604" width="78.4" height="42" fill="#56a68c"/>
+  <rect x="395.73" y="604" width="78.4" height="42" fill="#77c9ac"/>
+  <text class="small text" x="56" y="670">Hook S01 · 1</text>
+  <text class="small text" x="110" y="670">Setup S02–S04 · 3</text>
+  <text class="small text" x="230" y="670">Conflict S05–S10 · 6</text>
+  <text class="small text" x="330" y="670">Turn S11–S13 · 3</text>
+  <text class="small text" x="430" y="670">Question S14–S16 · 3</text>
+  <text class="body accent" x="1080" y="625">Σ = 90s</text>
+  <text class="small muted" x="1080" y="651">16 rows total</text>
+  <text class="small muted" x="56" y="700">Illustrative task map. Verify candidate models and reference IDs against the real project.</text>
+</svg>

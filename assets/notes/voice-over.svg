@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" role="img" aria-labelledby="title desc">
+  <title id="title">旁白决策：静音看画面，再决定说不说</title>
+  <desc id="desc">左侧人物停在门口，手拿钥匙，表示先静音看画面。中间三行分别处理可见复述、必要事实和人物判断。右侧核对说话者、时间位置和录音版本。底部强调能拍出来的内容不要用旁白复述。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111f32"/><stop offset="1" stop-color="#07121f"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a4055"/><stop offset="1" stop-color="#15283a"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#69c9cf"/></marker>
+    <style>
+      text{font-family:"Segoe UI","Microsoft YaHei",sans-serif;fill:#edf5fa}
+      .kicker{font-size:15px;letter-spacing:3px;fill:#69c9cf;font-weight:700}
+      .title{font-size:36px;font-weight:700}
+      .sub{font-size:17px;fill:#aac0d0}
+      .label{font-size:18px;font-weight:700}
+      .small{font-size:15px;fill:#adc2d1}
+      .gold{fill:#f2b65d;font-weight:700}
+      .cyan{fill:#69c9cf;font-weight:700}
+      .panel{fill:#14293d;stroke:#3b556c;stroke-width:1.5}
+      .line{stroke:#6d8597;stroke-width:2;fill:none}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="42" y="34" width="6" height="82" rx="3" fill="#f2b65d"/>
+  <text x="68" y="59" class="kicker">TVCN / 编剧方法 / 原创示意</text>
+  <text x="68" y="105" class="title">旁白：先静音看画面，再决定说不说</text>
+  <text x="68" y="138" class="sub">画面能承担的，不重复；声音只补必要事实或人物判断。</text>
+
+  <rect x="76" y="194" width="330" height="374" rx="16" class="panel"/>
+  <text x="102" y="230" class="cyan">第一步：静音画面</text>
+  <rect x="102" y="252" width="278" height="216" rx="10" fill="url(#frame)" stroke="#637d91"/>
+  <rect x="306" y="272" width="52" height="164" rx="4" fill="#0b1928" stroke="#f2b65d"/>
+  <circle cx="323" cy="303" r="4" fill="#f2b65d"/>
+  <circle cx="214" cy="330" r="32" fill="#e5bea0"/>
+  <path d="M190 318 Q214 294 239 318 L234 333 Q214 323 193 337 Z" fill="#172638"/>
+  <path d="M185 398 Q214 374 243 398 L256 438 H172 Z" fill="#69c9cf"/>
+  <path d="M231 370L268 348" stroke="#e5bea0" stroke-width="14" stroke-linecap="round"/>
+  <rect x="262" y="332" width="13" height="30" rx="3" fill="#f2b65d" transform="rotate(-28 268 347)"/>
+  <path d="M150 256V180" stroke="#69c9cf" stroke-width="5"/>
+  <path d="M132 196L150 178L168 196" fill="none" stroke="#69c9cf" stroke-width="5"/>
+  <text x="102" y="495" class="label">已经看见：钥匙、停顿、没有进门</text>
+  <text x="102" y="526" class="small">这些信息不再用旁白复述。</text>
+  <rect x="102" y="544" width="278" height="44" rx="9" fill="#0b1928"/>
+  <text x="118" y="572" class="cyan">先问：画面已经告诉观众什么？</text>
+
+  <path d="M418 380H470" class="line" marker-end="url(#arrow)"/>
+  <text x="484" y="196" class="label">第二步：逐句分类</text>
+  <rect x="482" y="216" width="452" height="102" rx="12" class="panel"/>
+  <circle cx="515" cy="254" r="16" fill="#526a7d"/><text x="515" y="260" text-anchor="middle" font-size="18" fill="#102033" font-weight="700">×</text>
+  <text x="547" y="251" class="label">可见复述</text>
+  <text x="547" y="282" class="small">“他停在门口，没有进去。”</text>
+  <text x="885" y="241" text-anchor="end" class="gold">删除</text>
+
+  <rect x="482" y="332" width="452" height="102" rx="12" class="panel"/>
+  <circle cx="515" cy="370" r="16" fill="#69c9cf"/><text x="515" y="376" text-anchor="middle" font-size="18" fill="#102033" font-weight="700">+</text>
+  <text x="547" y="367" class="cyan">必要事实</text>
+  <text x="547" y="398" class="small">“这把钥匙来自失踪的哥哥。”</text>
+  <text x="885" y="357" text-anchor="end" class="gold">补事实</text>
+
+  <rect x="482" y="448" width="452" height="102" rx="12" class="panel"/>
+  <circle cx="515" cy="486" r="16" fill="#f2b65d"/><text x="515" y="492" text-anchor="middle" font-size="18" fill="#102033" font-weight="700">!</text>
+  <text x="547" y="483" class="gold">人物判断</text>
+  <text x="547" y="514" class="small">“他没说等我，我也没打算等他。”</text>
+  <text x="885" y="473" text-anchor="end" class="gold">保留视角</text>
+
+  <path d="M946 380H994" class="line" marker-end="url(#arrow)"/>
+  <rect x="1006" y="216" width="198" height="334" rx="12" class="panel"/>
+  <text x="1028" y="253" class="kicker">录音前核对</text>
+  <text x="1028" y="302" class="label">谁在说？</text>
+  <text x="1028" y="330" class="small">作者 / 人物 / 内心</text>
+  <line x1="1028" y1="352" x2="1182" y2="352" stroke="#3b556c"/>
+  <text x="1028" y="392" class="label">何时说？</text>
+  <text x="1028" y="420" class="small">对应画面与动作</text>
+  <line x1="1028" y1="442" x2="1182" y2="442" stroke="#3b556c"/>
+  <text x="1028" y="482" class="label">用哪一版？</text>
+  <text x="1028" y="510" class="small">文件 / 句号 / 时间码</text>
+
+  <rect x="76" y="600" width="1128" height="90" rx="12" fill="#193149" stroke="#456278"/>
+  <text x="98" y="634" class="gold">最终决策</text>
+  <text x="98" y="668" font-size="19">删掉后场景仍成立，就删除；保留的每句必须通过视角与时间核对。</text>
+  <text x="1180" y="660" text-anchor="end" class="cyan">能拍出来，就不要念</text>
+</svg>

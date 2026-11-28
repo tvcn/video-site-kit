@@ -1,8 +1,8 @@
 {
-  "audited_at": "2026-11-27",
+  "audited_at": "2026-11-28",
   "sites": {
     "ai": {
-      "html_pages": 50,
+      "html_pages": 58,
       "article_pages": 0,
       "compat_pages": 0,
       "orphan_pages": 0,
@@ -279,7 +279,7 @@
         },
         {
           "page": "en/topics/animation-3d/index.html",
-          "child_links": 23
+          "child_links": 22
         },
         {
           "page": "en/topics/context-history/index.html",
@@ -307,7 +307,7 @@
         },
         {
           "page": "en/topics/main-business/index.html",
-          "child_links": 15
+          "child_links": 18
         },
         {
           "page": "en/topics/main-craft/index.html",
@@ -319,15 +319,15 @@
         },
         {
           "page": "en/topics/post-color/index.html",
-          "child_links": 19
+          "child_links": 18
         },
         {
           "page": "en/topics/post-edit/index.html",
-          "child_links": 19
+          "child_links": 20
         },
         {
           "page": "en/topics/shoot-exposure/index.html",
-          "child_links": 23
+          "child_links": 24
         },
         {
           "page": "en/topics/shoot-light/index.html",
@@ -335,7 +335,7 @@
         },
         {
           "page": "en/topics/shoot-sound/index.html",
-          "child_links": 15
+          "child_links": 16
         },
         {
           "page": "en/topics/story-structure/index.html",
@@ -355,7 +355,7 @@
         },
         {
           "page": "en/topics/tools-post/index.html",
-          "child_links": 22
+          "child_links": 25
         },
         {
           "page": "en/topics/tools-storage/index.html",
@@ -371,7 +371,7 @@
         },
         {
           "page": "topics/animation-3d/index.html",
-          "child_links": 23
+          "child_links": 22
         },
         {
           "page": "topics/context-history/index.html",
@@ -399,7 +399,7 @@
         },
         {
           "page": "topics/main-business/index.html",
-          "child_links": 15
+          "child_links": 18
         },
         {
           "page": "topics/main-craft/index.html",
@@ -411,15 +411,15 @@
         },
         {
           "page": "topics/post-color/index.html",
-          "child_links": 19
+          "child_links": 18
         },
         {
           "page": "topics/post-edit/index.html",
-          "child_links": 19
+          "child_links": 20
         },
         {
           "page": "topics/shoot-exposure/index.html",
-          "child_links": 23
+          "child_links": 24
         },
         {
           "page": "topics/shoot-light/index.html",
@@ -427,7 +427,7 @@
         },
         {
           "page": "topics/shoot-sound/index.html",
-          "child_links": 15
+          "child_links": 16
         },
         {
           "page": "topics/story-structure/index.html",
@@ -447,7 +447,7 @@
         },
         {
           "page": "topics/tools-post/index.html",
-          "child_links": 22
+          "child_links": 25
         },
         {
           "page": "topics/tools-storage/index.html",

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Stop motion: lock conditions, calculate travel, test before production</title>
+  <desc id="desc">Lock camera, lights, exposure and set before dividing total exposures into measurable moves and travel. Flicker or drift in a test returns to the relevant lock; change one variable and reshoot.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 Z" fill="#9a3b2e"/></marker>
+    <style>
+      .sans{font-family:Arial,"Helvetica Neue",sans-serif}.label{font-family:Arial,sans-serif;font-weight:700;letter-spacing:2px}.small{font-family:Arial,sans-serif}.serif{font-family:Georgia,serif}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="#f3efe6"/>
+  <rect width="1280" height="10" fill="#9a3b2e"/>
+  <text x="56" y="58" class="label" font-size="15" fill="#9a3b2e">TVCN / ORIGINAL STOP-MOTION DIAGRAM</text>
+  <text x="56" y="116" class="serif" font-size="40" font-weight="700" fill="#1e2a24">Lock what stays still. Measure what moves.</text>
+  <text x="1224" y="62" text-anchor="end" class="small" font-size="14" fill="#6f6a60">Lock → Test → Measure → Expose → Review</text>
+
+  <rect x="56" y="156" width="348" height="404" rx="20" fill="#1e2a24"/>
+  <text x="84" y="194" class="label" font-size="14" fill="#d9b8a8">01 / FOUR LOCKS</text>
+  <g class="sans" font-size="20" fill="#fffdf8">
+    <rect x="84" y="220" width="44" height="44" rx="10" fill="#9a3b2e"/><text x="106" y="249" text-anchor="middle" class="label" font-size="14">01</text><text x="148" y="249">Camera and frame</text>
+    <rect x="84" y="286" width="44" height="44" rx="10" fill="#9a3b2e"/><text x="106" y="315" text-anchor="middle" class="label" font-size="14">02</text><text x="148" y="315">Lights and power</text>
+    <rect x="84" y="352" width="44" height="44" rx="10" fill="#9a3b2e"/><text x="106" y="381" text-anchor="middle" class="label" font-size="14">03</text><text x="148" y="381">Exposure and WB</text>
+    <rect x="84" y="418" width="44" height="44" rx="10" fill="#9a3b2e"/><text x="106" y="447" text-anchor="middle" class="label" font-size="14">04</text><text x="148" y="447">Set and supports</text>
+  </g>
+  <line x1="84" y1="492" x2="376" y2="492" stroke="#6f6a60"/>
+  <text x="84" y="522" class="small" font-size="14" fill="#d9b8a8">One settings record + photos</text>
+
+  <rect x="428" y="156" width="516" height="404" rx="20" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/>
+  <text x="456" y="194" class="label" font-size="14" fill="#9a3b2e">02 / EXPOSURES AND TRAVEL</text>
+  <text x="456" y="240" class="serif" font-size="34" font-weight="700" fill="#1e2a24">48 exposures = 47 moves</text>
+  <text x="456" y="272" class="small" font-size="15" fill="#6f6a60">Constructed example: 24 fps · 2 seconds · 120 mm total</text>
+  <line x1="480" y1="352" x2="900" y2="352" stroke="#bdb5a7" stroke-width="3"/>
+  <g><rect x="480" y="316" width="28" height="72" fill="#dbe5d7"/><rect x="508" y="316" width="56" height="72" fill="#b9c9b4"/><rect x="564" y="316" width="84" height="72" fill="#93aa8d"/><rect x="648" y="316" width="112" height="72" fill="#9a3b2e"/><rect x="760" y="316" width="84" height="72" fill="#93aa8d"/><rect x="844" y="316" width="56" height="72" fill="#b9c9b4"/></g>
+  <g class="sans" font-size="13" font-weight="700" text-anchor="middle"><text x="494" y="343" fill="#1e2a24">8×1</text><text x="536" y="343" fill="#1e2a24">8×2</text><text x="606" y="343" fill="#fffdf8">8×3</text><text x="704" y="343" fill="#fffdf8">8×4</text><text x="802" y="343" fill="#fffdf8">8×3</text><text x="872" y="343" fill="#1e2a24">7</text><text x="494" y="367" fill="#1e2a24">8 mm</text><text x="536" y="367" fill="#1e2a24">16</text><text x="606" y="367" fill="#fffdf8">24</text><text x="704" y="367" fill="#fffdf8">32</text><text x="802" y="367" fill="#fffdf8">24</text><text x="872" y="367" fill="#1e2a24">16</text></g>
+  <g class="small" font-size="13" fill="#6f6a60" text-anchor="middle"><text x="480" y="414">f1</text><text x="508" y="414">f9</text><text x="564" y="414">f17</text><text x="648" y="414">f25</text><text x="760" y="414">f33</text><text x="844" y="414">f41</text><text x="900" y="414">f48</text><text x="480" y="444">0</text><text x="508" y="444">8</text><text x="564" y="444">24</text><text x="648" y="444">48</text><text x="760" y="444">80</text><text x="844" y="444">104</text><text x="900" y="444">120</text></g>
+  <text x="456" y="486" class="sans" font-size="16" fill="#1e2a24">Reproduce each segment with a ruler</text>
+  <text x="456" y="522" class="small" font-size="14" fill="#9a3b2e">Move count and total travel must both agree</text>
+
+  <rect x="968" y="156" width="256" height="404" rx="20" fill="#e4eadf" stroke="#1e2a24" stroke-width="2"/>
+  <text x="996" y="194" class="label" font-size="14" fill="#1e2a24">03 / TEST GATE</text>
+  <rect x="996" y="224" width="200" height="70" rx="12" fill="#fffdf8"/><text x="1096" y="254" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#1e2a24">Capture stability test</text><text x="1096" y="278" text-anchor="middle" class="small" font-size="13" fill="#6f6a60">Flicker? Drift? Support?</text>
+  <line x1="1096" y1="294" x2="1096" y2="326" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="996" y="338" width="200" height="70" rx="12" fill="#9a3b2e"/><text x="1096" y="368" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#fffdf8">Failed → return to lock</text><text x="1096" y="392" text-anchor="middle" class="small" font-size="13" fill="#fffdf8">Change one variable; retest</text>
+  <line x1="1096" y1="408" x2="1096" y2="440" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="996" y="452" width="200" height="70" rx="12" fill="#1e2a24"/><text x="1096" y="482" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#fffdf8">Stable → production</text><text x="1096" y="506" text-anchor="middle" class="small" font-size="13" fill="#d9b8a8">Log every numbered move</text>
+
+  <rect x="56" y="586" width="1168" height="88" rx="18" fill="#f3efe6" stroke="#9a3b2e" stroke-width="2"/>
+  <text x="84" y="618" class="label" font-size="14" fill="#9a3b2e">DECISION / DO NOT SKIP THE TEST</text>
+  <text x="84" y="650" class="sans" font-size="21" font-weight="700" fill="#1e2a24">Stable test → capture from the travel chart</text>
+  <text x="730" y="650" class="sans" font-size="21" font-weight="700" fill="#9a3b2e">Failed test → fix the set, not the post effect</text>
+</svg>

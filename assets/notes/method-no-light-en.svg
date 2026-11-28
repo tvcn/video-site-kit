@@ -1,28 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="You Have No Lights">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / METHOD CARD</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">299 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="320" fill="#f3efe7" font-family="ui-sans-serif,system-ui,sans-serif" font-size="58" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">You Have No Lights</tspan></text>
-<text x="72" y="406.96000000000004" fill="#f3efe7" fill-opacity=".62" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" letter-spacing="-.3"><tspan x="72" dy="0">没有灯怎么拍</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">METHOD-NO-LIGHT</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">FIELD NOTE / 现场手册</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Window, subject, bounce, flag and camera without lights</title>
+  <desc id="desc">In this plan view, a window lights the subject from the side, a white board returns light to the shadow and a black flag controls the background while the camera frames the subject. Three positions compare window-side, one metre away and back to window. Dark detail and facial direction decide whether to adjust, change the shot or stop.</desc>
+  <defs>
+    <marker id="sunArrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L8,3 z" fill="#c4862d"/></marker>
+    <marker id="bounceArrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L8,3 z" fill="#4d7f70"/></marker>
+    <marker id="viewArrow" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L8,3 z" fill="#68766f"/></marker>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#18231f}
+      .kicker{font-size:13px;font-weight:700;letter-spacing:1.6px;fill:#a74432}
+      .small{font-size:15px;fill:#5f6b65}
+      .label{font-size:13px;font-weight:700;letter-spacing:1.2px;fill:#39584c}
+      .cardTitle{font-size:19px;font-weight:700}
+      .body{font-size:16px}
+      .white{fill:#fffdf8}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="#f2efe7"/>
+  <rect x="0" y="0" width="1280" height="10" fill="#a74432"/>
+  <text x="48" y="48" class="kicker">TVCN / NO-LIGHT METHOD / DIRECTION BEFORE BRIGHTNESS</text>
+  <text x="48" y="94" font-size="36" font-weight="700">Place the subject in relation to the window first</text>
+  <text x="48" y="128" class="small">Plan view, not to scale: window for direction, board for shadow, flag for background, phone last</text>
+
+  <rect x="48" y="164" width="766" height="430" rx="18" class="white" stroke="#d6d0c3"/>
+  <text x="70" y="198" class="label">01 / PLAN VIEW: WHERE LIGHT TRAVELS, WHAT THE CAMERA SEES</text>
+  <rect x="70" y="552" width="722" height="24" rx="6" fill="#edf1ed"/>
+  <text x="84" y="569" class="small">45° and one metre are test starting points. Arrows show relationships, not illuminance.</text>
+
+  <rect x="92" y="226" width="28" height="280" rx="5" fill="#dbe9ed" stroke="#6b939e" stroke-width="2"/>
+  <line x1="98" y1="248" x2="114" y2="248" stroke="#fff" stroke-width="3"/>
+  <line x1="98" y1="294" x2="114" y2="294" stroke="#fff" stroke-width="3"/>
+  <line x1="98" y1="340" x2="114" y2="340" stroke="#fff" stroke-width="3"/>
+  <line x1="98" y1="386" x2="114" y2="386" stroke="#fff" stroke-width="3"/>
+  <line x1="98" y1="432" x2="114" y2="432" stroke="#fff" stroke-width="3"/>
+  <line x1="98" y1="478" x2="114" y2="478" stroke="#fff" stroke-width="3"/>
+  <text x="78" y="532" class="body" font-weight="700">Window</text>
+
+  <path d="M128 282 L357 354 M128 354 L357 374 M128 430 L357 394" fill="none" stroke="#c4862d" stroke-width="3" marker-end="url(#sunArrow)"/>
+  <text x="151" y="315" font-size="15" font-weight="700" fill="#a66c20">Key light from the side</text>
+  <text x="151" y="414" font-size="14" fill="#a66c20">Turn the subject; keep a nose shadow</text>
+
+  <circle cx="402" cy="374" r="38" fill="#e8c6ac" stroke="#6c5749" stroke-width="2"/>
+  <path d="M374 342 q28 -24 56 0" fill="none" stroke="#6c5749" stroke-width="8" stroke-linecap="round"/>
+  <path d="M357 426 q45 -36 90 0 l18 68 h-126 z" fill="#39584c"/>
+  <path d="M426 371 l9 5" stroke="#6c5749" stroke-width="2" stroke-linecap="round"/>
+  <text x="402" y="518" text-anchor="middle" class="cardTitle">Subject</text>
+  <text x="402" y="540" text-anchor="middle" class="small">Start about 45° across window</text>
+
+  <rect x="535" y="426" width="26" height="102" rx="4" fill="#fff" stroke="#4d7f70" stroke-width="3" transform="rotate(18 548 477)"/>
+  <path d="M536 474 L426 414" fill="none" stroke="#4d7f70" stroke-width="3" marker-end="url(#bounceArrow)"/>
+  <text x="574" y="474" class="body" font-weight="700">White board</text>
+  <text x="574" y="498" class="small">Lift the shadow</text>
+
+  <rect x="625" y="246" width="84" height="20" rx="3" fill="#222a26" transform="rotate(-12 667 256)"/>
+  <line x1="667" y1="266" x2="667" y2="300" stroke="#222a26" stroke-width="4"/>
+  <text x="650" y="227" class="body" font-weight="700">Black flag</text>
+  <text x="606" y="320" class="small">Block background only</text>
+  <text x="606" y="341" class="small">Keep window-to-face clear</text>
+  <path d="M625 268 L610 300" fill="none" stroke="#68766f" stroke-width="2" stroke-dasharray="5 5"/>
+
+  <rect x="718" y="350" width="54" height="40" rx="6" fill="#68766f"/>
+  <path d="M718 360 l-22 -12 v34 l22 -12" fill="#9eaaa3"/>
+  <circle cx="745" cy="370" r="9" fill="#dbe2de"/>
+  <path d="M714 392 L714 418 M694 418 h40" stroke="#68766f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M714 370 L444 374" fill="none" stroke="#68766f" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#viewArrow)"/>
+  <text x="720" y="448" class="body" font-weight="700">Camera</text>
+  <text x="675" y="474" class="small">Lock frame and exposure</text>
+
+  <path d="M814 375 L840 375" stroke="#39584c" stroke-width="3" marker-end="url(#bounceArrow)"/>
+  <rect x="844" y="164" width="388" height="430" rx="18" class="white" stroke="#d6d0c3"/>
+  <text x="866" y="198" class="label">02 / THREE-POSITION TEST</text>
+  <text x="866" y="224" class="small">Change subject position only</text>
+
+  <g>
+    <rect x="866" y="242" width="344" height="72" rx="10" fill="#f7f4ed" stroke="#b8c0ba"/>
+    <circle cx="896" cy="278" r="16" fill="#dbe9ed" stroke="#6b939e"/>
+    <rect x="875" y="270" width="7" height="34" fill="#6b939e"/>
+    <text x="926" y="271" class="cardTitle">A / Window-side</text>
+    <text x="926" y="297" class="body">May be hard, flat or squint-inducing</text>
+
+    <rect x="866" y="326" width="344" height="72" rx="10" fill="#e1eee5" stroke="#39584c"/>
+    <circle cx="896" cy="362" r="16" fill="#e8c6ac" stroke="#6c5749"/>
+    <rect x="875" y="354" width="7" height="34" fill="#6b939e"/>
+    <text x="926" y="355" class="cardTitle">B / About one metre away</text>
+    <text x="926" y="381" class="body">Compare shadow direction and texture</text>
+
+    <rect x="866" y="410" width="344" height="72" rx="10" fill="#f7f4ed" stroke="#b8c0ba"/>
+    <circle cx="896" cy="446" r="16" fill="#d4d8d5" stroke="#68766f"/>
+    <rect x="875" y="438" width="7" height="34" fill="#6b939e"/>
+    <text x="926" y="439" class="cardTitle">C / Back to window</text>
+    <text x="926" y="465" class="body">Compare edge light and facial detail</text>
+  </g>
+  <text x="866" y="512" class="small">Pass: dark detail + clear facial direction</text>
+  <rect x="866" y="528" width="164" height="42" rx="9" fill="#e1eee5" stroke="#39584c"/>
+  <text x="948" y="555" text-anchor="middle" font-size="15" font-weight="700">Pass → One change</text>
+  <rect x="1046" y="528" width="164" height="42" rx="9" fill="#f8e8e2" stroke="#a74432"/>
+  <text x="1128" y="555" text-anchor="middle" font-size="15" font-weight="700">Fail → Change or stop</text>
+
+  <line x1="48" y1="628" x2="1232" y2="628" stroke="#c7c0b3"/>
+  <text x="48" y="662" class="label">POSITION → BOUNCE → NEGATIVE FILL → PHONE LAST</text>
+  <text x="1232" y="662" text-anchor="end" class="small">Original explanatory diagram · Not a location photograph · Verify on the target device</text>
 </svg>

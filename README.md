@@ -26,7 +26,7 @@ GitHub Pages             9 个站点仓
 - **主站保留旧 URL 兼容页**：原先在 `tvcn.org/article/<slug>/` 的非主站文章，现在是 `noindex` 跳转页，指向对应分站。
 - **共享页只在主站**：about、glossary、paths、topics、全站索引、`/app/` 交互壳只在主站；分站页脚用绝对地址链接过去。
 - **旧 AI 2.0 兼容页只在主站**：84 对，`noindex,follow`，canonical 指向 `ai.tvcn.org`。
-- **AI 站独立**：`generator/ai6/` 产出 49 页内容页 + 404，不经过内容站构建器。
+- **AI 站独立**：`generator/ai6/` 产出 58 个 HTML（29 个中文页面 + 22 个英文页面，均含首页）和 55 条 sitemap，不经过内容站构建器。
 
 ## 目录
 
@@ -74,9 +74,11 @@ docs/                    当前 5 份文档（无历史归档）
 | formats | `formats.tvcn.org` | `video-formats` | 64 | 64 | 132 |
 | tools | `tools.tvcn.org` | `video-tools` | 125 | 125 | 254 |
 | context | `context.tvcn.org` | `media-literacy` | 48 | 48 | 100 |
-| ai | `ai.tvcn.org` | `ai-video` | 49 页 | — | 47 |
+| ai | `ai.tvcn.org` | `ai-video` | 8 个已升级任务页 | 58 HTML | 55 |
 
-内容合计 506 对 / 1,012 篇 Markdown；`out/` 当前 5,437 文件 / 61.1MB。
+内容合计 506 对 / 1,012 篇 Markdown；`out/` 当前 6,446 文件 / 68.4MB，9 站 sitemap 合计 1,151 条。
+
+实用性提升进度：已完成 175 对 Markdown 内容和 8 个 AI 任务页，共验收 366 个语言页面；当前剩余 P0 50 对、P1 246 对、P2 210 对。批次与指标见 `docs/项目总结.md` 和 `generator/data/content-rollout.json`。
 
 ## 构建
 
@@ -116,15 +118,17 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 ## QA 基线
 
 - `qa-sites.mjs`：每站文章归属、canonical、sitemap、搜索索引、资源缺失、跨站链接。
-- `qa-links.mjs`：全站内链与资源，当前 89,740 条，0 broken。
+- `qa-links.mjs`：全站内链与资源，当前 91,833 条，0 broken。
 - `qa-sites.mjs` 当前输出：8 个内容站 + AI 站全部通过。
-- `generator/audits/content-quality-audit.py`：506 对 476 A + 30 S，0 缺陷。
-- `generator/audits/source-claim-audit-20261126.py`：506 对 A；354 sourced + 152 experience。
+- `generator/audits/content-quality-audit.py`：506 对 476 A + 30 S，0 缺陷；AI 57 页 53 A + 4 S。
+- `generator/audits/source-claim-audit-20261126.py`：506 对 A；347 sourced + 159 experience。
 - `generator/audits/case-disclosure-audit-20261126.py`：15/15 A。
-- `generator/audits/audit-source-consistency-20261126.py`：0 缺陷。
+- `generator/audits/audit-source-consistency-20261126.py`：61 个来源 ID、60 个被引用、0 缺失；348 页有真实 URL、159 页有经验说明。
 - `generator/audits/check-external-links-20261126.py`：43 ok + 16 manual，0 broken。
 - `generator/audits/audit-inbound-links.mjs`：扫描 `out/`，1,012 正文页 0 孤立页；主站 46 个主题页最少 15 个子链接，0 失效。
 - `generator/audits/audit-intent-clusters.py`：20 个意图簇，96 个支撑页，0 未解决。
+- `generator/audits/media-audit.py --rendered`：183 个登记素材、370 个发布页 figure，0 错误。
+- `generator/audits/browser-batch-check.py`：本轮 366/366 语言页面通过；额外检查 SVG 渲染失败、资源 404、计算器占位、初始化输出与英文计算器中文残留。
 - 页面结构检查：1,012 篇正文没有重复 H2（2026-11-27 修完 47 页的历史重复段）。
 - 移动端/桌面烟测：390 与 1280 宽无横向溢出，页头/页脚/底栏齐全。
 
@@ -146,7 +150,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 - `docs/内容运营手册.md`：来源分级、经验说明、篇幅门槛、发布前检查
 - `docs/UI规范.md`：外壳、导航、宽度轨、设计令牌
 
-9 站已于 2026-11-27 发布到线上，Pages 全部 `built`，`deploy/` 工作区干净。当前 HEAD：main `9706893`、story `a1808ab`、shoot `9b49d84`、post `a496b66`、ai `c0691ba`、animation `552a1b8`、formats `95258a6`、tools `7a67c3e`、context `554d267`；内容仓 `875dfab`；构建/共享仓见 `video-site-kit`。
+9 站已于 2026-11-27 发布到线上，Pages 全部 `built`。2026-11-29 本地完成 175 对 Markdown 内容和 8 个 AI 任务页的双语实用性提升，共验收 366 个语言页面；本轮改动尚未提交或发布。线上 HEAD：main `9706893`、story `a1808ab`、shoot `9b49d84`、post `a496b66`、ai `c0691ba`、animation `552a1b8`、formats `95258a6`、tools `7a67c3e`、context `554d267`；内容仓 `875dfab`；构建/共享仓见 `video-site-kit`。
 
 ## 许可
 

@@ -1,28 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="平台不过审">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / METHOD CARD</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">324 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="330" fill="#f3efe7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="68" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">平台不过审</tspan></text>
-<text x="72" y="424.8" fill="#f3efe7" fill-opacity=".62" font-family="ui-sans-serif,system-ui,sans-serif" font-size="24" letter-spacing="-.3"><tspan x="72" dy="0">The Platform Rejected It</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">METHOD-PLATFORM-REJECT</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">现场手册 / FIELD NOTE</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="驳回证据保存与四类问题分流">
+<rect width="1280" height="720" fill="#f4f1eb"/><rect width="1280" height="8" fill="#bf4f2a"/>
+<text x="54" y="58" font-family="sans-serif" font-size="14" fill="#bf4f2a" letter-spacing="2">TVCN / REJECTION WORKFLOW</text>
+<text x="54" y="116" font-family="sans-serif" font-size="36" font-weight="700" fill="#171513">先保存驳回原文，再分流，再修改</text>
+<text x="54" y="152" font-family="sans-serif" font-size="18" fill="#6f675d">四类问题是技术、版权、社区规则、内容；修正与申诉都不承诺通过。</text>
+<g font-family="sans-serif"><rect x="54" y="202" width="272" height="366" rx="12" fill="#171513"/><rect x="328" y="202" width="590" height="366" rx="12" fill="#fffdf8" stroke="#171513"/><rect x="920" y="202" width="306" height="366" rx="12" fill="#fffdf8" stroke="#171513"/>
+<text x="78" y="244" font-size="15" font-weight="700" fill="#f3b29c">01 / 证据包</text><text x="78" y="296" font-size="24" font-weight="700" fill="#fff"><tspan x="78" dy="0">驳回原文与截图</tspan><tspan x="78" dy="40">账号、地区、时间</tspan><tspan x="78" dy="40">内容 ID 与版本</tspan><tspan x="78" dy="40">被拒文件与规格</tspan></text><text x="78" y="508" font-size="17" fill="#d8d2c9">不覆盖唯一证据</text>
+<text x="352" y="244" font-size="15" font-weight="700" fill="#bf4f2a">02 / 逐句分流</text>
+<g font-size="21" font-weight="700" fill="#171513"><rect x="352" y="270" width="266" height="120" rx="8" fill="#f4f1eb"/><text x="372" y="306">技术：编码与完整性</text><text x="372" y="340">版权：范围与来源</text><rect x="640" y="270" width="254" height="120" rx="8" fill="#f4f1eb"/><text x="660" y="306">社区规则：条款</text><text x="660" y="340">内容：时间码与表述</text><rect x="352" y="412" width="542" height="104" rx="8" fill="#f4f1eb"/><text x="372" y="449">原文未说明的原因，记录为待确认</text><text x="372" y="483">定位到文件、素材、时间码、字幕或声音</text></g><text x="352" y="544" font-size="16" fill="#6f675d">一次只处理可对应的一项依据</text>
+<text x="944" y="244" font-size="15" font-weight="700" fill="#bf4f2a">03 / 新版本闭环</text><text x="944" y="296" font-size="23" font-weight="700" fill="#171513"><tspan x="944" dy="0">最小修正或申诉</tspan><tspan x="944" dy="38">附证据与修改说明</tspan><tspan x="944" dy="38">保存新版本号</tspan><tspan x="944" dy="38">保存提交与新回执</tspan></text><text x="944" y="500" font-size="20" fill="#bf4f2a">通过 / 驳回 / 待审核</text><text x="944" y="536" font-size="16" fill="#6f675d">结果未知，不预设通过</text></g>
+<line x1="306" y1="385" x2="326" y2="385" stroke="#bf4f2a" stroke-width="3"/><line x1="900" y1="385" x2="918" y2="385" stroke="#bf4f2a" stroke-width="3"/>
+<text x="54" y="636" font-family="sans-serif" font-size="17" fill="#6f675d">不反复上传同一版本；平台、规则编号、时间码与案例均为教学设定。</text><text x="54" y="680" font-family="sans-serif" font-size="13" fill="#6f675d">TVCN / ORIGINAL DIAGRAM / NOT A PLATFORM INTERFACE</text></svg>

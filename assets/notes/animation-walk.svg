@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">走路循环的四组关键姿势与支撑检查</title>
+  <desc id="desc">接触、下沉、经过、上升四组姿势构成半步，左右重复。支撑脚着地后保持世界坐标，重心下降再上升；循环还要单独检查末帧到首帧的接缝。</desc>
+  <rect width="1280" height="720" fill="#f5f2ec"/>
+  <rect width="1280" height="8" fill="#8a5a36"/>
+  <text x="54" y="58" fill="#8a5a36" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / WALK CYCLE / 004 POSES</text>
+  <text x="54" y="116" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="36" font-weight="700">先锁支撑脚，再补中间画</text>
+  <text x="54" y="154" fill="#6d665f" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="17">四组姿势先讲清支撑与重心；接缝必须作为运动播放，不能只看静帧。</text>
+
+  <g fill="#fffdf8" stroke="#171513" stroke-opacity=".16">
+    <rect x="54" y="202" width="270" height="298" rx="12"/>
+    <rect x="350" y="202" width="270" height="298" rx="12"/>
+    <rect x="646" y="202" width="270" height="298" rx="12"/>
+    <rect x="942" y="202" width="270" height="298" rx="12"/>
+  </g>
+  <g fill="#8a5a36" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">
+    <text x="78" y="232">POSE 01</text><text x="374" y="232">POSE 02</text><text x="670" y="232">POSE 03</text><text x="966" y="232">POSE 04</text>
+  </g>
+
+  <g stroke="#171513" stroke-width="5" stroke-linecap="round" fill="none">
+    <circle cx="189" cy="272" r="18" fill="#f5f2ec"/>
+    <line x1="189" y1="290" x2="189" y2="344"/>
+    <line x1="189" y1="344" x2="232" y2="426"/>
+    <line x1="189" y1="344" x2="140" y2="426"/>
+    <line x1="189" y1="310" x2="219" y2="331"/>
+    <line x1="189" y1="310" x2="157" y2="330"/>
+
+    <circle cx="485" cy="290" r="18" fill="#f5f2ec"/>
+    <line x1="485" y1="308" x2="485" y2="364"/>
+    <line x1="485" y1="364" x2="449" y2="426"/>
+    <line x1="485" y1="364" x2="527" y2="426"/>
+    <line x1="485" y1="328" x2="514" y2="352"/>
+    <line x1="485" y1="328" x2="452" y2="351"/>
+
+    <circle cx="781" cy="268" r="18" fill="#f5f2ec"/>
+    <line x1="781" y1="286" x2="781" y2="340"/>
+    <line x1="781" y1="340" x2="781" y2="426"/>
+    <line x1="781" y1="340" x2="836" y2="392"/>
+    <line x1="781" y1="306" x2="813" y2="326"/>
+    <line x1="781" y1="306" x2="749" y2="326"/>
+
+    <circle cx="1077" cy="260" r="18" fill="#f5f2ec"/>
+    <line x1="1077" y1="278" x2="1077" y2="331"/>
+    <line x1="1077" y1="331" x2="1077" y2="426"/>
+    <line x1="1077" y1="331" x2="1021" y2="418"/>
+    <line x1="1077" y1="298" x2="1106" y2="318"/>
+    <line x1="1077" y1="298" x2="1048" y2="317"/>
+  </g>
+
+  <g stroke="#8a5a36" stroke-width="3">
+    <line x1="82" y1="426" x2="296" y2="426"/>
+    <line x1="378" y1="426" x2="592" y2="426"/>
+    <line x1="674" y1="426" x2="888" y2="426"/>
+    <line x1="970" y1="426" x2="1184" y2="426"/>
+  </g>
+  <g fill="none" stroke="#286c6a" stroke-width="3">
+    <circle cx="232" cy="426" r="11"/>
+    <circle cx="449" cy="426" r="11"/>
+    <circle cx="781" cy="426" r="11"/>
+    <circle cx="1077" cy="426" r="11"/>
+  </g>
+  <g stroke="#286c6a" stroke-width="1.5" stroke-dasharray="4 5">
+    <line x1="232" y1="272" x2="232" y2="414"/>
+    <line x1="449" y1="290" x2="449" y2="414"/>
+    <line x1="781" y1="268" x2="781" y2="414"/>
+    <line x1="1077" y1="260" x2="1077" y2="414"/>
+  </g>
+
+  <g fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="23" font-weight="700" text-anchor="middle">
+    <text x="189" y="466">接触</text><text x="485" y="466">下沉</text><text x="781" y="466">经过</text><text x="1077" y="466">上升</text>
+  </g>
+  <g fill="#6d665f" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" text-anchor="middle">
+    <text x="189" y="486">前脚跟着地</text><text x="485" y="486">重心最低</text><text x="781" y="486">支撑腿在身下</text><text x="1077" y="486">重心最高</text>
+  </g>
+
+  <rect x="54" y="526" width="552" height="74" rx="10" fill="#e7efec"/>
+  <text x="78" y="554" fill="#286c6a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">FOOT PLANT</text>
+  <text x="78" y="580" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="600">支撑脚标记钉在同一世界坐标，身体从上方经过。</text>
+  <rect x="626" y="526" width="524" height="74" rx="10" fill="#efe5d8"/>
+  <text x="650" y="554" fill="#8a5a36" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">LOOP SEAM</text>
+  <text x="650" y="580" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="600">末帧 → 首帧连续播放 3 次，比较速度与骨盆高度。</text>
+
+  <rect x="54" y="622" width="1096" height="58" rx="10" fill="#171513"/>
+  <text x="78" y="659" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="600">决策：脚滑先改接触与重心；接缝跳先改末帧速度，不先加中间画。</text>
+  <text x="54" y="706" fill="#6d665f" font-family="ui-monospace,Consolas,monospace" font-size="11">TVCN ORIGINAL / ACTION DIAGRAM / NOT MOTION-CAPTURE DATA</text>
+</svg>

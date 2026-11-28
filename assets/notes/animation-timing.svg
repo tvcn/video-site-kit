@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">同样的距离：匀速与加速的时间间距</title>
+  <desc id="desc">两条时间轨使用相同的总距离和采样帧。匀速版每段等距，加速版在起点附近密集、在落地前稀疏。比较同一帧的位置，再检查接触帧和停顿，决定是否保留时间表。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 Z" fill="#9a3b2e"/></marker>
+    <style>
+      .sans{font-family:"Noto Sans SC","Microsoft YaHei",Arial,sans-serif}.label{font-family:Arial,sans-serif;font-weight:700;letter-spacing:2px}.small{font-family:Arial,"Noto Sans SC",sans-serif}.serif{font-family:Georgia,"Noto Serif SC",serif}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="#f3efe6"/>
+  <rect width="1280" height="10" fill="#9a3b2e"/>
+  <text x="56" y="58" class="label" font-size="15" fill="#9a3b2e">TVCN / ORIGINAL TIMING DIAGRAM</text>
+  <text x="56" y="116" class="serif" font-size="42" font-weight="700" fill="#1e2a24">同样的距离，间距不同，重量读法就不同</text>
+  <text x="1224" y="62" text-anchor="end" class="small" font-size="14" fill="#6f6a60">条件相同：48 帧 / 288 画面单位</text>
+
+  <rect x="56" y="156" width="548" height="404" rx="20" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/>
+  <text x="84" y="194" class="label" font-size="14" fill="#9a3b2e">A / 匀速间距</text>
+  <text x="576" y="194" text-anchor="end" class="small" font-size="14" fill="#6f6a60">每段位移相等</text>
+  <line x1="190" y1="222" x2="190" y2="510" stroke="#bdb5a7" stroke-width="5"/>
+  <g fill="#1e2a24"><circle cx="190" cy="222" r="10"/><circle cx="190" cy="270" r="10"/><circle cx="190" cy="318" r="10"/><circle cx="190" cy="366" r="10"/><circle cx="190" cy="414" r="10"/><circle cx="190" cy="462" r="10"/><circle cx="190" cy="510" r="10"/></g>
+  <g class="sans" font-size="17" fill="#1e2a24"><text x="224" y="228">f1 · 0</text><text x="224" y="276">f9 · 48</text><text x="224" y="324">f17 · 98</text><text x="224" y="372">f25 · 147</text><text x="224" y="420">f33 · 196</text><text x="224" y="468">f41 · 245</text><text x="224" y="516">f48 · 288</text></g>
+  <rect x="84" y="522" width="492" height="1" fill="#d8d0c3"/>
+  <text x="84" y="546" class="sans" font-size="15" fill="#6f6a60">容易读成滑动；机械匀速可以有目的地使用。</text>
+
+  <rect x="628" y="156" width="596" height="404" rx="20" fill="#1e2a24"/>
+  <text x="656" y="194" class="label" font-size="14" fill="#d9b8a8">B / 加速间距</text>
+  <text x="1196" y="194" text-anchor="end" class="small" font-size="14" fill="#d9b8a8">起点密，落地前疏</text>
+  <line x1="748" y1="222" x2="748" y2="510" stroke="#6f6a60" stroke-width="5"/>
+  <g fill="#d9b8a8"><circle cx="748" cy="222" r="11"/><circle cx="748" cy="224" r="8"/><circle cx="748" cy="239" r="8"/><circle cx="748" cy="289" r="9"/><circle cx="748" cy="389" r="10"/><circle cx="748" cy="489" r="11"/><circle cx="748" cy="510" r="11"/></g>
+  <g stroke="#d9b8a8" stroke-width="1.5" fill="none"><path d="M756 224 L792 244"/><path d="M756 239 L792 278"/><path d="M757 289 L792 318"/><path d="M758 389 L792 372"/><path d="M759 489 L792 462"/></g>
+  <g class="sans" font-size="17" fill="#fffdf8"><text x="806" y="220">f1 · 0</text><text x="806" y="250">f9 · 2</text><text x="806" y="284">f17 · 18</text><text x="806" y="324">f25 · 66</text><text x="806" y="378">f33 · 162</text><text x="806" y="468">f41 · 258</text><text x="806" y="516">f48 · 288</text></g>
+  <rect x="956" y="236" width="236" height="116" rx="14" fill="#fffdf8"/>
+  <text x="978" y="266" class="label" font-size="12" fill="#9a3b2e">SAME FRAME / f25</text>
+  <text x="978" y="297" class="sans" font-size="19" font-weight="700" fill="#1e2a24">匀速约 147</text>
+  <text x="978" y="326" class="sans" font-size="19" font-weight="700" fill="#9a3b2e">加速 66</text>
+  <text x="1074" y="388" text-anchor="middle" class="sans" font-size="17" fill="#fffdf8">位置差就是速度差</text>
+  <text x="1074" y="418" text-anchor="middle" class="small" font-size="14" fill="#d9b8a8">先比间距，再决定曲线</text>
+  <line x1="656" y1="522" x2="1196" y2="522" stroke="#6f6a60"/>
+  <text x="656" y="546" class="sans" font-size="15" fill="#d9b8a8">本图是构造时间表，不是真实重力或材质仿真。</text>
+
+  <rect x="56" y="586" width="1168" height="88" rx="18" fill="#e4eadf"/>
+  <text x="84" y="618" class="label" font-size="14" fill="#1e2a24">DECISION / 下一步由播放结果决定</text>
+  <text x="84" y="650" class="sans" font-size="21" font-weight="700" fill="#1e2a24">静音读得出加速 → 锁定关键帧，补中间画</text>
+  <text x="790" y="650" class="sans" font-size="21" font-weight="700" fill="#9a3b2e">仍无重量 → 改接触姿势与停顿</text>
+</svg>

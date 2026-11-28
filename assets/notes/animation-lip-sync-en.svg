@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Lip-sync sound events and expression delay</title>
+  <desc id="desc">Locked audio maps to closed, open, round and wide mouth groups. Closed consonants align with release before vowels connect them. Eye and head timing follows the mouth; muted and audible reviews must both pass.</desc>
+  <rect width="1280" height="720" fill="#f5f2ec"/>
+  <rect width="1280" height="8" fill="#8a5a36"/>
+  <text x="54" y="58" fill="#8a5a36" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / LIP SYNC / SOUND FIRST</text>
+  <text x="54" y="116" fill="#171513" font-family="ui-sans-serif,system-ui,sans-serif" font-size="36" font-weight="700">Close on release; let expression follow</text>
+  <text x="54" y="154" fill="#6d665f" font-family="ui-sans-serif,system-ui,sans-serif" font-size="17">Lock the audio version before mouth timing. A new audio edit invalidates the old frame chart.</text>
+
+  <g fill="#fffdf8" stroke="#171513" stroke-opacity=".16">
+    <rect x="54" y="200" width="192" height="196" rx="12"/>
+    <rect x="278" y="200" width="192" height="196" rx="12"/>
+    <rect x="502" y="200" width="192" height="196" rx="12"/>
+    <rect x="726" y="200" width="192" height="196" rx="12"/>
+  </g>
+  <g fill="#8a5a36" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">
+    <text x="78" y="230">MOUTH 01</text><text x="302" y="230">MOUTH 02</text><text x="526" y="230">MOUTH 03</text><text x="750" y="230">MOUTH 04</text>
+  </g>
+
+  <path d="M105 294Q150 307 195 294Q150 318 105 294Z" fill="#8a5a36"/>
+  <path d="M311 274Q374 265 437 274Q432 329 374 332Q316 329 311 274Z" fill="#171513"/>
+  <path d="M328 287Q374 281 420 287Q412 314 374 315Q336 314 328 287Z" fill="#f5f2ec"/>
+  <circle cx="598" cy="294" r="28" fill="#8a5a36"/>
+  <circle cx="598" cy="294" r="13" fill="#f5f2ec"/>
+  <path d="M788 276Q822 307 856 276Q850 329 822 332Q794 329 788 276Z" fill="#171513"/>
+  <path d="M803 288Q822 283 841 288Q836 310 822 311Q808 310 803 288Z" fill="#f5f2ec"/>
+
+  <g fill="#171513" font-family="ui-sans-serif,system-ui,sans-serif" font-size="24" font-weight="700" text-anchor="middle">
+    <text x="150" y="366">Closed</text><text x="374" y="366">Open</text><text x="598" y="366">Round</text><text x="822" y="366">Wide</text>
+  </g>
+  <g fill="#6d665f" font-family="ui-sans-serif,system-ui,sans-serif" font-size="13" text-anchor="middle">
+    <text x="150" y="385">Lips actually meet</text><text x="374" y="385">Jaw drops clearly</text><text x="598" y="385">Lips round and project</text><text x="822" y="385">Corners spread</text>
+  </g>
+
+  <rect x="950" y="200" width="240" height="196" rx="12" fill="#171513"/>
+  <text x="974" y="231" fill="#d9b48c" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">EXPRESSION LAG</text>
+  <g font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" fill="#fffdf8">
+    <text x="974" y="264">Mouth</text><text x="974" y="304">Gaze</text><text x="974" y="344">Head</text>
+  </g>
+  <g fill="#8a5a36">
+    <rect x="1040" y="251" width="110" height="14" rx="7"/>
+    <rect x="1058" y="291" width="92" height="14" rx="7" fill="#d9b48c"/>
+    <rect x="1076" y="331" width="74" height="14" rx="7" fill="#e7efec"/>
+  </g>
+  <text x="974" y="378" fill="#bdb5ab" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Hear stress, then see reaction</text>
+
+  <rect x="54" y="424" width="1136" height="156" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+  <text x="78" y="452" fill="#8a5a36" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">LOCKED AUDIO / CLOSURE MARKS</text>
+  <line x1="78" y1="528" x2="1166" y2="528" stroke="#171513" stroke-opacity=".2"/>
+  <polyline points="78,528 96,516 114,524 132,502 150,538 168,510 186,520 204,496 222,540 240,512 258,522 276,492 294,542 312,518 330,526 348,504 366,536 384,514 402,522 420,494 438,544 456,516 474,524 492,500 510,538 528,512 546,520 564,490 582,542 600,518 618,526 636,506 654,536 672,514 690,522 708,494 726,544 744,516 762,524 780,500 798,538 816,512 834,520 852,492 870,542 888,518 906,526 924,504 942,536 960,514 978,522 996,494 1014,544 1032,516 1050,524 1068,502 1086,538 1104,512 1122,520 1140,500 1158,530 1166,526" fill="none" stroke="#8a5a36" stroke-width="2"/>
+  <g stroke="#286c6a" stroke-width="2" stroke-dasharray="5 5">
+    <line x1="78" y1="464" x2="78" y2="548"/>
+    <line x1="260" y1="464" x2="260" y2="548"/>
+    <line x1="442" y1="464" x2="442" y2="548"/>
+    <line x1="718" y1="464" x2="718" y2="548"/>
+    <line x1="908" y1="464" x2="908" y2="548"/>
+  </g>
+  <g fill="#286c6a" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">
+    <text x="78" y="478">m f1</text><text x="260" y="478">m f12</text><text x="442" y="478">b f24</text><text x="718" y="478">m f42</text><text x="908" y="478">p f54</text>
+  </g>
+  <g fill="#286c6a">
+    <rect x="71" y="539" width="14" height="14" rx="3"/>
+    <rect x="253" y="539" width="14" height="14" rx="3"/>
+    <rect x="435" y="539" width="14" height="14" rx="3"/>
+    <rect x="711" y="539" width="14" height="14" rx="3"/>
+    <rect x="901" y="539" width="14" height="14" rx="3"/>
+  </g>
+
+  <rect x="54" y="606" width="1136" height="74" rx="10" fill="#171513"/>
+  <text x="78" y="635" fill="#d9b48c" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">DECISION</text>
+  <text x="78" y="660" fill="#fffdf8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="19" font-weight="600">Closure and release miss? Rebuild sound events first. Accurate but dubbed? Adjust expression lag.</text>
+  <text x="54" y="706" fill="#6d665f" font-family="ui-monospace,Consolas,monospace" font-size="11">TVCN ORIGINAL / TIMING DIAGRAM / NOT SPEECH RECOGNITION</text>
+</svg>

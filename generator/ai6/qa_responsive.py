@@ -6,7 +6,7 @@ import os
 import re
 import json
 
-SITE = Path(r"C:\Users\chenhua\Desktop\tvcn\build\ai6\site")
+SITE = Path(r"C:\Users\chenhua\Desktop\tvcn\generator\ai6\site")
 BASE = os.environ.get("AI_QA_BASE", "http://127.0.0.1:8765")
 sitemap = (SITE / "sitemap.xml").read_text(encoding="utf-8")
 paths = re.findall(r"<loc>(.*?)</loc>", sitemap)
@@ -16,7 +16,7 @@ failures = []
 checks = 0
 with sync_playwright() as p:
     browser = p.chromium.launch(
-        executable_path=r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+        executable_path=r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
         headless=True,
     )
     for path in paths:
@@ -38,8 +38,8 @@ with sync_playwright() as p:
                 failures.append((path, w, "overflow", metrics))
             if metrics["h1"] != 1:
                 failures.append((path, w, "h1", metrics))
-            if (metrics["imgs"] or metrics["figures"] or metrics["videos"]) and path not in ("/tools/", "/en/tools/"):
-                failures.append((path, w, "unexpected-media", metrics))
+            if metrics["videos"] and path not in ("/tools/", "/en/tools/"):
+                failures.append((path, w, "unexpected-video", metrics))
             if path in ("/tools/", "/en/tools/") and (metrics["imgs"] != 6 or metrics["figures"] != 8 or metrics["videos"] != 2):
                 failures.append((path, w, "evidence-count", metrics))
             page.close()

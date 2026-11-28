@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Cut points: information before handoff</title>
+  <desc id="desc">Four checks cover information, action, eye line and sound. The lower strip compares candidate positions and ends with through-cut playback and a single-variable record.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101c31"/><stop offset="1" stop-color="#07101f"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2b45"/><stop offset="1" stop-color="#132238"/></linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1160" cy="60" r="170" fill="#1d3b52" opacity="0.35"/>
+  <circle cx="80" cy="690" r="150" fill="#143c3a" opacity="0.28"/>
+  <text x="64" y="60" fill="#6ee7c8" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">EDIT / CUT-POINT DECISION</text>
+  <text x="64" y="110" fill="#f4f8ff" font-family="Arial, sans-serif" font-size="38" font-weight="700">Cut points: information before handoff</text>
+  <text x="64" y="146" fill="#a9bad0" font-family="Arial, sans-serif" font-size="18">One primary carrier is enough; the others only need to avoid conflict.</text>
+  <g font-family="Arial, sans-serif">
+    <g><rect x="64" y="188" width="268" height="202" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="88" y="220" fill="#f4c76a" font-size="15" font-weight="700">01 / INFORMATION</text><text x="88" y="264" fill="#f4f8ff" font-size="27" font-weight="700">Information first</text><text x="88" y="304" fill="#b9c8db" font-size="17">What is newly known?</text><text x="88" y="338" fill="#b9c8db" font-size="17">Do not reveal too early</text><text x="88" y="366" fill="#6ee7c8" font-size="16">Write the one-line job</text></g>
+    <g><rect x="352" y="188" width="268" height="202" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="376" y="220" fill="#f4c76a" font-size="15" font-weight="700">02 / ACTION</text><text x="376" y="264" fill="#f4f8ff" font-size="27" font-weight="700">Action continues</text><text x="376" y="304" fill="#b9c8db" font-size="17">Readable speed and direction</text><text x="376" y="338" fill="#b9c8db" font-size="17">No replay or speed jump</text><text x="376" y="366" fill="#6ee7c8" font-size="16">Find contact or weight shift</text></g>
+    <g><rect x="640" y="188" width="268" height="202" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="664" y="220" fill="#f4c76a" font-size="15" font-weight="700">03 / EYE LINE</text><text x="664" y="264" fill="#f4f8ff" font-size="27" font-weight="700">Gaze lands</text><text x="664" y="304" fill="#b9c8db" font-size="17">Who looks, at what, who reacts</text><text x="664" y="338" fill="#b9c8db" font-size="17">Combine blocking and axis</text><text x="664" y="366" fill="#6ee7c8" font-size="16">Not screen direction alone</text></g>
+    <g><rect x="928" y="188" width="268" height="202" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="952" y="220" fill="#f4c76a" font-size="15" font-weight="700">04 / SOUND</text><text x="952" y="264" fill="#f4f8ff" font-size="27" font-weight="700">Sound carries</text><text x="952" y="304" fill="#b9c8db" font-size="17">J-cut establishes early</text><text x="952" y="338" fill="#b9c8db" font-size="17">L-cut lets sound ring out</text><text x="952" y="366" fill="#6ee7c8" font-size="16">Keep endings and room tone</text></g>
+    <rect x="64" y="424" width="1152" height="198" rx="18" fill="#17273d" stroke="#3b4e68"/>
+    <text x="92" y="462" fill="#f4c76a" font-size="21" font-weight="700">Compare candidates; the midpoint is not a rule</text>
+    <line x1="132" y1="526" x2="1100" y2="526" stroke="#5a718c" stroke-width="4"/>
+    <line x1="356" y1="505" x2="356" y2="548" stroke="#f4c76a" stroke-width="4"/>
+    <line x1="654" y1="505" x2="654" y2="548" stroke="#6ee7c8" stroke-width="5"/>
+    <line x1="920" y1="505" x2="920" y2="548" stroke="#7f93aa" stroke-width="4"/>
+    <text x="132" y="498" fill="#a9bad0" font-size="15">Before information</text>
+    <text x="316" y="498" fill="#f4c76a" font-size="15">Information arrives</text>
+    <text x="602" y="498" fill="#6ee7c8" font-size="15">Chosen candidate</text>
+    <text x="886" y="498" fill="#a9bad0" font-size="15">After information</text>
+    <text x="92" y="588" fill="#f4f8ff" font-size="18">Normal speed → muted → audio only</text>
+    <text x="704" y="588" fill="#6ee7c8" font-size="18">Log frame, carrier, single variable</text>
+  </g>
+  <line x1="64" y1="662" x2="1216" y2="662" stroke="#2b4059"/>
+  <text x="64" y="692" fill="#71869f" font-family="Arial, sans-serif" font-size="15">Original TVCN decision diagram · not a measured timeline or universal frame rule</text>
+  <text x="1216" y="692" text-anchor="end" fill="#71869f" font-family="Arial, sans-serif" font-size="15">DIAGRAM / CUTTING POINTS</text>
+</svg>

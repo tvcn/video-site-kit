@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">场景空间：把五类对象放在同一套坐标里</title>
+  <desc id="desc">五米乘四米教学房间标出入口、人物、桌子、两只杯子、两条视线与摄影机，并给出净通道和眼高遮挡检查。</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#3d6d8a"/>
+  <text x="54" y="48" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#3d6d8a">TVCN / SCENE SPACE / ORIGINAL DIAGRAM</text>
+  <text x="54" y="103" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="700" fill="#171513">场景空间：把五类对象放在同一套坐标里</text>
+  <text x="54" y="139" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="17" fill="#6f675d">教学房间 5.00 m × 4.00 m；左下角为原点 (0,0)，不是现场实测。</text>
+
+  <rect x="54" y="168" width="1172" height="350" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <text x="80" y="199" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#6f675d">俯视布局 / 先量坐标、净通道和遮挡，再安排三件观众信息</text>
+  <rect x="190" y="215" width="825" height="270" fill="#f7f4ee" stroke="#171513" stroke-width="3"/>
+  <line x1="190" y1="485" x2="1015" y2="485" stroke="#b56e36" stroke-width="8" stroke-dasharray="75 76"/>
+  <text x="605" y="477" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700" fill="#9a572a">入口 0.90 m / 内开</text>
+  <text x="172" y="490" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#3d6d8a">(0,0)</text>
+  <text x="1018" y="472" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#6f675d">x=5 m</text>
+  <text x="1050" y="286" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#6f675d">y=4 m</text>
+
+  <rect x="553" y="296" width="198" height="68" rx="5" fill="#e8d2bd" stroke="#9a572a" stroke-width="2"/>
+  <text x="652" y="323" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#9a572a">桌 / 高 0.75 m</text>
+  <circle cx="611" cy="327" r="8" fill="#fffdf8" stroke="#171513"/>
+  <circle cx="687" cy="327" r="8" fill="#fffdf8" stroke="#171513"/>
+  <text x="652" y="352" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" fill="#6f675d">两只杯子：道具坐标</text>
+
+  <circle cx="520" cy="404" r="20" fill="#35596b"/>
+  <path d="M498 432 Q520 413 542 432 L549 466 L491 466 Z" fill="#3d6d8a"/>
+  <text x="478" y="393" text-anchor="end" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700" fill="#3d6d8a">人物 (2.00,1.20)</text>
+  <text x="478" y="414" text-anchor="end" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" fill="#6f675d">眼高 1.60 m</text>
+
+  <path d="M520 404 L611 327" stroke="#66735c" stroke-width="2" stroke-dasharray="7 5"/>
+  <path d="M595 329 L611 327 L606 342 Z" fill="#66735c"/>
+  <text x="545" y="376" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#4f5d47">视线 A → 杯子</text>
+  <path d="M520 404 L1015 350" stroke="#b56e36" stroke-width="2" stroke-dasharray="7 5"/>
+  <path d="M999 342 L1015 350 L1001 359 Z" fill="#b56e36"/>
+  <text x="790" y="391" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#9a572a">视线 B → 卧室门</text>
+  <rect x="995" y="310" width="10" height="75" fill="#b56e36"/>
+  <text x="984" y="296" text-anchor="end" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#9a572a">卧室门</text>
+
+  <line x1="605" y1="485" x2="520" y2="466" stroke="#3d6d8a" stroke-width="2"/>
+  <line x1="520" y1="466" x2="520" y2="404" stroke="#3d6d8a" stroke-width="2"/>
+  <line x1="532" y1="485" x2="532" y2="404" stroke="#3d6d8a" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="550" y="454" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" fill="#3d6d8a">走位：入口 → 人物</text>
+
+  <rect x="1060" y="230" width="140" height="238" rx="10" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="1080" y="260" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#3d6d8a">五个坐标</text>
+  <text x="1080" y="292" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#171513">人物</text>
+  <text x="1080" y="322" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#171513">家具</text>
+  <text x="1080" y="352" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#171513">入口</text>
+  <text x="1080" y="382" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#171513">视线落点</text>
+  <text x="1080" y="412" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#171513">摄影机</text>
+  <text x="1080" y="447" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" fill="#6f675d">同一原点与单位</text>
+
+  <rect x="568" y="514" width="74" height="36" rx="5" fill="#3d6d8a"/>
+  <circle cx="633" cy="532" r="10" fill="#fffdf8" stroke="#3d6d8a" stroke-width="2"/>
+  <text x="700" y="538" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#3d6d8a">摄影机 (2.50,−2.00) / 光轴 1.45 m</text>
+
+  <rect x="54" y="557" width="1172" height="98" rx="12" fill="#171513"/>
+  <text x="78" y="587" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#9fc7d6">MEASURE → WALK → FRAME</text>
+  <text x="78" y="618" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#fffdf8">量净通道 → 从人物眼高走视线 → 从实际机位验证第一眼落点</text>
+  <text x="78" y="642" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#d9d4cb">移动家具或机位后重画坐标，并回写连续性记录。</text>
+  <text x="1226" y="694" text-anchor="end" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">原创教学示意 · 平面图不能代替现场走位与回放</text>
+</svg>

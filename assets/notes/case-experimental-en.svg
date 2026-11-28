@@ -1,11 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Three steps">
-<rect width="1280" height="720" fill="#f4f1eb"/>
-<rect x="0" y="0" width="1280" height="8" fill="#bf4f2a"/>
-<text x="54" y="58" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / THREE STEPS / 348</text>
-<text x="54" y="112" fill="#171513" font-family="ui-sans-serif,system-ui,sans-serif" font-size="30" font-weight="700"><tspan x="54" dy="0">Experimental Case</tspan></text>
-<text x="1226" y="112" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">CASE</text>
-<rect x="54" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="82" y="268" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 01</text><circle cx="96" cy="316" r="23" fill="#bf4f2a"/><text x="96" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">1</text><text x="82" y="378" fill="#171513" font-family="ui-sans-serif,system-ui,sans-serif" font-size="19" font-weight="600"><tspan x="82" dy="0">Read structure before style.</tspan></text><rect x="452" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="480" y="268" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 02</text><circle cx="494" cy="316" r="23" fill="#bf4f2a"/><text x="494" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">2</text><text x="480" y="378" fill="#171513" font-family="ui-sans-serif,system-ui,sans-serif" font-size="19" font-weight="600"><tspan x="480" dy="0">Find three transferable moves.</tspan></text><rect x="850" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="878" y="268" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 03</text><circle cx="892" cy="316" r="23" fill="#bf4f2a"/><text x="892" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">3</text><text x="878" y="378" fill="#171513" font-family="ui-sans-serif,system-ui,sans-serif" font-size="19" font-weight="600"><tspan x="878" dy="0">Write one limit you cannot</tspan><tspan x="878" dy="25">copy.</tspan></text>
-<line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".14"/>
-<text x="54" y="686" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TVCN / LOCAL FIELD NOTE</text>
-<text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">Do all three, then look again</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Single-variable experiment and failed-material classes</title>
+  <desc id="desc">Camera, three-metre path, table height and six-second target stay fixed while A B C change only box mass. D breaks the rule. Technical failures, artistic candidates and passed retakes are logged separately.</desc>
+  <rect width="1280" height="720" fill="#f3efe7"/>
+  <rect x="40" y="36" width="1200" height="648" rx="22" fill="#fffdf8" stroke="#d9d1c3" stroke-width="2"/>
+  <text x="80" y="82" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#9a3b2e">EXPERIMENT / ONE VARIABLE</text>
+  <text x="80" y="132" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#1e2a24">Prove takes are comparable before editing them</text>
+  <text x="80" y="168" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">Teaching setup: 240 seconds · no dialogue or music · mass is the only planned variable</text>
+
+  <rect x="80" y="196" width="1120" height="64" rx="12" fill="#1e2a24"/>
+  <text x="104" y="225" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fffdf8">LOCKED: camera / 35 mm / 3 m path / 0.75 m table / 25 fps</text>
+  <text x="104" y="248" font-family="Arial, sans-serif" font-size="16" fill="#dce7df">Action target 6.0±0.5 s; head/tail references and log required</text>
+
+  <rect x="80" y="292" width="260" height="132" rx="14" fill="#e7eee8"/>
+  <rect x="368" y="292" width="260" height="132" rx="14" fill="#e7eee8"/>
+  <rect x="656" y="292" width="260" height="132" rx="14" fill="#e7eee8"/>
+  <rect x="944" y="292" width="256" height="132" rx="14" fill="#f1e3d8"/>
+  <text x="104" y="330" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1e2a24">A / Repeat</text>
+  <text x="104" y="366" font-family="Arial, sans-serif" font-size="21" fill="#1e2a24">Box 2 kg</text>
+  <text x="104" y="398" font-family="Arial, sans-serif" font-size="17" fill="#4e5b53">Measured 6.0 s · pass</text>
+  <text x="392" y="330" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1e2a24">B / Repeat</text>
+  <text x="392" y="366" font-family="Arial, sans-serif" font-size="21" fill="#1e2a24">Box 4 kg</text>
+  <text x="392" y="398" font-family="Arial, sans-serif" font-size="17" fill="#4e5b53">Measured 6.2 s · pass</text>
+  <text x="680" y="330" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1e2a24">C / Repeat</text>
+  <text x="680" y="366" font-family="Arial, sans-serif" font-size="21" fill="#1e2a24">Box 6 kg</text>
+  <text x="680" y="398" font-family="Arial, sans-serif" font-size="16" fill="#9a3b2e">First take fails → retest</text>
+  <text x="968" y="330" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#1e2a24">D / Break</text>
+  <text x="968" y="366" font-family="Arial, sans-serif" font-size="19" fill="#1e2a24">No put-down; person exits</text>
+  <text x="968" y="398" font-family="Arial, sans-serif" font-size="16" fill="#4e5b53">Locked camera; keep table tone</text>
+
+  <text x="80" y="462" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#9a3b2e">SORT FAILED MATERIAL: NEVER OVERWRITE OLD TAKES OR HIDE FAULTS</text>
+  <rect x="80" y="480" width="352" height="66" rx="12" fill="#f6e5e1"/>
+  <rect x="456" y="480" width="352" height="66" rx="12" fill="#f3eddc"/>
+  <rect x="832" y="480" width="368" height="66" rx="12" fill="#e7eee8"/>
+  <text x="104" y="510" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1e2a24">Technical fail → quarantine</text>
+  <text x="104" y="535" font-family="Arial, sans-serif" font-size="16" fill="#4e5b53">Missing sound, exposure jump, path error</text>
+  <text x="480" y="510" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1e2a24">Meaningful deviation → candidate</text>
+  <text x="480" y="535" font-family="Arial, sans-serif" font-size="16" fill="#4e5b53">Label it outside controlled repeats</text>
+  <text x="856" y="510" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#1e2a24">Passed retake → comparison</text>
+  <text x="856" y="535" font-family="Arial, sans-serif" font-size="16" fill="#4e5b53">Matching fixed items enter A/B/C</text>
+
+  <text x="80" y="582" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#9a3b2e">240-SECOND STRUCTURE</text>
+  <rect x="80" y="598" width="140" height="48" rx="8" fill="#dce5dd"/>
+  <rect x="220" y="598" width="187" height="48" rx="8" fill="#cbdacf"/>
+  <rect x="407" y="598" width="187" height="48" rx="8" fill="#bcd0c1"/>
+  <rect x="594" y="598" width="187" height="48" rx="8" fill="#a9c2b0"/>
+  <rect x="781" y="598" width="140" height="48" rx="8" fill="#e8cdbf"/>
+  <rect x="921" y="598" width="210" height="48" rx="8" fill="#d8c7b9"/>
+  <rect x="1131" y="598" width="69" height="48" rx="8" fill="#1e2a24"/>
+  <text x="92" y="629" font-family="Arial, sans-serif" font-size="15" fill="#1e2a24">Table 30</text>
+  <text x="280" y="629" font-family="Arial, sans-serif" font-size="16" fill="#1e2a24">A 40</text>
+  <text x="467" y="629" font-family="Arial, sans-serif" font-size="16" fill="#1e2a24">B 40</text>
+  <text x="654" y="629" font-family="Arial, sans-serif" font-size="16" fill="#1e2a24">C 40</text>
+  <text x="825" y="629" font-family="Arial, sans-serif" font-size="16" fill="#1e2a24">D 30</text>
+  <text x="936" y="629" font-family="Arial, sans-serif" font-size="16" fill="#1e2a24">Aftermath 45</text>
+  <text x="1140" y="629" font-family="Arial, sans-serif" font-size="15" fill="#fffdf8">15</text>
+  <text x="80" y="672" font-family="Arial, sans-serif" font-size="15" fill="#6f6a60">Original TVCN teaching diagram · settings are assumptions, not audience or scientific measurements</text>
 </svg>

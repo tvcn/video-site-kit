@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">分镜任务关系图：十五字段驱动十六行执行</title>
+  <desc id="desc">已验收剧本进入十五字段的分镜表，字段分为内容、拍法、路由和追踪四组。每行按候选模型与参考生成并更新状态，只有通过验收的 select 或 final 镜头进入剪辑。底部展示二加二加六加三加三的镜头分配与九十秒总时长。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#8fe3c2"/></marker>
+    <style>
+      .bg{fill:#0d1513}.panel{fill:#15211e;stroke:#2e443d}.card{fill:#182823;stroke:#3b5b50}.accent{fill:#8fe3c2}.muted{fill:#a8bdb5}.text{fill:#f2f6f4}.small{font-size:15px}.body{font-size:18px}.label{font-size:14px;font-weight:700;letter-spacing:2px}.title{font-size:34px;font-weight:700}.sub{font-size:18px}.flow{fill:none;stroke:#8fe3c2;stroke-width:3;marker-end:url(#arrow)}text{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="label accent" x="56" y="48">DRAMA STORYBOARD / 任务关系</text>
+  <text class="title text" x="56" y="94">15 个字段，如何约束 16 行生成与选条</text>
+  <text class="sub muted" x="56" y="130">剧本提供事实；分镜补拍法、参考和追踪；只有验收后的 select/final 才能进入剪辑。</text>
+
+  <rect class="card" x="56" y="170" width="214" height="136" rx="16"/>
+  <text class="label accent" x="78" y="202">01 / 上游</text>
+  <text class="body text" x="78" y="238">冻结的剧本</text>
+  <text class="small muted" x="78" y="269">S01–S16 + 事实表</text>
+  <text class="small muted" x="78" y="294">90 秒 + 对白不变</text>
+
+  <path class="flow" d="M274 238 H292"/>
+  <rect class="card" x="298" y="170" width="214" height="136" rx="16"/>
+  <text class="label accent" x="320" y="202">02 / 规划</text>
+  <text class="body text" x="320" y="238">16 行 × 15 字段</text>
+  <text class="small muted" x="320" y="269">内容、拍法、路由、追踪</text>
+  <text class="small muted" x="320" y="294">规划态 todo / T00</text>
+
+  <path class="flow" d="M516 238 H534"/>
+  <rect class="card" x="540" y="170" width="214" height="136" rx="16"/>
+  <text class="label accent" x="562" y="202">03 / 路由</text>
+  <text class="body text" x="562" y="238">候选模型 + refs</text>
+  <text class="small muted" x="562" y="269">每行最多 3 个参考</text>
+  <text class="small muted" x="562" y="294">复杂动作有替代</text>
+
+  <path class="flow" d="M758 238 H776"/>
+  <rect class="card" x="782" y="170" width="214" height="136" rx="16"/>
+  <text class="label accent" x="804" y="202">04 / 制作</text>
+  <text class="body text" x="804" y="238">逐行生成与记录</text>
+  <text class="small muted" x="804" y="269">take 不覆盖旧条</text>
+  <text class="small muted" x="804" y="294">fail 也保留原因</text>
+
+  <path class="flow" d="M1000 238 H1018"/>
+  <rect class="card" x="1024" y="170" width="200" height="136" rx="16"/>
+  <text class="label accent" x="1046" y="202">05 / 交付</text>
+  <text class="body text" x="1046" y="238">select / final</text>
+  <text class="small muted" x="1046" y="269">逐行验收连续性</text>
+  <text class="small muted" x="1046" y="294">废条不进时间线</text>
+
+  <text class="label accent" x="56" y="356">15 字段分组 / 同一行必须能回答“拍什么、怎么拍、用什么、如何追踪”</text>
+
+  <rect class="panel" x="56" y="378" width="274" height="160" rx="14"/>
+  <text class="body accent" x="78" y="414">内容 5 字段</text>
+  <text class="small text" x="78" y="448">shot_id · scene · start</text>
+  <text class="small text" x="78" y="477">duration · subject</text>
+  <text class="small muted" x="78" y="511">锁定编号、时间与出镜主体</text>
+
+  <rect class="panel" x="354" y="378" width="274" height="160" rx="14"/>
+  <text class="body accent" x="376" y="414">拍法 5 字段</text>
+  <text class="small text" x="376" y="448">shot_size · action · dialogue</text>
+  <text class="small text" x="376" y="477">camera · light</text>
+  <text class="small muted" x="376" y="511">把信息变成可执行画面</text>
+
+  <rect class="panel" x="652" y="378" width="274" height="160" rx="14"/>
+  <text class="body accent" x="674" y="414">路由 2 字段</text>
+  <text class="small text" x="674" y="448">model · refs</text>
+  <text class="small muted" x="674" y="480">候选路线 + 真实参考文件</text>
+  <text class="small muted" x="674" y="511">不是成功率或可用性承诺</text>
+
+  <rect class="panel" x="950" y="378" width="274" height="160" rx="14"/>
+  <text class="body accent" x="972" y="414">追踪 3 字段</text>
+  <text class="small text" x="972" y="448">status · take · notes</text>
+  <text class="small muted" x="972" y="480">状态、条号、风险与下一步</text>
+  <text class="small muted" x="972" y="511">让失败可复现、让剪辑可筛选</text>
+
+  <text class="label accent" x="56" y="584">90 秒镜头预算 / 数字是镜头数，不是生成条数</text>
+  <rect x="56" y="604" width="26.13" height="42" fill="#244b40"/>
+  <rect x="82.13" y="604" width="26.13" height="42" fill="#2d6655"/>
+  <rect x="108.26" y="604" width="78.4" height="42" fill="#3c8570"/>
+  <rect x="186.66" y="604" width="39.2" height="42" fill="#56a68c"/>
+  <rect x="225.86" y="604" width="39.2" height="42" fill="#77c9ac"/>
+  <text class="small text" x="56" y="670">钩子 S01–S02 · 2 镜</text>
+  <text class="small text" x="235" y="670">设定 S03–S04 · 2 镜</text>
+  <text class="small text" x="486" y="670">冲突 S05–S10 · 6 镜</text>
+  <text class="small text" x="786" y="670">转折 S11–S13 · 3 镜</text>
+  <text class="small text" x="1018" y="670">悬念 S14–S16 · 3 镜</text>
+  <text class="body accent" x="1080" y="625">Σ = 90s</text>
+  <text class="small muted" x="1080" y="651">16 rows total</text>
+  <text class="small muted" x="56" y="700">图为任务示意；字段与状态是执行口径，模型候选和参考编号须按实际项目核对。</text>
+</svg>

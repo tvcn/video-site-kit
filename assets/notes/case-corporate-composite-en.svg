@@ -1,12 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Corporate case: a factory and three departments">
-<rect width="1280" height="720" fill="#f2eee6"/>
-<rect x="48" y="40" width="1184" height="640" fill="none" stroke="#d9d1c3" stroke-width="2"/>
-<text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">FIELD CASE / TVCN</text>
-<text x="96" y="132" font-family="Georgia, serif" font-size="42" fill="#1e2a24">Corporate case: a factory </text><text x="96" y="184" font-family="Georgia, serif" font-size="42" fill="#1e2a24">and three departments</text>
-<text x="620" y="132" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">CONDITION → ACTION → ACCEPTANCE</text>
-<rect x="96" y="260" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">01  任务</text><path d="M306 346 L306 380" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="380" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">02  限制</text><path d="M306 466 L306 500" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="500" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">03  结果</text>
-<text x="620" y="446" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">ONE VARIABLE AT A TIME</text>
-<text x="620" y="480" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">WRITE THE FAILURE DOWN</text>
-<text x="620" y="514" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">REPEAT WITH THE NEXT PERSON</text>
-<text x="96" y="646" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · FIELD NOTE · 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Corporate composite order and evidence chain</title>
+  <desc id="desc">One order identifier, O-01, passes through R&amp;D sampling, factory production, quality inspection and after-sales delivery. Each department supplies a real action and evidence. A lower decision gate checks object, handoff and evidence continuity, returning missing coverage instead of using narration to conceal a gap.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#a44732"/></marker>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#18231f}
+      .kicker{font-size:13px;font-weight:700;letter-spacing:2px;fill:#a44732}
+      .small{font-size:15px;fill:#5f6b65}
+      .label{font-size:13px;font-weight:700;letter-spacing:1.2px;fill:#39584c}
+      .cardTitle{font-size:20px;font-weight:700}
+      .body{font-size:16px}
+      .white{fill:#fffdf8}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="#f2efe7"/>
+  <rect width="1280" height="10" fill="#a44732"/>
+  <text x="48" y="46" class="kicker">TVCN / ANONYMOUS COMPOSITE / ONE OBJECT, FOUR HANDOFFS</text>
+  <text x="48" y="94" font-size="36" font-weight="700">Let one order connect four departments</text>
+  <text x="48" y="128" class="small">Department names are not the structure; object change, real action and evidence are</text>
+  <rect x="1000" y="50" width="232" height="54" rx="27" fill="#f8e8e2" stroke="#a44732"/>
+  <text x="1116" y="84" text-anchor="middle" class="cardTitle">Composite · not a client site</text>
+
+  <rect x="48" y="174" width="280" height="238" rx="16" class="white" stroke="#d6d0c3"/>
+  <rect x="332" y="174" width="280" height="238" rx="16" class="white" stroke="#d6d0c3"/>
+  <rect x="616" y="174" width="280" height="238" rx="16" class="white" stroke="#d6d0c3"/>
+  <rect x="900" y="174" width="332" height="238" rx="16" class="white" stroke="#d6d0c3"/>
+
+  <text x="72" y="208" class="label">01 / R&amp;D</text>
+  <text x="72" y="248" class="cardTitle">Adjust and create a sample</text>
+  <path d="M76 278 h64 M76 300 h104" stroke="#547664" stroke-width="5" stroke-linecap="round"/>
+  <text x="72" y="340" class="body">Action: sample and record</text>
+  <text x="72" y="370" class="body">Evidence: version and settings</text>
+  <text x="72" y="396" class="small">To production: usable version</text>
+
+  <text x="356" y="208" class="label">02 / PRODUCTION</text>
+  <text x="356" y="248" class="cardTitle">Complete one real process</text>
+  <rect x="360" y="272" width="70" height="50" rx="6" fill="#e4eee7" stroke="#547664"/>
+  <circle cx="464" cy="297" r="25" fill="#e7c5aa" stroke="#6c5749"/>
+  <path d="M440 319 q24 -18 48 0" fill="none" stroke="#39584c" stroke-width="6"/>
+  <text x="356" y="340" class="body">Action: make and assemble</text>
+  <text x="356" y="370" class="body">Evidence: batch and process</text>
+  <text x="356" y="396" class="small">To quality: same-batch product</text>
+
+  <text x="640" y="208" class="label">03 / QUALITY</text>
+  <text x="640" y="248" class="cardTitle">Inspect and release</text>
+  <rect x="644" y="270" width="82" height="62" rx="6" fill="#fff" stroke="#6c5749" stroke-width="2"/>
+  <path d="M660 290 h48 M660 306 h34" stroke="#9eaaa3" stroke-width="4"/>
+  <circle cx="776" cy="300" r="24" fill="#e1eee5" stroke="#39584c" stroke-width="2"/>
+  <path d="M764 300 l9 9 17 -20" fill="none" stroke="#39584c" stroke-width="4"/>
+  <text x="640" y="340" class="body">Action: inspect and decide</text>
+  <text x="640" y="370" class="body">Evidence: result and release</text>
+  <text x="640" y="396" class="small">To after-sales: deliverable state</text>
+
+  <text x="924" y="208" class="label">04 / AFTER-SALES</text>
+  <text x="924" y="248" class="cardTitle">Install, deliver or respond</text>
+  <rect x="928" y="272" width="82" height="58" rx="6" fill="#f8e8e2" stroke="#a44732" stroke-width="2"/>
+  <path d="M944 330 v20 M994 330 v20" stroke="#a44732" stroke-width="4"/>
+  <circle cx="1056" cy="300" r="25" fill="#e7c5aa" stroke="#6c5749"/>
+  <path d="M1032 322 q24 -18 48 0" fill="none" stroke="#39584c" stroke-width="6"/>
+  <text x="924" y="352" class="body">Action: deliver and confirm</text>
+  <text x="924" y="380" class="body">Evidence: receipt or service record</text>
+  <text x="924" y="402" class="small">Back to the viewer: where it went</text>
+
+  <path d="M330 292 h-2 M614 292 h-2 M898 292 h-2" stroke="#a44732" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="552" y="146" width="176" height="40" rx="20" fill="#18231f"/>
+  <text x="640" y="173" text-anchor="middle" font-size="17" font-weight="700" fill="#fffdf8">One object: O-01</text>
+
+  <rect x="48" y="446" width="1184" height="136" rx="16" fill="#e4eee7" stroke="#547664"/>
+  <text x="72" y="480" class="label">DECISION GATE / NOT “ENOUGH PICTURES” BUT “DOES THE EVIDENCE CONNECT?”</text>
+  <text x="72" y="518" class="cardTitle">Same object → visible handoff → evidenced result</text>
+  <text x="72" y="550" class="body">All three hold: cut in order. Any gap: reshoot, replace or remove; never patch causality with narration.</text>
+  <rect x="866" y="472" width="152" height="82" rx="10" fill="#fffdf8" stroke="#39584c"/>
+  <text x="942" y="505" text-anchor="middle" class="cardTitle">Connected</text>
+  <text x="942" y="535" text-anchor="middle" class="body">rough cut</text>
+  <rect x="1042" y="472" width="166" height="82" rx="10" fill="#f8e8e2" stroke="#a44732"/>
+  <text x="1125" y="505" text-anchor="middle" class="cardTitle">Broken</text>
+  <text x="1125" y="535" text-anchor="middle" class="body">gather evidence</text>
+
+  <line x1="48" y1="620" x2="1232" y2="620" stroke="#c7c0b3"/>
+  <text x="48" y="656" class="label">CLAIM → OBJECT → HANDOFF → ACTION → EVIDENCE → DELIVERY</text>
+  <text x="1232" y="656" text-anchor="end" class="small">Original structure · not a location photo · no client or outcome claim</text>
 </svg>

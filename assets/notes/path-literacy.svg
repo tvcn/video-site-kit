@@ -1,28 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="媒介素养">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / PATH</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">291 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="330" fill="#f3efe7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="68" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">媒介素养</tspan></text>
-<text x="72" y="424.8" fill="#f3efe7" fill-opacity=".62" font-family="ui-sans-serif,system-ui,sans-serif" font-size="24" letter-spacing="-.3"><tspan x="72" dy="0">Media Literacy</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">PATH-LITERACY</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">现场手册 / FIELD NOTE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">媒介素养：七道检查与三种结论</title>
+  <desc id="desc">先写具体主张，再检查来源、上下文、剪辑、利益、生成痕迹、图表和权利。底部出口说明证据充分才可用，非关键语境缺失才限用，关键来源、事件或权利未知则暂缓。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f1e8}.ink{fill:#191713}.muted{fill:#665f55}.accent{fill:#6a3f82}.card{fill:#fffdf8;stroke:#191713;stroke-opacity:.18}.line{stroke:#191713;stroke-opacity:.2;fill:none}.sans{font-family:"Microsoft YaHei","Noto Sans SC",sans-serif}.mono{font-family:Consolas,monospace}.label{font-size:13px;font-weight:700;letter-spacing:1px}.body{font-size:15px}.small{font-size:13px}.head{font-size:22px;font-weight:700}.title{font-size:36px;font-weight:700}
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#6a3f82"/></marker>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <rect width="1280" height="9" fill="#6a3f82"/>
+  <text x="54" y="55" class="accent mono label">TVCN / MEDIA LITERACY / CLAIM BEFORE VERDICT</text>
+  <text x="54" y="107" class="ink sans title">媒介素养：七道检查，三种结论</text>
+  <text x="1226" y="105" text-anchor="end" class="muted sans body">一次只核查一句：谁 · 何时 · 何地 · 做了什么</text>
+  <line x1="54" y1="137" x2="1226" y2="137" class="line"/>
+
+  <g class="sans">
+    <rect x="54" y="160" width="1172" height="66" rx="12" fill="#191713"/>
+    <text x="80" y="188" fill="#d7c7df" class="mono label">起点 / WRITE THE CLAIM</text>
+    <text x="80" y="214" fill="#fffdf8" class="body">把“整条视频真假”改写成一句可核查事件，并写下你打算怎样使用它。</text>
+
+    <rect x="54" y="248" width="271" height="129" rx="12" class="card"/>
+    <text x="76" y="280" class="accent mono label">01 / SOURCE</text><text x="76" y="318" class="ink head">来源链</text>
+    <text x="76" y="350" class="ink body"><tspan x="76">账号 · 时间 · 原片 · 最早可见版本</tspan><tspan x="76" dy="24">找不到首发，就写未知</tspan></text>
+
+    <rect x="351" y="248" width="271" height="129" rx="12" class="card"/>
+    <text x="373" y="280" class="accent mono label">02 / CONTEXT</text><text x="373" y="318" class="ink head">上下文</text>
+    <text x="373" y="350" class="ink body"><tspan x="373">补前后句与动作</tspan><tspan x="373" dy="24">对照标题、封面、字幕与配乐</tspan></text>
+
+    <rect x="648" y="248" width="271" height="129" rx="12" class="card"/>
+    <text x="670" y="280" class="accent mono label">03 / EDIT</text><text x="670" y="318" class="ink head">三个剪切点</text>
+    <text x="670" y="350" class="ink body"><tspan x="670">动作接动作 · 声音接画面</tspan><tspan x="670" dy="24">反应镜头：分别写出省略什么</tspan></text>
+
+    <rect x="945" y="248" width="281" height="129" rx="12" class="card"/>
+    <text x="967" y="280" class="accent mono label">04 / INTERESTS</text><text x="967" y="318" class="ink head">利益关系</text>
+    <text x="967" y="350" class="ink body"><tspan x="967">广告 · 赞助 · 带货 · 账号主体</tspan><tspan x="967" dy="24">“未发现”不等于“不存在”</tspan></text>
+
+    <rect x="185" y="395" width="271" height="119" rx="12" class="card"/>
+    <text x="207" y="427" class="accent mono label">05 / GENERATION</text><text x="207" y="465" class="ink head">生成痕迹</text>
+    <text x="207" y="497" class="ink body"><tspan x="207">文字 · 手指 · 反射 · 物理 · 纹理</tspan><tspan x="207" dy="24">只是线索，不单独判真假</tspan></text>
+
+    <rect x="505" y="395" width="271" height="119" rx="12" class="card"/>
+    <text x="527" y="427" class="accent mono label">06 / CHART</text><text x="527" y="465" class="ink head">图表四项</text>
+    <text x="527" y="497" class="ink body"><tspan x="527">样本 · 时间 · 分母 · 坐标轴</tspan><tspan x="527" dy="24">相关不能直接写成因果</tspan></text>
+
+    <rect x="825" y="395" width="271" height="119" rx="12" class="card"/>
+    <text x="847" y="427" class="accent mono label">07 / RIGHTS</text><text x="847" y="465" class="ink head">五项授权</text>
+    <text x="847" y="497" class="ink body"><tspan x="847">音乐 · 字体 · 素材 · 肖像 · 场地</tspan><tspan x="847" dy="24">逐项写有 / 无 / 未知</tspan></text>
+  </g>
+  <g stroke="#6a3f82" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="327" y1="313" x2="348" y2="313"/><line x1="624" y1="313" x2="645" y2="313"/><line x1="921" y1="313" x2="942" y2="313"/>
+    <path d="M1086 378V386H320V392"/><path d="M1086 386H640V392"/><path d="M1086 386H960V392"/>
+  </g>
+
+  <text x="54" y="548" class="accent sans label">出口 / 结论只覆盖写明的主张，并记录缺口与停点</text>
+  <g class="sans">
+    <rect x="54" y="566" width="371" height="91" rx="12" fill="#e4eee5" stroke="#365a40" stroke-opacity=".35"/>
+    <text x="78" y="601" fill="#27472f" class="head">可用</text>
+    <text x="78" y="633" class="ink body"><tspan x="78">关键证据闭合，表达不超出证据。</tspan><tspan x="78" dy="22">写清来源与适用范围。</tspan></text>
+
+    <rect x="454" y="566" width="371" height="91" rx="12" fill="#f4e8cc" stroke="#8c6822" stroke-opacity=".35"/>
+    <text x="478" y="601" fill="#795516" class="head">限用</text>
+    <text x="478" y="633" class="ink body"><tspan x="478">只缺非关键语境，可缩小表述。</tspan><tspan x="478" dy="22">删去无法支持的原因与判断。</tspan></text>
+
+    <rect x="855" y="566" width="371" height="91" rx="12" fill="#f1dddd" stroke="#923b3b" stroke-opacity=".35"/>
+    <text x="879" y="601" fill="#7d2f2f" class="head">暂缓</text>
+    <text x="879" y="633" class="ink body"><tspan x="879">来源、事件或权利存在关键未知。</tspan><tspan x="879" dy="22">不转发、不补因、不公开发布。</tspan></text>
+  </g>
+  <line x1="54" y1="680" x2="1226" y2="680" class="line"/>
+  <text x="54" y="706" class="muted mono small">ORIGINAL TVCN DIAGRAM · NO SINGLE CHECK IS A TRUTH VERDICT</text>
+  <text x="1226" y="706" text-anchor="end" class="muted sans small">异常是提问入口，不是判决</text>
 </svg>

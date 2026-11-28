@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">定格拍摄：锁定条件、核算位移、先测试再正式拍</title>
+  <desc id="desc">先锁定相机、灯光、曝光和场景，再把总曝光数拆成可测量的移动次数与位移。测试片出现闪烁或漂移时回到对应锁定项，只改一个变量并重拍。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 Z" fill="#9a3b2e"/></marker>
+    <style>
+      .sans{font-family:"Noto Sans SC","Microsoft YaHei",Arial,sans-serif}.label{font-family:Arial,sans-serif;font-weight:700;letter-spacing:2px}.small{font-family:Arial,"Noto Sans SC",sans-serif}.serif{font-family:Georgia,"Noto Serif SC",serif}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="#f3efe6"/>
+  <rect width="1280" height="10" fill="#9a3b2e"/>
+  <text x="56" y="58" class="label" font-size="15" fill="#9a3b2e">TVCN / ORIGINAL STOP-MOTION DIAGRAM</text>
+  <text x="56" y="116" class="serif" font-size="42" font-weight="700" fill="#1e2a24">先锁住不变的条件，再改变模型的位置</text>
+  <text x="1224" y="62" text-anchor="end" class="small" font-size="14" fill="#6f6a60">锁定 → 测试 → 量位移 → 曝光 → 回放</text>
+
+  <rect x="56" y="156" width="348" height="404" rx="20" fill="#1e2a24"/>
+  <text x="84" y="194" class="label" font-size="14" fill="#d9b8a8">01 / 四项锁定</text>
+  <g class="sans" font-size="20" fill="#fffdf8">
+    <rect x="84" y="220" width="44" height="44" rx="10" fill="#9a3b2e"/><text x="106" y="249" text-anchor="middle" class="label" font-size="14">01</text><text x="148" y="249">相机与构图</text>
+    <rect x="84" y="286" width="44" height="44" rx="10" fill="#9a3b2e"/><text x="106" y="315" text-anchor="middle" class="label" font-size="14">02</text><text x="148" y="315">灯光与供电</text>
+    <rect x="84" y="352" width="44" height="44" rx="10" fill="#9a3b2e"/><text x="106" y="381" text-anchor="middle" class="label" font-size="14">03</text><text x="148" y="381">曝光与白平衡</text>
+    <rect x="84" y="418" width="44" height="44" rx="10" fill="#9a3b2e"/><text x="106" y="447" text-anchor="middle" class="label" font-size="14">04</text><text x="148" y="447">场景与支撑</text>
+  </g>
+  <line x1="84" y1="492" x2="376" y2="492" stroke="#6f6a60"/>
+  <text x="84" y="522" class="small" font-size="14" fill="#d9b8a8">同一份设置记录 + 设置照片</text>
+
+  <rect x="428" y="156" width="516" height="404" rx="20" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/>
+  <text x="456" y="194" class="label" font-size="14" fill="#9a3b2e">02 / 曝光数与位移</text>
+  <text x="456" y="240" class="serif" font-size="34" font-weight="700" fill="#1e2a24">48 次曝光 = 47 次移动</text>
+  <text x="456" y="272" class="small" font-size="15" fill="#6f6a60">构造例子：24 fps · 2 秒 · 总位移 120 mm</text>
+  <line x1="480" y1="352" x2="900" y2="352" stroke="#bdb5a7" stroke-width="3"/>
+  <g>
+    <rect x="480" y="316" width="28" height="72" fill="#dbe5d7"/><rect x="508" y="316" width="56" height="72" fill="#b9c9b4"/><rect x="564" y="316" width="84" height="72" fill="#93aa8d"/><rect x="648" y="316" width="112" height="72" fill="#9a3b2e"/><rect x="760" y="316" width="84" height="72" fill="#93aa8d"/><rect x="844" y="316" width="56" height="72" fill="#b9c9b4"/>
+  </g>
+  <g class="sans" font-size="13" font-weight="700" text-anchor="middle"><text x="494" y="343" fill="#1e2a24">8×1</text><text x="536" y="343" fill="#1e2a24">8×2</text><text x="606" y="343" fill="#fffdf8">8×3</text><text x="704" y="343" fill="#fffdf8">8×4</text><text x="802" y="343" fill="#fffdf8">8×3</text><text x="872" y="343" fill="#1e2a24">7 次</text><text x="494" y="367" fill="#1e2a24">8 mm</text><text x="536" y="367" fill="#1e2a24">16</text><text x="606" y="367" fill="#fffdf8">24</text><text x="704" y="367" fill="#fffdf8">32</text><text x="802" y="367" fill="#fffdf8">24</text><text x="872" y="367" fill="#1e2a24">16</text></g>
+  <g class="small" font-size="13" fill="#6f6a60" text-anchor="middle"><text x="480" y="414">f1</text><text x="508" y="414">f9</text><text x="564" y="414">f17</text><text x="648" y="414">f25</text><text x="760" y="414">f33</text><text x="844" y="414">f41</text><text x="900" y="414">f48</text><text x="480" y="444">0</text><text x="508" y="444">8</text><text x="564" y="444">24</text><text x="648" y="444">48</text><text x="760" y="444">80</text><text x="844" y="444">104</text><text x="900" y="444">120</text></g>
+  <text x="456" y="486" class="sans" font-size="16" fill="#1e2a24">每段用尺子复现，不凭“差不多”</text>
+  <text x="456" y="522" class="small" font-size="14" fill="#9a3b2e">总移动次数与总位移必须同时对上</text>
+
+  <rect x="968" y="156" width="256" height="404" rx="20" fill="#e4eadf" stroke="#1e2a24" stroke-width="2"/>
+  <text x="996" y="194" class="label" font-size="14" fill="#1e2a24">03 / 测试关口</text>
+  <rect x="996" y="224" width="200" height="70" rx="12" fill="#fffdf8"/><text x="1096" y="254" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#1e2a24">拍无动作与动作测试</text><text x="1096" y="278" text-anchor="middle" class="small" font-size="13" fill="#6f6a60">闪烁？漂移？支撑入画？</text>
+  <line x1="1096" y1="294" x2="1096" y2="326" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="996" y="338" width="200" height="70" rx="12" fill="#9a3b2e"/><text x="1096" y="368" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#fffdf8">失败 → 回到锁定项</text><text x="1096" y="392" text-anchor="middle" class="small" font-size="13" fill="#fffdf8">只改一个变量，再重拍</text>
+  <line x1="1096" y1="408" x2="1096" y2="440" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="996" y="452" width="200" height="70" rx="12" fill="#1e2a24"/><text x="1096" y="482" text-anchor="middle" class="sans" font-size="18" font-weight="700" fill="#fffdf8">稳定 → 拍正式段</text><text x="1096" y="506" text-anchor="middle" class="small" font-size="13" fill="#d9b8a8">按曝光号记录每一次移动</text>
+
+  <rect x="56" y="586" width="1168" height="88" rx="18" fill="#f3efe6" stroke="#9a3b2e" stroke-width="2"/>
+  <text x="84" y="618" class="label" font-size="14" fill="#9a3b2e">DECISION / 不要跳过测试</text>
+  <text x="84" y="650" class="sans" font-size="21" font-weight="700" fill="#1e2a24">测试稳定 → 按位移表正式拍摄</text>
+  <text x="720" y="650" class="sans" font-size="21" font-weight="700" fill="#9a3b2e">测试失败 → 修现场条件，不用后期掩盖</text>
+</svg>

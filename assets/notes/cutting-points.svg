@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">剪辑点：先信息，再交接依据</title>
+  <desc id="desc">四个判断区域依次为信息、动作、视线和声音。下方比较三个候选切点，并以切口前后播放和单变量记录作验收。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101c31"/><stop offset="1" stop-color="#07101f"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2b45"/><stop offset="1" stop-color="#132238"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#6ee7c8"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1160" cy="60" r="170" fill="#1d3b52" opacity="0.35"/>
+  <circle cx="80" cy="690" r="150" fill="#143c3a" opacity="0.28"/>
+  <text x="64" y="60" fill="#6ee7c8" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">EDIT / CUT-POINT DECISION</text>
+  <text x="64" y="110" fill="#f4f8ff" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700">剪辑点：先信息，再交接依据</text>
+  <text x="64" y="146" fill="#a9bad0" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18">一个主要依据就够；其他条件不冲突即可。</text>
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <g><rect x="64" y="188" width="268" height="202" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="88" y="220" fill="#f4c76a" font-size="15" font-weight="700">01 / INFORMATION</text><text x="88" y="264" fill="#f4f8ff" font-size="27" font-weight="700">信息先到</text><text x="88" y="304" fill="#b9c8db" font-size="18">新镜头新增什么？</text><text x="88" y="338" fill="#b9c8db" font-size="17">不提前泄露结果</text><text x="88" y="366" fill="#6ee7c8" font-size="16">先写一句话任务</text></g>
+    <g><rect x="352" y="188" width="268" height="202" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="376" y="220" fill="#f4c76a" font-size="15" font-weight="700">02 / ACTION</text><text x="376" y="264" fill="#f4f8ff" font-size="27" font-weight="700">动作连续</text><text x="376" y="304" fill="#b9c8db" font-size="18">方向与速度可辨</text><text x="376" y="338" fill="#b9c8db" font-size="17">不重复、不跳速</text><text x="376" y="366" fill="#6ee7c8" font-size="16">找接触与重心变化</text></g>
+    <g><rect x="640" y="188" width="268" height="202" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="664" y="220" fill="#f4c76a" font-size="15" font-weight="700">03 / EYE LINE</text><text x="664" y="264" fill="#f4f8ff" font-size="27" font-weight="700">视线落地</text><text x="664" y="304" fill="#b9c8db" font-size="18">谁看、看什么、谁反应</text><text x="664" y="338" fill="#b9c8db" font-size="17">结合站位与轴线</text><text x="664" y="366" fill="#6ee7c8" font-size="16">不只看画左画右</text></g>
+    <g><rect x="928" y="188" width="268" height="202" rx="18" fill="url(#card)" stroke="#3a5878"/><text x="952" y="220" fill="#f4c76a" font-size="15" font-weight="700">04 / SOUND</text><text x="952" y="264" fill="#f4f8ff" font-size="27" font-weight="700">声音接住</text><text x="952" y="304" fill="#b9c8db" font-size="18">J-cut 提前建立</text><text x="952" y="338" fill="#b9c8db" font-size="17">L-cut 让余音落下</text><text x="952" y="366" fill="#6ee7c8" font-size="16">保留词尾与共同底噪</text></g>
+    <rect x="64" y="424" width="1152" height="198" rx="18" fill="#17273d" stroke="#3b4e68"/>
+    <text x="92" y="462" fill="#f4c76a" font-size="21" font-weight="700">比较候选，不套“中点必稳”</text>
+    <line x1="132" y1="526" x2="1100" y2="526" stroke="#5a718c" stroke-width="4"/>
+    <line x1="356" y1="505" x2="356" y2="548" stroke="#f4c76a" stroke-width="4"/>
+    <line x1="654" y1="505" x2="654" y2="548" stroke="#6ee7c8" stroke-width="5"/>
+    <line x1="920" y1="505" x2="920" y2="548" stroke="#7f93aa" stroke-width="4"/>
+    <text x="132" y="498" fill="#a9bad0" font-size="15">信息出现前</text>
+    <text x="316" y="498" fill="#f4c76a" font-size="15">信息到达</text>
+    <text x="602" y="498" fill="#6ee7c8" font-size="15">采用候选</text>
+    <text x="886" y="498" fill="#a9bad0" font-size="15">信息出现后</text>
+    <text x="92" y="588" fill="#f4f8ff" font-size="18">正常速度看 → 静音看 → 仅声音听</text>
+    <text x="704" y="588" fill="#6ee7c8" font-size="18">记录帧位、依据、唯一变量</text>
+  </g>
+  <line x1="64" y1="662" x2="1216" y2="662" stroke="#2b4059"/>
+  <text x="64" y="692" fill="#71869f" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15">TVCN 原创决策图 · 不是实测时间线或统一帧数规则</text>
+  <text x="1216" y="692" text-anchor="end" fill="#71869f" font-family="Arial, sans-serif" font-size="15">DIAGRAM / CUTTING POINTS</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>Three-act functional causality diagram</title>
+  <desc>Act one establishes goal and trigger, act two applies pressure, attempts, failure and a method change, act three pays off existing choices.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+  <style>
+    .bg{fill:#0f172a}.panel{fill:#17243b;stroke:#334766;stroke-width:2}.band{fill:#1e3352}.title{font:700 34px Arial,sans-serif;fill:#f8fafc}.sub{font:400 18px Arial,sans-serif;fill:#a9bad2}.h{font:700 23px Arial,sans-serif;fill:#f8fafc}.b{font:400 17px Arial,sans-serif;fill:#dbe7f5}.small{font:400 15px Arial,sans-serif;fill:#a9bad2}.accent{fill:#fbbf24}.teal{fill:#5eead4}.coral{fill:#fb7185}.line{stroke:#7dd3fc;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="62">Three acts: function and causality, not minutes</text>
+  <text class="sub" x="64" y="100">Each act has one job; every turn follows a cause, and the ending is forced by earlier scenes.</text>
+  <g>
+    <rect class="panel" x="64" y="180" width="352" height="354" rx="18"/>
+    <circle class="accent" cx="98" cy="216" r="10"/>
+    <text class="h" x="120" y="225">Act I · Departure</text>
+    <text class="b" x="88" y="286">Start: speed before disclosure</text>
+    <text class="b" x="88" y="336">Goal: save order and shop</text>
+    <text class="b" x="88" y="386">Trigger: twenty chairs by tomorrow</text>
+    <line x1="88" y1="418" x2="392" y2="418" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="88" y="456">Turn: why must action start now?</text>
+    <text class="small" x="88" y="494">Exit: old method no longer works</text>
+  </g>
+  <path class="line" d="M 422 357 L 442 357"/>
+  <g>
+    <rect class="panel" x="448" y="180" width="352" height="354" rx="18"/>
+    <circle class="coral" cx="482" cy="216" r="10"/>
+    <text class="h" x="504" y="225">Act II · Pressure</text>
+    <text class="b" x="472" y="286">Attempt: rush ten chairs</text>
+    <text class="b" x="472" y="336">Midpoint: test cracks again</text>
+    <text class="b" x="472" y="386">Change: disclose and hire expert</text>
+    <line x1="472" y1="418" x2="776" y2="418" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="472" y="456">Turn: why must method change?</text>
+    <text class="small" x="472" y="494">Low point: over budget, no retreat</text>
+  </g>
+  <path class="line" d="M 806 357 L 826 357"/>
+  <g>
+    <rect class="panel" x="832" y="180" width="352" height="354" rx="18"/>
+    <circle class="teal" cx="866" cy="216" r="10"/>
+    <text class="h" x="888" y="225">Act III · Consequence</text>
+    <text class="b" x="856" y="286">Choice: honesty or deception</text>
+    <text class="b" x="856" y="336">Action: disclose cracks, re-quote</text>
+    <text class="b" x="856" y="386">Result: shop stays, profit falls</text>
+    <line x1="856" y1="418" x2="1160" y2="418" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="856" y="456">Turn: what forces this choice?</text>
+    <text class="small" x="856" y="494">Use established people and rules</text>
+  </g>
+  <rect class="band" x="64" y="576" width="1152" height="88" rx="18"/>
+  <text class="h" x="88" y="614">Because ... therefore ...</text>
+  <text class="b" x="322" y="614">Durability → quick fix fails → old assumption breaks → costly honesty.</text>
+  <text class="small" x="322" y="644">Cut bridges placed only for minutes; repair the scene where the chain breaks.</text>
+</svg>

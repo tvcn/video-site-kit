@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Color order: unify the pipeline and shots before applying a look</title>
+  <desc id="desc">Confirm input, working, display and delivery spaces, then use a gray-card region to distinguish cast from luminance. Return cast to white balance and luminance to exposure, match shots, share one look node and verify for delivery.</desc>
+  <rect width="1280" height="720" fill="#f6f3ed"/>
+  <rect width="1280" height="8" fill="#8d6a3f"/>
+  <text x="54" y="50" fill="#8d6a3f" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / COLOR / MATCH FIRST</text>
+  <text x="54" y="98" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">Unify first, style second; diagnose before compensating</text>
+  <text x="54" y="130" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="15">Every arrow is a decision · a heavier LUT cannot repair an upstream error</text>
+
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="54" y="158" width="204" height="92" rx="14" fill="#171513"/>
+    <text x="76" y="188" fill="#d8c3ab" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">01 / INPUT</text>
+    <text x="76" y="222" fill="#fffdf8" font-size="19" font-weight="700">Confirm input</text>
+    <rect x="290" y="158" width="204" height="92" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+    <text x="312" y="188" fill="#8d6a3f" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">02 / WORKING</text>
+    <text x="312" y="222" fill="#171513" font-size="19" font-weight="700">Working space</text>
+    <rect x="526" y="158" width="204" height="92" rx="14" fill="#eaf2f6" stroke="#3d6d8a" stroke-opacity=".3"/>
+    <text x="548" y="188" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">03 / DISPLAY</text>
+    <text x="548" y="222" fill="#171513" font-size="19" font-weight="700">Display check</text>
+    <rect x="762" y="158" width="204" height="92" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+    <text x="784" y="188" fill="#8d6a3f" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">04 / DELIVERY</text>
+    <text x="784" y="222" fill="#171513" font-size="19" font-weight="700">Delivery target</text>
+    <rect x="998" y="158" width="204" height="92" rx="14" fill="#eaf6ef" stroke="#2f7658" stroke-opacity=".3"/>
+    <text x="1020" y="188" fill="#2f7658" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">05 / VERIFY</text>
+    <text x="1020" y="222" fill="#171513" font-size="19" font-weight="700">Output check</text>
+  </g>
+  <g fill="none" stroke="#8d6a3f" stroke-width="3"><path d="M264 204 H282"/><path d="M500 204 H518"/><path d="M736 204 H754"/><path d="M972 204 H990"/></g>
+  <g fill="#8d6a3f"><path d="M282 198 L290 204 L282 210 Z"/><path d="M518 198 L526 204 L518 210 Z"/><path d="M754 198 L762 204 L754 210 Z"/><path d="M990 198 L998 204 L990 210 Z"/></g>
+
+  <rect x="54" y="278" width="500" height="242" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+  <text x="80" y="312" fill="#8d6a3f" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">NEUTRAL ROI / FICTIONAL VALUES</text>
+  <text x="80" y="342" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700">One gray card; inspect channel relationships</text>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="12"><text x="80" y="374" fill="#6f675d">SHOT</text><text x="158" y="374" fill="#6f675d">R / G / B</text><text x="352" y="374" fill="#6f675d">READ</text></g>
+  <line x1="80" y1="384" x2="528" y2="384" stroke="#171513" stroke-opacity=".12"/>
+  <g font-family="Arial,Helvetica,sans-serif" font-size="14">
+    <text x="80" y="410" fill="#2f7658" font-weight="700">A ref</text><text x="158" y="410" fill="#171513" font-family="ui-monospace,Consolas,monospace">.50 / .50 / .50</text><text x="352" y="410" fill="#2f7658">Neutral</text>
+    <text x="80" y="440" fill="#3d6d8a" font-weight="700">B</text><text x="158" y="440" fill="#171513" font-family="ui-monospace,Consolas,monospace">.43 / .45 / .49</text><text x="352" y="440" fill="#3d6d8a">Cool + dark</text>
+    <text x="80" y="470" fill="#b95c32" font-weight="700">C</text><text x="158" y="470" fill="#171513" font-family="ui-monospace,Consolas,monospace">.47 / .45 / .43</text><text x="352" y="470" fill="#b95c32">Warm + dark</text>
+    <text x="80" y="500" fill="#8d5b86" font-weight="700">D</text><text x="158" y="500" fill="#171513" font-family="ui-monospace,Consolas,monospace">.52 / .48 / .49</text><text x="352" y="500" fill="#8d5b86">Magenta</text>
+  </g>
+
+  <rect x="586" y="278" width="640" height="242" rx="16" fill="#171513"/>
+  <text x="612" y="312" fill="#d8c3ab" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">DIAGNOSE BEFORE COMPENSATING</text>
+  <text x="612" y="344" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700">Do channels move together, or only some of them?</text>
+  <line x1="906" y1="360" x2="906" y2="494" stroke="#fffdf8" stroke-opacity=".2"/>
+  <text x="612" y="388" fill="#c7dce8" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">CHANNEL DIFFERENCE</text>
+  <text x="612" y="422" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">Cast → white balance</text>
+  <text x="612" y="458" fill="#d5d0c7" font-family="Arial,Helvetica,sans-serif" font-size="14">First make the neutral ROI plausible.</text>
+  <text x="612" y="486" fill="#d5d0c7" font-family="Arial,Helvetica,sans-serif" font-size="14">Do not fix two problems with saturation.</text>
+  <text x="940" y="388" fill="#e7b49b" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">OVERALL LIGHTNESS</text>
+  <text x="940" y="422" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">Luminance → exposure</text>
+  <text x="940" y="458" fill="#d5d0c7" font-family="Arial,Helvetica,sans-serif" font-size="14">Then compare midtones and highlights.</text>
+  <text x="940" y="486" fill="#d5d0c7" font-family="Arial,Helvetica,sans-serif" font-size="14">Control values are starts, not readings.</text>
+
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="54" y="548" width="370" height="110" rx="14" fill="#eaf2f6" stroke="#3d6d8a" stroke-opacity=".3"/>
+    <text x="78" y="580" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">MATCH</text>
+    <text x="78" y="614" fill="#171513" font-size="21" font-weight="700">Match shots side by side</text>
+    <text x="78" y="642" fill="#6f675d" font-size="14">Face, card, endpoints and direction.</text>
+    <rect x="455" y="548" width="370" height="110" rx="14" fill="#fff3e8" stroke="#b95c32" stroke-opacity=".3"/>
+    <text x="479" y="580" fill="#b95c32" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">ONE SHARED LOOK</text>
+    <text x="479" y="614" fill="#171513" font-size="21" font-weight="700">Share one style direction</text>
+    <text x="479" y="642" fill="#6f675d" font-size="14">Exceptions must mark story turns.</text>
+    <rect x="856" y="548" width="370" height="110" rx="14" fill="#eaf6ef" stroke="#2f7658" stroke-opacity=".3"/>
+    <text x="880" y="580" fill="#2f7658" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">EXPORT + VERIFY</text>
+    <text x="880" y="614" fill="#171513" font-size="21" font-weight="700">Verify for delivery</text>
+    <text x="880" y="642" fill="#6f675d" font-size="14">Continuity, skin, brand color, clipping.</text>
+  </g>
+  <line x1="54" y1="692" x2="1226" y2="692" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="712" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="10">TVCN ORIGINAL DIAGRAM · FICTIONAL ROI VALUES, NOT MEASURED FOOTAGE</text>
+</svg>

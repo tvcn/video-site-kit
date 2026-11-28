@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Renderers for the AI video site v6: 29 zh pages, 11 en pages, zero decorative images."""
+"""Renderers for the AI video site v6: bilingual task pages with explanatory figures."""
 import csv
 import html
 import json
@@ -8,11 +8,15 @@ from pathlib import Path
 
 ROOT = Path(r"C:\Users\chenhua\Desktop\tvcn")
 SITE_URL = "https://ai.tvcn.org"
-DATE = "2026-11-26"
-ASSET_VERSION = "20261127"
+DATE = "2026-11-28"
+ASSET_VERSION = "20261128"
+MEDIA_REGISTRY = json.loads((ROOT / "assets" / "media" / "registry.json").read_text(encoding="utf-8"))
+MEDIA_BY_ID = {item["id"]: item for item in MEDIA_REGISTRY["assets"]}
 EN_PATHS = {
     "/start/route/", "/start/budget/", "/tools/", "/models/", "/tools/comfyui/", "/models/h3/",
     "/models/seedance-kling/", "/drama/", "/short/", "/short/15s/", "/fix/", "/deliver/export/", "/lab/",
+    "/drama/script/", "/drama/storyboard/", "/drama/character/", "/drama/shots/", "/drama/audio/", "/drama/edit/",
+    "/short/product/", "/short/talking-head/",
 }
 SECTION_ORDER = [
     ("开始", "/", "start"),
@@ -321,6 +325,16 @@ def render_sections(sections, lang="zh"):
                 f'<tr><td data-label="{fault_labels[0]}"><b>{esc(a)}</b></td><td data-label="{fault_labels[1]}">{esc(b)}</td><td data-label="{fault_labels[2]}">{esc(c)}</td><td data-label="{fault_labels[3]}">{esc(d)}</td></tr>' for a, b, c, d in s["faults"]) + '</tbody></table></div>')
         if s.get("checks"):
             body.append('<ul class="ai6-checks">' + "".join(f'<li>{inline_text(x)}</li>' for x in s["checks"]) + '</ul>')
+        if s.get("figure"):
+            f = s["figure"]
+            media = MEDIA_BY_ID.get(f.get("id"), {})
+            credit_key = "credit_en" if lang == "en" else "credit_zh"
+            credit = f'<span class="media-credit">{esc(media.get(credit_key))}</span>' if media else ""
+            license_url = str(media.get("license_url") or "")
+            if credit and re.match(r"^https://", license_url, re.I):
+                credit = credit[:-7] + f' · <a href="{esc(license_url)}" target="_blank" rel="noopener">{esc(media.get("license"))}</a></span>'
+            nature = "licensed-photo" if media.get("kind") == "stock-photo" else "editorial-illustration"
+            body.append(f'<figure class="ai6-task-figure" data-media-id="{esc(f.get("id"))}" data-image-nature="{nature}"><img src="{esc(f.get("src"))}" width="{esc(f.get("width", 1280))}" height="{esc(f.get("height", 720))}" alt="{esc(f.get("alt"))}"><figcaption>{inline_text(f.get("caption"))}{credit}</figcaption></figure>')
         if s.get("cards"):
             body.append(s["cards"])
         if s.get("html"):

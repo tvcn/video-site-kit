@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Lighting ratio: separate measurement types, then calculate and verify</title>
+  <desc id="desc">Measure key and fill incident illuminance at one face point and log reflected luminance separately. Estimate distance changes for ideal point sources, then verify with a test take.</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#3d6d8a"/>
+  <text x="54" y="48" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#3d6d8a">TVCN / LIGHTING RATIO / ORIGINAL DIAGRAM</text>
+  <text x="54" y="103" font-family="Arial,sans-serif" font-size="37" font-weight="700" fill="#171513">Lighting ratio: measure clearly, calculate, verify</text>
+  <text x="54" y="139" font-family="Arial,sans-serif" font-size="17" fill="#6f675d">A ratio describes brightness; it does not promise mood, skin tone or texture.</text>
+
+  <rect x="54" y="168" width="1172" height="336" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <text x="80" y="202" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#6f675d">01 / HOLD ONE FACE POINT</text>
+  <circle cx="174" cy="345" r="46" fill="#e8d2bd" stroke="#171513"/>
+  <circle cx="192" cy="335" r="4" fill="#171513"/>
+  <path d="M126 405 Q174 367 222 405 L231 460 L117 460 Z" fill="#35596b"/>
+  <line x1="174" y1="299" x2="174" y2="391" stroke="#b56e36" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="174" cy="345" r="8" fill="#b56e36"/>
+  <text x="174" y="280" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#9a572a">Fixed meter point</text>
+  <path d="M84 236 L140 304 M264 236 L208 304" stroke="#3d6d8a" stroke-width="3"/>
+  <path d="M84 226 L107 228 L84 248 Z M264 226 L241 228 L264 248 Z" fill="#3d6d8a"/>
+  <text x="82" y="216" font-family="Arial,sans-serif" font-size="14" fill="#3d6d8a">Key</text>
+  <text x="239" y="216" font-family="Arial,sans-serif" font-size="14" fill="#3d6d8a">Fill</text>
+  <text x="174" y="486" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Switch separately; log units and orientation</text>
+
+  <line x1="326" y1="194" x2="326" y2="477" stroke="#171513" stroke-opacity=".15"/>
+  <text x="354" y="202" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#6f675d">02 / KEEP READINGS SEPARATE</text>
+  <rect x="354" y="225" width="394" height="102" rx="10" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="378" y="259" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#3d6d8a">Incident illuminance / lux</text>
+  <text x="378" y="289" font-family="Arial,sans-serif" font-size="15" fill="#171513">Light reaching the face point; measure key and fill</text>
+  <text x="378" y="312" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Compare matching type, point, conditions and units</text>
+  <rect x="354" y="343" width="394" height="102" rx="10" fill="#f6e8d8" stroke="#b56e36"/>
+  <text x="378" y="377" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#9a572a">Reflected luminance / cd/m²</text>
+  <text x="378" y="407" font-family="Arial,sans-serif" font-size="15" fill="#171513">Light returned by a surface; skin and angle matter</text>
+  <text x="378" y="430" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Do not divide lux directly or substitute one for the other</text>
+
+  <line x1="774" y1="194" x2="774" y2="477" stroke="#171513" stroke-opacity=".15"/>
+  <text x="802" y="202" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#6f675d">03 / CALCULATE, THEN VERIFY</text>
+  <rect x="802" y="225" width="398" height="102" rx="10" fill="#e6e9df" stroke="#66735c"/>
+  <text x="826" y="258" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#4f5d47">Linear ratio R = bright ÷ shadow</text>
+  <text x="826" y="287" font-family="Arial,sans-serif" font-size="16" fill="#171513">Stop difference = log₂R: 2:1 is one stop</text>
+  <text x="826" y="312" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">4:1 is two stops; 8:1 is three stops</text>
+  <rect x="802" y="343" width="398" height="102" rx="10" fill="#fffdf8" stroke="#3d6d8a"/>
+  <text x="826" y="377" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#3d6d8a">Ideal point source: E ∝ 1/d²</text>
+  <text x="826" y="407" font-family="Arial,sans-serif" font-size="15" fill="#171513">Distance ×2 → light ÷4; distance ×√2 → ÷2</text>
+  <text x="826" y="430" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Remeasure soft and window light; do not force the formula</text>
+
+  <rect x="54" y="529" width="1172" height="126" rx="12" fill="#171513"/>
+  <text x="78" y="560" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#9fc7d6">FIELD SEQUENCE</text>
+  <text x="78" y="595" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#fffdf8">Lock subject and exposure → fix point → meter key/fill → calculate ratio</text>
+  <text x="78" y="626" font-family="Arial,sans-serif" font-size="15" fill="#d9d4cb">Change one variable at a time; review eye whites, shadow eyes, hands, wardrobe and background.</text>
+  <text x="1226" y="694" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Teaching diagram · remeasure every field condition</text>
+</svg>

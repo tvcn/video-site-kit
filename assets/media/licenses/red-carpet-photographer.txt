@@ -1,0 +1,10 @@
+Asset: red-carpet-photographer
+Title: A Wikipedia user taking a picture of artists on the red carpet of a film festival
+Creator: Benoit Rochon
+Source page: https://wikimediafoundation.org/news/2018/04/27/red-carpet-project/
+License: Creative Commons Attribution-ShareAlike 3.0 Unported
+License URL: https://creativecommons.org/licenses/by-sa/3.0/
+Checked: 2026-11-28
+Modifications: None to the downloaded file; website rendering may resize it.
+Required credit: Photo by Benoit Rochon, CC BY-SA 3.0.
+Use note: The license does not imply endorsement by the photographer or the people pictured.

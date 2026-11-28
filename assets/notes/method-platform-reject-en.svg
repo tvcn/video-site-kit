@@ -1,28 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="The Platform Rejected It">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / METHOD CARD</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">324 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="320" fill="#f3efe7" font-family="ui-sans-serif,system-ui,sans-serif" font-size="50" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">The Platform Rejected It</tspan></text>
-<text x="72" y="398.0" fill="#f3efe7" fill-opacity=".62" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" letter-spacing="-.3"><tspan x="72" dy="0">平台不过审</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">METHOD-PLATFORM-REJECT</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">FIELD NOTE / 现场手册</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Rejection evidence and four-way routing">
+<rect width="1280" height="720" fill="#f4f1eb"/><rect width="1280" height="8" fill="#bf4f2a"/>
+<text x="54" y="58" font-family="sans-serif" font-size="14" fill="#bf4f2a" letter-spacing="2">TVCN / REJECTION WORKFLOW</text>
+<text x="54" y="116" font-family="sans-serif" font-size="36" font-weight="700" fill="#171513">Save the notice, route each issue, then revise</text>
+<text x="54" y="152" font-family="sans-serif" font-size="18" fill="#6f675d">Technical, copyright, community-rule and content issues need different evidence.</text>
+<g font-family="sans-serif"><rect x="54" y="202" width="272" height="366" rx="12" fill="#171513"/><rect x="328" y="202" width="590" height="366" rx="12" fill="#fffdf8" stroke="#171513"/><rect x="920" y="202" width="306" height="366" rx="12" fill="#fffdf8" stroke="#171513"/>
+<text x="78" y="244" font-size="15" font-weight="700" fill="#f3b29c">01 / EVIDENCE PACK</text><text x="78" y="296" font-size="22" font-weight="700" fill="#fff"><tspan x="78" dy="0">Full notice and capture</tspan><tspan x="78" dy="40">Account, region, time</tspan><tspan x="78" dy="40">Content ID and version</tspan><tspan x="78" dy="40">Rejected file properties</tspan></text><text x="78" y="508" font-size="17" fill="#d8d2c9">Never overwrite the proof</text>
+<text x="352" y="244" font-size="15" font-weight="700" fill="#bf4f2a">02 / ROUTE EACH SENTENCE</text>
+<g font-size="20" font-weight="700" fill="#171513"><rect x="352" y="270" width="266" height="120" rx="8" fill="#f4f1eb"/><text x="372" y="306">Technical: codec, file</text><text x="372" y="340">Copyright: scope, source</text><rect x="640" y="270" width="254" height="120" rx="8" fill="#f4f1eb"/><text x="660" y="306">Community: terms</text><text x="660" y="340">Content: timecode, claim</text><rect x="352" y="412" width="542" height="104" rx="8" fill="#f4f1eb"/><text x="372" y="449">Unstated reasons stay unconfirmed</text><text x="372" y="483">Locate the file, asset, frame, text or sound</text></g><text x="352" y="544" font-size="16" fill="#6f675d">Match one correction to one piece of evidence</text>
+<text x="944" y="244" font-size="15" font-weight="700" fill="#bf4f2a">03 / NEW-VERSION LOOP</text><text x="944" y="296" font-size="21" font-weight="700" fill="#171513"><tspan x="944" dy="0">Smallest fix or appeal</tspan><tspan x="944" dy="38">Attach proof and notes</tspan><tspan x="944" dy="38">Assign a new version</tspan><tspan x="944" dy="38">Save receipt and notice</tspan></text><text x="944" y="500" font-size="19" fill="#bf4f2a">Approved / rejected / pending</text><text x="944" y="536" font-size="16" fill="#6f675d">Do not assume approval</text></g>
+<line x1="306" y1="385" x2="326" y2="385" stroke="#bf4f2a" stroke-width="3"/><line x1="900" y1="385" x2="918" y2="385" stroke="#bf4f2a" stroke-width="3"/>
+<text x="54" y="636" font-family="sans-serif" font-size="17" fill="#6f675d">Do not resubmit the same version repeatedly. Platform, timecode and case are teaching assumptions.</text><text x="54" y="680" font-family="sans-serif" font-size="13" fill="#6f675d">TVCN / ORIGINAL DIAGRAM / NOT A PLATFORM INTERFACE</text></svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">品牌片：从一句主张到可核验的人物证据</title>
+  <desc id="desc">顶部五个环节为可反驳的主张、真实人物动作、阻力与代价、产品作为工具、可核验结果，最后落到继续工作的动作。底部三条退出路线对应主张无法拍摄、结果没有来源和权利不清。</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#bf4f2a"/>
+  <text x="54" y="54" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / BRAND FILM / STANCE TO PROOF</text>
+  <text x="54" y="112" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="700">态度不是证据，选择才是</text>
+  <text x="54" y="150" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18">一句可反驳的主张 → 一个真实选择 → 一份可追溯的结果 → 一个不停在口号上的结尾</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#bf4f2a"/></marker>
+  </defs>
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+    <rect x="54" y="194" width="210" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="76" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">01 / STANCE</text>
+    <text x="76" y="276" fill="#171513" font-size="25" font-weight="700">可反驳的主张</text>
+    <text x="76" y="320" fill="#514b43" font-size="16"><tspan x="76" dy="0">有人会不同意</tspan><tspan x="76" dy="27">不是形容词集合</tspan><tspan x="76" dy="27">写出品牌选择</tspan></text>
+
+    <rect x="288" y="194" width="210" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="310" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">02 / ACTION</text>
+    <text x="310" y="276" fill="#171513" font-size="25" font-weight="700">真实人物动作</text>
+    <text x="310" y="320" fill="#514b43" font-size="16"><tspan x="310" dy="0">职责范围内</tspan><tspan x="310" dy="27">不朗读价值观</tspan><tspan x="310" dy="27">动作服务主张</tspan></text>
+
+    <rect x="522" y="194" width="210" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="544" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">03 / COST</text>
+    <text x="544" y="276" fill="#171513" font-size="25" font-weight="700">阻力与代价</text>
+    <text x="544" y="320" fill="#514b43" font-size="16"><tspan x="544" dy="0">现场真实限制</tspan><tspan x="544" dy="27">拒绝或放弃</tspan><tspan x="544" dy="27">不是一帆风顺</tspan></text>
+
+    <rect x="756" y="194" width="210" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="778" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">04 / TOOL</text>
+    <text x="778" y="276" fill="#171513" font-size="25" font-weight="700">产品作为工具</text>
+    <text x="778" y="320" fill="#514b43" font-size="16"><tspan x="778" dy="0">进入使用过程</tspan><tspan x="778" dy="27">不遮挡动作</tspan><tspan x="778" dy="27">纯展示可删除</tspan></text>
+
+    <rect x="990" y="194" width="236" height="196" rx="14" fill="#e9efe7" stroke="#47624f" stroke-width="2"/>
+    <text x="1012" y="230" fill="#47624f" font-family="Consolas,monospace" font-size="14" font-weight="700">05 / RESULT</text>
+    <text x="1012" y="276" fill="#171513" font-size="25" font-weight="700">结果可核验</text>
+    <text x="1012" y="320" fill="#514b43" font-size="16"><tspan x="1012" dy="0">画面只呈可见状态</tspan><tspan x="1012" dy="27">数据有来源与范围</tspan><tspan x="1012" dy="27">权利与审核完成</tspan></text>
+
+    <line x1="264" y1="292" x2="282" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="498" y1="292" x2="516" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="732" y1="292" x2="750" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="966" y1="292" x2="984" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <path d="M1108 390 V426 H640" fill="none" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="54" y="444" width="572" height="172" rx="14" fill="#171513"/>
+    <text x="78" y="480" fill="#f4f1eb" font-size="19" font-weight="700">落点：选择之后，人物还在继续</text>
+    <text x="78" y="518" fill="#e8a18b" font-size="17">不是“这就是我们”，而是把工作做完</text>
+    <text x="78" y="554" fill="#f4f1eb" font-size="16"><tspan x="78" dy="0">删掉品牌名与字幕后，观众仍应说出人物相信什么。</tspan><tspan x="78" dy="28">若只剩“拍得好看”，回到动作与代价，不靠旁白总结。</tspan></text>
+
+    <text x="666" y="468" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">STOP / REWRITE / PROVE</text>
+    <rect x="666" y="488" width="172" height="128" rx="12" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="686" y="522" fill="#171513" font-size="17" font-weight="700">拍不出来</text>
+    <text x="686" y="556" fill="#514b43" font-size="15"><tspan x="686" dy="0">重写主张</tspan><tspan x="686" dy="25">缩小到真实流程</tspan></text>
+
+    <rect x="862" y="488" width="172" height="128" rx="12" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="882" y="522" fill="#171513" font-size="17" font-weight="700">结果无来源</text>
+    <text x="882" y="556" fill="#514b43" font-size="15"><tspan x="882" dy="0">补证或删声明</tspan><tspan x="882" dy="25">不靠画面暗示</tspan></text>
+
+    <rect x="1058" y="488" width="168" height="128" rx="12" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="1078" y="522" fill="#171513" font-size="17" font-weight="700">权利不清</text>
+    <text x="1078" y="556" fill="#514b43" font-size="15"><tspan x="1078" dy="0">暂缓发布</tspan><tspan x="1078" dy="25">替换已授权素材</tspan></text>
+  </g>
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".16"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">TVCN 原创流程示意 · 不是客户成片、工厂记录或效果证明</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">叙事成立不等于广告合规</text>
+</svg>

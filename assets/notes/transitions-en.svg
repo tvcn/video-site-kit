@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Transition decision: hard cut first, then choose by task</title>
+  <desc id="desc">Ask whether the hard cut explains time, place and character relationships. Keep it when it does; otherwise state the change and choose a dissolve for elapsed time, a sound bridge for space, a fade for a section boundary or picture repair for unclear geography.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151b2d"/>
+      <stop offset="1" stop-color="#090f1c"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#b8a1ff"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1140" cy="80" r="180" fill="#352650" opacity="0.38"/>
+  <text x="64" y="60" fill="#b8a1ff" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">TRANSITIONS / DECISION TREE</text>
+  <text x="64" y="110" fill="#f6f7ff" font-family="Arial, sans-serif" font-size="38" font-weight="700">Transition decision: hard cut first, then choose by task</text>
+  <text x="64" y="144" fill="#aeb9cd" font-family="Arial, sans-serif" font-size="18">One change per effect: how long, where, who remains, or whether a section ends.</text>
+
+  <g font-family="Arial, sans-serif">
+    <polygon points="640,178 894,254 640,330 386,254" fill="#2a2343" stroke="#8f78d1" stroke-width="2"/>
+    <text x="640" y="247" text-anchor="middle" fill="#f6f7ff" font-size="24" font-weight="700">Does the hard cut explain the change?</text>
+    <text x="640" y="279" text-anchor="middle" fill="#beb0e8" font-size="17">Time · place · character relationship</text>
+
+    <path d="M386 254 H250 V364" fill="none" stroke="#6ee7c8" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="196" y="296" width="72" height="34" rx="17" fill="#153b37"/>
+    <text x="232" y="319" text-anchor="middle" fill="#6ee7c8" font-size="16" font-weight="700">Yes</text>
+    <rect x="64" y="374" width="352" height="92" rx="16" fill="#153b37" stroke="#3f8c7d"/>
+    <text x="92" y="412" fill="#6ee7c8" font-size="15" font-weight="700">DEFAULT</text>
+    <text x="92" y="446" fill="#f6f7ff" font-size="25" font-weight="700">Keep the hard cut</text>
+
+    <path d="M894 254 H1030 V364" fill="none" stroke="#b8a1ff" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="996" y="296" width="72" height="34" rx="17" fill="#33284f"/>
+    <text x="1032" y="319" text-anchor="middle" fill="#cab9ff" font-size="16" font-weight="700">No</text>
+    <rect x="864" y="374" width="352" height="92" rx="16" fill="#2a2343" stroke="#7562a8"/>
+    <text x="892" y="412" fill="#cab9ff" font-size="15" font-weight="700">NEXT</text>
+    <text x="892" y="446" fill="#f6f7ff" font-size="25" font-weight="700">State the change</text>
+
+    <path d="M1040 466 V500 H640 V524" fill="none" stroke="#b8a1ff" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="640" y1="524" x2="188" y2="524" stroke="#b8a1ff" stroke-width="3"/>
+    <line x1="188" y1="524" x2="1092" y2="524" stroke="#b8a1ff" stroke-width="3"/>
+
+    <g>
+      <line x1="188" y1="524" x2="188" y2="548" stroke="#b8a1ff" stroke-width="3" marker-end="url(#arrow)"/>
+      <rect x="64" y="558" width="248" height="102" rx="16" fill="#1c2941" stroke="#405675"/>
+      <text x="88" y="590" fill="#cab9ff" font-size="15" font-weight="700">Time must stretch</text>
+      <text x="88" y="626" fill="#f6f7ff" font-size="24" font-weight="700">Short dissolve</text>
+      <text x="88" y="650" fill="#aeb9cd" font-size="14">Share framing, action or color</text>
+    </g>
+    <g>
+      <line x1="489" y1="524" x2="489" y2="548" stroke="#b8a1ff" stroke-width="3" marker-end="url(#arrow)"/>
+      <rect x="365" y="558" width="248" height="102" rx="16" fill="#1c2941" stroke="#405675"/>
+      <text x="389" y="590" fill="#cab9ff" font-size="15" font-weight="700">Space needs a link</text>
+      <text x="389" y="626" fill="#f6f7ff" font-size="24" font-weight="700">Sound bridge</text>
+      <text x="389" y="650" fill="#aeb9cd" font-size="14">Move only necessary sound</text>
+    </g>
+    <g>
+      <line x1="790" y1="524" x2="790" y2="548" stroke="#b8a1ff" stroke-width="3" marker-end="url(#arrow)"/>
+      <rect x="666" y="558" width="248" height="102" rx="16" fill="#1c2941" stroke="#405675"/>
+      <text x="690" y="590" fill="#cab9ff" font-size="15" font-weight="700">A section starts or ends</text>
+      <text x="690" y="626" fill="#f6f7ff" font-size="24" font-weight="700">Fade</text>
+      <text x="690" y="650" fill="#aeb9cd" font-size="14">Make the boundary clear</text>
+    </g>
+    <g>
+      <line x1="1092" y1="524" x2="1092" y2="548" stroke="#f4c76a" stroke-width="3" marker-end="url(#arrow)"/>
+      <rect x="968" y="558" width="248" height="102" rx="16" fill="#352e25" stroke="#8a7040"/>
+      <text x="992" y="590" fill="#f4c76a" font-size="15" font-weight="700">Picture geography fails</text>
+      <text x="992" y="626" fill="#f6f7ff" font-size="24" font-weight="700">Repair picture</text>
+      <text x="992" y="650" fill="#aeb9cd" font-size="14">Do not hide missing coverage</text>
+    </g>
+  </g>
+  <text x="64" y="692" fill="#71869f" font-family="Arial, sans-serif" font-size="15">Original TVCN decision diagram · not an effect preset or universal transition ratio</text>
+  <text x="1216" y="692" text-anchor="end" fill="#71869f" font-family="Arial, sans-serif" font-size="15">DIAGRAM / TRANSITIONS</text>
+</svg>

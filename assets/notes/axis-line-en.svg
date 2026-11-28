@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Axis decision: establish direction before crossing</title>
+  <desc id="desc">A top view shows A and B, a master and reverse on the same side, and an unbridged camera opposite. Subject movement, camera movement and a neutral shot can bridge a crossing; then the axis is redrawn and a new wide is captured.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3d6d8a"/></marker>
+    <marker id="arrowWarm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b56e36"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#3d6d8a"/>
+  <text x="54" y="49" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#3d6d8a">TVCN / AXIS DECISION / ORIGINAL DIAGRAM</text>
+  <text x="54" y="105" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700" fill="#171513">Axis decision: establish direction before crossing</text>
+  <text x="54" y="141" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#6f675d">Camera side alone is not the decision; the audience must see the relationship change.</text>
+
+  <rect x="54" y="171" width="840" height="301" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <text x="80" y="204" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#6f675d">TOP VIEW / Reference wide establishes A left, B right</text>
+  <rect x="920" y="171" width="306" height="301" rx="16" fill="#14242e"/>
+  <text x="944" y="207" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#b9fff7">Screen-direction record</text>
+  <rect x="944" y="231" width="258" height="88" rx="8" fill="#203844"/>
+  <circle cx="992" cy="275" r="18" fill="#7ed6d0"/>
+  <circle cx="1154" cy="275" r="18" fill="#f0a35e"/>
+  <text x="992" y="281" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#14242e">A</text>
+  <text x="1154" y="281" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#14242e">B</text>
+  <path d="M1036 275 L1110 275" stroke="#ffffff" stroke-opacity=".55" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="944" y="350" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#d7e9e8">A looks right; B looks left</text>
+  <text x="944" y="378" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#d7e9e8">Capture a new wide after every move</text>
+  <text x="944" y="419" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#f0a35e">Do not substitute camera left/right</text>
+  <text x="944" y="443" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#f0a35e">for subject screen direction</text>
+
+  <line x1="512" y1="311" x2="752" y2="311" stroke="#b56e36" stroke-width="4" stroke-dasharray="10 7"/>
+  <circle cx="512" cy="311" r="36" fill="#7ed6d0"/>
+  <circle cx="752" cy="311" r="36" fill="#f0a35e"/>
+  <text x="512" y="320" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#14242e">A</text>
+  <text x="752" y="320" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#14242e">B</text>
+  <text x="632" y="294" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#9a572a">SUBJECT LINE / CURRENT AXIS</text>
+  <path d="M548 308 L716 308" stroke="#ffffff" stroke-opacity=".7" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M716 314 L548 314" stroke="#ffffff" stroke-opacity=".7" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <g>
+    <path d="M407 409 L480 347" stroke="#3d6d8a" stroke-width="2" stroke-dasharray="5 5"/>
+    <rect x="366" y="403" width="82" height="46" rx="6" fill="#e2eff2" stroke="#3d6d8a" stroke-width="2"/>
+    <path d="M448 414 L473 425 L448 437 Z" fill="#3d6d8a"/>
+    <text x="407" y="465" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#3d6d8a">MASTER / SOUTH</text>
+  </g>
+  <g>
+    <path d="M806 409 L784 347" stroke="#3d6d8a" stroke-width="2" stroke-dasharray="5 5"/>
+    <rect x="806" y="403" width="82" height="46" rx="6" fill="#e2eff2" stroke="#3d6d8a" stroke-width="2"/>
+    <path d="M806 414 L781 425 L806 437 Z" fill="#3d6d8a"/>
+    <text x="847" y="465" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#3d6d8a">REVERSE / SOUTH</text>
+  </g>
+  <g>
+    <path d="M632 224 L632 267" stroke="#b56e36" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrowWarm)"/>
+    <rect x="591" y="211" width="82" height="46" rx="6" fill="#f6e8d8" stroke="#b56e36" stroke-width="2"/>
+    <path d="M591 222 L566 234 L591 245 Z" fill="#b56e36"/>
+    <text x="632" y="199" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#9a572a">UNBRIDGED NORTH CAMERA</text>
+  </g>
+
+  <rect x="54" y="501" width="366" height="139" rx="12" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="78" y="535" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#3d6d8a">BRIDGE 01</text>
+  <text x="78" y="568" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#171513">Subject changes position</text>
+  <text x="78" y="598" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#6f675d">Keep the complete walk or exchange</text>
+  <text x="78" y="621" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#3d6d8a">Cut to the reverse only after the change</text>
+
+  <rect x="457" y="501" width="366" height="139" rx="12" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="481" y="535" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#3d6d8a">BRIDGE 02</text>
+  <text x="481" y="568" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#171513">Camera crosses continuously</text>
+  <text x="481" y="598" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#6f675d">The audience travels through the line</text>
+  <text x="481" y="621" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#3d6d8a">Place the move before the new-side shot</text>
+
+  <rect x="860" y="501" width="366" height="139" rx="12" fill="#f6e8d8" stroke="#b56e36"/>
+  <text x="884" y="535" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#9a572a">BRIDGE 03</text>
+  <text x="884" y="568" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#171513">Genuinely neutral shot</text>
+  <text x="884" y="598" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#6f675d">Hands, objects or action without direction</text>
+  <text x="884" y="621" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#9a572a">Still unclear? Return to the same side</text>
+
+  <text x="54" y="686" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#6f675d">Decision: without a visible bridge, stay on the same side. After a bridge, redraw the axis and record a new reference wide.</text>
+  <text x="1226" y="706" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#3d6d8a">ESTABLISH → BRIDGE → REDRAW → VERIFY</text>
+</svg>

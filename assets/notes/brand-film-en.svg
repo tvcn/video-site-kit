@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Brand film: from one stance to verifiable human evidence</title>
+  <desc id="desc">Five stages move from an arguable stance to genuine human action, resistance and cost, the product as a tool, and a verifiable result, ending on continued work. Three exit routes address an unfilmable stance, an unsourced result and unclear rights.</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#bf4f2a"/>
+  <text x="54" y="54" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / BRAND FILM / STANCE TO PROOF</text>
+  <text x="54" y="112" fill="#171513" font-family="Arial,sans-serif" font-size="38" font-weight="700">Attitude is not evidence. Choice is.</text>
+  <text x="54" y="150" fill="#6f675d" font-family="Arial,sans-serif" font-size="18">Arguable stance → real choice → traceable result → an ending that does not stop at a slogan</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#bf4f2a"/></marker>
+  </defs>
+  <g font-family="Arial,sans-serif">
+    <rect x="54" y="194" width="210" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="76" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">01 / STANCE</text>
+    <text x="76" y="276" fill="#171513" font-size="23" font-weight="700">Arguable stance</text>
+    <text x="76" y="320" fill="#514b43" font-size="16"><tspan x="76" dy="0">Someone can object</tspan><tspan x="76" dy="27">Not adjectives</tspan><tspan x="76" dy="27">Name the choice</tspan></text>
+
+    <rect x="288" y="194" width="210" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="310" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">02 / ACTION</text>
+    <text x="310" y="276" fill="#171513" font-size="25" font-weight="700">Genuine action</text>
+    <text x="310" y="320" fill="#514b43" font-size="16"><tspan x="310" dy="0">Inside the person's role</tspan><tspan x="310" dy="27">No values recital</tspan><tspan x="310" dy="27">Action serves stance</tspan></text>
+
+    <rect x="522" y="194" width="210" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="544" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">03 / COST</text>
+    <text x="544" y="276" fill="#171513" font-size="22" font-weight="700">Resistance + cost</text>
+    <text x="544" y="320" fill="#514b43" font-size="16"><tspan x="544" dy="0">Real location limits</tspan><tspan x="544" dy="27">Refusal or sacrifice</tspan><tspan x="544" dy="27">Not effortless</tspan></text>
+
+    <rect x="756" y="194" width="210" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="778" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">04 / TOOL</text>
+    <text x="778" y="276" fill="#171513" font-size="25" font-weight="700">Product as tool</text>
+    <text x="778" y="320" fill="#514b43" font-size="16"><tspan x="778" dy="0">Enter the process</tspan><tspan x="778" dy="27">Never cover action</tspan><tspan x="778" dy="27">Display shots can go</tspan></text>
+
+    <rect x="990" y="194" width="236" height="196" rx="14" fill="#e9efe7" stroke="#47624f" stroke-width="2"/>
+    <text x="1012" y="230" fill="#47624f" font-family="Consolas,monospace" font-size="14" font-weight="700">05 / RESULT</text>
+    <text x="1012" y="276" fill="#171513" font-size="25" font-weight="700">Verifiable result</text>
+    <text x="1012" y="320" fill="#514b43" font-size="16"><tspan x="1012" dy="0">Show only visible states</tspan><tspan x="1012" dy="27">Data needs source + scope</tspan><tspan x="1012" dy="27">Rights and review complete</tspan></text>
+
+    <line x1="264" y1="292" x2="282" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="498" y1="292" x2="516" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="732" y1="292" x2="750" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="966" y1="292" x2="984" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <path d="M1108 390 V426 H640" fill="none" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="54" y="444" width="572" height="172" rx="14" fill="#171513"/>
+    <text x="78" y="480" fill="#f4f1eb" font-size="19" font-weight="700">Landing: the person keeps working after the choice</text>
+    <text x="78" y="518" fill="#e8a18b" font-size="17">Not “this is us”, but the job carried through</text>
+    <text x="78" y="554" fill="#f4f1eb" font-size="16"><tspan x="78" dy="0">Without the brand name and subtitles, viewers should still</tspan><tspan x="78" dy="28">name the belief. If only “nice shots” remains, return to action.</tspan></text>
+
+    <text x="666" y="468" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">STOP / REWRITE / PROVE</text>
+    <rect x="666" y="488" width="172" height="128" rx="12" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="686" y="522" fill="#171513" font-size="17" font-weight="700">Not filmable</text>
+    <text x="686" y="556" fill="#514b43" font-size="15"><tspan x="686" dy="0">Rewrite the stance</tspan><tspan x="686" dy="25">Narrow to real work</tspan></text>
+
+    <rect x="862" y="488" width="172" height="128" rx="12" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="882" y="522" fill="#171513" font-size="17" font-weight="700">No result source</text>
+    <text x="882" y="556" fill="#514b43" font-size="15"><tspan x="882" dy="0">Prove or remove claim</tspan><tspan x="882" dy="25">Never imply visually</tspan></text>
+
+    <rect x="1058" y="488" width="168" height="128" rx="12" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="1078" y="522" fill="#171513" font-size="17" font-weight="700">Rights unclear</text>
+    <text x="1078" y="556" fill="#514b43" font-size="15"><tspan x="1078" dy="0">Hold the release</tspan><tspan x="1078" dy="25">Use licensed media</tspan></text>
+  </g>
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".16"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Arial,sans-serif" font-size="14">Original TVCN process diagram · not a client film, factory record or performance proof</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Arial,sans-serif" font-size="14">Narrative success is not ad compliance</text>
+</svg>

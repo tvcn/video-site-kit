@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Talking head: authorization, sentence audio, and lip-sync return paths</title>
+  <desc id="desc">Authorization scope feeds the full script, then sentence WAV files and a digital presenter for lip sync. Failed lip sync returns only to the affected sentence audio; failed authorization requires replacement assets or a stop. After approval, align captions, cover, and platform disclosure. A nine-sentence thirty-second planning timeline appears below.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f7fb}.panel{fill:#fff;stroke:#d7e0eb;stroke-width:2}.head{fill:#10233f;font:700 34px Arial,sans-serif}.sub{fill:#52647b;font:18px Arial,sans-serif}.box{fill:#fff;stroke:#b9c8da;stroke-width:2}.gate{fill:#fff6e8;stroke:#b66b12;stroke-width:3}.num{fill:#2463a7;font:700 15px Arial,sans-serif}.bt{fill:#172b45;font:700 19px Arial,sans-serif}.bs{fill:#53667e;font:15px Arial,sans-serif}.small{fill:#344a65;font:16px Arial,sans-serif}.label{fill:#8b3a2f;font:700 16px Arial,sans-serif}.arrow{fill:none;stroke:#2463a7;stroke-width:3;marker-end:url(#arrow)}.back{fill:none;stroke:#b24a3c;stroke-width:3;stroke-dasharray:8 6;marker-end:url(#back-arrow)}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#2463a7"/></marker>
+    <marker id="back-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#b24a3c"/></marker>
+  </defs>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="head" x="60" y="58">Talking head: authorize, split sentences, then animate</text>
+  <text class="sub" x="60" y="96">Generate lip sync only after voice and avatar pass; align captions to actual audio; check disclosure before release</text>
+  <text class="small" x="60" y="140">Production order</text>
+  <line class="arrow" x1="195" y1="134" x2="260" y2="134"/>
+  <text class="small" x="285" y="140">A failure returns only to its own gate, not the whole video</text>
+
+  <rect class="gate" x="60" y="180" width="170" height="150" rx="14"/>
+  <text class="num" x="80" y="210">01 · RIGHTS GATE</text>
+  <text class="bt" x="80" y="244">Permission scope</text>
+  <text class="bs" x="80" y="275">Portrait / voice / content</text>
+  <text class="bs" x="80" y="302">Platform / term / commercial</text>
+
+  <rect class="box" x="260" y="180" width="170" height="150" rx="14"/>
+  <text class="num" x="280" y="210">02 · SCRIPT</text>
+  <text class="bt" x="280" y="244">Full script</text>
+  <text class="bs" x="280" y="275">One conclusion + action</text>
+  <text class="bs" x="280" y="302">30–60 second budget</text>
+
+  <rect class="box" x="460" y="180" width="170" height="150" rx="14"/>
+  <text class="num" x="480" y="210">03 · AUDIO</text>
+  <text class="bt" x="480" y="244">Sentence WAVs</text>
+  <text class="bs" x="480" y="275">Export S01–S09 separately</text>
+  <text class="bs" x="480" y="302">Log actual durations</text>
+
+  <rect class="box" x="660" y="180" width="170" height="150" rx="14"/>
+  <text class="num" x="680" y="210">04 · LIP SYNC</text>
+  <text class="bt" x="680" y="244">Avatar + lips</text>
+  <text class="bs" x="680" y="275">Frontal / unobstructed</text>
+  <text class="bs" x="680" y="302">Generate sentence by sentence</text>
+
+  <rect class="gate" x="860" y="180" width="170" height="150" rx="14"/>
+  <text class="num" x="880" y="210">05 · QC GATE</text>
+  <text class="bt" x="880" y="244">Lip-sync QC</text>
+  <text class="bs" x="880" y="275">Closed lips / sentence edges</text>
+  <text class="bs" x="880" y="302">Review at 0.5×</text>
+
+  <rect class="box" x="1060" y="180" width="170" height="150" rx="14"/>
+  <text class="num" x="1080" y="210">06 · RELEASE</text>
+  <text class="bt" x="1080" y="244">Captions + publish</text>
+  <text class="bs" x="1080" y="275">Cover / reach / disclosure</text>
+  <text class="bs" x="1080" y="302">Keep settings record</text>
+
+  <path class="arrow" d="M230 255 H256"/>
+  <path class="arrow" d="M430 255 H456"/>
+  <path class="arrow" d="M630 255 H656"/>
+  <path class="arrow" d="M830 255 H856"/>
+  <path class="arrow" d="M1030 255 H1056"/>
+  <path class="back" d="M860 310 V404 H545 V334"/>
+  <text class="label" x="558" y="392">Lip-sync fails: regenerate that sentence; check audio alignment first</text>
+  <path class="back" d="M60 310 V432 H26 V255 H56"/>
+  <text class="small" x="70" y="430">Permission fails: replace licensable assets or stop</text>
+
+  <rect class="panel" x="60" y="460" width="760" height="200" rx="14"/>
+  <text class="bt" x="84" y="494">Nine-sentence example: 30-second planning timeline</text>
+  <text class="bs" x="84" y="522">Each segment includes a breath; this is a plan, not a measurement—re-time to actual WAVs</text>
+  <text class="small" x="84" y="556">0s</text>
+  <rect x="120" y="542" width="63" height="42" rx="5" fill="#dceafa" stroke="#2463a7"/>
+  <rect x="183" y="542" width="63" height="42" rx="5" fill="#cce7e0" stroke="#16836b"/>
+  <rect x="246" y="542" width="63" height="42" rx="5" fill="#fde9c8" stroke="#b66b12"/>
+  <rect x="309" y="542" width="63" height="42" rx="5" fill="#e5e0f5" stroke="#6955a4"/>
+  <rect x="372" y="542" width="63" height="42" rx="5" fill="#dceafa" stroke="#2463a7"/>
+  <rect x="435" y="542" width="63" height="42" rx="5" fill="#cce7e0" stroke="#16836b"/>
+  <rect x="498" y="542" width="75" height="42" rx="5" fill="#fde9c8" stroke="#b66b12"/>
+  <rect x="573" y="542" width="79" height="42" rx="5" fill="#e5e0f5" stroke="#6955a4"/>
+  <rect x="652" y="542" width="59" height="42" rx="5" fill="#dceafa" stroke="#2463a7"/>
+  <text class="small" x="711" y="568">30s</text>
+  <text class="small" x="138" y="570">S1</text><text class="small" x="201" y="570">S2</text><text class="small" x="264" y="570">S3</text><text class="small" x="327" y="570">S4</text><text class="small" x="390" y="570">S5</text><text class="small" x="453" y="570">S6</text><text class="small" x="519" y="570">S7</text><text class="small" x="595" y="570">S8</text><text class="small" x="674" y="570">S9</text>
+  <text class="small" x="84" y="616">Conclusion → reason → actions → light example → edit → action</text>
+  <text class="bs" x="84" y="644">If over time, cut a sentence; regenerate only the failed sentence</text>
+
+  <rect class="panel" x="850" y="460" width="380" height="200" rx="14"/>
+  <text class="bt" x="874" y="494">Six release checks</text>
+  <text class="small" x="874" y="530">□ Permission matches intended use</text>
+  <text class="small" x="874" y="560">□ Script / audio / captions match</text>
+  <text class="small" x="874" y="590">□ Lip sync passes slow review</text>
+  <text class="small" x="874" y="620">□ Identity, disclosure, links are real</text>
+  <text class="bs" x="874" y="648">Workflow illustration, not a measured platform rule</text>
+</svg>

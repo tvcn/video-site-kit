@@ -1,7 +1,7 @@
 // 2026-11-24: interactive calculator widgets for the seven calculator pages.
 // Values are transparent formulas, not hidden scores. No external service.
 export const CALCULATOR_IDS = [
-  'nd-calculator', 'dof-calculator', 'storage-calculator', 'bitrate-calculator',
+  'nd-calculator', 'dof-calculator', 'fov', 'storage-calculator', 'bitrate-calculator',
   'budget-calculator', 'subtitle-cps', 'aspect-calculator'
 ];
 
@@ -60,6 +60,14 @@ export const CALC_WIDGETS = {
       formula: '公式：H = f² ÷ (N × c) + f；近界 = H×s ÷ (H+s−f)；远界 = H×s ÷ (H−s+f)。',
       reset: '恢复默认', noscript: 'JavaScript 关闭时按公式手算；35mm、f/2.8、3m、c=0.03mm 的景深约 1.3m。'
     }),
+    'fov': shell({
+      id: 'fov', title: 'FOV 与机位距离计算器',
+      lede: '输入实际画幅、焦距、目标宽度和机位距离，同时得到水平视角、当前覆盖宽度与最小机位距离。',
+      fields: select('传感器宽度', 'sensor', [['36', '全画幅 36mm'], ['23.5', 'APS-C 23.5mm'], ['17.3', 'M4/3 17.3mm']], '36') + field('实际焦距（mm）', 'focal', 35, '0.1', '0.1') + field('目标宽度（m）', 'target', 6, '0.1', '0.1') + field('机位距离（m）', 'distance', 3, '0.1', '0.1'),
+      result: '54.4°', extra: '3m 处约覆盖 3.09m；覆盖 6m 至少需要约 5.83m。',
+      formula: 'θ = 2 × arctan(w ÷ 2f) × 180 ÷ π；覆盖宽度 = 2 × 距离 × tan(θ ÷ 2)。结果为几何估算，需实拍复核。',
+      reset: '恢复默认', noscript: 'JavaScript 关闭时可按正文公式手算。全画幅 36mm、35mm、目标 6m、机位 3m：水平视角约 54.4°，覆盖约 3.09m，最小距离约 5.83m。'
+    }),
     'storage-calculator': shell({
       id: 'storage-calculator', title: '存储计算器',
       lede: '按十进制 GB（1GB=8000 Mb）估算；实际格式化容量和录制开销会更少。',
@@ -79,10 +87,10 @@ export const CALC_WIDGETS = {
     'budget-calculator': shell({
       id: 'budget-calculator', title: '预算分配计算器',
       lede: '输入总预算和四类占比，得到金额与未分配余额；比例之和不要超过 100%。',
-      fields: field('总预算（元）', 'total', 20000, '1', '0') + field('拍摄 %', 'shoot', 30, '1', '0') + field('后期 %', 'post', 30, '1', '0') + field('器材 %', 'gear', 15, '1', '0') + field('意外金 %', 'contingency', 10, '1', '0'),
+      fields: field('总预算（元）', 'total', 20000, '1', '0') + field('拍摄 %', 'shoot', 50, '1', '0') + field('后期 %', 'post', 25, '1', '0') + field('器材 %', 'gear', 15, '1', '0') + field('意外金 %', 'contingency', 10, '1', '0'),
       result: '未分配 —', extra: '意外金不等于利润，单独记账。',
       formula: '金额 = 总预算 × 占比；未分配 = 总预算 − 四项金额。',
-      reset: '恢复默认', noscript: 'JavaScript 关闭时按公式手算；2 万元、30/30/15/10% 后未分配 3,000 元。'
+      reset: '恢复默认', noscript: 'JavaScript 关闭时按公式手算；2 万元、50/25/15/10% 后未分配 0 元。'
     }),
     'subtitle-cps': shell({
       id: 'subtitle-cps', title: '字幕速度（CPS）计算器',
@@ -118,6 +126,14 @@ export const CALC_WIDGETS = {
       formula: 'Formula: H = f² ÷ (N × c) + f; near = H×s ÷ (H+s−f); far = H×s ÷ (H−s+f).',
       reset: 'Reset defaults', noscript: 'With JavaScript off, use the formula; 35mm, f/2.8, 3m, c=0.03mm gives about 1.3m DOF.'
     }),
+    'fov': shell({
+      id: 'fov', title: 'Field-of-view and camera-distance calculator',
+      lede: 'Enter the real frame, focal length, target width and camera distance to get horizontal angle, current coverage and the minimum distance.',
+      fields: select('Sensor width', 'sensor', [['36', 'Full frame 36mm'], ['23.5', 'APS-C 23.5mm'], ['17.3', 'M4/3 17.3mm']], '36') + field('Actual focal length (mm)', 'focal', 35, '0.1', '0.1') + field('Target width (m)', 'target', 6, '0.1', '0.1') + field('Camera distance (m)', 'distance', 3, '0.1', '0.1'),
+      result: '54.4°', extra: 'At 3m, coverage is about 3.09m; 6m needs at least about 5.83m.',
+      formula: 'θ = 2 × arctan(w ÷ 2f) × 180 ÷ π; coverage = 2 × distance × tan(θ ÷ 2). Geometric estimate only; verify on set.',
+      reset: 'Reset defaults', noscript: 'With JavaScript off, use the article formulas. Full frame 36mm, 35mm, 6m target, 3m camera: about 54.4°, 3.09m coverage and 5.83m minimum distance.'
+    }),
     'storage-calculator': shell({
       id: 'storage-calculator', title: 'Storage calculator',
       lede: 'Uses decimal GB (1GB=8000 Mb); formatted capacity and recording overhead will reduce it.',
@@ -137,10 +153,10 @@ export const CALC_WIDGETS = {
     'budget-calculator': shell({
       id: 'budget-calculator', title: 'Budget allocation calculator',
       lede: 'Enter total and four percentages to get amounts and unallocated balance; keep the total at or below 100%.',
-      fields: field('Total budget', 'total', 20000, '1', '0') + field('Shoot %', 'shoot', 30, '1', '0') + field('Post %', 'post', 30, '1', '0') + field('Gear %', 'gear', 15, '1', '0') + field('Contingency %', 'contingency', 10, '1', '0'),
+      fields: field('Total budget', 'total', 20000, '1', '0') + field('Shoot %', 'shoot', 50, '1', '0') + field('Post %', 'post', 25, '1', '0') + field('Gear %', 'gear', 15, '1', '0') + field('Contingency %', 'contingency', 10, '1', '0'),
       result: 'Unallocated —', extra: 'Contingency is not profit; keep it on its own line.',
       formula: 'Amount = total × percentage; unallocated = total − four amounts.',
-      reset: 'Reset defaults', noscript: 'With JavaScript off: 20,000 at 30/30/15/10% leaves 3,000 unallocated.'
+      reset: 'Reset defaults', noscript: 'With JavaScript off: 20,000 at 50/25/15/10% leaves 0 unallocated.'
     }),
     'subtitle-cps': shell({
       id: 'subtitle-cps', title: 'Subtitle CPS calculator',
@@ -169,59 +185,85 @@ export const CALCULATOR_JS = `(function(){
   function nearestStd(v){ var best = std[0]; for(var i=0;i<std.length;i++){ if(std[i] <= v + 0.001) best = std[i]; } return best; }
   function calc(root){
     var type = root.getAttribute('data-calculator');
+    var en=(document.documentElement.getAttribute('lang')||'zh').toLowerCase().indexOf('en')===0;
     if(type === 'nd-calculator'){
       var cur = num(root,'current'), target = num(root,'target');
-      if(!isFinite(cur)||!isFinite(target)||cur<=0||target<=0){ text(root,'result','ND —'); text(root,'detail','请输入大于 0 的快门分母。'); return; }
+      if(!isFinite(cur)||!isFinite(target)||cur<=0||target<=0){ text(root,'result','ND —'); text(root,'detail', en ? 'Enter positive shutter denominators.' : '请输入大于 0 的快门分母。'); return; }
       var stops = Math.log2(cur/target); var factor = Math.pow(2, stops); var nd = nearestStd(factor);
-      if(stops <= 0.05){ text(root,'result','无需 ND'); text(root,'detail','目标快门不比当前慢；可收小光圈或降 ISO。'); return; }
-      text(root,'result','ND' + nd); text(root,'detail','需要 ' + f(stops,1) + ' 档；理论系数 ' + f(factor,1) + '，最接近 ND' + nd + '。');
+      if(stops <= 0.05){ text(root,'result', en ? 'No ND' : '无需 ND'); text(root,'detail', en ? 'The target shutter is not slower; close the aperture or lower ISO.' : '目标快门不比当前慢；可收小光圈或降 ISO。'); return; }
+      text(root,'result','ND' + nd);
+      text(root,'detail', en ? 'Need '+f(stops,1)+' stop(s); theoretical factor '+f(factor,1)+', nearest ND'+nd+'.' : '需要 ' + f(stops,1) + ' 档；理论系数 ' + f(factor,1) + '，最接近 ND' + nd + '。');
     }
     if(type === 'dof-calculator'){
       var fo=num(root,'focal'), fn=num(root,'fnumber'), s=num(root,'distance'), c=num(root,'coc');
-      if(!isFinite(fo)||!isFinite(fn)||!isFinite(s)||!isFinite(c)||fo<=0||fn<=0||s<=0||c<=0){ text(root,'result','景深 —'); return; }
+      if(!isFinite(fo)||!isFinite(fn)||!isFinite(s)||!isFinite(c)||fo<=0||fn<=0||s<=0||c<=0){ text(root,'result', en ? 'DOF —' : '景深 —'); return; }
       var sm = s * 1000;
       var H = (fo*fo)/(fn*c) + fo; var near = (H*sm)/(H+sm-fo); var far = sm < H ? (H*sm)/(H-sm+fo) : Infinity;
       var dof = isFinite(far) ? (far-near)/1000 : Infinity;
-      text(root,'result', isFinite(dof) ? f(dof,2)+' m' : '无限远');
-      text(root,'detail','近界 ' + f(near/1000,2) + ' m；远界 ' + (isFinite(far) ? f(far/1000,2)+' m' : '∞') + '；超焦距 ' + f(H/1000,1) + ' m。');
+      text(root,'result', isFinite(dof) ? f(dof,2)+' m' : (en ? 'Infinity' : '无限远'));
+      text(root,'detail', en
+        ? 'Near '+f(near/1000,2)+'m; far '+(isFinite(far) ? f(far/1000,2)+'m' : 'infinity')+'; hyperfocal '+f(H/1000,1)+'m.'
+        : '近界 ' + f(near/1000,2) + ' m；远界 ' + (isFinite(far) ? f(far/1000,2)+' m' : '∞') + '；超焦距 ' + f(H/1000,1) + ' m。');
     }
     if(type === 'storage-calculator'){
       var cap=num(root,'capacity'), br=num(root,'bitrate'), safe=num(root,'safety');
-      if(!isFinite(cap)||!isFinite(br)||cap<=0||br<=0){ text(root,'result','可录 —'); return; }
+      if(!isFinite(cap)||!isFinite(br)||cap<=0||br<=0){ text(root,'result', en ? 'Record —' : '可录 —'); return; }
       var mins = cap*8000/br/60*(1-(isFinite(safe)?safe:0)/100);
-      text(root,'result', f(mins,1)+' 分钟');
-      text(root,'detail','约 ' + f(mins/60,2) + ' 小时；按十进制 GB 估算，未计格式化损耗。');
+      text(root,'result', f(mins,1)+(en ? ' min' : ' 分钟'));
+      text(root,'detail', en ? 'About '+f(mins/60,2)+' hours; decimal GB estimate before formatting loss.' : '约 ' + f(mins/60,2) + ' 小时；按十进制 GB 估算，未计格式化损耗。');
     }
     if(type === 'bitrate-calculator'){
       var m=num(root,'minutes'), sz=num(root,'size');
-      if(!isFinite(m)||!isFinite(sz)||m<=0||sz<=0){ text(root,'result','码率 —'); return; }
+      if(!isFinite(m)||!isFinite(sz)||m<=0||sz<=0){ text(root,'result', en ? 'Bitrate —' : '码率 —'); return; }
       var mbps = sz*8000/(m*60);
       text(root,'result', f(mbps,1)+' Mbps');
-      text(root,'detail','含音频与封装前；留 5%–10% 余量更稳。');
+      text(root,'detail', en ? 'Before audio and container overhead; leave 5%–10% headroom.' : '含音频与封装前；留 5%–10% 余量更稳。');
     }
     if(type === 'budget-calculator'){
       var total=num(root,'total'), a=num(root,'shoot'), b=num(root,'post'), g=num(root,'gear'), e=num(root,'contingency');
-      if(!isFinite(total)){ text(root,'result','未分配 —'); return; }
+      if(!isFinite(total)||total<0){ text(root,'result', en ? 'Unallocated —' : '未分配 —'); if(en){ text(root,'detail','Enter a total budget of 0 or more.'); } else { text(root,'detail','请输入大于或等于 0 的总预算。'); } return; }
+      if([a,b,g,e].some(function(n){return isFinite(n)&&n<0;})){ text(root,'result', en ? 'Check percentages' : '请检查占比'); text(root,'detail', en ? 'Each share must be 0 or more.' : '四项占比都必须大于或等于 0。'); return; }
       var pct = (isFinite(a)?a:0)+(isFinite(b)?b:0)+(isFinite(g)?g:0)+(isFinite(e)?e:0);
       var left = total*(1-pct/100);
-      text(root,'result', '未分配 ' + f(left,0) + ' 元');
-      text(root,'detail','拍摄 ' + f(total*(a||0)/100,0) + '；后期 ' + f(total*(b||0)/100,0) + '；器材 ' + f(total*(g||0)/100,0) + '；意外金 ' + f(total*(e||0)/100,0) + '。');
+      var unit = en ? '' : ' 元';
+      text(root,'result', (en ? 'Unallocated ' : '未分配 ') + f(left,0) + unit);
+      text(root,'detail', en
+        ? 'Shoot '+f(total*(a||0)/100,0)+'; post '+f(total*(b||0)/100,0)+'; gear and location '+f(total*(g||0)/100,0)+'; contingency '+f(total*(e||0)/100,0)+'.'+(pct>100 ? ' Shares exceed 100%; reduce them before using this estimate.' : '')
+        : '拍摄 ' + f(total*(a||0)/100,0) + '；后期 ' + f(total*(b||0)/100,0) + '；器材与场地 ' + f(total*(g||0)/100,0) + '；意外金 ' + f(total*(e||0)/100,0) + '。'+(pct>100 ? ' 占比之和超过 100%，请先修正再使用。' : ''));
     }
     if(type === 'subtitle-cps'){
       var ch=num(root,'chars'), sec=num(root,'seconds');
-      if(!isFinite(ch)||!isFinite(sec)||ch<=0||sec<=0){ text(root,'result','CPS —'); return; }
-      var cps = ch/sec; var label = cps<=9 ? '偏慢' : cps<=15 ? '合适' : '偏快';
+      if(!isFinite(ch)||!isFinite(sec)||ch<=0||sec<=0){ text(root,'result', en ? 'CPS —' : 'CPS —'); return; }
+      var cps = ch/sec; var label = en ? (cps<=9 ? 'Slow' : cps<=15 ? 'Within working range' : 'Fast') : (cps<=9 ? '偏慢' : cps<=15 ? '合适' : '偏快');
       text(root,'result', f(cps,1)+' CPS · '+label);
-      text(root,'detail','中文建议 9–15 字/秒；超过 15 先删字，再考虑延长停留。');
+      text(root,'detail', en ? 'Project working line: 9–15 characters/second; above 15, cut words before extending duration. Platform rules may differ.' : '本项目工作线：9–15 字/秒；超过 15 先删字，再考虑延长停留；平台规则可能不同。');
+    }
+    if(type === 'fov'){
+      var sensor=num(root,'sensor'), focal=num(root,'focal'), target=num(root,'target'), distance=num(root,'distance');
+      if(!isFinite(sensor)||!isFinite(focal)||!isFinite(target)||!isFinite(distance)||sensor<=0||focal<=0||target<=0||distance<=0){
+        text(root,'result', en ? 'FOV —' : '视角 —');
+        text(root,'detail', en ? 'Enter positive values for all four fields.' : '四项都请输入大于 0 的数值。');
+        return;
+      }
+      var half=Math.atan(sensor/(2*focal));
+      var angle=2*half*180/Math.PI;
+      var tangent=Math.tan(half);
+      var coverage=2*distance*tangent;
+      var minimum=target/(2*tangent);
+      var fits=coverage+0.005>=target;
+      text(root,'result', f(angle,1)+'° · '+(en ? (fits?'Fits':'Too narrow') : (fits?'装得下':'装不下')));
+      text(root,'detail', en
+        ? 'At '+f(distance,2)+'m the frame covers '+f(coverage,2)+'m. A '+f(target,2)+'m target needs at least '+f(minimum,2)+'m. Add 5%–10% headroom and verify on set.'
+        : '机位 '+f(distance,2)+'m 处约覆盖 '+f(coverage,2)+'m；覆盖 '+f(target,2)+'m 至少需要 '+f(minimum,2)+'m。建议再留 5%–10% 余量并实拍复核。');
     }
     if(type === 'aspect-calculator'){
       var w=num(root,'width'), h=num(root,'height'), r=root.querySelector('[data-calc="ratio"]').value;
-      if(!isFinite(w)||!isFinite(h)||w<=0||h<=0){ text(root,'result','裁切 —'); return; }
+      if(!isFinite(w)||!isFinite(h)||w<=0||h<=0){ text(root,'result', en ? 'Crop —' : '裁切 —'); return; }
       var parts = r.split(':'); var tr = parseFloat(parts[0])/parseFloat(parts[1]);
       var sr = w/h, kw, kh;
       if(sr > tr){ kh = h; kw = Math.round(h*tr); } else { kw = w; kh = Math.round(w/tr); }
       text(root,'result', kw+' × '+kh);
-      text(root,'detail','保留原片 ' + f((kw*kh)/(w*h)*100,0) + '%；目标比例 ' + r + '。');
+      text(root,'detail', en ? 'Keeps '+f((kw*kh)/(w*h)*100,0)+'% of source pixels; target ratio '+r+'. Verify subject safe area separately.' : '保留原片 ' + f((kw*kh)/(w*h)*100,0) + '%；目标比例 ' + r + '。主体安全区需另行检查。');
     }
   }
   document.querySelectorAll('[data-calculator]').forEach(function(root){

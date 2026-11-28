@@ -104,7 +104,7 @@ def home_zh(pages, cards):
 <header class="article-hero">
 <p class="eyebrow">AI 视频工作库 / v6 / 2026-11-25</p>
 <h1>把 AI 视频做成能交付的作品，不是一堆演示片</h1>
-<p class="article-deck">29 个中文页 + 14 个英文页，按“开始、短剧、短视频、工具与模型、排障交付”组织，外加一个可交互实验室。没有装饰图，没有“最强模型”，只有任务、参数、成本、验收和失败处置。</p>
+<p class="article-deck">29 个中文页 + 22 个英文页，按“开始、短剧、短视频、工具与模型、排障交付”组织，外加一个可交互实验室。没有装饰图，没有“最强模型”，只有任务、参数、成本、验收和失败处置。</p>
 <div class="ai6-quick"><a href="/start/route/">10 分钟选路线</a><a href="/drama/">做 90 秒短剧</a><a href="/short/15s/">做第一条 15 秒</a><a href="/lab/">Demo 实验室</a><a href="/tools/">只看工具</a><a href="/fix/">我卡住了</a></div>
 <div class="article-meta"><span>TVCN AI Desk</span><span>29 页中文 / 14 页英文</span><span>编辑 2026-11-25</span></div>
 </header>
@@ -113,7 +113,7 @@ def home_zh(pages, cards):
 <section><h2>三条起步路线</h2><p class="ai6-section-lead">不要同时开三条。选一条，做完一条，再开下一条。</p>{three}</section>
 <section><h2>全站 29 页</h2><p class="ai6-section-lead">按顺序读，或按问题跳。每一页都有产出、时间、成本、步骤、提示词、验收和排障；实验室是唯一的交互页。</p>{catalog}</section>
 <section><h2>本站的取舍</h2>
-<div class="ai6-rule"><b>零装饰图</b><p>没有 AI hero、图库实拍、氛围图、流程图、图标插画。没有真实截图就不放图；文字、表格、可复制提示词承担全部信息。</p></div>
+<div class="ai6-rule"><b>解释性视觉</b><p>不使用 AI hero、图库氛围图或装饰插画；只使用能解释任务关系、时间线、机位或决策的原创图解。真实截图与授权照片单独标注，文字、表格和可复制提示词仍是主体。</p></div>
 <div class="ai6-rule"><b>不写“最强/最好”</b><p>只写“在什么条件下适合”。模型/工具都有失败场景；每张卡标读取日期，价格与可用性以官方页为准。</p></div>
 <div class="ai6-rule"><b>先云跑通，再本地</b><p>没有 16GB 显卡不推荐 ComfyUI；没有 24GB 不推荐 H3 本地 2K。云先验证，本地再降本。</p></div>
 <div class="ai6-rule"><b>自动剪辑只省粗活</b><p>AI 能转写、粗剪、字幕、拆条；选条、叙事、混音仍然是人。不要把“一键成片”当交付。</p></div>
@@ -152,16 +152,16 @@ def home_en(pages, cards):
 <header class="article-hero">
 <p class="eyebrow">AI Video Field Guide / v6 / 2026-11-25</p>
 <h1>Make AI video you can actually deliver</h1>
-<p class="article-deck">Fourteen English pages backed by 29 Chinese pages: start, drama, short-form, tools and models, fix and deliver, plus an interactive lab. No decorative images, no "best model", only tasks, settings, cost, QC and failure handling.</p>
+<p class="article-deck">Twenty-two English pages backed by 29 Chinese pages: start, drama, short-form, tools and models, fix and deliver, plus an interactive lab. Explanatory diagrams only, no "best model", only tasks, settings, cost, QC and failure handling.</p>
 <div class="ai6-quick"><a href="/en/start/route/">Pick a route</a><a href="/en/drama/">Make a 90s drama</a><a href="/en/short/15s/">First 15s</a><a href="/en/lab/">Demo lab</a><a href="/en/tools/">Tools</a><a href="/en/models/">Models</a></div>
-<div class="article-meta"><span>TVCN AI Desk</span><span>14 English pages</span><span>Edited 2026-11-25</span></div>
+<div class="article-meta"><span>TVCN AI Desk</span><span>22 English pages</span><span>Edited 2026-11-28</span></div>
 </header>
 {stats}
 <section><h2>Five entries + lab</h2><p class="ai6-section-lead">First visit: start with the route. A specific film: open the format. Want to see how a film is structured: open the lab. A tool question: tools and models. Already broken: fix.</p>{entries}</section>
 <section><h2>Three starter routes</h2><p class="ai6-section-lead">Do not run all three. Pick one, ship one, then open the next.</p>{three}</section>
 <section><h2>English pages</h2><p class="ai6-section-lead">Each page has output, time, cost, steps, copy-ready prompts, checks and troubleshooting. The full detail lives in the Chinese pages.</p>{catalog}</section>
 <section><h2>Editorial rules</h2>
-<div class="ai6-rule"><b>Zero decorative images</b><p>No AI hero, stock photo, mood image, flowchart or icon illustration. If there is no real screenshot, there is no image. Text, tables and copyable prompts carry the information.</p></div>
+<div class="ai6-rule"><b>Explanatory visuals</b><p>No AI hero, stock mood image or decorative illustration. Original diagrams appear only when they explain a task relationship, timeline, camera position or decision. Screenshots and licensed photographs are labelled separately; text, tables and copyable prompts remain primary.</p></div>
 <div class="ai6-rule"><b>No "strongest/best"</b><p>Only "best under these conditions". Every model and tool has a failure case. Cards carry a read date; prices and access follow the official page.</p></div>
 <div class="ai6-rule"><b>Cloud first, local later</b><p>No 16GB GPU, no ComfyUI recommendation. No 24GB, no local H3 2K. Validate in the cloud, then cut cost locally.</p></div>
 <div class="ai6-rule"><b>Auto-edit saves chores, not directing</b><p>AI can transcribe, rough-cut, caption and repurpose. Selecting a performance, building narrative and mixing remain human.</p></div>

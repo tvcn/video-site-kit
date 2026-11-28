@@ -1,19 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="AI Content Labels: Explicit, Implicit, and Platform Duties">
-<rect width="1280" height="720" fill="#f4f1eb"/>
-<rect x="0" y="0" width="1280" height="8" fill="#7a5a72"/>
-<text x="54" y="58" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">AI / LABEL</text>
-<text x="1226" y="58" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">HISTORY &amp; LITERACY / LAW &amp; ETHICS</text>
-<text x="54" y="142" fill="#171513" font-family="ui-sans-serif,Segoe UI,system-ui,sans-serif" font-size="38" font-weight="700">AI Content Labels: Explicit,</text>
-<text x="54" y="196" fill="#171513" font-family="ui-sans-serif,Segoe UI,system-ui,sans-serif" font-size="38" font-weight="700">Implicit, and Platform Duties</text>
-<foreignObject x="54" y="298" width="760" height="190">
-  <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:ui-sans-serif,Segoe UI,system-ui,sans-serif;font-size:17px;line-height:1.75;color:#6f675d">AI content is not compliant with a single “AI” tag. China mainland rules distinguish explicit and implicit labels, with duties for platforms, tool providers, and publishers; ads and news are stricter.</div>
-</foreignObject>
-<rect x="900" y="170" width="326" height="340" rx="14" fill="#7a5a72" fill-opacity=".08" stroke="#7a5a72" stroke-opacity=".25"/>
-<text x="930" y="212" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="2">Labeled is not correctly labeled.</text>
-<line x1="930" y1="232" x2="1196" y2="232" stroke="#7a5a72" stroke-opacity=".3"/>
-<rect x="54" y="566" width="170" height="44" rx="8" fill="#fffdf8" stroke="#171513" stroke-opacity=".14"/><text x="68" y="593" fill="#6f675d" font-family="ui-sans-serif,Segoe UI,system-ui,sans-serif" font-size="13">Explicit</text> <rect x="244" y="566" width="170" height="44" rx="8" fill="#fffdf8" stroke="#171513" stroke-opacity=".14"/><text x="258" y="593" fill="#6f675d" font-family="ui-sans-serif,Segoe UI,system-ui,sans-serif" font-size="13">Implicit</text> <rect x="434" y="566" width="170" height="44" rx="8" fill="#fffdf8" stroke="#171513" stroke-opacity=".14"/><text x="448" y="593" fill="#6f675d" font-family="ui-sans-serif,Segoe UI,system-ui,sans-serif" font-size="13">Platform</text>
-
-<line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".14"/>
-<text x="54" y="686" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TVCN / WORKFLOW PLATE</text>
-<text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">生成、编辑、发布，三段都要管。</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Three AI label layers and regional legal branches</title>
+  <desc id="desc">Check technical marks, audience-visible labels and platform disclosure separately, then select law and platform rules for China mainland, the EU or another region.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f6fb}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.title{font:700 34px sans-serif;fill:#0f172a}.sub{font:400 19px sans-serif;fill:#475569}.head{font:700 22px sans-serif;fill:#0f172a}.body{font:400 18px sans-serif;fill:#334155}.small{font:400 16px sans-serif;fill:#475569}.line{stroke:#64748b;stroke-width:3;fill:none}.tag{font:700 16px sans-serif;fill:#1d4ed8}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <text x="64" y="66" class="title">Check three layers; research law by region</text>
+  <text x="64" y="102" class="sub">One layer cannot prove another is complete; platform approval is not legal confirmation</text>
+  <text x="64" y="156" class="tag">PRE-PUBLICATION CHECK</text>
+  <rect x="64" y="180" width="340" height="106" rx="16" class="card"/>
+  <text x="88" y="219" class="head">Technical mark</text>
+  <text x="88" y="251" class="body">Metadata · watermark · ID</text>
+  <text x="88" y="276" class="small">Evidence: original vs transcoded file</text>
+  <rect x="64" y="306" width="340" height="106" rx="16" class="card"/>
+  <text x="88" y="345" class="head">Audience-visible label</text>
+  <text x="88" y="377" class="body">Text · graphic · audio notice</text>
+  <text x="88" y="402" class="small">Evidence: final frames · audio timecodes</text>
+  <rect x="64" y="432" width="340" height="106" rx="16" class="card"/>
+  <text x="88" y="471" class="head">Platform disclosure</text>
+  <text x="88" y="503" class="body">Declaration · checkbox · notice</text>
+  <text x="88" y="528" class="small">Evidence: regional page and submission</text>
+  <path d="M404 233 H474 V300 H548" class="line" marker-end="url(#arrow)"/>
+  <path d="M404 359 H548" class="line" marker-end="url(#arrow)"/>
+  <path d="M404 485 H474 V420 H548" class="line" marker-end="url(#arrow)"/>
+  <rect x="548" y="276" width="236" height="164" rx="18" fill="#e0edff" stroke="#2563eb" stroke-width="2"/>
+  <text x="572" y="315" class="head">Lock region</text>
+  <text x="572" y="350" class="body">Audience and release</text>
+  <text x="572" y="382" class="body">Role and content type</text>
+  <text x="572" y="414" class="body">Effective &amp; access date</text>
+  <path d="M784 330 H840 V194 H894" class="line" marker-end="url(#arrow)"/>
+  <path d="M784 358 H894" class="line" marker-end="url(#arrow)"/>
+  <path d="M784 386 H840 V522 H894" class="line" marker-end="url(#arrow)"/>
+  <rect x="894" y="148" width="322" height="92" rx="16" class="card"/>
+  <text x="918" y="184" class="head">China mainland</text>
+  <text x="918" y="215" class="body">Labeling Measures: 2025-09-01</text>
+  <rect x="894" y="312" width="322" height="92" rx="16" class="card"/>
+  <text x="918" y="348" class="head">European Union</text>
+  <text x="918" y="379" class="body">AI Act Article 50: 2026-08-02</text>
+  <rect x="894" y="476" width="322" height="92" rx="16" class="card"/>
+  <text x="918" y="512" class="head">Other regions</text>
+  <text x="918" y="543" class="body">Check locally; do not copy</text>
+  <rect x="548" y="488" width="236" height="92" rx="16" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="572" y="524" class="head">Expert review</text>
+  <text x="572" y="555" class="body">Scope · exceptions</text>
+  <text x="64" y="636" class="small">Three-layer evidence still requires project review; dates shown are effective/application dates for the official paths</text>
 </svg>

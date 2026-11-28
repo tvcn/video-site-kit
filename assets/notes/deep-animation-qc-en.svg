@@ -1,12 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Animation QC: from shot to asset">
-<rect width="1280" height="720" fill="#f2eee6"/>
-<rect x="48" y="40" width="1184" height="640" fill="none" stroke="#d9d1c3" stroke-width="2"/>
-<text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">DEEP NOTE / TVCN</text>
-<text x="96" y="132" font-family="Georgia, serif" font-size="42" fill="#1e2a24">Animation QC: from shot to</text><text x="96" y="184" font-family="Georgia, serif" font-size="42" fill="#1e2a24"> asset</text>
-<text x="620" y="132" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">CONDITION → ACTION → ACCEPTANCE</text>
-<rect x="96" y="260" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">01  animation-case</text><path d="M306 346 L306 380" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="380" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">02  asset-handoff</text><path d="M306 466 L306 500" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="500" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">03  layout</text>
-<text x="620" y="446" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">ONE VARIABLE AT A TIME</text>
-<text x="620" y="480" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">WRITE THE FAILURE DOWN</text>
-<text x="620" y="514" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">REPEAT WITH THE NEXT PERSON</text>
-<text x="96" y="646" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · FIELD NOTE · 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Five ordered animation QC gates</title>
+  <desc id="desc">Lock versions, frame specifications, colour and dependencies, then check assets and rigs, camera and motion, render and compositing, and finally write the delivery record. A failure returns to its gate, changes one variable, and retests that gate and everything downstream.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 Z" fill="#9a3b2e"/></marker>
+    <style>.sans{font-family:Arial,"Helvetica Neue",sans-serif}.serif{font-family:Georgia,serif}.label{font-family:Arial,sans-serif;font-weight:700;letter-spacing:2px}.small{font-family:Arial,sans-serif}</style>
+  </defs>
+  <rect width="1280" height="720" fill="#f3efe6"/>
+  <rect x="0" y="0" width="1280" height="10" fill="#9a3b2e"/>
+  <text x="56" y="58" class="label" font-size="15" fill="#9a3b2e">TVCN / ORIGINAL PROCESS DIAGRAM</text>
+  <text x="56" y="116" class="serif" font-size="42" font-weight="700" fill="#1e2a24">Animation QC: find the real break in order</text>
+  <text x="1224" y="62" text-anchor="end" class="small" font-size="14" fill="#6f6a60">CONDITION → GATE → EVIDENCE → DELIVERY</text>
+
+  <rect x="56" y="164" width="220" height="360" rx="18" fill="#1e2a24"/>
+  <text x="82" y="205" class="label" font-size="14" fill="#d9b8a8">START / LOCK CONDITIONS</text>
+  <text x="82" y="249" class="sans" font-size="22" font-weight="700" fill="#fffdf8">Version &amp; dependency</text>
+  <line x1="82" y1="272" x2="250" y2="272" stroke="#fffdf8" stroke-opacity=".25"/>
+  <text x="82" y="310" class="sans" font-size="17" fill="#fffdf8">Application &amp; patch</text>
+  <text x="82" y="346" class="sans" font-size="17" fill="#fffdf8">Frame rate &amp; range</text>
+  <text x="82" y="382" class="sans" font-size="17" fill="#fffdf8">Colour &amp; output</text>
+  <text x="82" y="418" class="sans" font-size="16" fill="#fffdf8">Assets / plug-ins / paths</text>
+  <text x="82" y="478" class="small" font-size="13" fill="#d9b8a8">No conditions, no valid pass</text>
+
+  <line x1="276" y1="344" x2="306" y2="344" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="316" y="188" width="168" height="250" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/>
+    <circle cx="348" cy="222" r="20" fill="#9a3b2e"/><text x="348" y="229" text-anchor="middle" class="label" font-size="15" fill="#fff">01</text>
+    <text x="338" y="278" class="sans" font-size="20" font-weight="700" fill="#1e2a24">Clean</text>
+    <text x="338" y="307" class="sans" font-size="20" font-weight="700" fill="#1e2a24">reopen</text>
+    <text x="338" y="354" class="small" font-size="13" fill="#6f6a60">Delivery folder</text>
+    <text x="338" y="379" class="small" font-size="13" fill="#6f6a60">Close, reopen</text>
+    <text x="338" y="416" class="small" font-size="12" fill="#9a3b2e">Evidence: manifest</text>
+  </g>
+  <line x1="484" y1="313" x2="504" y2="313" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="514" y="188" width="168" height="250" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/>
+    <circle cx="546" cy="222" r="20" fill="#9a3b2e"/><text x="546" y="229" text-anchor="middle" class="label" font-size="15" fill="#fff">02</text>
+    <text x="536" y="278" class="sans" font-size="20" font-weight="700" fill="#1e2a24">Asset</text>
+    <text x="536" y="307" class="sans" font-size="20" font-weight="700" fill="#1e2a24">&amp; rig</text>
+    <text x="536" y="354" class="small" font-size="13" fill="#6f6a60">Approved versions</text>
+    <text x="536" y="379" class="small" font-size="13" fill="#6f6a60">Extreme poses</text>
+    <text x="536" y="416" class="small" font-size="12" fill="#9a3b2e">Evidence: frames</text>
+  </g>
+  <line x1="682" y1="313" x2="702" y2="313" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="712" y="188" width="168" height="250" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/>
+    <circle cx="744" cy="222" r="20" fill="#9a3b2e"/><text x="744" y="229" text-anchor="middle" class="label" font-size="15" fill="#fff">03</text>
+    <text x="734" y="278" class="sans" font-size="20" font-weight="700" fill="#1e2a24">Camera</text>
+    <text x="734" y="307" class="sans" font-size="20" font-weight="700" fill="#1e2a24">&amp; motion</text>
+    <text x="734" y="354" class="small" font-size="13" fill="#6f6a60">Start / mid / end</text>
+    <text x="734" y="379" class="small" font-size="13" fill="#6f6a60">Layout compare</text>
+    <text x="734" y="416" class="small" font-size="12" fill="#9a3b2e">Evidence: numbers</text>
+  </g>
+  <line x1="880" y1="313" x2="900" y2="313" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="910" y="188" width="168" height="250" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/>
+    <circle cx="942" cy="222" r="20" fill="#9a3b2e"/><text x="942" y="229" text-anchor="middle" class="label" font-size="15" fill="#fff">04</text>
+    <text x="932" y="278" class="sans" font-size="19" font-weight="700" fill="#1e2a24">Render</text>
+    <text x="932" y="307" class="sans" font-size="19" font-weight="700" fill="#1e2a24">&amp; composite</text>
+    <text x="932" y="354" class="small" font-size="13" fill="#6f6a60">Test frames</text>
+    <text x="932" y="379" class="small" font-size="13" fill="#6f6a60">Interpret / colour</text>
+    <text x="932" y="416" class="small" font-size="12" fill="#9a3b2e">Evidence: clip</text>
+  </g>
+  <line x1="1078" y1="313" x2="1098" y2="313" stroke="#9a3b2e" stroke-width="3" marker-end="url(#arrow)"/>
+  <g>
+    <rect x="1108" y="188" width="116" height="250" rx="16" fill="#dbe5d7" stroke="#1e2a24" stroke-width="2"/>
+    <circle cx="1140" cy="222" r="20" fill="#1e2a24"/><text x="1140" y="229" text-anchor="middle" class="label" font-size="15" fill="#fff">05</text>
+    <text x="1128" y="278" class="sans" font-size="19" font-weight="700" fill="#1e2a24">Delivery</text>
+    <text x="1128" y="307" class="sans" font-size="19" font-weight="700" fill="#1e2a24">record</text>
+    <text x="1128" y="354" class="small" font-size="12" fill="#6f6a60">Second person</text>
+    <text x="1128" y="379" class="small" font-size="12" fill="#6f6a60">Reopen &amp; retest</text>
+    <text x="1128" y="416" class="small" font-size="12" fill="#9a3b2e">Freeze version</text>
+  </g>
+
+  <path d="M1166 450 L1166 500 L400 500 L400 458" fill="none" stroke="#9a3b2e" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+  <rect x="462" y="474" width="600" height="56" rx="12" fill="#f3efe6"/>
+  <text x="762" y="497" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#9a3b2e">FAIL → return to the owning gate; change one variable</text>
+  <text x="762" y="520" text-anchor="middle" class="small" font-size="13" fill="#6f6a60">Keep the failed version; retest that gate and every downstream gate</text>
+
+  <line x1="56" y1="570" x2="1224" y2="570" stroke="#1e2a24" stroke-opacity=".18"/>
+  <text x="56" y="610" class="label" font-size="14" fill="#1e2a24">PASS RULE</text>
+  <text x="205" y="610" class="sans" font-size="19" font-weight="700" fill="#1e2a24">Every gate needs conditions, a result and locatable evidence before the next gate.</text>
+  <text x="56" y="676" class="small" font-size="13" fill="#6f6a60">Original TVCN process illustration · not a software screenshot · not a performance test</text>
+  <text x="1224" y="676" text-anchor="end" class="small" font-size="13" fill="#6f6a60">2026-11-28</text>
 </svg>

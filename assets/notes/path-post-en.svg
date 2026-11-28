@@ -1,28 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Edit, Grade, Sound">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / PATH</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">289 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="320" fill="#f3efe7" font-family="ui-sans-serif,system-ui,sans-serif" font-size="58" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">Edit, Grade, Sound</tspan></text>
-<text x="72" y="406.96000000000004" fill="#f3efe7" fill-opacity=".62" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" letter-spacing="-.3"><tspan x="72" dy="0">剪辑、调色与声音</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">PATH-POST</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">FIELD NOTE / 现场手册</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Seven post-production gates and the return path after failure</title>
+  <desc id="desc">Ingest, assembly, rough cut, sound, grade, QC and delivery advance in order. A failed gate returns to its matching version instead of entering downstream polish.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0L10 5L0 10Z" fill="#bf4f2a"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#bf4f2a"/>
+  <text x="54" y="52" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / POST GATES / 02</text>
+  <text x="54" y="108" fill="#171513" font-family="Inter,Arial,sans-serif" font-size="36" font-weight="700">Seven gates. No downstream work before a pass.</text>
+  <text x="54" y="148" fill="#6f675d" font-family="Inter,Arial,sans-serif" font-size="18">Each gate solves one class of problem and leaves a version, evidence and a restore point.</text>
+
+  <g font-family="Inter,Arial,sans-serif">
+    <g transform="translate(54 196)">
+      <rect width="272" height="164" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+      <text x="22" y="31" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">GATE 01</text>
+      <text x="22" y="72" fill="#171513" font-size="25" font-weight="700">Ingest</text>
+      <text x="22" y="105" fill="#6f675d" font-size="15">Verify sources · build proxies</text>
+      <text x="22" y="139" fill="#171513" font-size="14">Output: media list</text>
+    </g>
+    <g transform="translate(350 196)">
+      <rect width="272" height="164" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+      <text x="22" y="31" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">GATE 02</text>
+      <text x="22" y="72" fill="#171513" font-size="25" font-weight="700">Assembly</text>
+      <text x="22" y="105" fill="#6f675d" font-size="15">Match shots · mark best takes</text>
+      <text x="22" y="139" fill="#171513" font-size="14">Output: complete assembly</text>
+    </g>
+    <g transform="translate(646 196)">
+      <rect width="272" height="164" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+      <text x="22" y="31" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">GATE 03</text>
+      <text x="22" y="72" fill="#171513" font-size="25" font-weight="700">Rough cut</text>
+      <text x="22" y="105" fill="#6f675d" font-size="15">Cut repeats · add information</text>
+      <text x="22" y="139" fill="#171513" font-size="14">Output: locked structure</text>
+    </g>
+    <g transform="translate(942 196)">
+      <rect width="272" height="164" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+      <text x="22" y="31" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">GATE 04</text>
+      <text x="22" y="72" fill="#171513" font-size="25" font-weight="700">Sound</text>
+      <text x="22" y="105" fill="#6f675d" font-size="15">Dialogue first · music last</text>
+      <text x="22" y="139" fill="#171513" font-size="14">Output: accepted mix</text>
+    </g>
+
+    <g transform="translate(802 402)">
+      <rect width="272" height="164" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+      <text x="22" y="31" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">GATE 07</text>
+      <text x="22" y="72" fill="#171513" font-size="25" font-weight="700">Delivery</text>
+      <text x="22" y="105" fill="#6f675d" font-size="15">Single master · derive · receipt</text>
+      <text x="22" y="139" fill="#171513" font-size="14">Output: master and manifest</text>
+    </g>
+    <g transform="translate(506 402)">
+      <rect width="272" height="164" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+      <text x="22" y="31" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">GATE 06</text>
+      <text x="22" y="72" fill="#171513" font-size="25" font-weight="700">QC</text>
+      <text x="22" y="105" fill="#6f675d" font-size="15">Inspect files · play through</text>
+      <text x="22" y="139" fill="#171513" font-size="14">Output: pass or failure record</text>
+    </g>
+    <g transform="translate(210 402)">
+      <rect width="272" height="164" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+      <text x="22" y="31" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">GATE 05</text>
+      <text x="22" y="72" fill="#171513" font-size="25" font-weight="700">Grade</text>
+      <text x="22" y="105" fill="#6f675d" font-size="15">Match · secondary targets · style</text>
+      <text x="22" y="139" fill="#171513" font-size="14">Output: corrected and styled</text>
+    </g>
+
+    <path d="M326 278H344M622 278H640M918 278H936M1078 360V384H964V396M778 484H792M482 484H496" fill="none" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M346 402V386" fill="none" stroke="#bf4f2a" stroke-width="2"/>
+  </g>
+
+  <rect x="54" y="600" width="1160" height="68" rx="12" fill="#171513"/>
+  <text x="78" y="630" fill="#bf4f2a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.5">RETURN RULE</text>
+  <text x="78" y="654" fill="#fffdf8" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700">Return to the gate that failed</text>
+  <text x="474" y="641" fill="#d8d0c3" font-family="Inter,Arial,sans-serif" font-size="16">Retest the repair and its neighbours. Never hide an upstream fault with music, filters or more volume.</text>
+  <text x="54" y="700" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">ORIGINAL TVCN EXPLANATORY DIAGRAM · NOT A TEST RESULT</text>
+  <text x="1226" y="700" text-anchor="end" fill="#6f675d" font-family="Inter,Arial,sans-serif" font-size="12">Structure → sound → colour → file</text>
 </svg>

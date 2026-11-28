@@ -1,28 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="一个人怎么拍">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / METHOD CARD</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">301 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="330" fill="#f3efe7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="68" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">一个人怎么拍</tspan></text>
-<text x="72" y="424.8" fill="#f3efe7" fill-opacity=".62" font-family="ui-sans-serif,system-ui,sans-serif" font-size="24" letter-spacing="-.3"><tspan x="72" dy="0">You Are Shooting Alone</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">METHOD-SHOOT-ALONE</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">现场手册 / FIELD NOTE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">单人拍摄的固定机位与动作决策</title>
+  <desc id="desc">左侧俯视机位图显示相机、监视器和独立录音设备保持固定，人物沿三个地面标记完成一个连续动作。右侧决策门先分开表演者与操作者，再判断焦点、构图和声音能否由一人控制，决定继续、简化动作或增加协助。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#a44732"/></marker>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei",Arial,sans-serif;fill:#18231f}
+      .kicker{font-size:13px;font-weight:700;letter-spacing:2px;fill:#a44732}
+      .small{font-size:15px;fill:#5f6b65}
+      .label{font-size:13px;font-weight:700;letter-spacing:1.2px;fill:#39584c}
+      .cardTitle{font-size:20px;font-weight:700}
+      .body{font-size:16px}
+      .white{fill:#fffdf8}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="#f2efe7"/>
+  <rect width="1280" height="10" fill="#a44732"/>
+  <text x="48" y="46" class="kicker">TVCN / SOLO SHOOT / SEQUENCE THE WORK</text>
+  <text x="48" y="94" font-size="36" font-weight="700">先锁住机器，再走进画面</text>
+  <text x="48" y="128" class="small">表演与操作分成两个阶段；焦点、构图和声音都在开拍前确定</text>
+
+  <rect x="48" y="158" width="744" height="424" rx="18" class="white" stroke="#d6d0c3"/>
+  <text x="72" y="194" class="label">01 / 俯视机位：人物不必同时碰相机</text>
+  <text x="72" y="220" class="small">箭头表示动作路线与视线，不表示真实距离</text>
+
+  <rect x="88" y="250" width="170" height="64" rx="10" fill="#e4eee7" stroke="#547664"/>
+  <rect x="108" y="266" width="46" height="30" rx="4" fill="#39584c"/>
+  <circle cx="144" cy="281" r="7" fill="#d8e4dc"/>
+  <path d="M124 296 v12 M104 308 h40" stroke="#39584c" stroke-width="4" stroke-linecap="round"/>
+  <text x="176" y="278" class="cardTitle">录音</text>
+  <text x="176" y="300" class="small">独立启动</text>
+
+  <rect x="102" y="384" width="70" height="70" rx="35" fill="#e7c5aa" stroke="#6c5749" stroke-width="2"/>
+  <path d="M90 444 q37 -28 74 0 l20 62 h-114 z" fill="#39584c"/>
+  <text x="137" y="532" text-anchor="middle" class="cardTitle">表演者</text>
+  <text x="137" y="555" text-anchor="middle" class="small">只负责动作</text>
+
+  <circle cx="292" cy="414" r="24" fill="#f8e8e2" stroke="#a44732" stroke-width="2"/>
+  <text x="292" y="421" text-anchor="middle" font-size="18" font-weight="700" fill="#a44732">A</text>
+  <circle cx="422" cy="366" r="24" fill="#f8e8e2" stroke="#a44732" stroke-width="2"/>
+  <text x="422" y="373" text-anchor="middle" font-size="18" font-weight="700" fill="#a44732">B</text>
+  <rect x="520" y="316" width="74" height="66" rx="8" fill="#fff" stroke="#6c5749" stroke-width="2"/>
+  <text x="557" y="347" text-anchor="middle" class="cardTitle">杯</text>
+  <text x="557" y="370" text-anchor="middle" class="small">动作点</text>
+
+  <path d="M170 404 C220 394 232 430 292 414 S374 342 422 366 S492 327 520 340" fill="none" stroke="#a44732" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="236" y="486" class="small">入画 → 取杯 → 放下 → 停住</text>
+
+  <rect x="612" y="262" width="122" height="78" rx="9" fill="#e8ece9" stroke="#68766f" stroke-width="2"/>
+  <rect x="628" y="278" width="90" height="46" rx="3" fill="#18231f"/>
+  <path d="M644 294 h50 M644 307 h34" stroke="#9eaaa3" stroke-width="4"/>
+  <text x="673" y="362" text-anchor="middle" class="cardTitle">监视器</text>
+
+  <rect x="634" y="404" width="78" height="52" rx="8" fill="#68766f"/>
+  <path d="M634 414 l-24 -12 v54 l24 -12" fill="#9eaaa3"/>
+  <circle cx="687" cy="430" r="14" fill="#dbe2de"/>
+  <path d="M673 456 v44 M648 500 h50" stroke="#68766f" stroke-width="5" stroke-linecap="round"/>
+  <text x="673" y="530" text-anchor="middle" class="cardTitle">相机</text>
+  <text x="673" y="553" text-anchor="middle" class="small">固定 / 预设焦点</text>
+  <path d="M634 430 L594 340" fill="none" stroke="#68766f" stroke-width="2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+
+  <rect x="816" y="158" width="416" height="424" rx="18" class="white" stroke="#d6d0c3"/>
+  <text x="840" y="194" class="label">02 / 决策门：减少同时发生的任务</text>
+  <rect x="840" y="222" width="160" height="70" rx="12" fill="#e4eee7" stroke="#547664"/>
+  <text x="920" y="252" text-anchor="middle" class="cardTitle">操作员</text>
+  <text x="920" y="278" text-anchor="middle" class="body">构图 / 对焦 / 录音</text>
+  <rect x="1048" y="222" width="160" height="70" rx="12" fill="#f8e8e2" stroke="#a44732"/>
+  <text x="1128" y="252" text-anchor="middle" class="cardTitle">表演者</text>
+  <text x="1128" y="278" text-anchor="middle" class="body">进入画面 / 做动作</text>
+  <path d="M1004 257 h38" stroke="#a44732" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="1024" y="314" text-anchor="middle" class="small">不同时进行</text>
+
+  <rect x="840" y="338" width="368" height="82" rx="12" fill="#f2efe7" stroke="#18231f" stroke-width="2"/>
+  <text x="1024" y="370" text-anchor="middle" class="cardTitle">焦点、构图、声音</text>
+  <text x="1024" y="398" text-anchor="middle" class="cardTitle">都能由一人控制吗？</text>
+  <path d="M1024 420 v24" stroke="#39584c" stroke-width="3"/>
+  <rect x="840" y="446" width="172" height="94" rx="12" fill="#e1eee5" stroke="#39584c"/>
+  <text x="926" y="478" text-anchor="middle" class="cardTitle">能 → 继续</text>
+  <text x="926" y="506" text-anchor="middle" class="body">连续动作两遍</text>
+  <text x="926" y="528" text-anchor="middle" class="small">当场回放</text>
+  <rect x="1036" y="446" width="172" height="94" rx="12" fill="#f8e8e2" stroke="#a44732"/>
+  <text x="1122" y="478" text-anchor="middle" class="cardTitle">不能 → 减任务</text>
+  <text x="1122" y="506" text-anchor="middle" class="body">简化或加协助</text>
+  <text x="1122" y="528" text-anchor="middle" class="small">不靠侥幸</text>
+
+  <line x1="48" y1="620" x2="1232" y2="620" stroke="#c7c0b3"/>
+  <text x="48" y="656" class="label">BLOCK → LOCK CAMERA → SET FOCUS → START SOUND → PERFORM → REVIEW</text>
+  <text x="1232" y="656" text-anchor="end" class="small">原创机位示意 · 非实拍 · 以实际文件回放验收</text>
 </svg>

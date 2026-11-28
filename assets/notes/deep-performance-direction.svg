@@ -1,12 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="表演指导：排练、给笔记、尺度">
-<rect width="1280" height="720" fill="#f2eee6"/>
-<rect x="48" y="40" width="1184" height="640" fill="none" stroke="#d9d1c3" stroke-width="2"/>
-<text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">DEEP NOTE / TVCN</text>
-<text x="96" y="132" font-family="Georgia, serif" font-size="42" fill="#1e2a24">表演指导：排练、给笔记、尺度</text>
-<text x="620" y="132" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">CONDITION → ACTION → ACCEPTANCE</text>
-<rect x="96" y="260" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">01  rehearsal</text><path d="M306 346 L306 380" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="380" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">02  notes-to-actor</text><path d="M306 466 L306 500" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="500" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">03  performance-scale</text>
-<text x="620" y="446" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">ONE VARIABLE AT A TIME</text>
-<text x="620" y="480" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">WRITE THE FAILURE DOWN</text>
-<text x="620" y="514" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">REPEAT WITH THE NEXT PERSON</text>
-<text x="96" y="646" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · FIELD NOTE · 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">表演指导：从目标到同条件回放</title>
+  <desc id="desc">四步流程：先写目标与阻碍，再无声走位，然后每次只给一条可执行笔记，最后在同机位、同灯光和同道具状态下回放，决定保留或撤销。</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#bf4f2a"/>
+  <text x="54" y="54" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / PERFORMANCE DIRECTION / 01</text>
+  <text x="54" y="112" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="700">表演指导：让下一条发生可辨认的变化</text>
+  <text x="54" y="150" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18">目标 → 动作 → 单条笔记 → 同条件回放</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#bf4f2a"/></marker>
+  </defs>
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+    <rect x="54" y="194" width="272" height="236" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="78" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">STEP 01</text>
+    <text x="78" y="276" fill="#171513" font-size="25" font-weight="700">目标与阻碍</text>
+    <text x="78" y="320" fill="#514b43" font-size="17"><tspan x="78" dy="0">双方各要什么</tspan><tspan x="78" dy="28">谁阻止了谁</tspan><tspan x="78" dy="28">转折在哪个动作</tspan></text>
+
+    <rect x="354" y="194" width="272" height="236" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="378" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">STEP 02</text>
+    <text x="378" y="276" fill="#171513" font-size="25" font-weight="700">无声走位</text>
+    <text x="378" y="320" fill="#514b43" font-size="17"><tspan x="378" dy="0">标起点与终点</tspan><tspan x="378" dy="28">只走主要动作</tspan><tspan x="378" dy="28">指出决定点</tspan></text>
+
+    <rect x="654" y="194" width="272" height="236" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="678" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">STEP 03</text>
+    <text x="678" y="276" fill="#171513" font-size="25" font-weight="700">单条笔记</text>
+    <text x="678" y="320" fill="#514b43" font-size="17"><tspan x="678" dy="0">目标＋动词＋对象</tspan><tspan x="678" dy="28">一次只改一条</tspan><tspan x="678" dy="28">演员先复述</tspan></text>
+
+    <rect x="954" y="194" width="272" height="236" rx="14" fill="#e9efe7" stroke="#47624f" stroke-width="2"/>
+    <text x="978" y="230" fill="#47624f" font-family="Consolas,monospace" font-size="14" font-weight="700">STEP 04</text>
+    <text x="978" y="276" fill="#171513" font-size="25" font-weight="700">同条件回放</text>
+    <text x="978" y="320" fill="#514b43" font-size="17"><tspan x="978" dy="0">机位灯光道具不变</tspan><tspan x="978" dy="28">看动作、反应、可读性</tspan><tspan x="978" dy="28">保留或撤销</tspan></text>
+
+    <line x1="326" y1="312" x2="346" y2="312" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="626" y1="312" x2="646" y2="312" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="926" y1="312" x2="946" y2="312" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <text x="54" y="478" fill="#171513" font-size="20" font-weight="700">回放后按信号选择，不按情绪形容词选择</text>
+    <rect x="54" y="506" width="368" height="116" rx="12" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="78" y="546" fill="#bf4f2a" font-size="18" font-weight="700">动作不成立</text>
+    <text x="78" y="584" fill="#171513" font-size="22" font-weight="700">重排走位与道具路径</text>
+
+    <rect x="456" y="506" width="368" height="116" rx="12" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="480" y="546" fill="#bf4f2a" font-size="18" font-weight="700">笔记听不懂</text>
+    <text x="480" y="584" fill="#171513" font-size="22" font-weight="700">改写动词与停止点</text>
+
+    <rect x="858" y="506" width="368" height="116" rx="12" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="882" y="546" fill="#bf4f2a" font-size="18" font-weight="700">回放无差别</text>
+    <text x="882" y="584" fill="#171513" font-size="22" font-weight="700">改景别尺度或撤销</text>
+  </g>
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".16"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">TVCN 原创流程示意 · 不是实拍或演员评测</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">一次只改一个变量</text>
 </svg>

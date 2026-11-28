@@ -1,12 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Interview case: forty-five minutes, one person">
-<rect width="1280" height="720" fill="#f2eee6"/>
-<rect x="48" y="40" width="1184" height="640" fill="none" stroke="#d9d1c3" stroke-width="2"/>
-<text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">FIELD CASE / TVCN</text>
-<text x="96" y="132" font-family="Georgia, serif" font-size="42" fill="#1e2a24">Interview case: forty-five</text><text x="96" y="184" font-family="Georgia, serif" font-size="42" fill="#1e2a24"> minutes, one person</text>
-<text x="620" y="132" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">CONDITION → ACTION → ACCEPTANCE</text>
-<rect x="96" y="260" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">01  任务</text><path d="M306 346 L306 380" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="380" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">02  限制</text><path d="M306 466 L306 500" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="500" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">03  结果</text>
-<text x="620" y="446" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">ONE VARIABLE AT A TIME</text>
-<text x="620" y="480" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">WRITE THE FAILURE DOWN</text>
-<text x="620" y="514" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">REPEAT WITH THE NEXT PERSON</text>
-<text x="96" y="646" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · FIELD NOTE · 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Interview question chain, privacy gate and two-camera record</title>
+  <desc id="desc">Seven question blocks total forty-five minutes. Permission is confirmed before rolling, and a privacy and fact gate sits between capture and editing. Cameras A and B record continuously with separate primary and backup sound.</desc>
+  <rect width="1280" height="720" fill="#f3efe7"/>
+  <rect x="40" y="36" width="1200" height="648" rx="22" fill="#fffdf8" stroke="#d9d1c3" stroke-width="2"/>
+  <text x="80" y="82" font-family="Arial, sans-serif" font-size="18" letter-spacing="3" fill="#9a3b2e">INTERVIEW / PERMISSION BEFORE EDIT</text>
+  <text x="80" y="132" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#1e2a24">Seven question blocks, two cameras, clear edit rights</text>
+  <text x="80" y="168" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">Teaching setup: 45-minute record → privacy and fact gate → eight-minute film</text>
+
+  <text x="80" y="214" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#9a3b2e">01 / QUESTION CHAIN: REQUEST ONE CONCRETE PIECE OF EVIDENCE</text>
+  <rect x="80" y="232" width="150" height="92" rx="12" fill="#e7eee8"/>
+  <rect x="230" y="232" width="190" height="92" rx="12" fill="#dce7df"/>
+  <rect x="420" y="232" width="190" height="92" rx="12" fill="#dce7df"/>
+  <rect x="610" y="232" width="190" height="92" rx="12" fill="#f1e3d8"/>
+  <rect x="800" y="232" width="190" height="92" rx="12" fill="#dce7df"/>
+  <rect x="990" y="232" width="100" height="92" rx="12" fill="#e9e5ef"/>
+  <rect x="1090" y="232" width="110" height="92" rx="12" fill="#1e2a24"/>
+  <text x="94" y="267" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1e2a24">Q1 Current</text>
+  <text x="94" y="299" font-family="Arial, sans-serif" font-size="15" fill="#4e5b53">5 min · object</text>
+  <text x="244" y="267" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1e2a24">Q2 Process</text>
+  <text x="244" y="299" font-family="Arial, sans-serif" font-size="15" fill="#4e5b53">7 min · steps</text>
+  <text x="434" y="267" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1e2a24">Q3 Choice</text>
+  <text x="434" y="299" font-family="Arial, sans-serif" font-size="15" fill="#4e5b53">8 min · alternative</text>
+  <text x="624" y="267" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1e2a24">Q4 Failure</text>
+  <text x="624" y="299" font-family="Arial, sans-serif" font-size="15" fill="#4e5b53">8 min · cost</text>
+  <text x="814" y="267" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1e2a24">Q5 Method</text>
+  <text x="814" y="299" font-family="Arial, sans-serif" font-size="15" fill="#4e5b53">7 min · change</text>
+  <text x="1000" y="267" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#1e2a24">Q6 Review</text>
+  <text x="1000" y="299" font-family="Arial, sans-serif" font-size="14" fill="#4e5b53">7 min · judge</text>
+  <text x="1102" y="267" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#fffdf8">Q7 Close</text>
+  <text x="1102" y="299" font-family="Arial, sans-serif" font-size="14" fill="#dce7df">3 min · correct</text>
+
+  <path d="M640 340 V382" stroke="#9a3b2e" stroke-width="4"/>
+  <path d="M628 372 L640 384 L652 372" fill="none" stroke="#9a3b2e" stroke-width="4"/>
+  <rect x="160" y="388" width="960" height="86" rx="16" fill="#9a3b2e"/>
+  <text x="192" y="423" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#fffdf8">02 / PRIVACY AND FACT GATE: REMOVE, REWRITE OR RETAIN BY TIMECODE</text>
+  <text x="192" y="455" font-family="Arial, sans-serif" font-size="18" fill="#f8e7df">Identity · third parties · screens and files · pause / withdrawal · final confirmation</text>
+
+  <text x="80" y="518" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#9a3b2e">03 / CONTINUOUS CAPTURE AND INDEPENDENT BACKUP</text>
+  <rect x="80" y="536" width="352" height="98" rx="14" fill="#1e2a24"/>
+  <rect x="456" y="536" width="352" height="98" rx="14" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/>
+  <rect x="832" y="536" width="368" height="98" rx="14" fill="#e7eee8"/>
+  <text x="104" y="572" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#fffdf8">A / 35 mm medium</text>
+  <text x="104" y="608" font-family="Arial, sans-serif" font-size="17" fill="#dce7df">45 minutes, uninterrupted</text>
+  <text x="480" y="572" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1e2a24">B / 50 mm closer</text>
+  <text x="480" y="608" font-family="Arial, sans-serif" font-size="17" fill="#4e5b53">Continuous + backup sound</text>
+  <text x="856" y="572" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#1e2a24">Primary recorder + B backup</text>
+  <text x="856" y="608" font-family="Arial, sans-serif" font-size="17" fill="#4e5b53">≤ 1 frame sync at 25 fps</text>
+  <text x="80" y="670" font-family="Arial, sans-serif" font-size="15" fill="#6f6a60">Original TVCN teaching diagram · timings are assumptions; confirm permission and privacy per project</text>
 </svg>

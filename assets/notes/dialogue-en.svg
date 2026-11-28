@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Dialogue: make every line change the relationship</title>
+  <desc id="desc">Opposing wants sit on the left. The lines discuss a third subject in the middle. The listener response, turn and cost sit on the right. Bottom tests decide whether to rewrite, give a line a consequence or delete it.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 Z" fill="#6f7d4a"/></marker>
+    <style>.sans{font-family:Arial,Helvetica,sans-serif}.label{font-family:Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:2px}.small{font-family:Arial,Helvetica,sans-serif}</style>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1e9"/>
+  <rect width="1280" height="10" fill="#6f7d4a"/>
+  <text x="56" y="56" class="label" font-size="15" fill="#6f7d4a">TVCN / DIALOGUE / ORIGINAL DECISION DIAGRAM</text>
+  <text x="56" y="112" class="sans" font-size="42" font-weight="700" fill="#171513">Make every line change the relationship</text>
+  <text x="56" y="146" class="small" font-size="16" fill="#6f675d">Wants → third subject → listener response → turn and cost</text>
+  <text x="1224" y="58" text-anchor="end" class="small" font-size="14" fill="#6f675d">An action chain, not a quote list</text>
+
+  <rect x="56" y="184" width="300" height="326" rx="18" fill="#fffdf8" stroke="#171513" stroke-width="2"/>
+  <text x="82" y="222" class="label" font-size="15" fill="#6f7d4a">01 / TWO WANTS</text>
+  <rect x="82" y="246" width="248" height="86" rx="12" fill="#e7ecdd"/>
+  <text x="100" y="274" class="small" font-size="13" fill="#6f675d">A / ZHOU</text>
+  <text x="100" y="306" class="sans" font-size="20" font-weight="700" fill="#171513">Make Lin finish</text>
+  <rect x="82" y="346" width="248" height="86" rx="12" fill="#f7e7e2"/>
+  <text x="100" y="374" class="small" font-size="13" fill="#9a3b2e">B / LIN</text>
+  <text x="100" y="406" class="sans" font-size="20" font-weight="700" fill="#171513">Leave now</text>
+  <line x1="82" y1="452" x2="330" y2="452" stroke="#171513" stroke-opacity=".15"/>
+  <text x="82" y="480" class="small" font-size="14" fill="#6f675d">Shared obstacle: no handoff</text>
+
+  <path d="M356 347 H382" fill="none" stroke="#6f7d4a" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="392" y="184" width="470" height="326" rx="18" fill="#171513"/>
+  <text x="420" y="222" class="label" font-size="15" fill="#c7d5ae">02 / THIRD SUBJECT</text>
+  <text x="420" y="262" class="sans" font-size="24" font-weight="700" fill="#fffdf8">Let the lines discuss something else</text>
+  <text x="420" y="296" class="small" font-size="15" fill="#c9c3b8">Report / door / rain / blank page</text>
+  <line x1="420" y1="318" x2="834" y2="318" stroke="#fffdf8" stroke-opacity=".18"/>
+  <text x="420" y="362" class="sans" font-size="25" font-weight="700" fill="#f0b7aa">“Which page are you</text>
+  <text x="420" y="400" class="sans" font-size="25" font-weight="700" fill="#f0b7aa">leaving me?”</text>
+  <text x="420" y="442" class="small" font-size="14" fill="#c9c3b8">Surface: choose one page</text>
+  <text x="420" y="470" class="small" font-size="14" fill="#c7d5ae">Real action: offer a playable choice</text>
+
+  <path d="M862 347 H888" fill="none" stroke="#6f7d4a" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="898" y="184" width="326" height="326" rx="18" fill="#fffdf8" stroke="#171513" stroke-width="2"/>
+  <text x="924" y="222" class="label" font-size="15" fill="#6f7d4a">03 / LISTENER + TURN</text>
+  <text x="924" y="264" class="small" font-size="14" fill="#9a3b2e">What the listener does</text>
+  <text x="924" y="296" class="sans" font-size="19" font-weight="700" fill="#171513">Turns, hand on the handle</text>
+  <line x1="924" y1="316" x2="1198" y2="316" stroke="#171513" stroke-opacity=".15"/>
+  <text x="924" y="348" class="small" font-size="14" fill="#6f675d">How the speaker changes</text>
+  <text x="924" y="380" class="sans" font-size="19" font-weight="700" fill="#171513">Releases and clears the door</text>
+  <line x1="924" y1="400" x2="1198" y2="400" stroke="#171513" stroke-opacity=".15"/>
+  <text x="924" y="432" class="small" font-size="14" fill="#6f675d">Cost</text>
+  <text x="924" y="464" class="sans" font-size="19" font-weight="700" fill="#9a3b2e">Keeps the report, loses her</text>
+
+  <path d="M1060 510 V548 H206 V516" fill="none" stroke="#9a3b2e" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+  <rect x="56" y="562" width="1168" height="102" rx="16" fill="#e7ecdd"/>
+  <text x="84" y="598" class="label" font-size="14" fill="#6f7d4a">REWRITE TEST</text>
+  <text x="84" y="632" class="sans" font-size="19" font-weight="700" fill="#171513">No listener change: rewrite action or target</text>
+  <line x1="618" y1="580" x2="618" y2="646" stroke="#6f7d4a" stroke-opacity=".28"/>
+  <text x="650" y="632" class="sans" font-size="19" font-weight="700" fill="#171513">Deletable clever line: add a cost or cut it</text>
+
+  <line x1="56" y1="692" x2="1224" y2="692" stroke="#171513" stroke-opacity=".18"/>
+  <text x="56" y="714" class="small" font-size="12" fill="#6f675d">TVCN ORIGINAL PROCESS DIAGRAM · WRITTEN PEOPLE AND LINES · NOT A SET PHOTOGRAPH</text>
+  <text x="1224" y="714" text-anchor="end" class="small" font-size="12" fill="#6f675d">2026-11-28</text>
+</svg>

@@ -2,11 +2,13 @@
 <rect width="1280" height="720" fill="#f2eee6"/>
 <rect x="48" y="40" width="1184" height="640" fill="none" stroke="#d9d1c3" stroke-width="2"/>
 <text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">DEEP NOTE / TVCN</text>
-<text x="96" y="132" font-family="Georgia, serif" font-size="42" fill="#1e2a24">现场安全：风险评估、许可、收工</text>
-<text x="620" y="132" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">CONDITION → ACTION → ACCEPTANCE</text>
-<rect x="96" y="260" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">01  set-safety</text><path d="M306 346 L306 380" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="380" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">02  risk-assessment</text><path d="M306 466 L306 500" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="500" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">03  permit</text>
-<text x="620" y="446" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">ONE VARIABLE AT A TIME</text>
-<text x="620" y="480" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">WRITE THE FAILURE DOWN</text>
-<text x="620" y="514" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">REPEAT WITH THE NEXT PERSON</text>
-<text x="96" y="646" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · FIELD NOTE · 2026</text>
+<text x="96" y="140" font-family="Georgia, serif" font-size="40" fill="#1e2a24">现场安全：风险评估、许可、收工</text>
+<text x="860" y="140" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">条件 → 门槛 → 验收</text>
+<rect x="96" y="260" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">01  现场安全：电线、高处、道路</text><path d="M636 303 L676 303" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="288" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">走道上没有可绊人的电缆，灯架都有沙袋</text>
+<rect x="96" y="380" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">02  风险评估：开机前填一张表</text><path d="M636 423 L676 423" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="408" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">高处灯架有人扶，道路旁的组员穿着反光背心</text>
+<rect x="96" y="500" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">03  拍摄许可：公园、地铁、商铺</text><path d="M636 543 L676 543" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="528" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">任何组员都能说出最近医院、集合点和现场联系人</text>
+<text x="96" y="620" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">每轮只改一个变量</text>
+<text x="96" y="646" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">失败版本一起存档</text>
+<text x="700" y="646" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">下一个人按记录复做</text>
+<text x="96" y="672" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · 复合演练 · 2026</text>
 </svg>

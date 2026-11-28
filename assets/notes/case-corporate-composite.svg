@@ -1,12 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="企业案例：工厂与三个部门">
-<rect width="1280" height="720" fill="#f2eee6"/>
-<rect x="48" y="40" width="1184" height="640" fill="none" stroke="#d9d1c3" stroke-width="2"/>
-<text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">FIELD CASE / TVCN</text>
-<text x="96" y="132" font-family="Georgia, serif" font-size="42" fill="#1e2a24">企业案例：工厂与三个部门</text>
-<text x="620" y="132" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">CONDITION → ACTION → ACCEPTANCE</text>
-<rect x="96" y="260" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">01  任务</text><path d="M306 346 L306 380" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="380" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">02  限制</text><path d="M306 466 L306 500" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="500" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">03  结果</text>
-<text x="620" y="446" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">ONE VARIABLE AT A TIME</text>
-<text x="620" y="480" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">WRITE THE FAILURE DOWN</text>
-<text x="620" y="514" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">REPEAT WITH THE NEXT PERSON</text>
-<text x="96" y="646" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · FIELD NOTE · 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">企业复合案例的订单证据链</title>
+  <desc id="desc">同一个订单标识O-01依次经过研发打样、工厂生产、质量检验和售后交付，每个部门给出一个真实动作和一项证据。下方决策门检查对象、交接和证据是否连续，不连续就返回补拍或删除，不用旁白掩盖。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#a44732"/></marker>
+    <style>
+      text{font-family:"Noto Sans SC","Microsoft YaHei",Arial,sans-serif;fill:#18231f}
+      .kicker{font-size:13px;font-weight:700;letter-spacing:2px;fill:#a44732}
+      .small{font-size:15px;fill:#5f6b65}
+      .label{font-size:13px;font-weight:700;letter-spacing:1.2px;fill:#39584c}
+      .cardTitle{font-size:21px;font-weight:700}
+      .body{font-size:16px}
+      .white{fill:#fffdf8}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="#f2efe7"/>
+  <rect width="1280" height="10" fill="#a44732"/>
+  <text x="48" y="46" class="kicker">TVCN / ANONYMOUS COMPOSITE / ONE OBJECT, FOUR HANDOFFS</text>
+  <text x="48" y="94" font-size="36" font-weight="700">让同一个订单穿过四个部门</text>
+  <text x="48" y="128" class="small">部门名称不是结构；对象变化、真实动作和可核验证据才是结构</text>
+  <rect x="1000" y="50" width="232" height="54" rx="27" fill="#f8e8e2" stroke="#a44732"/>
+  <text x="1116" y="84" text-anchor="middle" class="cardTitle">匿名复合 · 非客户现场</text>
+
+  <rect x="48" y="174" width="280" height="238" rx="16" class="white" stroke="#d6d0c3"/>
+  <rect x="332" y="174" width="280" height="238" rx="16" class="white" stroke="#d6d0c3"/>
+  <rect x="616" y="174" width="280" height="238" rx="16" class="white" stroke="#d6d0c3"/>
+  <rect x="900" y="174" width="332" height="238" rx="16" class="white" stroke="#d6d0c3"/>
+
+  <text x="72" y="208" class="label">01 / 研发</text>
+  <text x="72" y="248" class="cardTitle">调整参数，生成打样</text>
+  <path d="M76 278 h64 M76 300 h104" stroke="#547664" stroke-width="5" stroke-linecap="round"/>
+  <text x="72" y="340" class="body">动作：打样与记录</text>
+  <text x="72" y="370" class="body">证据：版本与参数</text>
+  <text x="72" y="396" class="small">交给生产：可执行版本</text>
+
+  <text x="356" y="208" class="label">02 / 生产</text>
+  <text x="356" y="248" class="cardTitle">完成一道真实工序</text>
+  <rect x="360" y="272" width="70" height="50" rx="6" fill="#e4eee7" stroke="#547664"/>
+  <circle cx="464" cy="297" r="25" fill="#e7c5aa" stroke="#6c5749"/>
+  <path d="M440 319 q24 -18 48 0" fill="none" stroke="#39584c" stroke-width="6"/>
+  <text x="356" y="340" class="body">动作：加工与装配</text>
+  <text x="356" y="370" class="body">证据：批次与工序</text>
+  <text x="356" y="396" class="small">交给质检：同批次产品</text>
+
+  <text x="640" y="208" class="label">03 / 质检</text>
+  <text x="640" y="248" class="cardTitle">检验并确认放行</text>
+  <rect x="644" y="270" width="82" height="62" rx="6" fill="#fff" stroke="#6c5749" stroke-width="2"/>
+  <path d="M660 290 h48 M660 306 h34" stroke="#9eaaa3" stroke-width="4"/>
+  <circle cx="776" cy="300" r="24" fill="#e1eee5" stroke="#39584c" stroke-width="2"/>
+  <path d="M764 300 l9 9 17 -20" fill="none" stroke="#39584c" stroke-width="4"/>
+  <text x="640" y="340" class="body">动作：检查与判定</text>
+  <text x="640" y="370" class="body">证据：结果与放行</text>
+  <text x="640" y="396" class="small">交给售后：可交付状态</text>
+
+  <text x="924" y="208" class="label">04 / 售后</text>
+  <text x="924" y="248" class="cardTitle">安装、交付或响应</text>
+  <rect x="928" y="272" width="82" height="58" rx="6" fill="#f8e8e2" stroke="#a44732" stroke-width="2"/>
+  <path d="M944 330 v20 M994 330 v20" stroke="#a44732" stroke-width="4"/>
+  <circle cx="1056" cy="300" r="25" fill="#e7c5aa" stroke="#6c5749"/>
+  <path d="M1032 322 q24 -18 48 0" fill="none" stroke="#39584c" stroke-width="6"/>
+  <text x="924" y="352" class="body">动作：交付与确认</text>
+  <text x="924" y="380" class="body">证据：签收或服务记录</text>
+  <text x="924" y="402" class="small">回到观众：产品到了哪里</text>
+
+  <path d="M330 292 h-2 M614 292 h-2 M898 292 h-2" stroke="#a44732" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="552" y="146" width="176" height="40" rx="20" fill="#18231f"/>
+  <text x="640" y="173" text-anchor="middle" font-size="17" font-weight="700" fill="#fffdf8">同一对象 O-01</text>
+
+  <rect x="48" y="446" width="1184" height="136" rx="16" fill="#e4eee7" stroke="#547664"/>
+  <text x="72" y="480" class="label">决策门 / 不是“画面够不够”，而是“证据接不接得上”</text>
+  <text x="72" y="518" class="cardTitle">对象一致 → 交接可见 → 结果有证据</text>
+  <text x="72" y="550" class="body">三项都成立：按订单顺序剪；任一缺失：补拍、替换或删除，不用旁白补因果。</text>
+  <rect x="866" y="472" width="152" height="82" rx="10" fill="#fffdf8" stroke="#39584c"/>
+  <text x="942" y="505" text-anchor="middle" class="cardTitle">连续</text>
+  <text x="942" y="535" text-anchor="middle" class="body">进入粗剪</text>
+  <rect x="1042" y="472" width="166" height="82" rx="10" fill="#f8e8e2" stroke="#a44732"/>
+  <text x="1125" y="505" text-anchor="middle" class="cardTitle">断裂</text>
+  <text x="1125" y="535" text-anchor="middle" class="body">返回补证据</text>
+
+  <line x1="48" y1="620" x2="1232" y2="620" stroke="#c7c0b3"/>
+  <text x="48" y="656" class="label">CLAIM → OBJECT → HANDOFF → ACTION → EVIDENCE → DELIVERY</text>
+  <text x="1232" y="656" text-anchor="end" class="small">原创结构示意 · 非现场照片 · 不申报客户或效果数据</text>
 </svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" lang="zh-CN" role="img" aria-labelledby="title desc">
+  <title id="title">B-roll 决策图：把一句话拆成可见证据</title>
+  <desc id="desc">上方是一句关于每天五点出摊的示例原话，下方四个镜头卡依次展示闹钟、推车过门槛、蒸笼冒汽和手用旧秤，对应时间、动作、过程与细节。右侧说明每个名词的整体、局部、动作覆盖，以及动作前后十秒和每处三十秒环境声的要求。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101b2d"/>
+      <stop offset="1" stop-color="#07101e"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#233a50"/>
+      <stop offset="1" stop-color="#132438"/>
+    </linearGradient>
+    <marker id="arrowGold" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#f4b860"/>
+    </marker>
+    <style>
+      text{font-family:"Segoe UI","Microsoft YaHei",sans-serif;fill:#edf5fa}
+      .kicker{font-size:15px;letter-spacing:3px;fill:#67c7d4;font-weight:700}
+      .title{font-size:36px;font-weight:700}
+      .sub{font-size:17px;fill:#a9bdcc}
+      .label{font-size:16px;fill:#c6d7e2}
+      .small{font-size:14px;fill:#9fb5c5}
+      .gold{fill:#f4b860;font-weight:700}
+      .cyan{fill:#67c7d4;font-weight:700}
+      .panel{fill:#112237;stroke:#30465b;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect x="42" y="34" width="6" height="80" rx="3" fill="#f4b860"/>
+  <text x="68" y="59" class="kicker">TVCN / 纪实覆盖 / 原创示意</text>
+  <text x="68" y="104" class="title">B-roll：把一句话拆成看得见的证据</text>
+  <text x="68" y="136" class="sub">先标出具体名词与动作，再决定整体、局部和动作画面。</text>
+
+  <rect x="76" y="178" width="852" height="86" rx="14" fill="#172a3d" stroke="#f4b860" stroke-opacity=".55"/>
+  <text x="100" y="207" class="small">示例原话 / 不是受访者实测证言</text>
+  <text x="100" y="241" font-size="25" font-weight="700">“我五点出摊，先蒸第一笼，再用旧秤称。”</text>
+
+  <g>
+    <rect x="76" y="292" width="202" height="230" rx="14" fill="url(#card)" stroke="#456176"/>
+    <text x="98" y="322" class="gold">01 / 时间</text>
+    <rect x="112" y="350" width="130" height="92" rx="12" fill="#0b1726" stroke="#67c7d4" stroke-width="2"/>
+    <text x="177" y="407" text-anchor="middle" font-size="36" font-weight="700" fill="#67c7d4">05:00</text>
+    <path d="M121 472H234" stroke="#f4b860" stroke-width="3" marker-end="url(#arrowGold)"/>
+    <text x="177" y="500" text-anchor="middle" class="label">闹钟 / 手部动作</text>
+
+    <rect x="292" y="292" width="202" height="230" rx="14" fill="url(#card)" stroke="#456176"/>
+    <text x="314" y="322" class="gold">02 / 动作</text>
+    <circle cx="354" cy="441" r="29" fill="none" stroke="#67c7d4" stroke-width="5"/>
+    <circle cx="457" cy="441" r="29" fill="none" stroke="#67c7d4" stroke-width="5"/>
+    <path d="M354 414L407 384L457 414M383 384V450H433V384" fill="none" stroke="#dce7ed" stroke-width="4"/>
+    <path d="M318 398H372" stroke="#f4b860" stroke-width="3" marker-end="url(#arrowGold)"/>
+    <text x="393" y="500" text-anchor="middle" class="label">推车 / 过门槛</text>
+
+    <rect x="508" y="292" width="202" height="230" rx="14" fill="url(#card)" stroke="#456176"/>
+    <text x="530" y="322" class="gold">03 / 过程</text>
+    <path d="M552 413H666L651 461H567Z" fill="#23394d" stroke="#dce7ed" stroke-width="2"/>
+    <path d="M579 402Q568 377 589 360M609 402Q598 373 620 352M638 402Q628 379 649 365" fill="none" stroke="#67c7d4" stroke-width="4" stroke-linecap="round"/>
+    <path d="M548 377H670" stroke="#f4b860" stroke-width="4"/>
+    <text x="609" y="500" text-anchor="middle" class="label">蒸笼 / 揭盖</text>
+
+    <rect x="724" y="292" width="204" height="230" rx="14" fill="url(#card)" stroke="#456176"/>
+    <text x="746" y="322" class="gold">04 / 细节</text>
+    <path d="M755 439Q801 385 842 412L890 453L854 471L820 443L782 470L748 455Z" fill="#e8c8a4"/>
+    <path d="M807 401V365H868V421L841 439L807 422Z" fill="#23394d" stroke="#dce7ed" stroke-width="2"/>
+    <path d="M842 365Q875 363 875 392Q875 416 842 415" fill="none" stroke="#67c7d4" stroke-width="3"/>
+    <text x="826" y="500" text-anchor="middle" class="label">旧秤 / 双手</text>
+  </g>
+
+  <path d="M177 536V562H826V536" fill="none" stroke="#f4b860" stroke-width="2"/>
+  <path d="M177 562H826" stroke="#f4b860" stroke-width="4" marker-end="url(#arrowGold)"/>
+  <text x="502" y="590" text-anchor="middle" class="small">每个信息单元都要有能下刀的进点与出点</text>
+
+  <rect x="954" y="178" width="250" height="426" rx="16" class="panel"/>
+  <text x="978" y="214" class="kicker">覆盖与验收</text>
+  <text x="978" y="252" class="gold">每个名词三画面</text>
+  <circle cx="987" cy="280" r="5" fill="#67c7d4"/>
+  <text x="1003" y="286" class="label">整体：在哪里</text>
+  <circle cx="987" cy="313" r="5" fill="#67c7d4"/>
+  <text x="1003" y="319" class="label">局部：怎么做</text>
+  <circle cx="987" cy="346" r="5" fill="#67c7d4"/>
+  <text x="1003" y="352" class="label">动作：发生什么</text>
+  <line x1="978" y1="374" x2="1180" y2="374" stroke="#30465b"/>
+  <text x="978" y="406" class="gold">每条动作</text>
+  <text x="978" y="431" class="label">前 10 秒 + 后 10 秒</text>
+  <text x="978" y="454" class="small">完整版 + 局部版</text>
+  <line x1="978" y1="476" x2="1180" y2="476" stroke="#30465b"/>
+  <text x="978" y="508" class="gold">每个地点</text>
+  <text x="978" y="533" class="label">30 秒干净环境声</text>
+  <rect x="974" y="554" width="210" height="34" rx="8" fill="#0b1726"/>
+  <text x="1079" y="577" text-anchor="middle" class="cyan">离场前回放并补拍</text>
+
+  <rect x="76" y="650" width="1128" height="44" rx="10" fill="#14283a"/>
+  <text x="96" y="679" font-size="17">决策：能证明原话就保留；只能制造气氛就降级；会误导事实就删除。</text>
+  <text x="1184" y="679" text-anchor="end" class="gold">少而完整，胜过多而空</text>
+</svg>

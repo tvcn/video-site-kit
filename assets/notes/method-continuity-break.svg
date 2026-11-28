@@ -1,28 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="穿帮了">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / METHOD CARD</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">317 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="330" fill="#f3efe7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="68" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">穿帮了</tspan></text>
-<text x="72" y="424.8" fill="#f3efe7" fill-opacity=".62" font-family="ui-sans-serif,system-ui,sans-serif" font-size="24" letter-spacing="-.3"><tspan x="72" dy="0">Continuity Broke</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">METHOD-CONTINUITY-BREAK</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">现场手册 / FIELD NOTE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="连续性五栏修复流程">
+<rect width="1280" height="720" fill="#f4f1eb"/><rect width="1280" height="8" fill="#bf4f2a"/>
+<text x="54" y="54" font-family="sans-serif" font-size="14" fill="#bf4f2a" font-weight="700">TVCN / CONTINUITY / 01</text>
+<text x="54" y="108" font-family="Microsoft YaHei,sans-serif" font-size="34" font-weight="700" fill="#171513">先定共同时间，再对照五类状态</text>
+<rect x="54" y="148" width="360" height="216" rx="12" fill="#fffdf8" stroke="#171513"/>
+<text x="80" y="186" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#171513">基准：镜头03末帧</text>
+<text x="80" y="230" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#4e4942">右手握杯 · 杯把朝右</text>
+<text x="80" y="267" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#4e4942">左袖挽起 · 看向桌面</text>
+<text x="80" y="304" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#4e4942">共同故事时间：0.5秒</text>
+<text x="80" y="339" font-family="Microsoft YaHei,sans-serif" font-size="16" fill="#bf4f2a">末帧 + 状态照，不靠记忆</text>
+<rect x="460" y="148" width="360" height="216" rx="12" fill="#fffdf8" stroke="#bf4f2a" stroke-width="2"/>
+<text x="486" y="186" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#171513">后镜：镜头04首帧</text>
+<text x="486" y="230" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#4e4942">左手握杯 · 杯把朝左</text>
+<text x="486" y="267" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#4e4942">袖口放下 · 看向画右钥匙</text>
+<text x="486" y="304" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#4e4942">道具 / 服装：无理由变化</text>
+<text x="486" y="339" font-family="Microsoft YaHei,sans-serif" font-size="16" fill="#bf4f2a">视线：有明确任务，可保留</text>
+<rect x="866" y="148" width="360" height="216" rx="12" fill="#171513"/>
+<text x="892" y="186" font-family="Microsoft YaHei,sans-serif" font-size="22" font-weight="700" fill="#fffdf8">修复，不掩盖</text>
+<text x="892" y="230" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#fffdf8">1. 恢复杯子与袖口</text>
+<text x="892" y="267" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#fffdf8">2. 保留看钥匙的动作</text>
+<text x="892" y="304" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#fffdf8">3. 检查带入声音与切点</text>
+<text x="892" y="339" font-family="Microsoft YaHei,sans-serif" font-size="16" fill="#efb39d">一次只修一类冲突</text>
+<path d="M414 256 H454 M820 256 H860" stroke="#bf4f2a" stroke-width="3" fill="none"/>
+<text x="54" y="413" font-family="Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#171513">五栏逐项打钩</text>
+<rect x="54" y="434" width="1172" height="146" rx="12" fill="#fffdf8" stroke="#171513"/>
+<text x="80" y="478" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">动作</text><text x="258" y="478" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">道具</text><text x="436" y="478" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">服装</text><text x="614" y="478" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">视线</text><text x="792" y="478" font-family="Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#171513">声音</text>
+<text x="80" y="522" font-family="Microsoft YaHei,sans-serif" font-size="17" fill="#4e4942">方向与重心</text><text x="258" y="522" font-family="Microsoft YaHei,sans-serif" font-size="17" fill="#4e4942">手与方向</text><text x="436" y="522" font-family="Microsoft YaHei,sans-serif" font-size="17" fill="#4e4942">袖口与扣位</text><text x="614" y="522" font-family="Microsoft YaHei,sans-serif" font-size="17" fill="#4e4942">目标与因果</text><text x="792" y="522" font-family="Microsoft YaHei,sans-serif" font-size="17" fill="#4e4942">画外与底噪</text>
+<text x="80" y="556" font-family="Microsoft YaHei,sans-serif" font-size="16" fill="#bf4f2a">相同 / 合理变化 / 风险</text>
+<text x="54" y="633" font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#171513">最终验收：前镜—修复镜—后镜连播，画面与耳机同时通过</text>
+<text x="1226" y="684" text-anchor="end" font-family="Microsoft YaHei,sans-serif" font-size="14" fill="#6f675d">原创教学示意 · 非实拍</text>
 </svg>

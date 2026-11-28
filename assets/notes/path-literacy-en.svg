@@ -1,28 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Media Literacy">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / PATH</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">291 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="320" fill="#f3efe7" font-family="ui-sans-serif,system-ui,sans-serif" font-size="58" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">Media Literacy</tspan></text>
-<text x="72" y="406.96000000000004" fill="#f3efe7" fill-opacity=".62" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" letter-spacing="-.3"><tspan x="72" dy="0">媒介素养</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">PATH-LITERACY</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">FIELD NOTE / 现场手册</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Media Literacy: Seven Checks and Three Decisions</title>
+  <desc id="desc">Write the claim first, then check source, context, edit, interests, generation traces, chart and rights. The bottom exits allow use when critical evidence is closed, limited use when noncritical context is missing, and a hold when source, event or rights are critically unknown.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f5f1e8}.ink{fill:#191713}.muted{fill:#665f55}.accent{fill:#6a3f82}.card{fill:#fffdf8;stroke:#191713;stroke-opacity:.18}.line{stroke:#191713;stroke-opacity:.2;fill:none}.sans{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,monospace}.label{font-size:13px;font-weight:700;letter-spacing:1px}.body{font-size:14px}.small{font-size:13px}.head{font-size:22px;font-weight:700}.title{font-size:36px;font-weight:700}
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#6a3f82"/></marker>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <rect width="1280" height="9" fill="#6a3f82"/>
+  <text x="54" y="55" class="accent mono label">TVCN / MEDIA LITERACY / CLAIM BEFORE VERDICT</text>
+  <text x="54" y="107" class="ink sans title">Media literacy: seven checks, three decisions</text>
+  <text x="1226" y="105" text-anchor="end" class="muted sans body">One claim at a time: who · when · where · what action</text>
+  <line x1="54" y1="137" x2="1226" y2="137" class="line"/>
+
+  <g class="sans">
+    <rect x="54" y="160" width="1172" height="66" rx="12" fill="#191713"/>
+    <text x="80" y="188" fill="#d7c7df" class="mono label">START / WRITE THE CLAIM</text>
+    <text x="80" y="214" fill="#fffdf8" class="body">Replace “is this whole video real?” with one checkable event, then state how you intend to use it.</text>
+
+    <rect x="54" y="248" width="271" height="129" rx="12" class="card"/>
+    <text x="76" y="280" class="accent mono label">01 / SOURCE</text><text x="76" y="318" class="ink head">Source chain</text>
+    <text x="76" y="350" class="ink body"><tspan x="76">Account · time · earliest version</tspan><tspan x="76" dy="24">Original absent? Record unknown.</tspan></text>
+
+    <rect x="351" y="248" width="271" height="129" rx="12" class="card"/>
+    <text x="373" y="280" class="accent mono label">02 / CONTEXT</text><text x="373" y="318" class="ink head">Context</text>
+    <text x="373" y="350" class="ink body"><tspan x="373">Restore lines and actions</tspan><tspan x="373" dy="24">Compare title, music and captions</tspan></text>
+
+    <rect x="648" y="248" width="271" height="129" rx="12" class="card"/>
+    <text x="670" y="280" class="accent mono label">03 / EDIT</text><text x="670" y="318" class="ink head">Three edit points</text>
+    <text x="670" y="350" class="ink body"><tspan x="670">Action cut · sound cut · reaction shot</tspan><tspan x="670" dy="24">Record what each one omits</tspan></text>
+
+    <rect x="945" y="248" width="281" height="129" rx="12" class="card"/>
+    <text x="967" y="280" class="accent mono label">04 / INTERESTS</text><text x="967" y="318" class="ink head">Interests</text>
+    <text x="967" y="350" class="ink body"><tspan x="967">Ads · sponsorship · ownership</tspan><tspan x="967" dy="24">Not observed does not mean absent.</tspan></text>
+
+    <rect x="185" y="395" width="271" height="119" rx="12" class="card"/>
+    <text x="207" y="427" class="accent mono label">05 / GENERATION</text><text x="207" y="465" class="ink head">Generation traces</text>
+    <text x="207" y="497" class="ink body"><tspan x="207">Text · hands · reflections · physics</tspan><tspan x="207" dy="24">Texture checks are leads, not verdicts</tspan></text>
+
+    <rect x="505" y="395" width="271" height="119" rx="12" class="card"/>
+    <text x="527" y="427" class="accent mono label">06 / CHART</text><text x="527" y="465" class="ink head">Four chart fields</text>
+    <text x="527" y="497" class="ink body"><tspan x="527">Sample · period · denominator · axis</tspan><tspan x="527" dy="24">Correlation does not prove cause</tspan></text>
+
+    <rect x="825" y="395" width="271" height="119" rx="12" class="card"/>
+    <text x="847" y="427" class="accent mono label">07 / RIGHTS</text><text x="847" y="465" class="ink head">Five rights items</text>
+    <text x="847" y="497" class="ink body"><tspan x="847">Music · fonts · footage · likeness · location</tspan><tspan x="847" dy="24">Mark yes / no / unknown for each</tspan></text>
+  </g>
+  <g stroke="#6a3f82" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="327" y1="313" x2="348" y2="313"/><line x1="624" y1="313" x2="645" y2="313"/><line x1="921" y1="313" x2="942" y2="313"/>
+    <path d="M1086 378V386H320V392"/><path d="M1086 386H640V392"/><path d="M1086 386H960V392"/>
+  </g>
+
+  <text x="54" y="548" class="accent sans label">EXITS / DECISIONS COVER ONLY THE WRITTEN CLAIM AND RECORD GAPS PLUS A STOP POINT</text>
+  <g class="sans">
+    <rect x="54" y="566" width="371" height="91" rx="12" fill="#e4eee5" stroke="#365a40" stroke-opacity=".35"/>
+    <text x="78" y="601" fill="#27472f" class="head">Usable</text>
+    <text x="78" y="633" class="ink body"><tspan x="78">Critical evidence is closed; wording stays within it.</tspan><tspan x="78" dy="22">State source and scope.</tspan></text>
+
+    <rect x="454" y="566" width="371" height="91" rx="12" fill="#f4e8cc" stroke="#8c6822" stroke-opacity=".35"/>
+    <text x="478" y="601" fill="#795516" class="head">Limited use</text>
+    <text x="478" y="633" class="ink body"><tspan x="478">Only noncritical context is missing; narrow wording.</tspan><tspan x="478" dy="22">Remove unsupported causes and judgements.</tspan></text>
+
+    <rect x="855" y="566" width="371" height="91" rx="12" fill="#f1dddd" stroke="#923b3b" stroke-opacity=".35"/>
+    <text x="879" y="601" fill="#7d2f2f" class="head">On hold</text>
+    <text x="879" y="633" class="ink body"><tspan x="879">Source, event or rights has a critical unknown.</tspan><tspan x="879" dy="22">Do not share, invent a cause or publish.</tspan></text>
+  </g>
+  <line x1="54" y1="680" x2="1226" y2="680" class="line"/>
+  <text x="54" y="706" class="muted mono small">ORIGINAL TVCN DIAGRAM · NO SINGLE CHECK IS A TRUTH VERDICT</text>
+  <text x="1226" y="706" text-anchor="end" class="muted sans small">An anomaly opens a question; it is not a verdict</text>
 </svg>

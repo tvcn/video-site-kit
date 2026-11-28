@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">媒介素养四分支核查流程</title>
+  <desc id="desc">保存视频后分别检查来源、证据、情绪框架和转发链，最后决定采用、限定、披露或暂停。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f7fb}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.title{font:700 34px sans-serif;fill:#0f172a}.sub{font:400 19px sans-serif;fill:#475569}.head{font:700 23px sans-serif;fill:#0f172a}.body{font:400 18px sans-serif;fill:#334155}.accent{fill:#2563eb}.line{stroke:#64748b;stroke-width:3;fill:none}.small{font:700 17px sans-serif;fill:#1d4ed8}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <text x="64" y="66" class="title">媒介素养：先拆开，再判断</text>
+  <text x="64" y="102" class="sub">目标不是给整条视频盖章，而是限定每句说法能被证明到什么程度</text>
+  <rect x="64" y="145" width="240" height="112" rx="18" class="card"/>
+  <text x="88" y="188" class="head">保存发现现场</text>
+  <text x="88" y="221" class="body">链接 · 账号 ID · 时间</text>
+  <path d="M304 201 H382 V175 H436" class="line" marker-end="url(#arrow)"/>
+  <path d="M382 201 V337 H436" class="line" marker-end="url(#arrow)"/>
+  <path d="M382 201 V505 H436" class="line" marker-end="url(#arrow)"/>
+  <path d="M304 235 H352 V619 H436" class="line" marker-end="url(#arrow)"/>
+  <rect x="436" y="132" width="326" height="96" rx="16" class="card"/>
+  <text x="460" y="171" class="head">来源</text>
+  <text x="460" y="202" class="body">谁首发？原始文件在哪？</text>
+  <rect x="436" y="288" width="326" height="96" rx="16" class="card"/>
+  <text x="460" y="327" class="head">证据</text>
+  <text x="460" y="358" class="body">独立路径能证明什么？</text>
+  <rect x="436" y="444" width="326" height="96" rx="16" class="card"/>
+  <text x="460" y="483" class="head">情绪框架</text>
+  <text x="460" y="514" class="body">音乐、剪切、字幕何时加强？</text>
+  <rect x="436" y="600" width="326" height="76" rx="16" class="card"/>
+  <text x="460" y="633" class="head">转发链</text>
+  <text x="460" y="660" class="body">是否共用同一上游？</text>
+  <path d="M762 180 H824 V279 H886" class="line" marker-end="url(#arrow)"/>
+  <path d="M762 336 H886" class="line" marker-end="url(#arrow)"/>
+  <path d="M762 492 H824 V355 H886" class="line" marker-end="url(#arrow)"/>
+  <path d="M762 638 H824 V423 H886" class="line" marker-end="url(#arrow)"/>
+  <rect x="886" y="269" width="330" height="192" rx="18" fill="#e0edff" stroke="#2563eb" stroke-width="2"/>
+  <text x="912" y="310" class="head">分级结论</text>
+  <text x="912" y="347" class="body">已确认 / 部分确认</text>
+  <text x="912" y="379" class="body">无法确认 / 已推翻</text>
+  <text x="912" y="421" class="small">先写允许陈述的范围</text>
+  <path d="M1051 461 V510" class="line" marker-end="url(#arrow)"/>
+  <rect x="886" y="522" width="330" height="128" rx="18" class="card"/>
+  <text x="912" y="561" class="head">发布决定</text>
+  <text x="912" y="594" class="body">采用 · 限定 · 披露</text>
+  <text x="912" y="625" class="body">暂停转发 · 第二人复核</text>
+</svg>

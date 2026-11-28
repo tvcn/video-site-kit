@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Documentary short: turn change into a traceable evidence chain</title>
+  <desc id="desc">Six stages move from person to deadline and obstacle, consent, process coverage, evidence assembly and narration-free review. Three exit routes cover unrealized change, missing proof and unclear rights.</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#bf4f2a"/>
+  <text x="54" y="54" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / DOCUMENTARY / EVIDENCE CHAIN</text>
+  <text x="54" y="112" fill="#171513" font-family="Arial,sans-serif" font-size="38" font-weight="700">Do not explain life. Record a choice.</text>
+  <text x="54" y="150" fill="#6f675d" font-family="Arial,sans-serif" font-size="18">Person → constraint → consent → process → before/after proof → viewer retelling</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#bf4f2a"/></marker>
+  </defs>
+  <g font-family="Arial,sans-serif">
+    <rect x="54" y="194" width="176" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="76" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">01 / PERSON</text>
+    <text x="76" y="276" fill="#171513" font-size="22" font-weight="700">Find a person</text>
+    <text x="76" y="320" fill="#514b43" font-size="16"><tspan x="76" dy="0">Mid-decision</tspan><tspan x="76" dy="27">Visible task</tspan><tspan x="76" dy="27">Not memories only</tspan></text>
+
+    <rect x="254" y="194" width="176" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="276" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">02 / LIMIT</text>
+    <text x="276" y="276" fill="#171513" font-size="25" font-weight="700">Set limits</text>
+    <text x="276" y="320" fill="#514b43" font-size="16"><tspan x="276" dy="0">Real deadline</tspan><tspan x="276" dy="27">Real obstacle</tspan><tspan x="276" dy="27">Disprovable claim</tspan></text>
+
+    <rect x="454" y="194" width="176" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="476" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">03 / CONSENT</text>
+    <text x="476" y="276" fill="#171513" font-size="25" font-weight="700">Agree scope</text>
+    <text x="476" y="320" fill="#514b43" font-size="16"><tspan x="476" dy="0">Use and channels</tspan><tspan x="476" dy="27">Identifiable detail</tspan><tspan x="476" dy="27">Withdrawal route</tspan></text>
+
+    <rect x="654" y="194" width="176" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="676" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">04 / PROCESS</text>
+    <text x="676" y="276" fill="#171513" font-size="22" font-weight="700">Cover process</text>
+    <text x="676" y="320" fill="#514b43" font-size="16"><tspan x="676" dy="0">Action + reaction</tspan><tspan x="676" dy="27">Place + sound</tspan><tspan x="676" dy="27">Failure + retry</tspan></text>
+
+    <rect x="854" y="194" width="176" height="196" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="876" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">05 / PROOF</text>
+    <text x="876" y="276" fill="#171513" font-size="25" font-weight="700">Cut by proof</text>
+    <text x="876" y="320" fill="#514b43" font-size="15"><tspan x="876" dy="0">Start → obstacle</tspan><tspan x="876" dy="27">Choice → result</tspan><tspan x="876" dy="27">Interview adds detail</tspan></text>
+
+    <rect x="1054" y="194" width="172" height="196" rx="14" fill="#e9efe7" stroke="#47624f" stroke-width="2"/>
+    <text x="1076" y="230" fill="#47624f" font-family="Consolas,monospace" font-size="14" font-weight="700">06 / REVIEW</text>
+    <text x="1076" y="276" fill="#171513" font-size="25" font-weight="700">No narration</text>
+    <text x="1076" y="320" fill="#514b43" font-size="16"><tspan x="1076" dy="0">Where is change?</tspan><tspan x="1076" dy="27">What changed?</tspan><tspan x="1076" dy="27">Record exact words</tspan></text>
+
+    <line x1="230" y1="292" x2="248" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="430" y1="292" x2="448" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="630" y1="292" x2="648" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="830" y1="292" x2="848" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="1030" y1="292" x2="1048" y2="292" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="54" y="438" width="410" height="178" rx="14" fill="#171513"/>
+    <text x="78" y="474" fill="#f4f1eb" font-size="19" font-weight="700">The only acceptance question</text>
+    <text x="78" y="512" fill="#e8a18b" font-size="17">Can viewers locate change by timecode?</text>
+    <text x="78" y="548" fill="#f4f1eb" font-size="16"><tspan x="78" dy="0">Yes: check rights and safety next.</tspan><tspan x="78" dy="28">No: locate the gap; do not invent causality.</tspan></text>
+
+    <path d="M1140 390 V424 H1082" fill="none" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="500" y="438" width="222" height="178" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="524" y="474" fill="#bf4f2a" font-size="17" font-weight="700">No change observed</text>
+    <text x="524" y="512" fill="#171513" font-size="16"><tspan x="524" dy="0">Wait for a real task</tspan><tspan x="524" dy="28">Change subject</tspan><tspan x="524" dy="28">Or record not established</tspan></text>
+
+    <rect x="746" y="438" width="222" height="178" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="770" y="474" fill="#bf4f2a" font-size="17" font-weight="700">Insufficient proof</text>
+    <text x="770" y="512" fill="#171513" font-size="16"><tspan x="770" dy="0">Return to the daily log</tspan><tspan x="770" dy="28">Add real action and sound</tspan><tspan x="770" dy="28">Or narrow the claim</tspan></text>
+
+    <rect x="992" y="438" width="234" height="178" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="1016" y="474" fill="#bf4f2a" font-size="17" font-weight="700">Rights or safety unclear</text>
+    <text x="1016" y="512" fill="#171513" font-size="16"><tspan x="1016" dy="0">Stop filming or release</tspan><tspan x="1016" dy="28">Log withdrawal and impact</tspan><tspan x="1016" dy="28">Refer for proper review</tspan></text>
+  </g>
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".16"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Arial,sans-serif" font-size="14">Original TVCN process diagram · not footage, a client review or an audience test</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Arial,sans-serif" font-size="14">Prove the change before explaining it</text>
+</svg>

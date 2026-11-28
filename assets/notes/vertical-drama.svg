@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">竖屏短剧：30秒关系翻转与构图</title>
+  <desc id="desc">左侧竖屏把人脸放在上三分之一、手和道具放在下三分之一，并标出平台控件遮挡区。右侧六段30秒预算从目标、假答案、伏笔、升级走到翻转和余波；底部要求翻转改变控制关系。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111927"/><stop offset="1" stop-color="#080d15"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".35"/></filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g stroke="#edf2f8" stroke-opacity=".06"><path d="M64 0V720M1216 0V720M0 144H1280M0 650H1280"/></g>
+  <text x="72" y="52" fill="#d7a95f" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="15" font-weight="700" letter-spacing="3">TVCN / VERTICAL DRAMA / 30 SECONDS</text>
+  <text x="72" y="105" fill="#f4f0e8" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="40" font-weight="700">竖屏短剧：一次翻转，改变控制关系</text>
+  <text x="72" y="134" fill="#9facbc" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="16">FACE HIGH · HANDS LOW · ONE INFORMATION GAP</text>
+  <g filter="url(#shadow)">
+    <rect x="72" y="166" width="250" height="444" rx="24" fill="#0a1019" stroke="#52647a" stroke-width="2"/>
+    <rect x="86" y="182" width="222" height="394" rx="14" fill="#192535"/>
+    <path d="M86 313H308M86 448H308" stroke="#d7a95f" stroke-opacity=".28" stroke-dasharray="6 7"/>
+    <circle cx="197" cy="274" r="44" fill="#d7a95f"/>
+    <path d="M139 383q58-76 116 0v76H139Z" fill="#52647a"/>
+    <rect x="229" y="411" width="38" height="20" rx="5" fill="#69c9c1"/>
+    <path d="M178 365h38v66h-38Z" fill="#d7a95f" fill-opacity=".72"/>
+    <rect x="86" y="520" width="222" height="56" fill="#070c12" fill-opacity=".86"/>
+    <circle cx="112" cy="548" r="9" fill="#52647a"/><rect x="136" y="542" width="74" height="12" rx="6" fill="#52647a"/><circle cx="278" cy="548" r="9" fill="#52647a"/>
+    <text x="197" y="224" text-anchor="middle" fill="#f4f0e8" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="14" font-weight="700">脸：上三分之一</text>
+    <text x="197" y="486" text-anchor="middle" fill="#f0d19a" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="14" font-weight="700">手与道具：下三分之一</text>
+    <text x="197" y="602" text-anchor="middle" fill="#9facbc" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="11">控件区随当前预览变化</text>
+  </g>
+  <text x="372" y="178" fill="#d7a95f" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="14" font-weight="700" letter-spacing="2">30秒预算 / SCENE BUDGET</text>
+  <g font-family="Arial,'Microsoft YaHei',sans-serif">
+    <rect x="372" y="198" width="836" height="54" rx="10" fill="#151f2d" stroke="#35465b"/>
+    <rect x="392" y="260" width="836" height="54" rx="10" fill="#151f2d" stroke="#35465b"/>
+    <rect x="392" y="322" width="836" height="54" rx="10" fill="#151f2d" stroke="#35465b"/>
+    <rect x="392" y="384" width="836" height="54" rx="10" fill="#151f2d" stroke="#35465b"/>
+    <rect x="392" y="446" width="836" height="54" rx="10" fill="#d7a95f" fill-opacity=".15" stroke="#d7a95f" stroke-opacity=".6"/>
+    <rect x="392" y="508" width="836" height="54" rx="10" fill="#151f2d" stroke="#35465b"/>
+    <circle cx="417" cy="225" r="7" fill="#69c9c1"/><circle cx="417" cy="287" r="7" fill="#69c9c1"/><circle cx="417" cy="349" r="7" fill="#69c9c1"/><circle cx="417" cy="411" r="7" fill="#69c9c1"/><circle cx="417" cy="473" r="10" fill="#d7a95f"/><circle cx="417" cy="535" r="7" fill="#69c9c1"/>
+    <text x="444" y="231" fill="#f4f0e8" font-size="20" font-weight="700">0–3秒　目标与阻碍</text><text x="1178" y="231" text-anchor="end" fill="#9facbc" font-size="14">3s</text>
+    <text x="444" y="293" fill="#f4f0e8" font-size="20" font-weight="700">3–10秒　假答案</text><text x="1178" y="293" text-anchor="end" fill="#9facbc" font-size="14">7s</text>
+    <text x="444" y="355" fill="#f4f0e8" font-size="20" font-weight="700">10–14秒　伏笔：翻转依据已入画</text><text x="1178" y="355" text-anchor="end" fill="#9facbc" font-size="14">4s</text>
+    <text x="444" y="417" fill="#f4f0e8" font-size="20" font-weight="700">14–22秒　升级：发现正在发生</text><text x="1178" y="417" text-anchor="end" fill="#9facbc" font-size="14">8s</text>
+    <text x="444" y="479" fill="#f0d19a" font-size="20" font-weight="700">22–27秒　翻转：资源易手</text><text x="1178" y="479" text-anchor="end" fill="#f0d19a" font-size="14">5s</text>
+    <text x="444" y="541" fill="#f4f0e8" font-size="20" font-weight="700">27–30秒　余波：留下新问题</text><text x="1178" y="541" text-anchor="end" fill="#9facbc" font-size="14">3s</text>
+  </g>
+  <rect x="72" y="624" width="1136" height="42" rx="9" fill="#d7a95f" fill-opacity=".1" stroke="#d7a95f" stroke-opacity=".36"/>
+  <text x="96" y="651" fill="#f0d19a" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="15" font-weight="700">决策：翻转没有改变谁控制谁，就改动作，不加第二次反转。</text>
+  <text x="1208" y="693" text-anchor="end" fill="#728195" font-family="Arial,'Microsoft YaHei',sans-serif" font-size="12">TVCN 原创示意 · 不是实拍 · 2026-11-28</text>
+</svg>

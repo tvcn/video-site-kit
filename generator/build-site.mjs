@@ -78,9 +78,11 @@ fs.mkdirSync(outRoot, { recursive: true });
 const SITE = `https://${SITE_CFG.domain}`;
 const MAIN_SITE = 'https://tvcn.org';
 const OG_FALLBACK = 'assets/og-cover.png';
+const MEDIA_REGISTRY = JSON.parse(fs.readFileSync(path.join(root, 'assets/media/registry.json'), 'utf8'));
+const MEDIA_BY_ID = new Map(MEDIA_REGISTRY.assets.map((item) => [item.id, item]));
 const ASSET_VERSION = '20261127';
 const DATE_PUBLISHED = '2026-11-20';
-const DATE_MODIFIED = '2026-11-27';
+const DATE_MODIFIED = '2026-11-28';
 const AI_LEGACY_MAP = JSON.parse(fs.readFileSync(path.join(root, 'generator/data/ai-legacy-map.json'), 'utf8'));
 
 const TEMPLATE_IDS = ['talking-head-template','product-ad-template','documentary-template','brand-film-template','short-drama-template','vlog-template','news-template','tutorial-template','music-video-template','wedding-template','event-template','interview-template','corporate-video-template','sports-video-template','food-video-template','real-estate-video-template','fashion-beauty-video-template','live-podcast-template'];
@@ -409,22 +411,37 @@ function addAudioDemo(html, id, lang) {
 }
 function addFigureNature(html, lang) {
   const zh = lang === 'zh';
-  const note = zh ? '编辑示意图，不是本页实测照片。' : 'Editorial illustration, not a test photograph from this page.';
   return String(html).replace(/<figure([^>]*)>([\s\S]*?)<\/figure>/gi, (match, attrs, inner) => {
     if (/<(audio|video)\b/i.test(inner)) return match;
+    const id = attrs.match(/data-media-id="([^"]+)"/)?.[1];
+    const media = id ? MEDIA_BY_ID.get(id) : null;
+    const licensedPhoto = media?.kind === 'stock-photo';
+    const note = licensedPhoto
+      ? (zh ? '授权照片，仅作场景说明，不是本页实测。' : 'Licensed photograph for scene context, not a test performed here.')
+      : (zh ? '编辑示意图，不是本页实测照片。' : 'Editorial illustration, not a test photograph from this page.');
+    const credit = media
+      ? `<span class="media-credit">${esc(media[zh ? 'credit_zh' : 'credit_en'])}${/^https:\/\//i.test(media.license_url || '') ? ` · <a href="${esc(media.license_url)}" target="_blank" rel="noopener">${esc(media.license)}</a>` : ''}</span>`
+      : '';
     const labelled = /<figcaption[\s\S]*?<\/figcaption>/i.test(inner)
-      ? inner.replace(/(<figcaption[^>]*>)([\s\S]*?)(<\/figcaption>)/i, (m, open, text, close) => `${open}${text} <span class="fig-nature">${note}</span>${close}`)
-      : `${inner}<figcaption><span class="fig-nature">${note}</span></figcaption>`;
-    return `<figure${attrs} data-image-nature="editorial-illustration">${labelled}</figure>`;
+      ? inner.replace(/(<figcaption[^>]*>)([\s\S]*?)(<\/figcaption>)/i, (m, open, text, close) => `${open}${text} <span class="fig-nature">${note}</span>${credit}${close}`)
+      : `${inner}<figcaption><span class="fig-nature">${note}</span>${credit}</figcaption>`;
+    return `<figure${attrs} data-image-nature="${licensedPhoto ? 'licensed-photo' : 'editorial-illustration'}">${labelled}</figure>`;
   });
+}
+function insertBeforeBodyClose(html, payload) {
+  const output = String(html);
+  const at = Math.max(output.lastIndexOf('</article>'), output.lastIndexOf('</section>'));
+  return at >= 0 ? output.slice(0, at) + payload + output.slice(at) : output + payload;
 }
 function addCalculatorWidget(html, id, lang) {
   if (!CALCULATOR_IDS.includes(id)) return html;
   const widget = CALC_WIDGETS[lang] && CALC_WIDGETS[lang][id];
   if (!widget) return html;
+  const script = `<script src="${lang === 'en' ? '../../../' : '../../'}assets/calculators.js" defer></script>`;
   let output = String(html);
-  if (!output.includes(`data-calculator="${id}"`)) output = output.replace('</article>', `${widget}</article>`);
-  if (!output.includes('calculators.js')) output = output.replace('</article>', '<script src="/assets/calculators.js" defer></script></article>');
+  if (output.includes('<!-- CALCULATOR -->')) output = output.replace('<!-- CALCULATOR -->', `${widget}${script}`);
+  else if (!output.includes(`data-calculator="${id}"`)) output = insertBeforeBodyClose(output, `${widget}${script}`);
+  if (!output.includes('calculators.js')) output = insertBeforeBodyClose(output, script);
   return output;
 }
 function addExpansionSource(html, id, lang, site) {
@@ -468,10 +485,15 @@ function addRegionalNote(html, lang, site) {
 }
 function addMediaDisclosure(html, lang) {
   if (!/<(?:figure|img)\b/i.test(html)) return html;
+  const licensed = /data-image-nature="licensed-photo"/.test(html);
   const text = lang === 'en'
-    ? '<p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p>'
-    : '<p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p>';
-  return String(html).replace('</article>', `${text}</article>`);
+    ? (licensed
+      ? '<p class="media-disclosure"><strong>Image note.</strong> This page may contain licensed photographs for scene context and original explanatory diagrams. Photographs are not evidence of a test performed here, and diagrams are not measured results. Credits and licenses appear in the captions.</p>'
+      : '<p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p>')
+    : (licensed
+      ? '<p class="media-disclosure"><strong>图片说明</strong>：本页可能包含用于场景说明的授权照片和原创解释图。照片不是本页实测证据，图解也不是测量结果；作者与许可见图注。</p>'
+      : '<p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p>');
+  return insertBeforeBodyClose(html, text);
 }
 function readingUnits(html, lang) {
   const text = stripTags(String(html).replace(/<nav[\s\S]*?<\/nav>/gi, ' ').replace(/<aside[\s\S]*?<\/aside>/gi, ' '));
@@ -539,9 +561,13 @@ function reflowArticle(html, article, lang) {
   const bodyStart = output.indexOf('<article class="article-body">');
   const bodyEnd = bodyStart >= 0 ? output.indexOf('</article>', bodyStart) : -1;
   if (bodyEnd < 0) return output;
+  const bodyMarkup = output.slice(bodyStart, bodyEnd);
+  const coverSource = cover && cover[0].match(/\bsrc="([^"]+)"/i);
+  const coverFile = coverSource ? coverSource[1].split('/').pop() : '';
+  const duplicateCover = coverFile && bodyMarkup.includes(`/${coverFile}"`);
 
   let insert = '';
-  if (cover) insert += cover[0].replace('<figure class="article-media">', '<figure class="article-media inline-media">');
+  if (cover && !duplicateCover) insert += cover[0].replace('<figure class="article-media">', '<figure class="article-media inline-media">');
   insert += diagrams.join('');
   if (check) insert += check[0].replace('<div class="check-box">', '<div class="check-box check-box-after">');
   return output.slice(0, bodyEnd + '</article>'.length) + insert + output.slice(bodyEnd + '</article>'.length);

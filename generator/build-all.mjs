@@ -11,6 +11,8 @@ const runPy = (rel, args = []) => execFileSync('python', [path.join(root, rel), 
 // Markdown 是唯一内容源：每次构建先重建索引，再把正文渲染进页面片段缓存。
 runPy('generator/make-content-index.py');
 runPy('generator/sync-static-bodies.py');
+runPy('generator/audits/register-original-media.py');
+runPy('generator/audits/media-audit.py');
 
 for (const site of sites) {
   run('generator/build-site.mjs', [`--site=${site}`]);
@@ -25,8 +27,10 @@ execFileSync('python', [path.join(root, 'generator/ai6/qa_site.py'), '--site', p
 
 run('generator/qa-sites.mjs');
 run('generator/qa-links.mjs');
+runPy('generator/audits/media-audit.py', ['--rendered']);
 run('generator/audits/audit-inbound-links.mjs');
 runPy('generator/audits/audit-intent-clusters.py');
+runPy('generator/audits/content-utility-audit.py');
 
 const files = [];
 (function walk(dir) {

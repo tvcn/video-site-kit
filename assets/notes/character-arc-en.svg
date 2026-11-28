@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>Three-choice character arc diagram</title>
+  <desc>Under the same pressure to open on time, the character hides a fault, asks for help but conceals the cause and fails, then reveals the fault and repairs it together.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+  <style>
+    .bg{fill:#0f172a}.panel{fill:#17243b;stroke:#334766;stroke-width:2}.band{fill:#1e3352}.title{font:700 34px Arial,sans-serif;fill:#f8fafc}.sub{font:400 18px Arial,sans-serif;fill:#a9bad2}.h{font:700 22px Arial,sans-serif;fill:#f8fafc}.b{font:400 17px Arial,sans-serif;fill:#dbe7f5}.small{font:400 15px Arial,sans-serif;fill:#a9bad2}.accent{fill:#fbbf24}.teal{fill:#5eead4}.coral{fill:#fb7185}.line{stroke:#7dd3fc;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="62">Character arc: different choice, same pressure</text>
+  <text class="sub" x="64" y="100">Replace “becomes braver” with action, cost and changed states at the beginning and end.</text>
+  <rect class="band" x="64" y="140" width="1152" height="64" rx="16"/>
+  <text class="h" x="88" y="181">Repeated pressure: repair the key movement before opening</text>
+  <g>
+    <rect class="panel" x="64" y="240" width="368" height="310" rx="18"/>
+    <circle class="accent" cx="96" cy="276" r="10"/>
+    <text class="h" x="118" y="284">1 · Old habit</text>
+    <text class="b" x="88" y="340">Xiaoman reports gear noise</text>
+    <text class="b" x="88" y="380">Zhou closes the parts box</text>
+    <text class="b" x="88" y="420">Works alone; skips calibration</text>
+    <line x1="88" y1="447" x2="408" y2="447" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="88" y="482">Keeps face; loses client trust</text>
+    <text class="small" x="88" y="518">State: closed bench, no explanation</text>
+  </g>
+  <path class="line" d="M 438 395 L 450 395"/>
+  <g>
+    <rect class="panel" x="456" y="240" width="368" height="310" rx="18"/>
+    <circle class="coral" cx="488" cy="276" r="10"/>
+    <text class="h" x="510" y="284">2 · Attempt + failure</text>
+    <text class="b" x="480" y="340">Asks Xiaoman for help</text>
+    <text class="b" x="480" y="380">Claims he only needs light</text>
+    <text class="b" x="480" y="420">Concealment causes another error</text>
+    <line x1="480" y1="447" x2="800" y2="447" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="480" y="482">Loses time; retreats to sole control</text>
+    <text class="small" x="480" y="518">The old habit helps cause failure</text>
+  </g>
+  <path class="line" d="M 830 395 L 842 395"/>
+  <g>
+    <rect class="panel" x="848" y="240" width="368" height="310" rx="18"/>
+    <circle class="teal" cx="880" cy="276" r="10"/>
+    <text class="h" x="902" y="284">3 · Choice + cost</text>
+    <text class="b" x="872" y="340">Opens the parts box</text>
+    <text class="b" x="872" y="380">Draws crack; asks for lamp</text>
+    <text class="b" x="872" y="420">Shares fee; publishes repair record</text>
+    <line x1="872" y1="447" x2="1192" y2="447" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="872" y="482">Gives up the “never wrong” face</text>
+    <text class="small" x="872" y="518">State: shared bench, open record</text>
+  </g>
+  <rect class="panel" x="64" y="582" width="1152" height="82" rx="18"/>
+  <text class="h" x="88" y="618">Where to look, what to do</text>
+  <text class="b" x="390" y="618">Compare: cover part → show crack; sole bench → shared; blank → open record.</text>
+  <text class="small" x="390" y="646">Attitude alone is not an arc; action, position and cost must change.</text>
+</svg>

@@ -1,12 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Performance direction: rehearsal, notes, scale">
-<rect width="1280" height="720" fill="#f2eee6"/>
-<rect x="48" y="40" width="1184" height="640" fill="none" stroke="#d9d1c3" stroke-width="2"/>
-<text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">DEEP NOTE / TVCN</text>
-<text x="96" y="132" font-family="Georgia, serif" font-size="42" fill="#1e2a24">Performance direction: reh</text><text x="96" y="184" font-family="Georgia, serif" font-size="42" fill="#1e2a24">earsal, notes, scale</text>
-<text x="620" y="132" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">CONDITION → ACTION → ACCEPTANCE</text>
-<rect x="96" y="260" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">01  rehearsal</text><path d="M306 346 L306 380" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="380" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="432" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">02  notes-to-actor</text><path d="M306 466 L306 500" stroke="#9a3b2e" stroke-width="3"/><rect x="96" y="500" width="420" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="552" font-family="Arial, sans-serif" font-size="28" fill="#1e2a24">03  performance-scale</text>
-<text x="620" y="446" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">ONE VARIABLE AT A TIME</text>
-<text x="620" y="480" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">WRITE THE FAILURE DOWN</text>
-<text x="620" y="514" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">REPEAT WITH THE NEXT PERSON</text>
-<text x="96" y="646" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · FIELD NOTE · 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Performance direction: from objective to matched playback</title>
+  <desc id="desc">Four steps: write the objective and obstacle, block without lines, give one playable note, then replay under matched camera, lighting and prop conditions to keep or reject the change.</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#bf4f2a"/>
+  <text x="54" y="54" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / PERFORMANCE DIRECTION / 01</text>
+  <text x="54" y="112" fill="#171513" font-family="Arial,sans-serif" font-size="36" font-weight="700">Performance direction: make the next take visibly different</text>
+  <text x="54" y="150" fill="#6f675d" font-family="Arial,sans-serif" font-size="18">Objective → action → one note → matched playback</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#bf4f2a"/></marker>
+  </defs>
+  <g font-family="Arial,sans-serif">
+    <rect x="54" y="194" width="272" height="236" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="78" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">STEP 01</text>
+    <text x="78" y="276" fill="#171513" font-size="23" font-weight="700">Objective + obstacle</text>
+    <text x="78" y="320" fill="#514b43" font-size="17"><tspan x="78" dy="0">What does each want?</tspan><tspan x="78" dy="28">Who blocks whom?</tspan><tspan x="78" dy="28">Which action turns it?</tspan></text>
+
+    <rect x="354" y="194" width="272" height="236" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="378" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">STEP 02</text>
+    <text x="378" y="276" fill="#171513" font-size="25" font-weight="700">Block without lines</text>
+    <text x="378" y="320" fill="#514b43" font-size="17"><tspan x="378" dy="0">Mark start and end</tspan><tspan x="378" dy="28">Walk main actions only</tspan><tspan x="378" dy="28">Name the decision point</tspan></text>
+
+    <rect x="654" y="194" width="272" height="236" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="678" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">STEP 03</text>
+    <text x="678" y="276" fill="#171513" font-size="25" font-weight="700">Give one note</text>
+    <text x="678" y="320" fill="#514b43" font-size="17"><tspan x="678" dy="0">Objective + verb + target</tspan><tspan x="678" dy="28">Change one thing only</tspan><tspan x="678" dy="28">Actor repeats it back</tspan></text>
+
+    <rect x="954" y="194" width="272" height="236" rx="14" fill="#e9efe7" stroke="#47624f" stroke-width="2"/>
+    <text x="978" y="230" fill="#47624f" font-family="Consolas,monospace" font-size="14" font-weight="700">STEP 04</text>
+    <text x="978" y="276" fill="#171513" font-size="25" font-weight="700">Matched playback</text>
+    <text x="978" y="320" fill="#514b43" font-size="17"><tspan x="978" dy="0">Keep camera, light, props</tspan><tspan x="978" dy="28">Read action and reaction</tspan><tspan x="978" dy="28">Keep or reject</tspan></text>
+
+    <line x1="326" y1="312" x2="346" y2="312" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="626" y1="312" x2="646" y2="312" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="926" y1="312" x2="946" y2="312" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <text x="54" y="478" fill="#171513" font-size="20" font-weight="700">Choose from visible signals, not emotion adjectives</text>
+    <rect x="54" y="506" width="368" height="116" rx="12" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="78" y="546" fill="#bf4f2a" font-size="18" font-weight="700">Action fails</text>
+    <text x="78" y="584" fill="#171513" font-size="20" font-weight="700">Reblock action and prop path</text>
+
+    <rect x="456" y="506" width="368" height="116" rx="12" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="480" y="546" fill="#bf4f2a" font-size="18" font-weight="700">Note is unclear</text>
+    <text x="480" y="584" fill="#171513" font-size="22" font-weight="700">Rewrite the verb and stop point</text>
+
+    <rect x="858" y="506" width="368" height="116" rx="12" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="882" y="546" fill="#bf4f2a" font-size="18" font-weight="700">Playback shows no change</text>
+    <text x="882" y="584" fill="#171513" font-size="22" font-weight="700">Change shot scale or reject</text>
+  </g>
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".16"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Arial,sans-serif" font-size="14">Original TVCN process diagram · not a set photograph or actor evaluation</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Arial,sans-serif" font-size="14">Change one variable at a time</text>
 </svg>

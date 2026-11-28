@@ -1,28 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="You Only Have a Vague Idea">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / METHOD CARD</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">295 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="320" fill="#f3efe7" font-family="ui-sans-serif,system-ui,sans-serif" font-size="50" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">You Only Have a Vague Idea</tspan></text>
-<text x="72" y="398.0" fill="#f3efe7" fill-opacity=".62" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" letter-spacing="-.3"><tspan x="72" dy="0">只有一个模糊想法</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">METHOD-FIRST-IDEA</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">FIELD NOTE / 现场手册</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="Vague idea reduction flow">
+<rect width="1280" height="720" fill="#f4f1eb"/><rect width="1280" height="8" fill="#bf4f2a"/>
+<text x="54" y="54" font-family="sans-serif" font-size="14" fill="#bf4f2a" font-weight="700">TVCN / FIRST IDEA / 02</text>
+<text x="54" y="108" font-family="sans-serif" font-size="34" font-weight="700" fill="#171513">Reduce one vague notion until three shots explain it</text>
+<rect x="54" y="148" width="252" height="186" rx="12" fill="#171513"/>
+<text x="80" y="190" font-family="sans-serif" font-size="21" font-weight="700" fill="#fffdf8">Raw notion</text>
+<text x="80" y="242" font-family="sans-serif" font-size="22" fill="#fffdf8">She wants to keep</text><text x="80" y="277" font-family="sans-serif" font-size="22" fill="#fffdf8">the summer feeling</text>
+<text x="80" y="312" font-family="sans-serif" font-size="15" fill="#efb39d">“Feeling” is not filmable</text>
+<rect x="342" y="148" width="266" height="186" rx="12" fill="#fffdf8" stroke="#171513"/>
+<text x="366" y="190" font-family="sans-serif" font-size="21" font-weight="700" fill="#171513">Choose an object</text>
+<text x="366" y="242" font-family="sans-serif" font-size="20" fill="#4e4942">Xu Tang · blue cloth</text><text x="366" y="277" font-family="sans-serif" font-size="20" fill="#4e4942">Dry it before the rains</text>
+<text x="366" y="312" font-family="sans-serif" font-size="15" fill="#bf4f2a">Object + goal + moment</text>
+<rect x="644" y="148" width="266" height="186" rx="12" fill="#fffdf8" stroke="#171513"/>
+<text x="668" y="190" font-family="sans-serif" font-size="21" font-weight="700" fill="#171513">Add a hard obstacle</text>
+<text x="668" y="242" font-family="sans-serif" font-size="20" fill="#4e4942">Rain clouds lower</text><text x="668" y="277" font-family="sans-serif" font-size="20" fill="#4e4942">The chair keeps dripping</text>
+<text x="668" y="312" font-family="sans-serif" font-size="15" fill="#bf4f2a">Obstacle blocks the goal</text>
+<rect x="946" y="148" width="280" height="186" rx="12" fill="#fffdf8" stroke="#bf4f2a" stroke-width="2"/>
+<text x="970" y="190" font-family="sans-serif" font-size="21" font-weight="700" fill="#171513">Write the bypass action</text>
+<text x="970" y="242" font-family="sans-serif" font-size="20" fill="#4e4942">Push table to window</text><text x="970" y="277" font-family="sans-serif" font-size="20" fill="#4e4942">Open a narrow gap</text>
+<text x="970" y="312" font-family="sans-serif" font-size="15" fill="#bf4f2a">Verb + object + path</text>
+<path d="M306 241 H336 M608 241 H638 M910 241 H940" stroke="#bf4f2a" stroke-width="3" fill="none"/>
+<text x="54" y="391" font-family="sans-serif" font-size="20" font-weight="700" fill="#171513">Two-minute test: one cloth, three states</text>
+<rect x="54" y="418" width="372" height="172" rx="12" fill="#fffdf8" stroke="#171513"/>
+<text x="80" y="460" font-family="sans-serif" font-size="19" font-weight="700" fill="#bf4f2a">SHOT 1 · Establish</text><text x="80" y="508" font-family="sans-serif" font-size="20" fill="#171513">Wet cloth on the chair</text><text x="80" y="550" font-family="sans-serif" font-size="17" fill="#4e4942">Xu Tang knows it is not dry</text>
+<rect x="454" y="418" width="372" height="172" rx="12" fill="#fffdf8" stroke="#171513"/>
+<text x="480" y="460" font-family="sans-serif" font-size="19" font-weight="700" fill="#bf4f2a">SHOT 2 · Block</text><text x="480" y="508" font-family="sans-serif" font-size="20" fill="#171513">Drips + approaching rain</text><text x="480" y="550" font-family="sans-serif" font-size="17" fill="#4e4942">First drying attempt fails</text>
+<rect x="854" y="418" width="372" height="172" rx="12" fill="#171513"/>
+<text x="880" y="460" font-family="sans-serif" font-size="19" font-weight="700" fill="#efb39d">SHOT 3 · Change</text><text x="880" y="508" font-family="sans-serif" font-size="20" fill="#fffdf8">No drips by the window</text><text x="880" y="550" font-family="sans-serif" font-size="17" fill="#fffdf8">Changed state, not proof of dryness</text>
+<text x="54" y="640" font-family="sans-serif" font-size="19" fill="#171513">If three shots fail, delete words or change action; do not add more ideas.</text>
+<text x="1226" y="684" text-anchor="end" font-family="sans-serif" font-size="14" fill="#6f675d">Original teaching diagram · Not an audience test</text>
 </svg>

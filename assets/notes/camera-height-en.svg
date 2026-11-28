@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Camera height: measure eye level before offsetting</title>
+  <desc id="desc">A side view uses the subject's eye line as the baseline and marks low, level and high optical axes with height differences. The decisions call for a level baseline, one variable per test and remeasurement after posture changes.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#3d6d8a"/></marker>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#3d6d8a"/>
+  <text x="54" y="49" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#3d6d8a">TVCN / CAMERA HEIGHT / ORIGINAL DIAGRAM</text>
+  <text x="54" y="105" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700" fill="#171513">Camera height: measure eye level before offsetting</text>
+  <text x="54" y="141" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#6f675d">Compare the optical axis with eye height; camera-top height and apparent size are not complete answers.</text>
+
+  <rect x="54" y="171" width="1172" height="330" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <text x="80" y="204" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#6f675d">SIDE VIEW / Δh = optical-axis height − eye height</text>
+  <line x1="80" y1="475" x2="1200" y2="475" stroke="#171513" stroke-opacity=".35" stroke-width="2"/>
+  <text x="1198" y="462" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#6f675d">FLOOR REFERENCE</text>
+  <line x1="245" y1="323" x2="1130" y2="323" stroke="#b56e36" stroke-width="2" stroke-dasharray="9 7"/>
+  <text x="1120" y="312" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#9a572a">EYE LINE / Δh = 0</text>
+
+  <g>
+    <circle cx="978" cy="323" r="39" fill="#e8d2bd"/>
+    <path d="M938 394 Q978 365 1018 394 L1031 475 L925 475 Z" fill="#35596b"/>
+    <circle cx="1001" cy="316" r="4" fill="#171513"/>
+    <text x="1060" y="331" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#6f675d">Eyes define posture</text>
+    <text x="1060" y="355" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#6f675d">Remeasure after a move</text>
+  </g>
+
+  <g>
+    <path d="M298 433 L944 323" stroke="#3d6d8a" stroke-width="2" stroke-dasharray="5 6"/>
+    <rect x="210" y="411" width="86" height="49" rx="7" fill="#e2eff2" stroke="#3d6d8a" stroke-width="2"/>
+    <circle cx="287" cy="435" r="15" fill="#fffdf8" stroke="#3d6d8a" stroke-width="2"/>
+    <path d="M221 467 L221 475 M286 467 L286 475" stroke="#3d6d8a" stroke-width="3"/>
+    <text x="252" y="399" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#3d6d8a">LOW</text>
+    <text x="312" y="430" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#3d6d8a">Δh &lt; 0</text>
+    <text x="312" y="453" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#6f675d">Upward view</text>
+  </g>
+  <g>
+    <path d="M598 323 L939 323" stroke="#66735c" stroke-width="2"/>
+    <rect x="510" y="301" width="86" height="49" rx="7" fill="#e6e9df" stroke="#66735c" stroke-width="2"/>
+    <circle cx="587" cy="325" r="15" fill="#fffdf8" stroke="#66735c" stroke-width="2"/>
+    <path d="M521 357 L521 475 M586 357 L586 475" stroke="#66735c" stroke-width="3"/>
+    <text x="552" y="289" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#4f5d47">LEVEL BASELINE</text>
+    <text x="612" y="318" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#4f5d47">Δh = 0</text>
+    <text x="612" y="342" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#6f675d">Capture this first</text>
+  </g>
+  <g>
+    <path d="M914 213 L944 323" stroke="#b56e36" stroke-width="2" stroke-dasharray="5 6"/>
+    <rect x="826" y="191" width="86" height="49" rx="7" fill="#f6e8d8" stroke="#b56e36" stroke-width="2"/>
+    <circle cx="903" cy="215" r="15" fill="#fffdf8" stroke="#b56e36" stroke-width="2"/>
+    <path d="M837 247 L837 475 M902 247 L902 475" stroke="#b56e36" stroke-width="3"/>
+    <text x="868" y="179" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#9a572a">HIGH</text>
+    <text x="928" y="208" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#9a572a">Δh &gt; 0</text>
+    <text x="928" y="231" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#6f675d">Downward view</text>
+  </g>
+
+  <line x1="130" y1="435" x2="130" y2="323" stroke="#3d6d8a" stroke-width="2"/>
+  <path d="M123 435 L137 435 M123 323 L137 323" stroke="#3d6d8a" stroke-width="2"/>
+  <text x="116" y="383" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#3d6d8a">HEIGHT</text>
+  <text x="80" y="242" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#6f675d">Offset angle = arctan(Δh ÷ horizontal distance)</text>
+  <text x="80" y="268" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#9a572a">The angle records geometry; it does not predict emotion or apparent size</text>
+
+  <rect x="54" y="529" width="366" height="126" rx="12" fill="#e6e9df" stroke="#66735c"/>
+  <text x="78" y="562" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#4f5d47">STEP 01 / BASELINE</text>
+  <text x="78" y="595" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#171513">Capture the level baseline</text>
+  <text x="78" y="624" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#6f675d">Fix distance, lens, frame and posture</text>
+  <text x="78" y="645" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#4f5d47">Without a narrative task, stay level</text>
+
+  <rect x="457" y="529" width="366" height="126" rx="12" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="481" y="562" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#3d6d8a">STEP 02 / OFFSET</text>
+  <text x="481" y="595" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#171513">Change one variable at a time</text>
+  <text x="481" y="624" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#6f675d">Log height and distance changes separately</text>
+  <text x="481" y="645" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#3d6d8a">Play the baseline to test the offset's job</text>
+
+  <rect x="860" y="529" width="366" height="126" rx="12" fill="#f6e8d8" stroke="#b56e36"/>
+  <text x="884" y="562" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#9a572a">STEP 03 / ACTION</text>
+  <text x="884" y="595" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#171513">Remeasure after posture changes</text>
+  <text x="884" y="624" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#6f675d">Sitting, standing and stepping change eye height</text>
+  <text x="884" y="645" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#9a572a">Odd perspective? Return to the baseline</text>
+
+  <text x="54" y="694" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#6f675d">Original geometry teaching diagram · Recheck distance, angle and perspective in the actual shot</text>
+  <text x="1226" y="694" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#3d6d8a">MEASURE → BASELINE → OFFSET → VERIFY</text>
+</svg>

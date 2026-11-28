@@ -28,9 +28,9 @@ ARTICLE = re.compile(r'(<article class="article-body">)(.*?)(</article>)', re.S)
 SECTION_BODY = re.compile(r'(<section class="article-body">)(.*?)(</section>)', re.S)
 ASIDE = re.compile(r'<aside class="article-sources[^"]*"[^>]*>.*?</aside>', re.S)
 CHECK = re.compile(r'<div class="check-box[^"]*">.*?</div>', re.S)
-DIAGRAM = re.compile(r"<!-- DIAGRAM_START -->.*?<!-- DIAGRAM_END -->", re.S)
 BODY_OPEN = re.compile(r'<(article|section) class="article-body">')
 BOUNDARY = re.compile(r'<section>\s*<h2[^>]*>\s*(?:边界|Boundary)\s*</h2>.*?</section>\s*', re.S)
+DIAGRAM = re.compile(r"<!-- DIAGRAM_START -->.*?<!-- DIAGRAM_END -->", re.S)
 OUTER_SECTION = re.compile(r'<section[^>]*>\s*<h2[^>]*>(?P<h>.*?)</h2>.*?</section>\s*', re.S)
 H2 = re.compile(r'<h2[^>]*>(.*?)</h2>', re.S)
 SOURCES_START = "<!-- SOURCES_START -->"
@@ -155,6 +155,45 @@ def drop_extra_bodies(fragment: str) -> tuple[str, int]:
     return out, removed
 
 
+def drop_legacy_shell_diagram(fragment: str) -> tuple[str, bool]:
+    """新版正文已有媒体 ID 图解时，不再展示正文外可能过时的旧结构图。"""
+    span = body_span(fragment)
+    if not span:
+        return fragment, False
+    start, stop = span
+    if "data-media-id=" not in fragment[start:stop]:
+        return fragment, False
+    pattern = re.compile(r'<figure class="diagram"[^>]*>.*?</figure>\s*', re.S)
+    head, head_count = pattern.subn("", fragment[:start])
+    tail, tail_count = pattern.subn("", fragment[stop:])
+    return head + fragment[start:stop] + tail, bool(head_count + tail_count)
+
+
+def sync_article_credit(fragment: str, meta: dict) -> str:
+    match = re.search(r'<aside class="article-credit">.*?</aside>', fragment, re.S)
+    if not match:
+        return fragment
+    aside = match.group(0)
+    verified = str(meta.get("last_verified") or "").strip()
+    if verified:
+        aside = re.sub(r'(<div class="article-credit-head">.*?<span class="mono">).*?(</span>)', rf'\g<1>{verified}\2', aside, count=1, flags=re.S)
+    failures = str(meta.get("known_failures") or "").strip()
+    if failures:
+        aside = re.sub(r'(<div><b>(?:已知失败|Known failures|Known failure|KNOWN FAILURE)</b><p>).*?(</p></div>)', lambda m: m.group(1) + html_mod.escape(failures) + m.group(2), aside, count=1, flags=re.S)
+    return fragment[:match.start()] + aside + fragment[match.end():]
+
+
+def localize_cover_asset(fragment: str, image: str, lang: str) -> tuple[str, str]:
+    if lang != "en" or not image:
+        return fragment, image
+    source = Path(image)
+    localized = source.with_name(f"{source.stem}-en{source.suffix}")
+    if not (ROOT / "assets" / "notes" / localized.name).exists():
+        return fragment, image
+    fragment = fragment.replace(f'src="{image}"', f'src="{localized.as_posix()}"')
+    return fragment, localized.as_posix()
+
+
 def strip_tags(text: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", text or "")).strip()
 
@@ -185,25 +224,33 @@ def main() -> int:
         source_html = source_aside(source_md, str(meta.get("source_kind") or "experience"), lang)
         old = entry["html"]
         old_article = ARTICLE.search(old)
-        old_body = old_article.group(2) if old_article else ""
-        old_figures = re.findall(r'<figure class="[^"]*diagram[^"]*">.*?</figure>', old_body, re.S)
         body_html = render(body_md)
-        diagram_name = f"{item['slug']}-en.svg" if lang == "en" else f"{item['slug']}.svg"
-        asset_prefix = "../../../assets/notes/" if lang == "en" else "../../assets/notes/"
-        body_html = re.sub(
-            rf'src="/images/diagrams/{lang}/[^"]+"',
-            f'src="{asset_prefix}{diagram_name}"',
-            body_html,
-        )
-        if '<figure class="diagram">' in old:
-            body_html2 = DIAGRAM.sub("", body_html).strip()
-            if body_html2 != body_html:
-                log["diagram_removed"] += 1
-            body_html = body_html2
-        if old_figures:
-            body_html = re.sub(r'<figure class="[^"]*diagram[^"]*">.*?</figure>', '', body_html, flags=re.S).rstrip()
-            body_html += "\n" + "\n".join(old_figures)
-            log["figures_preserved"] = log.get("figures_preserved", 0) + len(old_figures)
+
+        def rewrite_diagram(match):
+            diagram_lang, filename = match.group(1), match.group(2)
+            source = Path(filename)
+            suffix = "-en" if diagram_lang == "en" else ""
+            extension = source.suffix
+            svg_target = ROOT / "assets" / "notes" / f"{source.stem}{suffix}.svg"
+            if extension.lower() != ".svg" and svg_target.exists():
+                extension = ".svg"
+            asset_name = f"{source.stem}{suffix}{extension}"
+            asset_prefix = "../../../assets/notes/" if diagram_lang == "en" else "../../assets/notes/"
+            return f'src="{asset_prefix}{asset_name}"'
+
+        body_html = re.sub(r'src="/images/diagrams/(zh|en)/([^"]+)"', rewrite_diagram, body_html)
+        if 'data-media-id=' not in body_html:
+            old_body = old_article.group(2) if old_article else ""
+            old_figures = re.findall(r'<figure class="[^"]*diagram[^"]*">.*?</figure>', old_body, re.S)
+            if '<figure class="diagram">' in old:
+                body_html2 = DIAGRAM.sub("", body_html).strip()
+                if body_html2 != body_html:
+                    log["diagram_removed"] += 1
+                body_html = body_html2
+            if old_figures:
+                body_html = re.sub(r'<figure class="[^"]*diagram[^"]*">.*?</figure>', '', body_html, flags=re.S).rstrip()
+                body_html += "\n" + "\n".join(old_figures)
+                log["figures_preserved"] = log.get("figures_preserved", 0) + len(old_figures)
         if ARTICLE.search(old):
             old = ARTICLE.sub(lambda mm: mm.group(1) + body_html + mm.group(3), old, count=1)
         elif SECTION_BODY.search(old):
@@ -241,13 +288,21 @@ def main() -> int:
         old, extra = drop_extra_bodies(old)
         if extra:
             log["extra_bodies_removed"] = log.get("extra_bodies_removed", 0) + extra
+        old, legacy_diagram = drop_legacy_shell_diagram(old)
+        if legacy_diagram:
+            log["legacy_shell_diagrams_removed"] = log.get("legacy_shell_diagrams_removed", 0) + 1
+        old = sync_article_credit(old, meta)
+        old, entry["image"] = localize_cover_asset(old, str(entry.get("image") or ""), lang)
         entry["html"] = old
+        summary = str(meta.get("summary") or "").strip()
+        if summary:
+            entry["summary"] = summary
         log["pages"] += 1
     data["meta"]["articles"] = sum(1 for item in index["items"] if item.get("lang") == "zh")
     data["meta"]["deep_pairs"] = sum(1 for item in index["items"] if item.get("lang") == "zh" and item.get("depth") == "deep")
     data["meta"]["documents"] = len(index["items"])
     data["meta"]["deep"] = data["meta"]["deep_pairs"]
-    data["meta"]["generated"] = "2026-11-27"
+    data["meta"]["generated"] = "2026-11-28"
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     LOG_PATH.write_text(json.dumps(log, ensure_ascii=False, indent=2), encoding="utf-8")
     print("synced", log["pages"], "pages; source", log["with_source"], "diagram removed", log["diagram_removed"],

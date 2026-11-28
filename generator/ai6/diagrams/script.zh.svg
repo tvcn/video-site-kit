@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">剧本任务关系图：从 logline 到可验收分镜</title>
+  <desc id="desc">四要素 logline 决定五个时间段，五段节拍拆成十六个镜头，再经过台词计时、九十秒核算和边界验收，把同一份剧本记录交给分镜。时长是任务分配，不是模型实测。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#8fe3c2"/></marker>
+    <style>
+      .bg{fill:#0d1513}.panel{fill:#15211e;stroke:#2e443d}.card{fill:#182823;stroke:#3b5b50}.accent{fill:#8fe3c2}.muted{fill:#a8bdb5}.text{fill:#f2f6f4}.small{font-size:15px}.body{font-size:18px}.label{font-size:14px;font-weight:700;letter-spacing:2px}.title{font-size:34px;font-weight:700}.sub{font-size:18px}.flow{fill:none;stroke:#8fe3c2;stroke-width:3;marker-end:url(#arrow)}text{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="label accent" x="56" y="48">DRAMA SCRIPT / 任务关系</text>
+  <text class="title text" x="56" y="94">一句 logline，如何变成 90 秒可拍剧本</text>
+  <text class="sub muted" x="56" y="130">先锁故事事实，再拆镜头；计时与验收通过后，才把记录交给分镜。</text>
+
+  <rect class="card" x="56" y="174" width="214" height="204" rx="16"/>
+  <text class="label accent" x="78" y="207">01 / 故事输入</text>
+  <text class="body text" x="78" y="246">四要素 logline</text>
+  <text class="small muted" x="78" y="281">谁想要什么</text>
+  <text class="small muted" x="78" y="308">谁或什么阻挡</text>
+  <text class="small muted" x="78" y="335">失败会失去什么</text>
+
+  <path class="flow" d="M274 276 H292"/>
+  <rect class="card" x="298" y="174" width="214" height="204" rx="16"/>
+  <text class="label accent" x="320" y="207">02 / 信息顺序</text>
+  <text class="body text" x="320" y="246">五段节拍</text>
+  <text class="small muted" x="320" y="281">0–5 秒 · 钩子</text>
+  <text class="small muted" x="320" y="308">5–20 秒 · 设定</text>
+  <text class="small muted" x="320" y="335">20–60 秒 · 冲突</text>
+  <text class="small muted" x="320" y="362">60–90 秒 · 转折与悬念</text>
+
+  <path class="flow" d="M516 276 H534"/>
+  <rect class="card" x="540" y="174" width="214" height="204" rx="16"/>
+  <text class="label accent" x="562" y="207">03 / 拍摄单元</text>
+  <text class="body text" x="562" y="246">16 行镜头草案</text>
+  <text class="small muted" x="562" y="281">S01–S16 连续编号</text>
+  <text class="small muted" x="562" y="308">一行一个主动作</text>
+  <text class="small muted" x="562" y="335">台词写“无”或原句</text>
+  <text class="small muted" x="562" y="362">镜头分配 2/2/6/3/3</text>
+
+  <path class="flow" d="M758 276 H776"/>
+  <rect class="card" x="782" y="174" width="214" height="204" rx="16"/>
+  <text class="label accent" x="804" y="207">04 / 时间核算</text>
+  <text class="body text" x="804" y="246">台词与动作计时</text>
+  <text class="small muted" x="804" y="281">逐句估算朗读</text>
+  <text class="small muted" x="804" y="308">单独留动作与停顿</text>
+  <text class="small muted" x="804" y="335">Σ duration = 90 秒</text>
+  <text class="small muted" x="804" y="362">start/end 首尾相接</text>
+
+  <path class="flow" d="M1000 276 H1018"/>
+  <rect class="card" x="1024" y="174" width="200" height="204" rx="16"/>
+  <text class="label accent" x="1046" y="207">05 / 交付</text>
+  <text class="body text" x="1046" y="246">script-record</text>
+  <text class="small muted" x="1046" y="281">版本与改动原因</text>
+  <text class="small muted" x="1046" y="308">验收清单全通过</text>
+  <text class="small muted" x="1046" y="335">事实表不冲突</text>
+  <text class="small muted" x="1046" y="362">交给分镜页</text>
+
+  <text class="label accent" x="56" y="432">验收闸门 / 任一不过，留在剧本页修改</text>
+  <rect class="panel" x="56" y="454" width="274" height="122" rx="14"/>
+  <text class="body text" x="78" y="490">时间可复算</text>
+  <text class="small muted" x="78" y="522">16 行连续无跳号</text>
+  <text class="small muted" x="78" y="549">总时长正好 90 秒</text>
+
+  <rect class="panel" x="354" y="454" width="274" height="122" rx="14"/>
+  <text class="body text" x="376" y="490">对白可朗读</text>
+  <text class="small muted" x="376" y="522">目标 8–15 字</text>
+  <text class="small muted" x="376" y="549">动作与停顿不超时</text>
+
+  <rect class="panel" x="652" y="454" width="274" height="122" rx="14"/>
+  <text class="body text" x="674" y="490">故事可拍</text>
+  <text class="small muted" x="674" y="522">2 角色 / 1 场景 / 1 道具</text>
+  <text class="small muted" x="674" y="549">复杂动作已有替代</text>
+
+  <rect class="panel" x="950" y="454" width="274" height="122" rx="14"/>
+  <text class="body text" x="972" y="490">结尾唯一</text>
+  <text class="small muted" x="972" y="522">只揭露一个证据</text>
+  <text class="small muted" x="972" y="549">只留一个未解问题</text>
+
+  <path d="M56 614 H1224" stroke="#2e443d" stroke-width="2"/>
+  <text class="small muted" x="56" y="651">关系要点：logline 约束因果，节拍约束顺序，镜头约束动作，计时约束可执行性，验收约束交付。</text>
+  <text class="small muted" x="56" y="680">图为任务示意；人物、对白和时长分配均为教学例，不代表模型实测或客户数据。</text>
+</svg>

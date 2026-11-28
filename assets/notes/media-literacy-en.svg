@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Four-branch media-literacy check</title>
+  <desc id="desc">After saving a video, check provenance, evidence, emotional framing and the repost chain before deciding to use, narrow, disclose or pause.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f7fb}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.title{font:700 34px sans-serif;fill:#0f172a}.sub{font:400 19px sans-serif;fill:#475569}.head{font:700 23px sans-serif;fill:#0f172a}.body{font:400 18px sans-serif;fill:#334155}.line{stroke:#64748b;stroke-width:3;fill:none}.small{font:700 17px sans-serif;fill:#1d4ed8}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <text x="64" y="66" class="title">Media literacy: split before judging</text>
+  <text x="64" y="102" class="sub">Limit each claim to what the evidence can prove; do not stamp the whole video</text>
+  <rect x="64" y="145" width="240" height="112" rx="18" class="card"/>
+  <text x="88" y="188" class="head">Save context</text>
+  <text x="88" y="221" class="body">Link · account ID · time</text>
+  <path d="M304 201 H382 V175 H436" class="line" marker-end="url(#arrow)"/>
+  <path d="M382 201 V337 H436" class="line" marker-end="url(#arrow)"/>
+  <path d="M382 201 V505 H436" class="line" marker-end="url(#arrow)"/>
+  <path d="M304 235 H352 V619 H436" class="line" marker-end="url(#arrow)"/>
+  <rect x="436" y="132" width="326" height="96" rx="16" class="card"/>
+  <text x="460" y="171" class="head">Provenance</text>
+  <text x="460" y="202" class="body">Who posted first? Original?</text>
+  <rect x="436" y="288" width="326" height="96" rx="16" class="card"/>
+  <text x="460" y="327" class="head">Evidence</text>
+  <text x="460" y="358" class="body">Independent evidence: proved?</text>
+  <rect x="436" y="444" width="326" height="96" rx="16" class="card"/>
+  <text x="460" y="483" class="head">Emotional framing</text>
+  <text x="460" y="514" class="body">Where do music and cuts push?</text>
+  <rect x="436" y="600" width="326" height="76" rx="16" class="card"/>
+  <text x="460" y="633" class="head">Repost chain</text>
+  <text x="460" y="660" class="body">Do copies share one upstream?</text>
+  <path d="M762 180 H824 V279 H886" class="line" marker-end="url(#arrow)"/>
+  <path d="M762 336 H886" class="line" marker-end="url(#arrow)"/>
+  <path d="M762 492 H824 V355 H886" class="line" marker-end="url(#arrow)"/>
+  <path d="M762 638 H824 V423 H886" class="line" marker-end="url(#arrow)"/>
+  <rect x="886" y="269" width="330" height="192" rx="18" fill="#e0edff" stroke="#2563eb" stroke-width="2"/>
+  <text x="912" y="310" class="head">Graded conclusion</text>
+  <text x="912" y="347" class="body">Confirmed / partly confirmed</text>
+  <text x="912" y="379" class="body">Unconfirmed / refuted</text>
+  <text x="912" y="421" class="small">Define the permitted statement first</text>
+  <path d="M1051 461 V510" class="line" marker-end="url(#arrow)"/>
+  <rect x="886" y="522" width="330" height="128" rx="18" class="card"/>
+  <text x="912" y="561" class="head">Publishing decision</text>
+  <text x="912" y="594" class="body">Use · narrow · disclose</text>
+  <text x="912" y="625" class="body">Pause sharing · second review</text>
+</svg>

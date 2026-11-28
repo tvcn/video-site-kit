@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Exposure decision: lock motion, meter, then set sensitivity</title>
+  <desc id="desc">Five steps: lock frame rate and shutter, meter subject, highlight and shadow, choose aperture for depth, use ND or fill to control contrast, then set ISO and verify playback. Lower branches show fixes for clipping, smear and shadow noise.</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#bf4f2a"/>
+  <text x="54" y="54" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2">TVCN / EXPOSURE / DECISION FLOW</text>
+  <text x="54" y="112" fill="#171513" font-family="Arial,sans-serif" font-size="38" font-weight="700">Exposure is not three equal knobs</text>
+  <text x="54" y="150" fill="#6f675d" font-family="Arial,sans-serif" font-size="18">Lock motion → meter → aperture for depth → ND or fill for contrast → ISO last</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#bf4f2a"/></marker>
+  </defs>
+  <g font-family="Arial,sans-serif">
+    <rect x="54" y="194" width="214" height="220" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="76" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">01 / MOTION</text>
+    <text x="76" y="276" fill="#171513" font-size="25" font-weight="700">Lock motion</text>
+    <text x="76" y="320" fill="#514b43" font-size="16"><tspan x="76" dy="0">Frame rate + shutter</tspan><tspan x="76" dy="27">180° is a start</tspan><tspan x="76" dy="27">Test light flicker</tspan></text>
+
+    <rect x="294" y="194" width="214" height="220" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="316" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">02 / METER</text>
+    <text x="316" y="276" fill="#171513" font-size="25" font-weight="700">Meter three</text>
+    <text x="316" y="320" fill="#514b43" font-size="16"><tspan x="316" dy="0">Main midtone</tspan><tspan x="316" dy="27">Important highlight</tspan><tspan x="316" dy="27">Visible shadow</tspan></text>
+
+    <rect x="534" y="194" width="214" height="220" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="556" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">03 / DEPTH</text>
+    <text x="556" y="276" fill="#171513" font-size="25" font-weight="700">Set aperture</text>
+    <text x="556" y="320" fill="#514b43" font-size="16"><tspan x="556" dy="0">Serve depth first</tspan><tspan x="556" dy="27">Use lens T-stops</tspan><tspan x="556" dy="27">Log lens + distance</tspan></text>
+
+    <rect x="774" y="194" width="214" height="220" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="796" y="230" fill="#bf4f2a" font-family="Consolas,monospace" font-size="14" font-weight="700">04 / CONTRAST</text>
+    <text x="796" y="276" fill="#171513" font-size="23" font-weight="700">ND or fill</text>
+    <text x="796" y="320" fill="#514b43" font-size="16"><tspan x="796" dy="0">ND removes excess</tspan><tspan x="796" dy="27">Fill opens shadows</tspan><tspan x="796" dy="27">Flags reduce contrast</tspan></text>
+
+    <rect x="1014" y="194" width="212" height="220" rx="14" fill="#e9efe7" stroke="#47624f" stroke-width="2"/>
+    <text x="1036" y="230" fill="#47624f" font-family="Consolas,monospace" font-size="14" font-weight="700">05 / VERIFY</text>
+    <text x="1036" y="276" fill="#171513" font-size="25" font-weight="700">ISO last</text>
+    <text x="1036" y="320" fill="#514b43" font-size="16"><tspan x="1036" dy="0">Set base sensitivity</tspan><tspan x="1036" dy="27">Play 10 seconds</tspan><tspan x="1036" dy="27">Log one variable</tspan></text>
+
+    <line x1="268" y1="304" x2="286" y2="304" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="508" y1="304" x2="526" y2="304" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="748" y1="304" x2="766" y2="304" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+    <line x1="988" y1="304" x2="1006" y2="304" stroke="#bf4f2a" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="54" y="464" width="770" height="174" rx="14" fill="#fffdf8" stroke="#d8d0c4" stroke-width="2"/>
+    <text x="78" y="502" fill="#171513" font-size="19" font-weight="700">When playback shows a symptom, return to its stage</text>
+    <text x="78" y="542" fill="#bf4f2a" font-size="17" font-weight="700">Clipping</text>
+    <text x="216" y="542" fill="#171513" font-size="17">Add ND, dim the highlight or flag the window</text>
+    <text x="78" y="578" fill="#bf4f2a" font-size="17" font-weight="700">Smear</text>
+    <text x="216" y="578" fill="#171513" font-size="17">Restore shutter; use light, not shutter, to control exposure</text>
+    <text x="78" y="614" fill="#bf4f2a" font-size="17" font-weight="700">Shadow noise</text>
+    <text x="216" y="614" fill="#171513" font-size="17">Add fill or change base sensitivity, then replay</text>
+
+    <rect x="854" y="464" width="372" height="174" rx="14" fill="#171513"/>
+    <text x="878" y="502" fill="#f4f1eb" font-size="18" font-weight="700">Account in stops, not screen guesses</text>
+    <text x="878" y="540" fill="#f4f1eb" font-family="Consolas,monospace" font-size="16">exposure change =</text>
+    <text x="878" y="570" fill="#f4f1eb" font-family="Consolas,monospace" font-size="16">aperture + shutter + ISO/EI</text>
+    <text x="878" y="600" fill="#e8a18b" font-family="Consolas,monospace" font-size="16">− ND stops</text>
+    <text x="878" y="626" fill="#c9c1b5" font-family="Arial,sans-serif" font-size="13">Positive means more light</text>
+  </g>
+  <line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".16"/>
+  <text x="54" y="686" fill="#6f675d" font-family="Arial,sans-serif" font-size="14">Original TVCN process diagram · not a location photograph or stop-by-stop test</text>
+  <text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Arial,sans-serif" font-size="14">Verify on the target viewing chain</text>
+</svg>

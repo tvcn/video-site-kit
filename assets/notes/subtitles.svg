@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">字幕制作：先意思，后速度与位置</title>
+  <desc id="desc">字幕从锁定母版和计数规则开始，保留语义骨架，按意思断行并计算停留速度；读不完时依次压缩、拆分或利用停顿，不缩小字号，最后在目标播放器验证。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111b30"/>
+      <stop offset="1" stop-color="#080f1d"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#78d5ff"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1140" cy="110" r="190" fill="#1b3552" opacity="0.4"/>
+  <text x="64" y="60" fill="#78d5ff" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">SUBTITLES / READING WORKFLOW</text>
+  <text x="64" y="110" fill="#f5f8ff" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700">字幕制作：先意思，后速度与位置</text>
+  <text x="64" y="144" fill="#a9bad0" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="18">每条字幕只承担一个可读单元；名字、数字、否定词不能丢。</text>
+
+  <g font-family="Arial, 'Microsoft YaHei', sans-serif">
+    <rect x="64" y="184" width="256" height="142" rx="16" fill="#192a43" stroke="#365473"/>
+    <text x="88" y="218" fill="#78d5ff" font-size="14" font-weight="700">01 / LOCK</text>
+    <text x="88" y="254" fill="#f5f8ff" font-size="23" font-weight="700">母版与规则</text>
+    <text x="88" y="286" fill="#b9c8db" font-size="17">版本 · 时间基准 · 计数法</text>
+    <line x1="326" y1="255" x2="354" y2="255" stroke="#78d5ff" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="364" y="184" width="256" height="142" rx="16" fill="#192a43" stroke="#365473"/>
+    <text x="388" y="218" fill="#78d5ff" font-size="14" font-weight="700">02 / MEANING</text>
+    <text x="388" y="254" fill="#f5f8ff" font-size="23" font-weight="700">保留语义骨架</text>
+    <text x="388" y="286" fill="#b9c8db" font-size="17">名字 · 数字 · 否定 · 说话人</text>
+    <line x1="626" y1="255" x2="654" y2="255" stroke="#78d5ff" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="664" y="184" width="256" height="142" rx="16" fill="#192a43" stroke="#365473"/>
+    <text x="688" y="218" fill="#78d5ff" font-size="14" font-weight="700">03 / BREAK</text>
+    <text x="688" y="254" fill="#f5f8ff" font-size="23" font-weight="700">按意思断行</text>
+    <text x="688" y="286" fill="#b9c8db" font-size="17">从句 · 转折 · 完整词组</text>
+    <line x1="926" y1="255" x2="954" y2="255" stroke="#78d5ff" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="964" y="184" width="252" height="142" rx="16" fill="#153b3b" stroke="#3f8c83"/>
+    <text x="988" y="218" fill="#6ee7c8" font-size="14" font-weight="700">04 / TIME</text>
+    <text x="988" y="254" fill="#f5f8ff" font-size="23" font-weight="700">计算停留速度</text>
+    <text x="988" y="286" fill="#b9c8db" font-size="17">字符数 ÷ 显示秒数</text>
+
+    <line x1="1090" y1="330" x2="1090" y2="354" stroke="#78d5ff" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="826" y="364" width="390" height="64" rx="32" fill="#f4c76a"/>
+    <text x="1021" y="405" text-anchor="middle" fill="#101827" font-size="22" font-weight="700">读不完？按顺序改，不缩小字号</text>
+    <line x1="826" y1="396" x2="782" y2="396" stroke="#f4c76a" stroke-width="3" marker-end="url(#arrow)"/>
+
+    <rect x="64" y="364" width="704" height="190" rx="18" fill="#17273d" stroke="#3b4e68"/>
+    <text x="92" y="402" fill="#f4c76a" font-size="19" font-weight="700">修复顺序</text>
+    <g>
+      <circle cx="112" cy="452" r="22" fill="#3d3a2d"/>
+      <text x="112" y="459" text-anchor="middle" fill="#f4c76a" font-size="18" font-weight="700">1</text>
+      <text x="148" y="446" fill="#f5f8ff" font-size="20" font-weight="700">压缩</text>
+      <text x="148" y="474" fill="#a9bad0" font-size="16">删口头赘词，保留信息</text>
+    </g>
+    <g>
+      <circle cx="332" cy="452" r="22" fill="#3d3a2d"/>
+      <text x="332" y="459" text-anchor="middle" fill="#f4c76a" font-size="18" font-weight="700">2</text>
+      <text x="368" y="446" fill="#f5f8ff" font-size="20" font-weight="700">拆分</text>
+      <text x="368" y="474" fill="#a9bad0" font-size="16">按完整语义分成两条</text>
+    </g>
+    <g>
+      <circle cx="552" cy="452" r="22" fill="#3d3a2d"/>
+      <text x="552" y="459" text-anchor="middle" fill="#f4c76a" font-size="18" font-weight="700">3</text>
+      <text x="588" y="446" fill="#f5f8ff" font-size="20" font-weight="700">利用停顿</text>
+      <text x="588" y="474" fill="#a9bad0" font-size="16">不压住下一句</text>
+    </g>
+    <text x="92" y="524" fill="#b9c8db" font-size="16">每次只改一项，然后重新计算字符每秒。</text>
+
+    <rect x="826" y="452" width="390" height="102" rx="16" fill="#153b3b" stroke="#3f8c83"/>
+    <text x="850" y="486" fill="#6ee7c8" font-size="18" font-weight="700">最后验证</text>
+    <text x="850" y="518" fill="#f5f8ff" font-size="18">导出 → 重新导入 → 目标播放器</text>
+    <text x="850" y="542" fill="#a9bad0" font-size="15">最小屏幕 · 安全区 · 同步 · 语言标签</text>
+
+    <rect x="64" y="584" width="1152" height="58" rx="14" fill="#1b2b45" stroke="#34506f"/>
+    <text x="88" y="620" fill="#78d5ff" font-size="17" font-weight="700">验收问题</text>
+    <text x="202" y="620" fill="#f5f8ff" font-size="17">观众能否一遍读懂，且不挡嘴、手和关键动作？</text>
+  </g>
+  <text x="64" y="692" fill="#71869f" font-family="Arial, 'Microsoft YaHei', sans-serif" font-size="15">TVCN 原创流程图 · 不是平台审核规则或读者测试</text>
+  <text x="1216" y="692" text-anchor="end" fill="#71869f" font-family="Arial, sans-serif" font-size="15">DIAGRAM / SUBTITLES</text>
+</svg>

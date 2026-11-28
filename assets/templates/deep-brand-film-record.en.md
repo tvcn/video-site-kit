@@ -1,0 +1,32 @@
+# Brand film: template, breakdown, corporate structure · work record
+
+> Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
+
+## Condition sheet
+| Input or condition | Where to confirm | Not applicable / common error | This run |
+|---|---|---|---|
+| Brand Film Template: Stance, Evidence, Landing | Single page and material list | Do not use dream or craftsmanship as the claim; without evidence … |  |
+| Brand Film Breakdown: Build a World in Ninety Seconds | Single page and project file | Only the result is kept, not the condition |  |
+| Corporate Video Structure: Six Beats | Single page and reviewer | A brand film is not a company profile; one selling point, one person and one remembered action beat ten departments. |  |
+
+## A/B variable log
+| Version | Only change | Before | After | Observable signal | Keep/revert |
+|---|---|---|---|---|---|
+| Fallback A | Baseline |  |  |  |  |
+| Candidate B |  |  |  |  |  |
+
+## Three gates
+- [ ] The claim can be opposed and a counterexample exists
+- [ ] Evidence is specific to one person and one action
+- [ ] The ending lands on an action, not a slogan
+
+## Failure record
+| Failed version | Symptom | Real cause | Fix | Repeat result |
+|---|---|---|---|---|
+|  |  |  |  |  |
+
+## Acceptance
+- [ ] The two versions differ in one variable
+- [ ] Failed version archived
+- [ ] Another person repeated the run from the record
+- [ ] Keep/revert decision has a written reason

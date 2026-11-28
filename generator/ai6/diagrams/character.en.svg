@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Character consistency workflow</title>
+  <desc id="desc">Ten visible anchors from the character card define a front reference. A three-angle by three-light test must reach seven of nine passes before a six to ten image reference pack binds shot refs. Shot checks feed drift observations back into the test instead of triggering blind reruns.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#111d33"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#67e8f9"/></marker>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <g font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+    <text x="64" y="58" fill="#67e8f9" font-size="18" font-weight="700" letter-spacing="3">CHARACTER / CONSISTENCY</text>
+    <text x="64" y="108" fill="#f8fafc" font-size="38" font-weight="750">Turn “the same person” into a testable input</text>
+    <text x="64" y="142" fill="#a8b5ca" font-size="18">Character card → master reference → 3×3 test → reference pack → shot refs → drift review</text>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="184" width="250" height="128" rx="18"/>
+      <rect x="365" y="184" width="250" height="128" rx="18"/>
+      <rect x="666" y="184" width="250" height="128" rx="18"/>
+      <rect x="967" y="184" width="250" height="128" rx="18"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="88" y="214">01 / INPUT</text><text x="389" y="214">02 / BASELINE</text><text x="690" y="214">03 / TEST</text><text x="991" y="214">04 / GATE</text></g>
+    <g fill="#f8fafc" font-size="25" font-weight="700"><text x="88" y="251">Character card</text><text x="389" y="251">Master reference</text><text x="690" y="251">3 angles × 3 lights</text><text x="991" y="251">≥ 7 / 9 passes</text></g>
+    <g fill="#a8b5ca" font-size="16"><text x="88" y="281">Age · features · hair</text><text x="389" y="281">Front, eye-level, neutral</text><text x="690" y="281">3 angles × 3 light setups</text><text x="991" y="281">All four key views present</text></g>
+    <g stroke="#67e8f9" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M314 248 H356"/><path d="M615 248 H657"/><path d="M916 248 H958"/></g>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="392" width="250" height="128" rx="18"/>
+      <rect x="365" y="392" width="250" height="128" rx="18"/>
+      <rect x="666" y="392" width="250" height="128" rx="18"/>
+      <rect x="967" y="392" width="250" height="128" rx="18"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="88" y="422">05 / OUTPUT</text><text x="389" y="422">06 / BIND</text><text x="690" y="422">07 / PRODUCE</text><text x="991" y="422">08 / REVIEW</text></g>
+    <g fill="#f8fafc" font-size="25" font-weight="700"><text x="88" y="459">Reference pack</text><text x="389" y="459">Shot List refs</text><text x="690" y="459">Shot generation</text><text x="991" y="459">Drift review</text></g>
+    <g fill="#a8b5ca" font-size="16"><text x="88" y="489">6–10 selected per role</text><text x="389" y="489">Pin card + image version</text><text x="690" y="489">Key shots first, then batches</text><text x="991" y="489">Part · earring · collar</text></g>
+    <g stroke="#67e8f9" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M314 456 H356"/><path d="M615 456 H657"/><path d="M916 456 H958"/><path d="M1092 312 V352 H189 V383"/></g>
+
+    <rect x="64" y="574" width="1153" height="78" rx="18" fill="#182b43" stroke="#37506f"/>
+    <circle cx="102" cy="613" r="16" fill="#f59e0b"/>
+    <text x="102" y="619" text-anchor="middle" fill="#0b1220" font-size="18" font-weight="800">!</text>
+    <text x="134" y="607" fill="#f8fafc" font-size="19" font-weight="700">On drift, return to the 3×3 test and change one variable</text>
+    <text x="134" y="634" fill="#a8b5ca" font-size="16">Do not face-swap structural errors. Unknown rights or changed identity anchors block commercial delivery.</text>
+    <path d="M1217 520 V613 H1224" stroke="#f59e0b" stroke-width="2" stroke-dasharray="7 6" fill="none"/>
+    <text x="64" y="690" fill="#71829b" font-size="14">TVCN original editorial workflow illustration · Not a model benchmark</text>
+  </g>
+</svg>

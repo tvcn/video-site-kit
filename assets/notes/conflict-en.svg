@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>Four-part conflict relationship diagram</title>
+  <desc>Opposing goals share an obstacle, options narrow, consequences escalate, and a final choice pays the cost.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+  <style>
+    .bg{fill:#0f172a}.panel{fill:#17243b;stroke:#334766;stroke-width:2}.title{font:700 33px Arial,sans-serif;fill:#f8fafc}.sub{font:400 18px Arial,sans-serif;fill:#a9bad2}.h{font:700 22px Arial,sans-serif;fill:#f8fafc}.b{font:400 16px Arial,sans-serif;fill:#dbe7f5}.small{font:400 15px Arial,sans-serif;fill:#a9bad2}.accent{fill:#fbbf24}.teal{fill:#5eead4}.coral{fill:#fb7185}.line{stroke:#7dd3fc;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="62">Conflict: not louder, but fewer choices</text>
+  <text class="sub" x="64" y="100">Define both goals, remove options through one obstacle, then pay the cost in the ending.</text>
+  <g>
+    <rect class="panel" x="64" y="180" width="264" height="330" rx="18"/>
+    <circle class="accent" cx="94" cy="214" r="9"/>
+    <text class="h" x="114" y="222">Goals + obstacle</text>
+    <text class="b" x="84" y="270">A wants: return the key</text>
+    <text class="b" x="84" y="304">Reason: end the guarantee</text>
+    <text class="b" x="84" y="352">B wants: keep the key</text>
+    <text class="b" x="84" y="386">Reason: keep a promise</text>
+    <line x1="84" y1="414" x2="308" y2="414" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="84" y="446">Shared obstacle: ten minutes</text>
+    <text class="small" x="84" y="472">Key + ledger leave together</text>
+  </g>
+  <path class="line" d="M 334 345 L 352 345"/>
+  <g>
+    <rect class="panel" x="360" y="180" width="264" height="330" rx="18"/>
+    <circle class="teal" cx="390" cy="214" r="9"/>
+    <text class="h" x="410" y="222">Options removed</text>
+    <text class="b" x="380" y="276">Start: delay, deal, return</text>
+    <text class="b" x="380" y="326">Turn 1: no more delay</text>
+    <text class="b" x="380" y="376">Turn 2: no workable deal</text>
+    <text class="b" x="380" y="426">Turn 3: return required</text>
+    <text class="small" x="380" y="478">Change one variable per turn</text>
+  </g>
+  <path class="line" d="M 630 345 L 648 345"/>
+  <g>
+    <rect class="panel" x="656" y="180" width="264" height="330" rx="18"/>
+    <circle class="coral" cx="686" cy="214" r="9"/>
+    <text class="h" x="706" y="222">Costs escalate</text>
+    <text class="b" x="676" y="276">Ease → lost time</text>
+    <text class="b" x="676" y="326">Trust → damaged bond</text>
+    <text class="b" x="676" y="376">Promise → public ledger</text>
+    <text class="b" x="676" y="426">Choice → irreversible</text>
+    <text class="small" x="676" y="478">Volume is not escalation</text>
+  </g>
+  <path class="line" d="M 926 345 L 944 345"/>
+  <g>
+    <rect class="panel" x="952" y="180" width="264" height="330" rx="18"/>
+    <circle class="accent" cx="982" cy="214" r="9"/>
+    <text class="h" x="1002" y="222">Choice + cost</text>
+    <text class="b" x="972" y="276">Action: place key</text>
+    <text class="b" x="972" y="310">on the ledger</text>
+    <text class="b" x="972" y="360">She ends liability</text>
+    <text class="b" x="972" y="410">He keeps the shop</text>
+    <text class="b" x="972" y="460">Both share the debt</text>
+  </g>
+  <rect class="panel" x="64" y="556" width="1152" height="104" rx="18"/>
+  <text class="h" x="88" y="594">Where to look, what to do</text>
+  <text class="b" x="88" y="628">Follow the arrows: each step removes an option or adds a loss.</text>
+  <text class="small" x="830" y="628">Cut idle talk; close with action.</text>
+</svg>

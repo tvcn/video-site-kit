@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Eight-shot storyboard: from one sentence to shootable shots</title>
+  <desc id="desc">One sentence becomes eight panels for space, goal, obstacle, reaction, action, cost, aftermath and close. The sidebar lists five core fields and checks for new information, spatial establishing shots, reaction shots, close-ups and total duration.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 Z" fill="#3d6d8a"/></marker>
+    <style>.sans{font-family:Arial,Helvetica,sans-serif}.label{font-family:Arial,Helvetica,sans-serif;font-weight:700;letter-spacing:1.5px}.small{font-family:Arial,Helvetica,sans-serif}.icon{fill:none;stroke:#3d6d8a;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}</style>
+  </defs>
+  <rect width="1280" height="720" fill="#eef2f3"/>
+  <rect width="1280" height="10" fill="#3d6d8a"/>
+  <text x="56" y="54" class="label" font-size="15" fill="#3d6d8a">TVCN / STORYBOARD / ORIGINAL EIGHT-SHOT MAP</text>
+  <text x="56" y="106" class="sans" font-size="40" font-weight="700" fill="#171513">From one sentence to eight shootable shots</text>
+  <text x="56" y="138" class="small" font-size="16" fill="#6f675d">One information job per panel; rough drawing is fine, unclear set direction is not</text>
+  <text x="1224" y="56" text-anchor="end" class="small" font-size="14" fill="#6f675d">38-second design example</text>
+
+  <rect x="56" y="158" width="1168" height="64" rx="14" fill="#171513"/>
+  <text x="82" y="184" class="label" font-size="13" fill="#a9c8da">ONE-SENTENCE STORY</text>
+  <text x="82" y="210" class="sans" font-size="18" font-weight="700" fill="#fffdf8">On a rainy night, Lin finds her mother's key, opens the repair shop and lights the desk lamp.</text>
+
+  <g class="icon">
+    <rect x="56" y="244" width="206" height="174" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+    <rect x="278" y="244" width="206" height="174" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+    <rect x="500" y="244" width="206" height="174" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+    <rect x="722" y="244" width="206" height="174" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+    <rect x="56" y="434" width="206" height="174" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+    <rect x="278" y="434" width="206" height="174" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+    <rect x="500" y="434" width="206" height="174" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+    <rect x="722" y="434" width="206" height="174" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+
+    <path d="M102 302 L144 270 L186 302 M112 300 V336 H176 V300 M140 336 V314 H158 V336"/>
+    <path d="M84 298 L76 310 M198 294 L190 306 M92 326 L84 338"/>
+    <rect x="98" y="314" width="80" height="48" rx="4"/>
+    <path d="M98 314 L138 338 L178 314"/>
+    <circle cx="184" cy="354" r="9"/><path d="M175 354 H158 M164 348 V360 M158 348 V360"/>
+    <path d="M548 296 V324 M548 296 C528 296 528 276 548 276 C568 276 568 296 548 296 M548 324 H580 V342 H548 Z"/>
+    <circle cx="574" cy="343" r="12"/><path d="M574 331 V318 M574 355 V368"/>
+    <path d="M580 506 H606 M594 492 V520 M610 506 L618 498 M610 518 L618 526"/>
+    <circle cx="607" cy="492" r="10"/><path d="M606 506 C585 506 583 530 606 530 C629 530 627 506 606 506"/>
+    <rect x="335" y="500" width="92" height="38" rx="6"/><path d="M345 500 V538 M357 500 V538 M369 500 V538"/>
+    <path d="M594 492 C574 492 570 516 594 516 M594 516 L584 507 M594 516 L584 525"/>
+    <path d="M560 496 H628 V542 H560 Z M576 542 V554 M612 542 V554 M552 554 H636"/>
+    <path d="M568 496 L594 518 L620 496"/>
+    <circle cx="829" cy="492" r="14"/><path d="M801 538 C803 514 855 514 857 538"/>
+    <path d="M780 538 H878"/>
+    <path d="M594 486 L574 470 L594 454 L614 470 Z M594 454 V486"/>
+    <path d="M594 454 V438 M581 438 H607 M574 430 L558 418 M594 430 V414 M614 430 L630 418"/>
+    <circle cx="756" cy="490" r="14"/><path d="M730 538 C732 514 780 514 784 538 M722 538 H790"/>
+    <rect x="800" y="506" width="48" height="32" rx="3"/><path d="M800 506 L824 522 L848 506"/>
+  </g>
+
+  <g class="label" font-size="13" fill="#3d6d8a">
+    <text x="74" y="270">01</text><text x="296" y="270">02</text><text x="518" y="270">03</text><text x="740" y="270">04</text>
+    <text x="74" y="460">05</text><text x="296" y="460">06</text><text x="518" y="460">07</text><text x="740" y="460">08</text>
+  </g>
+  <g class="small" font-size="12" fill="#6f675d" text-anchor="end">
+    <text x="244" y="270">4s</text><text x="466" y="270">4s</text><text x="688" y="270">5s</text><text x="910" y="270">4s</text>
+    <text x="244" y="460">5s</text><text x="466" y="460">6s</text><text x="688" y="460">5s</text><text x="910" y="460">5s</text>
+  </g>
+  <g class="sans" font-size="18" font-weight="700" fill="#171513">
+    <text x="74" y="386">Space</text><text x="296" y="386">Goal</text><text x="518" y="386">Obstacle</text><text x="740" y="386">Reaction</text>
+    <text x="74" y="576">Action</text><text x="296" y="576">Cost</text><text x="518" y="576">Aftermath</text><text x="740" y="576">Close</text>
+  </g>
+  <g class="small" font-size="12" fill="#6f675d">
+    <text x="74" y="406">Rainy street, walk to door</text><text x="296" y="406">Pull out the key</text><text x="518" y="406">Key misses the lock</text><text x="740" y="406">Stop, look at envelope</text>
+    <text x="74" y="596">Turn key, open lock</text><text x="296" y="596">Enter, establish room</text><text x="518" y="596">Press switch, lamp on</text><text x="740" y="596">Smile, place envelope</text>
+  </g>
+
+  <path d="M928 330 H956" fill="none" stroke="#3d6d8a" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="966" y="244" width="258" height="364" rx="14" fill="#dfeaf0"/>
+  <text x="990" y="278" class="label" font-size="14" fill="#3d6d8a">FIVE CORE FIELDS</text>
+  <g class="sans" font-size="18" font-weight="700" fill="#171513">
+    <text x="990" y="318">Shot</text><text x="990" y="350">Frame</text><text x="990" y="382">Image</text><text x="990" y="414">Action</text><text x="990" y="446">Time</text>
+  </g>
+  <g class="small" font-size="12" fill="#6f675d">
+    <text x="1070" y="318">order</text><text x="1070" y="350">distance</text><text x="1070" y="382">seen</text><text x="1070" y="414">happens</text><text x="1070" y="446">seconds</text>
+  </g>
+  <line x1="990" y1="468" x2="1200" y2="468" stroke="#3d6d8a" stroke-opacity=".3"/>
+  <text x="990" y="498" class="label" font-size="14" fill="#3d6d8a">COVERAGE CHECK</text>
+  <g class="small" font-size="13" fill="#171513">
+    <text x="990" y="528">□ New information per panel</text>
+    <text x="990" y="554">□ Two establishing shots</text>
+    <text x="990" y="580">□ Two reaction shots</text>
+  </g>
+
+  <rect x="56" y="628" width="1168" height="48" rx="12" fill="#fffdf8" stroke="#3d6d8a" stroke-opacity=".3"/>
+  <text x="82" y="658" class="label" font-size="13" fill="#3d6d8a">FINAL CHECK</text>
+  <text x="240" y="660" class="sans" font-size="17" font-weight="700" fill="#171513">38 seconds total: resequence missing information and replace unshootable setups.</text>
+
+  <line x1="56" y1="694" x2="1224" y2="694" stroke="#171513" stroke-opacity=".18"/>
+  <text x="56" y="716" class="small" font-size="12" fill="#6f675d">TVCN ORIGINAL STORYBOARD DIAGRAM · WRITTEN PEOPLE, SCENE AND SHOTS · NOT A SET PHOTOGRAPH</text>
+  <text x="1224" y="716" text-anchor="end" class="small" font-size="12" fill="#6f675d">2026-11-28</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Scene space: place five object types in one coordinate system</title>
+  <desc id="desc">A five-by-four-metre teaching room marks entrance, person, table, two cups, two sightlines and camera, with clear-path and eye-height occlusion checks.</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#3d6d8a"/>
+  <text x="54" y="48" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#3d6d8a">TVCN / SCENE SPACE / ORIGINAL DIAGRAM</text>
+  <text x="54" y="103" font-family="Arial,sans-serif" font-size="37" font-weight="700" fill="#171513">Scene space: put five object types on one measured plan</text>
+  <text x="54" y="139" font-family="Arial,sans-serif" font-size="17" fill="#6f675d">Teaching room: 5.00 m × 4.00 m; origin (0,0) at lower left. Not a location measurement.</text>
+
+  <rect x="54" y="168" width="1172" height="350" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <text x="80" y="199" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#6f675d">PLAN VIEW / measure coordinates, clear paths and occlusion before arranging three messages</text>
+  <rect x="190" y="215" width="825" height="270" fill="#f7f4ee" stroke="#171513" stroke-width="3"/>
+  <line x1="190" y1="485" x2="1015" y2="485" stroke="#b56e36" stroke-width="8" stroke-dasharray="75 76"/>
+  <text x="605" y="477" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#9a572a">ENTRANCE 0.90 m / INWARD SWING</text>
+  <text x="172" y="490" text-anchor="end" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#3d6d8a">(0,0)</text>
+  <text x="1018" y="472" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#6f675d">x=5 m</text>
+  <text x="1050" y="286" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#6f675d">y=4 m</text>
+
+  <rect x="553" y="296" width="198" height="68" rx="5" fill="#e8d2bd" stroke="#9a572a" stroke-width="2"/>
+  <text x="652" y="323" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#9a572a">TABLE / 0.75 m HIGH</text>
+  <circle cx="611" cy="327" r="8" fill="#fffdf8" stroke="#171513"/>
+  <circle cx="687" cy="327" r="8" fill="#fffdf8" stroke="#171513"/>
+  <text x="652" y="352" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#6f675d">Two cups: prop coordinates</text>
+
+  <circle cx="520" cy="404" r="20" fill="#35596b"/>
+  <path d="M498 432 Q520 413 542 432 L549 466 L491 466 Z" fill="#3d6d8a"/>
+  <text x="478" y="393" text-anchor="end" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#3d6d8a">PERSON (2.00,1.20)</text>
+  <text x="478" y="414" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#6f675d">Eyes at 1.60 m</text>
+
+  <path d="M520 404 L611 327" stroke="#66735c" stroke-width="2" stroke-dasharray="7 5"/>
+  <path d="M595 329 L611 327 L606 342 Z" fill="#66735c"/>
+  <text x="545" y="376" font-family="Arial,sans-serif" font-size="13" fill="#4f5d47">EYELINE A → CUPS</text>
+  <path d="M520 404 L1015 350" stroke="#b56e36" stroke-width="2" stroke-dasharray="7 5"/>
+  <path d="M999 342 L1015 350 L1001 359 Z" fill="#b56e36"/>
+  <text x="790" y="391" font-family="Arial,sans-serif" font-size="13" fill="#9a572a">EYELINE B → BEDROOM</text>
+  <rect x="995" y="310" width="10" height="75" fill="#b56e36"/>
+  <text x="984" y="296" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#9a572a">Bedroom door</text>
+
+  <line x1="605" y1="485" x2="520" y2="466" stroke="#3d6d8a" stroke-width="2"/>
+  <line x1="520" y1="466" x2="520" y2="404" stroke="#3d6d8a" stroke-width="2"/>
+  <line x1="532" y1="485" x2="532" y2="404" stroke="#3d6d8a" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="550" y="454" font-family="Arial,sans-serif" font-size="12" fill="#3d6d8a">Blocking: entrance → person</text>
+
+  <rect x="1060" y="230" width="140" height="238" rx="10" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="1080" y="260" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#3d6d8a">Five points</text>
+  <text x="1080" y="292" font-family="Arial,sans-serif" font-size="14" fill="#171513">Person</text>
+  <text x="1080" y="322" font-family="Arial,sans-serif" font-size="14" fill="#171513">Furniture</text>
+  <text x="1080" y="352" font-family="Arial,sans-serif" font-size="14" fill="#171513">Entrance</text>
+  <text x="1080" y="382" font-family="Arial,sans-serif" font-size="14" fill="#171513">Eyeline end</text>
+  <text x="1080" y="412" font-family="Arial,sans-serif" font-size="14" fill="#171513">Camera</text>
+  <text x="1080" y="447" font-family="Arial,sans-serif" font-size="12" fill="#6f675d">Same origin/units</text>
+
+  <rect x="568" y="514" width="74" height="36" rx="5" fill="#3d6d8a"/>
+  <circle cx="633" cy="532" r="10" fill="#fffdf8" stroke="#3d6d8a" stroke-width="2"/>
+  <text x="700" y="538" font-family="Arial,sans-serif" font-size="13" fill="#3d6d8a">CAMERA (2.50,−2.00) / AXIS 1.45 m</text>
+
+  <rect x="54" y="557" width="1172" height="98" rx="12" fill="#171513"/>
+  <text x="78" y="587" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#9fc7d6">MEASURE → WALK → FRAME</text>
+  <text x="78" y="618" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#fffdf8">Measure clear paths → walk eyelines at eye height → test first attention from camera</text>
+  <text x="78" y="642" font-family="Arial,sans-serif" font-size="14" fill="#d9d4cb">After moving furniture or camera, redraw coordinates and write back continuity.</text>
+  <text x="1226" y="694" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Teaching diagram · a plan never replaces blocking and playback</text>
+</svg>

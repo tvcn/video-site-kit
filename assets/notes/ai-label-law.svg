@@ -1,19 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="AI 内容标识：显式、隐式与平台责任">
-<rect width="1280" height="720" fill="#f4f1eb"/>
-<rect x="0" y="0" width="1280" height="8" fill="#7a5a72"/>
-<text x="54" y="58" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">AI / LABEL</text>
-<text x="1226" y="58" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">HISTORY &amp; LITERACY / LAW &amp; ETHICS</text>
-<text x="54" y="142" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="44" font-weight="700">AI 内容标识：显式、隐式与平台</text>
-<text x="54" y="196" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="44" font-weight="700">责任</text>
-<foreignObject x="54" y="298" width="760" height="190">
-  <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:17px;line-height:1.75;color:#6f675d">AI 生成内容不是“标注一下”就合规。中国大陆的标识规则区分显式标识与隐式标识，平台、工具提供者、发布者各有义务；广告与新闻场景更严。</div>
-</foreignObject>
-<rect x="900" y="170" width="326" height="340" rx="14" fill="#7a5a72" fill-opacity=".08" stroke="#7a5a72" stroke-opacity=".25"/>
-<text x="930" y="212" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="2">标了，不等于标对了。</text>
-<line x1="930" y1="232" x2="1196" y2="232" stroke="#7a5a72" stroke-opacity=".3"/>
-<rect x="54" y="566" width="170" height="44" rx="8" fill="#fffdf8" stroke="#171513" stroke-opacity=".14"/><text x="68" y="593" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">显式标识</text> <rect x="244" y="566" width="170" height="44" rx="8" fill="#fffdf8" stroke="#171513" stroke-opacity=".14"/><text x="258" y="593" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">隐式标识</text> <rect x="434" y="566" width="170" height="44" rx="8" fill="#fffdf8" stroke="#171513" stroke-opacity=".14"/><text x="448" y="593" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">平台</text>
-
-<line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".14"/>
-<text x="54" y="686" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TVCN / WORKFLOW PLATE</text>
-<text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">生成、编辑、发布，三段都要管。</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">AI 内容三层标识与地区法律分支</title>
+  <desc id="desc">技术标识、用户可见标识和平台披露分别核对，然后按中国大陆、欧盟或其他地区选择适用法律与平台规则。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f6fb}.card{fill:#fff;stroke:#cbd5e1;stroke-width:2}.title{font:700 34px sans-serif;fill:#0f172a}.sub{font:400 19px sans-serif;fill:#475569}.head{font:700 22px sans-serif;fill:#0f172a}.body{font:400 18px sans-serif;fill:#334155}.small{font:400 16px sans-serif;fill:#475569}.line{stroke:#64748b;stroke-width:3;fill:none}.tag{font:700 16px sans-serif;fill:#1d4ed8}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  </defs>
+  <rect width="1280" height="720" class="bg"/>
+  <text x="64" y="66" class="title">三层标识分开核，地区规则分开查</text>
+  <text x="64" y="102" class="sub">一层存在不能推定另一层完成；平台通过也不等于法律确认</text>
+  <text x="64" y="156" class="tag">发布前核对</text>
+  <rect x="64" y="180" width="340" height="106" rx="16" class="card"/>
+  <text x="88" y="219" class="head">技术标识</text>
+  <text x="88" y="251" class="body">元数据 · 水印 · 机器可读</text>
+  <text x="88" y="276" class="small">证据：原始与转码文件对照</text>
+  <rect x="64" y="306" width="340" height="106" rx="16" class="card"/>
+  <text x="88" y="345" class="head">用户可见标识</text>
+  <text x="88" y="377" class="body">文字 · 图形 · 声音提示</text>
+  <text x="88" y="402" class="small">证据：成片截图与音频时间码</text>
+  <rect x="64" y="432" width="340" height="106" rx="16" class="card"/>
+  <text x="88" y="471" class="head">平台披露</text>
+  <text x="88" y="503" class="body">声明 · 勾选 · 平台提示</text>
+  <text x="88" y="528" class="small">证据：地区版页面与提交截图</text>
+  <path d="M404 233 H474 V300 H548" class="line" marker-end="url(#arrow)"/>
+  <path d="M404 359 H548" class="line" marker-end="url(#arrow)"/>
+  <path d="M404 485 H474 V420 H548" class="line" marker-end="url(#arrow)"/>
+  <rect x="548" y="276" width="236" height="164" rx="18" fill="#e0edff" stroke="#2563eb" stroke-width="2"/>
+  <text x="572" y="315" class="head">先锁地区</text>
+  <text x="572" y="350" class="body">受众与发布地</text>
+  <text x="572" y="382" class="body">角色与内容类型</text>
+  <text x="572" y="414" class="body">生效日与访问日</text>
+  <path d="M784 330 H840 V194 H894" class="line" marker-end="url(#arrow)"/>
+  <path d="M784 358 H894" class="line" marker-end="url(#arrow)"/>
+  <path d="M784 386 H840 V522 H894" class="line" marker-end="url(#arrow)"/>
+  <rect x="894" y="148" width="322" height="92" rx="16" class="card"/>
+  <text x="918" y="184" class="head">中国大陆</text>
+  <text x="918" y="215" class="body">《标识办法》2025-09-01</text>
+  <rect x="894" y="312" width="322" height="92" rx="16" class="card"/>
+  <text x="918" y="348" class="head">欧盟</text>
+  <text x="918" y="379" class="body">AI Act 第 50 条：2026-08-02</text>
+  <rect x="894" y="476" width="322" height="92" rx="16" class="card"/>
+  <text x="918" y="512" class="head">其他地区</text>
+  <text x="918" y="543" class="body">逐地核查，不复制上述规则</text>
+  <rect x="548" y="488" width="236" height="92" rx="16" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="572" y="524" class="head">专业复核</text>
+  <text x="572" y="555" class="body">适用性 · 例外 · 跨境</text>
+  <text x="64" y="636" class="small">三层证据齐全后仍须按具体项目判断；图中日期为对应官方路径的生效/适用日期</text>
 </svg>

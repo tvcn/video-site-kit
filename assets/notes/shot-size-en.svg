@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Shot size: information defines crop and viewing conditions define readability</title>
+  <desc id="desc">Five frames serve situation, action, relationship, expression and single-detail tasks, with teaching occupancy values. Check action boundaries, subtitles and recrops, then accept at target screen size and distance.</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#3d6d8a"/>
+  <text x="54" y="48" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#3d6d8a">TVCN / SHOT SIZE / ORIGINAL DIAGRAM</text>
+  <text x="54" y="103" font-family="Arial,sans-serif" font-size="37" font-weight="700" fill="#171513">Shot size: information first, then crop and viewing conditions</text>
+  <text x="54" y="139" font-family="Arial,sans-serif" font-size="17" fill="#6f675d">Subject occupancy is a teaching log aid, not a fixed aesthetic rule across frames.</text>
+
+  <g>
+    <rect x="54" y="172" width="216" height="292" rx="12" fill="#fffdf8" stroke="#3d6d8a"/>
+    <text x="74" y="201" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#3d6d8a">WIDE / ABOUT 20%</text>
+    <rect x="70" y="218" width="184" height="157" fill="#e2eff2" stroke="#171513" stroke-opacity=".25"/>
+    <rect x="76" y="258" width="35" height="94" fill="#b9c6cb"/>
+    <line x1="70" y1="352" x2="254" y2="352" stroke="#6f675d"/>
+    <circle cx="157" cy="315" r="8" fill="#35596b"/>
+    <path d="M149 327 L165 327 L169 351 L145 351 Z" fill="#35596b"/>
+    <text x="74" y="400" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#171513">Task: where they are</text>
+    <text x="74" y="424" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Door, route and person together</text>
+    <text x="74" y="447" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Check: can viewers identify them?</text>
+  </g>
+  <g>
+    <rect x="290" y="172" width="216" height="292" rx="12" fill="#fffdf8" stroke="#3d6d8a"/>
+    <text x="310" y="201" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#3d6d8a">FULL / ABOUT 50%</text>
+    <rect x="306" y="218" width="184" height="157" fill="#e2eff2" stroke="#171513" stroke-opacity=".25"/>
+    <line x1="306" y1="352" x2="490" y2="352" stroke="#6f675d"/>
+    <circle cx="398" cy="253" r="17" fill="#35596b"/>
+    <path d="M375 278 Q398 266 421 278 L431 351 L365 351 Z" fill="#35596b"/>
+    <text x="310" y="400" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#171513">Task: what they do</text>
+    <text x="310" y="424" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Whole body, action and place</text>
+    <text x="310" y="447" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Check: are hands and feet complete?</text>
+  </g>
+  <g>
+    <rect x="526" y="172" width="216" height="292" rx="12" fill="#fffdf8" stroke="#3d6d8a"/>
+    <text x="546" y="201" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#3d6d8a">MEDIUM / ABOUT 65%</text>
+    <rect x="542" y="218" width="184" height="157" fill="#e2eff2" stroke="#171513" stroke-opacity=".25"/>
+    <circle cx="634" cy="254" r="24" fill="#35596b"/>
+    <path d="M596 289 Q634 269 672 289 L692 374 L576 374 Z" fill="#35596b"/>
+    <text x="546" y="400" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#171513">Task: action and relation</text>
+    <text x="546" y="424" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Face, hands and prop contact</text>
+    <text x="546" y="447" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Check: does a reach leave frame?</text>
+  </g>
+  <g>
+    <rect x="762" y="172" width="216" height="292" rx="12" fill="#fffdf8" stroke="#3d6d8a"/>
+    <text x="782" y="201" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#3d6d8a">CLOSE / ABOUT 90%</text>
+    <rect x="778" y="218" width="184" height="157" fill="#e2eff2" stroke="#171513" stroke-opacity=".25"/>
+    <circle cx="870" cy="283" r="42" fill="#35596b"/>
+    <path d="M807 344 Q870 308 933 344 L956 375 L784 375 Z" fill="#35596b"/>
+    <circle cx="856" cy="279" r="4" fill="#fffdf8"/>
+    <circle cx="884" cy="279" r="4" fill="#fffdf8"/>
+    <text x="782" y="400" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#171513">Task: expression</text>
+    <text x="782" y="424" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Above shoulders; less competition</text>
+    <text x="782" y="447" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Check: does it read on target screen?</text>
+  </g>
+  <g>
+    <rect x="998" y="172" width="228" height="292" rx="12" fill="#fffdf8" stroke="#b56e36"/>
+    <text x="1018" y="201" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#9a572a">CLOSE-UP / ONE DETAIL</text>
+    <rect x="1014" y="218" width="196" height="157" fill="#f6e8d8" stroke="#171513" stroke-opacity=".25"/>
+    <circle cx="1112" cy="290" r="48" fill="#e8d2bd" stroke="#9a572a" stroke-width="2"/>
+    <path d="M1083 271 Q1112 251 1141 271" fill="none" stroke="#171513" stroke-width="3"/>
+    <circle cx="1112" cy="287" r="9" fill="#171513"/>
+    <circle cx="1112" cy="287" r="3" fill="#fffdf8"/>
+    <text x="1018" y="400" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#171513">Task: one information item</text>
+    <text x="1018" y="424" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Eye, hand or key prop</text>
+    <text x="1018" y="447" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Check: does it deserve this scale?</text>
+  </g>
+
+  <rect x="54" y="492" width="372" height="148" rx="12" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="78" y="524" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#3d6d8a">01 / FRAME</text>
+  <text x="78" y="556" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#171513">Name information and boundaries</text>
+  <text x="78" y="585" font-family="Arial,sans-serif" font-size="14" fill="#6f675d">Measure occupancy; mark head, hands and props</text>
+  <text x="78" y="609" font-family="Arial,sans-serif" font-size="14" fill="#6f675d">Lock position, lens, exposure and frame for baseline</text>
+  <text x="78" y="631" font-family="Arial,sans-serif" font-size="12" fill="#3d6d8a">Do not name a size and invent its task backwards</text>
+
+  <rect x="454" y="492" width="372" height="148" rx="12" fill="#e6e9df" stroke="#66735c"/>
+  <text x="478" y="524" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#4f5d47">02 / ACTION</text>
+  <text x="478" y="556" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#171513">Test action and crop extremes</text>
+  <text x="478" y="585" font-family="Arial,sans-serif" font-size="14" fill="#6f675d">Reach, sit and turn must preserve required information</text>
+  <text x="478" y="609" font-family="Arial,sans-serif" font-size="14" fill="#6f675d">Overlay subtitles, UI and portrait recrop previews</text>
+  <text x="478" y="631" font-family="Arial,sans-serif" font-size="12" fill="#4f5d47">Horizontal approval does not approve derivative frames</text>
+
+  <rect x="854" y="492" width="372" height="148" rx="12" fill="#f6e8d8" stroke="#b56e36"/>
+  <text x="878" y="524" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#9a572a">03 / VIEW</text>
+  <text x="878" y="556" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#171513">Accept under real viewing conditions</text>
+  <text x="878" y="585" font-family="Arial,sans-serif" font-size="14" fill="#6f675d">Target screen size and distance decide detail readability</text>
+  <text x="878" y="609" font-family="Arial,sans-serif" font-size="14" fill="#6f675d">Play adjacent shots to confirm space and action</text>
+  <text x="878" y="631" font-family="Arial,sans-serif" font-size="12" fill="#9a572a">If unclear, reduce competition or enlarge the key area</text>
+
+  <text x="54" y="694" font-family="Arial,sans-serif" font-size="13" fill="#6f675d">Original teaching diagram · occupancy values are assumptions; remeasure in the delivery frame</text>
+</svg>

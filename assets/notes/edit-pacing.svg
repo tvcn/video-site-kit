@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">节奏决策：先看信息，再切动作，最后留反应</title>
+  <desc id="desc">每镜按问题、回答和新问题标注；删除重复信息，把切点放在可见动作上，在需要理解时保留反应。示例将虚构的四十秒版本调整为三十一秒，并用相同声音做对比。</desc>
+  <rect width="1280" height="720" fill="#f6f3ed"/>
+  <rect width="1280" height="8" fill="#b95c32"/>
+  <text x="54" y="50" fill="#b95c32" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / EDIT / PACING</text>
+  <text x="54" y="98" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="700">先看信息，再切动作，最后留反应</text>
+  <text x="54" y="130" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15">镜头长度是结果 · 问题与回答才是节奏的单位</text>
+
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+    <rect x="54" y="158" width="350" height="82" rx="14" fill="#171513"/>
+    <text x="78" y="188" fill="#e7b49b" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">01 / QUESTION</text>
+    <text x="78" y="220" fill="#fffdf8" font-size="20" font-weight="700">这一镜让观众问什么？</text>
+    <rect x="430" y="158" width="350" height="82" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+    <text x="454" y="188" fill="#b95c32" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">02 / ANSWER</text>
+    <text x="454" y="220" fill="#171513" font-size="20" font-weight="700">哪一帧给出回答？</text>
+    <rect x="806" y="158" width="420" height="82" rx="14" fill="#eaf2f6" stroke="#3d6d8a" stroke-opacity=".3"/>
+    <text x="830" y="188" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700">03 / NEXT QUESTION</text>
+    <text x="830" y="220" fill="#171513" font-size="20" font-weight="700">回答之后，下一步想知道什么？</text>
+  </g>
+  <g fill="none" stroke="#b95c32" stroke-width="3">
+    <path d="M412 199 H424"/><path d="M788 199 H800"/>
+  </g>
+  <g fill="#b95c32"><path d="M424 193 L432 199 L424 205 Z"/><path d="M800 193 L808 199 L800 205 Z"/></g>
+
+  <rect x="54" y="266" width="754" height="242" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+  <text x="80" y="300" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">ATTENTION CURVE / NOT CUT COUNT</text>
+  <line x1="96" y1="458" x2="762" y2="458" stroke="#171513" stroke-opacity=".18"/>
+  <line x1="96" y1="330" x2="96" y2="458" stroke="#171513" stroke-opacity=".18"/>
+  <text x="78" y="344" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12" transform="rotate(-90 78 344)">想知道的强度</text>
+  <path d="M104 444 C172 438 205 414 258 376 C304 343 338 326 382 334 C426 342 446 377 492 416 C536 452 580 452 624 430 C668 408 696 370 744 344" fill="none" stroke="#b95c32" stroke-width="5" stroke-linecap="round"/>
+  <line x1="382" y1="318" x2="382" y2="462" stroke="#b95c32" stroke-width="2" stroke-dasharray="5 6"/>
+  <rect x="336" y="306" width="92" height="30" rx="15" fill="#b95c32"/>
+  <text x="382" y="326" text-anchor="middle" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700">动作切点</text>
+  <text x="112" y="482" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">提出问题</text>
+  <text x="330" y="482" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">识别变化</text>
+  <text x="478" y="482" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">留出理解</text>
+  <text x="682" y="482" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">产生新问</text>
+
+  <rect x="836" y="266" width="390" height="242" rx="16" fill="#171513"/>
+  <text x="862" y="300" fill="#e7b49b" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">FICTIONAL EXAMPLE / 25 FPS</text>
+  <text x="862" y="338" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">40 秒组装版</text>
+  <g>
+    <rect x="862" y="354" width="45" height="28" rx="4" fill="#6f675d"/><rect x="907" y="354" width="60" height="28" rx="4" fill="#8d6a5a"/><rect x="967" y="354" width="45" height="28" rx="4" fill="#b4473c"/><rect x="1012" y="354" width="52" height="28" rx="4" fill="#6f675d"/><rect x="1064" y="354" width="52" height="28" rx="4" fill="#8d6a5a"/><rect x="1116" y="354" width="45" height="28" rx="4" fill="#6f675d"/>
+  </g>
+  <text x="862" y="412" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700">31 秒节奏版</text>
+  <g>
+    <rect x="862" y="428" width="38" height="28" rx="4" fill="#3d6d8a"/><rect x="900" y="428" width="48" height="28" rx="4" fill="#3d6d8a"/><rect x="948" y="428" width="96" height="28" rx="4" fill="#b95c32"/><rect x="1044" y="428" width="67" height="28" rx="4" fill="#3d6d8a"/><rect x="1111" y="428" width="50" height="28" rx="4" fill="#3d6d8a"/>
+  </g>
+  <text x="862" y="482" fill="#c7dce8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">删一次重复，把 3 秒句柄给识别反应。</text>
+
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif">
+    <rect x="54" y="534" width="370" height="126" rx="14" fill="#fff0ed" stroke="#b4473c" stroke-opacity=".3"/>
+    <text x="78" y="566" fill="#b4473c" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">REMOVE</text>
+    <text x="78" y="598" fill="#171513" font-size="21" font-weight="700">删重复，不删因果</text>
+    <text x="78" y="632" fill="#6f675d" font-size="14">先看信息是否真的变化。</text>
+    <rect x="455" y="534" width="370" height="126" rx="14" fill="#eaf2f6" stroke="#3d6d8a" stroke-opacity=".3"/>
+    <text x="479" y="566" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">CUT</text>
+    <text x="479" y="598" fill="#171513" font-size="21" font-weight="700">切可见动作，不切鼓点</text>
+    <text x="479" y="632" fill="#6f675d" font-size="14">接触、转向、落地、识别。</text>
+    <rect x="856" y="534" width="370" height="126" rx="14" fill="#eaf6ef" stroke="#2f7658" stroke-opacity=".3"/>
+    <text x="880" y="566" fill="#2f7658" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">HOLD + COMPARE</text>
+    <text x="880" y="598" fill="#171513" font-size="21" font-weight="700">留理解，再用同声 A/B</text>
+    <text x="880" y="632" fill="#6f675d" font-size="14">让观众说出下一问，再定版本。</text>
+  </g>
+  <line x1="54" y1="692" x2="1226" y2="692" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="712" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="10">TVCN ORIGINAL DIAGRAM · FICTIONAL TIMING EXAMPLE, NOT AN EDITING INTERFACE</text>
+</svg>

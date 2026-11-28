@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">对白：让每句话改变关系</title>
+  <desc id="desc">左列是双方相反欲望，中间让台词谈报告、门和雨等第三件事，右列记录听者反应、转折和代价。底部用听者是否改变、金句是否可删来决定重写或保留。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L10 5 L0 10 Z" fill="#6f7d4a"/></marker>
+    <style>.sans{font-family:"Noto Sans SC","Microsoft YaHei",Arial,sans-serif}.label{font-family:Arial,"Microsoft YaHei",sans-serif;font-weight:700;letter-spacing:2px}.small{font-family:Arial,"Microsoft YaHei",sans-serif}</style>
+  </defs>
+  <rect width="1280" height="720" fill="#f4f1e9"/>
+  <rect width="1280" height="10" fill="#6f7d4a"/>
+  <text x="56" y="56" class="label" font-size="15" fill="#6f7d4a">TVCN / DIALOGUE / ORIGINAL DECISION DIAGRAM</text>
+  <text x="56" y="112" class="sans" font-size="42" font-weight="700" fill="#171513">对白：让每句话改变关系</text>
+  <text x="56" y="146" class="small" font-size="16" fill="#6f675d">欲望 → 第三件事 → 听者反应 → 转折与代价</text>
+  <text x="1224" y="58" text-anchor="end" class="small" font-size="14" fill="#6f675d">不是金句清单，是行动链</text>
+
+  <rect x="56" y="184" width="300" height="326" rx="18" fill="#fffdf8" stroke="#171513" stroke-width="2"/>
+  <text x="82" y="222" class="label" font-size="15" fill="#6f7d4a">01 / TWO WANTS</text>
+  <rect x="82" y="246" width="248" height="86" rx="12" fill="#e7ecdd"/>
+  <text x="100" y="274" class="small" font-size="13" fill="#6f675d">A / 周启</text>
+  <text x="100" y="306" class="sans" font-size="21" font-weight="700" fill="#171513">让她读完报告</text>
+  <rect x="82" y="346" width="248" height="86" rx="12" fill="#f7e7e2"/>
+  <text x="100" y="374" class="small" font-size="13" fill="#9a3b2e">B / 林岚</text>
+  <text x="100" y="406" class="sans" font-size="21" font-weight="700" fill="#171513">立刻离开</text>
+  <line x1="82" y1="452" x2="330" y2="452" stroke="#171513" stroke-opacity=".15"/>
+  <text x="82" y="480" class="small" font-size="14" fill="#6f675d">共同阻碍：报告还没有接</text>
+
+  <path d="M356 347 H382" fill="none" stroke="#6f7d4a" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="392" y="184" width="470" height="326" rx="18" fill="#171513"/>
+  <text x="420" y="222" class="label" font-size="15" fill="#c7d5ae">02 / THIRD SUBJECT</text>
+  <text x="420" y="262" class="sans" font-size="24" font-weight="700" fill="#fffdf8">台词只谈第三件事</text>
+  <text x="420" y="296" class="small" font-size="15" fill="#c9c3b8">报告 / 门 / 雨 / 空页</text>
+  <line x1="420" y1="318" x2="834" y2="318" stroke="#fffdf8" stroke-opacity=".18"/>
+  <text x="420" y="362" class="sans" font-size="25" font-weight="700" fill="#f0b7aa">“你打算把哪一页</text>
+  <text x="420" y="400" class="sans" font-size="25" font-weight="700" fill="#f0b7aa">留给我？”</text>
+  <text x="420" y="442" class="small" font-size="14" fill="#c9c3b8">表面：选择报告的一页</text>
+  <text x="420" y="470" class="small" font-size="14" fill="#c7d5ae">实际：给对方一个可执行的选择</text>
+
+  <path d="M862 347 H888" fill="none" stroke="#6f7d4a" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="898" y="184" width="326" height="326" rx="18" fill="#fffdf8" stroke="#171513" stroke-width="2"/>
+  <text x="924" y="222" class="label" font-size="15" fill="#6f7d4a">03 / LISTENER + TURN</text>
+  <text x="924" y="264" class="small" font-size="14" fill="#9a3b2e">听者先做什么</text>
+  <text x="924" y="296" class="sans" font-size="20" font-weight="700" fill="#171513">转身，手仍碰门把</text>
+  <line x1="924" y1="316" x2="1198" y2="316" stroke="#171513" stroke-opacity=".15"/>
+  <text x="924" y="348" class="small" font-size="14" fill="#6f675d">说话者怎样变</text>
+  <text x="924" y="380" class="sans" font-size="20" font-weight="700" fill="#171513">松手，退半步，让开门</text>
+  <line x1="924" y1="400" x2="1198" y2="400" stroke="#171513" stroke-opacity=".15"/>
+  <text x="924" y="432" class="small" font-size="14" fill="#6f675d">代价</text>
+  <text x="924" y="464" class="sans" font-size="20" font-weight="700" fill="#9a3b2e">留住报告，失去挽留</text>
+
+  <path d="M1060 510 V548 H206 V516" fill="none" stroke="#9a3b2e" stroke-width="3" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+  <rect x="56" y="562" width="1168" height="102" rx="16" fill="#e7ecdd"/>
+  <text x="84" y="598" class="label" font-size="14" fill="#6f7d4a">REWRITE TEST</text>
+  <text x="84" y="632" class="sans" font-size="19" font-weight="700" fill="#171513">听者没变：重写动作或对象</text>
+  <line x1="552" y1="580" x2="552" y2="646" stroke="#6f7d4a" stroke-opacity=".28"/>
+  <text x="584" y="632" class="sans" font-size="19" font-weight="700" fill="#171513">金句删掉也成立：给它后果，或删除</text>
+
+  <line x1="56" y1="692" x2="1224" y2="692" stroke="#171513" stroke-opacity=".18"/>
+  <text x="56" y="714" class="small" font-size="12" fill="#6f675d">TVCN 原创流程示意 · 人物与台词为编写示例 · 不是实拍</text>
+  <text x="1224" y="714" text-anchor="end" class="small" font-size="12" fill="#6f675d">2026-11-28</text>
+</svg>

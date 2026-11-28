@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">角色一致性任务关系图</title>
+  <desc id="desc">角色卡的十个可见锚点生成主参考，经过三角度乘三光向的一致性测试，达到七成通过门槛后筛选六到十张参考包，绑定镜头清单的 refs，再批量生成并复核漂移；漂移会返回测试而不是直接重抽。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#111d33"/></linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#67e8f9"/></marker>
+  </defs>
+  <rect width="1280" height="720" rx="28" fill="url(#bg)"/>
+  <g font-family="Inter, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+    <text x="64" y="58" fill="#67e8f9" font-size="18" font-weight="700" letter-spacing="3">CHARACTER / 角色一致性</text>
+    <text x="64" y="108" fill="#f8fafc" font-size="38" font-weight="750">先把“同一个人”变成可验收的输入</text>
+    <text x="64" y="142" fill="#a8b5ca" font-size="18">角色卡 → 主参考 → 3×3 测试 → 参考包 → 镜头 refs → 漂移复核</text>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="184" width="250" height="128" rx="18"/>
+      <rect x="365" y="184" width="250" height="128" rx="18"/>
+      <rect x="666" y="184" width="250" height="128" rx="18"/>
+      <rect x="967" y="184" width="250" height="128" rx="18"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="88" y="214">01 / 输入</text><text x="389" y="214">02 / 基准</text><text x="690" y="214">03 / 测试</text><text x="991" y="214">04 / 闸门</text></g>
+    <g fill="#f8fafc" font-size="25" font-weight="700"><text x="88" y="251">角色卡</text><text x="389" y="251">主参考</text><text x="690" y="251">3 角度 × 3 光向</text><text x="991" y="251">≥ 7 / 9 通过</text></g>
+    <g fill="#a8b5ca" font-size="16"><text x="88" y="281">年龄 · 五官 · 发型</text><text x="389" y="281">正面平视 · 中性表情</text><text x="690" y="281">正 / 3⁄4 / 侧 × 窗 / 顶 / 逆</text><text x="991" y="281">且关键四类无缺项</text></g>
+    <g stroke="#67e8f9" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M314 248 H356"/><path d="M615 248 H657"/><path d="M916 248 H958"/></g>
+
+    <g fill="#13233a" stroke="#2a3d59" stroke-width="2">
+      <rect x="64" y="392" width="250" height="128" rx="18"/>
+      <rect x="365" y="392" width="250" height="128" rx="18"/>
+      <rect x="666" y="392" width="250" height="128" rx="18"/>
+      <rect x="967" y="392" width="250" height="128" rx="18"/>
+    </g>
+    <g fill="#67e8f9" font-size="14" font-weight="700"><text x="88" y="422">05 / 输出</text><text x="389" y="422">06 / 绑定</text><text x="690" y="422">07 / 生产</text><text x="991" y="422">08 / 复核</text></g>
+    <g fill="#f8fafc" font-size="25" font-weight="700"><text x="88" y="459">参考包</text><text x="389" y="459">Shot List refs</text><text x="690" y="459">镜头生成</text><text x="991" y="459">漂移对照</text></g>
+    <g fill="#a8b5ca" font-size="16"><text x="88" y="489">每角色 6–10 张入选</text><text x="389" y="489">引用角色卡与图的版本</text><text x="690" y="489">先关键镜头，再批量</text><text x="991" y="489">发缝 · 耳环 · 衣领</text></g>
+    <g stroke="#67e8f9" stroke-width="3" fill="none" marker-end="url(#arrow)"><path d="M314 456 H356"/><path d="M615 456 H657"/><path d="M916 456 H958"/><path d="M1092 312 V352 H189 V383"/></g>
+
+    <rect x="64" y="574" width="1153" height="78" rx="18" fill="#182b43" stroke="#37506f"/>
+    <circle cx="102" cy="613" r="16" fill="#f59e0b"/>
+    <text x="102" y="619" text-anchor="middle" fill="#0b1220" font-size="18" font-weight="800">!</text>
+    <text x="134" y="607" fill="#f8fafc" font-size="19" font-weight="700">漂移时回到 3×3 测试：每次只改一个变量</text>
+    <text x="134" y="634" fill="#a8b5ca" font-size="16">不要用 AI 换脸修补五官；授权不明或身份锚点改变时停止进入商用包。</text>
+    <path d="M1217 520 V613 H1224" stroke="#f59e0b" stroke-width="2" stroke-dasharray="7 6" fill="none"/>
+    <text x="64" y="690" fill="#71829b" font-size="14">TVCN 原创编辑流程示意 · 非模型实测输出</text>
+  </g>
+</svg>

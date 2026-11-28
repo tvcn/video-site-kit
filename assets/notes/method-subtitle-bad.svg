@@ -1,28 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="字幕难读">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(191,79,42,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#bf4f2a" stroke-width="1.4"/>
-<text x="72" y="82" fill="#bf4f2a" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 00 / METHOD CARD</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">321 / 348</text>
-<line x1="1000" y1="150" x2="1000" y2="500" stroke="#f3efe7" stroke-opacity=".35"/>
-<circle cx="1000" cy="180" r="11" fill="#bf4f2a" fill-opacity="0.45"/>
-<line x1="1010" y1="180" x2="1120" y2="180" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="250" r="7" fill="#bf4f2a" fill-opacity="0.55"/>
-<line x1="1010" y1="250" x2="1080" y2="250" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="330" r="11" fill="#bf4f2a" fill-opacity="0.65"/>
-<line x1="1010" y1="330" x2="1040" y2="330" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="400" r="7" fill="#bf4f2a" fill-opacity="0.75"/>
-<line x1="1010" y1="400" x2="1120" y2="400" stroke="#bf4f2a" stroke-opacity=".55"/>
-<circle cx="1000" cy="470" r="11" fill="#bf4f2a" fill-opacity="0.8500000000000001"/>
-<line x1="1010" y1="470" x2="1080" y2="470" stroke="#bf4f2a" stroke-opacity=".55"/>
-<text x="72" y="330" fill="#f3efe7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="68" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">字幕难读</tspan></text>
-<text x="72" y="424.8" fill="#f3efe7" fill-opacity=".62" font-family="ui-sans-serif,system-ui,sans-serif" font-size="24" letter-spacing="-.3"><tspan x="72" dy="0">The Subtitles Are Hard</tspan><tspan x="72" dy="22">to Read</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#bf4f2a"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">METHOD-SUBTITLE-BAD</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">现场手册 / FIELD NOTE</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="字幕时间基准、断行、遮挡和重新导入闭环">
+<rect width="1280" height="720" fill="#f4f1eb"/><rect width="1280" height="8" fill="#bf4f2a"/>
+<text x="54" y="58" font-family="sans-serif" font-size="14" fill="#bf4f2a" letter-spacing="2">TVCN / SUBTITLE REPAIR</text>
+<text x="54" y="116" font-family="sans-serif" font-size="36" font-weight="700" fill="#171513">字幕错误：先对齐时间，再改文字与位置</text>
+<text x="54" y="152" font-family="sans-serif" font-size="18" fill="#6f675d">看上方基准、中间画面、下方导入；预览正确不等于交付正确。</text>
+<g font-family="sans-serif"><rect x="54" y="202" width="1172" height="116" rx="12" fill="#171513"/><text x="78" y="238" font-size="15" font-weight="700" fill="#f3b29c">01 / 时间基准</text><text x="78" y="280" font-size="24" font-weight="700" fill="#fff">序列帧率　＋　起始时间码　＋　素材起点　＋　导出起点　＝　共同时间轴</text>
+<rect x="54" y="336" width="368" height="232" rx="12" fill="#fffdf8" stroke="#171513"/><text x="78" y="374" font-size="15" font-weight="700" fill="#bf4f2a">02 / 语义断行</text><text x="78" y="420" font-size="23" font-weight="700" fill="#171513"><tspan x="78" dy="0">按意群换行</tspan><tspan x="78" dy="36">不拆专名与数字</tspan><tspan x="78" dy="36">否定关系保持相连</tspan></text><text x="78" y="536" font-size="16" fill="#6f675d">别用缩小字号掩盖长句</text>
+<rect x="440" y="336" width="368" height="232" rx="12" fill="#fffdf8" stroke="#171513"/><text x="464" y="374" font-size="15" font-weight="700" fill="#bf4f2a">03 / 专名与数字</text><text x="464" y="420" font-size="23" font-weight="700" fill="#171513"><tspan x="464" dy="0">对照台本逐条核</tspan><tspan x="464" dy="36">人名、术语、单位</tspan><tspan x="464" dy="36">日期与否定句复核</tspan></text><text x="464" y="536" font-size="16" fill="#6f675d">自动识别必须人工校对</text>
+<rect x="826" y="336" width="400" height="232" rx="12" fill="#fffdf8" stroke="#171513"/><text x="850" y="374" font-size="15" font-weight="700" fill="#bf4f2a">04 / 遮挡与重新导入</text><text x="850" y="420" font-size="22" font-weight="700" fill="#171513"><tspan x="850" dy="0">避开嘴、手与界面</tspan><tspan x="850" dy="36">关闭旧轨，导入修订版</tspan><tspan x="850" dy="36">检查字体、语言与编码</tspan></text><text x="850" y="536" font-size="16" fill="#6f675d">在目标播放器看实际文件</text>
+<line x1="54" y1="612" x2="1226" y2="612" stroke="#bf4f2a" stroke-width="2"/><text x="54" y="650" font-family="sans-serif" font-size="18" fill="#171513">首、中、尾各查一个语音起点：整体偏移统一校正；越到后面误差越大则查帧率与代理。</text><text x="54" y="688" font-family="sans-serif" font-size="13" fill="#6f675d">TVCN / ORIGINAL DIAGRAM / ALL PARAMETERS ARE TEACHING ASSUMPTIONS</text></g></svg>

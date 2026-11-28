@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img">
+  <title>人物弧线三选择图</title>
+  <desc>同一开店压力下，人物先隐藏故障，再求助但隐瞒原因而失败，最后公开故障并共同修复。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#7dd3fc"/>
+    </marker>
+  </defs>
+  <style>
+    .bg{fill:#0f172a}.panel{fill:#17243b;stroke:#334766;stroke-width:2}.band{fill:#1e3352}.title{font:700 34px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#f8fafc}.sub{font:400 18px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#a9bad2}.h{font:700 23px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#f8fafc}.b{font:400 18px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#dbe7f5}.small{font:400 16px 'Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#a9bad2}.accent{fill:#fbbf24}.teal{fill:#5eead4}.coral{fill:#fb7185}.line{stroke:#7dd3fc;stroke-width:3;fill:none;marker-end:url(#arrow)}
+  </style>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="title" x="64" y="62">人物弧线：同一压力下，选择改变</text>
+  <text class="sub" x="64" y="100">不要写“变勇敢了”；写他做了什么、放弃了什么、首尾状态有何不同。</text>
+  <rect class="band" x="64" y="140" width="1152" height="64" rx="16"/>
+  <text class="h" x="88" y="181">同类压力：重要机芯必须在开店前修好</text>
+  <g>
+    <rect class="panel" x="64" y="240" width="368" height="310" rx="18"/>
+    <circle class="accent" cx="96" cy="276" r="10"/>
+    <text class="h" x="118" y="284">第一次：旧习惯</text>
+    <text class="b" x="88" y="340">小满报告齿轮异响</text>
+    <text class="b" x="88" y="380">周澄合上零件盒</text>
+    <text class="b" x="88" y="420">独自赶工，跳过校准</text>
+    <line x1="88" y1="447" x2="408" y2="447" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="88" y="482">保住面子；失去客户信任</text>
+    <text class="small" x="88" y="518">状态：封闭台面，不解释</text>
+  </g>
+  <path class="line" d="M 438 395 L 450 395"/>
+  <g>
+    <rect class="panel" x="456" y="240" width="368" height="310" rx="18"/>
+    <circle class="coral" cx="488" cy="276" r="10"/>
+    <text class="h" x="510" y="284">第二次：尝试与失败</text>
+    <text class="b" x="480" y="340">请小满帮忙</text>
+    <text class="b" x="480" y="380">却谎称只是缺灯光</text>
+    <text class="b" x="480" y="420">隐瞒原因，操作再次出错</text>
+    <line x1="480" y1="447" x2="800" y2="447" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="480" y="482">损失时间；退回独占台面</text>
+    <text class="small" x="480" y="518">旧习惯参与造成失败</text>
+  </g>
+  <path class="line" d="M 830 395 L 842 395"/>
+  <g>
+    <rect class="panel" x="848" y="240" width="368" height="310" rx="18"/>
+    <circle class="teal" cx="880" cy="276" r="10"/>
+    <text class="h" x="902" y="284">第三次：选择与付账</text>
+    <text class="b" x="872" y="340">打开零件盒</text>
+    <text class="b" x="872" y="380">画出裂纹，请小满扶灯</text>
+    <text class="b" x="872" y="420">分享佣金，公开维修记录</text>
+    <line x1="872" y1="447" x2="1192" y2="447" stroke="#334766" stroke-width="2"/>
+    <text class="small" x="872" y="482">放弃“从不出错”的面子</text>
+    <text class="small" x="872" y="518">状态：共用台面，公开说明</text>
+  </g>
+  <rect class="panel" x="64" y="582" width="1152" height="82" rx="18"/>
+  <text class="h" x="88" y="618">看哪里、据此做什么</text>
+  <text class="b" x="390" y="618">对照首尾：遮住零件 → 展示裂纹；独占 → 共用；空白 → 公开记录。</text>
+  <text class="small" x="390" y="646">只改态度不算弧线；动作、关系位置和代价都要变。</text>
+</svg>

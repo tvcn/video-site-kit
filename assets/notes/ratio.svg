@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">灯比：先分清测光类型，再计算与验证</title>
+  <desc id="desc">在同一脸部位置分别测主光和补光的入射照度，反射亮度单独记录。理想点光源用距离平方关系估算，最后以试拍验收。</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="9" fill="#3d6d8a"/>
+  <text x="54" y="48" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#3d6d8a">TVCN / LIGHTING RATIO / ORIGINAL DIAGRAM</text>
+  <text x="54" y="103" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="38" font-weight="700" fill="#171513">灯比：先分清测光类型，再计算与验证</text>
+  <text x="54" y="139" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="17" fill="#6f675d">比例只描述亮度关系；不承诺情绪、肤色或质感。</text>
+
+  <rect x="54" y="168" width="1172" height="336" rx="16" fill="#fffdf8" stroke="#171513" stroke-opacity=".18"/>
+  <text x="80" y="202" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#6f675d">01 / 固定同一个脸部测点</text>
+  <circle cx="174" cy="345" r="46" fill="#e8d2bd" stroke="#171513"/>
+  <circle cx="192" cy="335" r="4" fill="#171513"/>
+  <path d="M126 405 Q174 367 222 405 L231 460 L117 460 Z" fill="#35596b"/>
+  <line x1="174" y1="299" x2="174" y2="391" stroke="#b56e36" stroke-width="3" stroke-dasharray="7 5"/>
+  <circle cx="174" cy="345" r="8" fill="#b56e36"/>
+  <text x="174" y="280" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#9a572a">测点不移动</text>
+  <path d="M84 236 L140 304 M264 236 L208 304" stroke="#3d6d8a" stroke-width="3"/>
+  <path d="M84 226 L107 228 L84 248 Z M264 226 L241 228 L264 248 Z" fill="#3d6d8a"/>
+  <text x="82" y="216" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#3d6d8a">主光</text>
+  <text x="239" y="216" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#3d6d8a">补光</text>
+  <text x="174" y="486" text-anchor="middle" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">分别开关，记录单位与朝向</text>
+
+  <line x1="326" y1="194" x2="326" y2="477" stroke="#171513" stroke-opacity=".15"/>
+  <text x="354" y="202" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#6f675d">02 / 两类读数分开记录</text>
+  <rect x="354" y="225" width="394" height="102" rx="10" fill="#e2eff2" stroke="#3d6d8a"/>
+  <text x="378" y="259" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#3d6d8a">入射照度 / lux</text>
+  <text x="378" y="289" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" fill="#171513">光到达脸部测点；主光、补光各测一次</text>
+  <text x="378" y="312" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">比较同类型、同位置、同单位的读数</text>
+  <rect x="354" y="343" width="394" height="102" rx="10" fill="#f6e8d8" stroke="#b56e36"/>
+  <text x="378" y="377" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="20" font-weight="700" fill="#9a572a">反射亮度 / cd/m²</text>
+  <text x="378" y="407" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" fill="#171513">表面返回的光；受肤色、纹理与角度影响</text>
+  <text x="378" y="430" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">不能与 lux 直接相除，也不能互相替代</text>
+
+  <line x1="774" y1="194" x2="774" y2="477" stroke="#171513" stroke-opacity=".15"/>
+  <text x="802" y="202" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#6f675d">03 / 计算后用试拍验收</text>
+  <rect x="802" y="225" width="398" height="102" rx="10" fill="#e6e9df" stroke="#66735c"/>
+  <text x="826" y="258" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#4f5d47">线性比 R = 亮侧 ÷ 暗侧</text>
+  <text x="826" y="287" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="16" fill="#171513">档差 = log₂R：2:1 为 1 档</text>
+  <text x="826" y="312" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">4:1 为 2 档，8:1 为 3 档</text>
+  <rect x="802" y="343" width="398" height="102" rx="10" fill="#fffdf8" stroke="#3d6d8a"/>
+  <text x="826" y="377" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#3d6d8a">理想点光源：E ∝ 1/d²</text>
+  <text x="826" y="407" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" fill="#171513">距离 ×2 → 照度约 ÷4；距离 ×√2 → ÷2</text>
+  <text x="826" y="430" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">软光与窗光不硬套公式，移动后重新测量</text>
+
+  <rect x="54" y="529" width="1172" height="126" rx="12" fill="#171513"/>
+  <text x="78" y="560" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#9fc7d6">FIELD SEQUENCE</text>
+  <text x="78" y="595" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="21" font-weight="700" fill="#fffdf8">锁人物与曝光 → 固定测点 → 分测主补 → 算比与档差</text>
+  <text x="78" y="626" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" fill="#d9d4cb">一次只改一个变量；回放检查眼白、暗侧眼神、手部、服装与背景。</text>
+  <text x="1226" y="694" text-anchor="end" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" fill="#6f675d">教学示意 · 所有数值需按现场条件重测</text>
+</svg>

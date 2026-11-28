@@ -312,7 +312,7 @@ def page_en():
     return {
         "id": "EN29", "path": "/lab/", "section": "Tools & models", "section_key": "knowledge", "section_href": "/en/tools/",
         "type": "Interactive lab", "title": "AI lab: three demo recipes + a 10-second tool picker", "short_title": "AI lab",
-        "deck": "A demo is not a fake finished film. It is a shot sheet you can actually run. Three recipes are broken into timed beats; four questions return a tool stack. No real footage, no decorative images.",
+        "deck": "A demo is not a fake finished film. It is a shot sheet you can actually run. Three recipes are broken into timed beats; four questions return a tool stack. No real footage; explanatory diagrams only when they clarify the task.",
         "goal": "See how a film is structured, then pick three tools for your hardware and budget.",
         "output": "One recipe timeline + one three-tool stack + one first-test record.",
         "time": "10–40 minutes", "cost": "¥0", "level": "Beginner",

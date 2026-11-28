@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">产品广告：从产品真值到可验收成片</title>
+  <desc id="desc">产品参考图和真值表进入关键帧与三镜头候选，产品身份检查通过后，在干净底片上贴合授权包装字，再核对卖点并导出。身份失败时回到补充参考、降低运动或改实拍。</desc>
+  <defs>
+    <style>
+      .bg{fill:#f4f7fb}.panel{fill:#fff;stroke:#d7e0eb;stroke-width:2}.head{fill:#10233f;font:700 34px 'Noto Sans SC','Microsoft YaHei',sans-serif}.sub{fill:#52647b;font:18px 'Noto Sans SC','Microsoft YaHei',sans-serif}.box{fill:#fff;stroke:#b9c8da;stroke-width:2}.gate{fill:#e9f7f2;stroke:#16836b;stroke-width:3}.num{fill:#2463a7;font:700 16px sans-serif}.bt{fill:#172b45;font:700 20px 'Noto Sans SC','Microsoft YaHei',sans-serif}.bs{fill:#53667e;font:16px 'Noto Sans SC','Microsoft YaHei',sans-serif}.small{fill:#344a65;font:16px 'Noto Sans SC','Microsoft YaHei',sans-serif}.label{fill:#8b3a2f;font:700 16px 'Noto Sans SC','Microsoft YaHei',sans-serif}.arrow{fill:none;stroke:#2463a7;stroke-width:3;marker-end:url(#arrow)}.back{fill:none;stroke:#b24a3c;stroke-width:3;stroke-dasharray:8 6;marker-end:url(#back-arrow)}
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#2463a7"/></marker>
+    <marker id="back-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#b24a3c"/></marker>
+  </defs>
+  <rect class="bg" width="1280" height="720"/>
+  <text class="head" x="60" y="58">产品广告：先锁产品身份，再贴包装字</text>
+  <text class="sub" x="60" y="96">同一包装版本 → 同一光线 → 同一真值；任何身份漂移都不能用字幕遮盖</text>
+  <text class="small" x="60" y="140">正常制作链路</text>
+  <line class="arrow" x1="170" y1="134" x2="230" y2="134"/>
+  <text class="small" x="250" y="140">失败回退</text>
+  <line class="back" x1="360" y1="134" x2="430" y2="134"/>
+
+  <rect class="box" x="60" y="180" width="200" height="150" rx="14"/>
+  <text class="num" x="82" y="210">01 · INPUT</text>
+  <text class="bt" x="82" y="244">参考图 + 真值表</text>
+  <text class="bs" x="82" y="275">REF-P1–P4 同版本</text>
+  <text class="bs" x="82" y="302">瓶型 / 字区 / 材质</text>
+
+  <rect class="box" x="300" y="180" width="200" height="150" rx="14"/>
+  <text class="num" x="322" y="210">02 · PLAN</text>
+  <text class="bt" x="322" y="244">关键帧 + 候选</text>
+  <text class="bs" x="322" y="275">微距 / 拿起 / 定格</text>
+  <text class="bs" x="322" y="302">每镜头 A/B/C 选 1</text>
+
+  <rect class="gate" x="540" y="180" width="200" height="150" rx="14"/>
+  <text class="num" x="562" y="210" fill="#16836b">03 · HARD GATE</text>
+  <text class="bt" x="562" y="244">产品身份检查</text>
+  <text class="bs" x="562" y="275">轮廓 / 标签 / logo</text>
+  <text class="bs" x="562" y="302">材质 / 颜色连续</text>
+
+  <rect class="box" x="780" y="180" width="200" height="150" rx="14"/>
+  <text class="num" x="802" y="210">04 · COMPOSITE</text>
+  <text class="bt" x="802" y="244">干净底片 → 贴字</text>
+  <text class="bs" x="802" y="275">授权 LBL-MASTER</text>
+  <text class="bs" x="802" y="302">跟踪 / 四角透视</text>
+
+  <rect class="box" x="1020" y="180" width="200" height="150" rx="14"/>
+  <text class="num" x="1042" y="210">05 · RELEASE</text>
+  <text class="bt" x="1042" y="244">核对卖点并导出</text>
+  <text class="bs" x="1042" y="275">字幕与包装不混层</text>
+  <text class="bs" x="1042" y="302">回抓三帧做对比</text>
+
+  <path class="arrow" d="M260 255 H296"/>
+  <path class="arrow" d="M500 255 H536"/>
+  <path class="arrow" d="M740 255 H776"/>
+  <path class="arrow" d="M980 255 H1016"/>
+  <path class="back" d="M540 310 V386 H400 V334"/>
+  <text class="label" x="416" y="374">身份失败：补参考 / 降运动 / 改实拍</text>
+  <text class="small" x="60" y="415">只有包装文字坏、产品面稳定时，才进入贴字；产品身份坏就直接回退。</text>
+
+  <rect class="panel" x="60" y="452" width="550" height="208" rx="14"/>
+  <text class="bt" x="84" y="486">参考与成片：用固定标签对齐</text>
+  <text class="small" x="84" y="520">REF-P1 正面 → 轮廓、瓶肩、标签上沿</text>
+  <text class="small" x="84" y="550">REF-P3 特写 → 字区、logo 方向、法定字段</text>
+  <text class="small" x="84" y="580">FINAL 01.5 / 06.0 / 12.0s → 从最终导出回抓</text>
+  <text class="small" x="84" y="616">结论必须写：一致 / 不一致 / 无法判断 + 证据</text>
+  <text class="bs" x="84" y="644">不用生成预览冒充成片帧</text>
+
+  <rect class="panel" x="640" y="452" width="580" height="208" rx="14"/>
+  <text class="bt" x="664" y="486">贴字三层关系：不要互相遮盖</text>
+  <rect x="664" y="510" width="150" height="52" rx="8" fill="#eef4fb" stroke="#b9c8da"/>
+  <text class="small" x="682" y="542">产品干净底片</text>
+  <rect x="854" y="510" width="150" height="52" rx="8" fill="#eef4fb" stroke="#b9c8da"/>
+  <text class="small" x="872" y="542">产品面透视</text>
+  <rect x="1044" y="510" width="150" height="52" rx="8" fill="#e9f7f2" stroke="#16836b"/>
+  <text class="small" x="1062" y="542">授权包装母版</text>
+  <path class="arrow" d="M814 536 H850"/>
+  <path class="arrow" d="M1004 536 H1040"/>
+  <text class="small" x="664" y="596">卖点字幕另建一层：只写一个已核实事实</text>
+  <text class="small" x="664" y="626">验收看实际帧；授权、字区、漂移都要留记录</text>
+  <text class="bs" x="664" y="648">流程示意，不代表实测模型输出</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Sound bridges: J-cut leads in, L-cut lingers out</title>
+  <desc id="desc">On the left, a J-cut places next-scene dialogue twenty-four frames before the picture cut and lets it continue twelve frames into the new picture. On the right, an L-cut keeps previous-scene dialogue twenty-four frames beyond the picture cut. Both avoid accidental speech overlap and require picture to work independently.</desc>
+  <rect width="1280" height="720" fill="#f6f3ed"/>
+  <rect width="1280" height="8" fill="#3d6d8a"/>
+  <text x="54" y="50" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / SOUND / BRIDGES</text>
+  <text x="54" y="98" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700">Make picture work; cross sound only where needed</text>
+  <text x="54" y="130" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="15">Fictional example · 24 fps · picture cuts stay fixed; only audio placement moves</text>
+
+  <rect x="54" y="158" width="568" height="328" rx="16" fill="#fffdf8" stroke="#3d6d8a" stroke-opacity=".28"/>
+  <text x="80" y="194" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">J-CUT / NEXT SOUND LEADS</text>
+  <text x="80" y="226" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">Next scene speaks first</text>
+  <text x="90" y="268" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="13">Picture</text>
+  <rect x="150" y="252" width="196" height="42" rx="6" fill="#dfe5e8"/>
+  <rect x="346" y="252" width="240" height="42" rx="6" fill="#eaf2f6"/>
+  <text x="248" y="279" text-anchor="middle" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="14">Previous</text>
+  <text x="466" y="279" text-anchor="middle" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="14">Next</text>
+  <line x1="346" y1="240" x2="346" y2="420" stroke="#b95c32" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="90" y="332" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="13">Sound</text>
+  <rect x="150" y="316" width="124" height="42" rx="6" fill="#6f675d"/>
+  <rect x="286" y="316" width="164" height="42" rx="6" fill="#3d6d8a"/>
+  <text x="212" y="343" text-anchor="middle" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="13">A dialogue</text>
+  <text x="368" y="343" text-anchor="middle" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="13">B line</text>
+  <line x1="286" y1="366" x2="346" y2="366" stroke="#b95c32" stroke-width="4"/>
+  <line x1="346" y1="366" x2="450" y2="366" stroke="#b95c32" stroke-width="4"/>
+  <text x="316" y="392" text-anchor="middle" fill="#b95c32" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">24f lead</text>
+  <text x="398" y="392" text-anchor="middle" fill="#b95c32" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">12f tail</text>
+  <text x="80" y="452" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="13">A ends at 10:18; B starts at 11:00. Gap: 12 frames.</text>
+
+  <rect x="658" y="158" width="568" height="328" rx="16" fill="#fffdf8" stroke="#3d6d8a" stroke-opacity=".28"/>
+  <text x="684" y="194" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700">L-CUT / PREVIOUS SOUND LINGERS</text>
+  <text x="684" y="226" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">Previous scene stays in the ear</text>
+  <text x="694" y="268" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="13">Picture</text>
+  <rect x="754" y="252" width="196" height="42" rx="6" fill="#dfe5e8"/>
+  <rect x="950" y="252" width="240" height="42" rx="6" fill="#eaf2f6"/>
+  <text x="852" y="279" text-anchor="middle" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="14">Speaker</text>
+  <text x="1070" y="279" text-anchor="middle" fill="#171513" font-family="Arial,Helvetica,sans-serif" font-size="14">Listener reaction</text>
+  <line x1="950" y1="240" x2="950" y2="420" stroke="#b95c32" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="694" y="332" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="13">Sound</text>
+  <rect x="836" y="316" width="188" height="42" rx="6" fill="#3d6d8a"/>
+  <rect x="1024" y="316" width="140" height="42" rx="6" fill="#6f675d"/>
+  <text x="930" y="343" text-anchor="middle" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="13">A complete tail</text>
+  <text x="1094" y="343" text-anchor="middle" fill="#fffdf8" font-family="Arial,Helvetica,sans-serif" font-size="13">B reply</text>
+  <line x1="950" y1="366" x2="1024" y2="366" stroke="#b95c32" stroke-width="4"/>
+  <text x="987" y="392" text-anchor="middle" fill="#b95c32" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">24f tail</text>
+  <text x="684" y="452" fill="#6f675d" font-family="Arial,Helvetica,sans-serif" font-size="13">A ends at 29:00; B starts at 29:00. No speech overlap.</text>
+
+  <g font-family="Arial,Helvetica,sans-serif">
+    <rect x="54" y="514" width="370" height="144" rx="14" fill="#171513"/>
+    <text x="78" y="548" fill="#c7dce8" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">ONE TASK ONLY</text>
+    <text x="78" y="582" fill="#fffdf8" font-size="21" font-weight="700">Place, emotion or information</text>
+    <text x="78" y="620" fill="#d5d0c7" font-size="14">If the purpose cannot be named, keep the cut.</text>
+    <rect x="455" y="514" width="370" height="144" rx="14" fill="#fff0ed" stroke="#b4473c" stroke-opacity=".3"/>
+    <text x="479" y="548" fill="#b4473c" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">NO ACCIDENTAL OVERLAP</text>
+    <text x="479" y="582" fill="#171513" font-size="21" font-weight="700">Protect focus and consonants</text>
+    <text x="479" y="620" fill="#6f675d" font-size="14">Fade stable ambience, not speech attacks.</text>
+    <rect x="856" y="514" width="370" height="144" rx="14" fill="#eaf6ef" stroke="#2f7658" stroke-opacity=".3"/>
+    <text x="880" y="548" fill="#2f7658" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">THREE PASSES</text>
+    <text x="880" y="582" fill="#171513" font-size="21" font-weight="700">With sound, muted, audio only</text>
+    <text x="880" y="620" fill="#6f675d" font-size="14">Check attention, picture and speech order.</text>
+  </g>
+  <line x1="54" y1="692" x2="1226" y2="692" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="712" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="10">TVCN ORIGINAL DIAGRAM · FICTIONAL TIMELINE, NOT AN AUDIO SOFTWARE INTERFACE</text>
+</svg>

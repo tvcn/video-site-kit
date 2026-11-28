@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">粗剪：先检验镜头目的，再记录删改</title>
+  <desc id="desc">一句话故事给出主角、目标和阻力；组装版逐镜判断是否重复、是否承担因果，再决定保留、裁剪、移动或删除，并记录源时间码与新时间线位置。</desc>
+  <rect width="1280" height="720" fill="#f4f1eb"/>
+  <rect width="1280" height="8" fill="#b96a35"/>
+  <text x="54" y="52" fill="#b96a35" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / EDIT / ROUGH CUT</text>
+  <text x="54" y="102" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="700">先检验镜头目的，再记录删改</text>
+  <text x="54" y="134" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15">结构先于节奏 · 新增信息先于镜头长度 · 记录先于记忆</text>
+
+  <rect x="54" y="166" width="1172" height="90" rx="14" fill="#171513"/>
+  <text x="78" y="198" fill="#c7dce8" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">ONE-SENTENCE STORY</text>
+  <text x="78" y="232" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="700">谁想要什么</text>
+  <text x="292" y="232" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="700">被什么挡住</text>
+  <text x="520" y="232" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="700">必须做什么</text>
+  <text x="754" y="232" fill="#fffdf8" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="19" font-weight="700">结果与代价</text>
+  <g stroke="#f0a79f" stroke-width="2"><line x1="258" y1="211" x2="278" y2="211"/><line x1="486" y1="211" x2="506" y2="211"/><line x1="720" y1="211" x2="740" y2="211"/></g>
+  <g fill="#f0a79f"><path d="M278 205 L286 211 L278 217 Z"/><path d="M506 205 L514 211 L506 217 Z"/><path d="M740 205 L748 211 L740 217 Z"/></g>
+
+  <rect x="54" y="282" width="292" height="220" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+  <text x="80" y="318" fill="#9a4f20" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">V0 / ASSEMBLY</text>
+  <text x="80" y="354" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700">按分镜组装</text>
+  <text x="80" y="392" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14">先完整，再标出：</text>
+  <text x="80" y="422" fill="#b4473c" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">重复 · 装饰</text>
+  <text x="80" y="446" fill="#b4473c" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" font-weight="700">解释 · 等待</text>
+  <text x="80" y="478" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="11">DO NOT DELETE ON IMPULSE</text>
+
+  <path d="M346 392 H380" fill="none" stroke="#b96a35" stroke-width="3"/>
+  <path d="M372 384 L380 392 L372 400" fill="none" stroke="#b96a35" stroke-width="3"/>
+
+  <rect x="380" y="282" width="520" height="220" rx="14" fill="#fff3e8" stroke="#b96a35" stroke-opacity=".35"/>
+  <text x="406" y="318" fill="#9a4f20" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">PER-SHOT DECISION</text>
+  <text x="406" y="350" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="17" font-weight="700">它是否新增信息或承担因果？</text>
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700">
+    <rect x="406" y="374" width="104" height="42" rx="8" fill="#eaf6ef"/><text x="458" y="401" text-anchor="middle" fill="#246348">保留</text>
+    <rect x="522" y="374" width="104" height="42" rx="8" fill="#eaf2f6"/><text x="574" y="401" text-anchor="middle" fill="#3d6d8a">裁剪</text>
+    <rect x="638" y="374" width="104" height="42" rx="8" fill="#fffdf8"/><text x="690" y="401" text-anchor="middle" fill="#413d37">移动</text>
+    <rect x="754" y="374" width="120" height="42" rx="8" fill="#fff0ed"/><text x="814" y="401" text-anchor="middle" fill="#9c3028">删除 / 补拍</text>
+  </g>
+  <text x="406" y="450" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">拿不准就做 A/B；两版只改这一处。</text>
+  <text x="406" y="476" fill="#9a4f20" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13" font-weight="700">不要用转场遮住缺失的因果。</text>
+
+  <path d="M900 392 H934" fill="none" stroke="#b96a35" stroke-width="3"/>
+  <path d="M926 384 L934 392 L926 400" fill="none" stroke="#b96a35" stroke-width="3"/>
+
+  <rect x="934" y="282" width="292" height="220" rx="14" fill="#eaf6ef" stroke="#2f7658" stroke-opacity=".35"/>
+  <text x="960" y="318" fill="#2f7658" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700">V1 / STRUCTURAL CUT</text>
+  <text x="960" y="354" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="22" font-weight="700">先让故事成立</text>
+  <text x="960" y="398" fill="#246348" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15">目标、阻力、结果可复述</text>
+  <text x="960" y="432" fill="#246348" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15">结果与代价仍然保留</text>
+  <text x="960" y="466" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">READY FOR PACING REVIEW</text>
+
+  <rect x="54" y="528" width="1172" height="134" rx="14" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+  <text x="78" y="562" fill="#3d6d8a" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1">TIMECODE CHANGE LOG</text>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="13">
+    <text x="78" y="602" fill="#6f675d">SOURCE IN–OUT</text><text x="330" y="602" fill="#6f675d">ACTION</text><text x="518" y="602" fill="#6f675d">NEW TIMELINE IN–OUT</text><text x="866" y="602" fill="#6f675d">REASON</text>
+  </g>
+  <line x1="78" y1="616" x2="1202" y2="616" stroke="#171513" stroke-opacity=".12"/>
+  <g font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="14" fill="#171513">
+    <text x="78" y="642">源入点–源出点</text><text x="330" y="642">删 / 裁 / 移 / 留</text><text x="518" y="642">新时间线入点–出点</text><text x="866" y="642">新增信息与因果</text>
+  </g>
+
+  <line x1="54" y1="694" x2="1226" y2="694" stroke="#171513" stroke-opacity=".14"/>
+  <text x="54" y="712" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="10">TVCN ORIGINAL DIAGRAM · DECISION RECORD, NOT AN EDITING INTERFACE</text>
+</svg>

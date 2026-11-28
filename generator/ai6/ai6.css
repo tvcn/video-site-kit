@@ -158,6 +158,13 @@
 
 .article-body p code, .article-body li code, .article-body td code, .article-body h2 code, .article-body h3 code { overflow-wrap: anywhere; word-break: break-word; }
 
+/* Task figures: explanatory visuals, never decorative imagery. */
+.ai6-task-figure { margin: 18px 0 24px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--surface); }
+.ai6-task-figure img { display: block; width: 100%; height: auto; }
+.ai6-task-figure figcaption { padding: 11px 14px 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 11px; line-height: 1.65; }
+.media-credit { display: block; margin-top: 6px; color: var(--muted); font-size: 10px; line-height: 1.5; }
+.media-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
 /* Lab: timeline recipes + tool picker. No decorative imagery. */
 .ai6-lab-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 10px; }
 .ai6-lab-tab { border: 1px solid var(--line-strong); border-radius: 999px; background: var(--surface); color: var(--muted); padding: 6px 11px; font: 600 11px/1.4 var(--mono, monospace); cursor: pointer; }
