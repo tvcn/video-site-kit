@@ -960,8 +960,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1235,
-      "words_en": 913,
+      "words_zh": 1220,
+      "words_en": 966,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
@@ -6543,6 +6543,38 @@
       "files": {
         "zh": "tools/zh/nle-compare.md",
         "en": "tools/en/nle-compare.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.practical-bulb",
+      "site": "tools",
+      "type": "tool",
+      "slug": "practical-bulb",
+      "title_zh": "实用灯泡：色温与调光",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1696,
+      "words_en": 1230,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "practical-bulb-core"
+      ],
+      "media_ids_en": [
+        "practical-bulb-core"
+      ],
+      "files": {
+        "zh": "tools/zh/practical-bulb.md",
+        "en": "tools/en/practical-bulb.md"
       }
     },
     {
@@ -14402,8 +14434,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1360,
-      "words_en": 835,
+      "words_zh": 1390,
+      "words_en": 882,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -15203,7 +15235,7 @@
       "duplicate_h2": 0,
       "thin": false,
       "words_zh": 1819,
-      "words_en": 1144,
+      "words_en": 1188,
       "tables_zh": 2,
       "tables_en": 2,
       "media_ids_zh": [
@@ -15266,8 +15298,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1336,
-      "words_en": 992,
+      "words_zh": 1321,
+      "words_en": 994,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -15362,8 +15394,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1341,
-      "words_en": 1218,
+      "words_zh": 1343,
+      "words_en": 1240,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -15666,38 +15698,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.practical-bulb",
-      "site": "tools",
-      "type": "tool",
-      "slug": "practical-bulb",
-      "title_zh": "实用灯泡：色温与调光",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1335,
-      "words_en": 990,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "practical-bulb-core"
-      ],
-      "media_ids_en": [
-        "practical-bulb-core"
-      ],
-      "files": {
-        "zh": "tools/zh/practical-bulb.md",
-        "en": "tools/en/practical-bulb.md"
-      }
-    },
-    {
       "translation_key": "tools.tutorial.proxy-create",
       "site": "tools",
       "type": "article",
@@ -15970,8 +15970,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1243,
-      "words_en": 898,
+      "words_zh": 1254,
+      "words_en": 907,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
