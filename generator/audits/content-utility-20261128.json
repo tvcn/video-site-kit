@@ -5170,6 +5170,70 @@
       }
     },
     {
+      "translation_key": "tools.capability.ai-video-tool",
+      "site": "tools",
+      "type": "tool",
+      "slug": "ai-video-tool",
+      "title_zh": "AI 视频工具：先看可控性",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2146,
+      "words_en": 1315,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "ai-video-tool-core"
+      ],
+      "media_ids_en": [
+        "ai-video-tool-core"
+      ],
+      "files": {
+        "zh": "tools/zh/ai-video-tool.md",
+        "en": "tools/en/ai-video-tool.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.anamorphic",
+      "site": "tools",
+      "type": "tool",
+      "slug": "anamorphic",
+      "title_zh": "变形宽银幕：炫光与畸变",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2159,
+      "words_en": 1340,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "anamorphic-core"
+      ],
+      "media_ids_en": [
+        "anamorphic-core"
+      ],
+      "files": {
+        "zh": "tools/zh/anamorphic.md",
+        "en": "tools/en/anamorphic.md"
+      }
+    },
+    {
       "translation_key": "tools.capability.animation-software",
       "site": "tools",
       "type": "tool",
@@ -5199,6 +5263,38 @@
       "files": {
         "zh": "tools/zh/animation-software.md",
         "en": "tools/en/animation-software.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.audio-interface",
+      "site": "tools",
+      "type": "tool",
+      "slug": "audio-interface",
+      "title_zh": "音频接口：输入与增益",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2081,
+      "words_en": 1403,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "audio-interface-core"
+      ],
+      "media_ids_en": [
+        "audio-interface-core"
+      ],
+      "files": {
+        "zh": "tools/zh/audio-interface.md",
+        "en": "tools/en/audio-interface.md"
       }
     },
     {
@@ -5359,6 +5455,70 @@
       "files": {
         "zh": "tools/zh/camera/camera-choice.md",
         "en": "tools/en/camera/camera-choice.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.cfexpress",
+      "site": "tools",
+      "type": "tool",
+      "slug": "cfexpress",
+      "title_zh": "CFexpress 卡：速度与发热",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2120,
+      "words_en": 1432,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "cfexpress-core"
+      ],
+      "media_ids_en": [
+        "cfexpress-core"
+      ],
+      "files": {
+        "zh": "tools/zh/cfexpress.md",
+        "en": "tools/en/cfexpress.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.cloud-render",
+      "site": "tools",
+      "type": "tool",
+      "slug": "cloud-render",
+      "title_zh": "云渲染：成本与传输",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2046,
+      "words_en": 1311,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "cloud-render-core"
+      ],
+      "media_ids_en": [
+        "cloud-render-core"
+      ],
+      "files": {
+        "zh": "tools/zh/cloud-render.md",
+        "en": "tools/en/cloud-render.md"
       }
     },
     {
@@ -5970,6 +6130,70 @@
       }
     },
     {
+      "translation_key": "tools.capability.led-panel",
+      "site": "tools",
+      "type": "tool",
+      "slug": "led-panel",
+      "title_zh": "LED 面板灯：显色与亮度",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1959,
+      "words_en": 1327,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "led-panel-core"
+      ],
+      "media_ids_en": [
+        "led-panel-core"
+      ],
+      "files": {
+        "zh": "tools/zh/led-panel.md",
+        "en": "tools/en/led-panel.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.lto-archive",
+      "site": "tools",
+      "type": "tool",
+      "slug": "lto-archive",
+      "title_zh": "LTO 归档：长期冷备",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1959,
+      "words_en": 1317,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "lto-archive-core"
+      ],
+      "media_ids_en": [
+        "lto-archive-core"
+      ],
+      "files": {
+        "zh": "tools/zh/lto-archive.md",
+        "en": "tools/en/lto-archive.md"
+      }
+    },
+    {
       "translation_key": "tools.capability.matte-box",
       "site": "tools",
       "type": "tool",
@@ -6287,6 +6511,38 @@
       "files": {
         "zh": "tools/zh/workflow/storage.md",
         "en": "tools/en/workflow/storage.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.timecode",
+      "site": "tools",
+      "type": "tool",
+      "slug": "timecode",
+      "title_zh": "时间码：多机同步",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1924,
+      "words_en": 1272,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "timecode-core"
+      ],
+      "media_ids_en": [
+        "timecode-core"
+      ],
+      "files": {
+        "zh": "tools/zh/timecode.md",
+        "en": "tools/en/timecode.md"
       }
     },
     {
@@ -13714,102 +13970,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.ai-video-tool",
-      "site": "tools",
-      "type": "tool",
-      "slug": "ai-video-tool",
-      "title_zh": "AI 视频工具：先看可控性",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1366,
-      "words_en": 835,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "ai-video-tool-core"
-      ],
-      "media_ids_en": [
-        "ai-video-tool-core"
-      ],
-      "files": {
-        "zh": "tools/zh/ai-video-tool.md",
-        "en": "tools/en/ai-video-tool.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.anamorphic",
-      "site": "tools",
-      "type": "tool",
-      "slug": "anamorphic",
-      "title_zh": "变形宽银幕：炫光与畸变",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1354,
-      "words_en": 801,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "anamorphic-core"
-      ],
-      "media_ids_en": [
-        "anamorphic-core"
-      ],
-      "files": {
-        "zh": "tools/zh/anamorphic.md",
-        "en": "tools/en/anamorphic.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.audio-interface",
-      "site": "tools",
-      "type": "tool",
-      "slug": "audio-interface",
-      "title_zh": "音频接口：输入与增益",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1270,
-      "words_en": 864,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [
-        "audio-interface-core"
-      ],
-      "media_ids_en": [
-        "audio-interface-core"
-      ],
-      "files": {
-        "zh": "tools/zh/audio-interface.md",
-        "en": "tools/en/audio-interface.md"
-      }
-    },
-    {
       "translation_key": "tools.guide.audio-noise-fix",
       "site": "tools",
       "type": "article",
@@ -14674,38 +14834,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.cfexpress",
-      "site": "tools",
-      "type": "tool",
-      "slug": "cfexpress",
-      "title_zh": "CFexpress 卡：速度与发热",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1219,
-      "words_en": 883,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "cfexpress-core"
-      ],
-      "media_ids_en": [
-        "cfexpress-core"
-      ],
-      "files": {
-        "zh": "tools/zh/cfexpress.md",
-        "en": "tools/en/cfexpress.md"
-      }
-    },
-    {
       "translation_key": "tools.capability.cine-camera",
       "site": "tools",
       "type": "tool",
@@ -14735,38 +14863,6 @@
       "files": {
         "zh": "tools/zh/cine-camera.md",
         "en": "tools/en/cine-camera.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.cloud-render",
-      "site": "tools",
-      "type": "tool",
-      "slug": "cloud-render",
-      "title_zh": "云渲染：成本与传输",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1204,
-      "words_en": 839,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "cloud-render-core"
-      ],
-      "media_ids_en": [
-        "cloud-render-core"
-      ],
-      "files": {
-        "zh": "tools/zh/cloud-render.md",
-        "en": "tools/en/cloud-render.md"
       }
     },
     {
@@ -15218,38 +15314,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.led-panel",
-      "site": "tools",
-      "type": "tool",
-      "slug": "led-panel",
-      "title_zh": "LED 面板灯：显色与亮度",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1201,
-      "words_en": 834,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "led-panel-core"
-      ],
-      "media_ids_en": [
-        "led-panel-core"
-      ],
-      "files": {
-        "zh": "tools/zh/led-panel.md",
-        "en": "tools/en/led-panel.md"
-      }
-    },
-    {
       "translation_key": "tools.capability.light-stand",
       "site": "tools",
       "type": "tool",
@@ -15375,38 +15439,6 @@
       "files": {
         "zh": "tools/zh/producing/location-scout.md",
         "en": "tools/en/producing/location-scout.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.lto-archive",
-      "site": "tools",
-      "type": "tool",
-      "slug": "lto-archive",
-      "title_zh": "LTO 归档：长期冷备",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1172,
-      "words_en": 844,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "lto-archive-core"
-      ],
-      "media_ids_en": [
-        "lto-archive-core"
-      ],
-      "files": {
-        "zh": "tools/zh/lto-archive.md",
-        "en": "tools/en/lto-archive.md"
       }
     },
     {
@@ -16047,38 +16079,6 @@
       "files": {
         "zh": "tools/zh/test-protocols.md",
         "en": "tools/en/test-protocols.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.timecode",
-      "site": "tools",
-      "type": "tool",
-      "slug": "timecode",
-      "title_zh": "时间码：多机同步",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1342,
-      "words_en": 838,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "timecode-core"
-      ],
-      "media_ids_en": [
-        "timecode-core"
-      ],
-      "files": {
-        "zh": "tools/zh/timecode.md",
-        "en": "tools/en/timecode.md"
       }
     },
     {
