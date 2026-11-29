@@ -2148,8 +2148,13 @@
         "registry_assets": 233,
         "rendered_media_figures": 470,
         "out_files": 6695,
-        "out_mb": 69.1
-      }
+        "out_mb": 69.1,
+        "published": true,
+        "pages_built": 9,
+        "home_200": 9,
+        "canary_site": "formats"
+      },
+      "published_at": "2026-11-29"
     }
   ]
 }
