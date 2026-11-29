@@ -5490,6 +5490,38 @@
       }
     },
     {
+      "translation_key": "tools.capability.cine-camera",
+      "site": "tools",
+      "type": "tool",
+      "slug": "cine-camera",
+      "title_zh": "电影机：传感器、卡口、录制",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1996,
+      "words_en": 1335,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "cine-camera-core"
+      ],
+      "media_ids_en": [
+        "cine-camera-core"
+      ],
+      "files": {
+        "zh": "tools/zh/cine-camera.md",
+        "en": "tools/en/cine-camera.md"
+      }
+    },
+    {
       "translation_key": "tools.capability.cloud-render",
       "site": "tools",
       "type": "tool",
@@ -5970,6 +6002,70 @@
       }
     },
     {
+      "translation_key": "tools.capability.field-monitor",
+      "site": "tools",
+      "type": "tool",
+      "slug": "field-monitor",
+      "title_zh": "监视器：亮度、波形、LUT",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1812,
+      "words_en": 1234,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "field-monitor-core"
+      ],
+      "media_ids_en": [
+        "field-monitor-core"
+      ],
+      "files": {
+        "zh": "tools/zh/field-monitor.md",
+        "en": "tools/en/field-monitor.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.field-recorder",
+      "site": "tools",
+      "type": "tool",
+      "slug": "field-recorder",
+      "title_zh": "录音机：32-bit 浮点",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1810,
+      "words_en": 1200,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "field-recorder-core"
+      ],
+      "media_ids_en": [
+        "field-recorder-core"
+      ],
+      "files": {
+        "zh": "tools/zh/field-recorder.md",
+        "en": "tools/en/field-recorder.md"
+      }
+    },
+    {
       "translation_key": "tools.capability.fluid-head",
       "site": "tools",
       "type": "tool",
@@ -6130,6 +6226,38 @@
       }
     },
     {
+      "translation_key": "tools.capability.lav-system",
+      "site": "tools",
+      "type": "tool",
+      "slug": "lav-system",
+      "title_zh": "无线领夹系统：频段与备份",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1857,
+      "words_en": 1256,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "lav-system-core"
+      ],
+      "media_ids_en": [
+        "lav-system-core"
+      ],
+      "files": {
+        "zh": "tools/zh/lav-system.md",
+        "en": "tools/en/lav-system.md"
+      }
+    },
+    {
       "translation_key": "tools.capability.led-panel",
       "site": "tools",
       "type": "tool",
@@ -6159,6 +6287,38 @@
       "files": {
         "zh": "tools/zh/led-panel.md",
         "en": "tools/en/led-panel.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.light-stand",
+      "site": "tools",
+      "type": "tool",
+      "slug": "light-stand",
+      "title_zh": "灯架与沙袋：安全第一",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1798,
+      "words_en": 1277,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "light-stand-core"
+      ],
+      "media_ids_en": [
+        "light-stand-core"
+      ],
+      "files": {
+        "zh": "tools/zh/light-stand.md",
+        "en": "tools/en/light-stand.md"
       }
     },
     {
@@ -6223,6 +6383,38 @@
       "files": {
         "zh": "tools/zh/matte-box.md",
         "en": "tools/en/matte-box.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.mirrorless-video",
+      "site": "tools",
+      "type": "tool",
+      "slug": "mirrorless-video",
+      "title_zh": "微单拍视频：过热、果冻、裁切",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1783,
+      "words_en": 1185,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "mirrorless-video-core"
+      ],
+      "media_ids_en": [
+        "mirrorless-video-core"
+      ],
+      "files": {
+        "zh": "tools/zh/mirrorless-video.md",
+        "en": "tools/en/mirrorless-video.md"
       }
     },
     {
@@ -14114,8 +14306,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1316,
-      "words_en": 836,
+      "words_zh": 1333,
+      "words_en": 861,
       "tables_zh": 2,
       "tables_en": 2,
       "media_ids_zh": [
@@ -14146,8 +14338,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1455,
-      "words_en": 944,
+      "words_zh": 1485,
+      "words_en": 984,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14178,8 +14370,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2361,
-      "words_en": 1456,
+      "words_zh": 2404,
+      "words_en": 1506,
       "tables_zh": 8,
       "tables_en": 8,
       "media_ids_zh": [
@@ -14210,8 +14402,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1357,
-      "words_en": 857,
+      "words_zh": 1398,
+      "words_en": 911,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14242,8 +14434,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2550,
-      "words_en": 1628,
+      "words_zh": 2598,
+      "words_en": 1687,
       "tables_zh": 7,
       "tables_en": 7,
       "media_ids_zh": [
@@ -14274,8 +14466,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1634,
-      "words_en": 1058,
+      "words_zh": 1676,
+      "words_en": 1106,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14306,8 +14498,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1489,
-      "words_en": 971,
+      "words_zh": 1526,
+      "words_en": 1016,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14338,8 +14530,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1517,
-      "words_en": 994,
+      "words_zh": 1560,
+      "words_en": 1041,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14370,8 +14562,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1508,
-      "words_en": 987,
+      "words_zh": 1551,
+      "words_en": 1037,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14402,8 +14594,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2305,
-      "words_en": 1495,
+      "words_zh": 2335,
+      "words_en": 1536,
       "tables_zh": 8,
       "tables_en": 8,
       "media_ids_zh": [
@@ -14434,8 +14626,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1398,
-      "words_en": 908,
+      "words_zh": 1402,
+      "words_en": 945,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14466,8 +14658,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1337,
-      "words_en": 903,
+      "words_zh": 1364,
+      "words_en": 942,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14498,8 +14690,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1393,
-      "words_en": 954,
+      "words_zh": 1429,
+      "words_en": 1003,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14562,8 +14754,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2252,
-      "words_en": 1503,
+      "words_zh": 2266,
+      "words_en": 1546,
       "tables_zh": 8,
       "tables_en": 8,
       "media_ids_zh": [
@@ -14594,8 +14786,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1424,
-      "words_en": 961,
+      "words_zh": 1444,
+      "words_en": 995,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14626,8 +14818,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1352,
-      "words_en": 855,
+      "words_zh": 1366,
+      "words_en": 883,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14658,8 +14850,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1490,
-      "words_en": 976,
+      "words_zh": 1512,
+      "words_en": 1013,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14690,8 +14882,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1453,
-      "words_en": 953,
+      "words_zh": 1464,
+      "words_en": 978,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14722,8 +14914,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1513,
-      "words_en": 981,
+      "words_zh": 1537,
+      "words_en": 1018,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14754,8 +14946,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1419,
-      "words_en": 908,
+      "words_zh": 1424,
+      "words_en": 938,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
@@ -14831,38 +15023,6 @@
       "files": {
         "zh": "tools/zh/producing/casting.md",
         "en": "tools/en/producing/casting.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.cine-camera",
-      "site": "tools",
-      "type": "tool",
-      "slug": "cine-camera",
-      "title_zh": "电影机：传感器、卡口、录制",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1327,
-      "words_en": 926,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "cine-camera-core"
-      ],
-      "media_ids_en": [
-        "cine-camera-core"
-      ],
-      "files": {
-        "zh": "tools/zh/cine-camera.md",
-        "en": "tools/en/cine-camera.md"
       }
     },
     {
@@ -15058,70 +15218,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.field-monitor",
-      "site": "tools",
-      "type": "tool",
-      "slug": "field-monitor",
-      "title_zh": "监视器：亮度、波形、LUT",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1323,
-      "words_en": 867,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "field-monitor-core"
-      ],
-      "media_ids_en": [
-        "field-monitor-core"
-      ],
-      "files": {
-        "zh": "tools/zh/field-monitor.md",
-        "en": "tools/en/field-monitor.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.field-recorder",
-      "site": "tools",
-      "type": "tool",
-      "slug": "field-recorder",
-      "title_zh": "录音机：32-bit 浮点",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1267,
-      "words_en": 914,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "field-recorder-core"
-      ],
-      "media_ids_en": [
-        "field-recorder-core"
-      ],
-      "files": {
-        "zh": "tools/zh/field-recorder.md",
-        "en": "tools/en/field-recorder.md"
-      }
-    },
-    {
       "translation_key": "tools.workflow.first-shoot-day",
       "site": "tools",
       "type": "article",
@@ -15282,70 +15378,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.lav-system",
-      "site": "tools",
-      "type": "tool",
-      "slug": "lav-system",
-      "title_zh": "无线领夹系统：频段与备份",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1337,
-      "words_en": 858,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "lav-system-core"
-      ],
-      "media_ids_en": [
-        "lav-system-core"
-      ],
-      "files": {
-        "zh": "tools/zh/lav-system.md",
-        "en": "tools/en/lav-system.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.light-stand",
-      "site": "tools",
-      "type": "tool",
-      "slug": "light-stand",
-      "title_zh": "灯架与沙袋：安全第一",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1421,
-      "words_en": 1025,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "light-stand-core"
-      ],
-      "media_ids_en": [
-        "light-stand-core"
-      ],
-      "files": {
-        "zh": "tools/zh/light-stand.md",
-        "en": "tools/en/light-stand.md"
-      }
-    },
-    {
       "translation_key": "tools.tutorial.lighting-one-light",
       "site": "tools",
       "type": "article",
@@ -15439,38 +15471,6 @@
       "files": {
         "zh": "tools/zh/producing/location-scout.md",
         "en": "tools/en/producing/location-scout.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.mirrorless-video",
-      "site": "tools",
-      "type": "tool",
-      "slug": "mirrorless-video",
-      "title_zh": "微单拍视频：过热、果冻、裁切",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1242,
-      "words_en": 902,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "mirrorless-video-core"
-      ],
-      "media_ids_en": [
-        "mirrorless-video-core"
-      ],
-      "files": {
-        "zh": "tools/zh/mirrorless-video.md",
-        "en": "tools/en/mirrorless-video.md"
       }
     },
     {
