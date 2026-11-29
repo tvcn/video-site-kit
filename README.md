@@ -78,7 +78,7 @@ docs/                    当前 5 份文档（无历史归档）
 
 内容合计 506 对 / 1,012 篇 Markdown；`out/` 当前 7,570 文件 / 71.4MB，9 站 sitemap 合计 1,151 条。
 
-实用性提升进度：本地已完成全部 506 对 Markdown 内容和 8 个 AI 任务页的双语实用性升级（十三轮，累计验收 1,020 个语言页面）；P0/P1 已清零，全部 P2。其中十二轮 249 对已发布上线，第十三批 257 对 / 514 页已改造验收并提交，尚未发布。批次与指标见 `docs/项目总结.md` 和 `generator/data/content-rollout.json`。
+实用性提升进度：本地已完成全部 506 对 Markdown 内容和 8 个 AI 任务页的双语实用性升级（十三轮，累计验收 1,020 个语言页面）；P0/P1 已清零，全部 P2。其中十二轮 249 对与第十三批 257 对均已发布上线。批次与指标见 `docs/项目总结.md` 和 `generator/data/content-rollout.json`。
 
 ## 构建
 
@@ -150,7 +150,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 - `docs/内容运营手册.md`：来源分级、经验说明、篇幅门槛、发布前检查
 - `docs/UI规范.md`：外壳、导航、宽度轨、设计令牌
 
-9 站首版于 2026-11-27 发布，2026-11-29 完成十三轮共 506 对 Markdown 内容和 8 个 AI 任务页的双语实用性提升；P0/P1 已清零，十三批全部达标。线上仍为第十二批（249 对 / 514 页），第十三批 257 对 / 514 页已在本地完成改造与验收并提交，尚未发布。发布后 Pages 全部 `built`，9 个首页 200，sitemap 计数与本地一致。线上 HEAD：main `35eecff`、story `9f81909`、shoot `2cf4480`、post `08b092f`、ai `585f23c`、animation `34e9187`、formats `1915b86`、tools `40633cc`、context `1902ab0`；源仓库 `video-site-kit`、`video-production-handbook` 已推送到远端，与本地一致。
+9 站首版于 2026-11-27 发布，2026-11-29 完成十三轮共 506 对 Markdown 内容和 8 个 AI 任务页的双语实用性提升；P0/P1 已清零，十三批全部达标。十三轮共 506 对已全部发布上线。发布后 Pages 全部 `built`，9 个首页 200，sitemap 计数与本地一致。线上 HEAD：main `40ce547`、story `2e61e17`、shoot `7172d75`、post `1f90c88`、ai `585f23c`、animation `3a9a62e`、formats `0fb1a6b`、tools `3b34d4a`、context `b319c12`；源仓库 `video-site-kit`、`video-production-handbook` 已推送到远端，与本地一致。
 
 ## 许可
 

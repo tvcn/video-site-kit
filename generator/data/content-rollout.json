@@ -4242,8 +4242,13 @@
         "out_mb": 71.4,
         "source_claim_A": 506,
         "review_missing": 0,
-        "review_overdue": 0
-      }
+        "review_overdue": 0,
+        "published": true,
+        "pages_built": 9,
+        "home_200": 9,
+        "canary_site": "tools"
+      },
+      "published_at": "2026-11-29"
     }
   ]
 }
