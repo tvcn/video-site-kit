@@ -1497,6 +1497,198 @@
         "out_files": 6446,
         "out_mb": 68.4
       }
+    },
+    {
+      "id": "batch-10",
+      "status": "completed",
+      "started_at": "2026-11-29",
+      "scope": "24 context-site P0 pairs: 14 history and 10 media-literacy pages, rebuilt as utility articles with conditions, steps, worked examples, decision tables, failure fixes, acceptance and records.",
+      "articles": [
+        {
+          "translation_key": "context.history.16mm",
+          "site": "context",
+          "slug": "16mm",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.photography.1839",
+          "site": "context",
+          "slug": "1839",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.camera-obscura",
+          "site": "context",
+          "slug": "camera-obscura",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.digital-cinema",
+          "site": "context",
+          "slug": "digital-cinema",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.dslr-video",
+          "site": "context",
+          "slug": "dslr-video",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.edison-kinetoscope",
+          "site": "context",
+          "slug": "edison-kinetoscope",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.lumiere",
+          "site": "context",
+          "slug": "lumiere",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.montage",
+          "site": "context",
+          "slug": "montage",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.muybridge",
+          "site": "context",
+          "slug": "muybridge",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.smartphone-video",
+          "site": "context",
+          "slug": "smartphone-video",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.streaming",
+          "site": "context",
+          "slug": "streaming",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.technicolor",
+          "site": "context",
+          "slug": "technicolor",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.vfx-history",
+          "site": "context",
+          "slug": "vfx-history",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.video-tape",
+          "site": "context",
+          "slug": "video-tape",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.literacy.algorithm-feed",
+          "site": "context",
+          "slug": "algorithm-feed",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.literacy.clickbait",
+          "site": "context",
+          "slug": "clickbait",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.law.documentary-ethics",
+          "site": "context",
+          "slug": "documentary-ethics",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.literacy.edit-manipulation",
+          "site": "context",
+          "slug": "edit-manipulation",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.law.location-release",
+          "site": "context",
+          "slug": "location-release",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.literacy.news-video",
+          "site": "context",
+          "slug": "news-video",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.literacy.platform-rules",
+          "site": "context",
+          "slug": "platform-rules",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.law.privacy-blur",
+          "site": "context",
+          "slug": "privacy-blur",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.literacy.sponsorship-disclosure",
+          "site": "context",
+          "slug": "sponsorship-disclosure",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.literacy.statistics-video",
+          "site": "context",
+          "slug": "statistics-video",
+          "priority_score": 10,
+          "status": "completed"
+        }
+      ],
+      "completed_at": "2026-11-29",
+      "verification": {
+        "pairs": 24,
+        "language_pages": 48,
+        "utility_score_min": 100,
+        "browser_pages_passed": 48,
+        "browser_pages_failed": 0,
+        "duplicate_h2": 0,
+        "en_cjk": 0,
+        "internal_links_checked": 92317,
+        "broken_links": 0,
+        "registry_assets": 207,
+        "rendered_media_figures": 418,
+        "out_files": 6523,
+        "out_mb": 68.6
+      }
     }
   ]
 }

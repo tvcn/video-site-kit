@@ -4,14 +4,14 @@
     "pairs": 506,
     "priority_counts": {
       "P1": 246,
-      "P0": 50,
-      "P2": 210
+      "P0": 26,
+      "P2": 234
     },
     "score_bands": {
       "40-59": 210,
-      "0-39": 46,
+      "0-39": 22,
       "60-79": 73,
-      "80-100": 177
+      "80-100": 201
     },
     "template_pairs": 0,
     "english_cjk_pairs": 0,
@@ -3427,594 +3427,6 @@
       }
     },
     {
-      "translation_key": "context.history.16mm",
-      "site": "context",
-      "type": "history",
-      "slug": "16mm",
-      "title_zh": "16mm：电影从影院走到教室",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 817,
-      "words_en": 628,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/16mm.md",
-        "en": "context/en/16mm.md"
-      }
-    },
-    {
-      "translation_key": "context.literacy.algorithm-feed",
-      "site": "context",
-      "type": "literacy",
-      "slug": "algorithm-feed",
-      "title_zh": "算法推荐：为什么你总看到同一种",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 740,
-      "words_en": 480,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/algorithm-feed.md",
-        "en": "context/en/algorithm-feed.md"
-      }
-    },
-    {
-      "translation_key": "context.history.camera-obscura",
-      "site": "context",
-      "type": "history",
-      "slug": "camera-obscura",
-      "title_zh": "暗箱：图像先学会倒过来",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 713,
-      "words_en": 568,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/camera-obscura.md",
-        "en": "context/en/camera-obscura.md"
-      }
-    },
-    {
-      "translation_key": "context.literacy.clickbait",
-      "site": "context",
-      "type": "literacy",
-      "slug": "clickbait",
-      "title_zh": "标题党：标题承诺了什么，正文给了什么",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 726,
-      "words_en": 501,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/clickbait.md",
-        "en": "context/en/clickbait.md"
-      }
-    },
-    {
-      "translation_key": "context.history.digital-cinema",
-      "site": "context",
-      "type": "history",
-      "slug": "digital-cinema",
-      "title_zh": "数字影院：胶片退场",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 706,
-      "words_en": 509,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/digital-cinema.md",
-        "en": "context/en/digital-cinema.md"
-      }
-    },
-    {
-      "translation_key": "context.law.documentary-ethics",
-      "site": "context",
-      "type": "literacy",
-      "slug": "documentary-ethics",
-      "title_zh": "纪录片伦理：拍脆弱的人",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 665,
-      "words_en": 441,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/documentary-ethics.md",
-        "en": "context/en/documentary-ethics.md"
-      }
-    },
-    {
-      "translation_key": "context.history.dslr-video",
-      "site": "context",
-      "type": "history",
-      "slug": "dslr-video",
-      "title_zh": "单反拍视频：电影感下沉",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 623,
-      "words_en": 502,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/dslr-video.md",
-        "en": "context/en/dslr-video.md"
-      }
-    },
-    {
-      "translation_key": "context.history.edison-kinetoscope",
-      "site": "context",
-      "type": "history",
-      "slug": "edison-kinetoscope",
-      "title_zh": "爱迪生 Kinetoscope：一个人看的电影",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 627,
-      "words_en": 542,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/edison-kinetoscope.md",
-        "en": "context/en/edison-kinetoscope.md"
-      }
-    },
-    {
-      "translation_key": "context.literacy.edit-manipulation",
-      "site": "context",
-      "type": "literacy",
-      "slug": "edit-manipulation",
-      "title_zh": "剪辑操控：删掉哪一句改变了意思",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 715,
-      "words_en": 474,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/edit-manipulation.md",
-        "en": "context/en/edit-manipulation.md"
-      }
-    },
-    {
-      "translation_key": "context.law.location-release",
-      "site": "context",
-      "type": "literacy",
-      "slug": "location-release",
-      "title_zh": "场地许可：纸要写什么",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 694,
-      "words_en": 507,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/location-release.md",
-        "en": "context/en/location-release.md"
-      }
-    },
-    {
-      "translation_key": "context.history.lumiere",
-      "site": "context",
-      "type": "history",
-      "slug": "lumiere",
-      "title_zh": "卢米埃尔：火车进站吓到观众",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 843,
-      "words_en": 616,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/lumiere.md",
-        "en": "context/en/lumiere.md"
-      }
-    },
-    {
-      "translation_key": "context.history.montage",
-      "site": "context",
-      "type": "history",
-      "slug": "montage",
-      "title_zh": "蒙太奇：镜头开始有因果",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 854,
-      "words_en": 670,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/montage.md",
-        "en": "context/en/montage.md"
-      }
-    },
-    {
-      "translation_key": "context.history.muybridge",
-      "site": "context",
-      "type": "history",
-      "slug": "muybridge",
-      "title_zh": "迈布里奇：马跑起来的那一秒",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 636,
-      "words_en": 508,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/muybridge.md",
-        "en": "context/en/muybridge.md"
-      }
-    },
-    {
-      "translation_key": "context.literacy.news-video",
-      "site": "context",
-      "type": "literacy",
-      "slug": "news-video",
-      "title_zh": "新闻视频：现场、二手信源与核实",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 706,
-      "words_en": 472,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/news-video.md",
-        "en": "context/en/news-video.md"
-      }
-    },
-    {
       "translation_key": "context.history.photography.photo-history",
       "site": "context",
       "type": "article",
@@ -4052,384 +3464,6 @@
       "files": {
         "zh": "context/zh/history/photography/photo-history.md",
         "en": "context/en/history/photography/photo-history.md"
-      }
-    },
-    {
-      "translation_key": "context.literacy.platform-rules",
-      "site": "context",
-      "type": "literacy",
-      "slug": "platform-rules",
-      "title_zh": "平台规则：什么会被限流",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 797,
-      "words_en": 502,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/platform-rules.md",
-        "en": "context/en/platform-rules.md"
-      }
-    },
-    {
-      "translation_key": "context.law.privacy-blur",
-      "site": "context",
-      "type": "literacy",
-      "slug": "privacy-blur",
-      "title_zh": "隐私与打码：什么时候必须处理",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 703,
-      "words_en": 516,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/privacy-blur.md",
-        "en": "context/en/privacy-blur.md"
-      }
-    },
-    {
-      "translation_key": "context.history.smartphone-video",
-      "site": "context",
-      "type": "history",
-      "slug": "smartphone-video",
-      "title_zh": "手机影像：人人都有摄影机",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 865,
-      "words_en": 638,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/smartphone-video.md",
-        "en": "context/en/smartphone-video.md"
-      }
-    },
-    {
-      "translation_key": "context.literacy.sponsorship-disclosure",
-      "site": "context",
-      "type": "literacy",
-      "slug": "sponsorship-disclosure",
-      "title_zh": "赞助披露：广告要让人看见",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 731,
-      "words_en": 487,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/sponsorship-disclosure.md",
-        "en": "context/en/sponsorship-disclosure.md"
-      }
-    },
-    {
-      "translation_key": "context.literacy.statistics-video",
-      "site": "context",
-      "type": "literacy",
-      "slug": "statistics-video",
-      "title_zh": "数据视频：图表有没有骗人",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 726,
-      "words_en": 470,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/statistics-video.md",
-        "en": "context/en/statistics-video.md"
-      }
-    },
-    {
-      "translation_key": "context.history.streaming",
-      "site": "context",
-      "type": "history",
-      "slug": "streaming",
-      "title_zh": "流媒体：观看从频道变成列表",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 853,
-      "words_en": 608,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/streaming.md",
-        "en": "context/en/streaming.md"
-      }
-    },
-    {
-      "translation_key": "context.history.technicolor",
-      "site": "context",
-      "type": "history",
-      "slug": "technicolor",
-      "title_zh": "特艺彩色：颜色变成卖点",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 866,
-      "words_en": 604,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/technicolor.md",
-        "en": "context/en/technicolor.md"
-      }
-    },
-    {
-      "translation_key": "context.history.vfx-history",
-      "site": "context",
-      "type": "history",
-      "slug": "vfx-history",
-      "title_zh": "特效史：从玻璃绘景到 CG",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 628,
-      "words_en": 506,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/vfx-history.md",
-        "en": "context/en/vfx-history.md"
-      }
-    },
-    {
-      "translation_key": "context.history.video-tape",
-      "site": "context",
-      "type": "history",
-      "slug": "video-tape",
-      "title_zh": "录像带：电视可以重播",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 851,
-      "words_en": 615,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/video-tape.md",
-        "en": "context/en/video-tape.md"
       }
     },
     {
@@ -5094,47 +4128,6 @@
       "files": {
         "zh": "main/zh/method-story-slow.md",
         "en": "main/en/method-story-slow.md"
-      }
-    },
-    {
-      "translation_key": "context.history.photography.1839",
-      "site": "context",
-      "type": "history",
-      "slug": 1839,
-      "title_zh": "1839：摄影第一次变成可复制的图像",
-      "score_zh": 30,
-      "score_en": 45,
-      "score_avg": 38,
-      "priority": "P0",
-      "priority_score": 56,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 821,
-      "words_en": 535,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/history/photography/1839.md",
-        "en": "context/en/history/photography/1839.md"
       }
     },
     {
@@ -16765,6 +15758,70 @@
       }
     },
     {
+      "translation_key": "context.history.16mm",
+      "site": "context",
+      "type": "history",
+      "slug": "16mm",
+      "title_zh": "16mm：电影从影院走到教室",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1714,
+      "words_en": 1361,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "16mm-core"
+      ],
+      "media_ids_en": [
+        "16mm-core"
+      ],
+      "files": {
+        "zh": "context/zh/16mm.md",
+        "en": "context/en/16mm.md"
+      }
+    },
+    {
+      "translation_key": "context.history.photography.1839",
+      "site": "context",
+      "type": "history",
+      "slug": 1839,
+      "title_zh": "1839：摄影第一次变成可复制的图像",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1556,
+      "words_en": 958,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "1839-core"
+      ],
+      "media_ids_en": [
+        "1839-core"
+      ],
+      "files": {
+        "zh": "context/zh/history/photography/1839.md",
+        "en": "context/en/history/photography/1839.md"
+      }
+    },
+    {
       "translation_key": "context.law.ai-label-law",
       "site": "context",
       "type": "article",
@@ -16794,6 +15851,102 @@
       "files": {
         "zh": "context/zh/ai-label-law.md",
         "en": "context/en/ai-label-law.md"
+      }
+    },
+    {
+      "translation_key": "context.literacy.algorithm-feed",
+      "site": "context",
+      "type": "literacy",
+      "slug": "algorithm-feed",
+      "title_zh": "算法推荐：为什么你总看到同一种",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1695,
+      "words_en": 1076,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "algorithm-feed-core"
+      ],
+      "media_ids_en": [
+        "algorithm-feed-core"
+      ],
+      "files": {
+        "zh": "context/zh/algorithm-feed.md",
+        "en": "context/en/algorithm-feed.md"
+      }
+    },
+    {
+      "translation_key": "context.history.camera-obscura",
+      "site": "context",
+      "type": "history",
+      "slug": "camera-obscura",
+      "title_zh": "暗箱：图像先学会倒过来",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1626,
+      "words_en": 1353,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "camera-obscura-core"
+      ],
+      "media_ids_en": [
+        "camera-obscura-core"
+      ],
+      "files": {
+        "zh": "context/zh/camera-obscura.md",
+        "en": "context/en/camera-obscura.md"
+      }
+    },
+    {
+      "translation_key": "context.literacy.clickbait",
+      "site": "context",
+      "type": "literacy",
+      "slug": "clickbait",
+      "title_zh": "标题党：标题承诺了什么，正文给了什么",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1672,
+      "words_en": 1109,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "clickbait-core"
+      ],
+      "media_ids_en": [
+        "clickbait-core"
+      ],
+      "files": {
+        "zh": "context/zh/clickbait.md",
+        "en": "context/en/clickbait.md"
       }
     },
     {
@@ -16829,6 +15982,166 @@
       }
     },
     {
+      "translation_key": "context.history.digital-cinema",
+      "site": "context",
+      "type": "history",
+      "slug": "digital-cinema",
+      "title_zh": "数字影院：胶片退场",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1638,
+      "words_en": 1248,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "digital-cinema-core"
+      ],
+      "media_ids_en": [
+        "digital-cinema-core"
+      ],
+      "files": {
+        "zh": "context/zh/digital-cinema.md",
+        "en": "context/en/digital-cinema.md"
+      }
+    },
+    {
+      "translation_key": "context.law.documentary-ethics",
+      "site": "context",
+      "type": "literacy",
+      "slug": "documentary-ethics",
+      "title_zh": "纪录片伦理：拍脆弱的人",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1649,
+      "words_en": 1036,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "documentary-ethics-core"
+      ],
+      "media_ids_en": [
+        "documentary-ethics-core"
+      ],
+      "files": {
+        "zh": "context/zh/documentary-ethics.md",
+        "en": "context/en/documentary-ethics.md"
+      }
+    },
+    {
+      "translation_key": "context.history.dslr-video",
+      "site": "context",
+      "type": "history",
+      "slug": "dslr-video",
+      "title_zh": "单反拍视频：电影感下沉",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1517,
+      "words_en": 1235,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "dslr-video-core"
+      ],
+      "media_ids_en": [
+        "dslr-video-core"
+      ],
+      "files": {
+        "zh": "context/zh/dslr-video.md",
+        "en": "context/en/dslr-video.md"
+      }
+    },
+    {
+      "translation_key": "context.history.edison-kinetoscope",
+      "site": "context",
+      "type": "history",
+      "slug": "edison-kinetoscope",
+      "title_zh": "爱迪生 Kinetoscope：一个人看的电影",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1532,
+      "words_en": 1279,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "edison-kinetoscope-core"
+      ],
+      "media_ids_en": [
+        "edison-kinetoscope-core"
+      ],
+      "files": {
+        "zh": "context/zh/edison-kinetoscope.md",
+        "en": "context/en/edison-kinetoscope.md"
+      }
+    },
+    {
+      "translation_key": "context.literacy.edit-manipulation",
+      "site": "context",
+      "type": "literacy",
+      "slug": "edit-manipulation",
+      "title_zh": "剪辑操控：删掉哪一句改变了意思",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1654,
+      "words_en": 1074,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "edit-manipulation-core"
+      ],
+      "media_ids_en": [
+        "edit-manipulation-core"
+      ],
+      "files": {
+        "zh": "context/zh/edit-manipulation.md",
+        "en": "context/en/edit-manipulation.md"
+      }
+    },
+    {
       "translation_key": "context.law.insurance-equipment",
       "site": "context",
       "type": "article",
@@ -16858,6 +16171,70 @@
       "files": {
         "zh": "context/zh/insurance-equipment.md",
         "en": "context/en/insurance-equipment.md"
+      }
+    },
+    {
+      "translation_key": "context.law.location-release",
+      "site": "context",
+      "type": "literacy",
+      "slug": "location-release",
+      "title_zh": "场地许可：纸要写什么",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1621,
+      "words_en": 1256,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "location-release-core"
+      ],
+      "media_ids_en": [
+        "location-release-core"
+      ],
+      "files": {
+        "zh": "context/zh/location-release.md",
+        "en": "context/en/location-release.md"
+      }
+    },
+    {
+      "translation_key": "context.history.lumiere",
+      "site": "context",
+      "type": "history",
+      "slug": "lumiere",
+      "title_zh": "卢米埃尔：火车进站吓到观众",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1755,
+      "words_en": 1199,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "lumiere-core"
+      ],
+      "media_ids_en": [
+        "lumiere-core"
+      ],
+      "files": {
+        "zh": "context/zh/lumiere.md",
+        "en": "context/en/lumiere.md"
       }
     },
     {
@@ -16893,6 +16270,166 @@
       }
     },
     {
+      "translation_key": "context.history.montage",
+      "site": "context",
+      "type": "history",
+      "slug": "montage",
+      "title_zh": "蒙太奇：镜头开始有因果",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1769,
+      "words_en": 1573,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "montage-core"
+      ],
+      "media_ids_en": [
+        "montage-core"
+      ],
+      "files": {
+        "zh": "context/zh/montage.md",
+        "en": "context/en/montage.md"
+      }
+    },
+    {
+      "translation_key": "context.history.muybridge",
+      "site": "context",
+      "type": "history",
+      "slug": "muybridge",
+      "title_zh": "迈布里奇：马跑起来的那一秒",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1566,
+      "words_en": 1263,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "muybridge-core"
+      ],
+      "media_ids_en": [
+        "muybridge-core"
+      ],
+      "files": {
+        "zh": "context/zh/muybridge.md",
+        "en": "context/en/muybridge.md"
+      }
+    },
+    {
+      "translation_key": "context.literacy.news-video",
+      "site": "context",
+      "type": "literacy",
+      "slug": "news-video",
+      "title_zh": "新闻视频：现场、二手信源与核实",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1640,
+      "words_en": 1041,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "news-video-core"
+      ],
+      "media_ids_en": [
+        "news-video-core"
+      ],
+      "files": {
+        "zh": "context/zh/news-video.md",
+        "en": "context/en/news-video.md"
+      }
+    },
+    {
+      "translation_key": "context.literacy.platform-rules",
+      "site": "context",
+      "type": "literacy",
+      "slug": "platform-rules",
+      "title_zh": "平台规则：什么会被限流",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1791,
+      "words_en": 1085,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "platform-rules-core"
+      ],
+      "media_ids_en": [
+        "platform-rules-core"
+      ],
+      "files": {
+        "zh": "context/zh/platform-rules.md",
+        "en": "context/en/platform-rules.md"
+      }
+    },
+    {
+      "translation_key": "context.law.privacy-blur",
+      "site": "context",
+      "type": "literacy",
+      "slug": "privacy-blur",
+      "title_zh": "隐私与打码：什么时候必须处理",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1674,
+      "words_en": 1268,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "privacy-blur-core"
+      ],
+      "media_ids_en": [
+        "privacy-blur-core"
+      ],
+      "files": {
+        "zh": "context/zh/privacy-blur.md",
+        "en": "context/en/privacy-blur.md"
+      }
+    },
+    {
       "translation_key": "context.viewing.screen-size",
       "site": "context",
       "type": "article",
@@ -16925,6 +16462,38 @@
       }
     },
     {
+      "translation_key": "context.history.smartphone-video",
+      "site": "context",
+      "type": "history",
+      "slug": "smartphone-video",
+      "title_zh": "手机影像：人人都有摄影机",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1784,
+      "words_en": 1377,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "smartphone-video-core"
+      ],
+      "media_ids_en": [
+        "smartphone-video-core"
+      ],
+      "files": {
+        "zh": "context/zh/smartphone-video.md",
+        "en": "context/en/smartphone-video.md"
+      }
+    },
+    {
       "translation_key": "context.literacy.source-check",
       "site": "context",
       "type": "literacy",
@@ -16954,6 +16523,198 @@
       "files": {
         "zh": "context/zh/source-check.md",
         "en": "context/en/source-check.md"
+      }
+    },
+    {
+      "translation_key": "context.literacy.sponsorship-disclosure",
+      "site": "context",
+      "type": "literacy",
+      "slug": "sponsorship-disclosure",
+      "title_zh": "赞助披露：广告要让人看见",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1681,
+      "words_en": 1123,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "sponsorship-disclosure-core"
+      ],
+      "media_ids_en": [
+        "sponsorship-disclosure-core"
+      ],
+      "files": {
+        "zh": "context/zh/sponsorship-disclosure.md",
+        "en": "context/en/sponsorship-disclosure.md"
+      }
+    },
+    {
+      "translation_key": "context.literacy.statistics-video",
+      "site": "context",
+      "type": "literacy",
+      "slug": "statistics-video",
+      "title_zh": "数据视频：图表有没有骗人",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1655,
+      "words_en": 1049,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "statistics-video-core"
+      ],
+      "media_ids_en": [
+        "statistics-video-core"
+      ],
+      "files": {
+        "zh": "context/zh/statistics-video.md",
+        "en": "context/en/statistics-video.md"
+      }
+    },
+    {
+      "translation_key": "context.history.streaming",
+      "site": "context",
+      "type": "history",
+      "slug": "streaming",
+      "title_zh": "流媒体：观看从频道变成列表",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1788,
+      "words_en": 1345,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "streaming-core"
+      ],
+      "media_ids_en": [
+        "streaming-core"
+      ],
+      "files": {
+        "zh": "context/zh/streaming.md",
+        "en": "context/en/streaming.md"
+      }
+    },
+    {
+      "translation_key": "context.history.technicolor",
+      "site": "context",
+      "type": "history",
+      "slug": "technicolor",
+      "title_zh": "特艺彩色：颜色变成卖点",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1812,
+      "words_en": 1309,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "technicolor-core"
+      ],
+      "media_ids_en": [
+        "technicolor-core"
+      ],
+      "files": {
+        "zh": "context/zh/technicolor.md",
+        "en": "context/en/technicolor.md"
+      }
+    },
+    {
+      "translation_key": "context.history.vfx-history",
+      "site": "context",
+      "type": "history",
+      "slug": "vfx-history",
+      "title_zh": "特效史：从玻璃绘景到 CG",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1556,
+      "words_en": 1250,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "vfx-history-core"
+      ],
+      "media_ids_en": [
+        "vfx-history-core"
+      ],
+      "files": {
+        "zh": "context/zh/vfx-history.md",
+        "en": "context/en/vfx-history.md"
+      }
+    },
+    {
+      "translation_key": "context.history.video-tape",
+      "site": "context",
+      "type": "history",
+      "slug": "video-tape",
+      "title_zh": "录像带：电视可以重播",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1789,
+      "words_en": 1358,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "video-tape-core"
+      ],
+      "media_ids_en": [
+        "video-tape-core"
+      ],
+      "files": {
+        "zh": "context/zh/video-tape.md",
+        "en": "context/en/video-tape.md"
       }
     },
     {
