@@ -150,7 +150,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 - `docs/内容运营手册.md`：来源分级、经验说明、篇幅门槛、发布前检查
 - `docs/UI规范.md`：外壳、导航、宽度轨、设计令牌
 
-9 站首版于 2026-11-27 发布，2026-11-29 完成 175 对 Markdown 内容和 8 个 AI 任务页的双语实用性提升并发布更新，共验收 366 个语言页面；发布后 Pages 全部 `built`，9 个首页 200，sitemap 计数与本地一致。随后本地又完成第十批 24 对影像史/素养页改造，累计 199 对 / 414 个语言页面，尚未发布。线上 HEAD：main `5aed442`、story `219d022`、shoot `c8a0861`、post `7637d18`、ai `585f23c`、animation `0f7afe2`、formats `4329734`、tools `45af6b1`、context `fc5cacb`；源仓库本地提交尚未推送。
+9 站首版于 2026-11-27 发布，2026-11-29 完成十轮共 199 对 Markdown 内容和 8 个 AI 任务页的双语实用性提升并发布更新，共验收 414 个语言页面；发布后 Pages 全部 `built`，9 个首页 200，sitemap 计数与本地一致。线上 HEAD：main `e8ccbc4`、story `219d022`、shoot `c8a0861`、post `7637d18`、ai `585f23c`、animation `0f7afe2`、formats `4329734`、tools `45af6b1`、context `242ca8c`；源仓库 `video-site-kit` `a4d5c48`、`video-production-handbook` `f4a8b71` 已推送到远端，与本地一致。
 
 ## 许可
 
