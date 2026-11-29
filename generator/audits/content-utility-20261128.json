@@ -5682,6 +5682,102 @@
       }
     },
     {
+      "translation_key": "tools.capability.fluid-head",
+      "site": "tools",
+      "type": "tool",
+      "slug": "fluid-head",
+      "title_zh": "液压云台：三脚架怎么跟",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1690,
+      "words_en": 1179,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "fluid-head-core"
+      ],
+      "media_ids_en": [
+        "fluid-head-core"
+      ],
+      "files": {
+        "zh": "tools/zh/fluid-head.md",
+        "en": "tools/en/fluid-head.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.follow-focus",
+      "site": "tools",
+      "type": "tool",
+      "slug": "follow-focus",
+      "title_zh": "跟焦器：单手能跟",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1721,
+      "words_en": 1115,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "follow-focus-core"
+      ],
+      "media_ids_en": [
+        "follow-focus-core"
+      ],
+      "files": {
+        "zh": "tools/zh/follow-focus.md",
+        "en": "tools/en/follow-focus.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.gimbal",
+      "site": "tools",
+      "type": "tool",
+      "slug": "gimbal",
+      "title_zh": "稳定器：平衡与步伐",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1648,
+      "words_en": 1119,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "gimbal-core"
+      ],
+      "media_ids_en": [
+        "gimbal-core"
+      ],
+      "files": {
+        "zh": "tools/zh/gimbal.md",
+        "en": "tools/en/gimbal.md"
+      }
+    },
+    {
       "translation_key": "tools.tutorial.gimbal-balance",
       "site": "tools",
       "type": "article",
@@ -5711,6 +5807,38 @@
       "files": {
         "zh": "tools/zh/gimbal-balance.md",
         "en": "tools/en/gimbal-balance.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.matte-box",
+      "site": "tools",
+      "type": "tool",
+      "slug": "matte-box",
+      "title_zh": "遮光斗：滤镜与漏光",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1992,
+      "words_en": 1404,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "matte-box-core"
+      ],
+      "media_ids_en": [
+        "matte-box-core"
+      ],
+      "files": {
+        "zh": "tools/zh/matte-box.md",
+        "en": "tools/en/matte-box.md"
       }
     },
     {
@@ -5746,6 +5874,38 @@
       }
     },
     {
+      "translation_key": "tools.capability.nle-compare",
+      "site": "tools",
+      "type": "tool",
+      "slug": "nle-compare",
+      "title_zh": "剪辑软件怎么选：项目先定",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1758,
+      "words_en": 1080,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "nle-compare-core"
+      ],
+      "media_ids_en": [
+        "nle-compare-core"
+      ],
+      "files": {
+        "zh": "tools/zh/nle-compare.md",
+        "en": "tools/en/nle-compare.md"
+      }
+    },
+    {
       "translation_key": "tools.delivery.publish-checklist",
       "site": "tools",
       "type": "article",
@@ -5778,6 +5938,70 @@
       }
     },
     {
+      "translation_key": "tools.capability.reflector",
+      "site": "tools",
+      "type": "tool",
+      "slug": "reflector",
+      "title_zh": "反光板：五合一怎么用",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1651,
+      "words_en": 1165,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "reflector-core"
+      ],
+      "media_ids_en": [
+        "reflector-core"
+      ],
+      "files": {
+        "zh": "tools/zh/reflector.md",
+        "en": "tools/en/reflector.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.slider",
+      "site": "tools",
+      "type": "tool",
+      "slug": "slider",
+      "title_zh": "滑轨：起停与声音",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1690,
+      "words_en": 1203,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "slider-core"
+      ],
+      "media_ids_en": [
+        "slider-core"
+      ],
+      "files": {
+        "zh": "tools/zh/slider.md",
+        "en": "tools/en/slider.md"
+      }
+    },
+    {
       "translation_key": "tools.workflow.storage",
       "site": "tools",
       "type": "article",
@@ -5807,6 +6031,38 @@
       "files": {
         "zh": "tools/zh/workflow/storage.md",
         "en": "tools/en/workflow/storage.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.video-assist",
+      "site": "tools",
+      "type": "tool",
+      "slug": "video-assist",
+      "title_zh": "视频助理：现场回放",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1758,
+      "words_en": 1132,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "video-assist-core"
+      ],
+      "media_ids_en": [
+        "video-assist-core"
+      ],
+      "files": {
+        "zh": "tools/zh/video-assist.md",
+        "en": "tools/en/video-assist.md"
       }
     },
     {
@@ -14610,70 +14866,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.fluid-head",
-      "site": "tools",
-      "type": "tool",
-      "slug": "fluid-head",
-      "title_zh": "液压云台：三脚架怎么跟",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1200,
-      "words_en": 848,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "fluid-head-core"
-      ],
-      "media_ids_en": [
-        "fluid-head-core"
-      ],
-      "files": {
-        "zh": "tools/zh/fluid-head.md",
-        "en": "tools/en/fluid-head.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.follow-focus",
-      "site": "tools",
-      "type": "tool",
-      "slug": "follow-focus",
-      "title_zh": "跟焦器：单手能跟",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1219,
-      "words_en": 801,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "follow-focus-core"
-      ],
-      "media_ids_en": [
-        "follow-focus-core"
-      ],
-      "files": {
-        "zh": "tools/zh/follow-focus.md",
-        "en": "tools/en/follow-focus.md"
-      }
-    },
-    {
       "translation_key": "tools.tutorial.follow-focus-practice",
       "site": "tools",
       "type": "article",
@@ -14703,38 +14895,6 @@
       "files": {
         "zh": "tools/zh/follow-focus-practice.md",
         "en": "tools/en/follow-focus-practice.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.gimbal",
-      "site": "tools",
-      "type": "tool",
-      "slug": "gimbal",
-      "title_zh": "稳定器：平衡与步伐",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1217,
-      "words_en": 769,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "gimbal-core"
-      ],
-      "media_ids_en": [
-        "gimbal-core"
-      ],
-      "files": {
-        "zh": "tools/zh/gimbal.md",
-        "en": "tools/en/gimbal.md"
       }
     },
     {
@@ -15090,38 +15250,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.matte-box",
-      "site": "tools",
-      "type": "tool",
-      "slug": "matte-box",
-      "title_zh": "遮光斗：滤镜与漏光",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1204,
-      "words_en": 766,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "matte-box-core"
-      ],
-      "media_ids_en": [
-        "matte-box-core"
-      ],
-      "files": {
-        "zh": "tools/zh/matte-box.md",
-        "en": "tools/en/matte-box.md"
-      }
-    },
-    {
       "translation_key": "tools.capability.mirrorless-video",
       "site": "tools",
       "type": "tool",
@@ -15250,38 +15378,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.nle-compare",
-      "site": "tools",
-      "type": "tool",
-      "slug": "nle-compare",
-      "title_zh": "剪辑软件怎么选：项目先定",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1317,
-      "words_en": 743,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "nle-compare-core"
-      ],
-      "media_ids_en": [
-        "nle-compare-core"
-      ],
-      "files": {
-        "zh": "tools/zh/nle-compare.md",
-        "en": "tools/en/nle-compare.md"
-      }
-    },
-    {
       "translation_key": "tools.guide.overheat-fix",
       "site": "tools",
       "type": "article",
@@ -15407,38 +15503,6 @@
       "files": {
         "zh": "tools/zh/proxy-create.md",
         "en": "tools/en/proxy-create.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.reflector",
-      "site": "tools",
-      "type": "tool",
-      "slug": "reflector",
-      "title_zh": "反光板：五合一怎么用",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1230,
-      "words_en": 835,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "reflector-core"
-      ],
-      "media_ids_en": [
-        "reflector-core"
-      ],
-      "files": {
-        "zh": "tools/zh/reflector.md",
-        "en": "tools/en/reflector.md"
       }
     },
     {
@@ -15663,38 +15727,6 @@
       "files": {
         "zh": "tools/zh/shotgun-mic.md",
         "en": "tools/en/shotgun-mic.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.slider",
-      "site": "tools",
-      "type": "tool",
-      "slug": "slider",
-      "title_zh": "滑轨：起停与声音",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1257,
-      "words_en": 845,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "slider-core"
-      ],
-      "media_ids_en": [
-        "slider-core"
-      ],
-      "files": {
-        "zh": "tools/zh/slider.md",
-        "en": "tools/en/slider.md"
       }
     },
     {
@@ -16079,38 +16111,6 @@
       "files": {
         "zh": "tools/zh/used-gear-check.md",
         "en": "tools/en/used-gear-check.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.video-assist",
-      "site": "tools",
-      "type": "tool",
-      "slug": "video-assist",
-      "title_zh": "视频助理：现场回放",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1197,
-      "words_en": 744,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "video-assist-core"
-      ],
-      "media_ids_en": [
-        "video-assist-core"
-      ],
-      "files": {
-        "zh": "tools/zh/video-assist.md",
-        "en": "tools/en/video-assist.md"
       }
     },
     {
