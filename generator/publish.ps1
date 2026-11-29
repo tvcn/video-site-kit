@@ -54,8 +54,21 @@ foreach ($id in $targets) {
     }
     if (-not $token) { throw 'GitHub token not found' }
     $basic = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("x-access-token:$token"))
-    & $git -C $dst -c "http.extraheader=Authorization: Basic $basic" -c 'http.proxy=' -c 'https.proxy=' push -u origin main
-    if ($LASTEXITCODE -ne 0) { throw "push failed: $id" }
+    $pushArgs = @('-C', $dst, "-c", "http.extraheader=Authorization: Basic $basic")
+    # Use Windows system proxy when available; fall back to direct connection.
+    try {
+      $sysProxy = [System.Net.WebRequest]::GetSystemWebProxy().GetProxy('https://github.com').AbsoluteUri
+    } catch { $sysProxy = $null }
+    if ($sysProxy) {
+      $pushArgs += @('-c', "http.proxy=$sysProxy", '-c', "https.proxy=$sysProxy")
+    }
+    $pushArgs += @('push', '-u', 'origin', 'main')
+    & $git @pushArgs
+    if ($LASTEXITCODE -ne 0) {
+      # Retry once with a clean direct connection in case the proxy is stale.
+      & $git -C $dst -c "http.extraheader=Authorization: Basic $basic" -c 'http.proxy=' -c 'https.proxy=' push -u origin main
+      if ($LASTEXITCODE -ne 0) { throw "push failed: $id" }
+    }
     Write-Output "PUSHED=$id"
   } else {
     Write-Output "STAGED=$id"
