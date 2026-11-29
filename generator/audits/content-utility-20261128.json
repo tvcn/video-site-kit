@@ -5634,8 +5634,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2156,
-      "words_en": 1343,
+      "words_zh": 2200,
+      "words_en": 1375,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -5666,8 +5666,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2092,
-      "words_en": 1405,
+      "words_zh": 2061,
+      "words_en": 1430,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -5698,8 +5698,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2190,
-      "words_en": 1406,
+      "words_zh": 2181,
+      "words_en": 1433,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -5794,8 +5794,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2121,
-      "words_en": 1322,
+      "words_zh": 2095,
+      "words_en": 1299,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -5826,8 +5826,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2124,
-      "words_en": 1340,
+      "words_zh": 2078,
+      "words_en": 1364,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -5858,8 +5858,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2128,
-      "words_en": 1326,
+      "words_zh": 2101,
+      "words_en": 1338,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -5890,8 +5890,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2213,
-      "words_en": 1344,
+      "words_zh": 2204,
+      "words_en": 1357,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -5922,8 +5922,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2006,
-      "words_en": 1365,
+      "words_zh": 1983,
+      "words_en": 1376,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -6418,6 +6418,70 @@
       }
     },
     {
+      "translation_key": "tools.capability.nas",
+      "site": "tools",
+      "type": "tool",
+      "slug": "nas",
+      "title_zh": "NAS：团队共享",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1778,
+      "words_en": 1187,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "nas-core"
+      ],
+      "media_ids_en": [
+        "nas-core"
+      ],
+      "files": {
+        "zh": "tools/zh/nas.md",
+        "en": "tools/en/nas.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.nd-gel",
+      "site": "tools",
+      "type": "tool",
+      "slug": "nd-gel",
+      "title_zh": "灯光色纸：CTO、CTB、ND",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1632,
+      "words_en": 1171,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "nd-gel-core"
+      ],
+      "media_ids_en": [
+        "nd-gel-core"
+      ],
+      "files": {
+        "zh": "tools/zh/nd-gel.md",
+        "en": "tools/en/nd-gel.md"
+      }
+    },
+    {
       "translation_key": "tools.tutorial.night-practical",
       "site": "tools",
       "type": "article",
@@ -6479,6 +6543,38 @@
       "files": {
         "zh": "tools/zh/nle-compare.md",
         "en": "tools/en/nle-compare.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.prime-lens",
+      "site": "tools",
+      "type": "tool",
+      "slug": "prime-lens",
+      "title_zh": "定焦镜头：先走动，再变焦",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1694,
+      "words_en": 1150,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "prime-lens-core"
+      ],
+      "media_ids_en": [
+        "prime-lens-core"
+      ],
+      "files": {
+        "zh": "tools/zh/prime-lens.md",
+        "en": "tools/en/prime-lens.md"
       }
     },
     {
@@ -6735,6 +6831,38 @@
       "files": {
         "zh": "tools/zh/timecode.md",
         "en": "tools/en/timecode.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.tripod",
+      "site": "tools",
+      "type": "tool",
+      "slug": "tripod",
+      "title_zh": "三脚架：云台与承重",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1734,
+      "words_en": 1175,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "tripod-core"
+      ],
+      "media_ids_en": [
+        "tripod-core"
+      ],
+      "files": {
+        "zh": "tools/zh/tripod.md",
+        "en": "tools/en/tripod.md"
       }
     },
     {
@@ -15474,38 +15602,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.nas",
-      "site": "tools",
-      "type": "tool",
-      "slug": "nas",
-      "title_zh": "NAS：团队共享",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1419,
-      "words_en": 965,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "nas-core"
-      ],
-      "media_ids_en": [
-        "nas-core"
-      ],
-      "files": {
-        "zh": "tools/zh/nas.md",
-        "en": "tools/en/nas.md"
-      }
-    },
-    {
       "translation_key": "tools.tutorial.nd-calculate",
       "site": "tools",
       "type": "article",
@@ -15535,38 +15631,6 @@
       "files": {
         "zh": "tools/zh/nd-calculate.md",
         "en": "tools/en/nd-calculate.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.nd-gel",
-      "site": "tools",
-      "type": "tool",
-      "slug": "nd-gel",
-      "title_zh": "灯光色纸：CTO、CTB、ND",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1316,
-      "words_en": 988,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "nd-gel-core"
-      ],
-      "media_ids_en": [
-        "nd-gel-core"
-      ],
-      "files": {
-        "zh": "tools/zh/nd-gel.md",
-        "en": "tools/en/nd-gel.md"
       }
     },
     {
@@ -15631,38 +15695,6 @@
       "files": {
         "zh": "tools/zh/practical-bulb.md",
         "en": "tools/en/practical-bulb.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.prime-lens",
-      "site": "tools",
-      "type": "tool",
-      "slug": "prime-lens",
-      "title_zh": "定焦镜头：先走动，再变焦",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1263,
-      "words_en": 908,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "prime-lens-core"
-      ],
-      "media_ids_en": [
-        "prime-lens-core"
-      ],
-      "files": {
-        "zh": "tools/zh/prime-lens.md",
-        "en": "tools/en/prime-lens.md"
       }
     },
     {
@@ -16111,38 +16143,6 @@
       "files": {
         "zh": "tools/zh/treatment.md",
         "en": "tools/en/treatment.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.tripod",
-      "site": "tools",
-      "type": "tool",
-      "slug": "tripod",
-      "title_zh": "三脚架：云台与承重",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1357,
-      "words_en": 851,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "tripod-core"
-      ],
-      "media_ids_en": [
-        "tripod-core"
-      ],
-      "files": {
-        "zh": "tools/zh/tripod.md",
-        "en": "tools/en/tripod.md"
       }
     },
     {
