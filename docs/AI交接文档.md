@@ -199,6 +199,8 @@ python -m pip install markdown pyyaml requests
 
 模板：`assets/templates/blueprints/utility-article.zh.md` 和英文版。不要只填模板文字，所有数值、条件和判断必须具体化。
 
+**批次改造必须含去重检查**：只补 `content-utility-audit.py` 的缺项不算完成。每页决策表三行、完整例子验证列和「先看结论」必须来自该页原有的边界、常见走偏与验收素材；改造后运行 `content-distinctiveness-audit.py`，重复对、通用句、缺独有判断三项必须为 0。新补 H2 与原有 `<section>` 语义重复时合并，不得保留两套相近内容；深读、来源块、图解、案例披露不可删除。
+
 ### 5.5 正文约定
 
 - 每页 `## 图解` 放主图，使用 `<!-- DIAGRAM_START -->` / `<!-- DIAGRAM_END -->` 包裹。
@@ -393,7 +395,10 @@ python generator\audits\browser-batch-check.py --batch-id batch-03-ai --base-url
 | `python generator/audits/source-claim-audit-20261126.py` | 来源/经验/claim 绑定 | 506 A |
 | `python generator/audits/audit-source-consistency-20261126.py` | 来源块与注册表一致 | 61 来源 ID、60 被引用、0 缺失；348 真实 URL、159 经验说明 |
 | `python generator/audits/audit-intent-clusters.py` | 20 个意图簇 | 0 未解决 |
-| `python generator/audits/media-audit.py --rendered` | 媒体权利与渲染 | 233 素材、470 figure、0 错误 |
+| `python generator/audits/content-distinctiveness-audit.py` | 去同质化门禁 | 1,012 页全清；重复 0、通用句 0、缺独有判断 0；已纳入构建 |
+| `python generator/audits/a11y-contrast-audit.py` | 明暗主题对比度 | 18/18 组达标（正文 4.5:1、SVG 图形 3:1）；已纳入构建 |
+| `python generator/audits/seo-audit.py` | hreflang/dateModified/sitemap | 1,113 页 0 问题；已纳入构建；跨站桩页与 noindex 页按规则排除 |
+| `python generator/audits/media-audit.py --rendered` | 媒体权利与渲染 | 513 素材、470 figure、0 错误；每页 figure 均有 `data-media-id` |
 | `python generator/ai6/qa_site.py` | AI 站 | 58 HTML / 55 sitemap / 0 失败 |
 | `python generator/audits/browser-batch-check.py` | 批次浏览器验收 | 累计 1,020/1,020；batch-11 52/52、batch-12 48/48、batch-13 514/514 |
 

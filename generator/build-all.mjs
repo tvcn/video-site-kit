@@ -31,6 +31,9 @@ runPy('generator/audits/media-audit.py', ['--rendered']);
 run('generator/audits/audit-inbound-links.mjs');
 runPy('generator/audits/audit-intent-clusters.py');
 runPy('generator/audits/content-utility-audit.py');
+runPy('generator/audits/content-distinctiveness-audit.py');
+runPy('generator/audits/a11y-contrast-audit.py');
+runPy('generator/audits/seo-audit.py');
 
 const files = [];
 (function walk(dir) {

@@ -22,9 +22,22 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 # 官方规范地址，脚本访问会被反爬/区域策略拦成 404/403，但地址本身是正确入口。
 # 保留原链接（不换成镜像），人工复核日期见值；脚本结果归入 manual 并在 note 里写明。
 KNOWN_BLOCKED = {
-    "https://support.google.com/youtube/answer/1722171": "Google Help 反爬，HEAD 返回 404；YouTube 上传编码建议官方条目，人工复核 2026-11-27",
-    "https://support.google.com/youtube/answer/2801973": "Google Help 反爬，HEAD 返回 404；YouTube 社区准则官方条目，人工复核 2026-11-27",
-    "https://www.tiktok.com/community-guidelines/en/": "TikTok 区域/反爬，HEAD 返回 404；社区准则官方地址，人工复核 2026-11-27",
+    "https://support.google.com/youtube/answer/1722171": "Google Help 反爬，HEAD/GET 返回 404；YouTube 上传编码建议官方条目，人工复核 2026-11-29",
+    "https://support.google.com/youtube/answer/2801973": "Google Help 反爬，HEAD/GET 返回 404；YouTube 社区准则官方条目，人工复核 2026-11-29",
+    "https://www.tiktok.com/community-guidelines/en/": "TikTok 区域/反爬，HEAD/GET 返回 404；社区准则官方地址，人工复核 2026-11-29",
+    "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v": "Sony 专业产品反爬，HEAD/GET 返回 403；FX6 官方产品页，人工复核 2026-11-29",
+    "https://pro.sony/ue_US/support": "Sony 专业支持反爬，HEAD/GET 返回 403；官方支持入口，人工复核 2026-11-29",
+    "https://helpx.adobe.com/after-effects/user-guide.html": "Adobe Help 反爬，HEAD/GET 返回 403；After Effects 官方用户指南，人工复核 2026-11-29",
+    "https://helpx.adobe.com/premiere-pro/user-guide.html": "Adobe Help 反爬，HEAD/GET 返回 403；Premiere Pro 官方用户指南，人工复核 2026-11-29",
+    "https://www.loc.gov/pictures/collection/dag/background.html": "美国国会图书馆反爬，HEAD/GET 返回 403；达盖尔摄影术官方馆藏页，人工复核 2026-11-29",
+    "https://www.moma.org/visit/film": "MoMA 反爬，HEAD/GET 返回 403；官方电影放映入口，人工复核 2026-11-29",
+    "https://www.oscars.org/film-archive": "奥斯卡官方站反爬，HEAD/GET 返回 403；电影资料馆官方入口，人工复核 2026-11-29",
+    "https://www.w3.org/TR/webvtt1/": "W3C 反爬，HEAD/GET 返回 403；WebVTT 官方规范地址，人工复核 2026-11-29",
+    "https://www.w3.org/WAI/media/av/captions/": "W3C 反爬，HEAD/GET 返回 403；WAI 字幕指南官方地址，人工复核 2026-11-29",
+    "https://www.w3.org/WAI/standards-guidelines/wcag/": "W3C 反爬，HEAD/GET 返回 403；WCAG 官方标准地址，人工复核 2026-11-29",
+    "https://www.usa.canon.com/support": "Canon USA 反爬，HEAD/GET 返回 403；官方支持入口，人工复核 2026-11-29",
+    "https://www.britannica.com/technology/photography": "Britannica 反爬，HEAD/GET 返回 403；摄影词条官方地址，人工复核 2026-11-29",
+    "https://www.britannica.com/art/animation": "Britannica 反爬，HEAD/GET 返回 403；动画词条官方地址，人工复核 2026-11-29",
 }
 
 

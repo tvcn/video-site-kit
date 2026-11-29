@@ -288,8 +288,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1429,
-      "words_en": 956,
+      "words_zh": 1455,
+      "words_en": 977,
       "tables_zh": 2,
       "tables_en": 2,
       "media_ids_zh": [
@@ -320,12 +320,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1614,
-      "words_en": 1078,
+      "words_zh": 1596,
+      "words_en": 1060,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "case-news-core"
+      ],
+      "media_ids_en": [
+        "case-news-core"
+      ],
       "files": {
         "zh": "main/zh/case-news.md",
         "en": "main/en/case-news.md"
@@ -444,8 +448,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1396,
-      "words_en": 947,
+      "words_zh": 1408,
+      "words_en": 966,
       "tables_zh": 2,
       "tables_en": 2,
       "media_ids_zh": [
@@ -476,12 +480,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1376,
-      "words_en": 972,
+      "words_zh": 1396,
+      "words_en": 975,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "case-wedding-core"
+      ],
+      "media_ids_en": [
+        "case-wedding-core"
+      ],
       "files": {
         "zh": "main/zh/case-wedding.md",
         "en": "main/en/case-wedding.md"
@@ -536,12 +544,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2072,
-      "words_en": 1222,
+      "words_zh": 2214,
+      "words_en": 1247,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "path-career-core"
+      ],
+      "media_ids_en": [
+        "path-career-core"
+      ],
       "files": {
         "zh": "main/zh/path-career.md",
         "en": "main/en/path-career.md"
@@ -564,12 +576,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2099,
-      "words_en": 1287,
+      "words_zh": 2197,
+      "words_en": 1304,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "path-distribution-core"
+      ],
+      "media_ids_en": [
+        "path-distribution-core"
+      ],
       "files": {
         "zh": "main/zh/path-distribution.md",
         "en": "main/en/path-distribution.md"
@@ -656,12 +672,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2108,
-      "words_en": 1315,
+      "words_zh": 2286,
+      "words_en": 1343,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "path-live-film-core"
+      ],
+      "media_ids_en": [
+        "path-live-film-core"
+      ],
       "files": {
         "zh": "main/zh/path-live-film.md",
         "en": "main/en/path-live-film.md"
@@ -748,12 +768,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2021,
-      "words_en": 1280,
+      "words_zh": 2208,
+      "words_en": 1282,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "path-story-core"
+      ],
+      "media_ids_en": [
+        "path-story-core"
+      ],
       "files": {
         "zh": "main/zh/path-story.md",
         "en": "main/en/path-story.md"
@@ -936,12 +960,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1129,
+      "words_zh": 1235,
       "words_en": 913,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "nd-calculator-core"
+      ],
+      "media_ids_en": [
+        "nd-calculator-core"
+      ],
       "files": {
         "zh": "tools/zh/nd-calculator.md",
         "en": "tools/en/nd-calculator.md"
@@ -1092,12 +1120,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1953,
-      "words_en": 1392,
+      "words_zh": 2032,
+      "words_en": 1379,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "animatic-pipeline-core"
+      ],
+      "media_ids_en": [
+        "animatic-pipeline-core"
+      ],
       "files": {
         "zh": "animation/zh/animatic-pipeline.md",
         "en": "animation/en/animatic-pipeline.md"
@@ -1120,12 +1152,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1827,
-      "words_en": 1233,
+      "words_zh": 1936,
+      "words_en": 1265,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "animation-principles-core"
+      ],
+      "media_ids_en": [
+        "animation-principles-core"
+      ],
       "files": {
         "zh": "animation/zh/animation-principles.md",
         "en": "animation/en/animation-principles.md"
@@ -1212,12 +1248,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1897,
-      "words_en": 1277,
+      "words_zh": 1887,
+      "words_en": 1263,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "blockout-core"
+      ],
+      "media_ids_en": [
+        "blockout-core"
+      ],
       "files": {
         "zh": "animation/zh/blockout.md",
         "en": "animation/en/blockout.md"
@@ -1304,12 +1344,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2013,
-      "words_en": 1395,
+      "words_zh": 2176,
+      "words_en": 1414,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-animation-acting-core"
+      ],
+      "media_ids_en": [
+        "deep-animation-acting-core"
+      ],
       "files": {
         "zh": "animation/zh/deep-animation-acting.md",
         "en": "animation/en/deep-animation-acting.md"
@@ -1460,12 +1504,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2095,
-      "words_en": 1393,
+      "words_zh": 2126,
+      "words_en": 1410,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-motion-graphics-core"
+      ],
+      "media_ids_en": [
+        "deep-motion-graphics-core"
+      ],
       "files": {
         "zh": "animation/zh/deep-motion-graphics.md",
         "en": "animation/en/deep-motion-graphics.md"
@@ -1552,12 +1600,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1881,
-      "words_en": 1184,
+      "words_zh": 1904,
+      "words_en": 1182,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "rigging-core"
+      ],
+      "media_ids_en": [
+        "rigging-core"
+      ],
       "files": {
         "zh": "animation/zh/rigging.md",
         "en": "animation/en/rigging.md"
@@ -1612,12 +1664,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1741,
-      "words_en": 1176,
+      "words_zh": 1733,
+      "words_en": 1165,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "weight-core"
+      ],
+      "media_ids_en": [
+        "weight-core"
+      ],
       "files": {
         "zh": "animation/zh/weight.md",
         "en": "animation/en/weight.md"
@@ -1768,12 +1824,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2241,
-      "words_en": 1389,
+      "words_zh": 2331,
+      "words_en": 1398,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-archive-ethics-core"
+      ],
+      "media_ids_en": [
+        "deep-archive-ethics-core"
+      ],
       "files": {
         "zh": "context/zh/deep-archive-ethics.md",
         "en": "context/en/deep-archive-ethics.md"
@@ -1892,12 +1952,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2207,
-      "words_en": 1479,
+      "words_zh": 2208,
+      "words_en": 1493,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-platform-history-core"
+      ],
+      "media_ids_en": [
+        "deep-platform-history-core"
+      ],
       "files": {
         "zh": "context/zh/deep-platform-history.md",
         "en": "context/en/deep-platform-history.md"
@@ -1920,12 +1984,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1925,
-      "words_en": 1276,
-      "tables_zh": 2,
-      "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2142,
+      "words_en": 1359,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [
+        "deepfake-core"
+      ],
+      "media_ids_en": [
+        "deepfake-core"
+      ],
       "files": {
         "zh": "context/zh/deepfake.md",
         "en": "context/en/deepfake.md"
@@ -1948,12 +2016,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1895,
-      "words_en": 1320,
-      "tables_zh": 2,
-      "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2060,
+      "words_en": 1391,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [
+        "sound-era-core"
+      ],
+      "media_ids_en": [
+        "sound-era-core"
+      ],
       "files": {
         "zh": "context/zh/sound-era.md",
         "en": "context/en/sound-era.md"
@@ -2040,12 +2112,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2031,
-      "words_en": 1292,
+      "words_zh": 2179,
+      "words_en": 1385,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-course-video-core"
+      ],
+      "media_ids_en": [
+        "deep-course-video-core"
+      ],
       "files": {
         "zh": "formats/zh/deep-course-video.md",
         "en": "formats/en/deep-course-video.md"
@@ -2164,12 +2240,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2103,
-      "words_en": 1355,
+      "words_zh": 2150,
+      "words_en": 1369,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-real-estate-video-core"
+      ],
+      "media_ids_en": [
+        "deep-real-estate-video-core"
+      ],
       "files": {
         "zh": "formats/zh/deep-real-estate-video.md",
         "en": "formats/en/deep-real-estate-video.md"
@@ -2256,12 +2336,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1973,
-      "words_en": 1452,
-      "tables_zh": 2,
-      "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2184,
+      "words_en": 1540,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [
+        "event-structure-core"
+      ],
+      "media_ids_en": [
+        "event-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/event-structure.md",
         "en": "formats/en/event-structure.md"
@@ -2284,12 +2368,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2140,
-      "words_en": 1493,
-      "tables_zh": 3,
+      "words_zh": 2280,
+      "words_en": 1486,
+      "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "experimental-structure-core"
+      ],
+      "media_ids_en": [
+        "experimental-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/experimental-structure.md",
         "en": "formats/en/experimental-structure.md"
@@ -2312,12 +2400,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2608,
-      "words_en": 1689,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2836,
+      "words_en": 1799,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "fashion-beauty-video-breakdown-core"
+      ],
+      "media_ids_en": [
+        "fashion-beauty-video-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/fashion-beauty-video-breakdown.md",
         "en": "formats/en/fashion-beauty-video-breakdown.md"
@@ -2340,12 +2432,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2538,
-      "words_en": 1657,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2766,
+      "words_en": 1766,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "food-video-breakdown-core"
+      ],
+      "media_ids_en": [
+        "food-video-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/food-video-breakdown.md",
         "en": "formats/en/food-video-breakdown.md"
@@ -2400,12 +2496,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1872,
-      "words_en": 1244,
+      "words_zh": 1936,
+      "words_en": 1242,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "music-video-structure-core"
+      ],
+      "media_ids_en": [
+        "music-video-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/music-video-structure.md",
         "en": "formats/en/music-video-structure.md"
@@ -2428,12 +2528,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1882,
-      "words_en": 1221,
+      "words_zh": 1855,
+      "words_en": 1200,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "news-structure-core"
+      ],
+      "media_ids_en": [
+        "news-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/news-structure.md",
         "en": "formats/en/news-structure.md"
@@ -2552,12 +2656,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1883,
-      "words_en": 1487,
+      "words_zh": 1922,
+      "words_en": 1495,
       "tables_zh": 2,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "tutorial-structure-core"
+      ],
+      "media_ids_en": [
+        "tutorial-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/tutorial-structure.md",
         "en": "formats/en/tutorial-structure.md"
@@ -2612,12 +2720,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2026,
-      "words_en": 1374,
+      "words_zh": 2096,
+      "words_en": 1385,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "vlog-structure-core"
+      ],
+      "media_ids_en": [
+        "vlog-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/vlog-structure.md",
         "en": "formats/en/vlog-structure.md"
@@ -2640,12 +2752,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2010,
-      "words_en": 1286,
+      "words_zh": 2004,
+      "words_en": 1281,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "wedding-structure-core"
+      ],
+      "media_ids_en": [
+        "wedding-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/wedding-structure.md",
         "en": "formats/en/wedding-structure.md"
@@ -2668,12 +2784,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2186,
-      "words_en": 1433,
+      "words_zh": 2220,
+      "words_en": 1451,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-budget-control-core"
+      ],
+      "media_ids_en": [
+        "deep-budget-control-core"
+      ],
       "files": {
         "zh": "main/zh/deep-budget-control.md",
         "en": "main/en/deep-budget-control.md"
@@ -2728,12 +2848,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2164,
-      "words_en": 1336,
+      "words_zh": 2230,
+      "words_en": 1354,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-delivery-risk-core"
+      ],
+      "media_ids_en": [
+        "deep-delivery-risk-core"
+      ],
       "files": {
         "zh": "main/zh/deep-delivery-risk.md",
         "en": "main/en/deep-delivery-risk.md"
@@ -2788,12 +2912,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2308,
-      "words_en": 1668,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2522,
+      "words_en": 1747,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-client-revision-core"
+      ],
+      "media_ids_en": [
+        "method-client-revision-core"
+      ],
       "files": {
         "zh": "main/zh/method-client-revision.md",
         "en": "main/en/method-client-revision.md"
@@ -2816,12 +2944,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2248,
-      "words_en": 1567,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2434,
+      "words_en": 1630,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-deadline-core"
+      ],
+      "media_ids_en": [
+        "method-deadline-core"
+      ],
       "files": {
         "zh": "main/zh/method-deadline.md",
         "en": "main/en/method-deadline.md"
@@ -2876,12 +3008,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2300,
-      "words_en": 1676,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2497,
+      "words_en": 1740,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-no-budget-core"
+      ],
+      "media_ids_en": [
+        "method-no-budget-core"
+      ],
       "files": {
         "zh": "main/zh/method-no-budget.md",
         "en": "main/en/method-no-budget.md"
@@ -2904,12 +3040,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1797,
-      "words_en": 1252,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1991,
+      "words_en": 1357,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-no-coverage-core"
+      ],
+      "media_ids_en": [
+        "method-no-coverage-core"
+      ],
       "files": {
         "zh": "main/zh/method-no-coverage.md",
         "en": "main/en/method-no-coverage.md"
@@ -2932,12 +3072,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2165,
-      "words_en": 1586,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2433,
+      "words_en": 1657,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-portfolio-empty-core"
+      ],
+      "media_ids_en": [
+        "method-portfolio-empty-core"
+      ],
       "files": {
         "zh": "main/zh/method-portfolio-empty.md",
         "en": "main/en/method-portfolio-empty.md"
@@ -2960,12 +3104,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2335,
-      "words_en": 1808,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2523,
+      "words_en": 1866,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-quote-low-core"
+      ],
+      "media_ids_en": [
+        "method-quote-low-core"
+      ],
       "files": {
         "zh": "main/zh/method-quote-low.md",
         "en": "main/en/method-quote-low.md"
@@ -3020,12 +3168,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1935,
-      "words_en": 1253,
+      "words_zh": 2003,
+      "words_en": 1316,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "method-too-long-core"
+      ],
+      "media_ids_en": [
+        "method-too-long-core"
+      ],
       "files": {
         "zh": "main/zh/method-too-long.md",
         "en": "main/en/method-too-long.md"
@@ -3112,12 +3264,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2096,
-      "words_en": 1395,
+      "words_zh": 2145,
+      "words_en": 1400,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-dialogue-edit-core"
+      ],
+      "media_ids_en": [
+        "deep-dialogue-edit-core"
+      ],
       "files": {
         "zh": "post/zh/deep-dialogue-edit.md",
         "en": "post/en/deep-dialogue-edit.md"
@@ -3204,12 +3360,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2154,
-      "words_en": 1411,
+      "words_zh": 2223,
+      "words_en": 1457,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-remote-review-core"
+      ],
+      "media_ids_en": [
+        "deep-remote-review-core"
+      ],
       "files": {
         "zh": "post/zh/deep-remote-review.md",
         "en": "post/en/deep-remote-review.md"
@@ -3328,12 +3488,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1994,
-      "words_en": 1315,
+      "words_zh": 2057,
+      "words_en": 1308,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "fine-cut-core"
+      ],
+      "media_ids_en": [
+        "fine-cut-core"
+      ],
       "files": {
         "zh": "post/zh/fine-cut.md",
         "en": "post/en/fine-cut.md"
@@ -3356,12 +3520,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1955,
-      "words_en": 1324,
+      "words_zh": 1981,
+      "words_en": 1326,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "foley-core"
+      ],
+      "media_ids_en": [
+        "foley-core"
+      ],
       "files": {
         "zh": "post/zh/foley.md",
         "en": "post/en/foley.md"
@@ -3384,12 +3552,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1732,
-      "words_en": 1258,
+      "words_zh": 1837,
+      "words_en": 1272,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "loudness-core"
+      ],
+      "media_ids_en": [
+        "loudness-core"
+      ],
       "files": {
         "zh": "post/zh/loudness.md",
         "en": "post/en/loudness.md"
@@ -3412,12 +3584,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1865,
-      "words_en": 1302,
+      "words_zh": 1935,
+      "words_en": 1297,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "music-editing-core"
+      ],
+      "media_ids_en": [
+        "music-editing-core"
+      ],
       "files": {
         "zh": "post/zh/music-editing.md",
         "en": "post/en/music-editing.md"
@@ -3440,12 +3616,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1935,
-      "words_en": 1326,
+      "words_zh": 1962,
+      "words_en": 1344,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "primary-correction-core"
+      ],
+      "media_ids_en": [
+        "primary-correction-core"
+      ],
       "files": {
         "zh": "post/zh/primary-correction.md",
         "en": "post/en/primary-correction.md"
@@ -3469,11 +3649,15 @@
       "duplicate_h2": 0,
       "thin": false,
       "words_zh": 1782,
-      "words_en": 1217,
+      "words_en": 1219,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "project-structure-core"
+      ],
+      "media_ids_en": [
+        "project-structure-core"
+      ],
       "files": {
         "zh": "post/zh/project-structure.md",
         "en": "post/en/project-structure.md"
@@ -3496,12 +3680,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1958,
-      "words_en": 1266,
+      "words_zh": 1994,
+      "words_en": 1280,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "proxy-workflow-core"
+      ],
+      "media_ids_en": [
+        "proxy-workflow-core"
+      ],
       "files": {
         "zh": "post/zh/proxy-workflow.md",
         "en": "post/en/proxy-workflow.md"
@@ -3556,12 +3744,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1839,
-      "words_en": 1251,
+      "words_zh": 1948,
+      "words_en": 1271,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "versioning-core"
+      ],
+      "media_ids_en": [
+        "versioning-core"
+      ],
       "files": {
         "zh": "post/zh/versioning.md",
         "en": "post/en/versioning.md"
@@ -3618,12 +3810,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2066,
-      "words_en": 1345,
+      "words_zh": 2168,
+      "words_en": 1356,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "blocking-core"
+      ],
+      "media_ids_en": [
+        "blocking-core"
+      ],
       "files": {
         "zh": "shoot/zh/blocking.md",
         "en": "shoot/en/blocking.md"
@@ -3678,12 +3874,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2118,
-      "words_en": 1366,
+      "words_zh": 2220,
+      "words_en": 1384,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "coverage-core"
+      ],
+      "media_ids_en": [
+        "coverage-core"
+      ],
       "files": {
         "zh": "shoot/zh/coverage.md",
         "en": "shoot/en/coverage.md"
@@ -3770,12 +3970,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2185,
-      "words_en": 1439,
+      "words_zh": 2209,
+      "words_en": 1466,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-interview-light-core"
+      ],
+      "media_ids_en": [
+        "deep-interview-light-core"
+      ],
       "files": {
         "zh": "shoot/zh/deep-interview-light.md",
         "en": "shoot/en/deep-interview-light.md"
@@ -3830,12 +4034,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2114,
-      "words_en": 1442,
+      "words_zh": 2102,
+      "words_en": 1458,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-low-light-core"
+      ],
+      "media_ids_en": [
+        "deep-low-light-core"
+      ],
       "files": {
         "zh": "shoot/zh/deep-low-light.md",
         "en": "shoot/en/deep-low-light.md"
@@ -3954,12 +4162,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1933,
-      "words_en": 1256,
+      "words_zh": 1951,
+      "words_en": 1264,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "dual-system-sound-core"
+      ],
+      "media_ids_en": [
+        "dual-system-sound-core"
+      ],
       "files": {
         "zh": "shoot/zh/dual-system-sound.md",
         "en": "shoot/en/dual-system-sound.md"
@@ -3982,12 +4194,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1881,
-      "words_en": 1353,
+      "words_zh": 1928,
+      "words_en": 1359,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "frame-rate-core"
+      ],
+      "media_ids_en": [
+        "frame-rate-core"
+      ],
       "files": {
         "zh": "shoot/zh/frame-rate.md",
         "en": "shoot/en/frame-rate.md"
@@ -4010,12 +4226,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1938,
-      "words_en": 1315,
+      "words_zh": 2015,
+      "words_en": 1326,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "lighting-style-core"
+      ],
+      "media_ids_en": [
+        "lighting-style-core"
+      ],
       "files": {
         "zh": "shoot/zh/lighting-style.md",
         "en": "shoot/en/lighting-style.md"
@@ -4038,12 +4258,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1719,
-      "words_en": 1382,
+      "words_zh": 1785,
+      "words_en": 1378,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "nd-filter-core"
+      ],
+      "media_ids_en": [
+        "nd-filter-core"
+      ],
       "files": {
         "zh": "shoot/zh/nd-filter.md",
         "en": "shoot/en/nd-filter.md"
@@ -4066,12 +4290,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1892,
+      "words_zh": 1961,
       "words_en": 1322,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "night-interior-core"
+      ],
+      "media_ids_en": [
+        "night-interior-core"
+      ],
       "files": {
         "zh": "shoot/zh/night-interior.md",
         "en": "shoot/en/night-interior.md"
@@ -4094,12 +4322,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2106,
-      "words_en": 1405,
+      "words_zh": 2178,
+      "words_en": 1404,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "sensor-size-core"
+      ],
+      "media_ids_en": [
+        "sensor-size-core"
+      ],
       "files": {
         "zh": "shoot/zh/sensor-size.md",
         "en": "shoot/en/sensor-size.md"
@@ -4122,12 +4354,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1938,
-      "words_en": 1268,
+      "words_zh": 2058,
+      "words_en": 1281,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "set-safety-core"
+      ],
+      "media_ids_en": [
+        "set-safety-core"
+      ],
       "files": {
         "zh": "shoot/zh/set-safety.md",
         "en": "shoot/en/set-safety.md"
@@ -4150,12 +4386,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1746,
+      "words_zh": 1738,
       "words_en": 1297,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "shutter-angle-core"
+      ],
+      "media_ids_en": [
+        "shutter-angle-core"
+      ],
       "files": {
         "zh": "shoot/zh/shutter-angle.md",
         "en": "shoot/en/shutter-angle.md"
@@ -4178,12 +4418,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1834,
-      "words_en": 1242,
+      "words_zh": 1860,
+      "words_en": 1229,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "stabilizer-core"
+      ],
+      "media_ids_en": [
+        "stabilizer-core"
+      ],
       "files": {
         "zh": "shoot/zh/stabilizer.md",
         "en": "shoot/en/stabilizer.md"
@@ -4206,12 +4450,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1982,
-      "words_en": 1395,
+      "words_zh": 2000,
+      "words_en": 1393,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "waveform-core"
+      ],
+      "media_ids_en": [
+        "waveform-core"
+      ],
       "files": {
         "zh": "shoot/zh/waveform.md",
         "en": "shoot/en/waveform.md"
@@ -4266,12 +4514,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1917,
-      "words_en": 1306,
+      "words_zh": 2011,
+      "words_en": 1296,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "wireless-lav-core"
+      ],
+      "media_ids_en": [
+        "wireless-lav-core"
+      ],
       "files": {
         "zh": "shoot/zh/wireless-lav.md",
         "en": "shoot/en/wireless-lav.md"
@@ -4422,12 +4674,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2271,
-      "words_en": 1463,
+      "words_zh": 2282,
+      "words_en": 1465,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-scene-object-core"
+      ],
+      "media_ids_en": [
+        "deep-scene-object-core"
+      ],
       "files": {
         "zh": "story/zh/deep-scene-object.md",
         "en": "story/en/deep-scene-object.md"
@@ -4482,12 +4738,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2224,
-      "words_en": 1460,
+      "words_zh": 2216,
+      "words_en": 1473,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-silent-scene-core"
+      ],
+      "media_ids_en": [
+        "deep-silent-scene-core"
+      ],
       "files": {
         "zh": "story/zh/deep-silent-scene.md",
         "en": "story/en/deep-silent-scene.md"
@@ -4574,12 +4834,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2011,
-      "words_en": 1309,
+      "words_zh": 2049,
+      "words_en": 1303,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "ending-choice-core"
+      ],
+      "media_ids_en": [
+        "ending-choice-core"
+      ],
       "files": {
         "zh": "story/zh/ending-choice.md",
         "en": "story/en/ending-choice.md"
@@ -4602,12 +4866,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1939,
-      "words_en": 1271,
+      "words_zh": 2089,
+      "words_en": 1340,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "midpoint-turn-core"
+      ],
+      "media_ids_en": [
+        "midpoint-turn-core"
+      ],
       "files": {
         "zh": "story/zh/midpoint-turn.md",
         "en": "story/en/midpoint-turn.md"
@@ -4630,12 +4898,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1898,
-      "words_en": 1266,
+      "words_zh": 1937,
+      "words_en": 1255,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "rehearsal-core"
+      ],
+      "media_ids_en": [
+        "rehearsal-core"
+      ],
       "files": {
         "zh": "story/zh/rehearsal.md",
         "en": "story/en/rehearsal.md"
@@ -4658,12 +4930,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1990,
+      "words_zh": 2048,
       "words_en": 1355,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "scene-description-core"
+      ],
+      "media_ids_en": [
+        "scene-description-core"
+      ],
       "files": {
         "zh": "story/zh/scene-description.md",
         "en": "story/en/scene-description.md"
@@ -4686,12 +4962,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1850,
-      "words_en": 1183,
+      "words_zh": 1965,
+      "words_en": 1239,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "scene-sequence-core"
+      ],
+      "media_ids_en": [
+        "scene-sequence-core"
+      ],
       "files": {
         "zh": "story/zh/scene-sequence.md",
         "en": "story/en/scene-sequence.md"
@@ -4714,12 +4994,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1992,
-      "words_en": 1484,
+      "words_zh": 2152,
+      "words_en": 1480,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "script-format-core"
+      ],
+      "media_ids_en": [
+        "script-format-core"
+      ],
       "files": {
         "zh": "story/zh/script-format.md",
         "en": "story/en/script-format.md"
@@ -4742,12 +5026,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1933,
-      "words_en": 1298,
+      "words_zh": 1960,
+      "words_en": 1289,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "shot-sheet-core"
+      ],
+      "media_ids_en": [
+        "shot-sheet-core"
+      ],
       "files": {
         "zh": "story/zh/shot-sheet.md",
         "en": "story/en/shot-sheet.md"
@@ -4770,12 +5058,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1896,
-      "words_en": 1260,
+      "words_zh": 1964,
+      "words_en": 1264,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "table-read-core"
+      ],
+      "media_ids_en": [
+        "table-read-core"
+      ],
       "files": {
         "zh": "story/zh/table-read.md",
         "en": "story/en/table-read.md"
@@ -4798,12 +5090,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1941,
-      "words_en": 1271,
+      "words_zh": 1980,
+      "words_en": 1273,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "theme-through-action-core"
+      ],
+      "media_ids_en": [
+        "theme-through-action-core"
+      ],
       "files": {
         "zh": "story/zh/theme-through-action.md",
         "en": "story/en/theme-through-action.md"
@@ -4826,12 +5122,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2117,
-      "words_en": 1349,
+      "words_zh": 2183,
+      "words_en": 1354,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "want-stakes-core"
+      ],
+      "media_ids_en": [
+        "want-stakes-core"
+      ],
       "files": {
         "zh": "story/zh/want-stakes.md",
         "en": "story/en/want-stakes.md"
@@ -4886,12 +5186,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1925,
-      "words_en": 1320,
+      "words_zh": 1934,
+      "words_en": 1313,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "backup-3-2-1-core"
+      ],
+      "media_ids_en": [
+        "backup-3-2-1-core"
+      ],
       "files": {
         "zh": "tools/zh/backup-3-2-1.md",
         "en": "tools/en/backup-3-2-1.md"
@@ -5106,12 +5410,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2095,
-      "words_en": 1426,
+      "words_zh": 2158,
+      "words_en": 1438,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-camera-maintenance-core"
+      ],
+      "media_ids_en": [
+        "deep-camera-maintenance-core"
+      ],
       "files": {
         "zh": "tools/zh/deep-camera-maintenance.md",
         "en": "tools/en/deep-camera-maintenance.md"
@@ -5134,12 +5442,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2099,
-      "words_en": 1375,
+      "words_zh": 2113,
+      "words_en": 1416,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "deep-lighting-safety-core"
+      ],
+      "media_ids_en": [
+        "deep-lighting-safety-core"
+      ],
       "files": {
         "zh": "tools/zh/deep-lighting-safety.md",
         "en": "tools/en/deep-lighting-safety.md"
@@ -5354,12 +5666,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2478,
-      "words_en": 1682,
+      "words_zh": 2488,
+      "words_en": 1671,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "export-fail-fix-core"
+      ],
+      "media_ids_en": [
+        "export-fail-fix-core"
+      ],
       "files": {
         "zh": "tools/zh/export-fail-fix.md",
         "en": "tools/en/export-fail-fix.md"
@@ -5382,12 +5698,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1795,
-      "words_en": 1241,
-      "tables_zh": 2,
-      "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1951,
+      "words_en": 1308,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [
+        "gimbal-balance-core"
+      ],
+      "media_ids_en": [
+        "gimbal-balance-core"
+      ],
       "files": {
         "zh": "tools/zh/gimbal-balance.md",
         "en": "tools/en/gimbal-balance.md"
@@ -5410,12 +5730,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1726,
-      "words_en": 1216,
+      "words_zh": 1715,
+      "words_en": 1211,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "night-practical-core"
+      ],
+      "media_ids_en": [
+        "night-practical-core"
+      ],
       "files": {
         "zh": "tools/zh/night-practical.md",
         "en": "tools/en/night-practical.md"
@@ -5506,8 +5830,12 @@
       "words_en": 871,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "method-actor-stiff-core"
+      ],
+      "media_ids_en": [
+        "method-actor-stiff-core"
+      ],
       "files": {
         "zh": "main/zh/method-actor-stiff.md",
         "en": "main/en/method-actor-stiff.md"
@@ -5626,12 +5954,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1378,
-      "words_en": 939,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1562,
+      "words_en": 1040,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-audio-hiss-core"
+      ],
+      "media_ids_en": [
+        "method-audio-hiss-core"
+      ],
       "files": {
         "zh": "main/zh/method-audio-hiss.md",
         "en": "main/en/method-audio-hiss.md"
@@ -5654,12 +5986,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1319,
-      "words_en": 892,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1487,
+      "words_en": 1000,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-axis-jump-core"
+      ],
+      "media_ids_en": [
+        "method-axis-jump-core"
+      ],
       "files": {
         "zh": "main/zh/method-axis-jump.md",
         "en": "main/en/method-axis-jump.md"
@@ -5682,12 +6018,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1689,
-      "words_en": 1138,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1832,
+      "words_en": 1210,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-budget-overrun-core"
+      ],
+      "media_ids_en": [
+        "method-budget-overrun-core"
+      ],
       "files": {
         "zh": "main/zh/method-budget-overrun.md",
         "en": "main/en/method-budget-overrun.md"
@@ -5774,12 +6114,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1578,
-      "words_en": 1116,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1783,
+      "words_en": 1258,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-crew-conflict-core"
+      ],
+      "media_ids_en": [
+        "method-crew-conflict-core"
+      ],
       "files": {
         "zh": "main/zh/method-crew-conflict.md",
         "en": "main/en/method-crew-conflict.md"
@@ -5802,12 +6146,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1267,
-      "words_en": 872,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1438,
+      "words_en": 973,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-dark-footage-core"
+      ],
+      "media_ids_en": [
+        "method-dark-footage-core"
+      ],
       "files": {
         "zh": "main/zh/method-dark-footage.md",
         "en": "main/en/method-dark-footage.md"
@@ -5830,12 +6178,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1339,
-      "words_en": 896,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1524,
+      "words_en": 1002,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-ending-weak-core"
+      ],
+      "media_ids_en": [
+        "method-ending-weak-core"
+      ],
       "files": {
         "zh": "main/zh/method-ending-weak.md",
         "en": "main/en/method-ending-weak.md"
@@ -5923,11 +6275,15 @@
       "duplicate_h2": 0,
       "thin": false,
       "words_zh": 1241,
-      "words_en": 881,
+      "words_en": 979,
       "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-line-flat-core"
+      ],
+      "media_ids_en": [
+        "method-line-flat-core"
+      ],
       "files": {
         "zh": "main/zh/method-line-flat.md",
         "en": "main/en/method-line-flat.md"
@@ -5951,11 +6307,15 @@
       "duplicate_h2": 0,
       "thin": false,
       "words_zh": 1206,
-      "words_en": 854,
+      "words_en": 951,
       "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-music-over-core"
+      ],
+      "media_ids_en": [
+        "method-music-over-core"
+      ],
       "files": {
         "zh": "main/zh/method-music-over.md",
         "en": "main/en/method-music-over.md"
@@ -5978,12 +6338,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1425,
-      "words_en": 914,
+      "words_zh": 1530,
+      "words_en": 965,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "method-no-actor-core"
+      ],
+      "media_ids_en": [
+        "method-no-actor-core"
+      ],
       "files": {
         "zh": "main/zh/method-no-actor.md",
         "en": "main/en/method-no-actor.md"
@@ -6038,12 +6402,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1431,
-      "words_en": 923,
+      "words_zh": 1490,
+      "words_en": 941,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "method-no-script-core"
+      ],
+      "media_ids_en": [
+        "method-no-script-core"
+      ],
       "files": {
         "zh": "main/zh/method-no-script.md",
         "en": "main/en/method-no-script.md"
@@ -6098,12 +6466,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1300,
-      "words_en": 852,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1478,
+      "words_en": 953,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-overexposed-core"
+      ],
+      "media_ids_en": [
+        "method-overexposed-core"
+      ],
       "files": {
         "zh": "main/zh/method-overexposed.md",
         "en": "main/en/method-overexposed.md"
@@ -6126,12 +6498,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1311,
-      "words_en": 853,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1495,
+      "words_en": 950,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-pacing-flat-core"
+      ],
+      "media_ids_en": [
+        "method-pacing-flat-core"
+      ],
       "files": {
         "zh": "main/zh/method-pacing-flat.md",
         "en": "main/en/method-pacing-flat.md"
@@ -6218,12 +6594,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1426,
-      "words_en": 894,
+      "words_zh": 1484,
+      "words_en": 954,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "method-scene-boring-core"
+      ],
+      "media_ids_en": [
+        "method-scene-boring-core"
+      ],
       "files": {
         "zh": "main/zh/method-scene-boring.md",
         "en": "main/en/method-scene-boring.md"
@@ -6246,12 +6626,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1413,
-      "words_en": 954,
+      "words_zh": 1485,
+      "words_en": 986,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "method-story-slow-core"
+      ],
+      "media_ids_en": [
+        "method-story-slow-core"
+      ],
       "files": {
         "zh": "main/zh/method-story-slow.md",
         "en": "main/en/method-story-slow.md"
@@ -6306,8 +6690,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1735,
-      "words_en": 1416,
+      "words_zh": 1633,
+      "words_en": 1313,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -6338,12 +6722,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1350,
-      "words_en": 874,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1514,
+      "words_en": 977,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-title-boring-core"
+      ],
+      "media_ids_en": [
+        "method-title-boring-core"
+      ],
       "files": {
         "zh": "main/zh/method-title-boring.md",
         "en": "main/en/method-title-boring.md"
@@ -6366,12 +6754,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1321,
-      "words_en": 888,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1508,
+      "words_en": 988,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "method-transition-jarring-core"
+      ],
+      "media_ids_en": [
+        "method-transition-jarring-core"
+      ],
       "files": {
         "zh": "main/zh/method-transition-jarring.md",
         "en": "main/en/method-transition-jarring.md"
@@ -6458,8 +6850,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1639,
-      "words_en": 938,
+      "words_zh": 1577,
+      "words_en": 869,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -6522,12 +6914,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1153,
-      "words_en": 786,
+      "words_zh": 1323,
+      "words_en": 772,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "tool-card-basic-kit-core"
+      ],
+      "media_ids_en": [
+        "tool-card-basic-kit-core"
+      ],
       "files": {
         "zh": "main/zh/tool-card-basic-kit.md",
         "en": "main/en/tool-card-basic-kit.md"
@@ -6614,8 +7010,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1826,
-      "words_en": 1193,
+      "words_zh": 1683,
+      "words_en": 1056,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -6710,12 +7106,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1439,
-      "words_en": 1104,
-      "tables_zh": 3,
+      "words_zh": 1575,
+      "words_en": 1097,
+      "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "2d-camera-core"
+      ],
+      "media_ids_en": [
+        "2d-camera-core"
+      ],
       "files": {
         "zh": "animation/zh/2d-camera.md",
         "en": "animation/en/2d-camera.md"
@@ -6738,12 +7138,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1442,
-      "words_en": 1081,
-      "tables_zh": 3,
+      "words_zh": 1651,
+      "words_en": 1067,
+      "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "2d-compositing-core"
+      ],
+      "media_ids_en": [
+        "2d-compositing-core"
+      ],
       "files": {
         "zh": "animation/zh/2d-compositing.md",
         "en": "animation/en/2d-compositing.md"
@@ -6766,12 +7170,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1169,
-      "words_en": 714,
+      "words_zh": 1165,
+      "words_en": 736,
       "tables_zh": 2,
       "tables_en": 1,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "animation-case-core"
+      ],
+      "media_ids_en": [
+        "animation-case-core"
+      ],
       "files": {
         "zh": "animation/zh/animation-case.md",
         "en": "animation/en/animation-case.md"
@@ -6826,12 +7234,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1369,
-      "words_en": 963,
+      "words_zh": 1372,
+      "words_en": 962,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "anticipation-core"
+      ],
+      "media_ids_en": [
+        "anticipation-core"
+      ],
       "files": {
         "zh": "animation/zh/anticipation.md",
         "en": "animation/en/anticipation.md"
@@ -6854,12 +7266,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1381,
-      "words_en": 1083,
-      "tables_zh": 3,
+      "words_zh": 1474,
+      "words_en": 1067,
+      "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "armature-core"
+      ],
+      "media_ids_en": [
+        "armature-core"
+      ],
       "files": {
         "zh": "animation/zh/armature.md",
         "en": "animation/en/armature.md"
@@ -6882,12 +7298,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1310,
-      "words_en": 928,
+      "words_zh": 1363,
+      "words_en": 919,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "asset-handoff-core"
+      ],
+      "media_ids_en": [
+        "asset-handoff-core"
+      ],
       "files": {
         "zh": "animation/zh/asset-handoff.md",
         "en": "animation/en/asset-handoff.md"
@@ -6910,12 +7330,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1405,
-      "words_en": 1028,
-      "tables_zh": 3,
+      "words_zh": 1531,
+      "words_en": 1017,
+      "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "layout-core"
+      ],
+      "media_ids_en": [
+        "layout-core"
+      ],
       "files": {
         "zh": "animation/zh/layout.md",
         "en": "animation/en/layout.md"
@@ -6938,12 +7362,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1323,
-      "words_en": 1020,
-      "tables_zh": 3,
+      "words_zh": 1442,
+      "words_en": 997,
+      "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "lighting-3d-core"
+      ],
+      "media_ids_en": [
+        "lighting-3d-core"
+      ],
       "files": {
         "zh": "animation/zh/lighting-3d.md",
         "en": "animation/en/lighting-3d.md"
@@ -6966,12 +7394,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1256,
-      "words_en": 895,
+      "words_zh": 1232,
+      "words_en": 885,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "loop-cycle-core"
+      ],
+      "media_ids_en": [
+        "loop-cycle-core"
+      ],
       "files": {
         "zh": "animation/zh/loop-cycle.md",
         "en": "animation/en/loop-cycle.md"
@@ -6994,12 +7426,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1405,
-      "words_en": 1044,
-      "tables_zh": 3,
+      "words_zh": 1573,
+      "words_en": 1040,
+      "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "materials-core"
+      ],
+      "media_ids_en": [
+        "materials-core"
+      ],
       "files": {
         "zh": "animation/zh/materials.md",
         "en": "animation/en/materials.md"
@@ -7022,12 +7458,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1291,
-      "words_en": 807,
+      "words_zh": 1305,
+      "words_en": 796,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "mg-infographic-core"
+      ],
+      "media_ids_en": [
+        "mg-infographic-core"
+      ],
       "files": {
         "zh": "animation/zh/mg-infographic.md",
         "en": "animation/en/mg-infographic.md"
@@ -7050,12 +7490,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1444,
-      "words_en": 939,
+      "words_zh": 1463,
+      "words_en": 932,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "mg-rhythm-core"
+      ],
+      "media_ids_en": [
+        "mg-rhythm-core"
+      ],
       "files": {
         "zh": "animation/zh/mg-rhythm.md",
         "en": "animation/en/mg-rhythm.md"
@@ -7078,12 +7522,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1237,
-      "words_en": 856,
+      "words_zh": 1249,
+      "words_en": 858,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "mg-transition-core"
+      ],
+      "media_ids_en": [
+        "mg-transition-core"
+      ],
       "files": {
         "zh": "animation/zh/mg-transition.md",
         "en": "animation/en/mg-transition.md"
@@ -7106,12 +7554,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1404,
-      "words_en": 1175,
-      "tables_zh": 3,
+      "words_zh": 1584,
+      "words_en": 1181,
+      "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "mg-typography-core"
+      ],
+      "media_ids_en": [
+        "mg-typography-core"
+      ],
       "files": {
         "zh": "animation/zh/mg-typography.md",
         "en": "animation/en/mg-typography.md"
@@ -7134,12 +7586,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1371,
-      "words_en": 953,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1487,
+      "words_en": 1018,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "modeling-core"
+      ],
+      "media_ids_en": [
+        "modeling-core"
+      ],
       "files": {
         "zh": "animation/zh/modeling.md",
         "en": "animation/en/modeling.md"
@@ -7162,12 +7618,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1431,
-      "words_en": 1044,
-      "tables_zh": 3,
+      "words_zh": 1612,
+      "words_en": 1035,
+      "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "render-core"
+      ],
+      "media_ids_en": [
+        "render-core"
+      ],
       "files": {
         "zh": "animation/zh/render.md",
         "en": "animation/en/render.md"
@@ -7190,12 +7650,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1325,
-      "words_en": 880,
+      "words_zh": 1345,
+      "words_en": 878,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "run-cycle-core"
+      ],
+      "media_ids_en": [
+        "run-cycle-core"
+      ],
       "files": {
         "zh": "animation/zh/run-cycle.md",
         "en": "animation/en/run-cycle.md"
@@ -7218,12 +7682,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1311,
-      "words_en": 842,
+      "words_zh": 1342,
+      "words_en": 834,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "stop-motion-motion-blur-core"
+      ],
+      "media_ids_en": [
+        "stop-motion-motion-blur-core"
+      ],
       "files": {
         "zh": "animation/zh/stop-motion-motion-blur.md",
         "en": "animation/en/stop-motion-motion-blur.md"
@@ -7246,12 +7714,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1456,
-      "words_en": 1006,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1604,
+      "words_en": 1051,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "stop-motion-set-core"
+      ],
+      "media_ids_en": [
+        "stop-motion-set-core"
+      ],
       "files": {
         "zh": "animation/zh/stop-motion-set.md",
         "en": "animation/en/stop-motion-set.md"
@@ -7274,8 +7746,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1714,
-      "words_en": 1361,
+      "words_zh": 1636,
+      "words_en": 1263,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7306,8 +7778,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1556,
-      "words_en": 958,
+      "words_zh": 1505,
+      "words_en": 917,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7338,8 +7810,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1529,
-      "words_en": 1009,
+      "words_zh": 1496,
+      "words_en": 944,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7402,8 +7874,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1695,
-      "words_en": 1076,
+      "words_zh": 1650,
+      "words_en": 1019,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7434,8 +7906,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1626,
-      "words_en": 1353,
+      "words_zh": 1600,
+      "words_en": 1259,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7466,8 +7938,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1672,
-      "words_en": 1109,
+      "words_zh": 1618,
+      "words_en": 1064,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7498,12 +7970,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1317,
-      "words_en": 893,
+      "words_zh": 1432,
+      "words_en": 894,
       "tables_zh": 2,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "contract-scope-core"
+      ],
+      "media_ids_en": [
+        "contract-scope-core"
+      ],
       "files": {
         "zh": "context/zh/contract-scope.md",
         "en": "context/en/contract-scope.md"
@@ -7558,8 +8034,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1640,
-      "words_en": 1277,
+      "words_zh": 1617,
+      "words_en": 1145,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7590,8 +8066,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1638,
-      "words_en": 1248,
+      "words_zh": 1590,
+      "words_en": 1143,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7622,8 +8098,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1649,
-      "words_en": 1036,
+      "words_zh": 1635,
+      "words_en": 988,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7654,8 +8130,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1517,
-      "words_en": 1235,
+      "words_zh": 1508,
+      "words_en": 1133,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7686,8 +8162,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1532,
-      "words_en": 1279,
+      "words_zh": 1454,
+      "words_en": 1183,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7718,8 +8194,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1654,
-      "words_en": 1074,
+      "words_zh": 1605,
+      "words_en": 1021,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7782,8 +8258,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2240,
-      "words_en": 1055,
+      "words_zh": 2069,
+      "words_en": 998,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7814,8 +8290,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1621,
-      "words_en": 1256,
+      "words_zh": 1544,
+      "words_en": 1130,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7846,8 +8322,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1755,
-      "words_en": 1199,
+      "words_zh": 1716,
+      "words_en": 1153,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7910,8 +8386,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1769,
-      "words_en": 1573,
+      "words_zh": 1776,
+      "words_en": 1426,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7942,8 +8418,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2175,
-      "words_en": 1008,
+      "words_zh": 2011,
+      "words_en": 954,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -7974,8 +8450,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1566,
-      "words_en": 1263,
+      "words_zh": 1537,
+      "words_en": 1166,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8006,8 +8482,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1640,
-      "words_en": 1041,
+      "words_zh": 1605,
+      "words_en": 988,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8038,8 +8514,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2399,
-      "words_en": 1485,
+      "words_zh": 2183,
+      "words_en": 1363,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8070,8 +8546,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1791,
-      "words_en": 1085,
+      "words_zh": 1771,
+      "words_en": 1040,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8102,8 +8578,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2306,
-      "words_en": 1142,
+      "words_zh": 2122,
+      "words_en": 1066,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8134,8 +8610,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1674,
-      "words_en": 1268,
+      "words_zh": 1601,
+      "words_en": 1138,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8198,8 +8674,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1784,
-      "words_en": 1377,
+      "words_zh": 1754,
+      "words_en": 1268,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8262,8 +8738,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1681,
-      "words_en": 1123,
+      "words_zh": 1634,
+      "words_en": 1063,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8294,8 +8770,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1655,
-      "words_en": 1049,
+      "words_zh": 1597,
+      "words_en": 988,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8326,8 +8802,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1788,
-      "words_en": 1345,
+      "words_zh": 1753,
+      "words_en": 1243,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8358,8 +8834,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1812,
-      "words_en": 1309,
+      "words_zh": 1766,
+      "words_en": 1198,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8390,8 +8866,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1556,
-      "words_en": 1250,
+      "words_zh": 1547,
+      "words_en": 1153,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8422,8 +8898,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1789,
-      "words_en": 1358,
+      "words_zh": 1739,
+      "words_en": 1243,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -8454,12 +8930,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2624,
-      "words_en": 1534,
+      "words_zh": 2774,
+      "words_en": 1565,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "brand-film-breakdown-core"
+      ],
+      "media_ids_en": [
+        "brand-film-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/brand-film-breakdown.md",
         "en": "formats/en/brand-film-breakdown.md"
@@ -8482,12 +8962,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1442,
-      "words_en": 987,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1610,
+      "words_en": 1066,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "brand-film-template-core"
+      ],
+      "media_ids_en": [
+        "brand-film-template-core"
+      ],
       "files": {
         "zh": "formats/zh/brand-film-template.md",
         "en": "formats/en/brand-film-template.md"
@@ -8510,12 +8994,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1557,
-      "words_en": 968,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1785,
+      "words_en": 1078,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "corporate-video-breakdown-core"
+      ],
+      "media_ids_en": [
+        "corporate-video-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/corporate-video-breakdown.md",
         "en": "formats/en/corporate-video-breakdown.md"
@@ -8538,12 +9026,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1186,
-      "words_en": 658,
+      "words_zh": 1274,
+      "words_en": 705,
       "tables_zh": 3,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "corporate-video-structure-core"
+      ],
+      "media_ids_en": [
+        "corporate-video-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/corporate-video-structure.md",
         "en": "formats/en/corporate-video-structure.md"
@@ -8566,12 +9058,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1072,
-      "words_en": 759,
-      "tables_zh": 3,
+      "words_zh": 1385,
+      "words_en": 786,
+      "tables_zh": 4,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "corporate-video-template-core"
+      ],
+      "media_ids_en": [
+        "corporate-video-template-core"
+      ],
       "files": {
         "zh": "formats/zh/corporate-video-template.md",
         "en": "formats/en/corporate-video-template.md"
@@ -8594,12 +9090,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2525,
-      "words_en": 1439,
+      "words_zh": 2651,
+      "words_en": 1489,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "documentary-breakdown-core"
+      ],
+      "media_ids_en": [
+        "documentary-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/documentary-breakdown.md",
         "en": "formats/en/documentary-breakdown.md"
@@ -8622,12 +9122,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1477,
-      "words_en": 930,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1666,
+      "words_en": 1080,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "documentary-template-core"
+      ],
+      "media_ids_en": [
+        "documentary-template-core"
+      ],
       "files": {
         "zh": "formats/zh/documentary-template.md",
         "en": "formats/en/documentary-template.md"
@@ -8650,12 +9154,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2455,
-      "words_en": 1345,
+      "words_zh": 2507,
+      "words_en": 1397,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "event-breakdown-core"
+      ],
+      "media_ids_en": [
+        "event-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/event-breakdown.md",
         "en": "formats/en/event-breakdown.md"
@@ -8678,12 +9186,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1322,
-      "words_en": 834,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1502,
+      "words_en": 916,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "event-template-core"
+      ],
+      "media_ids_en": [
+        "event-template-core"
+      ],
       "files": {
         "zh": "formats/zh/event-template.md",
         "en": "formats/en/event-template.md"
@@ -8706,12 +9218,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2035,
-      "words_en": 1216,
+      "words_zh": 2047,
+      "words_en": 1240,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "experimental-breakdown-core"
+      ],
+      "media_ids_en": [
+        "experimental-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/experimental-breakdown.md",
         "en": "formats/en/experimental-breakdown.md"
@@ -8734,12 +9250,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1167,
-      "words_en": 645,
+      "words_zh": 1238,
+      "words_en": 692,
       "tables_zh": 3,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "fashion-beauty-video-structure-core"
+      ],
+      "media_ids_en": [
+        "fashion-beauty-video-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/fashion-beauty-video-structure.md",
         "en": "formats/en/fashion-beauty-video-structure.md"
@@ -8762,12 +9282,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1056,
-      "words_en": 715,
-      "tables_zh": 3,
+      "words_zh": 1330,
+      "words_en": 743,
+      "tables_zh": 4,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "fashion-beauty-video-template-core"
+      ],
+      "media_ids_en": [
+        "fashion-beauty-video-template-core"
+      ],
       "files": {
         "zh": "formats/zh/fashion-beauty-video-template.md",
         "en": "formats/en/fashion-beauty-video-template.md"
@@ -8790,12 +9314,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1152,
-      "words_en": 645,
+      "words_zh": 1224,
+      "words_en": 689,
       "tables_zh": 3,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "food-video-structure-core"
+      ],
+      "media_ids_en": [
+        "food-video-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/food-video-structure.md",
         "en": "formats/en/food-video-structure.md"
@@ -8818,12 +9346,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1038,
-      "words_en": 754,
-      "tables_zh": 3,
+      "words_zh": 1351,
+      "words_en": 781,
+      "tables_zh": 4,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "food-video-template-core"
+      ],
+      "media_ids_en": [
+        "food-video-template-core"
+      ],
       "files": {
         "zh": "formats/zh/food-video-template.md",
         "en": "formats/en/food-video-template.md"
@@ -8846,12 +9378,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2468,
-      "words_en": 1356,
+      "words_zh": 2550,
+      "words_en": 1414,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "interview-breakdown-core"
+      ],
+      "media_ids_en": [
+        "interview-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/interview-breakdown.md",
         "en": "formats/en/interview-breakdown.md"
@@ -8874,12 +9410,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1354,
-      "words_en": 877,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1527,
+      "words_en": 971,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "interview-template-core"
+      ],
+      "media_ids_en": [
+        "interview-template-core"
+      ],
       "files": {
         "zh": "formats/zh/interview-template.md",
         "en": "formats/en/interview-template.md"
@@ -8902,12 +9442,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1659,
-      "words_en": 1063,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1887,
+      "words_en": 1172,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "live-podcast-breakdown-core"
+      ],
+      "media_ids_en": [
+        "live-podcast-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/live-podcast-breakdown.md",
         "en": "formats/en/live-podcast-breakdown.md"
@@ -8930,12 +9474,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1234,
-      "words_en": 691,
+      "words_zh": 1314,
+      "words_en": 738,
       "tables_zh": 3,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "live-podcast-structure-core"
+      ],
+      "media_ids_en": [
+        "live-podcast-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/live-podcast-structure.md",
         "en": "formats/en/live-podcast-structure.md"
@@ -8958,12 +9506,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1116,
-      "words_en": 810,
-      "tables_zh": 3,
+      "words_zh": 1390,
+      "words_en": 837,
+      "tables_zh": 4,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "live-podcast-template-core"
+      ],
+      "media_ids_en": [
+        "live-podcast-template-core"
+      ],
       "files": {
         "zh": "formats/zh/live-podcast-template.md",
         "en": "formats/en/live-podcast-template.md"
@@ -8986,12 +9538,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2067,
-      "words_en": 1221,
+      "words_zh": 2090,
+      "words_en": 1252,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "music-video-breakdown-core"
+      ],
+      "media_ids_en": [
+        "music-video-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/music-video-breakdown.md",
         "en": "formats/en/music-video-breakdown.md"
@@ -9014,12 +9570,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1451,
-      "words_en": 963,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1637,
+      "words_en": 1044,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "music-video-template-core"
+      ],
+      "media_ids_en": [
+        "music-video-template-core"
+      ],
       "files": {
         "zh": "formats/zh/music-video-template.md",
         "en": "formats/en/music-video-template.md"
@@ -9042,12 +9602,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2012,
-      "words_en": 1174,
+      "words_zh": 2045,
+      "words_en": 1205,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "news-breakdown-core"
+      ],
+      "media_ids_en": [
+        "news-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/news-breakdown.md",
         "en": "formats/en/news-breakdown.md"
@@ -9070,12 +9634,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1430,
-      "words_en": 929,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1633,
+      "words_en": 1008,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "news-template-core"
+      ],
+      "media_ids_en": [
+        "news-template-core"
+      ],
       "files": {
         "zh": "formats/zh/news-template.md",
         "en": "formats/en/news-template.md"
@@ -9098,12 +9666,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2306,
-      "words_en": 1355,
+      "words_zh": 2363,
+      "words_en": 1393,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "product-ad-breakdown-core"
+      ],
+      "media_ids_en": [
+        "product-ad-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/product-ad-breakdown.md",
         "en": "formats/en/product-ad-breakdown.md"
@@ -9126,12 +9698,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1331,
-      "words_en": 907,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1496,
+      "words_en": 998,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "product-ad-template-core"
+      ],
+      "media_ids_en": [
+        "product-ad-template-core"
+      ],
       "files": {
         "zh": "formats/zh/product-ad-template.md",
         "en": "formats/en/product-ad-template.md"
@@ -9154,12 +9730,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1517,
-      "words_en": 979,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1745,
+      "words_en": 1088,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "real-estate-video-breakdown-core"
+      ],
+      "media_ids_en": [
+        "real-estate-video-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/real-estate-video-breakdown.md",
         "en": "formats/en/real-estate-video-breakdown.md"
@@ -9182,12 +9762,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1163,
-      "words_en": 650,
+      "words_zh": 1238,
+      "words_en": 700,
       "tables_zh": 3,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "real-estate-video-structure-core"
+      ],
+      "media_ids_en": [
+        "real-estate-video-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/real-estate-video-structure.md",
         "en": "formats/en/real-estate-video-structure.md"
@@ -9210,12 +9794,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1120,
-      "words_en": 728,
-      "tables_zh": 3,
+      "words_zh": 1332,
+      "words_en": 756,
+      "tables_zh": 4,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "real-estate-video-template-core"
+      ],
+      "media_ids_en": [
+        "real-estate-video-template-core"
+      ],
       "files": {
         "zh": "formats/zh/real-estate-video-template.md",
         "en": "formats/en/real-estate-video-template.md"
@@ -9238,12 +9826,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2202,
-      "words_en": 1297,
+      "words_zh": 2300,
+      "words_en": 1352,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "short-drama-breakdown-core"
+      ],
+      "media_ids_en": [
+        "short-drama-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/short-drama-breakdown.md",
         "en": "formats/en/short-drama-breakdown.md"
@@ -9266,12 +9858,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1305,
-      "words_en": 942,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1497,
+      "words_en": 1050,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "short-drama-template-core"
+      ],
+      "media_ids_en": [
+        "short-drama-template-core"
+      ],
       "files": {
         "zh": "formats/zh/short-drama-template.md",
         "en": "formats/en/short-drama-template.md"
@@ -9294,12 +9890,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1537,
-      "words_en": 971,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1765,
+      "words_en": 1081,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "sports-video-breakdown-core"
+      ],
+      "media_ids_en": [
+        "sports-video-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/sports-video-breakdown.md",
         "en": "formats/en/sports-video-breakdown.md"
@@ -9322,12 +9922,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1167,
-      "words_en": 641,
+      "words_zh": 1246,
+      "words_en": 689,
       "tables_zh": 3,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "sports-video-structure-core"
+      ],
+      "media_ids_en": [
+        "sports-video-structure-core"
+      ],
       "files": {
         "zh": "formats/zh/sports-video-structure.md",
         "en": "formats/en/sports-video-structure.md"
@@ -9350,12 +9954,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1133,
-      "words_en": 723,
-      "tables_zh": 3,
+      "words_zh": 1345,
+      "words_en": 750,
+      "tables_zh": 4,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "sports-video-template-core"
+      ],
+      "media_ids_en": [
+        "sports-video-template-core"
+      ],
       "files": {
         "zh": "formats/zh/sports-video-template.md",
         "en": "formats/en/sports-video-template.md"
@@ -9378,12 +9986,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2639,
-      "words_en": 1459,
+      "words_zh": 2704,
+      "words_en": 1514,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "talking-head-breakdown-core"
+      ],
+      "media_ids_en": [
+        "talking-head-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/talking-head-breakdown.md",
         "en": "formats/en/talking-head-breakdown.md"
@@ -9406,12 +10018,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1644,
-      "words_en": 1106,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1831,
+      "words_en": 1194,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "talking-head-template-core"
+      ],
+      "media_ids_en": [
+        "talking-head-template-core"
+      ],
       "files": {
         "zh": "formats/zh/talking-head-template.md",
         "en": "formats/en/talking-head-template.md"
@@ -9434,12 +10050,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2431,
-      "words_en": 1349,
+      "words_zh": 2549,
+      "words_en": 1437,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "tutorial-breakdown-core"
+      ],
+      "media_ids_en": [
+        "tutorial-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/tutorial-breakdown.md",
         "en": "formats/en/tutorial-breakdown.md"
@@ -9462,12 +10082,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1305,
-      "words_en": 911,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1581,
+      "words_en": 1049,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "tutorial-template-core"
+      ],
+      "media_ids_en": [
+        "tutorial-template-core"
+      ],
       "files": {
         "zh": "formats/zh/tutorial-template.md",
         "en": "formats/en/tutorial-template.md"
@@ -9490,12 +10114,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2480,
-      "words_en": 1408,
+      "words_zh": 2576,
+      "words_en": 1459,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "vlog-breakdown-core"
+      ],
+      "media_ids_en": [
+        "vlog-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/vlog-breakdown.md",
         "en": "formats/en/vlog-breakdown.md"
@@ -9518,12 +10146,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1264,
-      "words_en": 818,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1409,
+      "words_en": 899,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "vlog-template-core"
+      ],
+      "media_ids_en": [
+        "vlog-template-core"
+      ],
       "files": {
         "zh": "formats/zh/vlog-template.md",
         "en": "formats/en/vlog-template.md"
@@ -9546,12 +10178,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2557,
-      "words_en": 1398,
+      "words_zh": 2634,
+      "words_en": 1453,
       "tables_zh": 4,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "wedding-breakdown-core"
+      ],
+      "media_ids_en": [
+        "wedding-breakdown-core"
+      ],
       "files": {
         "zh": "formats/zh/wedding-breakdown.md",
         "en": "formats/en/wedding-breakdown.md"
@@ -9574,12 +10210,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1404,
-      "words_en": 912,
-      "tables_zh": 3,
-      "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1587,
+      "words_en": 1003,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "wedding-template-core"
+      ],
+      "media_ids_en": [
+        "wedding-template-core"
+      ],
       "files": {
         "zh": "formats/zh/wedding-template.md",
         "en": "formats/en/wedding-template.md"
@@ -9602,12 +10242,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1294,
-      "words_en": 875,
+      "words_zh": 1374,
+      "words_en": 871,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "archive-core"
+      ],
+      "media_ids_en": [
+        "archive-core"
+      ],
       "files": {
         "zh": "post/zh/archive.md",
         "en": "post/en/archive.md"
@@ -9630,12 +10274,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1830,
-      "words_en": 1158,
+      "words_zh": 1905,
+      "words_en": 1194,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "archive-reuse-core"
+      ],
+      "media_ids_en": [
+        "archive-reuse-core"
+      ],
       "files": {
         "zh": "post/zh/archive-reuse.md",
         "en": "post/en/archive-reuse.md"
@@ -9658,12 +10306,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1419,
-      "words_en": 944,
+      "words_zh": 1441,
+      "words_en": 950,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "audio-description-core"
+      ],
+      "media_ids_en": [
+        "audio-description-core"
+      ],
       "files": {
         "zh": "post/zh/audio-description.md",
         "en": "post/en/audio-description.md"
@@ -9686,12 +10338,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1946,
+      "words_zh": 1981,
       "words_en": 1298,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "backup-recovery-core"
+      ],
+      "media_ids_en": [
+        "backup-recovery-core"
+      ],
       "files": {
         "zh": "post/zh/backup-recovery.md",
         "en": "post/en/backup-recovery.md"
@@ -9714,12 +10370,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1268,
-      "words_en": 800,
+      "words_zh": 1286,
+      "words_en": 795,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "cg-integration-core"
+      ],
+      "media_ids_en": [
+        "cg-integration-core"
+      ],
       "files": {
         "zh": "post/zh/cg-integration.md",
         "en": "post/en/cg-integration.md"
@@ -9742,12 +10402,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1299,
-      "words_en": 826,
+      "words_zh": 1312,
+      "words_en": 807,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "cleanup-core"
+      ],
+      "media_ids_en": [
+        "cleanup-core"
+      ],
       "files": {
         "zh": "post/zh/cleanup.md",
         "en": "post/en/cleanup.md"
@@ -9802,12 +10466,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1460,
-      "words_en": 966,
+      "words_zh": 1551,
+      "words_en": 984,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "color-management-core"
+      ],
+      "media_ids_en": [
+        "color-management-core"
+      ],
       "files": {
         "zh": "post/zh/color-management.md",
         "en": "post/en/color-management.md"
@@ -9830,12 +10498,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1469,
-      "words_en": 1198,
+      "words_zh": 1493,
+      "words_en": 1225,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "conform-online-core"
+      ],
+      "media_ids_en": [
+        "conform-online-core"
+      ],
       "files": {
         "zh": "post/zh/conform-online.md",
         "en": "post/en/conform-online.md"
@@ -9890,12 +10562,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1502,
-      "words_en": 959,
+      "words_zh": 1544,
+      "words_en": 949,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "dit-data-handoff-core"
+      ],
+      "media_ids_en": [
+        "dit-data-handoff-core"
+      ],
       "files": {
         "zh": "post/zh/dit-data-handoff.md",
         "en": "post/en/dit-data-handoff.md"
@@ -9918,12 +10594,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1298,
-      "words_en": 1054,
+      "words_zh": 1332,
+      "words_en": 1046,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "hdr-core"
+      ],
+      "media_ids_en": [
+        "hdr-core"
+      ],
       "files": {
         "zh": "post/zh/hdr.md",
         "en": "post/en/hdr.md"
@@ -9946,12 +10626,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1483,
-      "words_en": 988,
+      "words_zh": 1499,
+      "words_en": 1004,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "hdr-workflow-core"
+      ],
+      "media_ids_en": [
+        "hdr-workflow-core"
+      ],
       "files": {
         "zh": "post/zh/hdr-workflow.md",
         "en": "post/en/hdr-workflow.md"
@@ -9974,12 +10658,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1590,
-      "words_en": 1022,
+      "words_zh": 1633,
+      "words_en": 1013,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "keying-core"
+      ],
+      "media_ids_en": [
+        "keying-core"
+      ],
       "files": {
         "zh": "post/zh/keying.md",
         "en": "post/en/keying.md"
@@ -10002,12 +10690,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1932,
+      "words_zh": 1896,
       "words_en": 1360,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "lut-core"
+      ],
+      "media_ids_en": [
+        "lut-core"
+      ],
       "files": {
         "zh": "post/zh/lut.md",
         "en": "post/en/lut.md"
@@ -10030,12 +10722,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1245,
-      "words_en": 818,
+      "words_zh": 1346,
+      "words_en": 885,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "mastering-core"
+      ],
+      "media_ids_en": [
+        "mastering-core"
+      ],
       "files": {
         "zh": "post/zh/mastering.md",
         "en": "post/en/mastering.md"
@@ -10090,12 +10786,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1192,
-      "words_en": 936,
+      "words_zh": 1332,
+      "words_en": 930,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "multilingual-subtitles-core"
+      ],
+      "media_ids_en": [
+        "multilingual-subtitles-core"
+      ],
       "files": {
         "zh": "post/zh/multilingual-subtitles.md",
         "en": "post/en/multilingual-subtitles.md"
@@ -10118,12 +10818,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1429,
+      "words_zh": 1467,
       "words_en": 909,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "parallel-editing-core"
+      ],
+      "media_ids_en": [
+        "parallel-editing-core"
+      ],
       "files": {
         "zh": "post/zh/parallel-editing.md",
         "en": "post/en/parallel-editing.md"
@@ -10146,12 +10850,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1824,
-      "words_en": 1189,
+      "words_zh": 1884,
+      "words_en": 1205,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "platform-deliverables-core"
+      ],
+      "media_ids_en": [
+        "platform-deliverables-core"
+      ],
       "files": {
         "zh": "post/zh/platform-deliverables.md",
         "en": "post/en/platform-deliverables.md"
@@ -10174,12 +10882,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1294,
-      "words_en": 899,
+      "words_zh": 1301,
+      "words_en": 901,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "proxy-cache-core"
+      ],
+      "media_ids_en": [
+        "proxy-cache-core"
+      ],
       "files": {
         "zh": "post/zh/proxy-cache.md",
         "en": "post/en/proxy-cache.md"
@@ -10202,12 +10914,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1967,
-      "words_en": 1271,
+      "words_zh": 2065,
+      "words_en": 1294,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "qc-core"
+      ],
+      "media_ids_en": [
+        "qc-core"
+      ],
       "files": {
         "zh": "post/zh/qc.md",
         "en": "post/en/qc.md"
@@ -10262,12 +10978,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1278,
-      "words_en": 811,
+      "words_zh": 1356,
+      "words_en": 805,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "rotoscoping-core"
+      ],
+      "media_ids_en": [
+        "rotoscoping-core"
+      ],
       "files": {
         "zh": "post/zh/rotoscoping.md",
         "en": "post/en/rotoscoping.md"
@@ -10322,12 +11042,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1345,
+      "words_zh": 1354,
       "words_en": 895,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "scopes-core"
+      ],
+      "media_ids_en": [
+        "scopes-core"
+      ],
       "files": {
         "zh": "post/zh/scopes.md",
         "en": "post/en/scopes.md"
@@ -10350,12 +11074,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1247,
-      "words_en": 783,
+      "words_zh": 1289,
+      "words_en": 773,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "sdh-core"
+      ],
+      "media_ids_en": [
+        "sdh-core"
+      ],
       "files": {
         "zh": "post/zh/sdh.md",
         "en": "post/en/sdh.md"
@@ -10378,12 +11106,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1309,
-      "words_en": 862,
+      "words_zh": 1329,
+      "words_en": 848,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "secondary-correction-core"
+      ],
+      "media_ids_en": [
+        "secondary-correction-core"
+      ],
       "files": {
         "zh": "post/zh/secondary-correction.md",
         "en": "post/en/secondary-correction.md"
@@ -10470,12 +11202,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1324,
-      "words_en": 863,
+      "words_zh": 1460,
+      "words_en": 889,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "sound-post-workflow-core"
+      ],
+      "media_ids_en": [
+        "sound-post-workflow-core"
+      ],
       "files": {
         "zh": "post/zh/sound-post-workflow.md",
         "en": "post/en/sound-post-workflow.md"
@@ -10530,12 +11266,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1349,
-      "words_en": 953,
+      "words_zh": 1497,
+      "words_en": 959,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "title-design-core"
+      ],
+      "media_ids_en": [
+        "title-design-core"
+      ],
       "files": {
         "zh": "post/zh/title-design.md",
         "en": "post/en/title-design.md"
@@ -10558,12 +11298,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1913,
-      "words_en": 1242,
+      "words_zh": 1937,
+      "words_en": 1232,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "tracking-core"
+      ],
+      "media_ids_en": [
+        "tracking-core"
+      ],
       "files": {
         "zh": "post/zh/tracking.md",
         "en": "post/en/tracking.md"
@@ -10682,12 +11426,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1348,
-      "words_en": 882,
+      "words_zh": 1383,
+      "words_en": 873,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "boom-operator-core"
+      ],
+      "media_ids_en": [
+        "boom-operator-core"
+      ],
       "files": {
         "zh": "shoot/zh/boom-operator.md",
         "en": "shoot/en/boom-operator.md"
@@ -10806,12 +11554,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1626,
-      "words_en": 1126,
+      "words_zh": 1656,
+      "words_en": 1127,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "false-color-core"
+      ],
+      "media_ids_en": [
+        "false-color-core"
+      ],
       "files": {
         "zh": "shoot/zh/false-color.md",
         "en": "shoot/en/false-color.md"
@@ -10834,12 +11586,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1655,
+      "words_zh": 1670,
       "words_en": 1104,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "handheld-core"
+      ],
+      "media_ids_en": [
+        "handheld-core"
+      ],
       "files": {
         "zh": "shoot/zh/handheld.md",
         "en": "shoot/en/handheld.md"
@@ -10862,12 +11618,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1319,
-      "words_en": 913,
+      "words_zh": 1344,
+      "words_en": 907,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "hard-light-core"
+      ],
+      "media_ids_en": [
+        "hard-light-core"
+      ],
       "files": {
         "zh": "shoot/zh/hard-light.md",
         "en": "shoot/en/hard-light.md"
@@ -10890,12 +11650,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1689,
-      "words_en": 1299,
+      "words_zh": 1740,
+      "words_en": 1333,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "led-virtual-production-core"
+      ],
+      "media_ids_en": [
+        "led-virtual-production-core"
+      ],
       "files": {
         "zh": "shoot/zh/led-virtual-production.md",
         "en": "shoot/en/led-virtual-production.md"
@@ -10918,12 +11682,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1850,
-      "words_en": 1251,
+      "words_zh": 1904,
+      "words_en": 1276,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "led-volume-core"
+      ],
+      "media_ids_en": [
+        "led-volume-core"
+      ],
       "files": {
         "zh": "shoot/zh/led-volume.md",
         "en": "shoot/en/led-volume.md"
@@ -10978,12 +11746,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1287,
-      "words_en": 898,
+      "words_zh": 1445,
+      "words_en": 896,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "live-encoding-core"
+      ],
+      "media_ids_en": [
+        "live-encoding-core"
+      ],
       "files": {
         "zh": "shoot/zh/live-encoding.md",
         "en": "shoot/en/live-encoding.md"
@@ -11006,12 +11778,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1384,
-      "words_en": 947,
+      "words_zh": 1375,
+      "words_en": 943,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "log-footage-core"
+      ],
+      "media_ids_en": [
+        "log-footage-core"
+      ],
       "files": {
         "zh": "shoot/zh/log-footage.md",
         "en": "shoot/en/log-footage.md"
@@ -11034,12 +11810,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1302,
-      "words_en": 865,
+      "words_zh": 1350,
+      "words_en": 872,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "mixed-light-core"
+      ],
+      "media_ids_en": [
+        "mixed-light-core"
+      ],
       "files": {
         "zh": "shoot/zh/mixed-light.md",
         "en": "shoot/en/mixed-light.md"
@@ -11062,12 +11842,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1828,
-      "words_en": 1375,
+      "words_zh": 1866,
+      "words_en": 1396,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "multicam-live-core"
+      ],
+      "media_ids_en": [
+        "multicam-live-core"
+      ],
       "files": {
         "zh": "shoot/zh/multicam-live.md",
         "en": "shoot/en/multicam-live.md"
@@ -11090,12 +11874,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1380,
-      "words_en": 894,
+      "words_zh": 1412,
+      "words_en": 882,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "multicam-sync-core"
+      ],
+      "media_ids_en": [
+        "multicam-sync-core"
+      ],
       "files": {
         "zh": "shoot/zh/multicam-sync.md",
         "en": "shoot/en/multicam-sync.md"
@@ -11118,12 +11906,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1440,
+      "words_zh": 1450,
       "words_en": 915,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "permit-core"
+      ],
+      "media_ids_en": [
+        "permit-core"
+      ],
       "files": {
         "zh": "shoot/zh/permit.md",
         "en": "shoot/en/permit.md"
@@ -11146,12 +11938,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1309,
-      "words_en": 882,
+      "words_zh": 1372,
+      "words_en": 884,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "practical-light-core"
+      ],
+      "media_ids_en": [
+        "practical-light-core"
+      ],
       "files": {
         "zh": "shoot/zh/practical-light.md",
         "en": "shoot/en/practical-light.md"
@@ -11174,12 +11970,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1319,
-      "words_en": 832,
+      "words_zh": 1378,
+      "words_en": 820,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "prop-continuity-core"
+      ],
+      "media_ids_en": [
+        "prop-continuity-core"
+      ],
       "files": {
         "zh": "shoot/zh/prop-continuity.md",
         "en": "shoot/en/prop-continuity.md"
@@ -11234,12 +12034,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1387,
-      "words_en": 911,
+      "words_zh": 1447,
+      "words_en": 908,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "risk-assessment-core"
+      ],
+      "media_ids_en": [
+        "risk-assessment-core"
+      ],
       "files": {
         "zh": "shoot/zh/risk-assessment.md",
         "en": "shoot/en/risk-assessment.md"
@@ -11294,12 +12098,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1356,
-      "words_en": 865,
+      "words_zh": 1440,
+      "words_en": 867,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "set-dressing-core"
+      ],
+      "media_ids_en": [
+        "set-dressing-core"
+      ],
       "files": {
         "zh": "shoot/zh/set-dressing.md",
         "en": "shoot/en/set-dressing.md"
@@ -11322,8 +12130,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2257,
-      "words_en": 1583,
+      "words_zh": 2007,
+      "words_en": 1356,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -11418,12 +12226,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1324,
-      "words_en": 851,
+      "words_zh": 1328,
+      "words_en": 829,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "actor-adjustment-core"
+      ],
+      "media_ids_en": [
+        "actor-adjustment-core"
+      ],
       "files": {
         "zh": "story/zh/actor-adjustment.md",
         "en": "story/en/actor-adjustment.md"
@@ -11446,12 +12258,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1419,
-      "words_en": 876,
+      "words_zh": 1482,
+      "words_en": 877,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "adaptation-core"
+      ],
+      "media_ids_en": [
+        "adaptation-core"
+      ],
       "files": {
         "zh": "story/zh/adaptation.md",
         "en": "story/en/adaptation.md"
@@ -11474,12 +12290,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1208,
-      "words_en": 853,
+      "words_zh": 1333,
+      "words_en": 852,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "animatic-boarding-core"
+      ],
+      "media_ids_en": [
+        "animatic-boarding-core"
+      ],
       "files": {
         "zh": "story/zh/animatic-boarding.md",
         "en": "story/en/animatic-boarding.md"
@@ -11502,12 +12322,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1274,
-      "words_en": 864,
+      "words_zh": 1358,
+      "words_en": 854,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "board-review-core"
+      ],
+      "media_ids_en": [
+        "board-review-core"
+      ],
       "files": {
         "zh": "story/zh/board-review.md",
         "en": "story/en/board-review.md"
@@ -11530,12 +12354,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1727,
+      "words_zh": 1916,
       "words_en": 1036,
-      "tables_zh": 4,
+      "tables_zh": 5,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "casting-callback-core"
+      ],
+      "media_ids_en": [
+        "casting-callback-core"
+      ],
       "files": {
         "zh": "story/zh/casting-callback.md",
         "en": "story/en/casting-callback.md"
@@ -11590,12 +12418,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1293,
-      "words_en": 803,
+      "words_zh": 1462,
+      "words_en": 857,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "child-actors-core"
+      ],
+      "media_ids_en": [
+        "child-actors-core"
+      ],
       "files": {
         "zh": "story/zh/child-actors.md",
         "en": "story/en/child-actors.md"
@@ -11618,12 +12450,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1703,
-      "words_en": 1131,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1880,
+      "words_en": 1225,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "comedy-writing-core"
+      ],
+      "media_ids_en": [
+        "comedy-writing-core"
+      ],
       "files": {
         "zh": "story/zh/comedy-writing.md",
         "en": "story/en/comedy-writing.md"
@@ -11678,12 +12514,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1272,
-      "words_en": 853,
+      "words_zh": 1311,
+      "words_en": 847,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "directing-debut-core"
+      ],
+      "media_ids_en": [
+        "directing-debut-core"
+      ],
       "files": {
         "zh": "story/zh/directing-debut.md",
         "en": "story/en/directing-debut.md"
@@ -11738,12 +12578,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1271,
-      "words_en": 788,
+      "words_zh": 1416,
+      "words_en": 857,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "ensemble-scene-core"
+      ],
+      "media_ids_en": [
+        "ensemble-scene-core"
+      ],
       "files": {
         "zh": "story/zh/ensemble-scene.md",
         "en": "story/en/ensemble-scene.md"
@@ -11766,12 +12610,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1319,
-      "words_en": 843,
+      "words_zh": 1356,
+      "words_en": 845,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "insert-shot-core"
+      ],
+      "media_ids_en": [
+        "insert-shot-core"
+      ],
       "files": {
         "zh": "story/zh/insert-shot.md",
         "en": "story/en/insert-shot.md"
@@ -11826,12 +12674,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1524,
-      "words_en": 1088,
+      "words_zh": 1679,
+      "words_en": 1087,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "logline-core"
+      ],
+      "media_ids_en": [
+        "logline-core"
+      ],
       "files": {
         "zh": "story/zh/screenplay/logline.md",
         "en": "story/en/screenplay/logline.md"
@@ -11854,12 +12706,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1385,
-      "words_en": 808,
+      "words_zh": 1412,
+      "words_en": 834,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "monologue-core"
+      ],
+      "media_ids_en": [
+        "monologue-core"
+      ],
       "files": {
         "zh": "story/zh/monologue.md",
         "en": "story/en/monologue.md"
@@ -11882,12 +12738,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1661,
-      "words_en": 1018,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1853,
+      "words_en": 1119,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "notes-to-actor-core"
+      ],
+      "media_ids_en": [
+        "notes-to-actor-core"
+      ],
       "files": {
         "zh": "story/zh/notes-to-actor.md",
         "en": "story/en/notes-to-actor.md"
@@ -11910,12 +12770,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1265,
-      "words_en": 761,
+      "words_zh": 1377,
+      "words_en": 833,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "obstacle-escalation-core"
+      ],
+      "media_ids_en": [
+        "obstacle-escalation-core"
+      ],
       "files": {
         "zh": "story/zh/obstacle-escalation.md",
         "en": "story/en/obstacle-escalation.md"
@@ -11938,12 +12802,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1335,
-      "words_en": 850,
+      "words_zh": 1379,
+      "words_en": 843,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "performance-scale-core"
+      ],
+      "media_ids_en": [
+        "performance-scale-core"
+      ],
       "files": {
         "zh": "story/zh/performance-scale.md",
         "en": "story/en/performance-scale.md"
@@ -11966,12 +12834,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1743,
-      "words_en": 1138,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1943,
+      "words_en": 1234,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "rewrite-pass-core"
+      ],
+      "media_ids_en": [
+        "rewrite-pass-core"
+      ],
       "files": {
         "zh": "story/zh/rewrite-pass.md",
         "en": "story/en/rewrite-pass.md"
@@ -11994,12 +12866,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1371,
-      "words_en": 890,
+      "words_zh": 1426,
+      "words_en": 878,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "scene-transition-writing-core"
+      ],
+      "media_ids_en": [
+        "scene-transition-writing-core"
+      ],
       "files": {
         "zh": "story/zh/scene-transition-writing.md",
         "en": "story/en/scene-transition-writing.md"
@@ -12022,12 +12898,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1352,
-      "words_en": 828,
+      "words_zh": 1385,
+      "words_en": 827,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "sequence-board-core"
+      ],
+      "media_ids_en": [
+        "sequence-board-core"
+      ],
       "files": {
         "zh": "story/zh/sequence-board.md",
         "en": "story/en/sequence-board.md"
@@ -12050,12 +12930,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1556,
-      "words_en": 1061,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1857,
+      "words_en": 1161,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "short-drama-script-core"
+      ],
+      "media_ids_en": [
+        "short-drama-script-core"
+      ],
       "files": {
         "zh": "story/zh/short-drama-script.md",
         "en": "story/en/short-drama-script.md"
@@ -12078,12 +12962,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1376,
-      "words_en": 845,
+      "words_zh": 1434,
+      "words_en": 839,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "short-film-economy-core"
+      ],
+      "media_ids_en": [
+        "short-film-economy-core"
+      ],
       "files": {
         "zh": "story/zh/short-film-economy.md",
         "en": "story/en/short-film-economy.md"
@@ -12138,12 +13026,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1397,
-      "words_en": 885,
+      "words_zh": 1438,
+      "words_en": 880,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "subplot-core"
+      ],
+      "media_ids_en": [
+        "subplot-core"
+      ],
       "files": {
         "zh": "story/zh/subplot.md",
         "en": "story/en/subplot.md"
@@ -12166,12 +13058,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1747,
-      "words_en": 1182,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2067,
+      "words_en": 1284,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "subtext-core"
+      ],
+      "media_ids_en": [
+        "subtext-core"
+      ],
       "files": {
         "zh": "story/zh/subtext.md",
         "en": "story/en/subtext.md"
@@ -12258,12 +13154,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1117,
-      "words_en": 920,
+      "words_zh": 1243,
+      "words_en": 969,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "ai-audio-tool-core"
+      ],
+      "media_ids_en": [
+        "ai-audio-tool-core"
+      ],
       "files": {
         "zh": "tools/zh/ai-audio-tool.md",
         "en": "tools/en/ai-audio-tool.md"
@@ -12286,8 +13186,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1382,
-      "words_en": 901,
+      "words_zh": 1366,
+      "words_en": 835,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -12318,12 +13218,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1182,
-      "words_en": 741,
+      "words_zh": 1354,
+      "words_en": 801,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "anamorphic-core"
+      ],
+      "media_ids_en": [
+        "anamorphic-core"
+      ],
       "files": {
         "zh": "tools/zh/anamorphic.md",
         "en": "tools/en/anamorphic.md"
@@ -12346,12 +13250,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1080,
-      "words_en": 710,
+      "words_zh": 1216,
+      "words_en": 764,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "animation-software-core"
+      ],
+      "media_ids_en": [
+        "animation-software-core"
+      ],
       "files": {
         "zh": "tools/zh/animation-software.md",
         "en": "tools/en/animation-software.md"
@@ -12374,12 +13282,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1148,
-      "words_en": 812,
+      "words_zh": 1270,
+      "words_en": 864,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "audio-interface-core"
+      ],
+      "media_ids_en": [
+        "audio-interface-core"
+      ],
       "files": {
         "zh": "tools/zh/audio-interface.md",
         "en": "tools/en/audio-interface.md"
@@ -12402,12 +13314,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1229,
-      "words_en": 803,
+      "words_zh": 1262,
+      "words_en": 800,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "audio-noise-fix-core"
+      ],
+      "media_ids_en": [
+        "audio-noise-fix-core"
+      ],
       "files": {
         "zh": "tools/zh/audio-noise-fix.md",
         "en": "tools/en/audio-noise-fix.md"
@@ -12430,12 +13346,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1266,
-      "words_en": 930,
+      "words_zh": 1335,
+      "words_en": 904,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "boom-swing-core"
+      ],
+      "media_ids_en": [
+        "boom-swing-core"
+      ],
       "files": {
         "zh": "tools/zh/boom-swing.md",
         "en": "tools/en/boom-swing.md"
@@ -12490,8 +13410,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1392,
-      "words_en": 864,
+      "words_zh": 1360,
+      "words_en": 835,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -12522,12 +13442,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1265,
-      "words_en": 801,
+      "words_zh": 1316,
+      "words_en": 836,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "budget-quote-core"
+      ],
+      "media_ids_en": [
+        "budget-quote-core"
+      ],
       "files": {
         "zh": "tools/zh/budget-quote.md",
         "en": "tools/en/budget-quote.md"
@@ -12934,12 +13858,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2371,
-      "words_en": 1430,
-      "tables_zh": 6,
-      "tables_en": 6,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2516,
+      "words_en": 1504,
+      "tables_zh": 7,
+      "tables_en": 7,
+      "media_ids_zh": [
+        "buy-post-software-core"
+      ],
+      "media_ids_en": [
+        "buy-post-software-core"
+      ],
       "files": {
         "zh": "tools/zh/buy-post-software.md",
         "en": "tools/en/buy-post-software.md"
@@ -13186,12 +14114,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1257,
-      "words_en": 785,
+      "words_zh": 1268,
+      "words_en": 772,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "camera-black-balance-core"
+      ],
+      "media_ids_en": [
+        "camera-black-balance-core"
+      ],
       "files": {
         "zh": "tools/zh/camera-black-balance.md",
         "en": "tools/en/camera-black-balance.md"
@@ -13246,8 +14178,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1244,
-      "words_en": 946,
+      "words_zh": 1219,
+      "words_en": 883,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -13278,8 +14210,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1388,
-      "words_en": 992,
+      "words_zh": 1327,
+      "words_en": 926,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -13310,8 +14242,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1240,
-      "words_en": 909,
+      "words_zh": 1204,
+      "words_en": 839,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -13342,12 +14274,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1107,
-      "words_en": 775,
+      "words_zh": 1173,
+      "words_en": 834,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "cob-light-core"
+      ],
+      "media_ids_en": [
+        "cob-light-core"
+      ],
       "files": {
         "zh": "tools/zh/cob-light.md",
         "en": "tools/en/cob-light.md"
@@ -13370,12 +14306,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1368,
-      "words_en": 945,
+      "words_zh": 1378,
+      "words_en": 934,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "color-checker-core"
+      ],
+      "media_ids_en": [
+        "color-checker-core"
+      ],
       "files": {
         "zh": "tools/zh/color-checker.md",
         "en": "tools/en/color-checker.md"
@@ -13398,12 +14338,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1766,
-      "words_en": 1123,
+      "words_zh": 1819,
+      "words_en": 1144,
       "tables_zh": 2,
       "tables_en": 2,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "crew-management-core"
+      ],
+      "media_ids_en": [
+        "crew-management-core"
+      ],
       "files": {
         "zh": "tools/zh/crew-management.md",
         "en": "tools/en/crew-management.md"
@@ -13426,12 +14370,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1129,
-      "words_en": 734,
+      "words_zh": 1258,
+      "words_en": 785,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "davinci-node-core"
+      ],
+      "media_ids_en": [
+        "davinci-node-core"
+      ],
       "files": {
         "zh": "tools/zh/davinci-node.md",
         "en": "tools/en/davinci-node.md"
@@ -13454,12 +14402,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1567,
-      "words_en": 1050,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1712,
+      "words_en": 1130,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "dual-system-sync-core"
+      ],
+      "media_ids_en": [
+        "dual-system-sync-core"
+      ],
       "files": {
         "zh": "tools/zh/dual-system-sync.md",
         "en": "tools/en/dual-system-sync.md"
@@ -13482,12 +14434,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1127,
-      "words_en": 904,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1336,
+      "words_en": 992,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "export-h264-core"
+      ],
+      "media_ids_en": [
+        "export-h264-core"
+      ],
       "files": {
         "zh": "tools/zh/export-h264.md",
         "en": "tools/en/export-h264.md"
@@ -13510,12 +14466,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1397,
-      "words_en": 1057,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1537,
+      "words_en": 1139,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "export-prores-core"
+      ],
+      "media_ids_en": [
+        "export-prores-core"
+      ],
       "files": {
         "zh": "tools/zh/export-prores.md",
         "en": "tools/en/export-prores.md"
@@ -13538,12 +14498,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1398,
-      "words_en": 954,
+      "words_zh": 1381,
+      "words_en": 938,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "exposure-check-core"
+      ],
+      "media_ids_en": [
+        "exposure-check-core"
+      ],
       "files": {
         "zh": "tools/zh/exposure-check.md",
         "en": "tools/en/exposure-check.md"
@@ -13566,12 +14530,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1207,
-      "words_en": 831,
+      "words_zh": 1323,
+      "words_en": 867,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "field-monitor-core"
+      ],
+      "media_ids_en": [
+        "field-monitor-core"
+      ],
       "files": {
         "zh": "tools/zh/field-monitor.md",
         "en": "tools/en/field-monitor.md"
@@ -13594,8 +14562,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1332,
-      "words_en": 989,
+      "words_zh": 1267,
+      "words_en": 914,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -13626,8 +14594,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1373,
-      "words_en": 1350,
+      "words_zh": 1341,
+      "words_en": 1218,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -13658,12 +14626,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1103,
-      "words_en": 784,
+      "words_zh": 1200,
+      "words_en": 848,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "fluid-head-core"
+      ],
+      "media_ids_en": [
+        "fluid-head-core"
+      ],
       "files": {
         "zh": "tools/zh/fluid-head.md",
         "en": "tools/en/fluid-head.md"
@@ -13686,12 +14658,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1076,
-      "words_en": 740,
+      "words_zh": 1219,
+      "words_en": 801,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "follow-focus-core"
+      ],
+      "media_ids_en": [
+        "follow-focus-core"
+      ],
       "files": {
         "zh": "tools/zh/follow-focus.md",
         "en": "tools/en/follow-focus.md"
@@ -13714,12 +14690,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1378,
-      "words_en": 1006,
+      "words_zh": 1360,
+      "words_en": 987,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "follow-focus-practice-core"
+      ],
+      "media_ids_en": [
+        "follow-focus-practice-core"
+      ],
       "files": {
         "zh": "tools/zh/follow-focus-practice.md",
         "en": "tools/en/follow-focus-practice.md"
@@ -13742,12 +14722,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1114,
-      "words_en": 723,
+      "words_zh": 1217,
+      "words_en": 769,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "gimbal-core"
+      ],
+      "media_ids_en": [
+        "gimbal-core"
+      ],
       "files": {
         "zh": "tools/zh/gimbal.md",
         "en": "tools/en/gimbal.md"
@@ -13770,12 +14754,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1369,
-      "words_en": 941,
+      "words_zh": 1378,
+      "words_en": 931,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "handheld-brace-core"
+      ],
+      "media_ids_en": [
+        "handheld-brace-core"
+      ],
       "files": {
         "zh": "tools/zh/handheld-brace.md",
         "en": "tools/en/handheld-brace.md"
@@ -13798,8 +14786,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1295,
-      "words_en": 922,
+      "words_zh": 1277,
+      "words_en": 855,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -13830,12 +14818,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1279,
-      "words_en": 822,
+      "words_zh": 1295,
+      "words_en": 817,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "jelly-fix-core"
+      ],
+      "media_ids_en": [
+        "jelly-fix-core"
+      ],
       "files": {
         "zh": "tools/zh/jelly-fix.md",
         "en": "tools/en/jelly-fix.md"
@@ -13858,12 +14850,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1396,
-      "words_en": 942,
+      "words_zh": 1389,
+      "words_en": 914,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "lav-hidden-core"
+      ],
+      "media_ids_en": [
+        "lav-hidden-core"
+      ],
       "files": {
         "zh": "tools/zh/lav-hidden.md",
         "en": "tools/en/lav-hidden.md"
@@ -13886,12 +14882,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1213,
-      "words_en": 812,
+      "words_zh": 1337,
+      "words_en": 858,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "lav-system-core"
+      ],
+      "media_ids_en": [
+        "lav-system-core"
+      ],
       "files": {
         "zh": "tools/zh/lav-system.md",
         "en": "tools/en/lav-system.md"
@@ -13914,12 +14914,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1091,
-      "words_en": 780,
+      "words_zh": 1201,
+      "words_en": 834,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "led-panel-core"
+      ],
+      "media_ids_en": [
+        "led-panel-core"
+      ],
       "files": {
         "zh": "tools/zh/led-panel.md",
         "en": "tools/en/led-panel.md"
@@ -13942,8 +14946,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1452,
-      "words_en": 1088,
+      "words_zh": 1421,
+      "words_en": 1025,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -13974,12 +14978,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1441,
-      "words_en": 980,
+      "words_zh": 1464,
+      "words_en": 961,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "lighting-one-light-core"
+      ],
+      "media_ids_en": [
+        "lighting-one-light-core"
+      ],
       "files": {
         "zh": "tools/zh/lighting-one-light.md",
         "en": "tools/en/lighting-one-light.md"
@@ -14002,12 +15010,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1370,
-      "words_en": 930,
+      "words_zh": 1333,
+      "words_en": 904,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "lighting-window-core"
+      ],
+      "media_ids_en": [
+        "lighting-window-core"
+      ],
       "files": {
         "zh": "tools/zh/lighting-window.md",
         "en": "tools/en/lighting-window.md"
@@ -14062,12 +15074,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1121,
-      "words_en": 795,
+      "words_zh": 1172,
+      "words_en": 844,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "lto-archive-core"
+      ],
+      "media_ids_en": [
+        "lto-archive-core"
+      ],
       "files": {
         "zh": "tools/zh/lto-archive.md",
         "en": "tools/en/lto-archive.md"
@@ -14090,12 +15106,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1089,
-      "words_en": 707,
+      "words_zh": 1204,
+      "words_en": 766,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "matte-box-core"
+      ],
+      "media_ids_en": [
+        "matte-box-core"
+      ],
       "files": {
         "zh": "tools/zh/matte-box.md",
         "en": "tools/en/matte-box.md"
@@ -14118,8 +15138,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1287,
-      "words_en": 971,
+      "words_zh": 1242,
+      "words_en": 902,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -14150,8 +15170,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1428,
-      "words_en": 1038,
+      "words_zh": 1419,
+      "words_en": 965,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -14182,12 +15202,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1498,
-      "words_en": 1107,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1668,
+      "words_en": 1200,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "nd-calculate-core"
+      ],
+      "media_ids_en": [
+        "nd-calculate-core"
+      ],
       "files": {
         "zh": "tools/zh/nd-calculate.md",
         "en": "tools/en/nd-calculate.md"
@@ -14210,8 +15234,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1357,
-      "words_en": 1069,
+      "words_zh": 1316,
+      "words_en": 988,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -14242,12 +15266,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1139,
-      "words_en": 691,
+      "words_zh": 1317,
+      "words_en": 743,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "nle-compare-core"
+      ],
+      "media_ids_en": [
+        "nle-compare-core"
+      ],
       "files": {
         "zh": "tools/zh/nle-compare.md",
         "en": "tools/en/nle-compare.md"
@@ -14270,12 +15298,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1351,
-      "words_en": 912,
+      "words_zh": 1360,
+      "words_en": 907,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "overheat-fix-core"
+      ],
+      "media_ids_en": [
+        "overheat-fix-core"
+      ],
       "files": {
         "zh": "tools/zh/overheat-fix.md",
         "en": "tools/en/overheat-fix.md"
@@ -14298,8 +15330,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1375,
-      "words_en": 1059,
+      "words_zh": 1335,
+      "words_en": 990,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -14330,8 +15362,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1298,
-      "words_en": 967,
+      "words_zh": 1263,
+      "words_en": 908,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -14362,12 +15394,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1363,
-      "words_en": 899,
+      "words_zh": 1364,
+      "words_en": 878,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "proxy-create-core"
+      ],
+      "media_ids_en": [
+        "proxy-create-core"
+      ],
       "files": {
         "zh": "tools/zh/proxy-create.md",
         "en": "tools/en/proxy-create.md"
@@ -14390,8 +15426,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1246,
-      "words_en": 902,
+      "words_zh": 1230,
+      "words_en": 835,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -14422,12 +15458,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1352,
-      "words_en": 870,
+      "words_zh": 1375,
+      "words_en": 856,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "rent-camera-core"
+      ],
+      "media_ids_en": [
+        "rent-camera-core"
+      ],
       "files": {
         "zh": "tools/zh/rent-camera.md",
         "en": "tools/en/rent-camera.md"
@@ -14450,12 +15490,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1238,
-      "words_en": 801,
+      "words_zh": 1298,
+      "words_en": 791,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "rent-lighting-core"
+      ],
+      "media_ids_en": [
+        "rent-lighting-core"
+      ],
       "files": {
         "zh": "tools/zh/rent-lighting.md",
         "en": "tools/en/rent-lighting.md"
@@ -14478,12 +15522,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1410,
-      "words_en": 909,
+      "words_zh": 1384,
+      "words_en": 896,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "restore-test-core"
+      ],
+      "media_ids_en": [
+        "restore-test-core"
+      ],
       "files": {
         "zh": "tools/zh/restore-test.md",
         "en": "tools/en/restore-test.md"
@@ -14506,12 +15554,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1217,
-      "words_en": 810,
+      "words_zh": 1219,
+      "words_en": 798,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "room-tone-record-core"
+      ],
+      "media_ids_en": [
+        "room-tone-record-core"
+      ],
       "files": {
         "zh": "tools/zh/room-tone-record.md",
         "en": "tools/en/room-tone-record.md"
@@ -14566,12 +15618,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1072,
-      "words_en": 805,
+      "words_zh": 1170,
+      "words_en": 767,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "set-mediabay-core"
+      ],
+      "media_ids_en": [
+        "set-mediabay-core"
+      ],
       "files": {
         "zh": "tools/zh/set-mediabay.md",
         "en": "tools/en/set-mediabay.md"
@@ -14594,12 +15650,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1102,
-      "words_en": 750,
+      "words_zh": 1215,
+      "words_en": 800,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "shotgun-mic-core"
+      ],
+      "media_ids_en": [
+        "shotgun-mic-core"
+      ],
       "files": {
         "zh": "tools/zh/shotgun-mic.md",
         "en": "tools/en/shotgun-mic.md"
@@ -14622,12 +15682,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1125,
-      "words_en": 784,
+      "words_zh": 1257,
+      "words_en": 845,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "slider-core"
+      ],
+      "media_ids_en": [
+        "slider-core"
+      ],
       "files": {
         "zh": "tools/zh/slider.md",
         "en": "tools/en/slider.md"
@@ -14650,12 +15714,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1320,
-      "words_en": 968,
+      "words_zh": 1323,
+      "words_en": 955,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "slider-shot-core"
+      ],
+      "media_ids_en": [
+        "slider-shot-core"
+      ],
       "files": {
         "zh": "tools/zh/slider-shot.md",
         "en": "tools/en/slider-shot.md"
@@ -14678,12 +15746,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1103,
-      "words_en": 752,
+      "words_zh": 1210,
+      "words_en": 803,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "softbox-core"
+      ],
+      "media_ids_en": [
+        "softbox-core"
+      ],
       "files": {
         "zh": "tools/zh/softbox.md",
         "en": "tools/en/softbox.md"
@@ -14706,12 +15778,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1155,
-      "words_en": 747,
+      "words_zh": 1303,
+      "words_en": 815,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "speedbooster-core"
+      ],
+      "media_ids_en": [
+        "speedbooster-core"
+      ],
       "files": {
         "zh": "tools/zh/speedbooster.md",
         "en": "tools/en/speedbooster.md"
@@ -14734,12 +15810,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1217,
-      "words_en": 884,
+      "words_zh": 1243,
+      "words_en": 898,
       "tables_zh": 5,
       "tables_en": 5,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "ssd-raid-core"
+      ],
+      "media_ids_en": [
+        "ssd-raid-core"
+      ],
       "files": {
         "zh": "tools/zh/ssd-raid.md",
         "en": "tools/en/ssd-raid.md"
@@ -14794,12 +15874,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1490,
-      "words_en": 1089,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 1628,
+      "words_en": 1166,
+      "tables_zh": 5,
+      "tables_en": 5,
+      "media_ids_zh": [
+        "subtitle-srt-core"
+      ],
+      "media_ids_en": [
+        "subtitle-srt-core"
+      ],
       "files": {
         "zh": "tools/zh/subtitle-srt.md",
         "en": "tools/en/subtitle-srt.md"
@@ -14822,12 +15906,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1414,
-      "words_en": 913,
+      "words_zh": 1411,
+      "words_en": 895,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "sync-multicam-core"
+      ],
+      "media_ids_en": [
+        "sync-multicam-core"
+      ],
       "files": {
         "zh": "tools/zh/sync-multicam.md",
         "en": "tools/en/sync-multicam.md"
@@ -14850,12 +15938,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2049,
-      "words_en": 1368,
-      "tables_zh": 11,
-      "tables_en": 11,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "words_zh": 2268,
+      "words_en": 1459,
+      "tables_zh": 12,
+      "tables_en": 12,
+      "media_ids_zh": [
+        "test-protocols-core"
+      ],
+      "media_ids_en": [
+        "test-protocols-core"
+      ],
       "files": {
         "zh": "tools/zh/test-protocols.md",
         "en": "tools/en/test-protocols.md"
@@ -14878,12 +15970,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1211,
-      "words_en": 779,
+      "words_zh": 1342,
+      "words_en": 838,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "timecode-core"
+      ],
+      "media_ids_en": [
+        "timecode-core"
+      ],
       "files": {
         "zh": "tools/zh/timecode.md",
         "en": "tools/en/timecode.md"
@@ -14906,12 +16002,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1251,
-      "words_en": 877,
+      "words_zh": 1291,
+      "words_en": 862,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "treatment-core"
+      ],
+      "media_ids_en": [
+        "treatment-core"
+      ],
       "files": {
         "zh": "tools/zh/treatment.md",
         "en": "tools/en/treatment.md"
@@ -14934,12 +16034,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1215,
-      "words_en": 795,
+      "words_zh": 1357,
+      "words_en": 851,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "tripod-core"
+      ],
+      "media_ids_en": [
+        "tripod-core"
+      ],
       "files": {
         "zh": "tools/zh/tripod.md",
         "en": "tools/en/tripod.md"
@@ -14962,12 +16066,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1291,
-      "words_en": 767,
+      "words_zh": 1320,
+      "words_en": 735,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "used-gear-check-core"
+      ],
+      "media_ids_en": [
+        "used-gear-check-core"
+      ],
       "files": {
         "zh": "tools/zh/used-gear-check.md",
         "en": "tools/en/used-gear-check.md"
@@ -14990,12 +16098,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1075,
-      "words_en": 706,
+      "words_zh": 1197,
+      "words_en": 744,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "video-assist-core"
+      ],
+      "media_ids_en": [
+        "video-assist-core"
+      ],
       "files": {
         "zh": "tools/zh/video-assist.md",
         "en": "tools/en/video-assist.md"
@@ -15018,12 +16130,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1262,
-      "words_en": 789,
+      "words_zh": 1282,
+      "words_en": 770,
       "tables_zh": 3,
       "tables_en": 3,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "white-balance-gray-core"
+      ],
+      "media_ids_en": [
+        "white-balance-gray-core"
+      ],
       "files": {
         "zh": "tools/zh/white-balance-gray.md",
         "en": "tools/en/white-balance-gray.md"
@@ -15046,8 +16162,8 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1297,
-      "words_en": 893,
+      "words_zh": 1274,
+      "words_en": 839,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
@@ -15078,12 +16194,16 @@
       "en_cjk": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1157,
-      "words_en": 746,
+      "words_zh": 1305,
+      "words_en": 811,
       "tables_zh": 4,
       "tables_en": 4,
-      "media_ids_zh": [],
-      "media_ids_en": [],
+      "media_ids_zh": [
+        "zoom-lens-core"
+      ],
+      "media_ids_en": [
+        "zoom-lens-core"
+      ],
       "files": {
         "zh": "tools/zh/zoom-lens.md",
         "en": "tools/en/zoom-lens.md"

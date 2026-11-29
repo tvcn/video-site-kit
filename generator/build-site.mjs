@@ -572,6 +572,20 @@ function reflowArticle(html, article, lang) {
   if (check) insert += check[0].replace('<div class="check-box">', '<div class="check-box check-box-after">');
   return output.slice(0, bodyEnd + '</article>'.length) + insert + output.slice(bodyEnd + '</article>'.length);
 }
+function localizeRelatedLinks(html, prefix, lang) {
+  if (lang !== 'en') return html;
+  // The related block was authored once and reused for both languages; its
+  // links point at Chinese URLs. On English pages, retarget them to the
+  // matching English article so readers stay in their language and each
+  // English page earns editorial inbound links.
+  return String(html).replace(/<div class="related">([\s\S]*?)<\/div>/g, (block, inner) => {
+    const fixed = inner
+      .replace(/href="\/article\/([^"/]+)\/"/g, (_, id) => `href="${prefix}en/article/${id}/"`)
+      .replace(/href="(https:\/\/[a-z]+\.tvcn\.org)\/article\/([^"/]+)\/"/g,
+        (_, origin, id) => `href="${origin}/en/article/${id}/"`);
+    return `<div class="related">${fixed}</div>`;
+  });
+}
 function rewrite(html, prefix, lang) {
   const langPrefix = lang === 'en' ? 'en/' : '';
   return addImageDimensions(String(html))
@@ -757,6 +771,7 @@ function page({ lang, title, description, canonical, altZh, altEn, image, prefix
   const siteNavScript = `<script>(function(){var h=location.hostname.replace(/^www\./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>`;
 
 const themeToggleScript = `<script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>`;
+  const copyLinkScript = `<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>`;
   return `<!doctype html>
 <html lang="${lang === 'en' ? 'en' : 'zh-CN'}" data-theme="light" data-theme-pref="auto">
 <head>
@@ -774,6 +789,7 @@ ${footer(prefix, lang, body.articleId || '', site)}
 ${tabbar(prefix, lang, site)}
 ${siteNavScript}
 ${themeToggleScript}
+${copyLinkScript}
 </body>
 </html>
 `;
@@ -785,6 +801,25 @@ ${themeToggleScript}
 const css = fs.readFileSync(path.join(root, 'site-kit/assets/article.css'), 'utf8');
 write('assets/article.css', css);
 write('assets/calculators.js', CALCULATOR_JS);
+
+function addArticleNav(html, article, lang, verified, articles, prefix) {
+  const zh = lang === 'zh';
+  const langPrefix = lang === 'en' ? 'en/' : '';
+  let out = String(html).replace(/<span>(?:编辑|Editor)\s*\d{4}-\d{2}<\/span>/,
+    `<span>${zh ? '最后核对' : 'Last verified'} ${esc(verified)}</span>`);
+  const index = articles.findIndex((item) => item.id === article.id);
+  const prev = index > 0 ? articles[index - 1] : null;
+  const next = index >= 0 && index < articles.length - 1 ? articles[index + 1] : null;
+  const link = (item, label) => item
+    ? `<a href="${prefix}${langPrefix}article/${esc(item.id)}/">${esc(label)}</a>`
+    : `<span class="pager-empty">${esc(label)}</span>`;
+  const nav = `<nav class="article-pager" aria-label="${zh ? '上一篇下一篇' : 'Article navigation'}">
+    ${link(prev, zh ? '← 上一篇' : '← Previous')}
+    <button type="button" class="copy-link" data-copy-link>${zh ? '复制页面链接' : 'Copy link'}</button>
+    ${link(next, zh ? '下一篇 →' : 'Next →')}
+  </nav>`;
+  return out + nav;
+}
 
 let written = 0;
 for (const lang of ['zh', 'en']) {
@@ -802,7 +837,7 @@ for (const lang of ['zh', 'en']) {
     const description = stripTags(article.summary).slice(0, 160);
     const author = authorFor(article.id, lang, article.site);
     const verified = verifiedFor(article.id, lang);
-    let bodyHtml = rewrite(article.html, prefix, lang);
+    let bodyHtml = localizeRelatedLinks(rewrite(article.html, prefix, lang), prefix, lang);
     const authorHref = IS_MAIN
       ? `${prefix}${lang === 'en' ? 'en/' : ''}about/#desk-${article.site}`
       : `${MAIN_SITE}/${lang === 'en' ? 'en/' : ''}about/#desk-${article.site}`;
@@ -828,6 +863,7 @@ for (const lang of ['zh', 'en']) {
     bodyHtml = addRegionalNote(bodyHtml, lang, article.site);
     bodyHtml = addMediaDisclosure(bodyHtml, lang);
     bodyHtml = fixReadingTime(bodyHtml, lang);
+    bodyHtml = addArticleNav(bodyHtml, article, lang, verified, data[lang].filter((item) => item.site === CONTENT_SITE), prefix);
     if (TEMPLATE_IDS.includes(article.id)) {
       bodyHtml += `<aside class="template-download"><p><strong>${lang === 'en' ? 'Reusable Markdown template' : '可套用的 Markdown 模板'}</strong><br>${lang === 'en' ? 'Same segments as the table above; replace the brackets with your own shots.' : '与上方分段表同一套内容，把方括号换成你的镜头即可。'}</p><a href="${prefix}assets/templates/${article.id}.${lang}.md" download>${lang === 'en' ? 'Download .md' : '下载 .md'}</a></aside>`;
     }
@@ -1184,7 +1220,7 @@ function searchView(lang, prefix, index) {
   const defaultPicks = ['logline', 'exposure-check', 'sound', 'primary-correction', 'prompt-structure', 'copyright'];
   const defaultCards = defaultPicks.map((id) => index[lang].find((x) => x.id === id)).filter(Boolean).map((x) => `<a class="search-result" href="${x.url}"><span class="result-type">${esc(siteName[x.site] || x.site)}</span><span><span class="result-title">${esc(x.title)}</span><span class="result-summary">${esc(x.summary)}</span></span></a>`).join('');
   return `<div class="wrap"><div class="page-head"><p class="eyebrow">SEARCH</p><h1>${zh ? '搜索全站' : 'Search the library'}</h1></div>
-    <div class="search-shell"><label class="search-box"><input id="staticSearchInput" type="search" placeholder="${zh ? '例如：三幕、手持、LUT、录音' : 'e.g. three acts, handheld, LUT, sound'}" aria-label="${zh ? '搜索全站' : 'Search the library'}" autocomplete="off" spellcheck="false"></label><div id="staticSearchResults" aria-live="polite" aria-atomic="false"><p class="search-hint">${zh ? '输入关键词开始搜索。' : 'Type a keyword to start.'}</p></div></div>
+    <div class="search-shell"><label class="search-box"><input id="staticSearchInput" type="search" placeholder="${zh ? '例如：三幕、手持、LUT、录音' : 'e.g. three acts, handheld, LUT, sound'}" aria-label="${zh ? '搜索全站' : 'Search the library'}" autocomplete="off" spellcheck="false"></label><div class="search-filters" id="searchFilters" role="group" aria-label="${zh ? '按站点筛选' : 'Filter by site'}"></div><div id="staticSearchResults" aria-live="polite" aria-atomic="false"><p class="search-hint">${zh ? '输入关键词开始搜索。' : 'Type a keyword to start.'}</p></div></div>
     <div class="search-suggest"><p class="eyebrow">${zh ? '常搜 / POPULAR' : 'POPULAR / 常搜'}</p><div class="search-chips">${(zh ? ['构图', '曝光', '录音', '调色', '剪辑', 'LUT', '分镜', '器材'] : ['composition', 'exposure', 'sound', 'color', 'editing', 'LUT', 'storyboard', 'gear']).map((word) => `<a href="?q=${encodeURIComponent(word)}">${esc(word)}</a>`).join('')}</div></div>
     <div class="search-default" id="searchDefault"><div class="home-block-head"><div><p class="eyebrow">START / 06</p><h2>${zh ? '先读这几篇' : 'Start with these'}</h2></div><a href="${prefix}${langPrefix}articles/">${zh ? '全部文章' : 'All guides'} ${ICON_ARROW}</a></div><div class="search-default-grid">${defaultCards}</div></div>
     <noscript><p class="search-hint">${zh ? '需要开启 JavaScript 才能搜索；也可以直接' : 'JavaScript is required to search; you can also'} <a href="${prefix}${langPrefix}articles/">${zh ? '浏览全部文章' : 'browse all articles'}</a>${zh ? '。' : '.'}</p></noscript>
@@ -1196,26 +1232,49 @@ function searchView(lang, prefix, index) {
     var input=document.getElementById('staticSearchInput');
     var out=document.getElementById('staticSearchResults');
     var defaultBox=document.getElementById('searchDefault');
+    var filterBox=document.getElementById('searchFilters');
+    var activeSite='';
+    var siteLabels=${JSON.stringify(siteName)};
+    if(filterBox){
+      var order=['main','story','shoot','post','ai','animation','formats','tools','context'];
+      var chips=[{id:'',label:'${zh ? '全部站点' : 'All sites'}'}].concat(order.filter(function(s){return index.some(function(x){return x.site===s})}).map(function(s){return {id:s,label:siteLabels[s]||s}}));
+      filterBox.innerHTML=chips.map(function(c,i){return '<button type="button" class="search-filter'+(i===0?' is-active':'')+'" data-site="'+c.id+'" aria-pressed="'+(i===0?'true':'false')+'">'+esc(c.label)+'</button>'}).join('');
+      filterBox.addEventListener('click',function(e){
+        var b=e.target.closest('[data-site]'); if(!b)return;
+        activeSite=b.getAttribute('data-site')||'';
+        Array.prototype.forEach.call(filterBox.querySelectorAll('[data-site]'),function(x){var on=x===b;x.classList.toggle('is-active',on);x.setAttribute('aria-pressed',on?'true':'false')});
+        render();
+      });
+    }
     function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
     function syncQuery(){
       var params=new URLSearchParams(location.search);
       var value=input.value.trim();
       if(value) params.set('q',value); else params.delete('q');
+      if(activeSite) params.set('site',activeSite); else params.delete('site');
       var query=params.toString();
       try{history.replaceState(null,'',location.pathname+(query?'?'+query:''))}catch(e){}
     }
     function render(){
       var q=input.value.trim().toLowerCase();
-      if(defaultBox) defaultBox.style.display=q?'none':'';
-      if(!q){out.innerHTML='<p class="search-hint">${zh ? '输入关键词开始搜索。' : 'Type a keyword to start.'}</p>';return}
-      var all=index.filter(function(x){return (x.title+' '+x.summary+' '+x.site+' '+x.id).toLowerCase().indexOf(q)>=0}); var hits=all.slice(0,24);
+      if(defaultBox) defaultBox.style.display=(q||activeSite)?'none':'';
+      if(!q&&!activeSite){out.innerHTML='<p class="search-hint">${zh ? '输入关键词开始搜索。' : 'Type a keyword to start.'}</p>';return}
+      var all=index.filter(function(x){
+        if(activeSite&&x.site!==activeSite)return false;
+        if(!q)return true;
+        return (x.title+' '+x.summary+' '+x.site+' '+x.id).toLowerCase().indexOf(q)>=0;
+      }); var hits=all.slice(0,24);
       if(!hits.length){out.innerHTML='<div class="empty"><p class="search-hint">${zh ? '没有匹配的文章。' : 'No matching guides.'}</p></div>';return}
       out.innerHTML='<p class="search-count">'+all.length+' ${zh ? '条结果' : 'results'}'+(all.length>24?' ${zh ? '（显示前 24 条）' : ' (showing first 24)'}':'')+'</p><div class="search-results">'+hits.map(function(x){return '<a class="search-result" href="'+x.url+'"><span class="result-type">'+esc(siteName[x.site]||x.site)+'</span><span><span class="result-title">'+esc(x.title)+'</span><span class="result-summary">'+esc(x.summary)+'</span></span></a>'}).join('')+'</div>';
     }
     function update(){render();syncQuery()}
     input.addEventListener('input',update);
-    var initial=new URLSearchParams(location.search).get('q');
+    var params0=new URLSearchParams(location.search);
+    var initial=params0.get('q');
+    var initialSite=params0.get('site');
+    if(initialSite&&filterBox){var btn=filterBox.querySelector('[data-site="'+initialSite.replace(/"/g,'')+'"]');if(btn)btn.click()}
     if(initial){input.value=initial;render()}
+    else if(initialSite){render()}
   })();
   </script>`;
 }
@@ -1255,11 +1314,22 @@ for (const lang of ['zh', 'en']) {
   }));
 }
 }
+const siteDomainMap = Object.fromEntries(SITE_REGISTRY.sites.map((s) => [s.id, s.domain]));
+const searchUrl = (a, lang) => `https://${siteDomainMap[a.site] || 'tvcn.org'}${lang === 'en' ? '/en' : ''}/article/${a.id}/`;
+// search-index.json is a per-site contract consumed by qa-sites.mjs: it must
+// list only this site's articles with local URLs.
 const searchIndex = {
   zh: data.zh.filter((a) => a.site === CONTENT_SITE).map((a) => ({ id: a.id, title: a.title, summary: stripTags(a.summary), site: a.site, url: `/article/${a.id}/` })),
   en: data.en.filter((a) => a.site === CONTENT_SITE).map((a) => ({ id: a.id, title: a.title, summary: stripTags(a.summary), site: a.site, url: `/en/article/${a.id}/` }))
 };
 write('search-index.json', JSON.stringify(searchIndex));
+// The rendered search page, however, promises to search the whole library.
+// Embed all articles with absolute cross-site URLs so cross-site entries (the
+// popular picks) resolve and readers can reach every site from one box.
+const globalSearchIndex = {
+  zh: data.zh.map((a) => ({ id: a.id, title: a.title, summary: stripTags(a.summary), site: a.site, url: searchUrl(a, 'zh') })),
+  en: data.en.map((a) => ({ id: a.id, title: a.title, summary: stripTags(a.summary), site: a.site, url: searchUrl(a, 'en') }))
+};
 
 for (const lang of ['zh', 'en']) {
   const zh = lang === 'zh';
@@ -1285,7 +1355,7 @@ for (const lang of ['zh', 'en']) {
   write(`${langPrefix}search/index.html`, page({
     lang, title: searchTitle, description: searchDescription, canonical: searchCanonical,
     altZh: `${SITE}/search/`, altEn: `${SITE}/en/search/`, image: ogImage(OG_FALLBACK), prefix,
-    body: { id: 'search', html: searchView(lang, prefix, searchIndex) },
+    body: { id: 'search', html: searchView(lang, prefix, globalSearchIndex) },
     type: 'collection', author: zh ? 'TVCN 编辑部' : 'TVCN Editorial', site: SITE_ID,
     verified: DATE_MODIFIED, altHref: zh ? `${altPrefix}en/search/` : `${altPrefix}search/`, altLabel: zh ? 'EN' : '中文',
     robots: 'noindex,follow'

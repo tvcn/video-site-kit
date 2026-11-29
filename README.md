@@ -76,9 +76,18 @@ docs/                    当前 5 份文档（无历史归档）
 | context | `context.tvcn.org` | `media-literacy` | 48 | 48 | 100 |
 | ai | `ai.tvcn.org` | `ai-video` | 8 个已升级任务页 | 58 HTML | 55 |
 
-内容合计 506 对 / 1,012 篇 Markdown；`out/` 当前 7,570 文件 / 71.4MB，9 站 sitemap 合计 1,151 条。
+内容合计 506 对 / 1,012 篇 Markdown；`out/` 当前 7,981 文件 / 78.2MB，9 站 sitemap 合计 1,151 条。
 
-实用性提升进度：本地已完成全部 506 对 Markdown 内容和 8 个 AI 任务页的双语实用性升级（十三轮，累计验收 1,020 个语言页面）；P0/P1 已清零，全部 P2。其中十二轮 249 对与第十三批 257 对均已发布上线。批次与指标见 `docs/项目总结.md` 和 `generator/data/content-rollout.json`。
+实用性提升进度：全部 506 对 Markdown 内容和 8 个 AI 任务页已完成双语实用性升级（十三轮，累计验收 1,020 个语言页面）；P0/P1 清零，全部 P2。全站内容与体验改善计划已完成阶段 A–F 的本地改造与门禁：
+
+- 阶段 A（去同质化）：1,012 页独有性审计全清、0 重复决策表、0 通用句；通用模板句全部替换为逐页独有判断。
+- 阶段 B（媒体与下载）：560 个 figure 补 `data-media-id`，108 页补模板下载入口，媒体登记从 233 增至 513。
+- 阶段 C（深度与外链）：16 条外链人工复核闭环（均为官方入口被反爬拦截，链接有效）；案例披露保持全 A。深读从 129 对扩充到 300 对的目标尚未执行，见 `docs/深读扩充清单.md`。
+- 阶段 D（发现与导航）：英文页 related 本地化，编辑入链 <2 从 448 页降到 0、孤儿页 0；搜索页改为全站 506 篇索引并加站点筛选；文章页新增阅读时长、最后核对日期、上/下篇、复制链接。
+- 阶段 E（SEO/a11y）：决策表 `<th scope="col">`、明暗主题 18/18 对比度达标、hreflang 双向配对与 sitemap 覆盖 0 问题，三项已纳入 `build-all.mjs` 门禁。
+- 阶段 F（流程门禁）：新增独有性/对比度/SEO 审计命令，更新运营手册与交接文档，建立月度审计与季度抽检机制。
+
+批次与指标见 `docs/项目总结.md` 和 `generator/data/content-rollout.json`。
 
 ## 构建
 
@@ -118,17 +127,20 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 ## QA 基线
 
 - `qa-sites.mjs`：每站文章归属、canonical、sitemap、搜索索引、资源缺失、跨站链接。
-- `qa-links.mjs`：全站内链与资源，当前 93,152 条，0 broken。
+- `qa-links.mjs`：全站内链与资源，当前 95,465 条，0 broken。
 - `qa-sites.mjs` 当前输出：8 个内容站 + AI 站全部通过。
 - `generator/audits/content-quality-audit.py`：506 对 476 A + 30 S，0 缺陷；AI 57 页 53 A + 4 S。
 - `generator/audits/source-claim-audit-20261126.py`：506 对 A；347 sourced + 159 experience。
 - `generator/audits/case-disclosure-audit-20261126.py`：15/15 A。
 - `generator/audits/audit-source-consistency-20261126.py`：61 个来源 ID、60 个被引用、0 缺失；348 页有真实 URL、159 页有经验说明。
-- `generator/audits/check-external-links-20261126.py`：43 ok + 16 manual，0 broken。
-- `generator/audits/audit-inbound-links.mjs`：扫描 `out/`，1,012 正文页 0 孤立页；主站 46 个主题页最少 15 个子链接，0 失效。
+- `generator/audits/check-external-links-20261126.py`：43 ok + 16 manual，0 broken；16 条 manual 均为官方入口被反爬拦截（HEAD/GET 403/404），已逐条标注人工复核结论 2026-11-29，链接有效。
+- `generator/audits/audit-inbound-links.mjs`：扫描 `out/`，1,012 正文页 0 孤立页、0 页编辑入链 <2（英文页 related 已本地化到对应英文 URL）；主站 46 个主题页最少 15 个子链接，0 失效。
 - `generator/audits/audit-intent-clusters.py`：20 个意图簇，96 个支撑页，0 未解决。
-- `generator/audits/media-audit.py --rendered`：233 个登记素材、470 个发布页 figure，0 错误。
-- `generator/audits/browser-batch-check.py`：累计 1,020/1,020 语言页面通过（第十二批 48/48、第十三批 514/514）；额外检查 SVG 渲染失败、资源 404、计算器占位、初始化输出与英文计算器中文残留。
+- `generator/audits/content-distinctiveness-audit.py`：1,012 页全清，重复决策表 0、通用句 0、缺独有判断 0；已纳入 `build-all.mjs` 门禁。
+- `generator/audits/media-audit.py --rendered`：513 个登记素材、470 个发布页 figure，0 错误；每页图解均有 `data-media-id`。
+- `generator/audits/a11y-contrast-audit.py`：明暗两套主题 18/18 组前景/背景对比度达标（正文 4.5:1、SVG 图形 3:1）；已纳入 `build-all.mjs` 门禁。
+- `generator/audits/seo-audit.py`：1,113 页 hreflang 双向配对、dateModified、sitemap 覆盖，0 问题；已纳入 `build-all.mjs` 门禁。
+- `generator/audits/browser-batch-check.py`：累计 1,020/1,020 语言页面通过（第十二批 48/48、第十三批 514/514）；阶段 A 批次 662/662 通过，改善计划统一构建后正在复验；额外检查 SVG 渲染失败、资源 404、计算器占位、初始化输出与英文计算器中文残留。
 - 页面结构检查：1,012 篇正文没有重复 H2（2026-11-27 修完 47 页的历史重复段）。
 - 移动端/桌面烟测：390 与 1280 宽无横向溢出，页头/页脚/底栏齐全。
 

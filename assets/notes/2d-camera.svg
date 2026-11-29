@@ -1,27 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="二维运镜：pan 与 multiplane">
-<rect width="1280" height="720" fill="#11100f"/>
-<rect x="0" y="0" width="1280" height="720" fill="url(#g)"/>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(176,107,62,0.13)"/><stop offset=".55" stop-color="#11100f" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".22"/></linearGradient></defs>
-<g opacity=".22" stroke="#f3efe7" stroke-width=".6">
-<line x1="0" y1="96" x2="1280" y2="96"/><line x1="0" y1="624" x2="1280" y2="624"/><line x1="72" y1="0" x2="72" y2="720"/><line x1="1208" y1="0" x2="1208" y2="720"/>
-</g>
-<path d="M72 62 L72 44 L90 44" fill="none" stroke="#b06b3e" stroke-width="1.4"/>
-<path d="M1208 658 L1208 676 L1190 676" fill="none" stroke="#b06b3e" stroke-width="1.4"/>
-<text x="72" y="82" fill="#b06b3e" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="15" font-weight="700" letter-spacing="2">TVCN / 05 / 2D</text>
-<text x="1208" y="82" text-anchor="end" fill="#f3efe7" fill-opacity=".45" font-family="ui-monospace,Consolas,monospace" font-size="14">130 / 348</text>
-<circle cx="850" cy="390.0" r="6" fill="#b06b3e" fill-opacity="0.25"/>
-<circle cx="888" cy="332.59748514523653" r="8" fill="#b06b3e" fill-opacity="0.33"/>
-<circle cx="926" cy="283.93398282201787" r="10" fill="#b06b3e" fill-opacity="0.41000000000000003"/>
-<circle cx="964" cy="251.418070123307" r="6" fill="#b06b3e" fill-opacity="0.49"/>
-<circle cx="1002" cy="240.0" r="8" fill="#b06b3e" fill-opacity="0.5700000000000001"/>
-<circle cx="1040" cy="251.418070123307" r="10" fill="#b06b3e" fill-opacity="0.65"/>
-<circle cx="1078" cy="283.93398282201787" r="6" fill="#b06b3e" fill-opacity="0.73"/>
-<circle cx="1116" cy="332.59748514523653" r="8" fill="#b06b3e" fill-opacity="0.81"/>
-<circle cx="1154" cy="390.0" r="10" fill="#b06b3e" fill-opacity="0.89"/>
-<polyline points="850.0,390.0 888.0,332.6 926.0,283.9 964.0,251.4 1002.0,240.0 1040.0,251.4 1078.0,283.9 1116.0,332.6 1154.0,390.0" fill="none" stroke="#f3efe7" stroke-opacity=".28" stroke-width="1"/>
-<text x="72" y="296" fill="#f3efe7" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="50" font-weight="700" letter-spacing="-2"><tspan x="72" dy="0">二维运镜：pan 与 m</tspan><tspan x="72" dy="55.00000000000001">ultiplane</tspan></text>
-<text x="72" y="426.0" fill="#f3efe7" fill-opacity=".62" font-family="ui-sans-serif,system-ui,sans-serif" font-size="24" letter-spacing="-.3"><tspan x="72" dy="0">2D Camera: Pan and</tspan><tspan x="72" dy="22">Multiplane</tspan></text>
-<rect x="72" y="594" width="116" height="2" fill="#b06b3e"/>
-<text x="72" y="626" fill="#f3efe7" fill-opacity=".42" font-family="ui-monospace,Consolas,monospace" font-size="12">2D-CAMERA</text>
-<text x="1208" y="626" text-anchor="end" fill="#f3efe7" fill-opacity=".42" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">现场手册 / FIELD NOTE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="三步流程">
+<rect width="1280" height="720" fill="#f4f1eb"/>
+<rect x="0" y="0" width="1280" height="8" fill="#b06b3e"/>
+<text x="54" y="58" fill="#b06b3e" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / THREE STEPS / 130</text>
+<text x="54" y="112" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="700"><tspan x="54" dy="0">二维运镜：pan 与 multiplane</tspan></text>
+<text x="1226" y="112" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">2D</text>
+<rect x="54" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="82" y="268" fill="#b06b3e" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 01</text><circle cx="96" cy="316" r="23" fill="#b06b3e"/><text x="96" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">1</text><text x="82" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600"><tspan x="82" dy="0">先定分层：背景、人物、前</tspan><tspan x="82" dy="33">景、光。</tspan></text><text x="82" y="466" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="82" dy="0">Set layers: background,</tspan><tspan x="82" dy="21">character, foreground, light.</tspan></text><rect x="452" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="480" y="268" fill="#b06b3e" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 02</text><circle cx="494" cy="316" r="23" fill="#b06b3e"/><text x="494" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">2</text><text x="480" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600"><tspan x="480" dy="0">再做关键帧和中间帧。</tspan></text><text x="480" y="433" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="480" dy="0">Do keyframes and inbetweens.</tspan></text><rect x="850" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/><text x="878" y="268" fill="#b06b3e" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 03</text><circle cx="892" cy="316" r="23" fill="#b06b3e"/><text x="892" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">3</text><text x="878" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="27" font-weight="600"><tspan x="878" dy="0">最后合成摄影机运动。</tspan></text><text x="878" y="433" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="878" dy="0">Composite the camera move.</tspan></text>
+<line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".14"/>
+<text x="54" y="686" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TVCN / LOCAL FIELD NOTE</text>
+<text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">三步做完，再回看画面</text>
 </svg>
