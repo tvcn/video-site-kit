@@ -5138,6 +5138,70 @@
       }
     },
     {
+      "translation_key": "tools.capability.ai-audio-tool",
+      "site": "tools",
+      "type": "tool",
+      "slug": "ai-audio-tool",
+      "title_zh": "AI 音频工具：授权与音质",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2221,
+      "words_en": 1489,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "ai-audio-tool-core"
+      ],
+      "media_ids_en": [
+        "ai-audio-tool-core"
+      ],
+      "files": {
+        "zh": "tools/zh/ai-audio-tool.md",
+        "en": "tools/en/ai-audio-tool.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.animation-software",
+      "site": "tools",
+      "type": "tool",
+      "slug": "animation-software",
+      "title_zh": "动画软件：2D、3D、定格",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2187,
+      "words_en": 1336,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "animation-software-core"
+      ],
+      "media_ids_en": [
+        "animation-software-core"
+      ],
+      "files": {
+        "zh": "tools/zh/animation-software.md",
+        "en": "tools/en/animation-software.md"
+      }
+    },
+    {
       "translation_key": "tools.audio.audio-position",
       "site": "tools",
       "type": "article",
@@ -5295,6 +5359,70 @@
       "files": {
         "zh": "tools/zh/camera/camera-choice.md",
         "en": "tools/en/camera/camera-choice.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.cob-light",
+      "site": "tools",
+      "type": "tool",
+      "slug": "cob-light",
+      "title_zh": "COB 灯：一盏灯加柔光箱",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2097,
+      "words_en": 1485,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "cob-light-core"
+      ],
+      "media_ids_en": [
+        "cob-light-core"
+      ],
+      "files": {
+        "zh": "tools/zh/cob-light.md",
+        "en": "tools/en/cob-light.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.davinci-node",
+      "site": "tools",
+      "type": "tool",
+      "slug": "davinci-node",
+      "title_zh": "达芬奇节点：节点不是滤镜",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2173,
+      "words_en": 1337,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "davinci-node-core"
+      ],
+      "media_ids_en": [
+        "davinci-node-core"
+      ],
+      "files": {
+        "zh": "tools/zh/davinci-node.md",
+        "en": "tools/en/davinci-node.md"
       }
     },
     {
@@ -5810,6 +5938,38 @@
       }
     },
     {
+      "translation_key": "tools.capability.headphone-monitor",
+      "site": "tools",
+      "type": "tool",
+      "slug": "headphone-monitor",
+      "title_zh": "监听耳机：闭耳与漏音",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2107,
+      "words_en": 1272,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "headphone-monitor-core"
+      ],
+      "media_ids_en": [
+        "headphone-monitor-core"
+      ],
+      "files": {
+        "zh": "tools/zh/headphone-monitor.md",
+        "en": "tools/en/headphone-monitor.md"
+      }
+    },
+    {
       "translation_key": "tools.capability.matte-box",
       "site": "tools",
       "type": "tool",
@@ -5970,6 +6130,38 @@
       }
     },
     {
+      "translation_key": "tools.capability.shotgun-mic",
+      "site": "tools",
+      "type": "tool",
+      "slug": "shotgun-mic",
+      "title_zh": "枪麦：指向性与离轴",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2000,
+      "words_en": 1312,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "shotgun-mic-core"
+      ],
+      "media_ids_en": [
+        "shotgun-mic-core"
+      ],
+      "files": {
+        "zh": "tools/zh/shotgun-mic.md",
+        "en": "tools/en/shotgun-mic.md"
+      }
+    },
+    {
       "translation_key": "tools.capability.slider",
       "site": "tools",
       "type": "tool",
@@ -5999,6 +6191,70 @@
       "files": {
         "zh": "tools/zh/slider.md",
         "en": "tools/en/slider.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.softbox",
+      "site": "tools",
+      "type": "tool",
+      "slug": "softbox",
+      "title_zh": "柔光箱：尺寸决定柔度",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2133,
+      "words_en": 1486,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "softbox-core"
+      ],
+      "media_ids_en": [
+        "softbox-core"
+      ],
+      "files": {
+        "zh": "tools/zh/softbox.md",
+        "en": "tools/en/softbox.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.speedbooster",
+      "site": "tools",
+      "type": "tool",
+      "slug": "speedbooster",
+      "title_zh": "增光减焦：画幅与光圈",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2132,
+      "words_en": 1309,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "speedbooster-core"
+      ],
+      "media_ids_en": [
+        "speedbooster-core"
+      ],
+      "files": {
+        "zh": "tools/zh/speedbooster.md",
+        "en": "tools/en/speedbooster.md"
       }
     },
     {
@@ -6063,6 +6319,70 @@
       "files": {
         "zh": "tools/zh/video-assist.md",
         "en": "tools/en/video-assist.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.wireless-video",
+      "site": "tools",
+      "type": "tool",
+      "slug": "wireless-video",
+      "title_zh": "无线图传：延迟与干扰",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2241,
+      "words_en": 1361,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "wireless-video-core"
+      ],
+      "media_ids_en": [
+        "wireless-video-core"
+      ],
+      "files": {
+        "zh": "tools/zh/wireless-video.md",
+        "en": "tools/en/wireless-video.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.zoom-lens",
+      "site": "tools",
+      "type": "tool",
+      "slug": "zoom-lens",
+      "title_zh": "变焦镜头：方便与画质",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2186,
+      "words_en": 1368,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "zoom-lens-core"
+      ],
+      "media_ids_en": [
+        "zoom-lens-core"
+      ],
+      "files": {
+        "zh": "tools/zh/zoom-lens.md",
+        "en": "tools/en/zoom-lens.md"
       }
     },
     {
@@ -13394,38 +13714,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.ai-audio-tool",
-      "site": "tools",
-      "type": "tool",
-      "slug": "ai-audio-tool",
-      "title_zh": "AI 音频工具：授权与音质",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1243,
-      "words_en": 969,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "ai-audio-tool-core"
-      ],
-      "media_ids_en": [
-        "ai-audio-tool-core"
-      ],
-      "files": {
-        "zh": "tools/zh/ai-audio-tool.md",
-        "en": "tools/en/ai-audio-tool.md"
-      }
-    },
-    {
       "translation_key": "tools.capability.ai-video-tool",
       "site": "tools",
       "type": "tool",
@@ -13487,38 +13775,6 @@
       "files": {
         "zh": "tools/zh/anamorphic.md",
         "en": "tools/en/anamorphic.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.animation-software",
-      "site": "tools",
-      "type": "tool",
-      "slug": "animation-software",
-      "title_zh": "动画软件：2D、3D、定格",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1216,
-      "words_en": 764,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "animation-software-core"
-      ],
-      "media_ids_en": [
-        "animation-software-core"
-      ],
-      "files": {
-        "zh": "tools/zh/animation-software.md",
-        "en": "tools/en/animation-software.md"
       }
     },
     {
@@ -14514,38 +14770,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.cob-light",
-      "site": "tools",
-      "type": "tool",
-      "slug": "cob-light",
-      "title_zh": "COB 灯：一盏灯加柔光箱",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1173,
-      "words_en": 834,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "cob-light-core"
-      ],
-      "media_ids_en": [
-        "cob-light-core"
-      ],
-      "files": {
-        "zh": "tools/zh/cob-light.md",
-        "en": "tools/en/cob-light.md"
-      }
-    },
-    {
       "translation_key": "tools.tutorial.color-checker",
       "site": "tools",
       "type": "article",
@@ -14607,38 +14831,6 @@
       "files": {
         "zh": "tools/zh/crew-management.md",
         "en": "tools/en/crew-management.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.davinci-node",
-      "site": "tools",
-      "type": "tool",
-      "slug": "davinci-node",
-      "title_zh": "达芬奇节点：节点不是滤镜",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1258,
-      "words_en": 785,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "davinci-node-core"
-      ],
-      "media_ids_en": [
-        "davinci-node-core"
-      ],
-      "files": {
-        "zh": "tools/zh/davinci-node.md",
-        "en": "tools/en/davinci-node.md"
       }
     },
     {
@@ -14927,38 +15119,6 @@
       "files": {
         "zh": "tools/zh/handheld-brace.md",
         "en": "tools/en/handheld-brace.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.headphone-monitor",
-      "site": "tools",
-      "type": "tool",
-      "slug": "headphone-monitor",
-      "title_zh": "监听耳机：闭耳与漏音",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1277,
-      "words_en": 855,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "headphone-monitor-core"
-      ],
-      "media_ids_en": [
-        "headphone-monitor-core"
-      ],
-      "files": {
-        "zh": "tools/zh/headphone-monitor.md",
-        "en": "tools/en/headphone-monitor.md"
       }
     },
     {
@@ -15698,38 +15858,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.shotgun-mic",
-      "site": "tools",
-      "type": "tool",
-      "slug": "shotgun-mic",
-      "title_zh": "枪麦：指向性与离轴",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1215,
-      "words_en": 800,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "shotgun-mic-core"
-      ],
-      "media_ids_en": [
-        "shotgun-mic-core"
-      ],
-      "files": {
-        "zh": "tools/zh/shotgun-mic.md",
-        "en": "tools/en/shotgun-mic.md"
-      }
-    },
-    {
       "translation_key": "tools.tutorial.slider-shot",
       "site": "tools",
       "type": "article",
@@ -15759,70 +15887,6 @@
       "files": {
         "zh": "tools/zh/slider-shot.md",
         "en": "tools/en/slider-shot.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.softbox",
-      "site": "tools",
-      "type": "tool",
-      "slug": "softbox",
-      "title_zh": "柔光箱：尺寸决定柔度",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1210,
-      "words_en": 803,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "softbox-core"
-      ],
-      "media_ids_en": [
-        "softbox-core"
-      ],
-      "files": {
-        "zh": "tools/zh/softbox.md",
-        "en": "tools/en/softbox.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.speedbooster",
-      "site": "tools",
-      "type": "tool",
-      "slug": "speedbooster",
-      "title_zh": "增光减焦：画幅与光圈",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1303,
-      "words_en": 815,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "speedbooster-core"
-      ],
-      "media_ids_en": [
-        "speedbooster-core"
-      ],
-      "files": {
-        "zh": "tools/zh/speedbooster.md",
-        "en": "tools/en/speedbooster.md"
       }
     },
     {
@@ -16143,70 +16207,6 @@
       "files": {
         "zh": "tools/zh/white-balance-gray.md",
         "en": "tools/en/white-balance-gray.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.wireless-video",
-      "site": "tools",
-      "type": "tool",
-      "slug": "wireless-video",
-      "title_zh": "无线图传：延迟与干扰",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1274,
-      "words_en": 839,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "wireless-video-core"
-      ],
-      "media_ids_en": [
-        "wireless-video-core"
-      ],
-      "files": {
-        "zh": "tools/zh/wireless-video.md",
-        "en": "tools/en/wireless-video.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.zoom-lens",
-      "site": "tools",
-      "type": "tool",
-      "slug": "zoom-lens",
-      "title_zh": "变焦镜头：方便与画质",
-      "score_zh": 100,
-      "score_en": 100,
-      "score_avg": 100,
-      "priority": "P2",
-      "priority_score": 10,
-      "missing_zh": [],
-      "missing_en": [],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1305,
-      "words_en": 811,
-      "tables_zh": 4,
-      "tables_en": 4,
-      "media_ids_zh": [
-        "zoom-lens-core"
-      ],
-      "media_ids_en": [
-        "zoom-lens-core"
-      ],
-      "files": {
-        "zh": "tools/zh/zoom-lens.md",
-        "en": "tools/en/zoom-lens.md"
       }
     }
   ]
