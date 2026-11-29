@@ -1689,6 +1689,214 @@
         "out_files": 6523,
         "out_mb": 68.6
       }
+    },
+    {
+      "id": "batch-11",
+      "status": "completed",
+      "started_at": "2026-11-29",
+      "scope": "Final 26 P0 pairs across tools, context, main and shoot: tool pages, articles and literacy pages rebuilt as utility structure with conditions, steps, worked examples, decision tables, failure fixes, acceptance and downloadable records.",
+      "articles": [
+        {
+          "translation_key": "shoot.production.shot-list",
+          "site": "shoot",
+          "slug": "shot-list",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.producing.budget-map",
+          "site": "tools",
+          "slug": "budget-map",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.tool.tool-card-live-kit",
+          "site": "main",
+          "slug": "tool-card-live-kit",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.workflow.first-shoot-day",
+          "site": "tools",
+          "slug": "first-shoot-day",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.tool.tool-card-ai-kit",
+          "site": "main",
+          "slug": "tool-card-ai-kit",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-thumbnail-weak",
+          "site": "main",
+          "slug": "method-thumbnail-weak",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.law.invoice-tax-cross-border",
+          "site": "context",
+          "slug": "invoice-tax-cross-border",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.law.music-license",
+          "site": "context",
+          "slug": "music-license",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.law.portrait-rights",
+          "site": "context",
+          "slug": "portrait-rights",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.photography.photo-history",
+          "site": "context",
+          "slug": "photo-history",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.ai-video-tool",
+          "site": "tools",
+          "slug": "ai-video-tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.cfexpress",
+          "site": "tools",
+          "slug": "cfexpress",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.cine-camera",
+          "site": "tools",
+          "slug": "cine-camera",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.field-recorder",
+          "site": "tools",
+          "slug": "field-recorder",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.headphone-monitor",
+          "site": "tools",
+          "slug": "headphone-monitor",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.mirrorless-video",
+          "site": "tools",
+          "slug": "mirrorless-video",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.nas",
+          "site": "tools",
+          "slug": "nas",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.nd-gel",
+          "site": "tools",
+          "slug": "nd-gel",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.practical-bulb",
+          "site": "tools",
+          "slug": "practical-bulb",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.prime-lens",
+          "site": "tools",
+          "slug": "prime-lens",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.reflector",
+          "site": "tools",
+          "slug": "reflector",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.wireless-video",
+          "site": "tools",
+          "slug": "wireless-video",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.law.data-security",
+          "site": "context",
+          "slug": "data-security",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.cloud-render",
+          "site": "tools",
+          "slug": "cloud-render",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.law.accessibility-caption",
+          "site": "context",
+          "slug": "accessibility-caption",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.light-stand",
+          "site": "tools",
+          "slug": "light-stand",
+          "priority_score": 10,
+          "status": "completed"
+        }
+      ],
+      "completed_at": "2026-11-29",
+      "verification": {
+        "pairs": 26,
+        "language_pages": 52,
+        "utility_score_min": 100,
+        "browser_pages_passed": 52,
+        "browser_pages_failed": 0,
+        "template_hits": 0,
+        "en_cjk": 0,
+        "duplicate_h2": 0,
+        "thin": 0,
+        "internal_links_checked": 92871,
+        "broken_links": 0,
+        "registry_assets": 233,
+        "rendered_media_figures": 470,
+        "out_files": 6615,
+        "out_mb": 68.7
+      }
     }
   ]
 }

@@ -4,14 +4,12 @@
     "pairs": 506,
     "priority_counts": {
       "P1": 246,
-      "P0": 26,
-      "P2": 234
+      "P2": 260
     },
     "score_bands": {
-      "40-59": 210,
-      "0-39": 22,
+      "40-59": 206,
       "60-79": 73,
-      "80-100": 201
+      "80-100": 227
     },
     "template_pairs": 0,
     "english_cjk_pairs": 0,
@@ -2283,92 +2281,6 @@
       }
     },
     {
-      "translation_key": "shoot.production.shot-list",
-      "site": "shoot",
-      "type": "article",
-      "slug": "shot-list",
-      "title_zh": "拍摄清单写到别人能替你执行",
-      "score_zh": 25,
-      "score_en": 20,
-      "score_avg": 22,
-      "priority": "P0",
-      "priority_score": 68,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 732,
-      "words_en": 544,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "shoot/zh/production/shot-list.md",
-        "en": "shoot/en/production/shot-list.md"
-      }
-    },
-    {
-      "translation_key": "tools.producing.budget-map",
-      "site": "tools",
-      "type": "article",
-      "slug": "budget-map",
-      "title_zh": "预算表：把钱分成四块",
-      "score_zh": 25,
-      "score_en": 20,
-      "score_avg": 22,
-      "priority": "P0",
-      "priority_score": 68,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 666,
-      "words_en": 431,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/producing/budget-map.md",
-        "en": "tools/en/producing/budget-map.md"
-      }
-    },
-    {
       "translation_key": "animation.pipeline.animatic-pipeline",
       "site": "animation",
       "type": "article",
@@ -2603,47 +2515,6 @@
       }
     },
     {
-      "translation_key": "main.tool.tool-card-live-kit",
-      "site": "main",
-      "type": "tool",
-      "slug": "tool-card-live-kit",
-      "title_zh": "直播推流",
-      "score_zh": 40,
-      "score_en": 35,
-      "score_avg": 38,
-      "priority": "P0",
-      "priority_score": 66,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 561,
-      "words_en": 353,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "main/zh/tool-card-live-kit.md",
-        "en": "main/en/tool-card-live-kit.md"
-      }
-    },
-    {
       "translation_key": "post.sound.loudness",
       "site": "post",
       "type": "article",
@@ -2761,49 +2632,6 @@
       }
     },
     {
-      "translation_key": "tools.workflow.first-shoot-day",
-      "site": "tools",
-      "type": "article",
-      "slug": "first-shoot-day",
-      "title_zh": "第一次开机，先把这 6 件事写下来",
-      "score_zh": 20,
-      "score_en": 30,
-      "score_avg": 25,
-      "priority": "P0",
-      "priority_score": 66,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 611,
-      "words_en": 540,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/workflow/first-shoot-day.md",
-        "en": "tools/en/workflow/first-shoot-day.md"
-      }
-    },
-    {
       "translation_key": "tools.calculator.nd-calculator",
       "site": "tools",
       "type": "calculator",
@@ -2876,46 +2704,6 @@
       "files": {
         "zh": "main/zh/case-wedding.md",
         "en": "main/en/case-wedding.md"
-      }
-    },
-    {
-      "translation_key": "main.tool.tool-card-ai-kit",
-      "site": "main",
-      "type": "tool",
-      "slug": "tool-card-ai-kit",
-      "title_zh": "AI 工作流",
-      "score_zh": 40,
-      "score_en": 40,
-      "score_avg": 40,
-      "priority": "P0",
-      "priority_score": 65,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 568,
-      "words_en": 326,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "main/zh/tool-card-ai-kit.md",
-        "en": "main/en/tool-card-ai-kit.md"
       }
     },
     {
@@ -3032,47 +2820,6 @@
       }
     },
     {
-      "translation_key": "main.method.method-thumbnail-weak",
-      "site": "main",
-      "type": "template",
-      "slug": "method-thumbnail-weak",
-      "title_zh": "封面没人点",
-      "score_zh": 50,
-      "score_en": 35,
-      "score_avg": 42,
-      "priority": "P0",
-      "priority_score": 64,
-      "missing_zh": [
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 719,
-      "words_en": 601,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "main/zh/method-thumbnail-weak.md",
-        "en": "main/en/method-thumbnail-weak.md"
-      }
-    },
-    {
       "translation_key": "animation.principles.animation-principles",
       "site": "animation",
       "type": "article",
@@ -3107,129 +2854,6 @@
       "files": {
         "zh": "animation/zh/animation-principles.md",
         "en": "animation/en/animation-principles.md"
-      }
-    },
-    {
-      "translation_key": "context.law.invoice-tax-cross-border",
-      "site": "context",
-      "type": "article",
-      "slug": "invoice-tax-cross-border",
-      "title_zh": "跨境制作发票与税务：合同、发票、代扣代缴",
-      "score_zh": 35,
-      "score_en": 25,
-      "score_avg": 30,
-      "priority": "P0",
-      "priority_score": 62,
-      "missing_zh": [
-        "task",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 819,
-      "words_en": 430,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/invoice-tax-cross-border.md",
-        "en": "context/en/invoice-tax-cross-border.md"
-      }
-    },
-    {
-      "translation_key": "context.law.music-license",
-      "site": "context",
-      "type": "article",
-      "slug": "music-license",
-      "title_zh": "音乐授权：同步权、表演权与平台曲库",
-      "score_zh": 35,
-      "score_en": 25,
-      "score_avg": 30,
-      "priority": "P0",
-      "priority_score": 62,
-      "missing_zh": [
-        "task",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 822,
-      "words_en": 438,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/music-license.md",
-        "en": "context/en/music-license.md"
-      }
-    },
-    {
-      "translation_key": "context.law.portrait-rights",
-      "site": "context",
-      "type": "article",
-      "slug": "portrait-rights",
-      "title_zh": "肖像、场地与未成年人授权：一张 Release 要写什么",
-      "score_zh": 35,
-      "score_en": 25,
-      "score_avg": 30,
-      "priority": "P0",
-      "priority_score": 62,
-      "missing_zh": [
-        "task",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 864,
-      "words_en": 477,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/portrait-rights.md",
-        "en": "context/en/portrait-rights.md"
       }
     },
     {
@@ -3427,550 +3051,6 @@
       }
     },
     {
-      "translation_key": "context.history.photography.photo-history",
-      "site": "context",
-      "type": "article",
-      "slug": "photo-history",
-      "title_zh": "从银版到手机：摄影的五次转身",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example",
-        "decision_table"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example",
-        "decision_table"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1023,
-      "words_en": 663,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/history/photography/photo-history.md",
-        "en": "context/en/history/photography/photo-history.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.ai-video-tool",
-      "site": "tools",
-      "type": "tool",
-      "slug": "ai-video-tool",
-      "title_zh": "AI 视频工具：先看可控性",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 479,
-      "words_en": 289,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/ai-video-tool.md",
-        "en": "tools/en/ai-video-tool.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.cfexpress",
-      "site": "tools",
-      "type": "tool",
-      "slug": "cfexpress",
-      "title_zh": "CFexpress 卡：速度与发热",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 406,
-      "words_en": 320,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/cfexpress.md",
-        "en": "tools/en/cfexpress.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.cine-camera",
-      "site": "tools",
-      "type": "tool",
-      "slug": "cine-camera",
-      "title_zh": "电影机：传感器、卡口、录制",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 483,
-      "words_en": 350,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/cine-camera.md",
-        "en": "tools/en/cine-camera.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.field-recorder",
-      "site": "tools",
-      "type": "tool",
-      "slug": "field-recorder",
-      "title_zh": "录音机：32-bit 浮点",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 464,
-      "words_en": 328,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/field-recorder.md",
-        "en": "tools/en/field-recorder.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.headphone-monitor",
-      "site": "tools",
-      "type": "tool",
-      "slug": "headphone-monitor",
-      "title_zh": "监听耳机：闭耳与漏音",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 416,
-      "words_en": 287,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/headphone-monitor.md",
-        "en": "tools/en/headphone-monitor.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.mirrorless-video",
-      "site": "tools",
-      "type": "tool",
-      "slug": "mirrorless-video",
-      "title_zh": "微单拍视频：过热、果冻、裁切",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 455,
-      "words_en": 325,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/mirrorless-video.md",
-        "en": "tools/en/mirrorless-video.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.nas",
-      "site": "tools",
-      "type": "tool",
-      "slug": "nas",
-      "title_zh": "NAS：团队共享",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 579,
-      "words_en": 406,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/nas.md",
-        "en": "tools/en/nas.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.nd-gel",
-      "site": "tools",
-      "type": "tool",
-      "slug": "nd-gel",
-      "title_zh": "灯光色纸：CTO、CTB、ND",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 527,
-      "words_en": 405,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/nd-gel.md",
-        "en": "tools/en/nd-gel.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.practical-bulb",
-      "site": "tools",
-      "type": "tool",
-      "slug": "practical-bulb",
-      "title_zh": "实用灯泡：色温与调光",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 543,
-      "words_en": 404,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/practical-bulb.md",
-        "en": "tools/en/practical-bulb.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.prime-lens",
-      "site": "tools",
-      "type": "tool",
-      "slug": "prime-lens",
-      "title_zh": "定焦镜头：先走动，再变焦",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 451,
-      "words_en": 328,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/prime-lens.md",
-        "en": "tools/en/prime-lens.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.reflector",
-      "site": "tools",
-      "type": "tool",
-      "slug": "reflector",
-      "title_zh": "反光板：五合一怎么用",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 396,
-      "words_en": 278,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/reflector.md",
-        "en": "tools/en/reflector.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.wireless-video",
-      "site": "tools",
-      "type": "tool",
-      "slug": "wireless-video",
-      "title_zh": "无线图传：延迟与干扰",
-      "score_zh": 35,
-      "score_en": 35,
-      "score_avg": 35,
-      "priority": "P0",
-      "priority_score": 59,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 420,
-      "words_en": 268,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/wireless-video.md",
-        "en": "tools/en/wireless-video.md"
-      }
-    },
-    {
       "translation_key": "main.method.method-no-actor",
       "site": "main",
       "type": "template",
@@ -4131,47 +3211,6 @@
       }
     },
     {
-      "translation_key": "context.law.data-security",
-      "site": "context",
-      "type": "literacy",
-      "slug": "data-security",
-      "title_zh": "素材安全：客户隐私与泄露",
-      "score_zh": 40,
-      "score_en": 35,
-      "score_avg": 38,
-      "priority": "P0",
-      "priority_score": 56,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 699,
-      "words_en": 515,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/data-security.md",
-        "en": "context/en/data-security.md"
-      }
-    },
-    {
       "translation_key": "context.history.sound-era",
       "site": "context",
       "type": "history",
@@ -4208,47 +3247,6 @@
       }
     },
     {
-      "translation_key": "tools.capability.cloud-render",
-      "site": "tools",
-      "type": "tool",
-      "slug": "cloud-render",
-      "title_zh": "云渲染：成本与传输",
-      "score_zh": 35,
-      "score_en": 40,
-      "score_avg": 38,
-      "priority": "P0",
-      "priority_score": 56,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 400,
-      "words_en": 281,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/cloud-render.md",
-        "en": "tools/en/cloud-render.md"
-      }
-    },
-    {
       "translation_key": "tools.tutorial.gimbal-balance",
       "site": "tools",
       "type": "article",
@@ -4282,87 +3280,6 @@
       "files": {
         "zh": "tools/zh/gimbal-balance.md",
         "en": "tools/en/gimbal-balance.md"
-      }
-    },
-    {
-      "translation_key": "context.law.accessibility-caption",
-      "site": "context",
-      "type": "literacy",
-      "slug": "accessibility-caption",
-      "title_zh": "无障碍字幕：让听不见的人也跟上",
-      "score_zh": 40,
-      "score_en": 40,
-      "score_avg": 40,
-      "priority": "P0",
-      "priority_score": 55,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 605,
-      "words_en": 413,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/accessibility-caption.md",
-        "en": "context/en/accessibility-caption.md"
-      }
-    },
-    {
-      "translation_key": "tools.capability.light-stand",
-      "site": "tools",
-      "type": "tool",
-      "slug": "light-stand",
-      "title_zh": "灯架与沙袋：安全第一",
-      "score_zh": 35,
-      "score_en": 45,
-      "score_avg": 40,
-      "priority": "P0",
-      "priority_score": 55,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 604,
-      "words_en": 455,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "tools/zh/light-stand.md",
-        "en": "tools/en/light-stand.md"
       }
     },
     {
@@ -15502,6 +14419,38 @@
       }
     },
     {
+      "translation_key": "main.method.method-thumbnail-weak",
+      "site": "main",
+      "type": "template",
+      "slug": "method-thumbnail-weak",
+      "title_zh": "封面没人点",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 20,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1735,
+      "words_en": 1416,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "method-thumbnail-weak-core"
+      ],
+      "media_ids_en": [
+        "method-thumbnail-weak-core"
+      ],
+      "files": {
+        "zh": "main/zh/method-thumbnail-weak.md",
+        "en": "main/en/method-thumbnail-weak.md"
+      }
+    },
+    {
       "translation_key": "main.method.method-wind-noise",
       "site": "main",
       "type": "template",
@@ -15563,6 +14512,38 @@
       "files": {
         "zh": "main/zh/tool-card-accessibility.md",
         "en": "main/en/tool-card-accessibility.md"
+      }
+    },
+    {
+      "translation_key": "main.tool.tool-card-ai-kit",
+      "site": "main",
+      "type": "tool",
+      "slug": "tool-card-ai-kit",
+      "title_zh": "AI 工作流",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 20,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1639,
+      "words_en": 938,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "tool-card-ai-kit-core"
+      ],
+      "media_ids_en": [
+        "tool-card-ai-kit-core"
+      ],
+      "files": {
+        "zh": "main/zh/tool-card-ai-kit.md",
+        "en": "main/en/tool-card-ai-kit.md"
       }
     },
     {
@@ -15659,6 +14640,38 @@
       "files": {
         "zh": "main/zh/tool-card-lighting-kit.md",
         "en": "main/en/tool-card-lighting-kit.md"
+      }
+    },
+    {
+      "translation_key": "main.tool.tool-card-live-kit",
+      "site": "main",
+      "type": "tool",
+      "slug": "tool-card-live-kit",
+      "title_zh": "直播推流",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 20,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1826,
+      "words_en": 1193,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "tool-card-live-kit-core"
+      ],
+      "media_ids_en": [
+        "tool-card-live-kit-core"
+      ],
+      "files": {
+        "zh": "main/zh/tool-card-live-kit.md",
+        "en": "main/en/tool-card-live-kit.md"
       }
     },
     {
@@ -15822,6 +14835,38 @@
       }
     },
     {
+      "translation_key": "context.law.accessibility-caption",
+      "site": "context",
+      "type": "literacy",
+      "slug": "accessibility-caption",
+      "title_zh": "无障碍字幕：让听不见的人也跟上",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1529,
+      "words_en": 1009,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "accessibility-caption-core"
+      ],
+      "media_ids_en": [
+        "accessibility-caption-core"
+      ],
+      "files": {
+        "zh": "context/zh/accessibility-caption.md",
+        "en": "context/en/accessibility-caption.md"
+      }
+    },
+    {
       "translation_key": "context.law.ai-label-law",
       "site": "context",
       "type": "article",
@@ -15979,6 +15024,38 @@
       "files": {
         "zh": "context/zh/rights/copyright.md",
         "en": "context/en/rights/copyright.md"
+      }
+    },
+    {
+      "translation_key": "context.law.data-security",
+      "site": "context",
+      "type": "literacy",
+      "slug": "data-security",
+      "title_zh": "素材安全：客户隐私与泄露",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1640,
+      "words_en": 1277,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "data-security-core"
+      ],
+      "media_ids_en": [
+        "data-security-core"
+      ],
+      "files": {
+        "zh": "context/zh/data-security.md",
+        "en": "context/en/data-security.md"
       }
     },
     {
@@ -16174,6 +15251,38 @@
       }
     },
     {
+      "translation_key": "context.law.invoice-tax-cross-border",
+      "site": "context",
+      "type": "article",
+      "slug": "invoice-tax-cross-border",
+      "title_zh": "跨境制作发票与税务：合同、发票、代扣代缴",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2240,
+      "words_en": 1055,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "invoice-tax-cross-border-core"
+      ],
+      "media_ids_en": [
+        "invoice-tax-cross-border-core"
+      ],
+      "files": {
+        "zh": "context/zh/invoice-tax-cross-border.md",
+        "en": "context/en/invoice-tax-cross-border.md"
+      }
+    },
+    {
       "translation_key": "context.law.location-release",
       "site": "context",
       "type": "literacy",
@@ -16302,6 +15411,38 @@
       }
     },
     {
+      "translation_key": "context.law.music-license",
+      "site": "context",
+      "type": "article",
+      "slug": "music-license",
+      "title_zh": "音乐授权：同步权、表演权与平台曲库",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2175,
+      "words_en": 1008,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "music-license-core"
+      ],
+      "media_ids_en": [
+        "music-license-core"
+      ],
+      "files": {
+        "zh": "context/zh/music-license.md",
+        "en": "context/en/music-license.md"
+      }
+    },
+    {
       "translation_key": "context.history.muybridge",
       "site": "context",
       "type": "history",
@@ -16366,6 +15507,38 @@
       }
     },
     {
+      "translation_key": "context.history.photography.photo-history",
+      "site": "context",
+      "type": "article",
+      "slug": "photo-history",
+      "title_zh": "从银版到手机：摄影的五次转身",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2399,
+      "words_en": 1485,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "photo-history-core"
+      ],
+      "media_ids_en": [
+        "photo-history-core"
+      ],
+      "files": {
+        "zh": "context/zh/history/photography/photo-history.md",
+        "en": "context/en/history/photography/photo-history.md"
+      }
+    },
+    {
       "translation_key": "context.literacy.platform-rules",
       "site": "context",
       "type": "literacy",
@@ -16395,6 +15568,38 @@
       "files": {
         "zh": "context/zh/platform-rules.md",
         "en": "context/en/platform-rules.md"
+      }
+    },
+    {
+      "translation_key": "context.law.portrait-rights",
+      "site": "context",
+      "type": "article",
+      "slug": "portrait-rights",
+      "title_zh": "肖像、场地与未成年人授权：一张 Release 要写什么",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2306,
+      "words_en": 1142,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "portrait-rights-core"
+      ],
+      "media_ids_en": [
+        "portrait-rights-core"
+      ],
+      "files": {
+        "zh": "context/zh/portrait-rights.md",
+        "en": "context/en/portrait-rights.md"
       }
     },
     {
@@ -17262,6 +16467,38 @@
       }
     },
     {
+      "translation_key": "shoot.production.shot-list",
+      "site": "shoot",
+      "type": "article",
+      "slug": "shot-list",
+      "title_zh": "拍摄清单写到别人能替你执行",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2257,
+      "words_en": 1583,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "shot-list-core"
+      ],
+      "media_ids_en": [
+        "shot-list-core"
+      ],
+      "files": {
+        "zh": "shoot/zh/production/shot-list.md",
+        "en": "shoot/en/production/shot-list.md"
+      }
+    },
+    {
       "translation_key": "shoot.camera.shot-size",
       "site": "shoot",
       "type": "article",
@@ -17550,6 +16787,38 @@
       }
     },
     {
+      "translation_key": "tools.capability.ai-video-tool",
+      "site": "tools",
+      "type": "tool",
+      "slug": "ai-video-tool",
+      "title_zh": "AI 视频工具：先看可控性",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1382,
+      "words_en": 901,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "ai-video-tool-core"
+      ],
+      "media_ids_en": [
+        "ai-video-tool-core"
+      ],
+      "files": {
+        "zh": "tools/zh/ai-video-tool.md",
+        "en": "tools/en/ai-video-tool.md"
+      }
+    },
+    {
       "translation_key": "tools.producing.budget-contingency",
       "site": "tools",
       "type": "article",
@@ -17579,6 +16848,38 @@
       "files": {
         "zh": "tools/zh/producing/budget-contingency.md",
         "en": "tools/en/producing/budget-contingency.md"
+      }
+    },
+    {
+      "translation_key": "tools.producing.budget-map",
+      "site": "tools",
+      "type": "article",
+      "slug": "budget-map",
+      "title_zh": "预算表：把钱分成四块",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1392,
+      "words_en": 864,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "budget-map-core"
+      ],
+      "media_ids_en": [
+        "budget-map-core"
+      ],
+      "files": {
+        "zh": "tools/zh/producing/budget-map.md",
+        "en": "tools/en/producing/budget-map.md"
       }
     },
     {
@@ -18222,6 +17523,230 @@
       }
     },
     {
+      "translation_key": "tools.capability.cfexpress",
+      "site": "tools",
+      "type": "tool",
+      "slug": "cfexpress",
+      "title_zh": "CFexpress 卡：速度与发热",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1244,
+      "words_en": 946,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "cfexpress-core"
+      ],
+      "media_ids_en": [
+        "cfexpress-core"
+      ],
+      "files": {
+        "zh": "tools/zh/cfexpress.md",
+        "en": "tools/en/cfexpress.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.cine-camera",
+      "site": "tools",
+      "type": "tool",
+      "slug": "cine-camera",
+      "title_zh": "电影机：传感器、卡口、录制",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1388,
+      "words_en": 992,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "cine-camera-core"
+      ],
+      "media_ids_en": [
+        "cine-camera-core"
+      ],
+      "files": {
+        "zh": "tools/zh/cine-camera.md",
+        "en": "tools/en/cine-camera.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.cloud-render",
+      "site": "tools",
+      "type": "tool",
+      "slug": "cloud-render",
+      "title_zh": "云渲染：成本与传输",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1240,
+      "words_en": 909,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "cloud-render-core"
+      ],
+      "media_ids_en": [
+        "cloud-render-core"
+      ],
+      "files": {
+        "zh": "tools/zh/cloud-render.md",
+        "en": "tools/en/cloud-render.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.field-recorder",
+      "site": "tools",
+      "type": "tool",
+      "slug": "field-recorder",
+      "title_zh": "录音机：32-bit 浮点",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1332,
+      "words_en": 989,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "field-recorder-core"
+      ],
+      "media_ids_en": [
+        "field-recorder-core"
+      ],
+      "files": {
+        "zh": "tools/zh/field-recorder.md",
+        "en": "tools/en/field-recorder.md"
+      }
+    },
+    {
+      "translation_key": "tools.workflow.first-shoot-day",
+      "site": "tools",
+      "type": "article",
+      "slug": "first-shoot-day",
+      "title_zh": "第一次开机，先把这 6 件事写下来",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1373,
+      "words_en": 1350,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "first-shoot-day-core"
+      ],
+      "media_ids_en": [
+        "first-shoot-day-core"
+      ],
+      "files": {
+        "zh": "tools/zh/workflow/first-shoot-day.md",
+        "en": "tools/en/workflow/first-shoot-day.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.headphone-monitor",
+      "site": "tools",
+      "type": "tool",
+      "slug": "headphone-monitor",
+      "title_zh": "监听耳机：闭耳与漏音",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1295,
+      "words_en": 922,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "headphone-monitor-core"
+      ],
+      "media_ids_en": [
+        "headphone-monitor-core"
+      ],
+      "files": {
+        "zh": "tools/zh/headphone-monitor.md",
+        "en": "tools/en/headphone-monitor.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.light-stand",
+      "site": "tools",
+      "type": "tool",
+      "slug": "light-stand",
+      "title_zh": "灯架与沙袋：安全第一",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1452,
+      "words_en": 1088,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "light-stand-core"
+      ],
+      "media_ids_en": [
+        "light-stand-core"
+      ],
+      "files": {
+        "zh": "tools/zh/light-stand.md",
+        "en": "tools/en/light-stand.md"
+      }
+    },
+    {
       "translation_key": "tools.producing.location-scout",
       "site": "tools",
       "type": "article",
@@ -18251,6 +17776,198 @@
       "files": {
         "zh": "tools/zh/producing/location-scout.md",
         "en": "tools/en/producing/location-scout.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.mirrorless-video",
+      "site": "tools",
+      "type": "tool",
+      "slug": "mirrorless-video",
+      "title_zh": "微单拍视频：过热、果冻、裁切",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1287,
+      "words_en": 971,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "mirrorless-video-core"
+      ],
+      "media_ids_en": [
+        "mirrorless-video-core"
+      ],
+      "files": {
+        "zh": "tools/zh/mirrorless-video.md",
+        "en": "tools/en/mirrorless-video.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.nas",
+      "site": "tools",
+      "type": "tool",
+      "slug": "nas",
+      "title_zh": "NAS：团队共享",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1428,
+      "words_en": 1038,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "nas-core"
+      ],
+      "media_ids_en": [
+        "nas-core"
+      ],
+      "files": {
+        "zh": "tools/zh/nas.md",
+        "en": "tools/en/nas.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.nd-gel",
+      "site": "tools",
+      "type": "tool",
+      "slug": "nd-gel",
+      "title_zh": "灯光色纸：CTO、CTB、ND",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1357,
+      "words_en": 1069,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "nd-gel-core"
+      ],
+      "media_ids_en": [
+        "nd-gel-core"
+      ],
+      "files": {
+        "zh": "tools/zh/nd-gel.md",
+        "en": "tools/en/nd-gel.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.practical-bulb",
+      "site": "tools",
+      "type": "tool",
+      "slug": "practical-bulb",
+      "title_zh": "实用灯泡：色温与调光",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1375,
+      "words_en": 1059,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "practical-bulb-core"
+      ],
+      "media_ids_en": [
+        "practical-bulb-core"
+      ],
+      "files": {
+        "zh": "tools/zh/practical-bulb.md",
+        "en": "tools/en/practical-bulb.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.prime-lens",
+      "site": "tools",
+      "type": "tool",
+      "slug": "prime-lens",
+      "title_zh": "定焦镜头：先走动，再变焦",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1298,
+      "words_en": 967,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "prime-lens-core"
+      ],
+      "media_ids_en": [
+        "prime-lens-core"
+      ],
+      "files": {
+        "zh": "tools/zh/prime-lens.md",
+        "en": "tools/en/prime-lens.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.reflector",
+      "site": "tools",
+      "type": "tool",
+      "slug": "reflector",
+      "title_zh": "反光板：五合一怎么用",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1246,
+      "words_en": 902,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "reflector-core"
+      ],
+      "media_ids_en": [
+        "reflector-core"
+      ],
+      "files": {
+        "zh": "tools/zh/reflector.md",
+        "en": "tools/en/reflector.md"
       }
     },
     {
@@ -18315,6 +18032,38 @@
       "files": {
         "zh": "tools/zh/producing/stripboard.md",
         "en": "tools/en/producing/stripboard.md"
+      }
+    },
+    {
+      "translation_key": "tools.capability.wireless-video",
+      "site": "tools",
+      "type": "tool",
+      "slug": "wireless-video",
+      "title_zh": "无线图传：延迟与干扰",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1297,
+      "words_en": 893,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [
+        "wireless-video-core"
+      ],
+      "media_ids_en": [
+        "wireless-video-core"
+      ],
+      "files": {
+        "zh": "tools/zh/wireless-video.md",
+        "en": "tools/en/wireless-video.md"
       }
     }
   ]

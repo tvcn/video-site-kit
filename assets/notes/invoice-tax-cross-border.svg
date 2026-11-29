@@ -1,19 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="跨境制作发票与税务：合同、发票、代扣代缴">
-<rect width="1280" height="720" fill="#f4f1eb"/>
-<rect x="0" y="0" width="1280" height="8" fill="#7a5a72"/>
-<text x="54" y="58" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">INVOICE / TAX</text>
-<text x="1226" y="58" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">HISTORY &amp; LITERACY / LAW &amp; ETHICS</text>
-<text x="54" y="142" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="44" font-weight="700">跨境制作发票与税务：合同、发票、</text>
-<text x="54" y="196" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="44" font-weight="700">代扣代缴</text>
-<foreignObject x="54" y="298" width="760" height="190">
-  <div xmlns="http://www.w3.org/1999/xhtml" style="font-family:Noto Sans SC,Microsoft YaHei,sans-serif;font-size:17px;line-height:1.75;color:#6f675d">跨境项目最容易在“发票”上卡住：客户要的形式发票不是税务发票；服务发生地、收款主体、常设机构、代扣代缴决定税负。先让财税确认路径，再报价。</div>
-</foreignObject>
-<rect x="900" y="170" width="326" height="340" rx="14" fill="#7a5a72" fill-opacity=".08" stroke="#7a5a72" stroke-opacity=".25"/>
-<text x="930" y="212" fill="#7a5a72" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="700" letter-spacing="2">形式发票不是税务发票。</text>
-<line x1="930" y1="232" x2="1196" y2="232" stroke="#7a5a72" stroke-opacity=".3"/>
-<rect x="54" y="566" width="170" height="44" rx="8" fill="#fffdf8" stroke="#171513" stroke-opacity=".14"/><text x="68" y="593" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">跨境</text> <rect x="244" y="566" width="170" height="44" rx="8" fill="#fffdf8" stroke="#171513" stroke-opacity=".14"/><text x="258" y="593" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">发票</text> <rect x="434" y="566" width="170" height="44" rx="8" fill="#fffdf8" stroke="#171513" stroke-opacity=".14"/><text x="448" y="593" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="13">代扣</text>
-
-<line x1="54" y1="654" x2="1226" y2="654" stroke="#171513" stroke-opacity=".14"/>
-<text x="54" y="686" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TVCN / WORKFLOW PLATE</text>
-<text x="1226" y="686" text-anchor="end" fill="#6f675d" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="12">先定服务地，再谈税率。</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700" role="img" aria-label="跨境制作发票与税务：合同、发票、代扣代缴">
+<rect width="1280" height="700" fill="#f2eee6"/>
+<rect x="48" y="40" width="1184" height="620" fill="none" stroke="#d9d1c3" stroke-width="2"/>
+<text x="96" y="88" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#9a3b2e">FIELD NOTE / TVCN</text>
+<text x="96" y="140" font-family="Georgia, serif" font-size="40" fill="#1e2a24">跨境制作发票与税务：合同、发票、代扣代缴</text>
+<text x="860" y="140" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">结论 → 步骤 → 验收</text>
+<rect x="96" y="260" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="312" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">01  关键条款：五个判断点</text><path d="M636 303 L676 303" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="290" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">CHECK</text>
+<rect x="96" y="378" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="430" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">02  执行流程：报价前先问财税</text><path d="M636 421 L676 421" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="408" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">CHECK</text>
+<rect x="96" y="496" width="540" height="86" rx="16" fill="#fffdf8" stroke="#1e2a24" stroke-width="2"/><text x="120" y="548" font-family="Arial, sans-serif" font-size="26" fill="#1e2a24">03  常见争议：四个卡点</text><path d="M636 539 L676 539" stroke="#9a3b2e" stroke-width="3"/><text x="700" y="526" font-family="Arial, sans-serif" font-size="20" fill="#6f6a60">CHECK</text>
+<text x="96" y="620" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">结论只覆盖所列条件</text>
+<text x="96" y="646" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">每步留下可复核记录</text>
+<text x="700" y="646" font-family="Arial, sans-serif" font-size="18" fill="#6f6a60">失败点停在原地</text>
+<text x="96" y="672" font-family="Arial, sans-serif" font-size="16" fill="#6f6a60">TVCN · FIELD NOTE · 2026</text>
 </svg>
