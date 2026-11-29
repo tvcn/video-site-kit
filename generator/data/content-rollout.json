@@ -2155,6 +2155,2095 @@
         "canary_site": "formats"
       },
       "published_at": "2026-11-29"
+    },
+    {
+      "id": "batch-13",
+      "status": "completed",
+      "planned_at": "2026-11-29",
+      "planning_basis": "All remaining 257 pairs (P1 222 + P2 35) upgraded in one pass; every pair reaches 100/100 utility score.",
+      "articles": [
+        {
+          "translation_key": "main.case.case-news",
+          "site": "main",
+          "slug": "case-news",
+          "type": "case",
+          "priority_score": 35,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.case.case-wedding",
+          "site": "main",
+          "slug": "case-wedding",
+          "type": "case",
+          "priority_score": 35,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.calculators.fov",
+          "site": "tools",
+          "slug": "fov",
+          "type": "calculator",
+          "priority_score": 35,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.calculator.nd-calculator",
+          "site": "tools",
+          "slug": "nd-calculator",
+          "type": "calculator",
+          "priority_score": 35,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.pipeline.animatic-pipeline",
+          "site": "animation",
+          "slug": "animatic-pipeline",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.principles.animation-principles",
+          "site": "animation",
+          "slug": "animation-principles",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.deep-animation-acting",
+          "site": "animation",
+          "slug": "deep-animation-acting",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.literacy.deepfake",
+          "site": "context",
+          "slug": "deepfake",
+          "type": "literacy",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.history.sound-era",
+          "site": "context",
+          "slug": "sound-era",
+          "type": "history",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.deep-course-video",
+          "site": "formats",
+          "slug": "deep-course-video",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.event.event-structure",
+          "site": "formats",
+          "slug": "event-structure",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.experimental.experimental-structure",
+          "site": "formats",
+          "slug": "experimental-structure",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.music-video.music-video-structure",
+          "site": "formats",
+          "slug": "music-video-structure",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.tutorial.tutorial-structure",
+          "site": "formats",
+          "slug": "tutorial-structure",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.vlog.vlog-structure",
+          "site": "formats",
+          "slug": "vlog-structure",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.deep-delivery-risk",
+          "site": "main",
+          "slug": "deep-delivery-risk",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-client-revision",
+          "site": "main",
+          "slug": "method-client-revision",
+          "type": "template",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-deadline",
+          "site": "main",
+          "slug": "method-deadline",
+          "type": "template",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-no-budget",
+          "site": "main",
+          "slug": "method-no-budget",
+          "type": "template",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-no-coverage",
+          "site": "main",
+          "slug": "method-no-coverage",
+          "type": "template",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-portfolio-empty",
+          "site": "main",
+          "slug": "method-portfolio-empty",
+          "type": "template",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-too-long",
+          "site": "main",
+          "slug": "method-too-long",
+          "type": "template",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.deep-remote-review",
+          "site": "post",
+          "slug": "deep-remote-review",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.sound.loudness",
+          "site": "post",
+          "slug": "loudness",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.assets.project-structure",
+          "site": "post",
+          "slug": "project-structure",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.editing.versioning",
+          "site": "post",
+          "slug": "versioning",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.coverage.coverage",
+          "site": "shoot",
+          "slug": "coverage",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.deep-interview-light",
+          "site": "shoot",
+          "slug": "deep-interview-light",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.deep-low-light",
+          "site": "shoot",
+          "slug": "deep-low-light",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.sound.dual-system-sound",
+          "site": "shoot",
+          "slug": "dual-system-sound",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.camera.frame-rate",
+          "site": "shoot",
+          "slug": "frame-rate",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.lighting.lighting-style",
+          "site": "shoot",
+          "slug": "lighting-style",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.camera.nd-filter",
+          "site": "shoot",
+          "slug": "nd-filter",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.lighting.night-interior",
+          "site": "shoot",
+          "slug": "night-interior",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.camera.sensor-size",
+          "site": "shoot",
+          "slug": "sensor-size",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.safety.set-safety",
+          "site": "shoot",
+          "slug": "set-safety",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.camera.shutter-angle",
+          "site": "shoot",
+          "slug": "shutter-angle",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.movement.stabilizer",
+          "site": "shoot",
+          "slug": "stabilizer",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.exposure.waveform",
+          "site": "shoot",
+          "slug": "waveform",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.sound.wireless-lav",
+          "site": "shoot",
+          "slug": "wireless-lav",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.deep-scene-object",
+          "site": "story",
+          "slug": "deep-scene-object",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.deep-silent-scene",
+          "site": "story",
+          "slug": "deep-silent-scene",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.story.ending-choice",
+          "site": "story",
+          "slug": "ending-choice",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.story.midpoint-turn",
+          "site": "story",
+          "slug": "midpoint-turn",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.directing.rehearsal",
+          "site": "story",
+          "slug": "rehearsal",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.screenplay.scene-description",
+          "site": "story",
+          "slug": "scene-description",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.story.scene-sequence",
+          "site": "story",
+          "slug": "scene-sequence",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.screenplay.script-format",
+          "site": "story",
+          "slug": "script-format",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.storyboard.shot-sheet",
+          "site": "story",
+          "slug": "shot-sheet",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.screenplay.table-read",
+          "site": "story",
+          "slug": "table-read",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.story.theme-through-action",
+          "site": "story",
+          "slug": "theme-through-action",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.story.want-stakes",
+          "site": "story",
+          "slug": "want-stakes",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.backup-3-2-1",
+          "site": "tools",
+          "slug": "backup-3-2-1",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.deep-camera-maintenance",
+          "site": "tools",
+          "slug": "deep-camera-maintenance",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.deep-lighting-safety",
+          "site": "tools",
+          "slug": "deep-lighting-safety",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.guide.export-fail-fix",
+          "site": "tools",
+          "slug": "export-fail-fix",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.gimbal-balance",
+          "site": "tools",
+          "slug": "gimbal-balance",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.night-practical",
+          "site": "tools",
+          "slug": "night-practical",
+          "type": "article",
+          "priority_score": 30,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-actor-stiff",
+          "site": "main",
+          "slug": "method-actor-stiff",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-audio-hiss",
+          "site": "main",
+          "slug": "method-audio-hiss",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-axis-jump",
+          "site": "main",
+          "slug": "method-axis-jump",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-budget-overrun",
+          "site": "main",
+          "slug": "method-budget-overrun",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-crew-conflict",
+          "site": "main",
+          "slug": "method-crew-conflict",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-dark-footage",
+          "site": "main",
+          "slug": "method-dark-footage",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-ending-weak",
+          "site": "main",
+          "slug": "method-ending-weak",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-line-flat",
+          "site": "main",
+          "slug": "method-line-flat",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-music-over",
+          "site": "main",
+          "slug": "method-music-over",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-no-actor",
+          "site": "main",
+          "slug": "method-no-actor",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-no-script",
+          "site": "main",
+          "slug": "method-no-script",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-overexposed",
+          "site": "main",
+          "slug": "method-overexposed",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-pacing-flat",
+          "site": "main",
+          "slug": "method-pacing-flat",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-scene-boring",
+          "site": "main",
+          "slug": "method-scene-boring",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-story-slow",
+          "site": "main",
+          "slug": "method-story-slow",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-title-boring",
+          "site": "main",
+          "slug": "method-title-boring",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-transition-jarring",
+          "site": "main",
+          "slug": "method-transition-jarring",
+          "type": "template",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.tool.tool-card-basic-kit",
+          "site": "main",
+          "slug": "tool-card-basic-kit",
+          "type": "tool",
+          "priority_score": 20,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.2d.2d-camera",
+          "site": "animation",
+          "slug": "2d-camera",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.2d.2d-compositing",
+          "site": "animation",
+          "slug": "2d-compositing",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.case.animation-case",
+          "site": "animation",
+          "slug": "animation-case",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.principles.anticipation",
+          "site": "animation",
+          "slug": "anticipation",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.stop-motion.armature",
+          "site": "animation",
+          "slug": "armature",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.pipeline.asset-handoff",
+          "site": "animation",
+          "slug": "asset-handoff",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.3d.layout",
+          "site": "animation",
+          "slug": "layout",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.3d.lighting-3d",
+          "site": "animation",
+          "slug": "lighting-3d",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.2d.loop-cycle",
+          "site": "animation",
+          "slug": "loop-cycle",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.3d.materials",
+          "site": "animation",
+          "slug": "materials",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.motion-graphics.mg-infographic",
+          "site": "animation",
+          "slug": "mg-infographic",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.motion-graphics.mg-rhythm",
+          "site": "animation",
+          "slug": "mg-rhythm",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.motion-graphics.mg-transition",
+          "site": "animation",
+          "slug": "mg-transition",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.motion-graphics.mg-typography",
+          "site": "animation",
+          "slug": "mg-typography",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.3d.modeling",
+          "site": "animation",
+          "slug": "modeling",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.3d.render",
+          "site": "animation",
+          "slug": "render",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.2d.run-cycle",
+          "site": "animation",
+          "slug": "run-cycle",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.stop-motion.stop-motion-motion-blur",
+          "site": "animation",
+          "slug": "stop-motion-motion-blur",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.stop-motion.stop-motion-set",
+          "site": "animation",
+          "slug": "stop-motion-set",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.law.contract-scope",
+          "site": "context",
+          "slug": "contract-scope",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.brand-film.brand-film-breakdown",
+          "site": "formats",
+          "slug": "brand-film-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.brand-film.brand-film-template",
+          "site": "formats",
+          "slug": "brand-film-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.corporate.corporate-video-breakdown",
+          "site": "formats",
+          "slug": "corporate-video-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.corporate.corporate-video-structure",
+          "site": "formats",
+          "slug": "corporate-video-structure",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.corporate.corporate-video-template",
+          "site": "formats",
+          "slug": "corporate-video-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.documentary.documentary-breakdown",
+          "site": "formats",
+          "slug": "documentary-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.documentary.documentary-template",
+          "site": "formats",
+          "slug": "documentary-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.event.event-breakdown",
+          "site": "formats",
+          "slug": "event-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.event.event-template",
+          "site": "formats",
+          "slug": "event-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.experimental.experimental-breakdown",
+          "site": "formats",
+          "slug": "experimental-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.fashion.fashion-beauty-video-structure",
+          "site": "formats",
+          "slug": "fashion-beauty-video-structure",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.fashion.fashion-beauty-video-template",
+          "site": "formats",
+          "slug": "fashion-beauty-video-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.food.food-video-structure",
+          "site": "formats",
+          "slug": "food-video-structure",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.food.food-video-template",
+          "site": "formats",
+          "slug": "food-video-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.interview.interview-breakdown",
+          "site": "formats",
+          "slug": "interview-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.interview.interview-template",
+          "site": "formats",
+          "slug": "interview-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.live-podcast.live-podcast-breakdown",
+          "site": "formats",
+          "slug": "live-podcast-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.live-podcast.live-podcast-structure",
+          "site": "formats",
+          "slug": "live-podcast-structure",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.live-podcast.live-podcast-template",
+          "site": "formats",
+          "slug": "live-podcast-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.music-video.music-video-breakdown",
+          "site": "formats",
+          "slug": "music-video-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.music-video.music-video-template",
+          "site": "formats",
+          "slug": "music-video-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.news.news-breakdown",
+          "site": "formats",
+          "slug": "news-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.news.news-template",
+          "site": "formats",
+          "slug": "news-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.product-ad.product-ad-breakdown",
+          "site": "formats",
+          "slug": "product-ad-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.product-ad.product-ad-template",
+          "site": "formats",
+          "slug": "product-ad-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.real-estate.real-estate-video-breakdown",
+          "site": "formats",
+          "slug": "real-estate-video-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.real-estate.real-estate-video-structure",
+          "site": "formats",
+          "slug": "real-estate-video-structure",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.real-estate.real-estate-video-template",
+          "site": "formats",
+          "slug": "real-estate-video-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.short-drama.short-drama-breakdown",
+          "site": "formats",
+          "slug": "short-drama-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.short-drama.short-drama-template",
+          "site": "formats",
+          "slug": "short-drama-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.sports.sports-video-breakdown",
+          "site": "formats",
+          "slug": "sports-video-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.sports.sports-video-structure",
+          "site": "formats",
+          "slug": "sports-video-structure",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.sports.sports-video-template",
+          "site": "formats",
+          "slug": "sports-video-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.talking-head.talking-head-breakdown",
+          "site": "formats",
+          "slug": "talking-head-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.talking-head.talking-head-template",
+          "site": "formats",
+          "slug": "talking-head-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.tutorial.tutorial-breakdown",
+          "site": "formats",
+          "slug": "tutorial-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.tutorial.tutorial-template",
+          "site": "formats",
+          "slug": "tutorial-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.vlog.vlog-breakdown",
+          "site": "formats",
+          "slug": "vlog-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.vlog.vlog-template",
+          "site": "formats",
+          "slug": "vlog-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.wedding.wedding-breakdown",
+          "site": "formats",
+          "slug": "wedding-breakdown",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.wedding.wedding-template",
+          "site": "formats",
+          "slug": "wedding-template",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.delivery.archive",
+          "site": "post",
+          "slug": "archive",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.assets.archive-reuse",
+          "site": "post",
+          "slug": "archive-reuse",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.accessibility.audio-description",
+          "site": "post",
+          "slug": "audio-description",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.assets.backup-recovery",
+          "site": "post",
+          "slug": "backup-recovery",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.vfx.cg-integration",
+          "site": "post",
+          "slug": "cg-integration",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.vfx.cleanup",
+          "site": "post",
+          "slug": "cleanup",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.color.color-management",
+          "site": "post",
+          "slug": "color-management",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.delivery.conform-online",
+          "site": "post",
+          "slug": "conform-online",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.assets.dit-data-handoff",
+          "site": "post",
+          "slug": "dit-data-handoff",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.color.hdr",
+          "site": "post",
+          "slug": "hdr",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.color.hdr-workflow",
+          "site": "post",
+          "slug": "hdr-workflow",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.vfx.keying",
+          "site": "post",
+          "slug": "keying",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.color.lut",
+          "site": "post",
+          "slug": "lut",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.delivery.mastering",
+          "site": "post",
+          "slug": "mastering",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.accessibility.multilingual-subtitles",
+          "site": "post",
+          "slug": "multilingual-subtitles",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.editing.parallel-editing",
+          "site": "post",
+          "slug": "parallel-editing",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.delivery.platform-deliverables",
+          "site": "post",
+          "slug": "platform-deliverables",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.assets.proxy-cache",
+          "site": "post",
+          "slug": "proxy-cache",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.delivery.qc",
+          "site": "post",
+          "slug": "qc",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.vfx.rotoscoping",
+          "site": "post",
+          "slug": "rotoscoping",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.color.scopes",
+          "site": "post",
+          "slug": "scopes",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.accessibility.sdh",
+          "site": "post",
+          "slug": "sdh",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.color.secondary-correction",
+          "site": "post",
+          "slug": "secondary-correction",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.sound.sound-post-workflow",
+          "site": "post",
+          "slug": "sound-post-workflow",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.titles.title-design",
+          "site": "post",
+          "slug": "title-design",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.vfx.tracking",
+          "site": "post",
+          "slug": "tracking",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.sound.boom-operator",
+          "site": "shoot",
+          "slug": "boom-operator",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.exposure.false-color",
+          "site": "shoot",
+          "slug": "false-color",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.movement.handheld",
+          "site": "shoot",
+          "slug": "handheld",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.lighting.hard-light",
+          "site": "shoot",
+          "slug": "hard-light",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.virtual-production.led-virtual-production",
+          "site": "shoot",
+          "slug": "led-virtual-production",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.virtual-production.led-volume",
+          "site": "shoot",
+          "slug": "led-volume",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.live.live-encoding",
+          "site": "shoot",
+          "slug": "live-encoding",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.exposure.log-footage",
+          "site": "shoot",
+          "slug": "log-footage",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.lighting.mixed-light",
+          "site": "shoot",
+          "slug": "mixed-light",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.multicam.multicam-live",
+          "site": "shoot",
+          "slug": "multicam-live",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.multicam.multicam-sync",
+          "site": "shoot",
+          "slug": "multicam-sync",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.safety.permit",
+          "site": "shoot",
+          "slug": "permit",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.lighting.practical-light",
+          "site": "shoot",
+          "slug": "practical-light",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.art.prop-continuity",
+          "site": "shoot",
+          "slug": "prop-continuity",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.safety.risk-assessment",
+          "site": "shoot",
+          "slug": "risk-assessment",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.art.set-dressing",
+          "site": "shoot",
+          "slug": "set-dressing",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.directing.actor-adjustment",
+          "site": "story",
+          "slug": "actor-adjustment",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.screenplay.adaptation",
+          "site": "story",
+          "slug": "adaptation",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.storyboard.animatic-boarding",
+          "site": "story",
+          "slug": "animatic-boarding",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.storyboard.board-review",
+          "site": "story",
+          "slug": "board-review",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.directing.casting-callback",
+          "site": "story",
+          "slug": "casting-callback",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.directing.child-actors",
+          "site": "story",
+          "slug": "child-actors",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.screenplay.comedy-writing",
+          "site": "story",
+          "slug": "comedy-writing",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.directing.directing-debut",
+          "site": "story",
+          "slug": "directing-debut",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.directing.ensemble-scene",
+          "site": "story",
+          "slug": "ensemble-scene",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.storyboard.insert-shot",
+          "site": "story",
+          "slug": "insert-shot",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.screenplay.logline",
+          "site": "story",
+          "slug": "logline",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.screenplay.monologue",
+          "site": "story",
+          "slug": "monologue",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.directing.notes-to-actor",
+          "site": "story",
+          "slug": "notes-to-actor",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.story.obstacle-escalation",
+          "site": "story",
+          "slug": "obstacle-escalation",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.directing.performance-scale",
+          "site": "story",
+          "slug": "performance-scale",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.screenplay.rewrite-pass",
+          "site": "story",
+          "slug": "rewrite-pass",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.screenplay.scene-transition-writing",
+          "site": "story",
+          "slug": "scene-transition-writing",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.storyboard.sequence-board",
+          "site": "story",
+          "slug": "sequence-board",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.screenplay.short-drama-script",
+          "site": "story",
+          "slug": "short-drama-script",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.story.short-film-economy",
+          "site": "story",
+          "slug": "short-film-economy",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.story.subplot",
+          "site": "story",
+          "slug": "subplot",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "story.screenplay.subtext",
+          "site": "story",
+          "slug": "subtext",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.ai-audio-tool",
+          "site": "tools",
+          "slug": "ai-audio-tool",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.anamorphic",
+          "site": "tools",
+          "slug": "anamorphic",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.animation-software",
+          "site": "tools",
+          "slug": "animation-software",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.audio-interface",
+          "site": "tools",
+          "slug": "audio-interface",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.guide.audio-noise-fix",
+          "site": "tools",
+          "slug": "audio-noise-fix",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.boom-swing",
+          "site": "tools",
+          "slug": "boom-swing",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.guide.budget-quote",
+          "site": "tools",
+          "slug": "budget-quote",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.guide.buy-post-software",
+          "site": "tools",
+          "slug": "buy-post-software",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.camera-black-balance",
+          "site": "tools",
+          "slug": "camera-black-balance",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.cob-light",
+          "site": "tools",
+          "slug": "cob-light",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.color-checker",
+          "site": "tools",
+          "slug": "color-checker",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.guide.crew-management",
+          "site": "tools",
+          "slug": "crew-management",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.davinci-node",
+          "site": "tools",
+          "slug": "davinci-node",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.dual-system-sync",
+          "site": "tools",
+          "slug": "dual-system-sync",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.export-h264",
+          "site": "tools",
+          "slug": "export-h264",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.export-prores",
+          "site": "tools",
+          "slug": "export-prores",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.exposure-check",
+          "site": "tools",
+          "slug": "exposure-check",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.field-monitor",
+          "site": "tools",
+          "slug": "field-monitor",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.fluid-head",
+          "site": "tools",
+          "slug": "fluid-head",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.follow-focus",
+          "site": "tools",
+          "slug": "follow-focus",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.follow-focus-practice",
+          "site": "tools",
+          "slug": "follow-focus-practice",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.gimbal",
+          "site": "tools",
+          "slug": "gimbal",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.handheld-brace",
+          "site": "tools",
+          "slug": "handheld-brace",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.guide.jelly-fix",
+          "site": "tools",
+          "slug": "jelly-fix",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.lav-hidden",
+          "site": "tools",
+          "slug": "lav-hidden",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.lav-system",
+          "site": "tools",
+          "slug": "lav-system",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.led-panel",
+          "site": "tools",
+          "slug": "led-panel",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.lighting-one-light",
+          "site": "tools",
+          "slug": "lighting-one-light",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.lighting-window",
+          "site": "tools",
+          "slug": "lighting-window",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.lto-archive",
+          "site": "tools",
+          "slug": "lto-archive",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.matte-box",
+          "site": "tools",
+          "slug": "matte-box",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.nd-calculate",
+          "site": "tools",
+          "slug": "nd-calculate",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.nle-compare",
+          "site": "tools",
+          "slug": "nle-compare",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.guide.overheat-fix",
+          "site": "tools",
+          "slug": "overheat-fix",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.proxy-create",
+          "site": "tools",
+          "slug": "proxy-create",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.guide.rent-camera",
+          "site": "tools",
+          "slug": "rent-camera",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.guide.rent-lighting",
+          "site": "tools",
+          "slug": "rent-lighting",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.restore-test",
+          "site": "tools",
+          "slug": "restore-test",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.room-tone-record",
+          "site": "tools",
+          "slug": "room-tone-record",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.set-mediabay",
+          "site": "tools",
+          "slug": "set-mediabay",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.shotgun-mic",
+          "site": "tools",
+          "slug": "shotgun-mic",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.slider",
+          "site": "tools",
+          "slug": "slider",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.slider-shot",
+          "site": "tools",
+          "slug": "slider-shot",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.softbox",
+          "site": "tools",
+          "slug": "softbox",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.speedbooster",
+          "site": "tools",
+          "slug": "speedbooster",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.ssd-raid",
+          "site": "tools",
+          "slug": "ssd-raid",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.subtitle-srt",
+          "site": "tools",
+          "slug": "subtitle-srt",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.sync-multicam",
+          "site": "tools",
+          "slug": "sync-multicam",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.test.test-protocols",
+          "site": "tools",
+          "slug": "test-protocols",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.timecode",
+          "site": "tools",
+          "slug": "timecode",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.proposal.treatment",
+          "site": "tools",
+          "slug": "treatment",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.tripod",
+          "site": "tools",
+          "slug": "tripod",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.guide.used-gear-check",
+          "site": "tools",
+          "slug": "used-gear-check",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.video-assist",
+          "site": "tools",
+          "slug": "video-assist",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.tutorial.white-balance-gray",
+          "site": "tools",
+          "slug": "white-balance-gray",
+          "type": "article",
+          "priority_score": 10,
+          "status": "completed"
+        },
+        {
+          "translation_key": "tools.capability.zoom-lens",
+          "site": "tools",
+          "slug": "zoom-lens",
+          "type": "tool",
+          "priority_score": 10,
+          "status": "completed"
+        }
+      ],
+      "completed_at": "2026-11-29",
+      "verification": {
+        "pairs": 257,
+        "language_pages": 514,
+        "utility_score_min": 100,
+        "utility_all_pairs": 506,
+        "priority_after": {
+          "P2": 506
+        },
+        "browser_pages_passed": 514,
+        "browser_pages_failed": 0,
+        "template_hits": 0,
+        "en_cjk": 0,
+        "duplicate_h2": 0,
+        "thin": 0,
+        "internal_links_checked": 95976,
+        "broken_links": 0,
+        "registry_assets": 233,
+        "rendered_media_figures": 470,
+        "out_files": 7570,
+        "out_mb": 71.4,
+        "source_claim_A": 506,
+        "review_missing": 0,
+        "review_overdue": 0
+      }
     }
   ]
 }

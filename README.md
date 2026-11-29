@@ -76,9 +76,9 @@ docs/                    当前 5 份文档（无历史归档）
 | context | `context.tvcn.org` | `media-literacy` | 48 | 48 | 100 |
 | ai | `ai.tvcn.org` | `ai-video` | 8 个已升级任务页 | 58 HTML | 55 |
 
-内容合计 506 对 / 1,012 篇 Markdown；`out/` 当前 6,695 文件 / 69.1MB，9 站 sitemap 合计 1,151 条。
+内容合计 506 对 / 1,012 篇 Markdown；`out/` 当前 7,570 文件 / 71.4MB，9 站 sitemap 合计 1,151 条。
 
-实用性提升进度：已完成 249 对 Markdown 内容和 8 个 AI 任务页，共验收 514 个语言页面；P0 已清零，当前 P1 222 对、P2 284 对。十二轮提升已全部发布上线。批次与指标见 `docs/项目总结.md` 和 `generator/data/content-rollout.json`。
+实用性提升进度：本地已完成全部 506 对 Markdown 内容和 8 个 AI 任务页的双语实用性升级（十三轮，累计验收 1,020 个语言页面）；P0/P1 已清零，全部 P2。其中十二轮 249 对已发布上线，第十三批 257 对 / 514 页已改造验收并提交，尚未发布。批次与指标见 `docs/项目总结.md` 和 `generator/data/content-rollout.json`。
 
 ## 构建
 
@@ -128,7 +128,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 - `generator/audits/audit-inbound-links.mjs`：扫描 `out/`，1,012 正文页 0 孤立页；主站 46 个主题页最少 15 个子链接，0 失效。
 - `generator/audits/audit-intent-clusters.py`：20 个意图簇，96 个支撑页，0 未解决。
 - `generator/audits/media-audit.py --rendered`：233 个登记素材、470 个发布页 figure，0 错误。
-- `generator/audits/browser-batch-check.py`：累计 514/514 语言页面通过（第十二批 48/48）；额外检查 SVG 渲染失败、资源 404、计算器占位、初始化输出与英文计算器中文残留。
+- `generator/audits/browser-batch-check.py`：累计 1,020/1,020 语言页面通过（第十二批 48/48、第十三批 514/514）；额外检查 SVG 渲染失败、资源 404、计算器占位、初始化输出与英文计算器中文残留。
 - 页面结构检查：1,012 篇正文没有重复 H2（2026-11-27 修完 47 页的历史重复段）。
 - 移动端/桌面烟测：390 与 1280 宽无横向溢出，页头/页脚/底栏齐全。
 
@@ -150,7 +150,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 - `docs/内容运营手册.md`：来源分级、经验说明、篇幅门槛、发布前检查
 - `docs/UI规范.md`：外壳、导航、宽度轨、设计令牌
 
-9 站首版于 2026-11-27 发布，2026-11-29 完成十二轮共 249 对 Markdown 内容和 8 个 AI 任务页的双语实用性提升并发布更新，共验收 514 个语言页面；P0 已清零。发布后 Pages 全部 `built`，9 个首页 200，sitemap 计数与本地一致。线上 HEAD：main `35eecff`、story `9f81909`、shoot `2cf4480`、post `08b092f`、ai `585f23c`、animation `34e9187`、formats `1915b86`、tools `40633cc`、context `1902ab0`；源仓库 `video-site-kit`、`video-production-handbook` 已推送到远端，与本地一致。
+9 站首版于 2026-11-27 发布，2026-11-29 完成十三轮共 506 对 Markdown 内容和 8 个 AI 任务页的双语实用性提升；P0/P1 已清零，十三批全部达标。线上仍为第十二批（249 对 / 514 页），第十三批 257 对 / 514 页已在本地完成改造与验收并提交，尚未发布。发布后 Pages 全部 `built`，9 个首页 200，sitemap 计数与本地一致。线上 HEAD：main `35eecff`、story `9f81909`、shoot `2cf4480`、post `08b092f`、ai `585f23c`、animation `34e9187`、formats `1915b86`、tools `40633cc`、context `1902ab0`；源仓库 `video-site-kit`、`video-production-handbook` 已推送到远端，与本地一致。
 
 ## 许可
 
