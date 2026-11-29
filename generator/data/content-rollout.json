@@ -1897,6 +1897,259 @@
         "out_files": 6615,
         "out_mb": 68.7
       }
+    },
+    {
+      "id": "batch-12",
+      "status": "completed",
+      "started_at": "2026-11-29",
+      "scope": "按启发式 priority_score 从 P1 待办池降序取前 24 对（76–71 分档），覆盖 path/article/template 三类，跨 main/animation/context/formats/post/shoot 六站；统一改造为可执行、可决策、可验收的双语工作手册结构。",
+      "planning_basis": {
+        "source_audit": "generator/audits/content-utility-20261128.json",
+        "audited_at": "2026-11-28",
+        "selection_rule": "priority = P1, sort by -priority_score then site then slug, take top 24",
+        "pool_size": 246,
+        "score_range": [
+          76,
+          71
+        ],
+        "completed_pairs_excluded": 225
+      },
+      "articles": [
+        {
+          "translation_key": "main.path.path-live-film",
+          "site": "main",
+          "slug": "path-live-film",
+          "priority_score": 76,
+          "score_avg": 45,
+          "focus": "补适用条件/代入案例/决策表/失败修复，14 天路径的起止条件与每阶段交付物",
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.path.path-story",
+          "site": "main",
+          "slug": "path-story",
+          "priority_score": 76,
+          "score_avg": 45,
+          "focus": "补适用条件/代入案例/决策表/失败修复，故事到分镜的任务链",
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.path.path-career",
+          "site": "main",
+          "slug": "path-career",
+          "priority_score": 74,
+          "score_avg": 48,
+          "focus": "补适用条件/代入案例/决策表/失败修复，接单路径与报价风险",
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.path.path-distribution",
+          "site": "main",
+          "slug": "path-distribution",
+          "priority_score": 74,
+          "score_avg": 48,
+          "focus": "补适用条件/代入案例/决策表/失败修复，发布与运营决策",
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.3d.blockout",
+          "site": "animation",
+          "slug": "blockout",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，比例与机位",
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.deep-motion-graphics",
+          "site": "animation",
+          "slug": "deep-motion-graphics",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，动效语法系统",
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.3d.rigging",
+          "site": "animation",
+          "slug": "rigging",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，关节绑定",
+          "status": "completed"
+        },
+        {
+          "translation_key": "animation.principles.weight",
+          "site": "animation",
+          "slug": "weight",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，落地加速度",
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.deep-archive-ethics",
+          "site": "context",
+          "slug": "deep-archive-ethics",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，修复删改署名决策",
+          "status": "completed"
+        },
+        {
+          "translation_key": "context.deep-platform-history",
+          "site": "context",
+          "slug": "deep-platform-history",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，频道到推荐流的判断",
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.deep-real-estate-video",
+          "site": "formats",
+          "slug": "deep-real-estate-video",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，户型动线",
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.fashion.fashion-beauty-video-breakdown",
+          "site": "formats",
+          "slug": "fashion-beauty-video-breakdown",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/步骤/完整例子，时尚美妆拉片六段",
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.food.food-video-breakdown",
+          "site": "formats",
+          "slug": "food-video-breakdown",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/步骤/完整例子，美食桌面拉片六段",
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.news.news-structure",
+          "site": "formats",
+          "slug": "news-structure",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，现场与核实顺序",
+          "status": "completed"
+        },
+        {
+          "translation_key": "formats.wedding.wedding-structure",
+          "site": "formats",
+          "slug": "wedding-structure",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，仪式与风格",
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.deep-budget-control",
+          "site": "main",
+          "slug": "deep-budget-control",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，报价预留超支",
+          "status": "completed"
+        },
+        {
+          "translation_key": "main.method.method-quote-low",
+          "site": "main",
+          "slug": "method-quote-low",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/失败修复/可复用产出，三档报价单",
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.deep-dialogue-edit",
+          "site": "post",
+          "slug": "deep-dialogue-edit",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，对白停顿",
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.editing.fine-cut",
+          "site": "post",
+          "slug": "fine-cut",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，细剪修边",
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.sound.foley",
+          "site": "post",
+          "slug": "foley",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，脚步衣物门把拟音",
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.sound.music-editing",
+          "site": "post",
+          "slug": "music-editing",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，配乐跟动作",
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.color.primary-correction",
+          "site": "post",
+          "slug": "primary-correction",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，曝光与白平衡",
+          "status": "completed"
+        },
+        {
+          "translation_key": "post.editing.proxy-workflow",
+          "site": "post",
+          "slug": "proxy-workflow",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，代理剪辑流程",
+          "status": "completed"
+        },
+        {
+          "translation_key": "shoot.blocking.blocking",
+          "site": "shoot",
+          "slug": "blocking",
+          "priority_score": 71,
+          "score_avg": 45,
+          "focus": "补任务结论/适用条件/完整例子/决策表/可复用产出，走位身体语言",
+          "status": "completed"
+        }
+      ],
+      "completed_at": "2026-11-29",
+      "verification": {
+        "pairs": 24,
+        "language_pages": 48,
+        "utility_score_min": 100,
+        "browser_pages_passed": 48,
+        "browser_pages_failed": 0,
+        "template_hits": 0,
+        "en_cjk": 0,
+        "duplicate_h2": 0,
+        "thin": 0,
+        "internal_links_checked": 93152,
+        "broken_links": 0,
+        "registry_assets": 233,
+        "rendered_media_figures": 470,
+        "out_files": 6695,
+        "out_mb": 69.1
+      }
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 - 最后更新：2026-11-29
 - 交接对象：下一支接手 TVCN 的 AI / 工程 / 内容团队
-- 当前结论：首版已发布；十一轮提升（225 对 / 466 语言页面）已全部发布到 9 站并通过核验，P0 已清零；两个源仓库也已推送，远端与本地一致。
+- 当前结论：首版已发布；十一轮提升（225 对 / 466 语言页面）已发布到 9 站并通过核验；第十二批 24 对 / 48 页已在本地完成改造与验收并提交，尚未发布。P0 已清零；两个源仓库远端与本地一致。
 - 配套阅读：`README.md`、`docs/项目总结.md`、`docs/部署与密钥.md`、`docs/内容运营手册.md`、`docs/UI规范.md`。
 
 > 第一天只读核对，不要改内容，不要推 GitHub。当前工作区干净、站点已发布、两仓已推送；不要 reset、clean、checkout 或覆盖现有工作区。
@@ -10,8 +10,8 @@
 ## 0. 先记住 12 件事
 
 1. **规模**：506 对中英 Markdown = 1,012 篇；150 对深读；22 主题 / 46 页；100 条术语；9 条路径。
-2. **本地进度**：已完成 225 对 Markdown 内容和 8 个 AI 任务页的双语实用性升级，共验收 466 个语言页面，两仓工作区干净并已推送。
-3. **线上进度**：2026-11-29 已按 canary → 全量顺序发布九站至第十一批，Pages 全部 `built`、9 站首页 200、sitemap 与本地一致；两个源仓库远端与本地 HEAD 一致。
+2. **本地进度**：已完成 249 对 Markdown 内容和 8 个 AI 任务页的双语实用性升级，共验收 514 个语言页面；第十二批已提交，两仓工作区干净。
+3. **线上进度**：2026-11-29 已按 canary → 全量顺序发布九站至第十一批，Pages 全部 `built`、9 站首页 200、sitemap 与本地一致；第十二批尚未发布。
 4. **一篇文章只属于一个站**，以 `article.site` 为唯一归属。
 5. **正文只有一个来源**：`content/<site>/<zh|en>/<slug>.md`；AI 站源文件在 `generator/ai6/content/`。
 6. **canonical 自指**：每站文章 canonical 指向本站域名。
@@ -30,7 +30,7 @@
 506 对 / 1,012 篇 / 150 对深读
 main 77 / story 48 / shoot 50 / post 54
 animation 40 / formats 64 / tools 125 / context 48
-已完成实用性改造 225 对 / 450 个语言页面
+已完成实用性改造 249 对 / 498 个语言页面（线上 225 对 / 450 页）
 AI 站 29 中文页面 + 22 英文页面（均含首页）
 out/ 6,615 files / 68.7MB
 ```
@@ -56,8 +56,8 @@ registry_assets 233
 registered_figures 454
 rendered_figures 470
 media errors 0 / warnings 0
-browser pages 466 / passed 466
-internal links/assets 92,871 / broken 0
+browser pages 514 / passed 514
+internal links/assets 93,152 / broken 0
 intent clusters 20 / unresolved 0
 ```
 
@@ -281,7 +281,7 @@ SITE CHECKS OK
 LINK CHECKS OK
 TOTAL articles 1012 compat 1026 orphan 0
 intent clusters unresolved 0
-OUT: 6615 files, 68.7 MB
+OUT: 6695 files, 69.1 MB
 ```
 
 文件数会随内容增加而变化，以实际输出为准。
@@ -395,7 +395,7 @@ python generator\audits\browser-batch-check.py --batch-id batch-03-ai --base-url
 | `python generator/audits/audit-intent-clusters.py` | 20 个意图簇 | 0 未解决 |
 | `python generator/audits/media-audit.py --rendered` | 媒体权利与渲染 | 233 素材、470 figure、0 错误 |
 | `python generator/ai6/qa_site.py` | AI 站 | 58 HTML / 55 sitemap / 0 失败 |
-| `python generator/audits/browser-batch-check.py` | 批次浏览器验收 | 本轮累计 466/466；batch-11 52/52 |
+| `python generator/audits/browser-batch-check.py` | 批次浏览器验收 | 累计 514/514；batch-11 52/52、batch-12 48/48 |
 
 来源编号以 `content/SOURCES.md` 为内容仓真源；新增来源必须同时检查 `generator/audits/data/source-registry-20261126.json`，不能只改一处。S85 已分配给官方《人工智能生成合成内容标识办法》，S84 仍属 Manhattan Theatre Club。`no_external=9` 是九篇不依赖外部来源的经验页（光比、场景空间、打板连续性、屏幕尺寸、器材保险、HDR 监视器验收、预算预备金、勘景和拍摄顺序），`deep_no_external=2` 是两篇深读经验页，均属预期；sourced 页缺块或来源 ID 缺失仍是阻断。
 
@@ -410,7 +410,7 @@ python generator\audits\browser-batch-check.py --batch-id batch-03-ai --base-url
 **P1**
 
 4. P0 已清零；`batch-11` 26 对工具页/文章/素养页已发布，下一批从 246 对 P1 中规划。
-5. 未做 9 站所有页面全量视觉截图回归，只完成本轮 466 个改造页面。
+5. 未做 9 站所有页面全量视觉截图回归，只完成本轮 514 个改造页面。
 6. `generator/data/editorial-*.mjs` 仍有旧增量文案，新内容不要再写进去。
 7. 部分脚本硬编码项目根目录，换机器时需要调整。
 8. `deploy/` Git 历史约 160MB，可评估压缩。
@@ -519,4 +519,4 @@ git -C deploy\main status --porcelain
 
 ## 15. 一句话交接
 
-**首版已上线，十一轮提升（225 对 / 466 语言页面）已全部发布到 9 站并通过核验，P0 已清零，两个源仓库也已推送到远端；正文与 AI 内容都有统一模板、媒体台账、审计和浏览器验收。下一步从 246 对 P1 中规划第十二批，不要返工为无目的的扩量。**
+**首版已上线，十一轮提升（225 对 / 466 语言页面）已发布到 9 站并通过核验；第十二批 24 对 / 48 页已在本地完成改造与验收并提交、待发布。P0 已清零，两个源仓库远端与本地一致；正文与 AI 内容都有统一模板、媒体台账、审计和浏览器验收。下一步先发布第十二批，再从 222 对 P1 中规划第十三批，不要返工为无目的的扩量。**

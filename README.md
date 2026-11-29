@@ -76,9 +76,9 @@ docs/                    当前 5 份文档（无历史归档）
 | context | `context.tvcn.org` | `media-literacy` | 48 | 48 | 100 |
 | ai | `ai.tvcn.org` | `ai-video` | 8 个已升级任务页 | 58 HTML | 55 |
 
-内容合计 506 对 / 1,012 篇 Markdown；`out/` 当前 6,615 文件 / 68.7MB，9 站 sitemap 合计 1,151 条。
+内容合计 506 对 / 1,012 篇 Markdown；`out/` 当前 6,695 文件 / 69.1MB，9 站 sitemap 合计 1,151 条。
 
-实用性提升进度：已完成 225 对 Markdown 内容和 8 个 AI 任务页，共验收 466 个语言页面；P0 已清零，当前 P1 246 对、P2 260 对。批次与指标见 `docs/项目总结.md` 和 `generator/data/content-rollout.json`。
+实用性提升进度：本地已完成 249 对 Markdown 内容和 8 个 AI 任务页，共验收 514 个语言页面（其中第十二批 24 对 / 48 页已改造提交、尚未发布）；P0 已清零，当前 P1 222 对、P2 284 对。线上仍为第十一批（225 对 / 466 页）。批次与指标见 `docs/项目总结.md` 和 `generator/data/content-rollout.json`。
 
 ## 构建
 
@@ -118,7 +118,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 ## QA 基线
 
 - `qa-sites.mjs`：每站文章归属、canonical、sitemap、搜索索引、资源缺失、跨站链接。
-- `qa-links.mjs`：全站内链与资源，当前 92,871 条，0 broken。
+- `qa-links.mjs`：全站内链与资源，当前 93,152 条，0 broken。
 - `qa-sites.mjs` 当前输出：8 个内容站 + AI 站全部通过。
 - `generator/audits/content-quality-audit.py`：506 对 476 A + 30 S，0 缺陷；AI 57 页 53 A + 4 S。
 - `generator/audits/source-claim-audit-20261126.py`：506 对 A；347 sourced + 159 experience。
@@ -128,7 +128,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 - `generator/audits/audit-inbound-links.mjs`：扫描 `out/`，1,012 正文页 0 孤立页；主站 46 个主题页最少 15 个子链接，0 失效。
 - `generator/audits/audit-intent-clusters.py`：20 个意图簇，96 个支撑页，0 未解决。
 - `generator/audits/media-audit.py --rendered`：233 个登记素材、470 个发布页 figure，0 错误。
-- `generator/audits/browser-batch-check.py`：本轮 466/466 语言页面通过；额外检查 SVG 渲染失败、资源 404、计算器占位、初始化输出与英文计算器中文残留。
+- `generator/audits/browser-batch-check.py`：累计 514/514 语言页面通过（第十二批 48/48）；额外检查 SVG 渲染失败、资源 404、计算器占位、初始化输出与英文计算器中文残留。
 - 页面结构检查：1,012 篇正文没有重复 H2（2026-11-27 修完 47 页的历史重复段）。
 - 移动端/桌面烟测：390 与 1280 宽无横向溢出，页头/页脚/底栏齐全。
 
@@ -150,7 +150,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 - `docs/内容运营手册.md`：来源分级、经验说明、篇幅门槛、发布前检查
 - `docs/UI规范.md`：外壳、导航、宽度轨、设计令牌
 
-9 站首版于 2026-11-27 发布，2026-11-29 完成十一轮共 225 对 Markdown 内容和 8 个 AI 任务页的双语实用性提升并发布更新，共验收 466 个语言页面；P0 已清零。发布后 Pages 全部 `built`，9 个首页 200，sitemap 计数与本地一致。线上 HEAD：main `0719abd`、story `219d022`、shoot `1aeb722`、post `7637d18`、ai `585f23c`、animation `0f7afe2`、formats `4329734`、tools `767c1a4`、context `c404f9c`；源仓库 `video-site-kit`、`video-production-handbook` 已推送到远端，与本地一致。
+9 站首版于 2026-11-27 发布，2026-11-29 完成十一轮共 225 对 Markdown 内容和 8 个 AI 任务页的双语实用性提升并发布更新，共验收 466 个语言页面；P0 已清零。第十二批 24 对 / 48 页已在本地完成改造与验收并提交，尚未发布。发布后 Pages 全部 `built`，9 个首页 200，sitemap 计数与本地一致。线上 HEAD：main `0719abd`、story `219d022`、shoot `1aeb722`、post `7637d18`、ai `585f23c`、animation `0f7afe2`、formats `4329734`、tools `767c1a4`、context `c404f9c`；源仓库 `video-site-kit`、`video-production-handbook` 已推送到远端，与本地一致。
 
 ## 许可
 

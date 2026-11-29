@@ -38,7 +38,12 @@ SOURCES_END = "<!-- SOURCES_END -->"
 
 
 def render(md_text: str) -> str:
-    return markdown.markdown(md_text, extensions=["extra", "sane_lists"])
+    html = markdown.markdown(md_text, extensions=["extra", "sane_lists"])
+    # Markdown tables are emitted as bare <table>. Wrap them so wide tables
+    # scroll horizontally on narrow screens instead of overflowing the page.
+    html = re.sub(r"<table>", '<div class="table-scroll"><table class="data-table">', html)
+    html = html.replace("</table>", "</table></div>")
+    return html
 
 
 def split_body(text: str) -> tuple[str, str]:

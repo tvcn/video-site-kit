@@ -3,13 +3,13 @@
     "audited_at": "2026-11-28",
     "pairs": 506,
     "priority_counts": {
-      "P1": 246,
-      "P2": 260
+      "P1": 222,
+      "P2": 284
     },
     "score_bands": {
-      "40-59": 206,
+      "40-59": 182,
       "60-79": 73,
-      "80-100": 227
+      "80-100": 251
     },
     "template_pairs": 0,
     "english_cjk_pairs": 0,
@@ -18,960 +18,6 @@
     "note": "Heuristic inventory for prioritisation only; it does not prove editorial usefulness or replace review."
   },
   "items": [
-    {
-      "translation_key": "main.path.path-live-film",
-      "site": "main",
-      "type": "path",
-      "slug": "path-live-film",
-      "title_zh": "14 天真人短片",
-      "score_zh": 55,
-      "score_en": 35,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 76,
-      "missing_zh": [
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1153,
-      "words_en": 715,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "main/zh/path-live-film.md",
-        "en": "main/en/path-live-film.md"
-      }
-    },
-    {
-      "translation_key": "main.path.path-story",
-      "site": "main",
-      "type": "path",
-      "slug": "path-story",
-      "title_zh": "故事、编剧与分镜",
-      "score_zh": 55,
-      "score_en": 35,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 76,
-      "missing_zh": [
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1061,
-      "words_en": 697,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "main/zh/path-story.md",
-        "en": "main/en/path-story.md"
-      }
-    },
-    {
-      "translation_key": "main.path.path-career",
-      "site": "main",
-      "type": "path",
-      "slug": "path-career",
-      "title_zh": "职业与接单",
-      "score_zh": 55,
-      "score_en": 40,
-      "score_avg": 48,
-      "priority": "P1",
-      "priority_score": 74,
-      "missing_zh": [
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1162,
-      "words_en": 686,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "main/zh/path-career.md",
-        "en": "main/en/path-career.md"
-      }
-    },
-    {
-      "translation_key": "main.path.path-distribution",
-      "site": "main",
-      "type": "path",
-      "slug": "path-distribution",
-      "title_zh": "发布与运营",
-      "score_zh": 55,
-      "score_en": 40,
-      "score_avg": 48,
-      "priority": "P1",
-      "priority_score": 74,
-      "missing_zh": [
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "failure_fix"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1118,
-      "words_en": 746,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "main/zh/path-distribution.md",
-        "en": "main/en/path-distribution.md"
-      }
-    },
-    {
-      "translation_key": "animation.3d.blockout",
-      "site": "animation",
-      "type": "article",
-      "slug": "blockout",
-      "title_zh": "Blockout：先定比例和机位",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1349,
-      "words_en": 929,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "animation/zh/blockout.md",
-        "en": "animation/en/blockout.md"
-      }
-    },
-    {
-      "translation_key": "animation.deep-motion-graphics",
-      "site": "animation",
-      "type": "article",
-      "slug": "deep-motion-graphics",
-      "title_zh": "动效系统：从一条线到一套语法",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1382,
-      "words_en": 964,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "animation/zh/deep-motion-graphics.md",
-        "en": "animation/en/deep-motion-graphics.md"
-      }
-    },
-    {
-      "translation_key": "animation.3d.rigging",
-      "site": "animation",
-      "type": "article",
-      "slug": "rigging",
-      "title_zh": "绑定：让关节能转",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1307,
-      "words_en": 852,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "animation/zh/rigging.md",
-        "en": "animation/en/rigging.md"
-      }
-    },
-    {
-      "translation_key": "animation.principles.weight",
-      "site": "animation",
-      "type": "article",
-      "slug": "weight",
-      "title_zh": "重量：落地的加速度",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1195,
-      "words_en": 842,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "animation/zh/weight.md",
-        "en": "animation/en/weight.md"
-      }
-    },
-    {
-      "translation_key": "context.deep-archive-ethics",
-      "site": "context",
-      "type": "article",
-      "slug": "deep-archive-ethics",
-      "title_zh": "档案伦理：修复、删改与署名",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1510,
-      "words_en": 966,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/deep-archive-ethics.md",
-        "en": "context/en/deep-archive-ethics.md"
-      }
-    },
-    {
-      "translation_key": "context.deep-platform-history",
-      "site": "context",
-      "type": "article",
-      "slug": "deep-platform-history",
-      "title_zh": "平台史：从频道到推荐流",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1481,
-      "words_en": 1040,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "context/zh/deep-platform-history.md",
-        "en": "context/en/deep-platform-history.md"
-      }
-    },
-    {
-      "translation_key": "formats.deep-real-estate-video",
-      "site": "formats",
-      "type": "article",
-      "slug": "deep-real-estate-video",
-      "title_zh": "房产空间：把户型拍成动线",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1377,
-      "words_en": 927,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "formats/zh/deep-real-estate-video.md",
-        "en": "formats/en/deep-real-estate-video.md"
-      }
-    },
-    {
-      "translation_key": "formats.fashion.fashion-beauty-video-breakdown",
-      "site": "formats",
-      "type": "article",
-      "slug": "fashion-beauty-video-breakdown",
-      "title_zh": "时尚美妆拉片：六个段落怎么落地",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1348,
-      "words_en": 872,
-      "tables_zh": 1,
-      "tables_en": 1,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "formats/zh/fashion-beauty-video-breakdown.md",
-        "en": "formats/en/fashion-beauty-video-breakdown.md"
-      }
-    },
-    {
-      "translation_key": "formats.food.food-video-breakdown",
-      "site": "formats",
-      "type": "article",
-      "slug": "food-video-breakdown",
-      "title_zh": "美食桌面拉片：六个段落怎么落地",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "steps",
-        "worked_example"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1314,
-      "words_en": 861,
-      "tables_zh": 1,
-      "tables_en": 1,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "formats/zh/food-video-breakdown.md",
-        "en": "formats/en/food-video-breakdown.md"
-      }
-    },
-    {
-      "translation_key": "formats.news.news-structure",
-      "site": "formats",
-      "type": "article",
-      "slug": "news-structure",
-      "title_zh": "新闻结构：先给现场，再给核实",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1301,
-      "words_en": 880,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "formats/zh/news-structure.md",
-        "en": "formats/en/news-structure.md"
-      }
-    },
-    {
-      "translation_key": "formats.wedding.wedding-structure",
-      "site": "formats",
-      "type": "article",
-      "slug": "wedding-structure",
-      "title_zh": "婚礼片结构：先保仪式，再谈风格",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1381,
-      "words_en": 927,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "formats/zh/wedding-structure.md",
-        "en": "formats/en/wedding-structure.md"
-      }
-    },
-    {
-      "translation_key": "main.deep-budget-control",
-      "site": "main",
-      "type": "article",
-      "slug": "deep-budget-control",
-      "title_zh": "预算控制：报价、预留与超支",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1481,
-      "words_en": 1027,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "main/zh/deep-budget-control.md",
-        "en": "main/en/deep-budget-control.md"
-      }
-    },
-    {
-      "translation_key": "main.method.method-quote-low",
-      "site": "main",
-      "type": "template",
-      "slug": "method-quote-low",
-      "title_zh": "报价太低",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "failure_fix",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1726,
-      "words_en": 1223,
-      "tables_zh": 1,
-      "tables_en": 1,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "main/zh/method-quote-low.md",
-        "en": "main/en/method-quote-low.md"
-      }
-    },
-    {
-      "translation_key": "post.deep-dialogue-edit",
-      "site": "post",
-      "type": "article",
-      "slug": "deep-dialogue-edit",
-      "title_zh": "对白剪辑：让停顿说话",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1394,
-      "words_en": 977,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "post/zh/deep-dialogue-edit.md",
-        "en": "post/en/deep-dialogue-edit.md"
-      }
-    },
-    {
-      "translation_key": "post.editing.fine-cut",
-      "site": "post",
-      "type": "article",
-      "slug": "fine-cut",
-      "title_zh": "细剪：把粗剪的毛边修掉",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1403,
-      "words_en": 965,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "post/zh/fine-cut.md",
-        "en": "post/en/fine-cut.md"
-      }
-    },
-    {
-      "translation_key": "post.sound.foley",
-      "site": "post",
-      "type": "article",
-      "slug": "foley",
-      "title_zh": "Foley：脚步、衣服、门把手",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1387,
-      "words_en": 978,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "post/zh/foley.md",
-        "en": "post/en/foley.md"
-      }
-    },
-    {
-      "translation_key": "post.sound.music-editing",
-      "site": "post",
-      "type": "article",
-      "slug": "music-editing",
-      "title_zh": "配乐剪辑：让音乐跟着动作",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1288,
-      "words_en": 953,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "post/zh/music-editing.md",
-        "en": "post/en/music-editing.md"
-      }
-    },
-    {
-      "translation_key": "post.color.primary-correction",
-      "site": "post",
-      "type": "article",
-      "slug": "primary-correction",
-      "title_zh": "一级校正：曝光与白平衡",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1351,
-      "words_en": 971,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "post/zh/primary-correction.md",
-        "en": "post/en/primary-correction.md"
-      }
-    },
-    {
-      "translation_key": "post.editing.proxy-workflow",
-      "site": "post",
-      "type": "article",
-      "slug": "proxy-workflow",
-      "title_zh": "代理流程：先能剪，再谈画质",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1365,
-      "words_en": 916,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "post/zh/proxy-workflow.md",
-        "en": "post/en/proxy-workflow.md"
-      }
-    },
-    {
-      "translation_key": "shoot.blocking.blocking",
-      "site": "shoot",
-      "type": "article",
-      "slug": "blocking",
-      "title_zh": "走位：让人用身体说话",
-      "score_zh": 45,
-      "score_en": 45,
-      "score_avg": 45,
-      "priority": "P1",
-      "priority_score": 71,
-      "missing_zh": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "missing_en": [
-        "task",
-        "conditions",
-        "worked_example",
-        "decision_table",
-        "reusable_output"
-      ],
-      "template_hits": [],
-      "en_cjk": 0,
-      "duplicate_h2": 0,
-      "thin": false,
-      "words_zh": 1472,
-      "words_en": 991,
-      "tables_zh": 0,
-      "tables_en": 0,
-      "media_ids_zh": [],
-      "media_ids_en": [],
-      "files": {
-        "zh": "shoot/zh/blocking.md",
-        "en": "shoot/en/blocking.md"
-      }
-    },
     {
       "translation_key": "shoot.coverage.coverage",
       "site": "shoot",
@@ -10545,6 +9591,62 @@
       }
     },
     {
+      "translation_key": "main.path.path-career",
+      "site": "main",
+      "type": "path",
+      "slug": "path-career",
+      "title_zh": "职业与接单",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2072,
+      "words_en": 1222,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "main/zh/path-career.md",
+        "en": "main/en/path-career.md"
+      }
+    },
+    {
+      "translation_key": "main.path.path-distribution",
+      "site": "main",
+      "type": "path",
+      "slug": "path-distribution",
+      "title_zh": "发布与运营",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2099,
+      "words_en": 1287,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "main/zh/path-distribution.md",
+        "en": "main/en/path-distribution.md"
+      }
+    },
+    {
       "translation_key": "main.path.path-history",
       "site": "main",
       "type": "path",
@@ -10609,6 +9711,34 @@
       }
     },
     {
+      "translation_key": "main.path.path-live-film",
+      "site": "main",
+      "type": "path",
+      "slug": "path-live-film",
+      "title_zh": "14 天真人短片",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2108,
+      "words_en": 1315,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "main/zh/path-live-film.md",
+        "en": "main/en/path-live-film.md"
+      }
+    },
+    {
       "translation_key": "main.path.path-post",
       "site": "main",
       "type": "path",
@@ -10670,6 +9800,34 @@
       "files": {
         "zh": "main/zh/path-producing.md",
         "en": "main/en/path-producing.md"
+      }
+    },
+    {
+      "translation_key": "main.path.path-story",
+      "site": "main",
+      "type": "path",
+      "slug": "path-story",
+      "title_zh": "故事、编剧与分镜",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2021,
+      "words_en": 1280,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "main/zh/path-story.md",
+        "en": "main/en/path-story.md"
       }
     },
     {
@@ -11274,6 +10432,34 @@
       }
     },
     {
+      "translation_key": "animation.3d.blockout",
+      "site": "animation",
+      "type": "article",
+      "slug": "blockout",
+      "title_zh": "Blockout：先定比例和机位",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1897,
+      "words_en": 1277,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "animation/zh/blockout.md",
+        "en": "animation/en/blockout.md"
+      }
+    },
+    {
       "translation_key": "animation.deep.deep-2d-layer-depth",
       "site": "animation",
       "type": "article",
@@ -11466,6 +10652,34 @@
       }
     },
     {
+      "translation_key": "animation.deep-motion-graphics",
+      "site": "animation",
+      "type": "article",
+      "slug": "deep-motion-graphics",
+      "title_zh": "动效系统：从一条线到一套语法",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2095,
+      "words_en": 1393,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "animation/zh/deep-motion-graphics.md",
+        "en": "animation/en/deep-motion-graphics.md"
+      }
+    },
+    {
       "translation_key": "animation.deep.deep-render-budget",
       "site": "animation",
       "type": "article",
@@ -11530,6 +10744,34 @@
       }
     },
     {
+      "translation_key": "animation.3d.rigging",
+      "site": "animation",
+      "type": "article",
+      "slug": "rigging",
+      "title_zh": "绑定：让关节能转",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1881,
+      "words_en": 1184,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "animation/zh/rigging.md",
+        "en": "animation/en/rigging.md"
+      }
+    },
+    {
       "translation_key": "animation.stop-motion.stop-motion",
       "site": "animation",
       "type": "article",
@@ -11559,6 +10801,34 @@
       "files": {
         "zh": "animation/zh/stop-motion/stop-motion.md",
         "en": "animation/en/stop-motion/stop-motion.md"
+      }
+    },
+    {
+      "translation_key": "animation.principles.weight",
+      "site": "animation",
+      "type": "article",
+      "slug": "weight",
+      "title_zh": "重量：落地的加速度",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1741,
+      "words_en": 1176,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "animation/zh/weight.md",
+        "en": "animation/en/weight.md"
       }
     },
     {
@@ -11690,6 +10960,34 @@
       }
     },
     {
+      "translation_key": "context.deep-archive-ethics",
+      "site": "context",
+      "type": "article",
+      "slug": "deep-archive-ethics",
+      "title_zh": "档案伦理：修复、删改与署名",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2241,
+      "words_en": 1389,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "context/zh/deep-archive-ethics.md",
+        "en": "context/en/deep-archive-ethics.md"
+      }
+    },
+    {
       "translation_key": "context.deep.deep-copyright-chain",
       "site": "context",
       "type": "article",
@@ -11783,6 +11081,34 @@
       "files": {
         "zh": "context/zh/deep-media-literacy.md",
         "en": "context/en/deep-media-literacy.md"
+      }
+    },
+    {
+      "translation_key": "context.deep-platform-history",
+      "site": "context",
+      "type": "article",
+      "slug": "deep-platform-history",
+      "title_zh": "平台史：从频道到推荐流",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2207,
+      "words_en": 1479,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "context/zh/deep-platform-history.md",
+        "en": "context/en/deep-platform-history.md"
       }
     },
     {
@@ -11946,6 +11272,34 @@
       }
     },
     {
+      "translation_key": "formats.deep-real-estate-video",
+      "site": "formats",
+      "type": "article",
+      "slug": "deep-real-estate-video",
+      "title_zh": "房产空间：把户型拍成动线",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2103,
+      "words_en": 1355,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "formats/zh/deep-real-estate-video.md",
+        "en": "formats/en/deep-real-estate-video.md"
+      }
+    },
+    {
       "translation_key": "formats.deep.deep-short-drama",
       "site": "formats",
       "type": "article",
@@ -12010,6 +11364,62 @@
       }
     },
     {
+      "translation_key": "formats.fashion.fashion-beauty-video-breakdown",
+      "site": "formats",
+      "type": "article",
+      "slug": "fashion-beauty-video-breakdown",
+      "title_zh": "时尚美妆拉片：六个段落怎么落地",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2608,
+      "words_en": 1689,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "formats/zh/fashion-beauty-video-breakdown.md",
+        "en": "formats/en/fashion-beauty-video-breakdown.md"
+      }
+    },
+    {
+      "translation_key": "formats.food.food-video-breakdown",
+      "site": "formats",
+      "type": "article",
+      "slug": "food-video-breakdown",
+      "title_zh": "美食桌面拉片：六个段落怎么落地",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2538,
+      "words_en": 1657,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "formats/zh/food-video-breakdown.md",
+        "en": "formats/en/food-video-breakdown.md"
+      }
+    },
+    {
       "translation_key": "formats.interview.interview-structure",
       "site": "formats",
       "type": "article",
@@ -12039,6 +11449,34 @@
       "files": {
         "zh": "formats/zh/interview-structure.md",
         "en": "formats/en/interview-structure.md"
+      }
+    },
+    {
+      "translation_key": "formats.news.news-structure",
+      "site": "formats",
+      "type": "article",
+      "slug": "news-structure",
+      "title_zh": "新闻结构：先给现场，再给核实",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1882,
+      "words_en": 1221,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "formats/zh/news-structure.md",
+        "en": "formats/en/news-structure.md"
       }
     },
     {
@@ -12170,6 +11608,62 @@
       }
     },
     {
+      "translation_key": "formats.wedding.wedding-structure",
+      "site": "formats",
+      "type": "article",
+      "slug": "wedding-structure",
+      "title_zh": "婚礼片结构：先保仪式，再谈风格",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2010,
+      "words_en": 1286,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "formats/zh/wedding-structure.md",
+        "en": "formats/en/wedding-structure.md"
+      }
+    },
+    {
+      "translation_key": "main.deep-budget-control",
+      "site": "main",
+      "type": "article",
+      "slug": "deep-budget-control",
+      "title_zh": "预算控制：报价、预留与超支",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2186,
+      "words_en": 1433,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "main/zh/deep-budget-control.md",
+        "en": "main/en/deep-budget-control.md"
+      }
+    },
+    {
       "translation_key": "main.deep.deep-client-career",
       "site": "main",
       "type": "article",
@@ -12266,6 +11760,34 @@
       }
     },
     {
+      "translation_key": "main.method.method-quote-low",
+      "site": "main",
+      "type": "template",
+      "slug": "method-quote-low",
+      "title_zh": "报价太低",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2335,
+      "words_en": 1808,
+      "tables_zh": 4,
+      "tables_en": 4,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "main/zh/method-quote-low.md",
+        "en": "main/en/method-quote-low.md"
+      }
+    },
+    {
       "translation_key": "main.method.method-shoot-alone",
       "site": "main",
       "type": "template",
@@ -12359,6 +11881,34 @@
       "files": {
         "zh": "post/zh/deep-color-pipeline.md",
         "en": "post/en/deep-color-pipeline.md"
+      }
+    },
+    {
+      "translation_key": "post.deep-dialogue-edit",
+      "site": "post",
+      "type": "article",
+      "slug": "deep-dialogue-edit",
+      "title_zh": "对白剪辑：让停顿说话",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2096,
+      "words_en": 1395,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "post/zh/deep-dialogue-edit.md",
+        "en": "post/en/deep-dialogue-edit.md"
       }
     },
     {
@@ -12522,6 +12072,146 @@
       }
     },
     {
+      "translation_key": "post.editing.fine-cut",
+      "site": "post",
+      "type": "article",
+      "slug": "fine-cut",
+      "title_zh": "细剪：把粗剪的毛边修掉",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1994,
+      "words_en": 1315,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "post/zh/fine-cut.md",
+        "en": "post/en/fine-cut.md"
+      }
+    },
+    {
+      "translation_key": "post.sound.foley",
+      "site": "post",
+      "type": "article",
+      "slug": "foley",
+      "title_zh": "Foley：脚步、衣服、门把手",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1955,
+      "words_en": 1324,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "post/zh/foley.md",
+        "en": "post/en/foley.md"
+      }
+    },
+    {
+      "translation_key": "post.sound.music-editing",
+      "site": "post",
+      "type": "article",
+      "slug": "music-editing",
+      "title_zh": "配乐剪辑：让音乐跟着动作",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1865,
+      "words_en": 1302,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "post/zh/music-editing.md",
+        "en": "post/en/music-editing.md"
+      }
+    },
+    {
+      "translation_key": "post.color.primary-correction",
+      "site": "post",
+      "type": "article",
+      "slug": "primary-correction",
+      "title_zh": "一级校正：曝光与白平衡",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1935,
+      "words_en": 1326,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "post/zh/primary-correction.md",
+        "en": "post/en/primary-correction.md"
+      }
+    },
+    {
+      "translation_key": "post.editing.proxy-workflow",
+      "site": "post",
+      "type": "article",
+      "slug": "proxy-workflow",
+      "title_zh": "代理流程：先能剪，再谈画质",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1958,
+      "words_en": 1266,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "post/zh/proxy-workflow.md",
+        "en": "post/en/proxy-workflow.md"
+      }
+    },
+    {
       "translation_key": "post.editing.sound-bridge",
       "site": "post",
       "type": "article",
@@ -12585,6 +12275,34 @@
       "files": {
         "zh": "shoot/zh/production/b-roll.md",
         "en": "shoot/en/production/b-roll.md"
+      }
+    },
+    {
+      "translation_key": "shoot.blocking.blocking",
+      "site": "shoot",
+      "type": "article",
+      "slug": "blocking",
+      "title_zh": "走位：让人用身体说话",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 30,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2066,
+      "words_en": 1345,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [],
+      "media_ids_en": [],
+      "files": {
+        "zh": "shoot/zh/blocking.md",
+        "en": "shoot/en/blocking.md"
       }
     },
     {
