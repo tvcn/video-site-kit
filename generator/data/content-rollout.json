@@ -4252,7 +4252,7 @@
     },
     {
       "id": "batch-14",
-      "status": "completed",
+      "status": "published",
       "planned_at": "2026-11-29",
       "planning_basis": "Stage A of the site-wide improvement plan: rewrite generic decision tables, worked-example verification and task sentences with page-specific judgements; merge duplicated headings. 326 pairs / 652 language pages.",
       "articles": [
@@ -6616,6 +6616,22 @@
         "deep_dive_backlog": "docs/深读扩充清单.md (125/439 pairs; human-writing backlog)",
         "stage": "A-F (stage C deep-dive expansion deferred to human backlog)",
         "audited_at": "2026-11-29"
+      },
+      "published_at": "2026-11-29",
+      "canary_site": "tools",
+      "pages_built": 9,
+      "home_200": 9,
+      "sitemap_200": 9,
+      "deploy_heads": {
+        "main": "4533c88",
+        "story": "32a5899",
+        "shoot": "4569d59",
+        "post": "fa2ac42",
+        "ai": "6dc5177",
+        "animation": "2cdf97e",
+        "formats": "acb7fec",
+        "tools": "18f1bcd",
+        "context": "12f8771"
       }
     }
   ]
