@@ -1090,15 +1090,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3074,
-      "words_en": 1982,
+      "words_zh": 3154,
+      "words_en": 2030,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "2d-animation-core"
+        "2d-animation-core",
+        "animation-walk-core"
       ],
       "media_ids_en": [
-        "2d-animation-core"
+        "2d-animation-core",
+        "animation-walk-core"
       ],
       "files": {
         "zh": "animation/zh/2d/2d-animation.md",
@@ -1123,15 +1125,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 4076,
-      "words_en": 2545,
+      "words_zh": 4152,
+      "words_en": 2594,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "3d-pipeline-core"
+        "3d-pipeline-core",
+        "deep-animation-qc-core"
       ],
       "media_ids_en": [
-        "3d-pipeline-core"
+        "3d-pipeline-core",
+        "deep-animation-qc-core"
       ],
       "files": {
         "zh": "animation/zh/3d/3d-pipeline.md",
@@ -1222,15 +1226,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3047,
-      "words_en": 1930,
+      "words_zh": 3129,
+      "words_en": 1983,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "animation-timing-core"
+        "animation-timing-core",
+        "animation-walk-core"
       ],
       "media_ids_en": [
-        "animation-timing-core"
+        "animation-timing-core",
+        "animation-walk-core"
       ],
       "files": {
         "zh": "animation/zh/timing/animation-timing.md",
@@ -1255,15 +1261,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3618,
-      "words_en": 2254,
+      "words_zh": 3698,
+      "words_en": 2302,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "animation-walk-core"
+        "animation-walk-core",
+        "animation-timing-core"
       ],
       "media_ids_en": [
-        "animation-walk-core"
+        "animation-walk-core",
+        "animation-timing-core"
       ],
       "files": {
         "zh": "animation/zh/2d/animation-walk.md",
@@ -1420,15 +1428,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3665,
-      "words_en": 2367,
+      "words_zh": 3752,
+      "words_en": 2424,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "deep-animation-qc-core"
+        "deep-animation-qc-core",
+        "deep-blockout-to-animatic-core"
       ],
       "media_ids_en": [
-        "deep-animation-qc-core"
+        "deep-animation-qc-core",
+        "deep-blockout-to-animatic-core"
       ],
       "files": {
         "zh": "animation/zh/deep-animation-qc.md",
@@ -1684,15 +1694,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3218,
-      "words_en": 2014,
+      "words_zh": 3302,
+      "words_en": 2063,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "stop-motion-core"
+        "stop-motion-core",
+        "stop-motion-set-core"
       ],
       "media_ids_en": [
-        "stop-motion-core"
+        "stop-motion-core",
+        "stop-motion-set-core"
       ],
       "files": {
         "zh": "animation/zh/stop-motion/stop-motion.md",

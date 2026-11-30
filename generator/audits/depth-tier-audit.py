@@ -55,7 +55,7 @@ H2_MD = re.compile(r"^##\s+(.+?)\s*$", re.M)
 H2_HTML = re.compile(r"<h2[^>]*>(.*?)</h2>", re.S | re.I)
 TAG = re.compile(r"<[^>]+>")
 FIGCAP = re.compile(r"<figcaption[^>]*>(.*?)</figcaption>", re.S | re.I)
-HREF = re.compile(r"<a\b[^>]*\bhref=[\"']([^\"']+)[\"']", re.I)
+HREF = re.compile(r"<a\b[^>]*\bhref=[\"']([^\"']+)[\"']|\[[^\]]+\]\(([^)]+)\)", re.I)
 
 # Exact phrases only. Loose words like "A/B" or "not a client" also occur in
 # genuinely detailed pages (e.g. animation/2d-animation) and would be false hits.
@@ -218,6 +218,8 @@ def link_layers(hrefs: list[str], site: str) -> tuple[list[str], list[str]]:
     """Exclude template downloads/navigation, then map targets to path layers."""
     links = []
     for href in hrefs:
+        if isinstance(href, tuple):
+            href = href[0] or href[1]
         if not href or href.startswith(NAV_PREFIXES):
             continue
         if "assets/templates/" in href:
@@ -264,7 +266,7 @@ def main() -> int:
 
         all_hrefs = HREF.findall(body)
         links, layers = link_layers(all_hrefs, site)
-        template_links = sum(1 for h in all_hrefs if "assets/templates/" in h)
+        template_links = sum(1 for h in all_hrefs if "assets/templates/" in (h if isinstance(h, str) else " ".join(h)))
 
         item = {
             "file": rel,
