@@ -9,13 +9,24 @@
 | QC: Black Frames, Frozen Frames, Dead Audio | Single page and project file | Do not judge sound on laptop speakers; you will miss low end and … |  |
 | Platform Deliverables: One Master, Many Safe Areas | Single page and reviewer | Only the result is kept, not the condition |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| master plus date and version filename |  |
+| 1 timecode each for black, frozen and dropped audio |  |
+| 1 safe-area reframe for 9:16 |  |
+| trace table for 2 platform versions |  |
+| 2 checks for subtitles and channel order |  |
+| 3 clean-machine tests: open, play and relink |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] The master is the highest-quality format and its filename says master
 - [ ] Every platform version traces back to the same master with no backward overwrite
 - [ ] The master opens, plays, and relinks on a clean machine
@@ -26,7 +37,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

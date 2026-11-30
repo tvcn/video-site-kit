@@ -9,13 +9,24 @@
 | Proxy and Cache: Do Not Fill the Drive First | Single page and project file | Do not delete originals for space; cache can be rebuilt, media ca… |  |
 | Versioning: Never Name It Final | Single page and reviewer | Do not use “latest” as a filename; in three months nobody knows w… |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 4 roots of media, project, exports and docs |  |
+| 3 naming items: date, scene and camera |  |
+| 20% system-drive reading |  |
+| cache on drive 2 with 1 rebuild |  |
+| relative paths and media list |  |
+| 0 offline warnings on 1 other machine |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] The four root folders exist and media, project, exports, and docs each live in place
 - [ ] Filenames carry date, scene, and camera and sort cleanly
 - [ ] On another machine or app, the path still leads to the original media
@@ -26,7 +37,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

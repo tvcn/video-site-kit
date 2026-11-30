@@ -99,7 +99,11 @@ NUMERIC_TOKEN = re.compile(
     r"differences?|outlines?|edges?|silhouettes?|names?|shadows?|repaints?|"
     r"images?|shapes?|rebuilds?|principles?|drifts?|heads?|contacts?|"
     r"figures?|questions?|spots?|bones?|steps?|reproductions?|curves?|"
-    r"sides?|values?|widths?|proportions?|samples?|sources?)"
+    r"sides?|values?|widths?|proportions?|samples?|sources?|"
+    r"roots?|folders?|paths?|spaces?|adjustments?|clicks?|joins?|breaths?|"
+    r"viewers?|deadlines?|masters?|overwrites?|tests?|subtitles?|gains?|"
+    r"gaps?|passages?|regions?|cuts?|drives?|readings?|originals?|"
+    r"machines?|warnings?|tables?|countdowns?|ends?|passes?)"
     r"|\d+\s*[×x]\s*\d+"
     r")",
     re.I,
