@@ -111,7 +111,12 @@ NUMERIC_TOKEN = re.compile(
     r"proofs?|cues?|sets?|breakdowns?|poses?|signals?|arrivals?|"
     r"decisions?|references?|retellings?|intents?|easings?|rebound|"
     r"beats?|segments?|credits?|metadata|copies|aches?|positions?|"
-    r"approvals?|restorations?|dubbing|subtitles?)"
+    r"approvals?|restorations?|dubbing|subtitles?|"
+    r"boundaries|scenes?|people|prop|props|condition|conditions|meals?|"
+    r"records?|items?|tiers?|risks?|quotes?|costs?|formula|formulas|"
+    r"venues?|taxes?|tax|delays?|rights?|drafts?|rounds?|shots?|"
+    r"scenes?|clauses?|titles?|edits?|cut|cuts|draft|filters?|"
+    r"takes?|pages?|lines?|photos?|videos?|examples?|reviews?)"
     r"|\d+\s*[×x]\s*\d+"
     r")",
     re.I,
@@ -168,7 +173,8 @@ def sections(body: str) -> list[tuple[str, str]]:
 
 def worked_example(body: str) -> str:
     for head, chunk in sections(body):
-        if head in EXAMPLE_HEADS:
+        # 章节名变体：完整算例 / 完整例子：… / 案例 / Worked example: …
+        if head in EXAMPLE_HEADS or any(head.startswith(h) for h in ("完整例子", "完整算例", "案例", "Worked example")):
             return chunk
     return ""
 
