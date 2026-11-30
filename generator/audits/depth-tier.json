@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T19:56:26+08:00",
+    "generated_at": "2026-11-30T20:06:08+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 288,
-      "en_files": 326,
-      "pairs": 335
+      "zh_files": 284,
+      "en_files": 320,
+      "pairs": 329
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -22901,8 +22901,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "| 1 | Create 5 nodes, exposure, white balance, contrast, look, output; name each | 5 nodes have clear jobs and a readable order |",
+        "| 2 | Do 3 nodes first, exposure, white balance and contrast; keep style and LUT last of 5 nodes | The tint is removed at white balance and 0 tints stay locked by the LUT |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22914,7 +22917,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -23048,8 +23051,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "| 1 | Add 3 lamps of 300W with 20% headroom; split circuits if over 1 line of 10A | Power and circuits have 1 record, within 1 line's headroom |",
+        "| 2 | After 10 minutes, feel 3 points: housing, softbox and cable joints | 3 temperatures are logged; hot means lower power or add distance |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -23059,7 +23065,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -23340,8 +23346,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "| 2 | If it fails at the start check 3 items in 1 round, codec, path and permission; at a fixed point check 2 items, media and font | All 5 categories checked once with 1 verdict |",
+        "| 3 | Switch to a short English path, leave 2 times the space, export in 2 segments | Path, space and segments are each tried once |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -23351,7 +23360,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -23454,9 +23463,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 8,
       "numeric_evidence": [
-        "| 1 | Set 800 nits outdoors and fit the hood | The screen is readable and 5%/10% black remain distinct |"
+        "One outdoor session, 1 grey card; set the monitor to distinguish 5% from 10% black, check skin tone on the waveform, and trust the waveform when the three conflict.",
+        "| 1 | Outdoors set brightness to 800 nits and fit 1 hood | The screen is readable and 5% vs 10% black stays distinct |"
       ],
       "figures": 1,
       "captions": 3,
@@ -23483,9 +23493,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 3,
       "numeric_evidence": [
-        "| 1 | Record a quiet line with peaks at −12 dB | Peaks near −12 dB, noise floor audible but not covering the line |"
+        "Indoors and outdoors once each, 1 lavalier and 1 recorder; use 3 tests to see what 32-bit float saves and what it cannot.",
+        "| 1 | Record 1 quiet line with peaks near −12 dB | Peaks sit near −12 dB and noise is audible but under the line |"
       ],
       "figures": 1,
       "captions": 3,
@@ -23514,8 +23525,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "1 fluid head with the full camera build, run 3 seconds of start, 5 seconds of pan and 3 seconds of stop (3-5-3), then check the playback for a jerk.",
+        "| 1 | Fit 3 items, lens, matte box and monitor; confirm load and balance point | Under full weight the head drops 0 times when released |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -23527,7 +23541,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -23570,8 +23584,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "1 lens, 1 follow-focus unit and 1 walking assistant; mark 3 distances on the floor, 1 metre, 1.5 metres and 2 metres, run 10 pulls and require at least 8 within 5 cm.",
+        "| 1 | Mark 3 distances on the floor: 1 metre, 1.5 metres and 2 metres | 3 distances have clear, checkable marks |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -23581,7 +23598,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -23624,8 +23641,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "| 1 | Count 3 items, lens, matte box and cables, into the load and level all 3 axes in 2 passes | 0 axes drift to a side when released |",
+        "| 2 | Switch on and listen to the motor for 10 seconds once | 0 continuous hum in 10 seconds, only fine corrections |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -23637,7 +23657,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26502,8 +26522,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "| 1 | 建曝光、白平衡、对比、风格、输出 5 个节点并逐一命名 | 5 个节点职责清楚，一眼读出顺序 |",
+        "| 3 | 从输出往前逐个关闭 5 个节点，各看 1 次画面变化 | 5 个节点关掉时各有对应变化，能归因 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -26515,7 +26538,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26650,8 +26673,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "1 个小房间、3 盏 300W LED 串在 1 个插排上，灯架靠门、横臂伸出 1.2 米、线缆从门口横到窗边；",
+        "| 1 | 3 盏 300W 相加留 20% 余量，超 1 路 10A 就分回路不串插排 | 总功率与分路有 1 张记录，未超 1 路余量 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -26661,7 +26687,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26944,8 +26970,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "1 个导出失败的项目，按编码、磁盘、权限、素材、字体 5 类排查，一次只改 1 项；",
+        "| 1 | 读报错原文，记下失败时间点和百分比 2 项 | 报错原文与 2 项定位信息被记录 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -26955,7 +26984,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -27057,9 +27086,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 6,
       "numeric_evidence": [
-        "| 1 | 户外把亮度调到 800 nits 并加遮光罩 | 屏幕能看清，5% 与 10% 黑仍可分辨 |"
+        "户外 1 次、灰卡 1 张；",
+        "把监视器调到能分清 5% 与 10% 黑，用波形核对肤色，三者冲突信波形。"
       ],
       "figures": 1,
       "captions": 3,
@@ -27086,9 +27116,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 5,
       "numeric_evidence": [
-        "| 1 | 录小声对白，峰值开到 −12 dB | 峰值在 −12 dB 左右，底噪可闻但不盖过对白 |"
+        "室内外各 1 次，1 支领夹、1 台录音机；",
+        "| 1 | 录 1 段小声对白，峰值开到 −12 dB | 峰值在 −12 dB 左右，底噪可闻但不盖过对白 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -27117,9 +27148,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 3,
       "numeric_evidence": [
-        "| 2 | 做 3 秒起幅、5 秒横摇、3 秒落幅 | 起摇停完整走完，节奏稳定 |"
+        "1 台液压云台、完整机身配置，做 1 次 3 秒起幅、5 秒横摇、3 秒落幅（3-5-3），回放看起停是否顿。",
+        "| 4 | 做 3 秒起幅、5 秒横摇、3 秒落幅 | 3-5-3 走完，节奏稳定 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -27177,9 +27209,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 9,
       "numeric_evidence": [
-        "| 1 | 地面标 1 米、1.5 米、2 米三个距离 | 三个距离在地面有清晰标记 |"
+        "1 支镜头、1 个跟焦器、1 位走位助手；",
+        "地面标 1 米、1.5 米、2 米 3 个距离，练 10 次跟焦，至少 8 次误差小于 5 厘米。"
       ],
       "figures": 1,
       "captions": 3,
@@ -27233,8 +27266,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "1 台稳定器、完整机身配置，调平三轴后走 10 米直线回放；",
+        "| 2 | 开机听电机 1 次 | 电机 0 次持续嗡鸣，只有微调声 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27246,7 +27282,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
