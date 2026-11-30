@@ -8872,7 +8872,7 @@
       "title_en": "Project Structure: Folders Beat Software",
       "slug": "project-structure",
       "words_zh": 1893,
-      "words_en": 1204,
+      "words_en": 1206,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [
@@ -9130,7 +9130,7 @@
       "title_en": "Primary Correction: Exposure and White Balance",
       "slug": "primary-correction",
       "words_zh": 2032,
-      "words_en": 1354,
+      "words_en": 1356,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [
@@ -9790,7 +9790,7 @@
       "title_en": "Fine Cut: Remove the Rough Edges",
       "slug": "fine-cut",
       "words_zh": 2084,
-      "words_en": 1313,
+      "words_en": 1315,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [
@@ -9897,7 +9897,7 @@
       "title_en": "Proxy Workflow: Cut First, Quality Later",
       "slug": "proxy-workflow",
       "words_zh": 2068,
-      "words_en": 1271,
+      "words_en": 1273,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [
@@ -10077,7 +10077,7 @@
       "title_en": "Versioning: Never Name It Final",
       "slug": "versioning",
       "words_zh": 1944,
-      "words_en": 1300,
+      "words_en": 1302,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [
@@ -10114,7 +10114,7 @@
       "title_en": "Foley: Steps, Cloth, Doors",
       "slug": "foley",
       "words_zh": 2126,
-      "words_en": 1373,
+      "words_en": 1375,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [
@@ -10150,7 +10150,7 @@
       "title_en": "Loudness: Platform Target and True Peak",
       "slug": "loudness",
       "words_zh": 1896,
-      "words_en": 1302,
+      "words_en": 1304,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [
@@ -10186,7 +10186,7 @@
       "title_en": "Music Editing: Let the Music Follow the Action",
       "slug": "music-editing",
       "words_zh": 2043,
-      "words_en": 1364,
+      "words_en": 1366,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [
@@ -10676,8 +10676,8 @@
       "title_zh": "走位：让人用身体说话",
       "title_en": "Blocking: Let the Body Tell the Story",
       "slug": "blocking",
-      "words_zh": 2031,
-      "words_en": 1338,
+      "words_zh": 2104,
+      "words_en": 1386,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [
@@ -11068,8 +11068,8 @@
       "title_zh": "覆盖：别只拍一个角度",
       "title_en": "Coverage: Do Not Shoot One Angle",
       "slug": "coverage",
-      "words_zh": 2047,
-      "words_en": 1301,
+      "words_zh": 2122,
+      "words_en": 1340,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [
@@ -11105,8 +11105,8 @@
       "title_zh": "访谈布光：窗光、单灯与混合光",
       "title_en": "Interview Lighting: Window, Single Lamp, Mixed Light",
       "slug": "deep-interview-light",
-      "words_zh": 2132,
-      "words_en": 1448,
+      "words_zh": 2105,
+      "words_en": 1631,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [
@@ -11141,8 +11141,8 @@
       "title_zh": "低照度拍摄：噪点、快门与实用光",
       "title_en": "Low-Light Shooting: Noise, Shutter, Practicals",
       "slug": "deep-low-light",
-      "words_zh": 2010,
-      "words_en": 1443,
+      "words_zh": 2001,
+      "words_en": 1600,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [
@@ -12271,8 +12271,8 @@
       "title_zh": "双系统录音：合板不靠猜",
       "title_en": "Dual-System Sound: Slate and Timecode",
       "slug": "dual-system-sound",
-      "words_zh": 1815,
-      "words_en": 1214,
+      "words_zh": 1902,
+      "words_en": 1292,
       "deep": true,
       "source_kind": "sourced",
       "source_ids": [

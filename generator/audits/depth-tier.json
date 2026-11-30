@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T22:31:18+08:00",
+    "generated_at": "2026-11-30T22:38:09+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 249,
-      "en_files": 281,
-      "pairs": 290
+      "zh_files": 244,
+      "en_files": 277,
+      "pairs": 285
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -16244,8 +16244,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 1 door mark, 1 chair, 1 camera at 2 metres, 2 actors and 1 wide take from each of 2 camera positions, not a client case.",
+        "| 1 | Tape 1 door mark, 1 chair and 1 camera mark at 2 metres | 3 positions marked with 0 reliance on memory |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16255,7 +16258,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16477,8 +16480,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 1 scene, 4 shot sizes (wide, medium, close-up, hand insert), 2 takes per size, 1 action line and 4 beats with 2 sizes each, not a client case.",
+        "| 1 | Write 1 coverage sheet before camera: 4 sizes x 2 takes = 8, each with 1 information beat | 8 rows filled with 0 rows saying anything goes |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16488,7 +16494,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16564,9 +16570,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 7,
       "numeric_evidence": [
-        "| 2 | Face-to-background ratio: the face is 1.5–2 stops brighter than the background; equal brightness flattens the person against the wall | The face is 1.5–2 stops above the background, and the back"
+        "Conditions: a composite drill of 1 small room, a west window at 3 pm, 1 subject, 2 cameras, a 90-minute uninterrupted interview, a face 1.5-2 stops above background and catchlight checks every 30 minu",
+        "| 1 | Set the key at 30-45 degrees side-front and turn the subject slightly toward the light | 2 cameras each show 1 stable catchlight |"
       ],
       "figures": 1,
       "captions": 3,
@@ -16623,8 +16630,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "Conditions: a composite drill of a 10 pm street with 2 people talking, 1 sodium lamp and 1 shop light-box, ISO 3200, 1/50 shutter, shadows at 10-20 IRE and a 10-second test reviewed on 4 points, not a",
+        "| 1 | Set the base on a waveform: keep highlight detail and allow shadows at 10-20 IRE | 2 readings at 10-20 IRE with 0 clipped-highlight errors |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -16634,7 +16644,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16740,8 +16750,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 2 cameras and 1 recorder at 48 kHz / 24 bit WAV, 3 claps, 0 frames of timecode difference and 3 lip-sync checks across a 30-minute take, not a client case.",
+        "| 3 | Clap 3 times at the head of every take for both camera and recorder | 3 claps visible and audible with 0 takes missing a mark |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16751,7 +16764,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17652,8 +17665,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 10,
+      "numeric_evidence": [
+        "条件：1 个门位、1 把椅子、1 个机位（距人物 2 米）、2 名演员、2 个机位各拍 1 条全景的复合演练，不是客户案例。",
+        "| 1 | 在地上标出 1 个门位、1 把椅子和 1 个机位，机距 2 米 | 3 个位置都贴标，0 处靠记忆 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -17663,7 +17679,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17885,8 +17901,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 10,
+      "numeric_evidence": [
+        "条件：1 场戏、4 类景别（全景/中景/近景/手部插入）、每类 2 条共 8 条、1 条动作线、4 个信息点各有 2 个景别可选的复合演练，不是客户案例。",
+        "| 1 | 开机前列 1 张覆盖表：4 类景别 × 2 条 = 8 条，每条写 1 个信息点 | 8 行都填完，0 行写“随便拍” |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -17896,7 +17915,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17972,8 +17991,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "条件：1 间小房间、下午 3 点西窗、1 位被访者、2 台机器、90 分钟不中断、脸比背景亮 1.5–2 档、每 30 分钟复查 1 次眼神光的复合演练，不是客户案例。",
+        "| 1 | 把主光方向定在人物侧前 30–45 度，人物微转向光 | 2 台机器里各有 1 个稳定眼神光 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -17983,7 +18005,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -18029,8 +18051,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "条件：夜里 10 点、街边 2 人对话、1 盏钠灯与 1 个店铺灯箱、ISO 3200、快门 1/50、暗部 10–20 IRE、10 秒测试回放 4 项的复合演练，不是客户案例。",
+        "| 2 | 把 1 个店铺灯箱转向人物，换 1 个灯泡 | 2 处实用光来自画面，0 处外接灯穿帮 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -18040,7 +18065,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -18146,8 +18171,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 10,
+      "numeric_evidence": [
+        "条件：2 台摄影机 + 1 台录音机、48 kHz / 24 bit WAV、3 次拍手、时间码差 0 帧、1 条 30 分钟素材抽查 3 处的复合演练，不是客户案例。",
+        "| 1 | 录音机设 48 kHz / 24 bit，保留原始 WAV | 2 个参数正确，0 处现场降噪或压缩 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -18157,7 +18185,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
