@@ -760,15 +760,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3376,
-      "words_en": 2060,
+      "words_zh": 3448,
+      "words_en": 2108,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "path-producing-core"
+        "path-producing-core",
+        "budget-map-core"
       ],
       "media_ids_en": [
-        "path-producing-core"
+        "path-producing-core",
+        "budget-map-core"
       ],
       "files": {
         "zh": "main/zh/path-producing.md",
@@ -1762,15 +1764,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3419,
-      "words_en": 1888,
+      "words_zh": 3497,
+      "words_en": 1933,
       "tables_zh": 7,
       "tables_en": 7,
       "media_ids_zh": [
-        "1895-core"
+        "1895-core",
+        "animation-history-core"
       ],
       "media_ids_en": [
-        "1895-core"
+        "1895-core",
+        "animation-history-core"
       ],
       "files": {
         "zh": "context/zh/history/film/1895.md",
@@ -1795,15 +1799,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3622,
-      "words_en": 2061,
+      "words_zh": 3696,
+      "words_en": 2105,
       "tables_zh": 6,
       "tables_en": 6,
       "media_ids_zh": [
-        "ai-video-history-core"
+        "ai-video-history-core",
+        "deepfake-core"
       ],
       "media_ids_en": [
-        "ai-video-history-core"
+        "ai-video-history-core",
+        "deepfake-core"
       ],
       "files": {
         "zh": "context/zh/ai-video-history.md",
@@ -1828,15 +1834,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 4510,
-      "words_en": 2633,
+      "words_zh": 4584,
+      "words_en": 2672,
       "tables_zh": 7,
       "tables_en": 7,
       "media_ids_zh": [
-        "animation-history-core"
+        "animation-history-core",
+        "1895-core"
       ],
       "media_ids_en": [
-        "animation-history-core"
+        "animation-history-core",
+        "1895-core"
       ],
       "files": {
         "zh": "context/zh/history/animation/animation-history.md",
@@ -2026,15 +2034,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2221,
-      "words_en": 1621,
+      "words_zh": 2307,
+      "words_en": 1666,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-platform-history-core"
+        "deep-platform-history-core",
+        "deep-media-literacy-core"
       ],
       "media_ids_en": [
-        "deep-platform-history-core"
+        "deep-platform-history-core",
+        "deep-media-literacy-core"
       ],
       "files": {
         "zh": "context/zh/deep-platform-history.md",
@@ -2884,15 +2894,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2234,
-      "words_en": 1620,
+      "words_zh": 2297,
+      "words_en": 1659,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-budget-control-core"
+        "deep-budget-control-core",
+        "method-budget-overrun-core"
       ],
       "media_ids_en": [
-        "deep-budget-control-core"
+        "deep-budget-control-core",
+        "method-budget-overrun-core"
       ],
       "files": {
         "zh": "main/zh/deep-budget-control.md",
@@ -3247,15 +3259,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3119,
-      "words_en": 1903,
+      "words_zh": 3191,
+      "words_en": 1944,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "method-shoot-alone-core"
+        "method-shoot-alone-core",
+        "call-sheet-core"
       ],
       "media_ids_en": [
-        "method-shoot-alone-core"
+        "method-shoot-alone-core",
+        "call-sheet-core"
       ],
       "files": {
         "zh": "main/zh/method-shoot-alone.md",
