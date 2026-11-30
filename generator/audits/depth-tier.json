@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T00:05:39+08:00",
+    "generated_at": "2026-12-01T00:12:20+08:00",
     "mode": "fail",
     "files": 1014,
     "pairs": 507,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 220,
-      "en_files": 250,
-      "pairs": 257
+      "zh_files": 204,
+      "en_files": 234,
+      "pairs": 241
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -33,7 +33,7 @@
       "failing_files": 0,
       "note": "E6: linked work record must exist, be non-empty and carry page-specific fields traceable to the page body."
     },
-    "pass_files": 514,
+    "pass_files": 546,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -165,8 +165,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: set 3 layers at far, mid and near with a 1:2:4 speed ratio, and pass after 1 pan shows fast foreground and slow background with 0 slides of the character layer."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -186,12 +188,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/en/2d-compositing.md",
@@ -1373,8 +1375,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: draw 4 frames, keep the centre of gravity within 1 head height, and pass only after 2 checks stay anchored with the support foot rolling from heel to toe."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -1393,12 +1397,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/en/stop-motion/stop-motion.md",
@@ -1722,8 +1726,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：远、中、近 3 层速度按 1:2:4，pan 1 遍能看出前景快、远景慢；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -1743,12 +1749,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/zh/2d-compositing.md",
@@ -2943,8 +2949,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：先画 4 个关键姿势，重心上下不超过 1 个头高；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -2963,12 +2971,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/zh/stop-motion/stop-motion.md",
@@ -3786,8 +3794,10 @@
       "depth": "",
       "type": "history",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: confirm 1 projector among 2 types (DCI 2K or 4K), log 1 line each for P3 gamut and key expiry, and pass only when 1 new digital-projection failure point can be named."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -3807,12 +3817,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "context/en/documentary-ethics.md",
@@ -3859,8 +3869,10 @@
       "depth": "",
       "type": "history",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: shoot 3 clips on a 5D Mark II - 1 clip with shallow depth of field, 1 clip with a fast pan for rolling shutter, 1 clip with fine texture for moire - and pass only with 1 recorded audio file"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -3880,12 +3892,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "context/en/edison-kinetoscope.md",
@@ -5587,8 +5599,10 @@
       "depth": "",
       "type": "history",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：放映机在 DCI 2K 与 4K 两种规格中确认 1 个，P3 色域与密钥有效期各记 1 条；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -5608,12 +5622,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "context/zh/documentary-ethics.md",
@@ -5660,8 +5674,10 @@
       "depth": "",
       "type": "history",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：用 5D Mark II 拍 3 条——浅景深 1 条、快速摇镜 1 条看果冻、细密纹理 1 条看摩尔纹；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -5681,12 +5697,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "context/zh/edison-kinetoscope.md",
@@ -6973,8 +6989,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: split 60 seconds into 6 beats with 1 master shot and 1 clear question each; beat one carries 0 logos, and the result needs 1 before-after contrast to pass."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -6994,12 +7012,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/corporate-video-template.md",
@@ -7852,8 +7870,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: split 60 seconds into 6 beats with 1 food close-up or hand action each; beat one carries 0 logos, and the result needs 1 visible change to pass."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -7873,12 +7893,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/food-video-template.md",
@@ -9454,8 +9474,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：60 秒拆成 6 拍，每拍 1 个主镜头、1 句能说清的问题；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -9475,12 +9497,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/corporate-video-template.md",
@@ -10334,8 +10356,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：60 秒拆成 6 拍，每拍 1 个食材近景或手部动作；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -10355,12 +10379,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/food-video-template.md",
@@ -12713,8 +12737,10 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: list 2 types of expense (incurred and pending), identify 3 changes in scope (scenes, days, revision rounds), and pass only after at least 2 rounds with the client about additions."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -12734,12 +12760,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/en/method-client-revision.md",
@@ -15642,8 +15668,10 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：把已发生与待发生 2 类支出列清，找出 3 处范围变化（场景、天数、修改轮次），至少 1 次与客户谈增项才通过。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -15663,12 +15691,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/zh/method-client-revision.md",
@@ -17907,8 +17935,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: match all 3 fields (timecode, frame rate, reel) of the EDL/XML item by item, pull back 2 sample clips, and pass only at 0 mismatches; any 1 mismatch goes back for retrieval."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -17928,12 +17958,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/en/deep-asset-management.md",
@@ -18710,8 +18740,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: shoot 10-bit Log, build HDR10 and HLG as 2 separate versions, keep the SDR 1 version unboosted, and pass only after 1 review of each of the 2 versions shows highlights and shadows both hold"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -18730,12 +18762,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/en/keying.md",
@@ -19995,8 +20027,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：EDL/XML 的 3 个字段（时码、帧率、reel）逐项对上，抽 2 条素材回套；",
+        "0 处错位才通过，对不上的 1 条退回重取。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -20016,12 +20051,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/zh/deep-asset-management.md",
@@ -20798,8 +20833,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：素材是 10-bit Log，HDR10 与 HLG 2 个版本各自单独做，SDR 1 版不从它拉亮；",
+        "2 版各看 1 遍，高光与暗部都成立才通过。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -20818,12 +20856,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/zh/keying.md",
@@ -22636,8 +22674,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: move the lamp or actor by 10cm only, and pass only when 2 playback runs keep the shadow off the eyes and mouth; if step 3 fails, reset the light instead of hiding it behind a softbox."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22657,12 +22697,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/en/interval-shooting.md",
@@ -22986,8 +23026,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: keep 2 colour temperatures with cool window light and warm bulbs, set face white balance to 1 middle stop, and pass only when 2 comparison frames show no half-cyan half-yellow skin."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -23007,12 +23049,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/en/multicam-live.md",
@@ -23060,8 +23102,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: give cameras A, B and C 3 distinct shot sizes, use 1 clap to align 3 feeds at 0-frame offset, and pass only when each feed adds different information."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -23081,12 +23125,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/en/nd-filter.md",
@@ -24646,8 +24690,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：灯或演员只移动 10cm，回放 2 遍影子都不切五官才通过；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -24667,12 +24713,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/interval-shooting.md",
@@ -24994,8 +25040,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：窗光偏冷、灯泡偏暖共 2 种色温同时保留，人脸白平衡落在 1 个中间档；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -25015,12 +25063,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/multicam-live.md",
@@ -25068,8 +25116,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：A、B、C 3 路机位各拍 1 种景别，用 1 次拍手把 3 路素材在 0 帧偏移处对齐；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -25089,12 +25139,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/nd-filter.md",
@@ -25814,8 +25864,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: shoot 2 takes and keep 1 variable per take - 1 verb, 0 adjectives - and pass only when the actor restates 1 next action in 2 of 2 takes."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -25835,12 +25887,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/en/adaptation.md",
@@ -25923,8 +25975,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: change only 3 points in the meeting and log the rest for the next round; pass only when camera and edit gaps each show 1 improvement across 2 rounds."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -25943,12 +25997,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/en/casting-callback.md",
@@ -27651,8 +27705,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：连拍 2 条，每条之间只换 1 个动词、0 个形容词；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27672,12 +27728,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/zh/adaptation.md",
@@ -27762,8 +27818,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：会上只改 3 处分镜，其余记到 1 张清单下一轮；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27782,12 +27840,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/zh/casting-callback.md",
@@ -30084,8 +30142,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: measured capacity reaches 80% of the rating, and all 5 checks pass before purchase; price alone or 1 specification does not count as complete."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -30104,12 +30164,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/buy-camera-budget.md",
@@ -30528,8 +30588,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: capacity covers 1 to 2 hours for one camera and 30 minutes of continuous recording raises no warning; all 5 checks pass before purchase."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -30548,12 +30610,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/buy-storage.md",
@@ -34922,8 +34984,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：容量实测达称 80%，5 项检查全部通过才进入采购；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -34942,12 +35006,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/buy-camera-budget.md",
@@ -35371,8 +35435,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：容量够单机位 1–2 小时，30 分钟连续录制不报警；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -35391,12 +35457,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/buy-storage.md",
