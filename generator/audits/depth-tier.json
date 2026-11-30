@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T22:49:18+08:00",
+    "generated_at": "2026-11-30T22:52:58+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 229,
-      "en_files": 262,
-      "pairs": 270
+      "zh_files": 224,
+      "en_files": 256,
+      "pairs": 264
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -19973,8 +19973,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 1 sequence split into 3 scenes, 1 from-to sentence per scene, 2 action joins and 3 deletion tests, not a client case.",
+        "| 1 | Split the sequence into 3 scenes and write 1 from-to sentence each | 3 changes stated with 0 atmosphere-only scenes |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19984,7 +19987,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20200,8 +20203,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 3 scenes with 3 header fields each, action blocks under 4 lines, 3 capitalised first names, 3 sound cues and 1 read by each of camera, sound and edit, not a client cas",
+        "| 2 | Keep action blocks under 4 lines and capitalise first appearances | 3 action blocks under 4 lines with 3 names capitalised |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -20211,7 +20217,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20310,8 +20316,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 5 shots with 4 columns, shots 1/3/5 filled first, an 8-second ceiling, 1 shared version for camera, sound and script, and a third person reciting the order, not a clie",
+        "| 2 | Complete all 4 columns across 5 shots: number, size, action, seconds | 5 shots times 4 columns = 20 cells with 0 empty |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -20321,7 +20330,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20420,8 +20429,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "| 1 | Use 3 sticky notes: blue for confusing, red for boring, yellow for out of character | 3 types in 3 colours with 0 mixed discussions |",
+        "| 3 | Discuss at most 3 notes per act and do not rewrite every line | 3 acts capped at 3 points each with 0 line rewrites |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -20431,7 +20443,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20447,8 +20459,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 1 unspoken theme, 1 A-over-B choice, 2 actions (reach and stop) each repeated twice and 3 viewers watching once, not a client case.",
+        "| 3 | Shoot only the reach and the stop, 2 actions | 2 actions with 0 explanatory lines |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -20458,7 +20473,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20474,8 +20489,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 3 columns, 1 noun plus 1 action per cell, both want and cost visible in 1 scene, 2 abstract words replaced and 1 fresh reader, not a client case.",
+        "| 1 | Write 3 columns: want, cost of failure, price willing to pay | 3 columns with 1 item each and 0 empty |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -20485,7 +20503,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21336,8 +21354,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "条件：1 个段落拆 3 场、每场 1 句“从什么变成什么”、2 处动作接、3 次删场测试的复合演练，不是客户案例。",
+        "| 1 | 把段落拆成 3 场，每场写 1 句“从什么变成什么” | 3 句变化，0 场只写气氛 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21347,7 +21368,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21565,8 +21586,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "条件：3 场剧本、每场 3 个字段、动作段落 ≤4 行、3 个人名首次大写、3 个声音提示、摄影/录音/剪辑各读 1 遍的复合演练，不是客户案例。",
+        "| 1 | 每场开头写清内/外景、地点、时间，场号连续 | 3 场各 3 个字段，0 处缺项 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21576,7 +21600,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21675,9 +21699,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 7,
       "numeric_evidence": [
-        "| 2 | 某镜超过 8 秒或没有动作，就删掉或拆成两镜 | 没有超过 8 秒还没有动作的镜头。"
+        "条件：5 个镜头、4 列字段、先填第 1/3/5 镜、8 秒上限、摄影/录音/场记同 1 版、第 3 人复述 1 遍的复合演练，不是客户案例。",
+        "| 1 | 先填第 1、3、5 镜，每镜 1 个动词 + 1 个秒数 | 3 镜各 1 动词 1 秒数，0 镜空列 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -21789,8 +21814,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "条件：3 色便签、3 幕各最多 3 张、6 位读者、2 个提问、1 处重复问题被改、8 张记入下一轮、1 人复测的复合演练，不是客户案例。",
+        "| 2 | 读完先问“他想干什么”，再问“哪句最假” | 2 个问题，6 人各答 1 次 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21800,7 +21828,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21816,8 +21844,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "条件：1 句不说出的主题、1 组 A/B 选择、2 个动作（伸手/停住）各重复 2 次、3 位观众看 1 遍的复合演练，不是客户案例。",
+        "| 1 | 写 1 句不打算让角色说出的主题 | 1 句主题，成片 0 人说 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21827,7 +21858,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21843,8 +21874,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：3 列（想要/失去/付出）、每格 1 个名词 + 1 个动作、1 场戏内同时可见、2 个抽象词被替换、换 1 人复述的复合演练，不是客户案例。",
+        "| 3 | 把“尊严/安全感”替换成具体动作 | 2 个抽象词被换掉，0 处残留 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21854,7 +21888,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
