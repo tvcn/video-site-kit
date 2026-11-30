@@ -3933,16 +3933,18 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3327,
-      "words_en": 2123,
+      "words_zh": 3437,
+      "words_en": 2182,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
         "b-roll-core",
+        "shot-list-core",
         "red-carpet-photographer"
       ],
       "media_ids_en": [
         "b-roll-core",
+        "shot-list-core",
         "red-carpet-photographer"
       ],
       "files": {
@@ -4001,15 +4003,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3326,
-      "words_en": 2087,
+      "words_zh": 3442,
+      "words_en": 2138,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "composition-core"
+        "composition-core",
+        "shot-size-core"
       ],
       "media_ids_en": [
-        "composition-core"
+        "composition-core",
+        "shot-size-core"
       ],
       "files": {
         "zh": "shoot/zh/camera/composition.md",
@@ -4661,15 +4665,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3253,
-      "words_en": 2242,
+      "words_zh": 3356,
+      "words_en": 2300,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "window-light-core"
+        "window-light-core",
+        "deep-interview-light-core"
       ],
       "media_ids_en": [
-        "window-light-core"
+        "window-light-core",
+        "deep-interview-light-core"
       ],
       "files": {
         "zh": "shoot/zh/lighting/window-light.md",
@@ -4793,15 +4799,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2934,
-      "words_en": 1912,
+      "words_zh": 3043,
+      "words_en": 1959,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "deep-performance-direction-core"
+        "deep-performance-direction-core",
+        "rehearsal-core"
       ],
       "media_ids_en": [
-        "deep-performance-direction-core"
+        "deep-performance-direction-core",
+        "rehearsal-core"
       ],
       "files": {
         "zh": "story/zh/deep-performance-direction.md",
@@ -4991,15 +4999,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3259,
-      "words_en": 2121,
+      "words_zh": 3362,
+      "words_en": 2175,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "dialogue-core"
+        "dialogue-core",
+        "deep-dialogue-subtext-core"
       ],
       "media_ids_en": [
-        "dialogue-core"
+        "dialogue-core",
+        "deep-dialogue-subtext-core"
       ],
       "files": {
         "zh": "story/zh/screenplay/dialogue.md",

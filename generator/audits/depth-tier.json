@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T23:17:47+08:00",
+    "generated_at": "2026-11-30T23:21:10+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -16,19 +16,19 @@
     },
     "figure_sequence": {
       "scoped_files": 404,
-      "failing_files": 347
+      "failing_files": 338
     },
     "link_paths": {
-      "files": 972,
-      "pairs": 486,
-      "body_links_total": 2132,
+      "files": 962,
+      "pairs": 481,
+      "body_links_total": 2172,
       "template_download_links": 1007
     },
     "generic_caption_tail": {
       "files": 24,
       "note": "Extra observation, not part of the four E0 checks. Reserved for E4."
     },
-    "pass_files": 38,
+    "pass_files": 48,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -17189,23 +17189,25 @@
         "Use a 50mm full-frame lens, camera near A’s eye height and A about 2.4m from the camera",
         "| 2 | Treat frame width as 100%; place A’s eyes near 38% horizontally and B near 72% | A is left of centre without hugging the edge; B remains readable |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 8,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/en/camera/exposure.md",
@@ -17846,23 +17848,25 @@
         "Put the camera front-right, use an 85mm full-frame lens from about 2.5m, and start with a 60×90cm white foam board on the shadow side at chest height, about 0.6m from the face",
         "| 3 | Calculate illuminance ratio: (4 ÷ 2)² = 4 | 4:1, with the shadow-side contribution about 2 stops lower |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 3,
+      "body_links": 7,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/en/lighting-style.md",
@@ -18179,23 +18183,25 @@
         "Main footage is 16:9 at 25fps; B-roll uses the same specification",
         "| 3 | Reserve at least ten seconds before and after each action; estimate a 20-second handle window plus action time | 24 × about 30 seconds = about 12 minutes recording |"
       ],
-      "figures": 2,
-      "captions": 4,
-      "observable_captions": 3,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 4,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 3,
+      "body_links": 7,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
         "figure_sequence": true,
-        "link_paths": false
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/en/production/camera-height.md",
@@ -18730,23 +18736,25 @@
         "镜头为 50mm 全画幅，机位高度接近甲的眼高，甲距摄影机约 2.4m。",
         "| 2 | 以画框宽度为 100%，先把甲的眼部放在约 38% 横向位置，乙在约 72% | 甲偏左但不贴边，乙可读 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 8,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/camera/exposure.md",
@@ -19387,23 +19395,25 @@
         "摄影机在人物右前，使用 85mm 全画幅镜头，机位约 2.5m。",
         "使用 60×90cm 白色泡沫板，先放在暗侧胸口高度、距脸约 0.6m。"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 3,
+      "body_links": 7,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/lighting-style.md",
@@ -19720,23 +19730,25 @@
         "主镜头为 16:9、25fps，B-roll 使用相同规格。",
         "每个动作再拍完整版和局部版 | 每个单元规划 6 条，总计 24 条 |"
       ],
-      "figures": 2,
-      "captions": 4,
-      "observable_captions": 0,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 3,
+      "body_links": 7,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/production/camera-height.md",
@@ -20415,23 +20427,25 @@
       "numeric_evidence": [
         "Conditions: a composite rehearsal example written by TVCN, not a client case or measured test; two actors, one office, a table, two chairs, a door and a document folder; 20 minutes of rehearsal; 50mm "
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 1,
+      "body_links": 5,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/en/deep-scene-engine.md",
@@ -21146,23 +21160,25 @@
       "numeric_evidence": [
         "| 1 | Split 45 seconds into 18 seconds of dialogue, 12 seconds of action, 9 seconds of pauses and reactions, and 6 seconds of opening and closing transitions | 45 seconds total, with a separate reacti"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 2,
+      "body_links": 6,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/en/screenplay/logline.md",
@@ -21870,23 +21886,25 @@
       "numeric_evidence": [
         "50mm 镜头，机位距演员约 3 米；"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 1,
+      "body_links": 5,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/zh/deep-scene-engine.md",
@@ -22603,23 +22621,25 @@
       "numeric_evidence": [
         "| 1 | 把 45 秒拆成对白 18 秒、动作 12 秒、停顿与反应 9 秒、首尾衔接 6 秒 | 总时长 45 秒，反应有独立预算 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 2,
+      "body_links": 6,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/zh/screenplay/logline.md",
