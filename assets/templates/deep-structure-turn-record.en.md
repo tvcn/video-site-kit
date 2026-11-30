@@ -9,13 +9,24 @@
 | Ending: Stop After the Choice | Single page and project file | Do not explain the ending; too much explanation kills the afterta… |  |
 | Script Format: Make the Whole Crew Read It the Same Way | Single page and reviewer | Do not write a novel; if the crew cannot find scene numbers and s… |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| character-by-character goal comparison |  |
+| 3 filmable actions in each column |  |
+| 1 working and 1 failing proof |  |
+| 1st action or silence after the choice |  |
+| 4 format items: number, time, interior/exterior, sound |  |
+| stagehand set-finding result |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] The goal line is identical before and after midpoint; it is not swapped
 - [ ] Each column has three filmable actions and the methods look different
 - [ ] Without dialogue, the audience can name what method changed
@@ -26,7 +37,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

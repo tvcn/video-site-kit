@@ -9,13 +9,24 @@
 | Want and Stakes: What Does Losing Cost? | Single page and project file | Do not replace the scene with a character biography; the audience… |  |
 | Escalation: Same Wall, Higher Cost | Single page and reviewer | Do not swap in a new obstacle each time; without escalation, pres… |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 1 from-X-to-Y sentence per scene |  |
+| 3 present stakes |  |
+| 3 ending condition changes |  |
+| 2 escalations of the same obstacle |  |
+| 3 deletion retellings |  |
+| condition-change table |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] Each of the three scenes has one change stated as “from what to what.”
 - [ ] Every scene ending changes the conditions of the next
 - [ ] Remove any scene and the sequence breaks, not just loses color
@@ -26,7 +37,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

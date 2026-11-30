@@ -1,18 +1,18 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T18:19:03+08:00",
+    "generated_at": "2026-11-30T18:23:18+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
     "template_deep_case": {
-      "zh_files": 8,
-      "en_files": 8,
-      "pairs": 8
+      "zh_files": 3,
+      "en_files": 3,
+      "pairs": 3
     },
     "numeric_chain": {
-      "zh_files": 345,
-      "en_files": 383,
-      "pairs": 396
+      "zh_files": 340,
+      "en_files": 377,
+      "pairs": 391
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -2642,7 +2642,7 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 3,
+      "numeric_chains": 4,
       "numeric_evidence": [
         "The 1839 condition is 1 line; 1895 changes only the screening variable across 2 versions; each failure takes 3 lines with 1 year tag.",
         "| 1 | Write 1839 medium, exposure, viewing in 1 line; ask for a retelling | The other person retells 1 line and names 1839 |"
@@ -9402,8 +9402,10 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 2. Take the reference | Last frame of 03: right hand holds cup, handle right, rim 8 cm from table edge; left cuff above elbow | Five states entered on the shot 03 card |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -9413,7 +9415,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -18894,14 +18896,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "The list has 4 columns, the floor plan marks 2 positions, 2 long shots are split, and 1 third person retells the order.",
+        "| 1 | Fill 4 columns and place 1 sample in each | No column is missing; numbers give 1 clear order |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -18910,8 +18910,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -18926,14 +18926,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "1 monologue has 1 listener, 2 action sets interfere, 2 background characters have tasks, and the listener is removed for 1 comparison pass.",
+        "| 1 | Give 1 monologue 1 listener and 1 visible reaction | Listener and reaction are nameable; 0 air speeches |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -18942,8 +18940,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -18987,14 +18985,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "3 scenes each have 1 change sentence, 1 stake and 1 condition change; 1 obstacle escalates twice; 3 deletion retellings are run.",
+        "| 1 | Write 1 from-X-to-Y sentence per scene | 3 changes are each retold in 1 sentence |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19003,8 +18999,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -19046,14 +19042,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "2 scenes share 1 object, 2 inserts each replace 1 line, review changes 3 panels, and 1 viewer watches the card-free cut.",
+        "| 1 | Find 1 shared action, object or sound across 2 scenes | Both scenes share 1 object and the cut connects |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19062,8 +19056,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -19105,14 +19099,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "The goal line is compared once, 2 columns hold 3 actions each, 1 explanatory line is cut, and a stagehand finds 1 set by number.",
+        "| 2 | Write 3 filmable actions in each of 2 columns | 6 actions are filmable and the methods differ visibly |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19121,8 +19113,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20247,13 +20239,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "镜头表 4 列，场地图 2 个机位，2 个超时镜头拆镜，第三人复述 1 遍。",
+        "| 1 | 每格填镜号、景别、动作、秒数 4 列，各放 1 份示例 | 4 列不缺，按镜号能排出 1 条先后线 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -20262,8 +20253,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20278,13 +20269,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "1 段独白配 1 个听众，2 组动作互相干扰，2 位背景人物各有任务，删听众对照 1 次。",
+        "| 1 | 给 1 段独白安排 1 个走不开的听众和 1 个可见反应 | 听众位置与反应可指认，0 处对着空气讲 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -20293,8 +20283,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20338,13 +20328,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "3 场各 1 句变化、1 句赌注、1 条条件变化；",
+        "| 1 | 3 场各写 1 句从什么变成什么 | 3 场变化各 1 句，可分别复述 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -20353,8 +20342,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20396,13 +20385,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "2 场共用 1 个物件，2 个插入镜头各顶 1 句台词，评审只改 3 格，请观众看 1 遍无字幕版本。",
+        "| 1 | 相邻 2 场找 1 个共同动作/物件/声音接切 | 2 场共用 1 个物件，出画入画可连 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -20411,8 +20399,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20454,13 +20442,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "目标原文并列 1 次，左右两栏各 3 个动作，删 1 句解释台词，场务按场号找景 1 次。",
+        "| 1 | 中点前后目标那一行原样并列，逐字比对 1 次 | 目标文字 0 处改动，只换方法栏 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -20469,8 +20456,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },

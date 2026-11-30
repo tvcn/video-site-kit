@@ -9,13 +9,24 @@
 | Insert Shot: One Detail Beats One Line | Single page and project file | Do not use an insert as decoration; if it carries no information… |  |
 | Board Review: Let Camera and Edit Find the Gaps | Single page and reviewer | Do not redraw the whole board in review; three panels per round i… |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 1 shared action across 2 adjacent scenes |  |
+| 1 card-free viewer pass |  |
+| 2 inserts with replaced lines |  |
+| 1-to-2-second insert lengths |  |
+| 3 panels changed in review |  |
+| shared-action list and insert-information table |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] Adjacent scenes share at least one action, object, or sound
 - [ ] The time jump reads without a title card
 - [ ] Remove the card and the audience can still say how much time passed or where they are
@@ -26,7 +37,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason
