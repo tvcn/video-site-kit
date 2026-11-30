@@ -31,9 +31,14 @@ Four checks, each chosen because the existing gates cannot see it:
 Outputs generator/audits/depth-tier.json.
 
 Mode:
-  DEPTH_TIER_MODE=warn  (default) always exits 0, reports gaps only.
-  DEPTH_TIER_MODE=fail            exits 1 when template_deep_case hits exist.
-  Fail mode is reserved for E6; do not enable it until E1-E4 are complete.
+  DEPTH_TIER_MODE=warn  (default when run standalone) always exits 0, reports gaps.
+  DEPTH_TIER_MODE=fail            exits 1 on template_deep_case hits or on a
+                                  linked work record that is missing, empty or
+                                  has no page-specific field traceable to the page.
+  E6 enables fail mode in build-all.mjs as a hard gate. The other three checks
+  (numeric chain, figure sequence, link paths) stay informational: figure
+  sequence has a documented set of device pages with no safe second figure,
+  so hard-failing it would reject deliberate editorial decisions.
 """
 from __future__ import annotations
 
@@ -214,6 +219,40 @@ def has_observable(text: str, lang: str) -> bool:
     return bool(PHENOM_EN_RE.search(low)) or any(w in low for w in OBSERVABLE_EN)
 
 
+def template_crosscheck(slug: str, lang: str, body: str, all_hrefs: list) -> dict:
+    """E6 cross-check: a linked work record must exist and carry page-specific
+    fields that can be traced back to the page body (not a generic empty shell).
+
+    Returns a report dict; `ok` is False only when a page links a template that
+    is missing, empty, or has a specific-fields section with zero overlap with
+    the page body. Pages without a template link are not penalised.
+    """
+    tpl_hrefs = [h for h in all_hrefs if "assets/templates/" in (h if isinstance(h, str) else " ".join(h))]
+    if not tpl_hrefs:
+        return {"linked": False, "ok": True, "reason": "no template link"}
+    stem = slug.split("/")[-1]
+    name = f"{stem}-record.{lang}.md"
+    path = ROOT / "assets" / "templates" / name
+    if not path.exists():
+        return {"linked": True, "ok": False, "reason": "missing template", "template": name}
+    text = path.read_text(encoding="utf-8").strip()
+    if not text:
+        return {"linked": True, "ok": False, "reason": "empty template", "template": name}
+    m = re.search(r"(?s)(?:本页演练字段|Page-specific fields)(.*?)(?:##|\Z)", text)
+    if not m:
+        return {"linked": True, "ok": True, "reason": "no specific-fields section", "template": name}
+    fields = re.findall(r"\|\s*([^|\n]{3,60}?)\s*\|\s*\|", m.group(1))
+    page_tokens = set(re.findall(r"[\u4e00-\u9fff]{2,}|[a-z]{4,}|\d+", body.lower()))
+    overlap = 0
+    for f in fields:
+        toks = set(re.findall(r"[\u4e00-\u9fff]{2,}|[a-z]{4,}|\d+", f.lower()))
+        if toks & page_tokens:
+            overlap += 1
+    ok = overlap >= 1
+    return {"linked": True, "ok": ok, "reason": "field overlap", "template": name,
+            "fields": len(fields), "overlap": overlap}
+
+
 def link_layers(hrefs: list[str], site: str) -> tuple[list[str], list[str]]:
     """Exclude template downloads/navigation, then map targets to path layers."""
     links = []
@@ -267,6 +306,7 @@ def main() -> int:
         all_hrefs = HREF.findall(body)
         links, layers = link_layers(all_hrefs, site)
         template_links = sum(1 for h in all_hrefs if "assets/templates/" in (h if isinstance(h, str) else " ".join(h)))
+        tpl_check = template_crosscheck(slug, lang, body, all_hrefs)
 
         item = {
             "file": rel,
@@ -284,6 +324,7 @@ def main() -> int:
             "observable_captions": len(phen),
             "generic_caption_tail": generic_tail,
             "template_links": template_links,
+            "template_check": tpl_check,
             "body_links": len(links),
             "path_layers": sorted(set(layers)),
             "checks": {
@@ -340,6 +381,11 @@ def main() -> int:
             "files": sum(1 for x in items if x["generic_caption_tail"]),
             "note": "Extra observation, not part of the four E0 checks. Reserved for E4.",
         },
+        "template_crosscheck": {
+            "pages_with_template": sum(1 for x in items if x["template_check"]["linked"]),
+            "failing_files": sum(1 for x in items if not x["template_check"]["ok"]),
+            "note": "E6: linked work record must exist, be non-empty and carry page-specific fields traceable to the page body.",
+        },
         "pass_files": sum(1 for x in items if x["pass"]),
         "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation.",
     }
@@ -351,8 +397,11 @@ def main() -> int:
     )
     print(json.dumps(summary, ensure_ascii=False, indent=2))
 
-    if summary["mode"] == "fail" and summary["template_deep_case"]["pairs"] > 0:
-        return 1
+    if summary["mode"] == "fail":
+        if summary["template_deep_case"]["pairs"] > 0:
+            return 1
+        if summary["template_crosscheck"]["failing_files"] > 0:
+            return 1
     return 0
 
 

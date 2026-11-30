@@ -1,0 +1,8419 @@
+{
+  "generated": "2026-11-30",
+  "rows": [
+    {
+      "slug": "16mm",
+      "template": "16mm-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 439,
+      "hits": [
+        "电影",
+        "16mm",
+        "从影",
+        "影院",
+        "教室",
+        "走到"
+      ],
+      "page_slug": "16mm",
+      "page_exists": true
+    },
+    {
+      "slug": "1839",
+      "template": "1839-record.zh.md",
+      "grade": "A",
+      "tokens": 13,
+      "len": 382,
+      "hits": [
+        "次变",
+        "可复",
+        "第一",
+        "影第",
+        "摄影",
+        "变成"
+      ],
+      "page_slug": "1839",
+      "page_exists": true
+    },
+    {
+      "slug": "1895",
+      "template": "1895-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 2255,
+      "hits": [
+        "影史",
+        "电影",
+        "执行",
+        "1895",
+        "可执",
+        "制作"
+      ],
+      "page_slug": "1895",
+      "page_exists": true
+    },
+    {
+      "slug": "2d-animation",
+      "template": "2d-animation-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 1956,
+      "hits": [
+        "关键",
+        "循环",
+        "动画",
+        "键帧"
+      ],
+      "page_slug": "2d-animation",
+      "page_exists": true
+    },
+    {
+      "slug": "2d-camera",
+      "template": "2d-camera-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 446,
+      "hits": [
+        "运镜",
+        "二维",
+        "维运"
+      ],
+      "page_slug": "2d-camera",
+      "page_exists": true
+    },
+    {
+      "slug": "2d-compositing",
+      "template": "2d-compositing-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 430,
+      "hits": [
+        "背景",
+        "合成",
+        "二维",
+        "维合",
+        "前景"
+      ],
+      "page_slug": "2d-compositing",
+      "page_exists": true
+    },
+    {
+      "slug": "3d-pipeline",
+      "template": "3d-pipeline-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 3067,
+      "hits": [
+        "画管",
+        "渲染",
+        "动画",
+        "管线"
+      ],
+      "page_slug": "3d-pipeline",
+      "page_exists": true
+    },
+    {
+      "slug": "accessibility-caption",
+      "template": "accessibility-caption-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 439,
+      "hits": [
+        "障碍",
+        "人也",
+        "让听",
+        "的人",
+        "跟上",
+        "听不"
+      ],
+      "page_slug": "accessibility-caption",
+      "page_exists": true
+    },
+    {
+      "slug": "actor-adjustment",
+      "template": "actor-adjustment-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 440,
+      "hits": [
+        "调整",
+        "形容",
+        "给动",
+        "员调",
+        "演员",
+        "只给"
+      ],
+      "page_slug": "actor-adjustment",
+      "page_exists": true
+    },
+    {
+      "slug": "adaptation",
+      "template": "adaptation-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 459,
+      "hits": [
+        "从真",
+        "到可",
+        "改编",
+        "真实",
+        "拍剧",
+        "事件"
+      ],
+      "page_slug": "adaptation",
+      "page_exists": true
+    },
+    {
+      "slug": "ai-audio-tool",
+      "template": "ai-audio-tool-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 1026,
+      "hits": [
+        "频工",
+        "权与",
+        "工具",
+        "授权",
+        "音频",
+        "音质"
+      ],
+      "page_slug": "ai-audio-tool",
+      "page_exists": true
+    },
+    {
+      "slug": "ai-label-law",
+      "template": "ai-label-law-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 1318,
+      "hits": [
+        "技术",
+        "披露",
+        "内容",
+        "标识",
+        "地区",
+        "术标"
+      ],
+      "page_slug": "ai-label-law",
+      "page_exists": true
+    },
+    {
+      "slug": "ai-video-history",
+      "template": "ai-video-history-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 2875,
+      "hits": [
+        "生成",
+        "影像",
+        "自动",
+        "处理",
+        "动处"
+      ],
+      "page_slug": "ai-video-history",
+      "page_exists": true
+    },
+    {
+      "slug": "ai-video-tool",
+      "template": "ai-video-tool-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 434,
+      "hits": [
+        "视频",
+        "频工",
+        "可控",
+        "先看",
+        "工具",
+        "看可"
+      ],
+      "page_slug": "ai-video-tool",
+      "page_exists": true
+    },
+    {
+      "slug": "algorithm-feed",
+      "template": "algorithm-feed-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 449,
+      "hits": [
+        "推荐",
+        "看到",
+        "同一",
+        "什么",
+        "你总",
+        "么你"
+      ],
+      "page_slug": "algorithm-feed",
+      "page_exists": true
+    },
+    {
+      "slug": "anamorphic",
+      "template": "anamorphic-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 988,
+      "hits": [
+        "炫光",
+        "变形",
+        "畸变",
+        "光与",
+        "宽银",
+        "形宽"
+      ],
+      "page_slug": "anamorphic",
+      "page_exists": true
+    },
+    {
+      "slug": "animatic-boarding",
+      "template": "animatic-boarding-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 436,
+      "hits": [
+        "定时",
+        "再补",
+        "先定",
+        "态分",
+        "动态",
+        "时长"
+      ],
+      "page_slug": "animatic-boarding",
+      "page_exists": true
+    },
+    {
+      "slug": "animatic-pipeline",
+      "template": "animatic-pipeline-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 931,
+      "hits": [
+        "定时",
+        "镜头",
+        "配音",
+        "改镜"
+      ],
+      "page_slug": "animatic-pipeline",
+      "page_exists": true
+    },
+    {
+      "slug": "animation-case",
+      "template": "animation-case-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 460,
+      "hits": [
+        "从分",
+        "镜到",
+        "片复",
+        "分镜",
+        "复盘",
+        "成片"
+      ],
+      "page_slug": "animation-case",
+      "page_exists": true
+    },
+    {
+      "slug": "animation-history",
+      "template": "animation-history-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 2880,
+      "hits": [
+        "画史",
+        "璐珞",
+        "赛璐",
+        "动画"
+      ],
+      "page_slug": "animation-history",
+      "page_exists": true
+    },
+    {
+      "slug": "animation-lip-sync",
+      "template": "animation-lip-sync-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 2663,
+      "hits": [
+        "表情",
+        "口型"
+      ],
+      "page_slug": "animation-lip-sync",
+      "page_exists": true
+    },
+    {
+      "slug": "animation-principles",
+      "template": "animation-principles-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 857,
+      "hits": [
+        "全用",
+        "二原",
+        "别一",
+        "十二",
+        "一次",
+        "原则"
+      ],
+      "page_slug": "animation-principles",
+      "page_exists": true
+    },
+    {
+      "slug": "animation-software",
+      "template": "animation-software-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 1020,
+      "hits": [
+        "定格",
+        "画软",
+        "软件",
+        "动画"
+      ],
+      "page_slug": "animation-software",
+      "page_exists": true
+    },
+    {
+      "slug": "animation-timing",
+      "template": "animation-timing-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 2097,
+      "hits": [
+        "重量",
+        "的时",
+        "决定",
+        "时间",
+        "动画",
+        "之间"
+      ],
+      "page_slug": "animation-timing",
+      "page_exists": true
+    },
+    {
+      "slug": "animation-walk",
+      "template": "animation-walk-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 2591,
+      "hits": [
+        "循环",
+        "路循",
+        "走路"
+      ],
+      "page_slug": "animation-walk",
+      "page_exists": true
+    },
+    {
+      "slug": "anticipation",
+      "template": "anticipation-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 431,
+      "hits": [
+        "备动",
+        "众先",
+        "动作",
+        "先知",
+        "知道",
+        "预备"
+      ],
+      "page_slug": "anticipation",
+      "page_exists": true
+    },
+    {
+      "slug": "archive",
+      "template": "archive-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 440,
+      "hits": [
+        "归档",
+        "后还",
+        "能打",
+        "打开",
+        "还能",
+        "三年"
+      ],
+      "page_slug": "archive",
+      "page_exists": true
+    },
+    {
+      "slug": "archive-reuse",
+      "template": "archive-reuse-record.zh.md",
+      "grade": "A",
+      "tokens": 13,
+      "len": 521,
+      "hits": [
+        "与资",
+        "档与",
+        "下一",
+        "归档",
+        "子更",
+        "片子"
+      ],
+      "page_slug": "archive-reuse",
+      "page_exists": true
+    },
+    {
+      "slug": "armature",
+      "template": "armature-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 419,
+      "hits": [
+        "偶骨",
+        "才能",
+        "住才",
+        "人偶",
+        "站住",
+        "能演"
+      ],
+      "page_slug": "armature",
+      "page_exists": true
+    },
+    {
+      "slug": "aspect-calculator",
+      "template": "aspect-calculator-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 1902,
+      "hits": [
+        "裁切",
+        "大裁",
+        "画幅",
+        "全构",
+        "构图",
+        "安全"
+      ],
+      "page_slug": "aspect-calculator",
+      "page_exists": true
+    },
+    {
+      "slug": "asset-handoff",
+      "template": "asset-handoff-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 433,
+      "hits": [
+        "缓存",
+        "资产",
+        "交接",
+        "产交",
+        "命名",
+        "版本"
+      ],
+      "page_slug": "asset-handoff",
+      "page_exists": true
+    },
+    {
+      "slug": "audio-description",
+      "template": "audio-description-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 438,
+      "hits": [
+        "述影",
+        "说给",
+        "口述",
+        "人听",
+        "把画",
+        "面说"
+      ],
+      "page_slug": "audio-description",
+      "page_exists": true
+    },
+    {
+      "slug": "audio-interface",
+      "template": "audio-interface-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 964,
+      "hits": [
+        "接口",
+        "入与",
+        "增益",
+        "与增",
+        "音频",
+        "频接"
+      ],
+      "page_slug": "audio-interface",
+      "page_exists": true
+    },
+    {
+      "slug": "audio-noise-fix",
+      "template": "audio-noise-fix-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 429,
+      "hits": [
+        "噪排",
+        "开始",
+        "底噪",
+        "从房",
+        "排查",
+        "间开"
+      ],
+      "page_slug": "audio-noise-fix",
+      "page_exists": true
+    },
+    {
+      "slug": "audio-position",
+      "template": "audio-position-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 1425,
+      "hits": [
+        "筒位",
+        "录音",
+        "位置",
+        "设备",
+        "话筒"
+      ],
+      "page_slug": "audio-position",
+      "page_exists": true
+    },
+    {
+      "slug": "axis-line",
+      "template": "axis-line-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 1745,
+      "hits": [
+        "跨轴",
+        "左右",
+        "决定",
+        "记录",
+        "轴线"
+      ],
+      "page_slug": "axis-line",
+      "page_exists": true
+    },
+    {
+      "slug": "b-roll",
+      "template": "b-roll-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 1716,
+      "hits": [
+        "句话",
+        "画面"
+      ],
+      "page_slug": "b-roll",
+      "page_exists": true
+    },
+    {
+      "slug": "backup-3-2-1",
+      "template": "backup-3-2-1-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 973,
+      "hits": [
+        "做完",
+        "天做",
+        "当天",
+        "备份"
+      ],
+      "page_slug": "backup-3-2-1",
+      "page_exists": true
+    },
+    {
+      "slug": "backup-recovery",
+      "template": "backup-recovery-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 438,
+      "hits": [
+        "演一",
+        "一次",
+        "份恢",
+        "次恢",
+        "恢复",
+        "备份"
+      ],
+      "page_slug": "backup-recovery",
+      "page_exists": true
+    },
+    {
+      "slug": "bitrate-calculator",
+      "template": "bitrate-calculator-record.zh.md",
+      "grade": "A",
+      "tokens": 15,
+      "len": 2416,
+      "hits": [
+        "定平",
+        "排容",
+        "均码",
+        "体积",
+        "53.3",
+        "积计"
+      ],
+      "page_slug": "bitrate-calculator",
+      "page_exists": true
+    },
+    {
+      "slug": "blocking",
+      "template": "blocking-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 912,
+      "hits": [
+        "让人",
+        "人用",
+        "身体",
+        "走位",
+        "说话",
+        "体说"
+      ],
+      "page_slug": "blocking",
+      "page_exists": true
+    },
+    {
+      "slug": "blockout",
+      "template": "blockout-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 868,
+      "hits": [
+        "和机",
+        "机位",
+        "先定",
+        "例和",
+        "定比",
+        "比例"
+      ],
+      "page_slug": "blockout",
+      "page_exists": true
+    },
+    {
+      "slug": "board-review",
+      "template": "board-review-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 441,
+      "hits": [
+        "评审",
+        "先挑",
+        "摄影",
+        "剪辑",
+        "辑先",
+        "让摄"
+      ],
+      "page_slug": "board-review",
+      "page_exists": true
+    },
+    {
+      "slug": "boom-operator",
+      "template": "boom-operator-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 451,
+      "hits": [
+        "动作",
+        "吊杆",
+        "杆操",
+        "着动",
+        "作走",
+        "操作"
+      ],
+      "page_slug": "boom-operator",
+      "page_exists": true
+    },
+    {
+      "slug": "boom-swing",
+      "template": "boom-swing-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 424,
+      "hits": [
+        "台词",
+        "吊杆",
+        "杆移",
+        "着台",
+        "词走",
+        "跟着"
+      ],
+      "page_slug": "boom-swing",
+      "page_exists": true
+    },
+    {
+      "slug": "brand-film",
+      "template": "brand-film-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 2770,
+      "hits": [
+        "句话",
+        "一句",
+        "品牌",
+        "相信",
+        "牌片"
+      ],
+      "page_slug": "brand-film",
+      "page_exists": true
+    },
+    {
+      "slug": "brand-film-breakdown",
+      "template": "brand-film-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 923,
+      "hits": [
+        "90 秒",
+        "怎么",
+        "拉片",
+        "秒怎",
+        "品牌",
+        "片拉"
+      ],
+      "page_slug": "brand-film-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "brand-film-template",
+      "template": "brand-film-template-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 424,
+      "hits": [
+        "片模",
+        "品牌",
+        "证据",
+        "模板",
+        "落点",
+        "主张"
+      ],
+      "page_slug": "brand-film-template",
+      "page_exists": true
+    },
+    {
+      "slug": "budget-calculator",
+      "template": "budget-calculator-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 2779,
+      "hits": [
+        "10%",
+        "15",
+        "四块",
+        "50",
+        "预算",
+        "计算"
+      ],
+      "page_slug": "budget-calculator",
+      "page_exists": true
+    },
+    {
+      "slug": "budget-contingency",
+      "template": "budget-contingency-record.zh.md",
+      "grade": "A",
+      "tokens": 13,
+      "len": 2516,
+      "hits": [
+        "完工",
+        "先触",
+        "预测",
+        "再审",
+        "天预",
+        "备金"
+      ],
+      "page_slug": "budget-contingency",
+      "page_exists": true
+    },
+    {
+      "slug": "budget-map",
+      "template": "budget-map-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 365,
+      "hits": [
+        "钱分",
+        "四块",
+        "算表",
+        "分成",
+        "把钱",
+        "预算"
+      ],
+      "page_slug": "budget-map",
+      "page_exists": true
+    },
+    {
+      "slug": "budget-quote",
+      "template": "budget-quote-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 505,
+      "hits": [
+        "进数",
+        "与报",
+        "险写",
+        "把风",
+        "预算",
+        "报价"
+      ],
+      "page_slug": "budget-quote",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-audio-field",
+      "template": "buy-audio-field-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 529,
+      "hits": [
+        "时码",
+        "点与",
+        "位浮",
+        "音机",
+        "录音",
+        "场录"
+      ],
+      "page_slug": "buy-audio-field",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-audio-first",
+      "template": "buy-audio-first-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 529,
+      "hits": [
+        "克风",
+        "底噪",
+        "麦克",
+        "录音",
+        "与增",
+        "增益"
+      ],
+      "page_slug": "buy-audio-first",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-batteries",
+      "template": "buy-batteries-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 508,
+      "hits": [
+        "买电",
+        "通信",
+        "与安",
+        "容量",
+        "电池",
+        "安全"
+      ],
+      "page_slug": "buy-batteries",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-camera-budget",
+      "template": "buy-camera-budget-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 582,
+      "hits": [
+        "定机",
+        "定预",
+        "相机",
+        "先定",
+        "再定",
+        "机身"
+      ],
+      "page_slug": "buy-camera-budget",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-camera-cine",
+      "template": "buy-camera-cine-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 548,
+      "hits": [
+        "影机",
+        "买电",
+        "电影",
+        "当成",
+        "能拍",
+        "购买"
+      ],
+      "page_slug": "buy-camera-cine",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-gimbal-first",
+      "template": "buy-gimbal-first-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 516,
+      "hits": [
+        "一台",
+        "第一",
+        "跟随",
+        "定器",
+        "调平",
+        "平与"
+      ],
+      "page_slug": "buy-gimbal-first",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-lens-first",
+      "template": "buy-lens-first-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 540,
+      "hits": [
+        "镜头",
+        "呼吸",
+        "焦段",
+        "光圈",
+        "先买",
+        "圈与"
+      ],
+      "page_slug": "buy-lens-first",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-lens-zoom",
+      "template": "buy-lens-zoom-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 524,
+      "hits": [
+        "变焦",
+        "呼吸",
+        "伺服",
+        "与伺",
+        "购买",
+        "买变"
+      ],
+      "page_slug": "buy-lens-zoom",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-light-kit",
+      "template": "buy-light-kit-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 531,
+      "hits": [
+        "光套",
+        "灯光",
+        "买灯",
+        "买柔",
+        "先买",
+        "买亮"
+      ],
+      "page_slug": "buy-light-kit",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-light-led",
+      "template": "buy-light-led-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 537,
+      "hits": [
+        "供电",
+        "购买",
+        "亮度",
+        "与供",
+        "闪与",
+        "频闪"
+      ],
+      "page_slug": "buy-light-led",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-monitor",
+      "template": "buy-monitor-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 531,
+      "hits": [
+        "域与",
+        "延迟",
+        "监视",
+        "亮度",
+        "视器",
+        "色域"
+      ],
+      "page_slug": "buy-monitor",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-monitor-hdr",
+      "template": "buy-monitor-hdr-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 2591,
+      "hits": [
+        "开验",
+        "五种",
+        "种用",
+        "监视",
+        "视器",
+        "把五"
+      ],
+      "page_slug": "buy-monitor-hdr",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-nas-raid",
+      "template": "buy-nas-raid-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 539,
+      "hits": [
+        "建与",
+        "重建",
+        "吞吐",
+        "噪声",
+        "与噪",
+        "购买"
+      ],
+      "page_slug": "buy-nas-raid",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-post-software",
+      "template": "buy-post-software-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 577,
+      "hits": [
+        "交付",
+        "买工",
+        "与交",
+        "流程",
+        "软件",
+        "期软"
+      ],
+      "page_slug": "buy-post-software",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-storage",
+      "template": "buy-storage-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 542,
+      "hits": [
+        "速度",
+        "项目",
+        "目存",
+        "与备",
+        "存储",
+        "买项"
+      ],
+      "page_slug": "buy-storage",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-storage-cards",
+      "template": "buy-storage-cards-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 525,
+      "hits": [
+        "买存",
+        "入与",
+        "发热",
+        "储卡",
+        "持续",
+        "存储"
+      ],
+      "page_slug": "buy-storage-cards",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-timecode",
+      "template": "buy-timecode-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 502,
+      "hits": [
+        "时码",
+        "与电",
+        "同步",
+        "电池",
+        "码器",
+        "购买"
+      ],
+      "page_slug": "buy-timecode",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-tripod",
+      "template": "buy-tripod-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 514,
+      "hits": [
+        "三脚",
+        "脚架",
+        "高度",
+        "扭转",
+        "与高",
+        "转与"
+      ],
+      "page_slug": "buy-tripod",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-tripod-fluid",
+      "template": "buy-tripod-fluid-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 520,
+      "hits": [
+        "云台",
+        "与回",
+        "阻尼",
+        "衡与",
+        "平衡",
+        "压云"
+      ],
+      "page_slug": "buy-tripod-fluid",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-used-gear",
+      "template": "buy-used-gear-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 535,
+      "hits": [
+        "与维",
+        "手器",
+        "购买",
+        "维修",
+        "传感",
+        "二手"
+      ],
+      "page_slug": "buy-used-gear",
+      "page_exists": true
+    },
+    {
+      "slug": "buy-wireless-lav",
+      "template": "buy-wireless-lav-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 510,
+      "hits": [
+        "线领",
+        "买无",
+        "延迟",
+        "点与",
+        "无线",
+        "距离"
+      ],
+      "page_slug": "buy-wireless-lav",
+      "page_exists": true
+    },
+    {
+      "slug": "call-sheet",
+      "template": "call-sheet-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 1850,
+      "hits": [
+        "通告",
+        "告单"
+      ],
+      "page_slug": "call-sheet",
+      "page_exists": true
+    },
+    {
+      "slug": "camera-black-balance",
+      "template": "camera-black-balance-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 421,
+      "hits": [
+        "把噪",
+        "黑平",
+        "噪点",
+        "相机",
+        "当风",
+        "风格"
+      ],
+      "page_slug": "camera-black-balance",
+      "page_exists": true
+    },
+    {
+      "slug": "camera-choice",
+      "template": "camera-choice-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 2143,
+      "hits": [
+        "怎么",
+        "相机",
+        "品牌"
+      ],
+      "page_slug": "camera-choice",
+      "page_exists": true
+    },
+    {
+      "slug": "camera-height",
+      "template": "camera-height-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 1734,
+      "hits": [
+        "偏移",
+        "眼高",
+        "高度",
+        "机位",
+        "决定",
+        "记录"
+      ],
+      "page_slug": "camera-height",
+      "page_exists": true
+    },
+    {
+      "slug": "camera-move",
+      "template": "camera-move-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 1849,
+      "hits": [
+        "运镜",
+        "什么"
+      ],
+      "page_slug": "camera-move",
+      "page_exists": true
+    },
+    {
+      "slug": "camera-obscura",
+      "template": "camera-obscura-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 448,
+      "hits": [
+        "图像",
+        "暗箱",
+        "像先",
+        "会倒",
+        "过来",
+        "先学"
+      ],
+      "page_slug": "camera-obscura",
+      "page_exists": true
+    },
+    {
+      "slug": "case-brand-product-composite",
+      "template": "case-brand-product-composite-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 1945,
+      "hits": [
+        "个镜",
+        "品案",
+        "镜头",
+        "卖点",
+        "六个",
+        "产品"
+      ],
+      "page_slug": "case-brand-product-composite",
+      "page_exists": true
+    },
+    {
+      "slug": "case-corporate-composite",
+      "template": "case-corporate-composite-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 2763,
+      "hits": [
+        "部门",
+        "工厂",
+        "企业",
+        "案例"
+      ],
+      "page_slug": "case-corporate-composite",
+      "page_exists": true
+    },
+    {
+      "slug": "case-documentary-composite",
+      "template": "case-documentary-composite-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 3012,
+      "hits": [
+        "纪录",
+        "不可",
+        "可重"
+      ],
+      "page_slug": "case-documentary-composite",
+      "page_exists": true
+    },
+    {
+      "slug": "case-event-composite",
+      "template": "case-event-composite-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 3195,
+      "hits": [
+        "活动",
+        "环节"
+      ],
+      "page_slug": "case-event-composite",
+      "page_exists": true
+    },
+    {
+      "slug": "case-experimental",
+      "template": "case-experimental-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 2823,
+      "hits": [
+        "240 秒",
+        "实验",
+        "重复",
+        "规则",
+        "验影",
+        "影像"
+      ],
+      "page_slug": "case-experimental",
+      "page_exists": true
+    },
+    {
+      "slug": "case-food-composite",
+      "template": "case-food-composite-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 2749,
+      "hits": [
+        "时效",
+        "美食",
+        "色彩"
+      ],
+      "page_slug": "case-food-composite",
+      "page_exists": true
+    },
+    {
+      "slug": "case-interview-composite",
+      "template": "case-interview-composite-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 3473,
+      "hits": [
+        "问题",
+        "双机",
+        "访谈",
+        "题链",
+        "私与",
+        "8 分钟"
+      ],
+      "page_slug": "case-interview-composite",
+      "page_exists": true
+    },
+    {
+      "slug": "case-music-performance-composite",
+      "template": "case-music-performance-composite-record.zh.md",
+      "grade": "A",
+      "tokens": 16,
+      "len": 2054,
+      "hits": [
+        "表演",
+        "音乐",
+        "先过",
+        "步声",
+        "过授",
+        "同步"
+      ],
+      "page_slug": "case-music-performance-composite",
+      "page_exists": true
+    },
+    {
+      "slug": "case-music-video",
+      "template": "case-music-video-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 261,
+      "hits": [
+        "个母",
+        "三个",
+        "首歌",
+        "母题",
+        "题撑",
+        "一首"
+      ],
+      "page_slug": "case-music-video",
+      "page_exists": true
+    },
+    {
+      "slug": "case-news",
+      "template": "case-news-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 533,
+      "hits": [
+        "90 秒",
+        "新闻",
+        "场案",
+        "闻现",
+        "先核",
+        "现场"
+      ],
+      "page_slug": "case-news",
+      "page_exists": true
+    },
+    {
+      "slug": "case-short-drama-composite",
+      "template": "case-short-drama-composite-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 2020,
+      "hits": [
+        "剧案",
+        "短剧",
+        "天的",
+        "钩子",
+        "代价",
+        "的钩"
+      ],
+      "page_slug": "case-short-drama-composite",
+      "page_exists": true
+    },
+    {
+      "slug": "case-sports-composite",
+      "template": "case-sports-composite-record.zh.md",
+      "grade": "A",
+      "tokens": 14,
+      "len": 2000,
+      "hits": [
+        "焦与",
+        "与安",
+        "拍时",
+        "边界",
+        "长焦",
+        "动案"
+      ],
+      "page_slug": "case-sports-composite",
+      "page_exists": true
+    },
+    {
+      "slug": "case-vertical-series-composite",
+      "template": "case-vertical-series-composite-record.zh.md",
+      "grade": "A",
+      "tokens": 13,
+      "len": 2014,
+      "hits": [
+        "场景",
+        "景拍",
+        "同一",
+        "系列",
+        "一场",
+        "屏系"
+      ],
+      "page_slug": "case-vertical-series-composite",
+      "page_exists": true
+    },
+    {
+      "slug": "case-vlog",
+      "template": "case-vlog-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 264,
+      "hits": [
+        "只拍",
+        "一个",
+        "旅拍",
+        "发现",
+        "案例",
+        "拍一"
+      ],
+      "page_slug": "case-vlog",
+      "page_exists": true
+    },
+    {
+      "slug": "case-wedding",
+      "template": "case-wedding-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 525,
+      "hits": [
+        "礼案",
+        "补拍",
+        "能补",
+        "6 分钟",
+        "案例",
+        "婚礼"
+      ],
+      "page_slug": "case-wedding",
+      "page_exists": true
+    },
+    {
+      "slug": "casting",
+      "template": "casting-record.zh.md",
+      "grade": "A",
+      "tokens": 13,
+      "len": 2525,
+      "hits": [
+        "工作",
+        "作手",
+        "代方",
+        "选角",
+        "同意",
+        "系与"
+      ],
+      "page_slug": "casting",
+      "page_exists": true
+    },
+    {
+      "slug": "casting-callback",
+      "template": "casting-callback-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 435,
+      "hits": [
+        "段动",
+        "用同",
+        "一段",
+        "动作",
+        "同一",
+        "作对"
+      ],
+      "page_slug": "casting-callback",
+      "page_exists": true
+    },
+    {
+      "slug": "cfexpress",
+      "template": "cfexpress-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 1003,
+      "hits": [
+        "速度",
+        "与发",
+        "度与",
+        "发热"
+      ],
+      "page_slug": "cfexpress",
+      "page_exists": true
+    },
+    {
+      "slug": "cg-integration",
+      "template": "cg-integration-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 442,
+      "hits": [
+        "起对",
+        "一起",
+        "合成",
+        "雾一"
+      ],
+      "page_slug": "cg-integration",
+      "page_exists": true
+    },
+    {
+      "slug": "character-arc",
+      "template": "character-arc-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 1747,
+      "hits": [
+        "选择",
+        "人物",
+        "物弧",
+        "变好",
+        "不是"
+      ],
+      "page_slug": "character-arc",
+      "page_exists": true
+    },
+    {
+      "slug": "child-actors",
+      "template": "child-actors-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 453,
+      "hits": [
+        "给任",
+        "指令",
+        "任务",
+        "拍孩",
+        "孩子",
+        "给指"
+      ],
+      "page_slug": "child-actors",
+      "page_exists": true
+    },
+    {
+      "slug": "cine-camera",
+      "template": "cine-camera-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 949,
+      "hits": [
+        "影机",
+        "电影",
+        "卡口",
+        "传感",
+        "录制",
+        "感器"
+      ],
+      "page_slug": "cine-camera",
+      "page_exists": true
+    },
+    {
+      "slug": "cleanup",
+      "template": "cleanup-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 448,
+      "hits": [
+        "掉信",
+        "清理",
+        "擦掉",
+        "不擦",
+        "信息",
+        "掉穿"
+      ],
+      "page_slug": "cleanup",
+      "page_exists": true
+    },
+    {
+      "slug": "clickbait",
+      "template": "clickbait-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 456,
+      "hits": [
+        "给了",
+        "承诺",
+        "标题",
+        "正文",
+        "诺了",
+        "什么"
+      ],
+      "page_slug": "clickbait",
+      "page_exists": true
+    },
+    {
+      "slug": "cloud-render",
+      "template": "cloud-render-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 436,
+      "hits": [
+        "云渲",
+        "本与",
+        "与传",
+        "成本",
+        "渲染",
+        "传输"
+      ],
+      "page_slug": "cloud-render",
+      "page_exists": true
+    },
+    {
+      "slug": "cob-light",
+      "template": "cob-light-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 971,
+      "hits": [
+        "灯加",
+        "盏灯",
+        "一盏",
+        "加柔",
+        "柔光",
+        "光箱"
+      ],
+      "page_slug": "cob-light",
+      "page_exists": true
+    },
+    {
+      "slug": "color",
+      "template": "color-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 1970,
+      "hits": [
+        "调色",
+        "风格"
+      ],
+      "page_slug": "color",
+      "page_exists": true
+    },
+    {
+      "slug": "color-checker",
+      "template": "color-checker-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 413,
+      "hits": [
+        "色卡",
+        "拍摄",
+        "卡拍",
+        "期对",
+        "对色",
+        "后期"
+      ],
+      "page_slug": "color-checker",
+      "page_exists": true
+    },
+    {
+      "slug": "color-management",
+      "template": "color-management-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 527,
+      "hits": [
+        "放在",
+        "正确",
+        "位置",
+        "彩管",
+        "管理",
+        "确的"
+      ],
+      "page_slug": "color-management",
+      "page_exists": true
+    },
+    {
+      "slug": "comedy-writing",
+      "template": "comedy-writing-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 427,
+      "hits": [
+        "预期",
+        "喜剧",
+        "搭预",
+        "再拆",
+        "先搭"
+      ],
+      "page_slug": "comedy-writing",
+      "page_exists": true
+    },
+    {
+      "slug": "composition",
+      "template": "composition-record.zh.md",
+      "grade": "B",
+      "tokens": 1,
+      "len": 1344,
+      "hits": [
+        "构图"
+      ],
+      "page_slug": "composition",
+      "page_exists": true
+    },
+    {
+      "slug": "conflict",
+      "template": "conflict-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 1718,
+      "hits": [
+        "冲突",
+        "两个",
+        "人都",
+        "个人"
+      ],
+      "page_slug": "conflict",
+      "page_exists": true
+    },
+    {
+      "slug": "conform-online",
+      "template": "conform-online-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 537,
+      "hits": [
+        "回批",
+        "批与",
+        "与母",
+        "母版",
+        "套底"
+      ],
+      "page_slug": "conform-online",
+      "page_exists": true
+    },
+    {
+      "slug": "contract-scope",
+      "template": "contract-scope-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 509,
+      "hits": [
+        "改一",
+        "之前",
+        "格之",
+        "价格",
+        "进价",
+        "再改"
+      ],
+      "page_slug": "contract-scope",
+      "page_exists": true
+    },
+    {
+      "slug": "copyright",
+      "template": "copyright-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 4296,
+      "hits": [
+        "期限",
+        "布决",
+        "限和",
+        "核查",
+        "证据",
+        "地区"
+      ],
+      "page_slug": "copyright",
+      "page_exists": true
+    },
+    {
+      "slug": "corporate-video-breakdown",
+      "template": "corporate-video-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 514,
+      "hits": [
+        "怎么",
+        "拉片",
+        "业宣",
+        "落地",
+        "传拉",
+        "企业"
+      ],
+      "page_slug": "corporate-video-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "corporate-video-structure",
+      "template": "corporate-video-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 461,
+      "hits": [
+        "传结",
+        "结构",
+        "业宣",
+        "个拍",
+        "企业",
+        "拍点"
+      ],
+      "page_slug": "corporate-video-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "corporate-video-template",
+      "template": "corporate-video-template-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 499,
+      "hits": [
+        "传模",
+        "业宣",
+        "表拍",
+        "张表",
+        "企业",
+        "模板"
+      ],
+      "page_slug": "corporate-video-template",
+      "page_exists": true
+    },
+    {
+      "slug": "coverage",
+      "template": "coverage-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 916,
+      "hits": [
+        "只拍",
+        "一个",
+        "别只",
+        "角度",
+        "个角",
+        "覆盖"
+      ],
+      "page_slug": "coverage",
+      "page_exists": true
+    },
+    {
+      "slug": "crew-management",
+      "template": "crew-management-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 514,
+      "hits": [
+        "签到",
+        "责任",
+        "工与",
+        "通告",
+        "剧组",
+        "管理"
+      ],
+      "page_slug": "crew-management",
+      "page_exists": true
+    },
+    {
+      "slug": "cutting-points",
+      "template": "cutting-points-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 1715,
+      "hits": [
+        "动作",
+        "剪辑",
+        "辑点",
+        "信息",
+        "音的",
+        "视线"
+      ],
+      "page_slug": "cutting-points",
+      "page_exists": true
+    },
+    {
+      "slug": "data-security",
+      "template": "data-security-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 432,
+      "hits": [
+        "私与",
+        "户隐",
+        "隐私",
+        "泄露",
+        "与泄",
+        "素材"
+      ],
+      "page_slug": "data-security",
+      "page_exists": true
+    },
+    {
+      "slug": "davinci-node",
+      "template": "davinci-node-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 906,
+      "hits": [
+        "达芬",
+        "滤镜",
+        "节点",
+        "点不",
+        "奇节",
+        "不是"
+      ],
+      "page_slug": "davinci-node",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-2d-layer-depth",
+      "template": "deep-2d-layer-depth-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 847,
+      "hits": [
+        "从分",
+        "层景",
+        "景深",
+        "二维",
+        "维分",
+        "成片"
+      ],
+      "page_slug": "deep-2d-layer-depth",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-3d-light-material",
+      "template": "deep-3d-light-material-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 835,
+      "hits": [
+        "次只",
+        "改一",
+        "灯光",
+        "一个",
+        "一次",
+        "材质"
+      ],
+      "page_slug": "deep-3d-light-material",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-ai-regulation",
+      "template": "deep-ai-regulation-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 768,
+      "hits": [
+        "合规",
+        "标识",
+        "数据",
+        "深伪"
+      ],
+      "page_slug": "deep-ai-regulation",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-ai-toolchain",
+      "template": "deep-ai-toolchain-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 816,
+      "hits": [
+        "生成",
+        "渲染",
+        "工具",
+        "具链",
+        "配音"
+      ],
+      "page_slug": "deep-ai-toolchain",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-animation-acting",
+      "template": "deep-animation-acting-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 886,
+      "hits": [
+        "画表",
+        "意图",
+        "表演",
+        "色一",
+        "一个",
+        "角色"
+      ],
+      "page_slug": "deep-animation-acting",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-animation-qc",
+      "template": "deep-animation-qc-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 1486,
+      "hits": [
+        "镜头",
+        "资产",
+        "动画"
+      ],
+      "page_slug": "deep-animation-qc",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-archive-ethics",
+      "template": "deep-archive-ethics-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 921,
+      "hits": [
+        "伦理",
+        "删改",
+        "与署",
+        "署名",
+        "改与",
+        "档案"
+      ],
+      "page_slug": "deep-archive-ethics",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-asset-management",
+      "template": "deep-asset-management-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 853,
+      "hits": [
+        "结构",
+        "资产",
+        "管理",
+        "代理",
+        "产管",
+        "版本"
+      ],
+      "page_slug": "deep-asset-management",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-backup-321",
+      "template": "deep-backup-321-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 790,
+      "hits": [
+        "异地",
+        "备份",
+        "卡到",
+        "从卡",
+        "到异"
+      ],
+      "page_slug": "deep-backup-321",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-blockout-to-animatic",
+      "template": "deep-blockout-to-animatic-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 849,
+      "hits": [
+        "可审",
+        "审的",
+        "一条",
+        "的动",
+        "条可",
+        "动画"
+      ],
+      "page_slug": "deep-blockout-to-animatic",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-brand-film",
+      "template": "deep-brand-film-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 826,
+      "hits": [
+        "结构",
+        "品牌",
+        "业结",
+        "模板",
+        "企业",
+        "牌片"
+      ],
+      "page_slug": "deep-brand-film",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-budget-control",
+      "template": "deep-budget-control-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 625,
+      "hits": [
+        "超支",
+        "控制",
+        "与超",
+        "预算",
+        "报价",
+        "算控"
+      ],
+      "page_slug": "deep-budget-control",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-camera-lens-kit",
+      "template": "deep-camera-lens-kit-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 820,
+      "hits": [
+        "镜的",
+        "机三",
+        "镜头",
+        "实组",
+        "身与",
+        "机身"
+      ],
+      "page_slug": "deep-camera-lens-kit",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-camera-maintenance",
+      "template": "deep-camera-maintenance-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 636,
+      "hits": [
+        "工后",
+        "材维",
+        "存放",
+        "维护",
+        "后与",
+        "器材"
+      ],
+      "page_slug": "deep-camera-maintenance",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-camera-move",
+      "template": "deep-camera-move-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 838,
+      "hits": [
+        "运镜",
+        "定器",
+        "手持",
+        "稳定",
+        "覆盖"
+      ],
+      "page_slug": "deep-camera-move",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-client-career",
+      "template": "deep-client-career-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 799,
+      "hits": [
+        "户与",
+        "职业",
+        "与职",
+        "客户"
+      ],
+      "page_slug": "deep-client-career",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-color-pipeline",
+      "template": "deep-color-pipeline-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 903,
+      "hits": [
+        "彩管",
+        "管理",
+        "色彩",
+        "管线",
+        "一级"
+      ],
+      "page_slug": "deep-color-pipeline",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-compositing-2d3d",
+      "template": "deep-compositing-2d3d-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 822,
+      "hits": [
+        "合成",
+        "边缘",
+        "深度",
+        "与运",
+        "运动",
+        "缘与"
+      ],
+      "page_slug": "deep-compositing-2d3d",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-copyright-chain",
+      "template": "deep-copyright-chain-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 808,
+      "hits": [
+        "音乐",
+        "合同",
+        "版权",
+        "权链"
+      ],
+      "page_slug": "deep-copyright-chain",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-course-video",
+      "template": "deep-course-video-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 941,
+      "hits": [
+        "视频",
+        "是看",
+        "众学",
+        "课程",
+        "让观",
+        "学会"
+      ],
+      "page_slug": "deep-course-video",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-coverage-board",
+      "template": "deep-coverage-board-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 844,
+      "hits": [
+        "盖与",
+        "覆盖",
+        "与分",
+        "分镜"
+      ],
+      "page_slug": "deep-coverage-board",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-delivery-risk",
+      "template": "deep-delivery-risk-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 1017,
+      "hits": [
+        "交付",
+        "回执",
+        "母版",
+        "到客",
+        "付风",
+        "从母"
+      ],
+      "page_slug": "deep-delivery-risk",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-dialogue-edit",
+      "template": "deep-dialogue-edit-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 843,
+      "hits": [
+        "停顿",
+        "白剪",
+        "让停",
+        "剪辑",
+        "说话",
+        "顿说"
+      ],
+      "page_slug": "deep-dialogue-edit",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-dialogue-subtext",
+      "template": "deep-dialogue-subtext-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 808,
+      "hits": [
+        "人也",
+        "台词",
+        "一个",
+        "潜台",
+        "白潜",
+        "也能"
+      ],
+      "page_slug": "deep-dialogue-subtext",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-documentary",
+      "template": "deep-documentary-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 809,
+      "hits": [
+        "伦理",
+        "纪录",
+        "模板",
+        "录片",
+        "拆解"
+      ],
+      "page_slug": "deep-documentary",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-edit-rhythm",
+      "template": "deep-edit-rhythm-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 825,
+      "hits": [
+        "节奏",
+        "音乐",
+        "剪辑",
+        "辑节",
+        "精剪",
+        "并行"
+      ],
+      "page_slug": "deep-edit-rhythm",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-first-film",
+      "template": "deep-first-film-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 818,
+      "hits": [
+        "部片",
+        "第一",
+        "一部"
+      ],
+      "page_slug": "deep-first-film",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-food-tabletop",
+      "template": "deep-food-tabletop-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 903,
+      "hits": [
+        "桌面",
+        "结构",
+        "食桌",
+        "模板",
+        "美食",
+        "30 秒"
+      ],
+      "page_slug": "deep-food-tabletop",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-hard-light",
+      "template": "deep-hard-light-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 800,
+      "hits": [
+        "硬光",
+        "场硬",
+        "现场",
+        "实用"
+      ],
+      "page_slug": "deep-hard-light",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-image-history",
+      "template": "deep-image-history-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 845,
+      "hits": [
+        "影史",
+        "摄影",
+        "1895",
+        "1839",
+        "像史",
+        "影像"
+      ],
+      "page_slug": "deep-image-history",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-interview-light",
+      "template": "deep-interview-light-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 952,
+      "hits": [
+        "谈布",
+        "访谈",
+        "单灯",
+        "与混",
+        "混合",
+        "窗光"
+      ],
+      "page_slug": "deep-interview-light",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-lighting-safety",
+      "template": "deep-lighting-safety-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 967,
+      "hits": [
+        "灯光",
+        "与承",
+        "光安",
+        "安全",
+        "承重",
+        "坠与"
+      ],
+      "page_slug": "deep-lighting-safety",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-live-stream-chain",
+      "template": "deep-live-stream-chain-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 776,
+      "hits": [
+        "时码",
+        "无线",
+        "直播",
+        "播链",
+        "监看"
+      ],
+      "page_slug": "deep-live-stream-chain",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-location-sound-chain",
+      "template": "deep-location-sound-chain-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 819,
+      "hits": [
+        "克风",
+        "到备",
+        "麦克",
+        "风到",
+        "音链",
+        "从麦"
+      ],
+      "page_slug": "deep-location-sound-chain",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-log-exposure",
+      "template": "deep-log-exposure-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 837,
+      "hits": [
+        "曝光",
+        "假色",
+        "与曝",
+        "波形"
+      ],
+      "page_slug": "deep-log-exposure",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-loop-cycle-design",
+      "template": "deep-loop-cycle-design-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 800,
+      "hits": [
+        "动作",
+        "的一",
+        "呼吸",
+        "一次",
+        "吸的",
+        "设计"
+      ],
+      "page_slug": "deep-loop-cycle-design",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-low-light",
+      "template": "deep-low-light-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 959,
+      "hits": [
+        "噪点",
+        "拍摄",
+        "用光",
+        "照度",
+        "低照",
+        "快门"
+      ],
+      "page_slug": "deep-low-light",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-master-delivery",
+      "template": "deep-master-delivery-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 917,
+      "hits": [
+        "版交",
+        "交付",
+        "母版",
+        "平台"
+      ],
+      "page_slug": "deep-master-delivery",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-media-literacy",
+      "template": "deep-media-literacy-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 793,
+      "hits": [
+        "来源",
+        "媒介",
+        "介素",
+        "素养",
+        "算法"
+      ],
+      "page_slug": "deep-media-literacy",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-motion-graphics",
+      "template": "deep-motion-graphics-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 877,
+      "hits": [
+        "效系",
+        "动效",
+        "到一",
+        "套语",
+        "系统",
+        "一套"
+      ],
+      "page_slug": "deep-motion-graphics",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-multicam",
+      "template": "deep-multicam-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 809,
+      "hits": [
+        "同步",
+        "机位",
+        "走位",
+        "覆盖",
+        "多机"
+      ],
+      "page_slug": "deep-multicam",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-music-video",
+      "template": "deep-music-video-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 835,
+      "hits": [
+        "结构",
+        "拆解",
+        "模板"
+      ],
+      "page_slug": "deep-music-video",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-one-light-kit",
+      "template": "deep-one-light-kit-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 787,
+      "hits": [
+        "色温",
+        "反光",
+        "单灯",
+        "套装",
+        "柔光",
+        "灯套"
+      ],
+      "page_slug": "deep-one-light-kit",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-performance-direction",
+      "template": "deep-performance-direction-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 1382,
+      "hits": [
+        "表演",
+        "排练",
+        "笔记",
+        "演指",
+        "指导",
+        "尺度"
+      ],
+      "page_slug": "deep-performance-direction",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-platform-history",
+      "template": "deep-platform-history-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 587,
+      "hits": [
+        "推荐",
+        "台史",
+        "频道",
+        "平台",
+        "到推",
+        "荐流"
+      ],
+      "page_slug": "deep-platform-history",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-post-workstation",
+      "template": "deep-post-workstation-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 807,
+      "hits": [
+        "作站",
+        "期工",
+        "工作",
+        "节点",
+        "代理",
+        "后期"
+      ],
+      "page_slug": "deep-post-workstation",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-real-estate-video",
+      "template": "deep-real-estate-video-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 919,
+      "hits": [
+        "拍成",
+        "房产",
+        "户型",
+        "动线",
+        "产空",
+        "成动"
+      ],
+      "page_slug": "deep-real-estate-video",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-remote-review",
+      "template": "deep-remote-review-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 903,
+      "hits": [
+        "回批",
+        "注与",
+        "标注",
+        "与回",
+        "审片",
+        "远程"
+      ],
+      "page_slug": "deep-remote-review",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-render-budget",
+      "template": "deep-render-budget-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 827,
+      "hits": [
+        "染预",
+        "先算",
+        "渲染",
+        "预算",
+        "再渲"
+      ],
+      "page_slug": "deep-render-budget",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-rig-handoff",
+      "template": "deep-rig-handoff-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 808,
+      "hits": [
+        "能拉",
+        "交接",
+        "绑定",
+        "做成",
+        "定交",
+        "能交"
+      ],
+      "page_slug": "deep-rig-handoff",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-scene-engine",
+      "template": "deep-scene-engine-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 823,
+      "hits": [
+        "障碍",
+        "发动",
+        "场景",
+        "景发",
+        "转折",
+        "动机"
+      ],
+      "page_slug": "deep-scene-engine",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-scene-object",
+      "template": "deep-scene-object-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 912,
+      "hits": [
+        "替一",
+        "台词",
+        "具替",
+        "物件",
+        "让道",
+        "一句"
+      ],
+      "page_slug": "deep-scene-object",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-scene-stitch",
+      "template": "deep-scene-stitch-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 823,
+      "hits": [
+        "场景",
+        "插入",
+        "缝合",
+        "景缝",
+        "转场",
+        "看板"
+      ],
+      "page_slug": "deep-scene-stitch",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-set-safety",
+      "template": "deep-set-safety-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 802,
+      "hits": [
+        "场安",
+        "险评",
+        "评估",
+        "现场",
+        "安全",
+        "许可"
+      ],
+      "page_slug": "deep-set-safety",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-short-drama",
+      "template": "deep-short-drama-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 868,
+      "hits": [
+        "短剧",
+        "模板",
+        "30 秒",
+        "拆解",
+        "剧本"
+      ],
+      "page_slug": "deep-short-drama",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-silent-scene",
+      "template": "deep-silent-scene-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 875,
+      "hits": [
+        "靠台",
+        "场景",
+        "不靠",
+        "台词",
+        "一段",
+        "白场"
+      ],
+      "page_slug": "deep-silent-scene",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-sound-mix",
+      "template": "deep-sound-mix-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 897,
+      "hits": [
+        "混音",
+        "拟音",
+        "响度",
+        "音混",
+        "对白",
+        "声音"
+      ],
+      "page_slug": "deep-sound-mix",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-sound-rig",
+      "template": "deep-sound-rig-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 812,
+      "hits": [
+        "吊杆",
+        "无线",
+        "杆操",
+        "系统",
+        "音吊",
+        "双系"
+      ],
+      "page_slug": "deep-sound-rig",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-storage-chain",
+      "template": "deep-storage-chain-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 805,
+      "hits": [
+        "存储",
+        "储链"
+      ],
+      "page_slug": "deep-storage-chain",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-structure-turn",
+      "template": "deep-structure-turn-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 837,
+      "hits": [
+        "结构",
+        "格式",
+        "转折",
+        "构转",
+        "结尾",
+        "中点"
+      ],
+      "page_slug": "deep-structure-turn",
+      "page_exists": true
+    },
+    {
+      "slug": "deep-subtitle-delivery",
+      "template": "deep-subtitle-delivery-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 2010,
+      "hits": [
+        "交付",
+        "频描",
+        "描述",
+        "音频",
+        "字幕",
+        "幕交"
+      ],
+      "page_slug": "deep-subtitle-delivery",
+      "page_exists": true
+    },
+    {
+      "slug": "deepfake",
+      "template": "deepfake-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 827,
+      "hits": [
+        "看什",
+        "识别",
+        "什么",
+        "外看",
+        "深伪",
+        "看脸"
+      ],
+      "page_slug": "deepfake",
+      "page_exists": true
+    },
+    {
+      "slug": "delivery-specs",
+      "template": "delivery-specs-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 2188,
+      "hits": [
+        "规格",
+        "交付",
+        "文件",
+        "验收",
+        "平台",
+        "付规"
+      ],
+      "page_slug": "delivery-specs",
+      "page_exists": true
+    },
+    {
+      "slug": "dialogue",
+      "template": "dialogue-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 1970,
+      "hits": [
+        "人物",
+        "解释",
+        "对白"
+      ],
+      "page_slug": "dialogue",
+      "page_exists": true
+    },
+    {
+      "slug": "digital-cinema",
+      "template": "digital-cinema-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 441,
+      "hits": [
+        "退场",
+        "影院",
+        "片退",
+        "胶片",
+        "字影",
+        "数字"
+      ],
+      "page_slug": "digital-cinema",
+      "page_exists": true
+    },
+    {
+      "slug": "directing-debut",
+      "template": "directing-debut-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 439,
+      "hits": [
+        "表演",
+        "第一",
+        "先保",
+        "导演",
+        "机位",
+        "一次"
+      ],
+      "page_slug": "directing-debut",
+      "page_exists": true
+    },
+    {
+      "slug": "directing-nonactors",
+      "template": "directing-nonactors-record.zh.md",
+      "grade": "B",
+      "tokens": 0,
+      "len": 2051,
+      "hits": [],
+      "page_slug": "directing-nonactors",
+      "page_exists": true
+    },
+    {
+      "slug": "dit-data-handoff",
+      "template": "dit-data-handoff-record.zh.md",
+      "grade": "A",
+      "tokens": 13,
+      "len": 523,
+      "hits": [
+        "第一",
+        "一次",
+        "期的",
+        "交接",
+        "的第",
+        "到后"
+      ],
+      "page_slug": "dit-data-handoff",
+      "page_exists": true
+    },
+    {
+      "slug": "documentary",
+      "template": "documentary-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 2465,
+      "hits": [
+        "短片",
+        "纪录",
+        "变化",
+        "录短"
+      ],
+      "page_slug": "documentary",
+      "page_exists": true
+    },
+    {
+      "slug": "documentary-breakdown",
+      "template": "documentary-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 910,
+      "hits": [
+        "拉片",
+        "一个",
+        "短片",
+        "片拉",
+        "纪录",
+        "一件"
+      ],
+      "page_slug": "documentary-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "documentary-ethics",
+      "template": "documentary-ethics-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 446,
+      "hits": [
+        "伦理",
+        "脆弱",
+        "的人",
+        "纪录",
+        "拍脆",
+        "弱的"
+      ],
+      "page_slug": "documentary-ethics",
+      "page_exists": true
+    },
+    {
+      "slug": "documentary-template",
+      "template": "documentary-template-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 432,
+      "hits": [
+        "一个",
+        "录模",
+        "个人",
+        "纪录",
+        "一件",
+        "模板"
+      ],
+      "page_slug": "documentary-template",
+      "page_exists": true
+    },
+    {
+      "slug": "dof-calculator",
+      "template": "dof-calculator-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 1683,
+      "hits": [
+        "景深",
+        "走位",
+        "光圈",
+        "算器",
+        "计算"
+      ],
+      "page_slug": "dof-calculator",
+      "page_exists": true
+    },
+    {
+      "slug": "dslr-video",
+      "template": "dslr-video-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 442,
+      "hits": [
+        "视频",
+        "电影",
+        "单反",
+        "影感",
+        "反拍",
+        "拍视"
+      ],
+      "page_slug": "dslr-video",
+      "page_exists": true
+    },
+    {
+      "slug": "dual-system-sound",
+      "template": "dual-system-sound-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 902,
+      "hits": [
+        "靠猜",
+        "不靠",
+        "系统",
+        "统录",
+        "录音",
+        "合板"
+      ],
+      "page_slug": "dual-system-sound",
+      "page_exists": true
+    },
+    {
+      "slug": "dual-system-sync",
+      "template": "dual-system-sync-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 421,
+      "hits": [
+        "统合",
+        "系统",
+        "拍手",
+        "手与",
+        "与时",
+        "合板"
+      ],
+      "page_slug": "dual-system-sync",
+      "page_exists": true
+    },
+    {
+      "slug": "edison-kinetoscope",
+      "template": "edison-kinetoscope-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 441,
+      "hits": [
+        "爱迪",
+        "电影",
+        "一个",
+        "人看",
+        "迪生",
+        "的电"
+      ],
+      "page_slug": "edison-kinetoscope",
+      "page_exists": true
+    },
+    {
+      "slug": "edit-manipulation",
+      "template": "edit-manipulation-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 448,
+      "hits": [
+        "改变",
+        "一句",
+        "句改",
+        "剪辑",
+        "掉哪",
+        "删掉"
+      ],
+      "page_slug": "edit-manipulation",
+      "page_exists": true
+    },
+    {
+      "slug": "edit-pacing",
+      "template": "edit-pacing-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 1860,
+      "hits": [
+        "节奏",
+        "下一",
+        "什么",
+        "观众"
+      ],
+      "page_slug": "edit-pacing",
+      "page_exists": true
+    },
+    {
+      "slug": "ending-choice",
+      "template": "ending-choice-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 878,
+      "hits": [
+        "选择",
+        "择之",
+        "在选",
+        "结尾",
+        "之后",
+        "停在"
+      ],
+      "page_slug": "ending-choice",
+      "page_exists": true
+    },
+    {
+      "slug": "ensemble-scene",
+      "template": "ensemble-scene-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 445,
+      "hits": [
+        "让每",
+        "都有",
+        "每个",
+        "群戏",
+        "事做",
+        "有事"
+      ],
+      "page_slug": "ensemble-scene",
+      "page_exists": true
+    },
+    {
+      "slug": "event-breakdown",
+      "template": "event-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 864,
+      "hits": [
+        "90 秒",
+        "怎么",
+        "拉片",
+        "么讲",
+        "秒怎",
+        "片拉"
+      ],
+      "page_slug": "event-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "event-structure",
+      "template": "event-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 748,
+      "hits": [
+        "结构",
+        "片结",
+        "动片",
+        "再给",
+        "先给",
+        "活动"
+      ],
+      "page_slug": "event-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "event-template",
+      "template": "event-template-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 425,
+      "hits": [
+        "片模",
+        "模板",
+        "动片",
+        "现场",
+        "活动",
+        "收束"
+      ],
+      "page_slug": "event-template",
+      "page_exists": true
+    },
+    {
+      "slug": "experimental-breakdown",
+      "template": "experimental-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 882,
+      "hits": [
+        "拉片",
+        "实验",
+        "像拉",
+        "打破",
+        "重复",
+        "规则"
+      ],
+      "page_slug": "experimental-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "experimental-structure",
+      "template": "experimental-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 912,
+      "hits": [
+        "结构",
+        "于效",
+        "实验",
+        "像结",
+        "效果",
+        "先于"
+      ],
+      "page_slug": "experimental-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "export-fail-fix",
+      "template": "export-fail-fix-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 939,
+      "hits": [
+        "败排",
+        "权限",
+        "磁盘",
+        "排查",
+        "失败",
+        "出失"
+      ],
+      "page_slug": "export-fail-fix",
+      "page_exists": true
+    },
+    {
+      "slug": "export-h264",
+      "template": "export-h264-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 446,
+      "hits": [
+        "与兼",
+        "兼容",
+        "码率",
+        "率与",
+        "导出",
+        "264"
+      ],
+      "page_slug": "export-h264",
+      "page_exists": true
+    },
+    {
+      "slug": "export-prores",
+      "template": "export-prores-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 432,
+      "hits": [
+        "档与",
+        "交付",
+        "与交",
+        "归档",
+        "导出"
+      ],
+      "page_slug": "export-prores",
+      "page_exists": true
+    },
+    {
+      "slug": "exposure",
+      "template": "exposure-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 1735,
+      "hits": [
+        "高光",
+        "曝光"
+      ],
+      "page_slug": "exposure",
+      "page_exists": true
+    },
+    {
+      "slug": "exposure-check",
+      "template": "exposure-check-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 431,
+      "hits": [
+        "斑马",
+        "机曝",
+        "假色",
+        "检查",
+        "波形",
+        "曝光"
+      ],
+      "page_slug": "exposure-check",
+      "page_exists": true
+    },
+    {
+      "slug": "false-color",
+      "template": "false-color-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 434,
+      "hits": [
+        "高光",
+        "伪色",
+        "眼看",
+        "看高",
+        "一眼"
+      ],
+      "page_slug": "false-color",
+      "page_exists": true
+    },
+    {
+      "slug": "fashion-beauty-video-breakdown",
+      "template": "fashion-beauty-video-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 983,
+      "hits": [
+        "妆拉",
+        "怎么",
+        "拉片",
+        "落地",
+        "落怎",
+        "段落"
+      ],
+      "page_slug": "fashion-beauty-video-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "fashion-beauty-video-structure",
+      "template": "fashion-beauty-video-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 455,
+      "hits": [
+        "结构",
+        "妆结",
+        "个拍",
+        "拍点",
+        "时尚",
+        "尚美"
+      ],
+      "page_slug": "fashion-beauty-video-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "fashion-beauty-video-template",
+      "template": "fashion-beauty-video-template-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 499,
+      "hits": [
+        "妆模",
+        "表拍",
+        "张表",
+        "模板",
+        "拍完",
+        "时尚"
+      ],
+      "page_slug": "fashion-beauty-video-template",
+      "page_exists": true
+    },
+    {
+      "slug": "field-monitor",
+      "template": "field-monitor-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 852,
+      "hits": [
+        "亮度",
+        "视器",
+        "波形",
+        "监视"
+      ],
+      "page_slug": "field-monitor",
+      "page_exists": true
+    },
+    {
+      "slug": "field-recorder",
+      "template": "field-recorder-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 910,
+      "hits": [
+        "音机",
+        "录音",
+        "浮点",
+        "32"
+      ],
+      "page_slug": "field-recorder",
+      "page_exists": true
+    },
+    {
+      "slug": "fine-cut",
+      "template": "fine-cut-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 939,
+      "hits": [
+        "粗剪",
+        "细剪",
+        "边修",
+        "修掉",
+        "剪的",
+        "的毛"
+      ],
+      "page_slug": "fine-cut",
+      "page_exists": true
+    },
+    {
+      "slug": "first-film",
+      "template": "first-film-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 1690,
+      "hits": [
+        "第一",
+        "条片",
+        "一条",
+        "天第"
+      ],
+      "page_slug": "first-film",
+      "page_exists": true
+    },
+    {
+      "slug": "first-shoot-day",
+      "template": "first-shoot-day-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 379,
+      "hits": [
+        "第一",
+        "一次",
+        "下来",
+        "事写",
+        "次开",
+        "开机"
+      ],
+      "page_slug": "first-shoot-day",
+      "page_exists": true
+    },
+    {
+      "slug": "fluid-head",
+      "template": "fluid-head-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 840,
+      "hits": [
+        "么跟",
+        "怎么",
+        "云台",
+        "脚架",
+        "三脚",
+        "架怎"
+      ],
+      "page_slug": "fluid-head",
+      "page_exists": true
+    },
+    {
+      "slug": "foley",
+      "template": "foley-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 987,
+      "hits": [
+        "衣服",
+        "门把",
+        "脚步",
+        "把手"
+      ],
+      "page_slug": "foley",
+      "page_exists": true
+    },
+    {
+      "slug": "follow-focus",
+      "template": "follow-focus-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 858,
+      "hits": [
+        "手能",
+        "焦器",
+        "能跟",
+        "跟焦",
+        "单手"
+      ],
+      "page_slug": "follow-focus",
+      "page_exists": true
+    },
+    {
+      "slug": "follow-focus-practice",
+      "template": "follow-focus-practice-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 433,
+      "hits": [
+        "焦练",
+        "步走",
+        "三步",
+        "跟焦",
+        "练习"
+      ],
+      "page_slug": "follow-focus-practice",
+      "page_exists": true
+    },
+    {
+      "slug": "food-video-breakdown",
+      "template": "food-video-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 969,
+      "hits": [
+        "桌面",
+        "怎么",
+        "拉片",
+        "落地",
+        "食桌",
+        "面拉"
+      ],
+      "page_slug": "food-video-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "food-video-structure",
+      "template": "food-video-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 451,
+      "hits": [
+        "桌面",
+        "面结",
+        "结构",
+        "个拍",
+        "食桌",
+        "拍点"
+      ],
+      "page_slug": "food-video-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "food-video-template",
+      "template": "food-video-template-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 499,
+      "hits": [
+        "桌面",
+        "表拍",
+        "张表",
+        "面模",
+        "食桌",
+        "模板"
+      ],
+      "page_slug": "food-video-template",
+      "page_exists": true
+    },
+    {
+      "slug": "fov",
+      "template": "fov-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 580,
+      "hits": [
+        "头视",
+        "画幅",
+        "镜头",
+        "水平",
+        "角计",
+        "与水"
+      ],
+      "page_slug": "fov",
+      "page_exists": true
+    },
+    {
+      "slug": "fov-framing",
+      "template": "fov-framing-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 897,
+      "hits": [
+        "画幅",
+        "镜头",
+        "水平",
+        "平视",
+        "视角",
+        "计算"
+      ],
+      "page_slug": "fov",
+      "page_exists": true
+    },
+    {
+      "slug": "frame-rate",
+      "template": "frame-rate-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 1041,
+      "hits": [
+        "帧率",
+        "慢动",
+        "动作",
+        "作与",
+        "与慢"
+      ],
+      "page_slug": "frame-rate",
+      "page_exists": true
+    },
+    {
+      "slug": "gimbal",
+      "template": "gimbal-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 819,
+      "hits": [
+        "与步",
+        "定器",
+        "衡与",
+        "平衡",
+        "稳定",
+        "步伐"
+      ],
+      "page_slug": "gimbal",
+      "page_exists": true
+    },
+    {
+      "slug": "gimbal-balance",
+      "template": "gimbal-balance-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 884,
+      "hits": [
+        "分钟",
+        "五分",
+        "定器",
+        "前五",
+        "调平",
+        "器调"
+      ],
+      "page_slug": "gimbal-balance",
+      "page_exists": true
+    },
+    {
+      "slug": "handheld",
+      "template": "handheld-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 440,
+      "hits": [
+        "呼吸",
+        "手持",
+        "吸进",
+        "进画",
+        "让呼",
+        "画面"
+      ],
+      "page_slug": "handheld",
+      "page_exists": true
+    },
+    {
+      "slug": "handheld-brace",
+      "template": "handheld-brace-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 422,
+      "hits": [
+        "触点",
+        "三个",
+        "接触",
+        "手持",
+        "个接",
+        "持支"
+      ],
+      "page_slug": "handheld-brace",
+      "page_exists": true
+    },
+    {
+      "slug": "hard-light",
+      "template": "hard-light-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 435,
+      "hits": [
+        "子也",
+        "是构",
+        "也是",
+        "硬光",
+        "构图",
+        "影子"
+      ],
+      "page_slug": "hard-light",
+      "page_exists": true
+    },
+    {
+      "slug": "hdr",
+      "template": "hdr-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 466,
+      "hits": [
+        "材和",
+        "的素",
+        "先有",
+        "素材",
+        "监看",
+        "和监"
+      ],
+      "page_slug": "hdr",
+      "page_exists": true
+    },
+    {
+      "slug": "hdr-workflow",
+      "template": "hdr-workflow-record.zh.md",
+      "grade": "A",
+      "tokens": 14,
+      "len": 540,
+      "hits": [
+        "交付",
+        "最后",
+        "监看",
+        "看到",
+        "在最",
+        "流程"
+      ],
+      "page_slug": "hdr-workflow",
+      "page_exists": true
+    },
+    {
+      "slug": "headphone-monitor",
+      "template": "headphone-monitor-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 895,
+      "hits": [
+        "监听",
+        "听耳",
+        "闭耳",
+        "与漏",
+        "耳机",
+        "漏音"
+      ],
+      "page_slug": "headphone-monitor",
+      "page_exists": true
+    },
+    {
+      "slug": "insert-shot",
+      "template": "insert-shot-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 443,
+      "hits": [
+        "台词",
+        "一个",
+        "一句",
+        "节顶",
+        "顶一",
+        "镜头"
+      ],
+      "page_slug": "insert-shot",
+      "page_exists": true
+    },
+    {
+      "slug": "insurance-equipment",
+      "template": "insurance-equipment-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 1544,
+      "hits": [
+        "核对",
+        "保险",
+        "赔付",
+        "保单",
+        "制作",
+        "器材"
+      ],
+      "page_slug": "insurance-equipment",
+      "page_exists": true
+    },
+    {
+      "slug": "interval-shooting",
+      "template": "interval-shooting-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 1110,
+      "hits": [
+        "摄影",
+        "间隔",
+        "曝光",
+        "锁曝",
+        "延时",
+        "定间"
+      ],
+      "page_slug": "interval-shooting",
+      "page_exists": true
+    },
+    {
+      "slug": "interview-breakdown",
+      "template": "interview-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 874,
+      "hits": [
+        "让人",
+        "怎么",
+        "拉片",
+        "分钟",
+        "钟怎",
+        "人物"
+      ],
+      "page_slug": "interview-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "interview-questions",
+      "template": "interview-questions-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 2137,
+      "hits": [
+        "问题",
+        "动作",
+        "采访"
+      ],
+      "page_slug": "interview-questions",
+      "page_exists": true
+    },
+    {
+      "slug": "interview-structure",
+      "template": "interview-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 1285,
+      "hits": [
+        "问题",
+        "访谈",
+        "机位"
+      ],
+      "page_slug": "interview-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "interview-template",
+      "template": "interview-template-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 425,
+      "hits": [
+        "问题",
+        "场景",
+        "人物",
+        "访谈",
+        "模板",
+        "谈模"
+      ],
+      "page_slug": "interview-template",
+      "page_exists": true
+    },
+    {
+      "slug": "invoice-tax-cross-border",
+      "template": "invoice-tax-cross-border-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 510,
+      "hits": [
+        "跨境",
+        "作发",
+        "境制",
+        "合同",
+        "与税",
+        "发票"
+      ],
+      "page_slug": "invoice-tax-cross-border",
+      "page_exists": true
+    },
+    {
+      "slug": "jelly-fix",
+      "template": "jelly-fix-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 433,
+      "hits": [
+        "读速",
+        "与快",
+        "快门",
+        "速与",
+        "果冻",
+        "冻效"
+      ],
+      "page_slug": "jelly-fix",
+      "page_exists": true
+    },
+    {
+      "slug": "keying",
+      "template": "keying-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 448,
+      "hits": [
+        "抠边",
+        "调色",
+        "边缘",
+        "抠像",
+        "先抠",
+        "再调"
+      ],
+      "page_slug": "keying",
+      "page_exists": true
+    },
+    {
+      "slug": "lav-hidden",
+      "template": "lav-hidden-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 418,
+      "hits": [
+        "胶带",
+        "头发",
+        "藏麦",
+        "夹藏",
+        "领夹",
+        "衣领"
+      ],
+      "page_slug": "lav-hidden",
+      "page_exists": true
+    },
+    {
+      "slug": "lav-system",
+      "template": "lav-system-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 878,
+      "hits": [
+        "线领",
+        "频段",
+        "与备",
+        "无线",
+        "系统",
+        "段与"
+      ],
+      "page_slug": "lav-system",
+      "page_exists": true
+    },
+    {
+      "slug": "layout",
+      "template": "layout-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 436,
+      "hits": [
+        "与资",
+        "镜头",
+        "资产",
+        "交接",
+        "产交",
+        "头与"
+      ],
+      "page_slug": "layout",
+      "page_exists": true
+    },
+    {
+      "slug": "led-panel",
+      "template": "led-panel-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 971,
+      "hits": [
+        "色与",
+        "与亮",
+        "面板",
+        "亮度",
+        "显色",
+        "板灯"
+      ],
+      "page_slug": "led-panel",
+      "page_exists": true
+    },
+    {
+      "slug": "led-virtual-production",
+      "template": "led-virtual-production-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 526,
+      "hits": [
+        "拍摄",
+        "与色",
+        "跟踪",
+        "色温",
+        "同步",
+        "虚拟"
+      ],
+      "page_slug": "led-virtual-production",
+      "page_exists": true
+    },
+    {
+      "slug": "led-volume",
+      "template": "led-volume-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 452,
+      "hits": [
+        "拍摄",
+        "跟踪",
+        "先对",
+        "再对",
+        "拟拍",
+        "虚拟"
+      ],
+      "page_slug": "led-volume",
+      "page_exists": true
+    },
+    {
+      "slug": "lens-distance",
+      "template": "lens-distance-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 1722,
+      "hits": [
+        "观众",
+        "焦距"
+      ],
+      "page_slug": "lens-distance",
+      "page_exists": true
+    },
+    {
+      "slug": "light-stand",
+      "template": "light-stand-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 865,
+      "hits": [
+        "与沙",
+        "第一",
+        "沙袋",
+        "架与",
+        "灯架",
+        "安全"
+      ],
+      "page_slug": "light-stand",
+      "page_exists": true
+    },
+    {
+      "slug": "lighting-3d",
+      "template": "lighting-3d-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 435,
+      "hits": [
+        "三点",
+        "三维",
+        "维灯",
+        "灯光",
+        "点与"
+      ],
+      "page_slug": "lighting-3d",
+      "page_exists": true
+    },
+    {
+      "slug": "lighting-one-light",
+      "template": "lighting-one-light-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 416,
+      "hits": [
+        "灯人",
+        "有方",
+        "45",
+        "单灯",
+        "人像",
+        "方向"
+      ],
+      "page_slug": "lighting-one-light",
+      "page_exists": true
+    },
+    {
+      "slug": "lighting-style",
+      "template": "lighting-style-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 927,
+      "hits": [
+        "风格",
+        "光风",
+        "灯光",
+        "自然"
+      ],
+      "page_slug": "lighting-style",
+      "page_exists": true
+    },
+    {
+      "slug": "lighting-window",
+      "template": "lighting-window-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 418,
+      "hits": [
+        "光补",
+        "反光",
+        "位置",
+        "光板",
+        "板位",
+        "窗光"
+      ],
+      "page_slug": "lighting-window",
+      "page_exists": true
+    },
+    {
+      "slug": "live-encoding",
+      "template": "live-encoding-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 448,
+      "hits": [
+        "推流",
+        "播编",
+        "直播",
+        "码率",
+        "备份",
+        "编码"
+      ],
+      "page_slug": "live-encoding",
+      "page_exists": true
+    },
+    {
+      "slug": "live-podcast-breakdown",
+      "template": "live-podcast-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 514,
+      "hits": [
+        "怎么",
+        "拉片",
+        "播客",
+        "直播",
+        "客拉",
+        "播播"
+      ],
+      "page_slug": "live-podcast-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "live-podcast-structure",
+      "template": "live-podcast-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 456,
+      "hits": [
+        "结构",
+        "播客",
+        "直播",
+        "个拍",
+        "播播",
+        "拍点"
+      ],
+      "page_slug": "live-podcast-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "live-podcast-template",
+      "template": "live-podcast-template-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 499,
+      "hits": [
+        "播客",
+        "表拍",
+        "直播",
+        "张表",
+        "播播",
+        "模板"
+      ],
+      "page_slug": "live-podcast-template",
+      "page_exists": true
+    },
+    {
+      "slug": "location-release",
+      "template": "location-release-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 432,
+      "hits": [
+        "纸要",
+        "地许",
+        "什么",
+        "写什",
+        "要写",
+        "许可"
+      ],
+      "page_slug": "location-release",
+      "page_exists": true
+    },
+    {
+      "slug": "location-scout",
+      "template": "location-scout-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 2548,
+      "hits": [
+        "六项",
+        "勘景",
+        "证据",
+        "条件"
+      ],
+      "page_slug": "location-scout",
+      "page_exists": true
+    },
+    {
+      "slug": "log-footage",
+      "template": "log-footage-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 451,
+      "hits": [
+        "候想",
+        "的时",
+        "时候",
+        "素材",
+        "后期",
+        "拍的"
+      ],
+      "page_slug": "log-footage",
+      "page_exists": true
+    },
+    {
+      "slug": "logline",
+      "template": "logline-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 470,
+      "hits": [
+        "话故",
+        "句话",
+        "一句",
+        "么挡",
+        "故事",
+        "要什"
+      ],
+      "page_slug": "logline",
+      "page_exists": true
+    },
+    {
+      "slug": "loop-cycle",
+      "template": "loop-cycle-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 421,
+      "hits": [
+        "尾怎",
+        "怎么",
+        "动作",
+        "首尾",
+        "循环",
+        "么接"
+      ],
+      "page_slug": "loop-cycle",
+      "page_exists": true
+    },
+    {
+      "slug": "loudness",
+      "template": "loudness-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 997,
+      "hits": [
+        "目标",
+        "与真",
+        "响度",
+        "峰值",
+        "平台",
+        "标与"
+      ],
+      "page_slug": "loudness",
+      "page_exists": true
+    },
+    {
+      "slug": "lto-archive",
+      "template": "lto-archive-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 886,
+      "hits": [
+        "归档",
+        "期冷",
+        "长期",
+        "冷备"
+      ],
+      "page_slug": "lto-archive",
+      "page_exists": true
+    },
+    {
+      "slug": "lumiere",
+      "template": "lumiere-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 436,
+      "hits": [
+        "米埃",
+        "埃尔",
+        "到观",
+        "站吓",
+        "卢米",
+        "火车"
+      ],
+      "page_slug": "lumiere",
+      "page_exists": true
+    },
+    {
+      "slug": "lut",
+      "template": "lut-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 444,
+      "hits": [
+        "是终",
+        "点不",
+        "终点",
+        "不是",
+        "起点"
+      ],
+      "page_slug": "lut",
+      "page_exists": true
+    },
+    {
+      "slug": "mastering",
+      "template": "mastering-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 460,
+      "hits": [
+        "交付",
+        "唯一",
+        "付前",
+        "一个",
+        "前定",
+        "母版"
+      ],
+      "page_slug": "mastering",
+      "page_exists": true
+    },
+    {
+      "slug": "materials",
+      "template": "materials-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 427,
+      "hits": [
+        "度与",
+        "高光",
+        "材质",
+        "与高",
+        "粗糙",
+        "糙度"
+      ],
+      "page_slug": "materials",
+      "page_exists": true
+    },
+    {
+      "slug": "matte-box",
+      "template": "matte-box-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 890,
+      "hits": [
+        "镜与",
+        "滤镜",
+        "光斗",
+        "漏光",
+        "与漏",
+        "遮光"
+      ],
+      "page_slug": "matte-box",
+      "page_exists": true
+    },
+    {
+      "slug": "media-literacy",
+      "template": "media-literacy-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 1539,
+      "hits": [
+        "视频",
+        "媒介",
+        "介素",
+        "素养"
+      ],
+      "page_slug": "media-literacy",
+      "page_exists": true
+    },
+    {
+      "slug": "method-actor-stiff",
+      "template": "method-actor-stiff-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 432,
+      "hits": [
+        "员很",
+        "演员",
+        "很僵"
+      ],
+      "page_slug": "method-actor-stiff",
+      "page_exists": true
+    },
+    {
+      "slug": "method-ai-consistency",
+      "template": "method-ai-consistency-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 1675,
+      "hits": [
+        "一致",
+        "镜头",
+        "角色",
+        "致性"
+      ],
+      "page_slug": "method-ai-consistency",
+      "page_exists": true
+    },
+    {
+      "slug": "method-ai-rights",
+      "template": "method-ai-rights-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 1489,
+      "hits": [
+        "核对",
+        "材与",
+        "商用",
+        "利核",
+        "用权",
+        "素材"
+      ],
+      "page_slug": "method-ai-rights",
+      "page_exists": true
+    },
+    {
+      "slug": "method-ai-uncanny",
+      "template": "method-ai-uncanny-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 1637,
+      "hits": [
+        "自然",
+        "诊断",
+        "然感",
+        "不自",
+        "感诊"
+      ],
+      "page_slug": "method-ai-uncanny",
+      "page_exists": true
+    },
+    {
+      "slug": "method-audio-hiss",
+      "template": "method-audio-hiss-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 442,
+      "hits": [
+        "很大",
+        "噪很",
+        "底噪"
+      ],
+      "page_slug": "method-audio-hiss",
+      "page_exists": true
+    },
+    {
+      "slug": "method-axis-jump",
+      "template": "method-axis-jump-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 436,
+      "hits": [
+        "轴了",
+        "越轴"
+      ],
+      "page_slug": "method-axis-jump",
+      "page_exists": true
+    },
+    {
+      "slug": "method-budget-overrun",
+      "template": "method-budget-overrun-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 446,
+      "hits": [
+        "预算",
+        "超了",
+        "算超"
+      ],
+      "page_slug": "method-budget-overrun",
+      "page_exists": true
+    },
+    {
+      "slug": "method-client-revision",
+      "template": "method-client-revision-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 918,
+      "hits": [
+        "户反",
+        "复改",
+        "客户",
+        "反复"
+      ],
+      "page_slug": "method-client-revision",
+      "page_exists": true
+    },
+    {
+      "slug": "method-color-cast",
+      "template": "method-color-cast-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 1935,
+      "hits": [
+        "偏色",
+        "邻镜",
+        "镜头",
+        "相邻",
+        "色诊",
+        "诊断"
+      ],
+      "page_slug": "method-color-cast",
+      "page_exists": true
+    },
+    {
+      "slug": "method-continuity-break",
+      "template": "method-continuity-break-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 1861,
+      "hits": [
+        "穿帮",
+        "帮了"
+      ],
+      "page_slug": "method-continuity-break",
+      "page_exists": true
+    },
+    {
+      "slug": "method-crew-conflict",
+      "template": "method-crew-conflict-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 445,
+      "hits": [
+        "现场",
+        "场吵",
+        "吵架"
+      ],
+      "page_slug": "method-crew-conflict",
+      "page_exists": true
+    },
+    {
+      "slug": "method-dark-footage",
+      "template": "method-dark-footage-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 443,
+      "hits": [
+        "很脏",
+        "暗部",
+        "部很"
+      ],
+      "page_slug": "method-dark-footage",
+      "page_exists": true
+    },
+    {
+      "slug": "method-deadline",
+      "template": "method-deadline-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 913,
+      "hits": [
+        "间不",
+        "时间",
+        "不够"
+      ],
+      "page_slug": "method-deadline",
+      "page_exists": true
+    },
+    {
+      "slug": "method-ending-weak",
+      "template": "method-ending-weak-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 441,
+      "hits": [
+        "尾没",
+        "结尾",
+        "没力"
+      ],
+      "page_slug": "method-ending-weak",
+      "page_exists": true
+    },
+    {
+      "slug": "method-first-client",
+      "template": "method-first-client-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 2594,
+      "hits": [
+        "个客",
+        "客户"
+      ],
+      "page_slug": "method-first-client",
+      "page_exists": true
+    },
+    {
+      "slug": "method-first-idea",
+      "template": "method-first-idea-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 1812,
+      "hits": [
+        "糊想",
+        "一个",
+        "想法",
+        "有一",
+        "只有",
+        "模糊"
+      ],
+      "page_slug": "method-first-idea",
+      "page_exists": true
+    },
+    {
+      "slug": "method-flat-image",
+      "template": "method-flat-image-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 1878,
+      "hits": [
+        "很平",
+        "画面",
+        "面很"
+      ],
+      "page_slug": "method-flat-image",
+      "page_exists": true
+    },
+    {
+      "slug": "method-line-flat",
+      "template": "method-line-flat-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 440,
+      "hits": [
+        "像念",
+        "念稿",
+        "台词",
+        "词像"
+      ],
+      "page_slug": "method-line-flat",
+      "page_exists": true
+    },
+    {
+      "slug": "method-music-over",
+      "template": "method-music-over-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 434,
+      "hits": [
+        "音乐",
+        "对白",
+        "盖对",
+        "乐盖"
+      ],
+      "page_slug": "method-music-over",
+      "page_exists": true
+    },
+    {
+      "slug": "method-no-actor",
+      "template": "method-no-actor-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 453,
+      "hits": [
+        "到演",
+        "演员",
+        "找不",
+        "不到"
+      ],
+      "page_slug": "method-no-actor",
+      "page_exists": true
+    },
+    {
+      "slug": "method-no-budget",
+      "template": "method-no-budget-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 915,
+      "hits": [
+        "预算",
+        "为零",
+        "算为"
+      ],
+      "page_slug": "method-no-budget",
+      "page_exists": true
+    },
+    {
+      "slug": "method-no-coverage",
+      "template": "method-no-coverage-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 721,
+      "hits": [
+        "镜头",
+        "不够",
+        "够剪",
+        "头不"
+      ],
+      "page_slug": "method-no-coverage",
+      "page_exists": true
+    },
+    {
+      "slug": "method-no-light",
+      "template": "method-no-light-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 1464,
+      "hits": [
+        "有灯",
+        "没有"
+      ],
+      "page_slug": "method-no-light",
+      "page_exists": true
+    },
+    {
+      "slug": "method-no-script",
+      "template": "method-no-script-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 442,
+      "hits": [
+        "写剧",
+        "会写",
+        "不会",
+        "剧本"
+      ],
+      "page_slug": "method-no-script",
+      "page_exists": true
+    },
+    {
+      "slug": "method-one-location",
+      "template": "method-one-location-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 1872,
+      "hits": [
+        "一个",
+        "个房",
+        "有一",
+        "只有",
+        "房间"
+      ],
+      "page_slug": "method-one-location",
+      "page_exists": true
+    },
+    {
+      "slug": "method-overexposed",
+      "template": "method-overexposed-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 438,
+      "hits": [
+        "高光",
+        "爆了",
+        "光爆"
+      ],
+      "page_slug": "method-overexposed",
+      "page_exists": true
+    },
+    {
+      "slug": "method-pacing-flat",
+      "template": "method-pacing-flat-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 433,
+      "hits": [
+        "节奏",
+        "奏平"
+      ],
+      "page_slug": "method-pacing-flat",
+      "page_exists": true
+    },
+    {
+      "slug": "method-phone-only",
+      "template": "method-phone-only-record.zh.md",
+      "grade": "B",
+      "tokens": 1,
+      "len": 1129,
+      "hits": [
+        "手机"
+      ],
+      "page_slug": "method-phone-only",
+      "page_exists": true
+    },
+    {
+      "slug": "method-platform-reject",
+      "template": "method-platform-reject-record.zh.md",
+      "grade": "B",
+      "tokens": 1,
+      "len": 966,
+      "hits": [
+        "平台"
+      ],
+      "page_slug": "method-platform-reject",
+      "page_exists": true
+    },
+    {
+      "slug": "method-portfolio-empty",
+      "template": "method-portfolio-empty-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 879,
+      "hits": [
+        "品集",
+        "有作",
+        "没有",
+        "30 秒",
+        "作品"
+      ],
+      "page_slug": "method-portfolio-empty",
+      "page_exists": true
+    },
+    {
+      "slug": "method-quote-low",
+      "template": "method-quote-low-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 928,
+      "hits": [
+        "报价",
+        "价太",
+        "太低"
+      ],
+      "page_slug": "method-quote-low",
+      "page_exists": true
+    },
+    {
+      "slug": "method-scene-boring",
+      "template": "method-scene-boring-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 443,
+      "hits": [
+        "一场",
+        "场戏",
+        "戏没",
+        "没变",
+        "变化"
+      ],
+      "page_slug": "method-scene-boring",
+      "page_exists": true
+    },
+    {
+      "slug": "method-shoot-alone",
+      "template": "method-shoot-alone-record.zh.md",
+      "grade": "B",
+      "tokens": 1,
+      "len": 2215,
+      "hits": [
+        "一个"
+      ],
+      "page_slug": "method-shoot-alone",
+      "page_exists": true
+    },
+    {
+      "slug": "method-story-slow",
+      "template": "method-story-slow-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 444,
+      "hits": [
+        "太慢",
+        "头太",
+        "开头"
+      ],
+      "page_slug": "method-story-slow",
+      "page_exists": true
+    },
+    {
+      "slug": "method-subtitle-bad",
+      "template": "method-subtitle-bad-record.zh.md",
+      "grade": "B",
+      "tokens": 1,
+      "len": 1043,
+      "hits": [
+        "字幕"
+      ],
+      "page_slug": "method-subtitle-bad",
+      "page_exists": true
+    },
+    {
+      "slug": "method-thumbnail-weak",
+      "template": "method-thumbnail-weak-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 443,
+      "hits": [
+        "面没",
+        "人点",
+        "没人",
+        "封面"
+      ],
+      "page_slug": "method-thumbnail-weak",
+      "page_exists": true
+    },
+    {
+      "slug": "method-title-boring",
+      "template": "method-title-boring-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 433,
+      "hits": [
+        "标题",
+        "没信",
+        "信息",
+        "题没"
+      ],
+      "page_slug": "method-title-boring",
+      "page_exists": true
+    },
+    {
+      "slug": "method-too-long",
+      "template": "method-too-long-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 850,
+      "hits": [
+        "子太",
+        "片子",
+        "太长"
+      ],
+      "page_slug": "method-too-long",
+      "page_exists": true
+    },
+    {
+      "slug": "method-transition-jarring",
+      "template": "method-transition-jarring-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 435,
+      "hits": [
+        "场很",
+        "转场",
+        "很硬"
+      ],
+      "page_slug": "method-transition-jarring",
+      "page_exists": true
+    },
+    {
+      "slug": "method-wind-noise",
+      "template": "method-wind-noise-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 1047,
+      "hits": [
+        "外景",
+        "景风",
+        "风噪"
+      ],
+      "page_slug": "method-wind-noise",
+      "page_exists": true
+    },
+    {
+      "slug": "mg-infographic",
+      "template": "mg-infographic-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 432,
+      "hits": [
+        "线只",
+        "一件",
+        "信息",
+        "一条",
+        "条线",
+        "只讲"
+      ],
+      "page_slug": "mg-infographic",
+      "page_exists": true
+    },
+    {
+      "slug": "mg-rhythm",
+      "template": "mg-rhythm-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 430,
+      "hits": [
+        "节奏",
+        "音乐",
+        "乐点",
+        "点与",
+        "动效",
+        "效节"
+      ],
+      "page_slug": "mg-rhythm",
+      "page_exists": true
+    },
+    {
+      "slug": "mg-transition",
+      "template": "mg-transition-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 427,
+      "hits": [
+        "形状",
+        "状接",
+        "接形",
+        "图形",
+        "转场",
+        "形转"
+      ],
+      "page_slug": "mg-transition",
+      "page_exists": true
+    },
+    {
+      "slug": "mg-typography",
+      "template": "mg-typography-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 430,
+      "hits": [
+        "先读",
+        "再动",
+        "读清",
+        "字效",
+        "清再"
+      ],
+      "page_slug": "mg-typography",
+      "page_exists": true
+    },
+    {
+      "slug": "midpoint-turn",
+      "template": "midpoint-turn-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 884,
+      "hits": [
+        "点转",
+        "不换",
+        "方法",
+        "换目",
+        "换方",
+        "转向"
+      ],
+      "page_slug": "midpoint-turn",
+      "page_exists": true
+    },
+    {
+      "slug": "mirrorless-video",
+      "template": "mirrorless-video-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 954,
+      "hits": [
+        "视频",
+        "过热",
+        "微单",
+        "裁切",
+        "单拍",
+        "果冻"
+      ],
+      "page_slug": "mirrorless-video",
+      "page_exists": true
+    },
+    {
+      "slug": "mix-dialogue",
+      "template": "mix-dialogue-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 1899,
+      "hits": [
+        "态与",
+        "与掩",
+        "掩蔽",
+        "动态",
+        "对白"
+      ],
+      "page_slug": "mix-dialogue",
+      "page_exists": true
+    },
+    {
+      "slug": "mixed-light",
+      "template": "mixed-light-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 456,
+      "hits": [
+        "别打",
+        "色温",
+        "混合",
+        "种色",
+        "打平",
+        "温别"
+      ],
+      "page_slug": "mixed-light",
+      "page_exists": true
+    },
+    {
+      "slug": "modeling",
+      "template": "modeling-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 422,
+      "hits": [
+        "数与",
+        "建模",
+        "轮廓",
+        "与轮",
+        "面数"
+      ],
+      "page_slug": "modeling",
+      "page_exists": true
+    },
+    {
+      "slug": "monologue",
+      "template": "monologue-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 447,
+      "hits": [
+        "让人",
+        "物对",
+        "人物",
+        "气演",
+        "对着",
+        "空气"
+      ],
+      "page_slug": "monologue",
+      "page_exists": true
+    },
+    {
+      "slug": "montage",
+      "template": "montage-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 441,
+      "hits": [
+        "开始",
+        "蒙太",
+        "镜头",
+        "因果",
+        "头开",
+        "始有"
+      ],
+      "page_slug": "montage",
+      "page_exists": true
+    },
+    {
+      "slug": "multicam-live",
+      "template": "multicam-live-record.zh.md",
+      "grade": "A",
+      "tokens": 15,
+      "len": 552,
+      "hits": [
+        "直播",
+        "机位",
+        "先把",
+        "与直",
+        "制锁",
+        "送和"
+      ],
+      "page_slug": "multicam-live",
+      "page_exists": true
+    },
+    {
+      "slug": "multicam-sync",
+      "template": "multicam-sync-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 450,
+      "hits": [
+        "同步",
+        "机位",
+        "位同",
+        "位图",
+        "与机",
+        "时间"
+      ],
+      "page_slug": "multicam-sync",
+      "page_exists": true
+    },
+    {
+      "slug": "multilingual-subtitles",
+      "template": "multilingual-subtitles-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 430,
+      "hits": [
+        "语言",
+        "言字",
+        "别一",
+        "行塞",
+        "一行",
+        "多语"
+      ],
+      "page_slug": "multilingual-subtitles",
+      "page_exists": true
+    },
+    {
+      "slug": "music-editing",
+      "template": "music-editing-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 984,
+      "hits": [
+        "音乐",
+        "让音",
+        "动作",
+        "配乐",
+        "乐剪",
+        "剪辑"
+      ],
+      "page_slug": "music-editing",
+      "page_exists": true
+    },
+    {
+      "slug": "music-license",
+      "template": "music-license-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 498,
+      "hits": [
+        "表演",
+        "音乐",
+        "权与",
+        "同步",
+        "演权",
+        "授权"
+      ],
+      "page_slug": "music-license",
+      "page_exists": true
+    },
+    {
+      "slug": "music-video-breakdown",
+      "template": "music-video-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 844,
+      "hits": [
+        "成画",
+        "怎么",
+        "拉片",
+        "结构",
+        "变成",
+        "歌的"
+      ],
+      "page_slug": "music-video-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "music-video-structure",
+      "template": "music-video-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 937,
+      "hits": [
+        "是时",
+        "间轴",
+        "结构",
+        "时间",
+        "歌是"
+      ],
+      "page_slug": "music-video-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "music-video-template",
+      "template": "music-video-template-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 431,
+      "hits": [
+        "记忆",
+        "副歌",
+        "忆点",
+        "模板",
+        "主歌"
+      ],
+      "page_slug": "music-video-template",
+      "page_exists": true
+    },
+    {
+      "slug": "muybridge",
+      "template": "muybridge-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 443,
+      "hits": [
+        "跑起",
+        "里奇",
+        "起来",
+        "来的",
+        "的那",
+        "一秒"
+      ],
+      "page_slug": "muybridge",
+      "page_exists": true
+    },
+    {
+      "slug": "nas",
+      "template": "nas-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 975,
+      "hits": [
+        "团队",
+        "队共",
+        "共享"
+      ],
+      "page_slug": "nas",
+      "page_exists": true
+    },
+    {
+      "slug": "nd-calculate",
+      "template": "nd-calculate-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 431,
+      "hits": [
+        "大光",
+        "怎么",
+        "么曝",
+        "天怎",
+        "白天",
+        "曝光"
+      ],
+      "page_slug": "nd-calculate",
+      "page_exists": true
+    },
+    {
+      "slug": "nd-calculator",
+      "template": "nd-calculator-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 428,
+      "hits": [
+        "靠猜",
+        "不靠",
+        "滤镜",
+        "换滤",
+        "算器",
+        "计算"
+      ],
+      "page_slug": "nd-calculator",
+      "page_exists": true
+    },
+    {
+      "slug": "nd-filter",
+      "template": "nd-filter-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 943,
+      "hits": [
+        "大光",
+        "怎么",
+        "滤镜",
+        "白天",
+        "光圈",
+        "么拍"
+      ],
+      "page_slug": "nd-filter",
+      "page_exists": true
+    },
+    {
+      "slug": "nd-gel",
+      "template": "nd-gel-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 915,
+      "hits": [
+        "色纸",
+        "光色",
+        "灯光"
+      ],
+      "page_slug": "nd-gel",
+      "page_exists": true
+    },
+    {
+      "slug": "news-breakdown",
+      "template": "news-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 13,
+      "len": 833,
+      "hits": [
+        "90 秒",
+        "怎么",
+        "拉片",
+        "新闻",
+        "闻拉",
+        "未知"
+      ],
+      "page_slug": "news-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "news-structure",
+      "template": "news-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 902,
+      "hits": [
+        "闻结",
+        "新闻",
+        "结构",
+        "给核",
+        "给现",
+        "再给"
+      ],
+      "page_slug": "news-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "news-template",
+      "template": "news-template-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 414,
+      "hits": [
+        "背景",
+        "闻模",
+        "新闻",
+        "模板",
+        "影响",
+        "现场"
+      ],
+      "page_slug": "news-template",
+      "page_exists": true
+    },
+    {
+      "slug": "news-video",
+      "template": "news-video-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 449,
+      "hits": [
+        "视频",
+        "新闻",
+        "信源",
+        "手信",
+        "与核",
+        "二手"
+      ],
+      "page_slug": "news-video",
+      "page_exists": true
+    },
+    {
+      "slug": "night-interior",
+      "template": "night-interior-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 905,
+      "hits": [
+        "夜景",
+        "景内",
+        "怎么",
+        "么撑",
+        "内景",
+        "一盏"
+      ],
+      "page_slug": "night-interior",
+      "page_exists": true
+    },
+    {
+      "slug": "night-practical",
+      "template": "night-practical-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 926,
+      "hits": [
+        "夜景",
+        "光平",
+        "景实",
+        "用光",
+        "曝光",
+        "平衡"
+      ],
+      "page_slug": "night-practical",
+      "page_exists": true
+    },
+    {
+      "slug": "nle-compare",
+      "template": "nle-compare-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 891,
+      "hits": [
+        "项目",
+        "怎么",
+        "件怎",
+        "剪辑",
+        "么选",
+        "软件"
+      ],
+      "page_slug": "nle-compare",
+      "page_exists": true
+    },
+    {
+      "slug": "notes-to-actor",
+      "template": "notes-to-actor-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 437,
+      "hits": [
+        "的话",
+        "员的",
+        "行的",
+        "笔记",
+        "一句",
+        "的笔"
+      ],
+      "page_slug": "notes-to-actor",
+      "page_exists": true
+    },
+    {
+      "slug": "obstacle-escalation",
+      "template": "obstacle-escalation-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 436,
+      "hits": [
+        "障碍",
+        "越收",
+        "同一",
+        "墙越",
+        "一堵",
+        "升级"
+      ],
+      "page_slug": "obstacle-escalation",
+      "page_exists": true
+    },
+    {
+      "slug": "overheat-fix",
+      "template": "overheat-fix-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 438,
+      "hits": [
+        "与分",
+        "过热",
+        "相机",
+        "温与",
+        "降温",
+        "分段"
+      ],
+      "page_slug": "overheat-fix",
+      "page_exists": true
+    },
+    {
+      "slug": "parallel-editing",
+      "template": "parallel-editing-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 454,
+      "hits": [
+        "么时",
+        "线什",
+        "候交",
+        "剪辑",
+        "平行",
+        "什么"
+      ],
+      "page_slug": "parallel-editing",
+      "page_exists": true
+    },
+    {
+      "slug": "path-career",
+      "template": "path-career-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 1099,
+      "hits": [
+        "职业",
+        "与接",
+        "接单",
+        "业与"
+      ],
+      "page_slug": "path-career",
+      "page_exists": true
+    },
+    {
+      "slug": "path-distribution",
+      "template": "path-distribution-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 1051,
+      "hits": [
+        "运营",
+        "布与",
+        "与运",
+        "发布"
+      ],
+      "page_slug": "path-distribution",
+      "page_exists": true
+    },
+    {
+      "slug": "path-history",
+      "template": "path-history-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 1066,
+      "hits": [
+        "像史",
+        "影像"
+      ],
+      "page_slug": "path-history",
+      "page_exists": true
+    },
+    {
+      "slug": "path-literacy",
+      "template": "path-literacy-record.zh.md",
+      "grade": "B",
+      "tokens": 0,
+      "len": 1773,
+      "hits": [],
+      "page_slug": "path-literacy",
+      "page_exists": true
+    },
+    {
+      "slug": "path-live-film",
+      "template": "path-live-film-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 1161,
+      "hits": [
+        "14",
+        "天真",
+        "真人",
+        "人短",
+        "短片"
+      ],
+      "page_slug": "path-live-film",
+      "page_exists": true
+    },
+    {
+      "slug": "path-post",
+      "template": "path-post-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 2869,
+      "hits": [
+        "调色",
+        "剪辑",
+        "声音"
+      ],
+      "page_slug": "path-post",
+      "page_exists": true
+    },
+    {
+      "slug": "path-producing",
+      "template": "path-producing-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 4474,
+      "hits": [
+        "项目",
+        "制片"
+      ],
+      "page_slug": "path-producing",
+      "page_exists": true
+    },
+    {
+      "slug": "path-story",
+      "template": "path-story-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 1056,
+      "hits": [
+        "与分",
+        "故事",
+        "12 个",
+        "剧与",
+        "编剧",
+        "分镜"
+      ],
+      "page_slug": "path-story",
+      "page_exists": true
+    },
+    {
+      "slug": "performance-scale",
+      "template": "performance-scale-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 434,
+      "hits": [
+        "表演",
+        "越小",
+        "动作",
+        "作越",
+        "镜头",
+        "头越"
+      ],
+      "page_slug": "performance-scale",
+      "page_exists": true
+    },
+    {
+      "slug": "permit",
+      "template": "permit-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 460,
+      "hits": [
+        "摄许",
+        "拍摄",
+        "公园",
+        "商铺",
+        "许可",
+        "地铁"
+      ],
+      "page_slug": "permit",
+      "page_exists": true
+    },
+    {
+      "slug": "photo-history",
+      "template": "photo-history-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 573,
+      "hits": [
+        "次转",
+        "影的",
+        "的五",
+        "银版",
+        "从银",
+        "摄影"
+      ],
+      "page_slug": "photo-history",
+      "page_exists": true
+    },
+    {
+      "slug": "platform-deliverables",
+      "template": "platform-deliverables-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 507,
+      "hits": [
+        "交付",
+        "多版",
+        "母版",
+        "版本",
+        "平台",
+        "本交"
+      ],
+      "page_slug": "platform-deliverables",
+      "page_exists": true
+    },
+    {
+      "slug": "platform-rules",
+      "template": "platform-rules-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 453,
+      "hits": [
+        "规则",
+        "会被",
+        "台规",
+        "什么",
+        "么会",
+        "平台"
+      ],
+      "page_slug": "platform-rules",
+      "page_exists": true
+    },
+    {
+      "slug": "portrait-rights",
+      "template": "portrait-rights-record.zh.md",
+      "grade": "A",
+      "tokens": 13,
+      "len": 531,
+      "hits": [
+        "未成",
+        "与未",
+        "什么",
+        "写什",
+        "年人",
+        "成年"
+      ],
+      "page_slug": "portrait-rights",
+      "page_exists": true
+    },
+    {
+      "slug": "practical-bulb",
+      "template": "practical-bulb-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 879,
+      "hits": [
+        "与调",
+        "色温",
+        "温与",
+        "调光",
+        "用灯",
+        "实用"
+      ],
+      "page_slug": "practical-bulb",
+      "page_exists": true
+    },
+    {
+      "slug": "practical-light",
+      "template": "practical-light-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 450,
+      "hits": [
+        "怎么",
+        "灯怎",
+        "用光",
+        "实用",
+        "的灯",
+        "面里"
+      ],
+      "page_slug": "practical-light",
+      "page_exists": true
+    },
+    {
+      "slug": "primary-correction",
+      "template": "primary-correction-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 1004,
+      "hits": [
+        "白平",
+        "与白",
+        "曝光",
+        "光与",
+        "级校",
+        "校正"
+      ],
+      "page_slug": "primary-correction",
+      "page_exists": true
+    },
+    {
+      "slug": "prime-lens",
+      "template": "prime-lens-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 894,
+      "hits": [
+        "走动",
+        "再变",
+        "定焦",
+        "变焦",
+        "镜头",
+        "先走"
+      ],
+      "page_slug": "prime-lens",
+      "page_exists": true
+    },
+    {
+      "slug": "privacy-blur",
+      "template": "privacy-blur-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 441,
+      "hits": [
+        "么时",
+        "候必",
+        "打码",
+        "私与",
+        "隐私",
+        "什么"
+      ],
+      "page_slug": "privacy-blur",
+      "page_exists": true
+    },
+    {
+      "slug": "product-ad",
+      "template": "product-ad-record.zh.md",
+      "grade": "A",
+      "tokens": 13,
+      "len": 2778,
+      "hits": [
+        "品广",
+        "2秒",
+        "问题",
+        "广告",
+        "一个",
+        "动作"
+      ],
+      "page_slug": "product-ad",
+      "page_exists": true
+    },
+    {
+      "slug": "product-ad-breakdown",
+      "template": "product-ad-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 923,
+      "hits": [
+        "品广",
+        "问题",
+        "拉片",
+        "广告",
+        "怎么",
+        "变成"
+      ],
+      "page_slug": "product-ad-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "product-ad-template",
+      "template": "product-ad-template-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 439,
+      "hits": [
+        "品广",
+        "三秒",
+        "问题",
+        "广告",
+        "告模",
+        "秒证"
+      ],
+      "page_slug": "product-ad-template",
+      "page_exists": true
+    },
+    {
+      "slug": "project-structure",
+      "template": "project-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 975,
+      "hits": [
+        "项目",
+        "结构",
+        "重要",
+        "夹比",
+        "软件",
+        "文件"
+      ],
+      "page_slug": "project-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "prop-continuity",
+      "template": "prop-continuity-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 440,
+      "hits": [
+        "放在",
+        "杯子",
+        "连贯",
+        "具连",
+        "道具",
+        "子放"
+      ],
+      "page_slug": "prop-continuity",
+      "page_exists": true
+    },
+    {
+      "slug": "proxy-cache",
+      "template": "proxy-cache-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 432,
+      "hits": [
+        "先满",
+        "缓存",
+        "让硬",
+        "与缓",
+        "代理",
+        "理与"
+      ],
+      "page_slug": "proxy-cache",
+      "page_exists": true
+    },
+    {
+      "slug": "proxy-create",
+      "template": "proxy-create-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 425,
+      "hits": [
+        "生成",
+        "辑不",
+        "理生",
+        "剪辑",
+        "不卡",
+        "代理"
+      ],
+      "page_slug": "proxy-create",
+      "page_exists": true
+    },
+    {
+      "slug": "proxy-workflow",
+      "template": "proxy-workflow-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 941,
+      "hits": [
+        "再谈",
+        "流程",
+        "先能",
+        "画质",
+        "谈画",
+        "代理"
+      ],
+      "page_slug": "proxy-workflow",
+      "page_exists": true
+    },
+    {
+      "slug": "publish-checklist",
+      "template": "publish-checklist-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 2827,
+      "hits": [
+        "检查",
+        "项检",
+        "12",
+        "布前",
+        "发布"
+      ],
+      "page_slug": "publish-checklist",
+      "page_exists": true
+    },
+    {
+      "slug": "qc",
+      "template": "qc-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 454,
+      "hits": [
+        "技术",
+        "黑帧",
+        "静帧",
+        "检查",
+        "术检",
+        "断音"
+      ],
+      "page_slug": "qc",
+      "page_exists": true
+    },
+    {
+      "slug": "ratio",
+      "template": "ratio-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 1436,
+      "hits": [
+        "灯比",
+        "亮度",
+        "决定",
+        "记录"
+      ],
+      "page_slug": "ratio",
+      "page_exists": true
+    },
+    {
+      "slug": "real-estate-video-breakdown",
+      "template": "real-estate-video-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 514,
+      "hits": [
+        "怎么",
+        "房产",
+        "拉片",
+        "间拉",
+        "落地",
+        "产空"
+      ],
+      "page_slug": "real-estate-video-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "real-estate-video-structure",
+      "template": "real-estate-video-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 454,
+      "hits": [
+        "房产",
+        "结构",
+        "间结",
+        "个拍",
+        "产空",
+        "拍点"
+      ],
+      "page_slug": "real-estate-video-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "real-estate-video-template",
+      "template": "real-estate-video-template-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 499,
+      "hits": [
+        "房产",
+        "表拍",
+        "张表",
+        "产空",
+        "模板",
+        "拍完"
+      ],
+      "page_slug": "real-estate-video-template",
+      "page_exists": true
+    },
+    {
+      "slug": "reflector",
+      "template": "reflector-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 852,
+      "hits": [
+        "怎么",
+        "五合",
+        "反光",
+        "一怎",
+        "光板",
+        "么用"
+      ],
+      "page_slug": "reflector",
+      "page_exists": true
+    },
+    {
+      "slug": "rehearsal",
+      "template": "rehearsal-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 914,
+      "hits": [
+        "排练",
+        "台词",
+        "先走",
+        "走位",
+        "再给",
+        "给台"
+      ],
+      "page_slug": "rehearsal",
+      "page_exists": true
+    },
+    {
+      "slug": "render",
+      "template": "render-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 432,
+      "hits": [
+        "噪点",
+        "样与",
+        "采样",
+        "渲染",
+        "与噪"
+      ],
+      "page_slug": "render",
+      "page_exists": true
+    },
+    {
+      "slug": "rent-camera",
+      "template": "rent-camera-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 450,
+      "hits": [
+        "保险",
+        "租相",
+        "相机",
+        "检查",
+        "押金"
+      ],
+      "page_slug": "rent-camera",
+      "page_exists": true
+    },
+    {
+      "slug": "rent-lighting",
+      "template": "rent-lighting-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 433,
+      "hits": [
+        "与损",
+        "灯光",
+        "损坏",
+        "租赁",
+        "单与",
+        "清单"
+      ],
+      "page_slug": "rent-lighting",
+      "page_exists": true
+    },
+    {
+      "slug": "restore-test",
+      "template": "restore-test-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 416,
+      "hits": [
+        "演练",
+        "个文",
+        "一个",
+        "复演",
+        "文件",
+        "恢复"
+      ],
+      "page_slug": "restore-test",
+      "page_exists": true
+    },
+    {
+      "slug": "rewrite-pass",
+      "template": "rewrite-pass-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 441,
+      "hits": [
+        "再补",
+        "动作",
+        "改稿",
+        "先删",
+        "补动",
+        "解释"
+      ],
+      "page_slug": "rewrite-pass",
+      "page_exists": true
+    },
+    {
+      "slug": "rigging",
+      "template": "rigging-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 790,
+      "hits": [
+        "能转",
+        "节能",
+        "关节",
+        "绑定",
+        "让关"
+      ],
+      "page_slug": "rigging",
+      "page_exists": true
+    },
+    {
+      "slug": "risk-assessment",
+      "template": "risk-assessment-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 454,
+      "hits": [
+        "前填",
+        "张表",
+        "险评",
+        "开机",
+        "评估",
+        "一张"
+      ],
+      "page_slug": "risk-assessment",
+      "page_exists": true
+    },
+    {
+      "slug": "room-tone",
+      "template": "room-tone-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 1883,
+      "hits": [
+        "场景",
+        "切点",
+        "录音",
+        "件录",
+        "景转",
+        "环境"
+      ],
+      "page_slug": "room-tone",
+      "page_exists": true
+    },
+    {
+      "slug": "room-tone-record",
+      "template": "room-tone-record-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 418,
+      "hits": [
+        "音录",
+        "环境",
+        "录制",
+        "秒规",
+        "十秒",
+        "境音"
+      ],
+      "page_slug": "room-tone-record",
+      "page_exists": true
+    },
+    {
+      "slug": "rotoscoping",
+      "template": "rotoscoping-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 442,
+      "hits": [
+        "笔跟",
+        "遮罩",
+        "一笔",
+        "笔一"
+      ],
+      "page_slug": "rotoscoping",
+      "page_exists": true
+    },
+    {
+      "slug": "rough-cut",
+      "template": "rough-cut-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 1823,
+      "hits": [
+        "粗剪",
+        "成立"
+      ],
+      "page_slug": "rough-cut",
+      "page_exists": true
+    },
+    {
+      "slug": "run-cycle",
+      "template": "run-cycle-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 430,
+      "hits": [
+        "循环",
+        "步循",
+        "与重",
+        "跑步",
+        "脚与",
+        "重心"
+      ],
+      "page_slug": "run-cycle",
+      "page_exists": true
+    },
+    {
+      "slug": "scene-description",
+      "template": "scene-description-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 897,
+      "hits": [
+        "场景",
+        "头拍",
+        "描述",
+        "得到",
+        "镜头",
+        "拍得"
+      ],
+      "page_slug": "scene-description",
+      "page_exists": true
+    },
+    {
+      "slug": "scene-sequence",
+      "template": "scene-sequence-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 861,
+      "hits": [
+        "场景",
+        "一个",
+        "三场",
+        "戏推",
+        "场戏",
+        "序列"
+      ],
+      "page_slug": "scene-sequence",
+      "page_exists": true
+    },
+    {
+      "slug": "scene-space",
+      "template": "scene-space-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 1467,
+      "hits": [
+        "场景",
+        "人物",
+        "入口",
+        "家具",
+        "景空",
+        "记录"
+      ],
+      "page_slug": "scene-space",
+      "page_exists": true
+    },
+    {
+      "slug": "scene-transition-writing",
+      "template": "scene-transition-writing-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 450,
+      "hits": [
+        "动作",
+        "不用",
+        "之间",
+        "作接",
+        "与场",
+        "用动"
+      ],
+      "page_slug": "scene-transition-writing",
+      "page_exists": true
+    },
+    {
+      "slug": "scope-monitor",
+      "template": "scope-monitor-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 1475,
+      "hits": [
+        "波器",
+        "监视",
+        "曝光",
+        "色彩",
+        "示波"
+      ],
+      "page_slug": "scope-monitor",
+      "page_exists": true
+    },
+    {
+      "slug": "scopes",
+      "template": "scopes-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 436,
+      "hits": [
+        "黑位",
+        "波器",
+        "肤色",
+        "白位",
+        "示波"
+      ],
+      "page_slug": "scopes",
+      "page_exists": true
+    },
+    {
+      "slug": "screen-size",
+      "template": "screen-size-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 1345,
+      "hits": [
+        "距离",
+        "幕尺",
+        "看距",
+        "寸与",
+        "屏幕",
+        "尺寸"
+      ],
+      "page_slug": "screen-size",
+      "page_exists": true
+    },
+    {
+      "slug": "script-format",
+      "template": "script-format-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 915,
+      "hits": [
+        "得懂",
+        "格式",
+        "读得",
+        "让全",
+        "组读",
+        "本格"
+      ],
+      "page_slug": "script-format",
+      "page_exists": true
+    },
+    {
+      "slug": "sdh",
+      "template": "sdh-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 441,
+      "hits": [
+        "写对",
+        "障字",
+        "听障",
+        "不只",
+        "只写",
+        "字幕"
+      ],
+      "page_slug": "sdh",
+      "page_exists": true
+    },
+    {
+      "slug": "secondary-correction",
+      "template": "secondary-correction-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 443,
+      "hits": [
+        "改一",
+        "二级",
+        "块颜",
+        "级校",
+        "校正",
+        "只改"
+      ],
+      "page_slug": "secondary-correction",
+      "page_exists": true
+    },
+    {
+      "slug": "sensor-size",
+      "template": "sensor-size-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 978,
+      "hits": [
+        "画幅",
+        "什么",
+        "决定",
+        "传感",
+        "幅决",
+        "定什"
+      ],
+      "page_slug": "sensor-size",
+      "page_exists": true
+    },
+    {
+      "slug": "sequence-board",
+      "template": "sequence-board-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 441,
+      "hits": [
+        "么排",
+        "怎么",
+        "排镜",
+        "一场",
+        "场戏",
+        "镜头"
+      ],
+      "page_slug": "sequence-board",
+      "page_exists": true
+    },
+    {
+      "slug": "set-dressing",
+      "template": "set-dressing-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 445,
+      "hits": [
+        "人物",
+        "说人",
+        "具说",
+        "道具",
+        "陈设",
+        "用道"
+      ],
+      "page_slug": "set-dressing",
+      "page_exists": true
+    },
+    {
+      "slug": "set-mediabay",
+      "template": "set-mediabay-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 429,
+      "hits": [
+        "与命",
+        "拷卡",
+        "场拷",
+        "现场",
+        "素材",
+        "命名"
+      ],
+      "page_slug": "set-mediabay",
+      "page_exists": true
+    },
+    {
+      "slug": "set-safety",
+      "template": "set-safety-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 964,
+      "hits": [
+        "场安",
+        "电线",
+        "高处",
+        "现场",
+        "安全",
+        "道路"
+      ],
+      "page_slug": "set-safety",
+      "page_exists": true
+    },
+    {
+      "slug": "short-drama-breakdown",
+      "template": "short-drama-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 834,
+      "hits": [
+        "秒一",
+        "拉片",
+        "一个",
+        "短剧",
+        "剧拉",
+        "个反"
+      ],
+      "page_slug": "short-drama-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "short-drama-script",
+      "template": "short-drama-script-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 453,
+      "hits": [
+        "秒一",
+        "剧剧",
+        "一个",
+        "短剧",
+        "个钩",
+        "钩子"
+      ],
+      "page_slug": "short-drama-script",
+      "page_exists": true
+    },
+    {
+      "slug": "short-drama-template",
+      "template": "short-drama-template-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 431,
+      "hits": [
+        "秒一",
+        "一个",
+        "短剧",
+        "个钩",
+        "钩子",
+        "模板"
+      ],
+      "page_slug": "short-drama-template",
+      "page_exists": true
+    },
+    {
+      "slug": "short-film-economy",
+      "template": "short-film-economy-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 444,
+      "hits": [
+        "掉拍",
+        "拍不",
+        "经济",
+        "删掉",
+        "不起",
+        "东西"
+      ],
+      "page_slug": "short-film-economy",
+      "page_exists": true
+    },
+    {
+      "slug": "shot-list",
+      "template": "shot-list-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 371,
+      "hits": [
+        "别人",
+        "摄清",
+        "拍摄",
+        "能替",
+        "执行",
+        "你执"
+      ],
+      "page_slug": "shot-list",
+      "page_exists": true
+    },
+    {
+      "slug": "shot-sheet",
+      "template": "shot-sheet-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 928,
+      "hits": [
+        "动作",
+        "镜头",
+        "景别",
+        "头表",
+        "时长",
+        "镜号"
+      ],
+      "page_slug": "shot-sheet",
+      "page_exists": true
+    },
+    {
+      "slug": "shot-size",
+      "template": "shot-size-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 1338,
+      "hits": [
+        "画幅",
+        "裁切",
+        "幅裁",
+        "景别",
+        "距离",
+        "信息"
+      ],
+      "page_slug": "shot-size",
+      "page_exists": true
+    },
+    {
+      "slug": "shotgun-mic",
+      "template": "shotgun-mic-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 837,
+      "hits": [
+        "离轴",
+        "与离",
+        "性与",
+        "枪麦",
+        "向性",
+        "指向"
+      ],
+      "page_slug": "shotgun-mic",
+      "page_exists": true
+    },
+    {
+      "slug": "shutter-angle",
+      "template": "shutter-angle-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 971,
+      "hits": [
+        "模糊",
+        "动模",
+        "门角",
+        "180",
+        "快门",
+        "角度"
+      ],
+      "page_slug": "shutter-angle",
+      "page_exists": true
+    },
+    {
+      "slug": "slate-continuity",
+      "template": "slate-continuity-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 1623,
+      "hits": [
+        "打板",
+        "与连",
+        "续性",
+        "板与",
+        "剪辑",
+        "回写"
+      ],
+      "page_slug": "slate-continuity",
+      "page_exists": true
+    },
+    {
+      "slug": "slider",
+      "template": "slider-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 835,
+      "hits": [
+        "滑轨",
+        "起停",
+        "与声",
+        "停与",
+        "声音"
+      ],
+      "page_slug": "slider",
+      "page_exists": true
+    },
+    {
+      "slug": "slider-shot",
+      "template": "slider-shot-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 423,
+      "hits": [
+        "滑轨",
+        "动有",
+        "让运",
+        "轨起",
+        "起停",
+        "有头"
+      ],
+      "page_slug": "slider-shot",
+      "page_exists": true
+    },
+    {
+      "slug": "smartphone-video",
+      "template": "smartphone-video-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 440,
+      "hits": [
+        "影机",
+        "有摄",
+        "人人",
+        "摄影",
+        "都有",
+        "手机"
+      ],
+      "page_slug": "smartphone-video",
+      "page_exists": true
+    },
+    {
+      "slug": "softbox",
+      "template": "softbox-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 872,
+      "hits": [
+        "定柔",
+        "寸决",
+        "柔度",
+        "决定",
+        "柔光",
+        "光箱"
+      ],
+      "page_slug": "softbox",
+      "page_exists": true
+    },
+    {
+      "slug": "sound",
+      "template": "sound-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 2492,
+      "hits": [
+        "音乐",
+        "对白",
+        "声音"
+      ],
+      "page_slug": "sound",
+      "page_exists": true
+    },
+    {
+      "slug": "sound-bridge",
+      "template": "sound-bridge-record.zh.md",
+      "grade": "B",
+      "tokens": 1,
+      "len": 1868,
+      "hits": [
+        "声音"
+      ],
+      "page_slug": "sound-bridge",
+      "page_exists": true
+    },
+    {
+      "slug": "sound-era",
+      "template": "sound-era-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 815,
+      "hits": [
+        "声片",
+        "第一",
+        "有声",
+        "一次",
+        "见对",
+        "听见"
+      ],
+      "page_slug": "sound-era",
+      "page_exists": true
+    },
+    {
+      "slug": "sound-post",
+      "template": "sound-post-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 2331,
+      "hits": [
+        "终混",
+        "链路",
+        "母版",
+        "收链",
+        "版与",
+        "接收"
+      ],
+      "page_slug": "sound-post",
+      "page_exists": true
+    },
+    {
+      "slug": "sound-post-workflow",
+      "template": "sound-post-workflow-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 506,
+      "hits": [
+        "终混",
+        "混的",
+        "顺序",
+        "的顺",
+        "从对",
+        "到终"
+      ],
+      "page_slug": "sound-post-workflow",
+      "page_exists": true
+    },
+    {
+      "slug": "source-check",
+      "template": "source-check-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 1964,
+      "hits": [
+        "来源",
+        "源核",
+        "核查"
+      ],
+      "page_slug": "source-check",
+      "page_exists": true
+    },
+    {
+      "slug": "speedbooster",
+      "template": "speedbooster-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 809,
+      "hits": [
+        "与光",
+        "光减",
+        "增光",
+        "画幅",
+        "光圈",
+        "减焦"
+      ],
+      "page_slug": "speedbooster",
+      "page_exists": true
+    },
+    {
+      "slug": "sponsorship-disclosure",
+      "template": "sponsorship-disclosure-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 444,
+      "hits": [
+        "广告",
+        "让人",
+        "披露",
+        "助披",
+        "人看",
+        "要让"
+      ],
+      "page_slug": "sponsorship-disclosure",
+      "page_exists": true
+    },
+    {
+      "slug": "sports-video-breakdown",
+      "template": "sports-video-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 514,
+      "hits": [
+        "怎么",
+        "拉片",
+        "动短",
+        "片拉",
+        "落地",
+        "落怎"
+      ],
+      "page_slug": "sports-video-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "sports-video-structure",
+      "template": "sports-video-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 450,
+      "hits": [
+        "结构",
+        "动短",
+        "片结",
+        "个拍",
+        "拍点",
+        "运动"
+      ],
+      "page_slug": "sports-video-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "sports-video-template",
+      "template": "sports-video-template-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 499,
+      "hits": [
+        "片模",
+        "动短",
+        "表拍",
+        "张表",
+        "模板",
+        "拍完"
+      ],
+      "page_slug": "sports-video-template",
+      "page_exists": true
+    },
+    {
+      "slug": "ssd-raid",
+      "template": "ssd-raid-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 431,
+      "hits": [
+        "剪辑",
+        "辑阵",
+        "阵列"
+      ],
+      "page_slug": "ssd-raid",
+      "page_exists": true
+    },
+    {
+      "slug": "stabilizer",
+      "template": "stabilizer-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 891,
+      "hits": [
+        "节奏",
+        "路的",
+        "定器",
+        "稳定",
+        "的节",
+        "走路"
+      ],
+      "page_slug": "stabilizer",
+      "page_exists": true
+    },
+    {
+      "slug": "statistics-video",
+      "template": "statistics-video-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 441,
+      "hits": [
+        "视频",
+        "据视",
+        "有骗",
+        "有没",
+        "表有",
+        "骗人"
+      ],
+      "page_slug": "statistics-video",
+      "page_exists": true
+    },
+    {
+      "slug": "stop-motion",
+      "template": "stop-motion-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 2807,
+      "hits": [
+        "定格",
+        "格动",
+        "动画"
+      ],
+      "page_slug": "stop-motion",
+      "page_exists": true
+    },
+    {
+      "slug": "stop-motion-motion-blur",
+      "template": "stop-motion-motion-blur-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 423,
+      "hits": [
+        "格运",
+        "两遍",
+        "模糊",
+        "动模",
+        "定格",
+        "拍两"
+      ],
+      "page_slug": "stop-motion-motion-blur",
+      "page_exists": true
+    },
+    {
+      "slug": "stop-motion-set",
+      "template": "stop-motion-set-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 421,
+      "hits": [
+        "透视",
+        "格布",
+        "度与",
+        "布景",
+        "与透",
+        "定格"
+      ],
+      "page_slug": "stop-motion-set",
+      "page_exists": true
+    },
+    {
+      "slug": "storage",
+      "template": "storage-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 2516,
+      "hits": [
+        "管理",
+        "素材",
+        "命名",
+        "备份"
+      ],
+      "page_slug": "storage",
+      "page_exists": true
+    },
+    {
+      "slug": "storage-calculator",
+      "template": "storage-calculator-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 1750,
+      "hits": [
+        "储时",
+        "时长",
+        "存储",
+        "计算"
+      ],
+      "page_slug": "storage-calculator",
+      "page_exists": true
+    },
+    {
+      "slug": "storyboard",
+      "template": "storyboard-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 2464,
+      "hits": [
+        "把一",
+        "句话",
+        "拆成",
+        "一句",
+        "镜头",
+        "镜表"
+      ],
+      "page_slug": "storyboard",
+      "page_exists": true
+    },
+    {
+      "slug": "streaming",
+      "template": "streaming-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 432,
+      "hits": [
+        "道变",
+        "媒体",
+        "成列",
+        "变成",
+        "频道",
+        "流媒"
+      ],
+      "page_slug": "streaming",
+      "page_exists": true
+    },
+    {
+      "slug": "stripboard",
+      "template": "stripboard-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 2649,
+      "hits": [
+        "完成",
+        "顺序",
+        "拍摄",
+        "拆条",
+        "信号",
+        "日完"
+      ],
+      "page_slug": "stripboard",
+      "page_exists": true
+    },
+    {
+      "slug": "subplot",
+      "template": "subplot-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 453,
+      "hits": [
+        "能压",
+        "的一",
+        "主线",
+        "支线",
+        "留能",
+        "一条"
+      ],
+      "page_slug": "subplot",
+      "page_exists": true
+    },
+    {
+      "slug": "subtext",
+      "template": "subtext-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 444,
+      "hits": [
+        "台词",
+        "潜台",
+        "面那",
+        "那件",
+        "下面",
+        "词下"
+      ],
+      "page_slug": "subtext",
+      "page_exists": true
+    },
+    {
+      "slug": "subtitle-cps",
+      "template": "subtitle-cps-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 1715,
+      "hits": [
+        "项目",
+        "作线",
+        "工作",
+        "台规",
+        "目工",
+        "平台"
+      ],
+      "page_slug": "subtitle-cps",
+      "page_exists": true
+    },
+    {
+      "slug": "subtitle-srt",
+      "template": "subtitle-srt-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 423,
+      "hits": [
+        "间轴",
+        "标点",
+        "时间",
+        "字幕",
+        "编码"
+      ],
+      "page_slug": "subtitle-srt",
+      "page_exists": true
+    },
+    {
+      "slug": "subtitles",
+      "template": "subtitles-record.zh.md",
+      "grade": "B",
+      "tokens": 1,
+      "len": 2616,
+      "hits": [
+        "字幕"
+      ],
+      "page_slug": "subtitles",
+      "page_exists": true
+    },
+    {
+      "slug": "sync-multicam",
+      "template": "sync-multicam-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 419,
+      "hits": [
+        "与手",
+        "同步",
+        "机位",
+        "位同",
+        "时间",
+        "码与"
+      ],
+      "page_slug": "sync-multicam",
+      "page_exists": true
+    },
+    {
+      "slug": "table-read",
+      "template": "table-read-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 862,
+      "hits": [
+        "问题",
+        "三个",
+        "个问",
+        "只记",
+        "稿会",
+        "记三"
+      ],
+      "page_slug": "table-read",
+      "page_exists": true
+    },
+    {
+      "slug": "talking-head",
+      "template": "talking-head-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 2257,
+      "hits": [
+        "单观",
+        "验收",
+        "口播",
+        "60秒",
+        "观点"
+      ],
+      "page_slug": "talking-head",
+      "page_exists": true
+    },
+    {
+      "slug": "talking-head-breakdown",
+      "template": "talking-head-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 836,
+      "hits": [
+        "播拉",
+        "拉片",
+        "留住",
+        "60 秒",
+        "怎么",
+        "住人"
+      ],
+      "page_slug": "talking-head-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "talking-head-template",
+      "template": "talking-head-template-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 440,
+      "hits": [
+        "句话",
+        "个动",
+        "动作",
+        "三个",
+        "一个",
+        "一句"
+      ],
+      "page_slug": "talking-head-template",
+      "page_exists": true
+    },
+    {
+      "slug": "technicolor",
+      "template": "technicolor-record.zh.md",
+      "grade": "A",
+      "tokens": 8,
+      "len": 432,
+      "hits": [
+        "特艺",
+        "变成",
+        "彩色",
+        "色变",
+        "卖点",
+        "成卖"
+      ],
+      "page_slug": "technicolor",
+      "page_exists": true
+    },
+    {
+      "slug": "test-protocols",
+      "template": "test-protocols-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 467,
+      "hits": [
+        "十项",
+        "协议",
+        "可复",
+        "项现",
+        "场可",
+        "现测"
+      ],
+      "page_slug": "test-protocols",
+      "page_exists": true
+    },
+    {
+      "slug": "theme-through-action",
+      "template": "theme-through-action-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 829,
+      "hits": [
+        "让人",
+        "人物",
+        "说出",
+        "主题",
+        "他说",
+        "出来"
+      ],
+      "page_slug": "theme-through-action",
+      "page_exists": true
+    },
+    {
+      "slug": "three-act",
+      "template": "three-act-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 1798,
+      "hits": [
+        "人物",
+        "三幕"
+      ],
+      "page_slug": "three-act",
+      "page_exists": true
+    },
+    {
+      "slug": "thumbnail",
+      "template": "thumbnail-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 2132,
+      "hits": [
+        "像素",
+        "200",
+        "封面"
+      ],
+      "page_slug": "thumbnail",
+      "page_exists": true
+    },
+    {
+      "slug": "timecode",
+      "template": "timecode-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 907,
+      "hits": [
+        "同步",
+        "机同",
+        "时间",
+        "多机",
+        "间码"
+      ],
+      "page_slug": "timecode",
+      "page_exists": true
+    },
+    {
+      "slug": "title-design",
+      "template": "title-design-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 451,
+      "hits": [
+        "先读",
+        "再谈",
+        "谈酷",
+        "读清",
+        "片头",
+        "头字"
+      ],
+      "page_slug": "title-design",
+      "page_exists": true
+    },
+    {
+      "slug": "tool-card-accessibility",
+      "template": "tool-card-accessibility-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 511,
+      "hits": [
+        "障碍",
+        "碍检",
+        "无障",
+        "检查"
+      ],
+      "page_slug": "tool-card-accessibility",
+      "page_exists": true
+    },
+    {
+      "slug": "tool-card-ai-kit",
+      "template": "tool-card-ai-kit-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 500,
+      "hits": [
+        "作流",
+        "工作"
+      ],
+      "page_slug": "tool-card-ai-kit",
+      "page_exists": true
+    },
+    {
+      "slug": "tool-card-audio-kit",
+      "template": "tool-card-audio-kit-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 531,
+      "hits": [
+        "入门",
+        "音入",
+        "录音",
+        "门组",
+        "组合"
+      ],
+      "page_slug": "tool-card-audio-kit",
+      "page_exists": true
+    },
+    {
+      "slug": "tool-card-basic-kit",
+      "template": "tool-card-basic-kit-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 553,
+      "hits": [
+        "低设",
+        "设备",
+        "组合",
+        "最低",
+        "备组"
+      ],
+      "page_slug": "tool-card-basic-kit",
+      "page_exists": true
+    },
+    {
+      "slug": "tool-card-interview-kit",
+      "template": "tool-card-interview-kit-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 528,
+      "hits": [
+        "访双",
+        "采访",
+        "双机"
+      ],
+      "page_slug": "tool-card-interview-kit",
+      "page_exists": true
+    },
+    {
+      "slug": "tool-card-lighting-kit",
+      "template": "tool-card-lighting-kit-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 540,
+      "hits": [
+        "组合",
+        "灯组",
+        "单灯"
+      ],
+      "page_slug": "tool-card-lighting-kit",
+      "page_exists": true
+    },
+    {
+      "slug": "tool-card-live-kit",
+      "template": "tool-card-live-kit-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 461,
+      "hits": [
+        "直播",
+        "推流",
+        "播推"
+      ],
+      "page_slug": "tool-card-live-kit",
+      "page_exists": true
+    },
+    {
+      "slug": "tool-card-storage-kit",
+      "template": "tool-card-storage-kit-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 534,
+      "hits": [
+        "份三",
+        "备份",
+        "三件",
+        "件套"
+      ],
+      "page_slug": "tool-card-storage-kit",
+      "page_exists": true
+    },
+    {
+      "slug": "tool-card-travel-kit",
+      "template": "tool-card-travel-kit-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 537,
+      "hits": [
+        "拍轻",
+        "轻装",
+        "旅拍"
+      ],
+      "page_slug": "tool-card-travel-kit",
+      "page_exists": true
+    },
+    {
+      "slug": "tracking",
+      "template": "tracking-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 436,
+      "hits": [
+        "点要",
+        "跟踪",
+        "在实",
+        "贴在",
+        "实处",
+        "要贴"
+      ],
+      "page_slug": "tracking",
+      "page_exists": true
+    },
+    {
+      "slug": "transitions",
+      "template": "transitions-record.zh.md",
+      "grade": "B",
+      "tokens": 2,
+      "len": 2386,
+      "hits": [
+        "时间",
+        "转场"
+      ],
+      "page_slug": "transitions",
+      "page_exists": true
+    },
+    {
+      "slug": "treatment",
+      "template": "treatment-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 447,
+      "hits": [
+        "让人",
+        "提案",
+        "人看",
+        "片子",
+        "先让",
+        "看见"
+      ],
+      "page_slug": "treatment",
+      "page_exists": true
+    },
+    {
+      "slug": "tripod",
+      "template": "tripod-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 844,
+      "hits": [
+        "与承",
+        "三脚",
+        "脚架",
+        "云台",
+        "承重",
+        "台与"
+      ],
+      "page_slug": "tripod",
+      "page_exists": true
+    },
+    {
+      "slug": "tutorial-breakdown",
+      "template": "tutorial-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 837,
+      "hits": [
+        "让人",
+        "怎么",
+        "拉片",
+        "分钟",
+        "钟怎",
+        "程拉"
+      ],
+      "page_slug": "tutorial-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "tutorial-structure",
+      "template": "tutorial-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 11,
+      "len": 430,
+      "hits": [
+        "程结",
+        "问题",
+        "结构",
+        "只教",
+        "一个",
+        "教一"
+      ],
+      "page_slug": "tutorial-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "tutorial-template",
+      "template": "tutorial-template-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 428,
+      "hits": [
+        "模板",
+        "验收",
+        "步骤",
+        "教程",
+        "程模",
+        "目标"
+      ],
+      "page_slug": "tutorial-template",
+      "page_exists": true
+    },
+    {
+      "slug": "used-gear-check",
+      "template": "used-gear-check-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 437,
+      "hits": [
+        "手器",
+        "卡口",
+        "检查",
+        "传感",
+        "二手",
+        "快门"
+      ],
+      "page_slug": "used-gear-check",
+      "page_exists": true
+    },
+    {
+      "slug": "versioning",
+      "template": "versioning-record.zh.md",
+      "grade": "A",
+      "tokens": 5,
+      "len": 1011,
+      "hits": [
+        "别用",
+        "管理",
+        "真的",
+        "本管",
+        "版本"
+      ],
+      "page_slug": "versioning",
+      "page_exists": true
+    },
+    {
+      "slug": "vertical-drama",
+      "template": "vertical-drama-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 2722,
+      "hits": [
+        "屏短",
+        "短剧",
+        "双人",
+        "30秒",
+        "翻转",
+        "竖屏"
+      ],
+      "page_slug": "vertical-drama",
+      "page_exists": true
+    },
+    {
+      "slug": "vfx-composite",
+      "template": "vfx-composite-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 2046,
+      "hits": [
+        "成验",
+        "合成",
+        "验收"
+      ],
+      "page_slug": "vfx-composite",
+      "page_exists": true
+    },
+    {
+      "slug": "vfx-history",
+      "template": "vfx-history-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 455,
+      "hits": [
+        "从玻",
+        "效史",
+        "特效",
+        "璃绘",
+        "绘景",
+        "玻璃"
+      ],
+      "page_slug": "vfx-history",
+      "page_exists": true
+    },
+    {
+      "slug": "video-assist",
+      "template": "video-assist-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 844,
+      "hits": [
+        "视频",
+        "场回",
+        "现场",
+        "频助",
+        "回放",
+        "助理"
+      ],
+      "page_slug": "video-assist",
+      "page_exists": true
+    },
+    {
+      "slug": "video-tape",
+      "template": "video-tape-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 428,
+      "hits": [
+        "录像",
+        "重播",
+        "以重",
+        "视可",
+        "可以",
+        "电视"
+      ],
+      "page_slug": "video-tape",
+      "page_exists": true
+    },
+    {
+      "slug": "vlog-breakdown",
+      "template": "vlog-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 852,
+      "hits": [
+        "90 秒",
+        "秒一",
+        "拉片",
+        "一个",
+        "发现",
+        "个发"
+      ],
+      "page_slug": "vlog-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "vlog-structure",
+      "template": "vlog-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 852,
+      "hits": [
+        "结构",
+        "一个",
+        "的理",
+        "方的",
+        "给一",
+        "理由"
+      ],
+      "page_slug": "vlog-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "vlog-template",
+      "template": "vlog-template-record.zh.md",
+      "grade": "A",
+      "tokens": 4,
+      "len": 436,
+      "hits": [
+        "出发",
+        "遇到",
+        "改变",
+        "模板"
+      ],
+      "page_slug": "vlog-template",
+      "page_exists": true
+    },
+    {
+      "slug": "voice-over",
+      "template": "voice-over-record.zh.md",
+      "grade": "A",
+      "tokens": 3,
+      "len": 2011,
+      "hits": [
+        "总结",
+        "旁白",
+        "观众"
+      ],
+      "page_slug": "voice-over",
+      "page_exists": true
+    },
+    {
+      "slug": "want-stakes",
+      "template": "want-stakes-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 854,
+      "hits": [
+        "望与",
+        "去什",
+        "会失",
+        "了会",
+        "什么",
+        "输了"
+      ],
+      "page_slug": "want-stakes",
+      "page_exists": true
+    },
+    {
+      "slug": "waveform",
+      "template": "waveform-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 928,
+      "hits": [
+        "不靠",
+        "感觉",
+        "波形",
+        "看曝",
+        "曝光",
+        "形图"
+      ],
+      "page_slug": "waveform",
+      "page_exists": true
+    },
+    {
+      "slug": "wedding-breakdown",
+      "template": "wedding-breakdown-record.zh.md",
+      "grade": "A",
+      "tokens": 12,
+      "len": 831,
+      "hits": [
+        "拍成",
+        "怎么",
+        "拉片",
+        "分钟",
+        "钟怎",
+        "流程"
+      ],
+      "page_slug": "wedding-breakdown",
+      "page_exists": true
+    },
+    {
+      "slug": "wedding-structure",
+      "template": "wedding-structure-record.zh.md",
+      "grade": "A",
+      "tokens": 10,
+      "len": 849,
+      "hits": [
+        "结构",
+        "再谈",
+        "保仪",
+        "先保",
+        "片结",
+        "礼片"
+      ],
+      "page_slug": "wedding-structure",
+      "page_exists": true
+    },
+    {
+      "slug": "wedding-template",
+      "template": "wedding-template-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 432,
+      "hits": [
+        "开场",
+        "祝福",
+        "婚礼",
+        "仪式",
+        "模板",
+        "礼模"
+      ],
+      "page_slug": "wedding-template",
+      "page_exists": true
+    },
+    {
+      "slug": "weight",
+      "template": "weight-record.zh.md",
+      "grade": "A",
+      "tokens": 6,
+      "len": 822,
+      "hits": [
+        "的加",
+        "速度",
+        "重量",
+        "落地",
+        "加速",
+        "地的"
+      ],
+      "page_slug": "weight",
+      "page_exists": true
+    },
+    {
+      "slug": "white-balance-gray",
+      "template": "white-balance-gray-record.zh.md",
+      "grade": "A",
+      "tokens": 9,
+      "len": 423,
+      "hits": [
+        "怎么",
+        "卡白",
+        "白平",
+        "光怎",
+        "灰卡",
+        "平衡"
+      ],
+      "page_slug": "white-balance-gray",
+      "page_exists": true
+    },
+    {
+      "slug": "window-light",
+      "template": "window-light-record.zh.md",
+      "grade": "B",
+      "tokens": 1,
+      "len": 1798,
+      "hits": [
+        "主光"
+      ],
+      "page_slug": "window-light",
+      "page_exists": true
+    },
+    {
+      "slug": "wireless-lav",
+      "template": "wireless-lav-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 901,
+      "hits": [
+        "线领",
+        "与备",
+        "无线",
+        "藏麦",
+        "领夹",
+        "备份"
+      ],
+      "page_slug": "wireless-lav",
+      "page_exists": true
+    },
+    {
+      "slug": "wireless-video",
+      "template": "wireless-video-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 853,
+      "hits": [
+        "迟与",
+        "延迟",
+        "与干",
+        "无线",
+        "线图",
+        "干扰"
+      ],
+      "page_slug": "wireless-video",
+      "page_exists": true
+    },
+    {
+      "slug": "zoom-lens",
+      "template": "zoom-lens-record.zh.md",
+      "grade": "A",
+      "tokens": 7,
+      "len": 428,
+      "hits": [
+        "方便",
+        "变焦",
+        "镜头",
+        "画质",
+        "便与",
+        "焦镜"
+      ],
+      "page_slug": "zoom-lens",
+      "page_exists": true
+    },
+    {
+      "slug": "brand-film",
+      "template": "brand-film-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 436,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "corporate-video",
+      "template": "corporate-video-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 468,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "documentary",
+      "template": "documentary-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 402,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "event",
+      "template": "event-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 431,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "experimental",
+      "template": "experimental-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 493,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "fashion-beauty-video",
+      "template": "fashion-beauty-video-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 425,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "food-video",
+      "template": "food-video-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 430,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "interview",
+      "template": "interview-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 430,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "live-podcast",
+      "template": "live-podcast-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 408,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "music-video",
+      "template": "music-video-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 450,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "news",
+      "template": "news-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 434,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "product-ad",
+      "template": "product-ad-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 450,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "real-estate-video",
+      "template": "real-estate-video-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 438,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "short-drama",
+      "template": "short-drama-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 435,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "sports-video",
+      "template": "sports-video-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 452,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "talking-head",
+      "template": "talking-head-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 490,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "tutorial",
+      "template": "tutorial-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 455,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "vlog",
+      "template": "vlog-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 435,
+      "hits": [],
+      "page_exists": false
+    },
+    {
+      "slug": "wedding",
+      "template": "wedding-template.zh.md",
+      "grade": "FMT",
+      "tokens": 0,
+      "len": 439,
+      "hits": [],
+      "page_exists": false
+    }
+  ]
+}

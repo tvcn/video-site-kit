@@ -13,6 +13,11 @@ runPy('generator/make-content-index.py');
 runPy('generator/sync-static-bodies.py');
 runPy('generator/audits/register-original-media.py');
 runPy('generator/audits/media-audit.py');
+// E6 depth gate: hard-fail on template deep-case shells and on template
+// work records that are missing, empty or carry no page-specific fields.
+// Passed explicitly via env because warn mode is the historical default.
+if (!process.env.DEPTH_TIER_MODE) process.env.DEPTH_TIER_MODE = 'fail';
+runPy('generator/audits/depth-tier-audit.py');
 
 for (const site of sites) {
   run('generator/build-site.mjs', [`--site=${site}`]);
