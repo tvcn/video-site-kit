@@ -9,12 +9,27 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 3 cut-point items per line |  |
+| 3 sizes per action |  |
+| 3 separate inserts |  |
+| 1 reaction with 2-second handles per exchange |  |
+| usable-angle count from 1 empty timeline |  |
+| 2-second transition handles |  |
+
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|
-| 1 | For each action, shoot at least a wide, a medium, and a close-up |  |  |
-| 2 | Add inserts: hands, feet, props, the gap in a door |  |  |
-| 3 | Leave three seconds of handle at the head and tail of every take |  |  |
+| 1 | List cut points by line with speaker, listener and hand action |  |  |
+| 2 | Shoot wide, medium and close of each action |  |  |
+| 3 | Add 3 inserts: hands, prop and door gap |  |  |
+| 4 | Add 1 reaction per exchange with 2 clean seconds each side |  |  |
+| 5 | Play 1 empty-timeline pass and count angles per beat |  |  |
+| 6 | Leave 2 clean seconds at each transition and check 3-second handles |  |  |
 
 ## Failure attribution
 | Failed step | Symptom | Real cause | Fix |
@@ -22,7 +37,6 @@
 |  |  |  |  |
 
 ## Acceptance
-- [ ] Every step completed
-- [ ] Source boundary checked
-- [ ] Failure recorded
-- [ ] Another person repeated from the record
+- [ ] 2 usable angles per dialogue beat
+- [ ] 3 inserts and 1 reaction per exchange
+- [ ] 0 repeated close-ups on the empty timeline

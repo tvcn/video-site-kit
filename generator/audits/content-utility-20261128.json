@@ -2410,8 +2410,8 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2186,
-      "words_en": 1594,
+      "words_zh": 2230,
+      "words_en": 1652,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
@@ -3136,10 +3136,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1991,
-      "words_en": 1453,
-      "tables_zh": 5,
-      "tables_en": 5,
+      "words_zh": 1962,
+      "words_en": 1348,
+      "tables_zh": 4,
+      "tables_en": 4,
       "media_ids_zh": [
         "method-no-coverage-core"
       ],

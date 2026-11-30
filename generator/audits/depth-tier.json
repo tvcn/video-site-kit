@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T18:26:51+08:00",
+    "generated_at": "2026-11-30T18:31:34+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 337,
-      "en_files": 374,
-      "pairs": 388
+      "zh_files": 335,
+      "en_files": 372,
+      "pairs": 386
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -5516,8 +5516,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "1 venue, 1 shoot day, 2 people, a 90-second cut; 1 result in 10 seconds, 3 highlights at 5-8 seconds, and 1 closing item per frame.",
+        "| 1 | Open with 1 busy moment in 3 seconds; subtitle time, place and attendance | Muted first 10 seconds name what the event became |"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 3,
@@ -5527,7 +5530,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -7336,8 +7339,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "1 个会场、1 个拍摄日、2 人，成片 90 秒；",
+        "前 10 秒给结果，3 个亮点各 5–8 秒，结尾信息 1 条 1 画面。"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 2,
@@ -7347,7 +7353,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -9724,8 +9730,11 @@
       "depth": "deep",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "1 dialogue scene is logged by line, each action has 3 sizes, 3 inserts and 1 reaction per exchange, with 3-second handles on each take.",
+        "| 1 | List cut points by line with 3 items: speaker, listener, hand action | All 3 items are filled; no line says only \"talks\" |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -9735,7 +9744,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -11848,8 +11857,11 @@
       "depth": "deep",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "1 段对话按句列点，每个动作 3 个景别，3 个插入镜头，每回合 1 个反应，每条留 3 秒头尾。",
+        "| 1 | 按句列剪辑点，每句标谁说/谁听/手上做什么 3 项 | 3 项都能填，没有 1 句只写「说话」 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -11859,7 +11871,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },

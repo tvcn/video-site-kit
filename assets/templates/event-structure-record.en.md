@@ -9,14 +9,28 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 1 opening result in 10 seconds |  |
+| 3 highlights from people, action and space |  |
+| 5-8 seconds per highlight |  |
+| 1 stand-alone interview line or live sound |  |
+| 1 closing item per frame |  |
+| 15-60-second cut |  |
+| 3 questions after 1 muted pass |  |
+
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|
-| 1 | The opening did not show an empty hall. It showed the first sentence and first action of a guest arriving, so viewers knew what the day was about |  |  |
-| 2 | The middle kept three highlights, no longer than eight seconds each. Executive speeches kept one sentence that could stand alone, not the full talk |  |  |
-| 3 | The ending gave the next event's date and action, not a “success” title card |  |  |
-| 4 | Reusable: event films lead with the result, then the process; one visible action per highlight |  |  |
-| 5 | Not transferable: launches can involve unannounced products or guest likeness. Check the organizer's clearance list before publishing; “it happened live” is not consent |  |  |
+| 1 | Open with 1 busy moment in 3 seconds and subtitle time, place and attendance |  |  |
+| 2 | Take 1 highlight each from people, action and space at 5-8 seconds |  |  |
+| 3 | Give each highlight 1 live sound or stand-alone interview line |  |  |
+| 4 | Keep 1 line of the official speech |  |  |
+| 5 | Put 1 item per closing frame |  |  |
+| 6 | Cut to 15-60 seconds and ask 1 newcomer to watch muted once |  |  |
 
 ## Failure attribution
 | Failed step | Symptom | Real cause | Fix |
@@ -24,7 +38,6 @@
 |  |  |  |  |
 
 ## Acceptance
-- [ ] Every step completed
-- [ ] Source boundary checked
-- [ ] Failure recorded
-- [ ] Another person repeated from the record
+- [ ] 1 measurable result in the first 10 seconds
+- [ ] 3 highlights at 5-8 seconds, under 24 seconds together
+- [ ] 1 item per closing frame and 3 questions answered
