@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T21:41:10+08:00",
+    "generated_at": "2026-11-30T21:57:02+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 277,
-      "en_files": 313,
-      "pairs": 322
+      "zh_files": 272,
+      "en_files": 306,
+      "pairs": 315
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -24037,8 +24037,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "A 3-person team with 2 editors and 1 client, 1 NAS with 2 mirrored disks, 30-day snapshots and 1 offline drive; 2 people write 1 file at once and power is unplugged in 1 check.",
+        "| 1 | Create 3 accounts: 2 editors read/write, 1 client read-only, and keep 1 permission table | 3 roles are visible in 2 checks and the client has 0 write permissions |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -24050,7 +24053,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -24122,8 +24125,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "1 window and 1 lamp in a mixed scene, with CTO, CTB and ND gels; add 1/4 strength at a time, stack at most 2 layers and shoot 1 frame per step.",
+        "| 1 | Label CTO, CTB and ND with 1 name and strength tag each | 3 gel types are told apart by label in 1 check, with 0 guesses by colour |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -24133,7 +24139,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -24149,8 +24155,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "| 2 | Fill the face from 45 degrees to the side with 1 small light, leaving the background dark, and shoot 1 frame | The face has a side direction and 0 background lift in 2 checks |",
+        "| 3 | Play back 10 seconds and watch 2 things in the shadows: blocks and flicker | 0 colour blocks and 0 flicker in 10 seconds, or 1 time is logged |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -24160,7 +24169,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -24176,8 +24185,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "1 clip with camera format and audio, 3 candidate apps cutting 1 minute each, walking through import, proxies, subtitles and export, with 4 items scored.",
+        "| 2 | Cut 1 minute in each app and generate proxies | 3 apps finish 1 minute and 3 proxy times are logged |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -24187,7 +24199,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -24230,9 +24242,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 4,
       "numeric_evidence": [
-        "| 3 | Shoot each step from 100% to 10% | No shift or flicker at low output, or the failing steps are identified |"
+        "1 indoor table lamp, 1 dimmable bulb, 1 dimmer and 1 grey card; set the bulb to 3200K within 0.5 stop of the key, sweep 100 percent to 10 percent in 5 steps, then play back 10 seconds.",
+        "| 1 | Set the bulb to 3200K and compare with the key using 1 grey card frame | The gap is within 0.5 stop in 1 check, not two different spaces |"
       ],
       "figures": 1,
       "captions": 3,
@@ -24259,8 +24272,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "1 person, 1 35mm prime and 3 positions; walk 2 metres forward and back with no zoom, then choose between 2 candidates, 24 and 50, from real standing distances.",
+        "| 1 | Shoot the same half-body portrait at 35mm in 3 positions | 1 person has 3 frames with the focal length unchanged at 35mm |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -24272,7 +24288,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -24488,8 +24504,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "1 portrait setup, 1 five-in-one reflector; try the white side at 45 degrees on the shadow side first, shoot 1 frame per surface and fix the board on a stand outdoors.",
+        "| 1 | Place the white side at 45 degrees on the shadow side and shoot 1 frame | A white-side sample exists with lifted shadows and 1 nose shadow kept |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -24499,7 +24518,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -24681,8 +24700,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "1 shotgun on a shock mount with wind protection, 1 speaker in a furnished room reading 1 fixed line, with distance as the only change across 3 points: 1, 2 and 3 metres.",
+        "| 1 | Record the line at 1 metre in 1 take | Dialogue is clear and ambience stays behind it in 1 check |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -24694,7 +24716,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -27688,8 +27710,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "3 人项目组（2 剪辑 1 客户）、1 台双盘镜像 NAS、7–30 天快照和 1 块离线盘；",
+        "让 2 人同时写 1 个文件，拔电 1 次验证离线副本。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27701,7 +27726,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -27773,8 +27798,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "一次只加 1/4 档，最多叠 2 片，每步拍 1 张作证。",
+        "| 1 | 给 CTO、CTB、ND 各贴 1 个名称与档数标签 | 暗处 3 类色纸靠标签区分，0 处靠颜色猜 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27784,7 +27812,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -27800,9 +27828,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 8,
       "numeric_evidence": [
-        "| 1 | 让 practical 留在画面里，亮度 30% | 画面里的 practical 亮度约 30%，没有过曝。"
+        "1 条室内夜景回放，画面内 1 盏 practical 灯调到 30% 亮度，1 盏小灯从侧面补脸，背景保持暗；",
+        "| 1 | practical 留在画面里并调到 30% 亮度，拍 1 张 | 灯本身不过曝，30% 亮度有 1 条记录 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -27829,8 +27858,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "同一段含相机格式与音频轨的素材、3 个候选软件各剪 1 分钟，逐项走导入、代理、字幕、导出，记录 4 项差异。",
+        "| 1 | 同一段素材在 3 个软件各导入 1 次，记录是否转码 | 3 条导入记录，0 个被强制转码或已标明 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27840,7 +27872,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -27883,9 +27915,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 9,
       "numeric_evidence": [
-        "| 3 | 100%→10% 逐档拍 | 低亮没有闪烁变色，或已定位到会闪的档位 |"
+        "1 个室内台灯场景、1 只可调灯泡、1 个调光器和 1 张灰卡；",
+        "灯泡调到 3200K，与主光差 0.5 档，从 100% 降到 10% 分 5 档拍，最后回放 10 秒。"
       ],
       "figures": 1,
       "captions": 3,
@@ -27912,9 +27945,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 9,
       "numeric_evidence": [
-        "| 2 | 前后走 2 米找构图 | 能说出前后 2 米带来的背景和透视变化 |"
+        "1 个人、1 枚 35mm 定焦、3 个机位；",
+        "前后走 2 米找构图，全程不拧变焦，比较 2 个候选焦段 24 与 50 后决定。"
       ],
       "figures": 1,
       "captions": 3,
@@ -28146,8 +28180,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "1 个人像机位、1 块五合一反光板；",
+        "白面在阴影侧 45 度先试，每换 1 面拍 1 张样张，外景用支架固定。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -28157,7 +28194,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -28341,8 +28378,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "1 支枪麦装在避震架上配防风，1 个说话人在软装房间读 1 句固定台词；",
+        "只改距离，在 1 米、2 米、3 米 3 个点各录 1 条。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -28354,7 +28394,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
