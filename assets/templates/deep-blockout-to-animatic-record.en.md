@@ -9,13 +9,23 @@
 | Animatic Pipeline: Voice, Timing, Board | Single page and project file | Do not draw everything before voice; a pace change re-times every… |  |
 | Modeling: Silhouette Before Polygons | Single page and reviewer | Do not fix a silhouette with subdivision; more polygons will not … |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| head/chest/pelvis as 3 blocks |  |
+| camera screenshot, focal length, 10-second first frame |  |
+| 2 shots in a 10-second window after dialogue |  |
+| 2 silhouette edges matched at low polygon count |  |
+| duration table and 1 rebuild result |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] The box figure reads head, chest, and pelvis proportions
 - [ ] Camera and ten-second duration are locked with screenshots and settings
 - [ ] The final shot matches the blockout camera without a composition change
@@ -26,7 +36,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

@@ -85,6 +85,7 @@ NUMERIC_TOKEN = re.compile(
     r"|\d+(?:\.\d+)?\s*(?:fps|frames?|帧|秒|seconds?|degrees?|metres?|meters?|"
     r"s\b|minutes?|分钟|小时|hours?|mm|cm|m\b|米|度|px|pixels?|像素|dB|W\b|"
     r"瓦|¥|元|%|kbps|Mbps|GB|TB|份|种|路|项|条|张|次|遍|个|台|支|句|档|机|"
+    r"层|块|关节|球|姿势|圈|步|根|处|版|边|面|"
     r"copies|types|links|items|shots|clips?|nodes|apps|versions|rounds|checks|positions|camera|"
     r"counts|confirmations|sample|files|rows|minutes|changes|applications|passes|"
     r"stops?|claps?|charts?|transforms?|walkways?|spotters?|sandbags?|"
@@ -93,7 +94,12 @@ NUMERIC_TOKEN = re.compile(
     r"sizes?|beats?|lines?|passes|maps?|timecodes?|setup|setups|looks|"
     r"colors?|colours?|gray|grey|stops|frames|zones|checks|items|guesses|"
     r"screenshots?|mismatches|take|takes|filenames|records?|errors?|"
-    r"reels?|terms?|rounds?|clauses?|sizes?|matches|times?)"
+    r"reels?|terms?|rounds?|clauses?|sizes?|matches|times?|"
+    r"layers?|joints?|spheres?|lights?|textures?|attempts?|blocks?|"
+    r"differences?|outlines?|edges?|silhouettes?|names?|shadows?|repaints?|"
+    r"images?|shapes?|rebuilds?|principles?|drifts?|heads?|contacts?|"
+    r"figures?|questions?|spots?|bones?|steps?|reproductions?|curves?|"
+    r"sides?|values?|widths?|proportions?|samples?|sources?)"
     r"|\d+\s*[×x]\s*\d+"
     r")",
     re.I,

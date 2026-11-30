@@ -9,13 +9,23 @@
 | Render: Samples and Noise | Single page and project file | Do not brute-force noise with total samples; without the source, … |  |
 | Motion Graphics Transition: Shape to Shape | Single page and reviewer | Do not use white flashes and pushes as universal transitions; if … |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 4-layer list for background, character, foreground and light |  |
+| separate shadow and 1-body-width shift |  |
+| noise source on 1 image at 50% sampling |  |
+| 1 material-sampling change at fixed total samples |  |
+| 1 aligned transition edge without white flash |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] Background, character, foreground, and light are separate layers with clear structure
 - [ ] Shadows live on their own layer, not baked into the character
 - [ ] Changing an action moves only the character layer; background and light stay
@@ -26,7 +36,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

@@ -9,13 +9,23 @@
 | Run Cycle: Feet and Center of Gravity | Single page and project file | Do not fix arms first; sliding feet make even smooth arms look fl… |  |
 | The Twelve Principles: Use One at a Time | Single page and reviewer | Do not apply all twelve principles at once; the action becomes a … |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 1 first/last overlay with matching outline |  |
+| frame spacing in 8- and 12-frame versions |  |
+| 2 contact frames and rise under 1 head height |  |
+| jump or stick across 10 loops |  |
+| 1 principle added with the others removed |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] First and last frames are the same pose in position and shape
 - [ ] Eight to twelve frames fill the middle at an even rhythm
 - [ ] Ten loops play with no hitch or stick at the seam
@@ -26,7 +36,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

@@ -9,13 +9,23 @@
 | Materials: Roughness and Specular | Single page and project file | Do not hide material with texture; wrong roughness looks like pap… |  |
 | Render: Samples and Noise | Single page and reviewer | Do not brute-force noise with total samples; without the source, … |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 1 sphere with HDRI off |  |
+| 2 images at 20% and 30% HDRI |  |
+| 2 spheres at roughness 0.2 and 0.8 |  |
+| noise source on 1 image at 50% sampling |  |
+| 1 adjustment each to light and material samples |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] With HDRI off, the key already defines form
 - [ ] Fill and rim do their jobs without flattening the key
 - [ ] HDRI stays at 20 to 30 percent and does not take over
@@ -26,7 +36,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

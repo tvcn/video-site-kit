@@ -9,13 +9,24 @@
 | Cloud Render: Cost and Transfer | Single page and project file | Do not look at price per frame alone; uploading 10 GB can take lo… |  |
 | Asset Handoff: Names, Versions, Cache | Single page and reviewer | Do not leave assets on a personal desktop; the next person cannot… |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| noise source on 1 image at 50% sampling |  |
+| 1 material-sampling adjustment |  |
+| measured 10 GB transfer and queue time |  |
+| 100 frames run once local and once in cloud |  |
+| 3 time costs added up |  |
+| shared path and 1 asset version number |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] A 50 percent low-sample pass shows whether noise comes from light or material
 - [ ] Light and material samples were adjusted separately
 - [ ] Final noise is traced to a specific source, not brute-forced
@@ -26,7 +37,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason
