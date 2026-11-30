@@ -18,11 +18,11 @@ main.paths.first-film,main,path,first-film,P2,35,100,100,100,2185,1510,4,4,first
 main.path.path-career,main,path,path-career,P2,35,100,100,100,2333,1398,4,4,path-career-core,path-career-core,,0,0,0,False,,,main/zh/path-career.md | main/en/path-career.md
 main.path.path-distribution,main,path,path-distribution,P2,35,100,100,100,2309,1411,4,4,path-distribution-core,path-distribution-core,,0,0,0,False,,,main/zh/path-distribution.md | main/en/path-distribution.md
 main.path.path-history,main,path,path-history,P2,35,100,100,100,2131,1217,4,4,path-history-core,path-history-core,,0,0,0,False,,,main/zh/path-history.md | main/en/path-history.md
-main.path.path-literacy,main,path,path-literacy,P2,35,100,100,100,2287,1402,4,4,path-literacy-core,path-literacy-core,,0,0,0,False,,,main/zh/path-literacy.md | main/en/path-literacy.md
-main.path.path-live-film,main,path,path-live-film,P2,35,100,100,100,2377,1477,4,4,path-live-film-core,path-live-film-core,,0,0,0,False,,,main/zh/path-live-film.md | main/en/path-live-film.md
+main.path.path-literacy,main,path,path-literacy,P2,35,100,100,100,2331,1431,4,4,path-literacy-core,path-literacy-core,,0,0,0,False,,,main/zh/path-literacy.md | main/en/path-literacy.md
+main.path.path-live-film,main,path,path-live-film,P2,35,100,100,100,2420,1509,4,4,path-live-film-core,path-live-film-core,,0,0,0,False,,,main/zh/path-live-film.md | main/en/path-live-film.md
 main.path.path-post,main,path,path-post,P2,35,100,100,100,3022,1856,5,5,path-post-core,path-post-core,,0,0,0,False,,,main/zh/path-post.md | main/en/path-post.md
 main.path.path-producing,main,path,path-producing,P2,35,100,100,100,3448,2108,5,5,path-producing-core;budget-map-core,path-producing-core;budget-map-core,,0,0,0,False,,,main/zh/path-producing.md | main/en/path-producing.md
-main.path.path-story,main,path,path-story,P2,35,100,100,100,2328,1399,4,4,path-story-core,path-story-core,,0,0,0,False,,,main/zh/path-story.md | main/en/path-story.md
+main.path.path-story,main,path,path-story,P2,35,100,100,100,2371,1433,4,4,path-story-core,path-story-core,,0,0,0,False,,,main/zh/path-story.md | main/en/path-story.md
 tools.calculator.aspect-calculator,tools,calculator,aspect-calculator,P2,35,100,100,100,2388,1575,4,4,aspect-calculator-core,aspect-calculator-core,,0,0,0,False,,,tools/zh/aspect-calculator.md | tools/en/aspect-calculator.md
 tools.calculator.bitrate-calculator,tools,calculator,bitrate-calculator,P2,35,100,100,100,2561,1556,4,4,bitrate-calculator-core,bitrate-calculator-core,,0,0,0,False,,,tools/zh/bitrate-calculator.md | tools/en/bitrate-calculator.md
 tools.calculator.budget-calculator,tools,calculator,budget-calculator,P2,35,100,100,100,2471,1632,5,5,budget-calculator-core,budget-calculator-core,,0,0,0,False,,,tools/zh/budget-calculator.md | tools/en/budget-calculator.md
@@ -30,7 +30,7 @@ tools.calculator.dof-calculator,tools,calculator,dof-calculator,P2,35,100,100,10
 tools.calculators.fov,tools,calculator,fov,P2,35,100,100,100,1769,1270,6,6,fov-framing-plot,fov-framing-plot,,0,0,0,False,,,tools/zh/calculators/fov.md | tools/en/calculators/fov.md
 tools.calculator.nd-calculator,tools,calculator,nd-calculator,P2,35,100,100,100,1288,1006,3,3,nd-calculator-core,nd-calculator-core,,0,0,0,False,,,tools/zh/nd-calculator.md | tools/en/nd-calculator.md
 tools.calculator.storage-calculator,tools,calculator,storage-calculator,P2,35,100,100,100,2456,1614,4,4,storage-calculator-core,storage-calculator-core,,0,0,0,False,,,tools/zh/storage-calculator.md | tools/en/storage-calculator.md
-tools.calculator.subtitle-cps,tools,calculator,subtitle-cps,P2,35,100,100,100,2373,1621,4,4,subtitle-cps-core,subtitle-cps-core,,0,0,0,False,,,tools/zh/subtitle-cps.md | tools/en/subtitle-cps.md
+tools.calculator.subtitle-cps,tools,calculator,subtitle-cps,P2,35,100,100,100,2412,1656,4,4,subtitle-cps-core,subtitle-cps-core,,0,0,0,False,,,tools/zh/subtitle-cps.md | tools/en/subtitle-cps.md
 animation.2d.2d-animation,animation,article,2d-animation,P2,30,100,100,100,3154,2030,4,4,2d-animation-core;animation-walk-core,2d-animation-core;animation-walk-core,,0,0,0,False,,,animation/zh/2d/2d-animation.md | animation/en/2d/2d-animation.md
 animation.3d.3d-pipeline,animation,article,3d-pipeline,P2,30,100,100,100,4152,2594,5,5,3d-pipeline-core;deep-animation-qc-core,3d-pipeline-core;deep-animation-qc-core,,0,0,0,False,,,animation/zh/3d/3d-pipeline.md | animation/en/3d/3d-pipeline.md
 animation.pipeline.animatic-pipeline,animation,article,animatic-pipeline,P2,30,100,100,100,2336,1579,3,3,animatic-pipeline-core;method-ai-uncanny-core,animatic-pipeline-core;method-ai-uncanny-core,,0,0,0,False,,,animation/zh/animatic-pipeline.md | animation/en/animatic-pipeline.md
@@ -225,7 +225,7 @@ main.method.method-audio-hiss,main,template,method-audio-hiss,P2,20,100,100,100,
 main.method.method-axis-jump,main,template,method-axis-jump,P2,20,100,100,100,1527,1127,5,5,method-axis-jump-core,method-axis-jump-core,,0,0,0,False,,,main/zh/method-axis-jump.md | main/en/method-axis-jump.md
 main.method.method-budget-overrun,main,template,method-budget-overrun,P2,20,100,100,100,2041,1343,5,5,method-budget-overrun-core,method-budget-overrun-core,,0,0,0,False,,,main/zh/method-budget-overrun.md | main/en/method-budget-overrun.md
 main.method.method-color-cast,main,template,method-color-cast,P2,20,100,100,100,2143,1417,4,4,method-color-cast-core,method-color-cast-core,,0,0,0,False,,,main/zh/method-color-cast.md | main/en/method-color-cast.md
-main.method.method-continuity-break,main,template,method-continuity-break,P2,20,100,100,100,2561,1617,4,4,method-continuity-break-core,method-continuity-break-core,,0,0,0,False,,,main/zh/method-continuity-break.md | main/en/method-continuity-break.md
+main.method.method-continuity-break,main,template,method-continuity-break,P2,20,100,100,100,2608,1651,4,4,method-continuity-break-core,method-continuity-break-core,,0,0,0,False,,,main/zh/method-continuity-break.md | main/en/method-continuity-break.md
 main.method.method-crew-conflict,main,template,method-crew-conflict,P2,20,100,100,100,1912,1383,5,5,method-crew-conflict-core,method-crew-conflict-core,,0,0,0,False,,,main/zh/method-crew-conflict.md | main/en/method-crew-conflict.md
 main.method.method-dark-footage,main,template,method-dark-footage,P2,20,100,100,100,1484,1104,5,5,method-dark-footage-core,method-dark-footage-core,,0,0,0,False,,,main/zh/method-dark-footage.md | main/en/method-dark-footage.md
 main.method.method-ending-weak,main,template,method-ending-weak,P2,20,100,100,100,1559,1134,5,5,method-ending-weak-core,method-ending-weak-core,,0,0,0,False,,,main/zh/method-ending-weak.md | main/en/method-ending-weak.md
@@ -281,7 +281,7 @@ animation.stop-motion.stop-motion-set,animation,article,stop-motion-set,P2,10,10
 context.history.16mm,context,history,16mm,P2,10,100,100,100,1757,1267,4,4,16mm-core,16mm-core,,0,0,0,False,,,context/zh/16mm.md | context/en/16mm.md
 context.history.photography.1839,context,history,1839,P2,10,100,100,100,1611,988,4,4,1839-core,1839-core,,0,0,0,False,,,context/zh/history/photography/1839.md | context/en/history/photography/1839.md
 context.law.accessibility-caption,context,literacy,accessibility-caption,P2,10,100,100,100,1573,984,4,4,accessibility-caption-core,accessibility-caption-core,,0,0,0,False,,,context/zh/accessibility-caption.md | context/en/accessibility-caption.md
-context.law.ai-label-law,context,article,ai-label-law,P2,10,100,100,100,3183,1782,5,5,ai-label-law-core,ai-label-law-core,,0,0,0,False,,,context/zh/ai-label-law.md | context/en/ai-label-law.md
+context.law.ai-label-law,context,article,ai-label-law,P2,10,100,100,100,3244,1821,5,5,ai-label-law-core,ai-label-law-core,,0,0,0,False,,,context/zh/ai-label-law.md | context/en/ai-label-law.md
 context.literacy.algorithm-feed,context,literacy,algorithm-feed,P2,10,100,100,100,1741,1091,4,4,algorithm-feed-core,algorithm-feed-core,,0,0,0,False,,,context/zh/algorithm-feed.md | context/en/algorithm-feed.md
 context.history.camera-obscura,context,history,camera-obscura,P2,10,100,100,100,1692,1281,4,4,camera-obscura-core,camera-obscura-core,,0,0,0,False,,,context/zh/camera-obscura.md | context/en/camera-obscura.md
 context.literacy.clickbait,context,literacy,clickbait,P2,10,100,100,100,1690,1152,4,4,clickbait-core,clickbait-core,,0,0,0,False,,,context/zh/clickbait.md | context/en/clickbait.md
@@ -339,12 +339,12 @@ formats.music-video.music-video-template,formats,article,music-video-template,P2
 formats.news.news-breakdown,formats,article,news-breakdown,P2,10,100,100,100,2171,1255,4,3,news-breakdown-core,news-breakdown-core,,0,0,0,False,,,formats/zh/news-breakdown.md | formats/en/news-breakdown.md
 formats.news.news-template,formats,article,news-template,P2,10,100,100,100,1557,1034,4,4,news-template-core,news-template-core,,0,0,0,False,,,formats/zh/news-template.md | formats/en/news-template.md
 formats.product-ad.product-ad-breakdown,formats,article,product-ad-breakdown,P2,10,100,100,100,2488,1444,4,3,product-ad-breakdown-core,product-ad-breakdown-core,,0,0,0,False,,,formats/zh/product-ad-breakdown.md | formats/en/product-ad-breakdown.md
-formats.product-ad.product-ad-template,formats,article,product-ad-template,P2,10,100,100,100,1549,1062,4,4,product-ad-template-core,product-ad-template-core,,0,0,0,False,,,formats/zh/product-ad-template.md | formats/en/product-ad-template.md
+formats.product-ad.product-ad-template,formats,article,product-ad-template,P2,10,100,100,100,1584,1094,4,4,product-ad-template-core,product-ad-template-core,,0,0,0,False,,,formats/zh/product-ad-template.md | formats/en/product-ad-template.md
 formats.real-estate.real-estate-video-breakdown,formats,article,real-estate-video-breakdown,P2,10,100,100,100,1690,1034,4,4,real-estate-video-breakdown-core,real-estate-video-breakdown-core,,0,0,0,False,,,formats/zh/real-estate-video-breakdown.md | formats/en/real-estate-video-breakdown.md
 formats.real-estate.real-estate-video-structure,formats,article,real-estate-video-structure,P2,10,100,100,100,1364,764,3,2,real-estate-video-structure-core,real-estate-video-structure-core,,0,0,0,False,,,formats/zh/real-estate-video-structure.md | formats/en/real-estate-video-structure.md
 formats.real-estate.real-estate-video-template,formats,article,real-estate-video-template,P2,10,100,100,100,1488,703,4,2,real-estate-video-template-core,real-estate-video-template-core,,0,0,0,False,,,formats/zh/real-estate-video-template.md | formats/en/real-estate-video-template.md
 formats.short-drama.short-drama-breakdown,formats,article,short-drama-breakdown,P2,10,100,100,100,2248,1412,4,3,short-drama-breakdown-core,short-drama-breakdown-core,,0,0,0,False,,,formats/zh/short-drama-breakdown.md | formats/en/short-drama-breakdown.md
-formats.short-drama.short-drama-template,formats,article,short-drama-template,P2,10,100,100,100,1570,1129,4,4,short-drama-template-core,short-drama-template-core,,0,0,0,False,,,formats/zh/short-drama-template.md | formats/en/short-drama-template.md
+formats.short-drama.short-drama-template,formats,article,short-drama-template,P2,10,100,100,100,1605,1159,4,4,short-drama-template-core,short-drama-template-core,,0,0,0,False,,,formats/zh/short-drama-template.md | formats/en/short-drama-template.md
 formats.sports.sports-video-breakdown,formats,article,sports-video-breakdown,P2,10,100,100,100,1709,1026,4,4,sports-video-breakdown-core,sports-video-breakdown-core,,0,0,0,False,,,formats/zh/sports-video-breakdown.md | formats/en/sports-video-breakdown.md
 formats.sports.sports-video-structure,formats,article,sports-video-structure,P2,10,100,100,100,1345,755,3,2,sports-video-structure-core,sports-video-structure-core,,0,0,0,False,,,formats/zh/sports-video-structure.md | formats/en/sports-video-structure.md
 formats.sports.sports-video-template,formats,article,sports-video-template,P2,10,100,100,100,1495,700,4,2,sports-video-template-core,sports-video-template-core,,0,0,0,False,,,formats/zh/sports-video-template.md | formats/en/sports-video-template.md
@@ -369,7 +369,7 @@ post.editing.cutting-points,post,article,cutting-points,P2,10,100,100,100,2723,1
 post.assets.dit-data-handoff,post,article,dit-data-handoff,P2,10,100,100,100,1581,999,2,2,dit-data-handoff-core,dit-data-handoff-core,,0,0,0,False,,,post/zh/dit-data-handoff.md | post/en/dit-data-handoff.md
 post.color.hdr,post,article,hdr,P2,10,100,100,100,1422,1165,3,3,hdr-core,hdr-core,,0,0,0,False,,,post/zh/hdr.md | post/en/hdr.md
 post.color.hdr-workflow,post,article,hdr-workflow,P2,10,100,100,100,1556,1063,2,2,hdr-workflow-core,hdr-workflow-core,,0,0,0,False,,,post/zh/hdr-workflow.md | post/en/hdr-workflow.md
-post.vfx.keying,post,article,keying,P2,10,100,100,100,1645,1077,3,3,keying-core,keying-core,,0,0,0,False,,,post/zh/keying.md | post/en/keying.md
+post.vfx.keying,post,article,keying,P2,10,100,100,100,1686,1110,3,3,keying-core,keying-core,,0,0,0,False,,,post/zh/keying.md | post/en/keying.md
 post.color.lut,post,article,lut,P2,10,100,100,100,1752,1324,3,3,lut-core,lut-core,,0,0,0,False,,,post/zh/lut.md | post/en/lut.md
 post.delivery.mastering,post,article,mastering,P2,10,100,100,100,1398,963,3,3,mastering-core,mastering-core,,0,0,0,False,,,post/zh/mastering.md | post/en/mastering.md
 post.editing.mix-dialogue,post,article,mix-dialogue,P2,10,100,100,100,2825,1682,4,4,mix-dialogue-core,mix-dialogue-core,,0,0,0,False,,,post/zh/editing/mix-dialogue.md | post/en/editing/mix-dialogue.md
@@ -379,7 +379,7 @@ post.delivery.platform-deliverables,post,article,platform-deliverables,P2,10,100
 post.assets.proxy-cache,post,article,proxy-cache,P2,10,100,100,100,1353,1005,3,3,proxy-cache-core,proxy-cache-core,,0,0,0,False,,,post/zh/proxy-cache.md | post/en/proxy-cache.md
 post.delivery.qc,post,article,qc,P2,10,100,100,100,1928,1228,3,3,qc-core,qc-core,,0,0,0,False,,,post/zh/qc.md | post/en/qc.md
 post.sound.room-tone,post,article,room-tone,P2,10,100,100,100,2943,1770,4,4,room-tone-core,room-tone-core,,0,0,0,False,,,post/zh/sound/room-tone.md | post/en/sound/room-tone.md
-post.vfx.rotoscoping,post,article,rotoscoping,P2,10,100,100,100,1411,882,3,3,rotoscoping-core,rotoscoping-core,,0,0,0,False,,,post/zh/rotoscoping.md | post/en/rotoscoping.md
+post.vfx.rotoscoping,post,article,rotoscoping,P2,10,100,100,100,1452,911,3,3,rotoscoping-core,rotoscoping-core,,0,0,0,False,,,post/zh/rotoscoping.md | post/en/rotoscoping.md
 post.editing.rough-cut,post,article,rough-cut,P2,10,100,100,100,3065,2087,5,5,rough-cut-core,rough-cut-core,,0,0,0,False,,,post/zh/editing/rough-cut.md | post/en/editing/rough-cut.md
 post.color.scopes,post,article,scopes,P2,10,100,100,100,1403,968,3,3,scopes-core,scopes-core,,0,0,0,False,,,post/zh/scopes.md | post/en/scopes.md
 post.accessibility.sdh,post,article,sdh,P2,10,100,100,100,1350,831,3,3,sdh-core,sdh-core,,0,0,0,False,,,post/zh/sdh.md | post/en/sdh.md
@@ -401,7 +401,7 @@ shoot.exposure.false-color,shoot,article,false-color,P2,10,100,100,100,1701,1192
 shoot.movement.handheld,shoot,article,handheld,P2,10,100,100,100,1728,1175,3,3,handheld-core,handheld-core,,0,0,0,False,,,shoot/zh/handheld.md | shoot/en/handheld.md
 shoot.lighting.hard-light,shoot,article,hard-light,P2,10,100,100,100,1429,1051,3,3,hard-light-core,hard-light-core,,0,0,0,False,,,shoot/zh/hard-light.md | shoot/en/hard-light.md
 shoot.virtual-production.led-virtual-production,shoot,article,led-virtual-production,P2,10,100,100,100,1795,1289,2,2,led-virtual-production-core,led-virtual-production-core,,0,0,0,False,,,shoot/zh/led-virtual-production.md | shoot/en/led-virtual-production.md
-shoot.virtual-production.led-volume,shoot,article,led-volume,P2,10,100,100,100,1825,1274,3,3,led-volume-core,led-volume-core,,0,0,0,False,,,shoot/zh/led-volume.md | shoot/en/led-volume.md
+shoot.virtual-production.led-volume,shoot,article,led-volume,P2,10,100,100,100,1867,1311,3,3,led-volume-core,led-volume-core,,0,0,0,False,,,shoot/zh/led-volume.md | shoot/en/led-volume.md
 shoot.camera.lens-distance,shoot,article,lens-distance,P2,10,100,100,100,2888,1777,4,4,lens-distance-core,lens-distance-core,,0,0,0,False,,,shoot/zh/camera/lens-distance.md | shoot/en/camera/lens-distance.md
 shoot.live.live-encoding,shoot,article,live-encoding,P2,10,100,100,100,1515,970,3,3,live-encoding-core,live-encoding-core,,0,0,0,False,,,shoot/zh/live-encoding.md | shoot/en/live-encoding.md
 shoot.exposure.log-footage,shoot,article,log-footage,P2,10,100,100,100,1430,1071,3,3,log-footage-core,log-footage-core,,0,0,0,False,,,shoot/zh/log-footage.md | shoot/en/log-footage.md
@@ -452,7 +452,7 @@ tools.tutorial.boom-swing,tools,article,boom-swing,P2,10,100,100,100,1374,961,3,
 tools.producing.budget-contingency,tools,article,budget-contingency,P2,10,100,100,100,2631,1580,4,4,budget-contingency-core,budget-contingency-core,,0,0,0,False,,,tools/zh/producing/budget-contingency.md | tools/en/producing/budget-contingency.md
 tools.producing.budget-map,tools,article,budget-map,P2,10,100,100,100,1449,907,4,4,budget-map-core,budget-map-core,,0,0,0,False,,,tools/zh/producing/budget-map.md | tools/en/producing/budget-map.md
 tools.guide.budget-quote,tools,article,budget-quote,P2,10,100,100,100,1378,884,2,2,budget-quote-core,budget-quote-core,,0,0,0,False,,,tools/zh/budget-quote.md | tools/en/budget-quote.md
-tools.guide.buy-audio-field,tools,article,buy-audio-field,P2,10,100,100,100,1546,1004,5,5,buy-audio-field-core,buy-audio-field-core,,0,0,0,False,,,tools/zh/buy-audio-field.md | tools/en/buy-audio-field.md
+tools.guide.buy-audio-field,tools,article,buy-audio-field,P2,10,100,100,100,1583,1033,5,5,buy-audio-field-core,buy-audio-field-core,,0,0,0,False,,,tools/zh/buy-audio-field.md | tools/en/buy-audio-field.md
 tools.guide.buy-audio-first,tools,article,buy-audio-first,P2,10,100,100,100,2449,1533,8,8,buy-audio-first-core,buy-audio-first-core,,0,0,0,False,,,tools/zh/buy-audio-first.md | tools/en/buy-audio-first.md
 tools.guide.buy-batteries,tools,article,buy-batteries,P2,10,100,100,100,1493,962,5,5,buy-batteries-core,buy-batteries-core,,0,0,0,False,,,tools/zh/buy-batteries.md | tools/en/buy-batteries.md
 tools.guide.buy-camera-budget,tools,article,buy-camera-budget,P2,10,100,100,100,2647,1713,7,7,buy-camera-budget-core,buy-camera-budget-core,,0,0,0,False,,,tools/zh/buy-camera-budget.md | tools/en/buy-camera-budget.md
@@ -465,12 +465,12 @@ tools.guide.buy-light-led,tools,article,buy-light-led,P2,10,100,100,100,1453,963
 tools.guide.buy-monitor,tools,article,buy-monitor,P2,10,100,100,100,1410,960,5,5,buy-monitor-core,buy-monitor-core,,0,0,0,False,,,tools/zh/buy-monitor.md | tools/en/buy-monitor.md
 tools.guide.buy-nas-raid,tools,article,buy-nas-raid,P2,10,100,100,100,1469,1023,5,5,buy-nas-raid-core,buy-nas-raid-core,,0,0,0,False,,,tools/zh/buy-nas-raid.md | tools/en/buy-nas-raid.md
 tools.guide.buy-post-software,tools,article,buy-post-software,P2,10,100,100,100,2345,1371,7,7,buy-post-software-core,buy-post-software-core,,0,0,0,False,,,tools/zh/buy-post-software.md | tools/en/buy-post-software.md
-tools.guide.buy-storage,tools,article,buy-storage,P2,10,100,100,100,2301,1562,8,8,buy-storage-core,buy-storage-core,,0,0,0,False,,,tools/zh/buy-storage.md | tools/en/buy-storage.md
+tools.guide.buy-storage,tools,article,buy-storage,P2,10,100,100,100,2343,1600,8,8,buy-storage-core,buy-storage-core,,0,0,0,False,,,tools/zh/buy-storage.md | tools/en/buy-storage.md
 tools.guide.buy-storage-cards,tools,article,buy-storage-cards,P2,10,100,100,100,1521,1039,5,5,buy-storage-cards-core,buy-storage-cards-core,,0,0,0,False,,,tools/zh/buy-storage-cards.md | tools/en/buy-storage-cards.md
 tools.guide.buy-timecode,tools,article,buy-timecode,P2,10,100,100,100,1421,904,5,5,buy-timecode-core,buy-timecode-core,,0,0,0,False,,,tools/zh/buy-timecode.md | tools/en/buy-timecode.md
 tools.guide.buy-tripod,tools,article,buy-tripod,P2,10,100,100,100,1553,1033,5,5,buy-tripod-core,buy-tripod-core,,0,0,0,False,,,tools/zh/buy-tripod.md | tools/en/buy-tripod.md
 tools.guide.buy-tripod-fluid,tools,article,buy-tripod-fluid,P2,10,100,100,100,1502,998,5,5,buy-tripod-fluid-core,buy-tripod-fluid-core,,0,0,0,False,,,tools/zh/buy-tripod-fluid.md | tools/en/buy-tripod-fluid.md
-tools.guide.buy-used-gear,tools,article,buy-used-gear,P2,10,100,100,100,1591,1039,5,5,buy-used-gear-core,buy-used-gear-core,,0,0,0,False,,,tools/zh/buy-used-gear.md | tools/en/buy-used-gear.md
+tools.guide.buy-used-gear,tools,article,buy-used-gear,P2,10,100,100,100,1623,1069,5,5,buy-used-gear-core,buy-used-gear-core,,0,0,0,False,,,tools/zh/buy-used-gear.md | tools/en/buy-used-gear.md
 tools.guide.buy-wireless-lav,tools,article,buy-wireless-lav,P2,10,100,100,100,1479,970,5,5,buy-wireless-lav-core,buy-wireless-lav-core,,0,0,0,False,,,tools/zh/buy-wireless-lav.md | tools/en/buy-wireless-lav.md
 tools.tutorial.camera-black-balance,tools,article,camera-black-balance,P2,10,100,100,100,1307,819,3,3,camera-black-balance-core,camera-black-balance-core,,0,0,0,False,,,tools/zh/camera-black-balance.md | tools/en/camera-black-balance.md
 tools.producing.casting,tools,article,casting,P2,10,100,100,100,3237,1822,4,4,casting-core,casting-core,,0,0,0,False,,,tools/zh/producing/casting.md | tools/en/producing/casting.md
