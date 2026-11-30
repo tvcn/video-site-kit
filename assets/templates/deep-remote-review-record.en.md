@@ -9,21 +9,34 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 6-minute brand film / 3 decision makers |  |
+| 1 read-only link per review with v3, date and 6m |  |
+| TC on in the review copy |  |
+| 1 four-column sheet and 1 turnaround sheet |  |
+
 ## Step log
+
 | Step | Action | Observation | Pass |
 |---|---|---|---|
-| 1 | Version is not unique: the link overwrites, the filename has no version, and the client is not watching what the editor is changing |  |  |
-| 2 | Notes have no timecode: “too slow here” has no minute and second, so the editor guesses across the whole film |  |  |
-| 3 | No decision owner: three people can comment and nobody can say “this does not change” |  |  |
-| 4 | No turnaround record: after the fix the editor only sends “done”; the client does not know which notes were addressed and raises them again |  |  |
+| 1 | Create 1 read-only link per review with v3, date and 6m in the filename | 3 versions are distinguishable with 0 link overwrites |  |
+| 2 | Turn TC on in the review copy and require TC on every screenshot | Each note maps to 1 minute:second with 0 "too slow here" entries |  |
+| 3 | Accept only 1 sheet: timecode, problem, wanted result, priority | 4 columns are filled with 0 voice notes entering the cut |  |
+| 4 | Have the client name 1 decision owner to merge 3 sets of notes | 3 parties merge into 1 sheet with 1 ruling on conflicts |  |
+| 5 | Send a turnaround sheet marking each note fixed, not fixed, or why | Each note has 1 status line and 1 confirmation for unfixed items |  |
 
 ## Failure attribution
+
 | Failed step | Symptom | Real cause | Fix |
 |---|---|---|---|
-|  |  |  |  |
+| 2 · Turn TC on in the review copy and require TC on every screenshot | screenshots lack TC so 2:10 and 2:14 cannot be told apart | notes without timecodes cause wrong cuts | turn TC on, require 1 timecode per screenshot and return uncoded notes |
 
 ## Acceptance
-- [ ] Every step completed
-- [ ] Source boundary checked
-- [ ] Failure recorded
-- [ ] Another person repeated from the record
+- [ ] 3 versions distinguishable with 0 overwrites
+- [ ] each note maps to 1 minute:second
+- [ ] 4 columns with 0 voice notes in the cut
+- [ ] 3 parties merge into 1 sheet with 1 ruling
+- [ ] each note has 1 status and 1 confirmation

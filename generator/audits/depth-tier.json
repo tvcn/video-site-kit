@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T22:11:22+08:00",
+    "generated_at": "2026-11-30T22:19:26+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 259,
-      "en_files": 292,
-      "pairs": 301
+      "zh_files": 256,
+      "en_files": 288,
+      "pairs": 297
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -6282,8 +6282,8 @@
       "template_hits": [],
       "numeric_chains": 7,
       "numeric_evidence": [
-        "The master is 1280×720. The subject bounds are x=470–810 and y=140–580, or 340×440 pixels",
-        "Scale the master Scale＝200÷1280＝0.15625 The proof is 200×112.5 pixels; record how the tool rounds export dimensions"
+        "The master is 1280×720, subject bounds x=470-810 and y=140-580, or 340×440 pixels",
+        "| 1 | Scale the master to 200 wide: 200÷1280=0.15625 | Proof is 200×112.5 pixels with 1 line recording the rounding rule |"
       ],
       "figures": 1,
       "captions": 3,
@@ -6735,8 +6735,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "| 1 | Give a concrete reason in the first 10 seconds: a friend waits at this shop | The reason is named within 10 seconds in 2 checks with 0 drone opening |",
+        "| 4 | Keep 1 five-second stretch with no score, only ambient sound | 5 seconds carry 0 music in 2 checks with identifiable location sound |"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 3,
@@ -6746,7 +6749,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -6819,8 +6822,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "| 2 | Keep 40 seconds of vows in original sound with no slow motion | 40 seconds hold 1 complete audible vow with 0 slow-motion cuts |",
+        "Restore the 40 seconds at normal speed with original sound and duck the music 1 stop; do not use slow motion as a substitute for emotion."
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 3,
@@ -6830,7 +6836,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -8133,10 +8139,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 9,
+      "numeric_chains": 10,
       "numeric_evidence": [
-        "母版 1280×720，主体边界设为 x=470–810、y=140–580，共 340×440 像素。",
-        "母版缩小 缩放比例＝200÷1280＝0.15625 小样为 200×112.5 像素，导出时按工具要求取整并记录"
+        "母版 1280×720，主体边界 x=470–810、y=140–580，即 340×440 像素；",
+        "| 1 | 母版缩到 200 宽：200÷1280=0.15625 | 小样 200×112.5 像素，取整方式记录 1 行 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -8594,9 +8600,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 8,
       "numeric_evidence": [
-        "| 1 | 开头 10 秒给一个具体理由，比如朋友在这家店等我 | 前 10 秒能说出去这个地方的具体理由。"
+        "1 条 60 秒旅拍 Vlog：开头 10 秒给去这家店的具体理由，中段 1 个计划外的人或事，1 段无配乐环境声，结尾 1 个可见的小改变；",
+        "| 1 | 开头 10 秒给具体理由：朋友在这家店等我 | 10 秒内能说出去这家店的理由，0 处航拍开场 |"
       ],
       "figures": 2,
       "captions": 4,
@@ -8680,8 +8687,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "1 场 90 秒婚礼片段：仪式双机位（1 台全景保流程、1 台近景拍手和戒指），誓言 40 秒全程原声不切慢动作，1 个安静反应镜头；",
+        "| 1 | 仪式用 2 台机位：全景保流程、近景拍手和戒指 | 90 秒仪式 0 处流程断口，2 机位各有素材 |"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 2,
@@ -8691,7 +8701,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -13407,8 +13417,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "| 4 | Keep 0.3-0.5 seconds of breath per exchange, pause before or after actions | 2 breath positions each appear once with 0 mid-sentence pauses |",
+        "Final decision: 1 overlap, 1 reaction per exchange, 0.3-0.5 seconds of breath and the scene holding with music off; if no one is shown listening, reshoot before cutting."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -13418,7 +13431,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -13494,8 +13507,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "| 1 | Create 1 read-only link per review with v3, date and 6m in the filename | 3 versions are distinguishable with 0 link overwrites |",
+        "| 4 | Have the client name 1 decision owner to merge 3 sets of notes | 3 parties merge into 1 sheet with 1 ruling on conflicts |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -13505,7 +13521,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -13554,7 +13570,7 @@
       "numeric_chains": 5,
       "numeric_evidence": [
         "Conditions: a fictional 1920×1080, 25 fps exercise starting at 00:00:00:00 and lasting 75 seconds",
-        "keys-locked-v03-reference.mp4 Timing reference, excluded from the commercial package 75.000 seconds, 25 fps, starts at 00:00:00:00"
+        "| 1 | Check the reference: 75.000 seconds, 25 fps, starting at 00:00:00:00 | 1 frame-rate and start record with 0 unlocked proxies used for final timing |"
       ],
       "figures": 1,
       "captions": 3,
@@ -13642,10 +13658,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 9,
+      "numeric_chains": 5,
       "numeric_evidence": [
-        "Conditions: a fictional scene at 25 fps non-drop-frame, starting at 00:00:00:00. Maya cannot find her keys; her phone suggests they may be in the kitchen",
-        "| Shot | V0 source in–out | V0 duration | Judgement and action | V1 retained source range | V1 timeline in–out | V1 duration |"
+        "Conditions: a fictional scene at 25 fps non-drop-frame starting at 00:00:00:00 with 6 shots; V0 is a sequential assembly and S04 has 3 unused seconds of handle",
+        "| 3 | S03 another empty pocket at 6 seconds: delete the repeated shot | 0 seconds kept and 0 new information lost |"
       ],
       "figures": 1,
       "captions": 3,
@@ -13740,8 +13756,8 @@
       "template_hits": [],
       "numeric_chains": 7,
       "numeric_evidence": [
-        "Conditions: a fictional interior dialogue scene at 24 fps non-drop-frame, starting at 00:00:00:00. Maya takes a call in a corridor, then picture cuts to her listening inside",
-        "Picture cuts are fixed at 00:00:12:00 and 00:00:28:00. Source timecodes below start at each clip's own origin."
+        "Conditions: a fictional interior dialogue at 24 fps non-drop-frame starting at 00:00:00:00; picture cuts fixed at 12:00 and 28:00, with source timecodes from each clip's own origin",
+        "Arithmetic: J lead 12:00−11:00=1 second=24 frames; L tail 29:00−28:00=1 second=24 frames."
       ],
       "figures": 1,
       "captions": 3,
@@ -14946,8 +14962,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "| 1 | 粗剪只留“谁要什么、谁挡谁”，先不修声音 | 每句 1 个信息，重复解释 0 处保留 |",
+        "| 2 | 保留 1 次 overlap，两人抢同一句话 | 1 处抢话可听，冲突不是轮流发言 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -14957,7 +14976,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -15033,8 +15052,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "条件：一条 6 分钟品牌片、3 个决策人（品牌经理、创始人、平台运营）的复合演练，不是客户案例。",
+        "每次审片 1 个只读链接，文件名带版本/日期/时长如 `brand_v3_20261126_6m.mp4`，开 TC，意见只收 1 张 4 列表。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -15044,7 +15066,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -15090,10 +15112,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 7,
+      "numeric_chains": 9,
       "numeric_evidence": [
-        "条件：虚构练习，画面为 1920×1080、25 fps、起始时间码 00:00:00:00，总长 75 秒。",
-        "keys-locked-v03-reference.mp4 校时参考，不重复纳入商业交付包 75.000 秒，25 fps，00:00:00:00 起"
+        "条件：虚构练习，1920×1080、25 fps、起始 00:00:00:00、总长 75 秒。",
+        "| 1 | 核对参考片 75.000 秒、25 fps、00:00:00:00 起 | 1 个帧率与起点记录，未锁定片 0 处用于终版 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -15181,10 +15203,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 8,
+      "numeric_chains": 7,
       "numeric_evidence": [
-        "条件：虚构场景，25 fps 非丢帧，起始时间码 00:00:00:00。",
-        "| S01 走廊建立 | 00:00:00:00–00:00:06:00 | 6 秒 | 空间已建立，裁掉尾部等待 | 00:00:00:00–00:00:04:00 | 00:00:00:00–00:00:04:00 | 4 秒 |"
+        "条件：虚构场景，25 fps 非丢帧，00:00:00:00 起，6 个镜头；",
+        "| 1 | S01 走廊 6 秒裁尾部等待到 4 秒 | 空间已建立，1 处等待被删 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -15277,10 +15299,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 13,
+      "numeric_chains": 9,
       "numeric_evidence": [
-        "条件：虚构室内对话戏，24 fps 非丢帧，序列从 00:00:00:00 开始。",
-        "两个画面切点分别固定在 00:00:12:00 和 00:00:28:00。"
+        "条件：虚构室内对话，24 fps 非丢帧，00:00:00:00 起；",
+        "2 个画面切点固定在 12:00 和 28:00，所有源时间码按各自素材起点算。"
       ],
       "figures": 1,
       "captions": 3,
