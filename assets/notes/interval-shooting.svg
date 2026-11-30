@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="延时摄影三步流程">
+<rect width="1280" height="720" fill="#f4f1eb"/>
+<rect x="0" y="0" width="1280" height="8" fill="#2f6f6a"/>
+<text x="54" y="58" fill="#2f6f6a" font-family="ui-monospace,Consolas,monospace" font-size="13" font-weight="700" letter-spacing="2">TVCN / THREE STEPS / INTERVAL</text>
+<text x="54" y="112" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="34" font-weight="700"><tspan x="54" dy="0">延时摄影：定间隔，锁曝光，验成片</tspan></text>
+<text x="1226" y="112" text-anchor="end" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">CAMERA</text>
+
+<rect x="54" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+<text x="82" y="268" fill="#2f6f6a" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 01</text>
+<circle cx="96" cy="316" r="23" fill="#2f6f6a"/>
+<text x="96" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">1</text>
+<text x="82" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="600"><tspan x="82" dy="0">开机前：间隔 × 时长</tspan><tspan x="82" dy="33">÷ 帧率 = 成片秒数</tspan></text>
+<text x="82" y="466" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="82" dy="0">例：间隔 2 秒、拍 2 小时、</tspan><tspan x="82" dy="24">25fps 成片约 144 秒。</tspan><tspan x="82" dy="24">先算这个数，再定电池与卡。</tspan></text>
+
+<rect x="456" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+<text x="484" y="268" fill="#2f6f6a" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 02</text>
+<circle cx="498" cy="316" r="23" fill="#2f6f6a"/>
+<text x="498" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">2</text>
+<text x="484" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="600"><tspan x="484" dy="0">拍摄中：锁定曝光</tspan><tspan x="484" dy="33">与白平衡为手动</tspan></text>
+<text x="484" y="466" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="484" dy="0">光线会变时不用自动模式，</tspan><tspan x="484" dy="24">避免逐帧亮度、色温跳变；</tspan><tspan x="484" dy="24">接受局部过曝或欠曝。</tspan></text>
+
+<rect x="858" y="224" width="368" height="378" rx="12" fill="#fffdf8" stroke="#171513" stroke-opacity=".16"/>
+<text x="886" y="268" fill="#2f6f6a" font-family="ui-monospace,Consolas,monospace" font-size="14" font-weight="700">STEP 03</text>
+<circle cx="900" cy="316" r="23" fill="#2f6f6a"/>
+<text x="900" y="324" text-anchor="middle" fill="#fff" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="700">3</text>
+<text x="886" y="376" fill="#171513" font-family="Noto Sans SC,Microsoft YaHei,sans-serif" font-size="26" font-weight="600"><tspan x="886" dy="0">成片：相邻帧无跳变</tspan><tspan x="886" dy="33">间隔、时长、余量齐全</tspan></text>
+<text x="886" y="466" fill="#6f675d" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15"><tspan x="886" dy="0">回看相邻帧亮度一致，</tspan><tspan x="886" dy="24">记录里同时有间隔、总时长、</tspan><tspan x="886" dy="24">电池与存储余量三项。</tspan></text>
+
+<text x="54" y="668" fill="#6f675d" font-family="ui-monospace,Consolas,monospace" font-size="12">TVCN 原创结构示意 · 非实测照片 · CC BY-SA 4.0</text>
+</svg>

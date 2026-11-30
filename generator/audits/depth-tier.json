@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T23:46:15+08:00",
+    "generated_at": "2026-11-30T23:57:51+08:00",
     "mode": "warn",
-    "files": 1012,
-    "pairs": 506,
+    "files": 1014,
+    "pairs": 507,
     "template_deep_case": {
       "zh_files": 0,
       "en_files": 0,
@@ -21,14 +21,14 @@
     "link_paths": {
       "files": 0,
       "pairs": 0,
-      "body_links_total": 5366,
-      "template_download_links": 1007
+      "body_links_total": 5372,
+      "template_download_links": 1009
     },
     "generic_caption_tail": {
       "files": 0,
       "note": "Extra observation, not part of the four E0 checks. Reserved for E4."
     },
-    "pass_files": 512,
+    "pass_files": 514,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -18877,6 +18877,40 @@
       "pass": false
     },
     {
+      "file": "shoot/en/interval-shooting.md",
+      "translation_key": "shoot.camera.interval-shooting",
+      "site": "shoot",
+      "slug": "interval-shooting",
+      "lang": "en",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "Conditions: a 25fps clip, a 2-second interval, a 2-hour shoot (7200 seconds), fixed camera capturing moving cloud shadows",
+        "| 1 | Set the delivery project to 25fps | 1 frame rate, timeline and clip agree |"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "body_links": 3,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
       "file": "shoot/en/led-virtual-production.md",
       "translation_key": "shoot.virtual-production.led-virtual-production",
       "site": "shoot",
@@ -20501,6 +20535,40 @@
       },
       "scoped_figure_check": false,
       "pass": false
+    },
+    {
+      "file": "shoot/zh/interval-shooting.md",
+      "translation_key": "shoot.camera.interval-shooting",
+      "site": "shoot",
+      "slug": "interval-shooting",
+      "lang": "zh",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 10,
+      "numeric_evidence": [
+        "条件：25fps 成片、间隔 2 秒、拍摄 2 小时（7200 秒）、固定机位拍云影的移动，不是客户案例。",
+        "| 1 | 把成片项目设为 25fps | 1 个帧率，时间线与成片一致 |"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "body_links": 3,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
     },
     {
       "file": "shoot/zh/led-virtual-production.md",

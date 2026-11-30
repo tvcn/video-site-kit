@@ -47,7 +47,11 @@ for (const cfg of registry.sites.filter((s) => s.kind !== 'ai')) {
   const zhDirs = fs.readdirSync(path.join(out, 'article'), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name);
   const enDirs = fs.readdirSync(path.join(out, 'en/article'), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name);
   const expectedPairs = site === 'main' ? 77 : pairsBySite[site];
-  const expectedDirs = site === 'main' ? 590 : expectedPairs;
+  // main is the aggregation site: it emits a compat dir for every non-ai
+  // article plus every legacy/AI slug. Derive from data instead of a literal
+  // so adding a page in any site does not require editing this gate.
+  const mainDirs = Object.values(slugSite).filter((s) => s !== 'ai').length + Object.keys(legacyMap).length;
+  const expectedDirs = site === 'main' ? mainDirs : expectedPairs;
   if (zhDirs.length !== expectedDirs) fail(site, `zh article dirs ${zhDirs.length} != ${expectedDirs}`);
   if (enDirs.length !== expectedDirs) fail(site, `en article dirs ${enDirs.length} != ${expectedDirs}`);
 

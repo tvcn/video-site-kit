@@ -290,6 +290,7 @@ shoot.camera.camera-move,shoot,article,experience,,,参考与延伸阅读 / 经�
 shoot.camera.composition,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读 / 经验说明,True,False,A
 shoot.camera.exposure,shoot,article,sourced,S53,[S53],参考与延伸阅读,True,False,A
 shoot.camera.frame-rate,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读,True,False,A
+shoot.camera.interval-shooting,shoot,article,experience,,,经验说明,False,False,A
 shoot.camera.lens-distance,shoot,article,experience,,,参考与延伸阅读 / 经验说明,True,False,A
 shoot.camera.nd-filter,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读,True,False,A
 shoot.camera.sensor-size,shoot,article,sourced,S31;S52;S53,[S31];[S52];[S53],参考与延伸阅读,True,False,A

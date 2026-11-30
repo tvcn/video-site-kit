@@ -76,15 +76,15 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 6,
-        "e4to9": 122,
+        "e2to3": 5,
+        "e4to9": 123,
         "e10plus": 0
       }
     },
     "main": {
-      "html_pages": 1240,
+      "html_pages": 1242,
       "article_pages": 154,
-      "compat_pages": 1026,
+      "compat_pages": 1028,
       "orphan_pages": 0,
       "orphan_list": [],
       "editorial_lt2": 0,
@@ -92,8 +92,8 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 4,
-        "e4to9": 150,
+        "e2to3": 6,
+        "e4to9": 148,
         "e10plus": 0
       },
       "topic_hubs": 46,
@@ -156,7 +156,7 @@
         },
         {
           "page": "en/topics/shoot-exposure/index.html",
-          "child_links": 24
+          "child_links": 25
         },
         {
           "page": "en/topics/shoot-light/index.html",
@@ -248,7 +248,7 @@
         },
         {
           "page": "topics/shoot-exposure/index.html",
-          "child_links": 24
+          "child_links": 25
         },
         {
           "page": "topics/shoot-light/index.html",
@@ -299,14 +299,14 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 8,
-        "e4to9": 100,
+        "e2to3": 5,
+        "e4to9": 103,
         "e10plus": 0
       }
     },
     "shoot": {
-      "html_pages": 107,
-      "article_pages": 100,
+      "html_pages": 109,
+      "article_pages": 102,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -315,8 +315,8 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 4,
-        "e4to9": 96,
+        "e2to3": 8,
+        "e4to9": 94,
         "e10plus": 0
       }
     },
@@ -331,8 +331,8 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 4,
-        "e4to9": 92,
+        "e2to3": 5,
+        "e4to9": 91,
         "e10plus": 0
       }
     },
@@ -354,8 +354,8 @@
     }
   },
   "totals": {
-    "article_pages": 1012,
-    "compat_pages": 1026,
+    "article_pages": 1014,
+    "compat_pages": 1028,
     "orphan_pages": 0,
     "orphan_list": [],
     "editorial_lt2": 0,

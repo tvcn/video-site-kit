@@ -5370,6 +5370,28 @@
       }
     },
     {
+      "id": "interval-shooting-core",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/interval-shooting-en.svg",
+        "zh": "assets/notes/interval-shooting.svg"
+      },
+      "sha256": {
+        "en": "3d47035c3a3225c57d284e97662a75c578092d3be51e3012c1a0dbe69e869fd8",
+        "zh": "058ec00b0536dcc0515b140c89136a4f78b64c62ccaa48273ccf7a265d54066a"
+      }
+    },
+    {
       "id": "interview-breakdown-core",
       "kind": "original-diagram",
       "creator": "TVCN",

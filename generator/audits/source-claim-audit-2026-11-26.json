@@ -3494,6 +3494,18 @@
       "status": "A"
     },
     {
+      "translation_key": "shoot.camera.interval-shooting",
+      "station": "shoot",
+      "type": "article",
+      "source_kind": "experience",
+      "front_sources": "",
+      "visible_sources": "",
+      "claim_headings": "经验说明",
+      "has_claim_phrase": false,
+      "generic_opening_claim": false,
+      "status": "A"
+    },
+    {
       "translation_key": "shoot.camera.lens-distance",
       "station": "shoot",
       "type": "article",
