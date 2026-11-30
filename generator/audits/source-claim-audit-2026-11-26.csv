@@ -198,7 +198,7 @@ main.method.method-one-location,main,template,experience,,,经验说明,False,Fa
 main.method.method-overexposed,main,template,experience,,,经验说明,False,False,A
 main.method.method-pacing-flat,main,template,experience,,,经验说明,False,False,A
 main.method.method-phone-only,main,template,experience,,,经验说明,False,False,A
-main.method.method-platform-reject,main,template,experience,,,经验说明,False,False,A
+main.method.method-platform-reject,main,template,experience,,,经验说明,True,False,A
 main.method.method-portfolio-empty,main,template,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
 main.method.method-quote-low,main,template,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
 main.method.method-scene-boring,main,template,experience,,,经验说明,False,False,A
