@@ -129,11 +129,11 @@ shoot.deep.deep-multicam,shoot,article,deep-multicam,P2,30,100,100,100,2000,1323
 shoot.deep.deep-set-safety,shoot,article,deep-set-safety,P2,30,100,100,100,2025,1355,4,4,deep-set-safety-core,deep-set-safety-core,,0,0,0,False,,,shoot/zh/deep-set-safety.md | shoot/en/deep-set-safety.md
 shoot.deep.deep-sound-rig,shoot,article,deep-sound-rig,P2,30,100,100,100,2019,1357,4,4,deep-sound-rig-core,deep-sound-rig-core,,0,0,0,False,,,shoot/zh/deep-sound-rig.md | shoot/en/deep-sound-rig.md
 shoot.sound.dual-system-sound,shoot,article,dual-system-sound,P2,30,100,100,100,2046,1463,3,3,dual-system-sound-core,dual-system-sound-core,,0,0,0,False,,,shoot/zh/dual-system-sound.md | shoot/en/dual-system-sound.md
-shoot.camera.frame-rate,shoot,article,frame-rate,P2,30,100,100,100,1966,1431,3,3,frame-rate-core,frame-rate-core,,0,0,0,False,,,shoot/zh/frame-rate.md | shoot/en/frame-rate.md
-shoot.lighting.lighting-style,shoot,article,lighting-style,P2,30,100,100,100,2034,1392,3,3,lighting-style-core,lighting-style-core,,0,0,0,False,,,shoot/zh/lighting-style.md | shoot/en/lighting-style.md
-shoot.camera.nd-filter,shoot,article,nd-filter,P2,30,100,100,100,1805,1450,3,3,nd-filter-core,nd-filter-core,,0,0,0,False,,,shoot/zh/nd-filter.md | shoot/en/nd-filter.md
-shoot.lighting.night-interior,shoot,article,night-interior,P2,30,100,100,100,1984,1397,3,3,night-interior-core,night-interior-core,,0,0,0,False,,,shoot/zh/night-interior.md | shoot/en/night-interior.md
-shoot.camera.sensor-size,shoot,article,sensor-size,P2,30,100,100,100,2229,1507,3,3,sensor-size-core,sensor-size-core,,0,0,0,False,,,shoot/zh/sensor-size.md | shoot/en/sensor-size.md
+shoot.camera.frame-rate,shoot,article,frame-rate,P2,30,100,100,100,2111,1586,3,3,frame-rate-core,frame-rate-core,,0,0,0,False,,,shoot/zh/frame-rate.md | shoot/en/frame-rate.md
+shoot.lighting.lighting-style,shoot,article,lighting-style,P2,30,100,100,100,2161,1516,3,3,lighting-style-core,lighting-style-core,,0,0,0,False,,,shoot/zh/lighting-style.md | shoot/en/lighting-style.md
+shoot.camera.nd-filter,shoot,article,nd-filter,P2,30,100,100,100,1918,1549,3,3,nd-filter-core,nd-filter-core,,0,0,0,False,,,shoot/zh/nd-filter.md | shoot/en/nd-filter.md
+shoot.lighting.night-interior,shoot,article,night-interior,P2,30,100,100,100,2134,1489,3,3,night-interior-core,night-interior-core,,0,0,0,False,,,shoot/zh/night-interior.md | shoot/en/night-interior.md
+shoot.camera.sensor-size,shoot,article,sensor-size,P2,30,100,100,100,2321,1634,3,3,sensor-size-core,sensor-size-core,,0,0,0,False,,,shoot/zh/sensor-size.md | shoot/en/sensor-size.md
 shoot.safety.set-safety,shoot,article,set-safety,P2,30,100,100,100,2077,1360,3,3,set-safety-core,set-safety-core,,0,0,0,False,,,shoot/zh/set-safety.md | shoot/en/set-safety.md
 shoot.camera.shutter-angle,shoot,article,shutter-angle,P2,30,100,100,100,1786,1343,3,3,shutter-angle-core,shutter-angle-core,,0,0,0,False,,,shoot/zh/shutter-angle.md | shoot/en/shutter-angle.md
 shoot.movement.stabilizer,shoot,article,stabilizer,P2,30,100,100,100,1865,1274,3,3,stabilizer-core,stabilizer-core,,0,0,0,False,,,shoot/zh/stabilizer.md | shoot/en/stabilizer.md

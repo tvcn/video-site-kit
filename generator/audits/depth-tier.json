@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T22:38:09+08:00",
+    "generated_at": "2026-11-30T22:42:35+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 244,
-      "en_files": 277,
-      "pairs": 285
+      "zh_files": 239,
+      "en_files": 272,
+      "pairs": 280
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -16807,8 +16807,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "| 1 | Set the project timeline to 25p and label footage at the same rate | 2 frame rates match with 0 mismatches in the timeline |",
+        "| 3 | Shoot 1 normal 25p take and 1 slow-motion 50p take in the same scene | 2 takes carry 2 distinct frame rates with 0 takes laid down at the wrong speed |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16818,7 +16821,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17004,8 +17007,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 3 references reduced to 1, 1 key direction, 3 intensities 1 stop apart, 1 bounce board and 1 re-shoot from a second camera, not a client case.",
+        "| 1 | Choose 1 of 3 references and mark light direction, shadow hardness and face level | 1 reference and 3 marks with 0 choices made by colour |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -17015,7 +17021,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17168,8 +17174,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "Conditions: a composite drill of noon light at f/2.8 and ISO 100, a 6-stop ND with 3 extra stops if needed, 1 review per variable-ND step and 1 colour-chart frame, not a client case.",
+        "| 3 | If shutter is still faster than 1/50, add 3 more stops for 9 total | 2 meter readings bring the shutter to 1/50 with 6 + 3 = 9 stops traceable |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -17179,7 +17188,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17195,8 +17204,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 1 night room, 1 visible table lamp as motivation, 1 small light at 45 degrees, a background at least 1 stop below the face, 1 curtain and 1 re-shoot from another camer",
+        "| 5 | Review 10 seconds for the warm lamp and cool window | 2 colour temperatures each read as motivated with 0 fake blue wash |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -17206,7 +17218,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17474,8 +17486,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 1 50mm lens, 3 bodies (M4/3 x2, S35 x1.5, full frame x1), 3 matched half-body frames, 3 comparison points and 1 body covering 80 percent of the project, not a client c",
+        "| 2 | Compute equivalent angles at 100mm / 75mm / 50mm using crop factors | 3 equivalent focal lengths logged with 0 comparisons by nominal focal length |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -17485,7 +17500,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -18228,8 +18243,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "条件：25p 项目、1 段 2 倍慢动作（50p ÷ 25p）、快门 1/100、1 条常规素材 + 1 条升格素材、回放 2 遍的复合演练，不是客户案例。",
+        "| 1 | 把项目时间线设为 25p，素材帧率同一套标注 | 1 个项目帧率，时间线与素材 0 处不一致 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -18239,7 +18257,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -18425,8 +18443,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "条件：3 张参考图选 1 张、1 个主光方向、3 档强度各差 1 档、1 块反光板、换 1 个机位复拍 1 张的复合演练，不是客户案例。",
+        "| 1 | 从 3 张参考图里选 1 张，标出光向、影子硬度与脸亮多少 | 1 张参考、3 个标注，0 处靠色调挑图 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -18436,7 +18457,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -18587,8 +18608,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "条件：正午、f/2.8、ISO 100、6 档 ND 起步、必要时再加 3 档共 9 档、可变 ND 每档回放 1 次、色卡对照 1 张的复合演练，不是客户案例。",
+        "| 3 | 若快门仍高于 1/50，再加 3 档（共 9 档） | 2 次测光后落在 1/50，档位 6 + 3 = 9 档可复算 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -18598,7 +18622,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -18614,8 +18638,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "条件：1 间夜景房间、1 盏画面内台灯作动机光、1 盏 45 度小灯、背景暗于人脸至少 1 档、1 块窗帘压窗、换 1 个机位复拍的复合演练，不是客户案例。",
+        "| 2 | 用 1 块暗色窗帘压窗外光 | 1 块窗帘，窗光 0 处抢主体 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -18625,7 +18652,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -18895,8 +18922,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "条件：1 支 50mm 镜头、3 台机身（M4/3 ×2、S35 ×1.5、全画幅 ×1）、3 张同距离半身构图、3 项对比、1 台覆盖 8 成镜头的复合演练，不是客户案例。",
+        "| 1 | 把同一支 50mm 镜头装到 M4/3、S35、全画幅 3 台机身 | 1 支镜头、3 台机身，转接环 0 处影响测试 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -18906,7 +18936,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
