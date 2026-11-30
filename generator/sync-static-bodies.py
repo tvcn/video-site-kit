@@ -300,7 +300,17 @@ def main() -> int:
             log["legacy_shell_diagrams_removed"] = log.get("legacy_shell_diagrams_removed", 0) + 1
         old = sync_article_credit(old, meta)
         old, entry["image"] = localize_cover_asset(old, str(entry.get("image") or ""), lang)
+        if lang == "en" and ("\u201c" in old or "\u201d" in old):
+            # Historical English title quotes baked into related-nav / intent notes.
+            # Protect HTML tags (ASCII " would break attributes), replace in text only.
+            def _fix_tag(mm):
+                return mm.group(0).replace("\u201c", "&quot;").replace("\u201d", "&quot;")
+            old = re.sub(r"<[^>]*>", _fix_tag, old, flags=re.S)
+            old = old.replace("\u201c", '"').replace("\u201d", '"')
         entry["html"] = old
+        title = str(meta.get("title") or "").strip()
+        if title:
+            entry["title"] = title
         summary = str(meta.get("summary") or "").strip()
         if summary:
             entry["summary"] = summary

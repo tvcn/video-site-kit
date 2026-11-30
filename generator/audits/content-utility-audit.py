@@ -18,7 +18,7 @@ FM = re.compile(r"^---\s*\n(.*?)\n---\s*\n", re.S)
 H2 = re.compile(r"<h2[^>]*>(.*?)</h2>", re.S | re.I)
 TAG = re.compile(r"<[^>]+>")
 CJK = re.compile(r"[\u3400-\u9fff]")
-FULLWIDTH_PUNCT = re.compile(r"[：，。；？！]")
+FULLWIDTH_PUNCT = re.compile(r"[：，。；？！“”]")
 WORDS = re.compile(r"[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*")
 
 

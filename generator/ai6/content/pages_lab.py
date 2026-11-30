@@ -249,7 +249,7 @@ def page_zh():
         "goal": "先看懂一条片子怎么拆，再用自己的硬件和预算选出 3 个工具。",
         "output": "1 张所选配方的时间轴 + 1 组 3 工具组合 + 1 条第一试验记录。",
         "time": "10–40 分钟", "cost": "¥0", "level": "入门",
-        "not_fit": "想要“一键生成成片”的人；这里给配方、顺序和验收，不代替实际生成。",
+        "not_fit": "想要\"一键生成成片\"的人；这里给配方、顺序和验收，不代替实际生成。",
         "prereq": [
             "先读 `/start/route/`，或已经有一个明确的交付物。",
             "知道自己的显卡/云额度/每月预算；不知道就按最低档选。",
@@ -259,10 +259,10 @@ def page_zh():
         "sections": [
             {"h": "三条 Demo：先看结构，不先看效果", "p": [
                 "这不是模型实拍，也不是渲染图。它是三条可以直接照着跑的镜头配方：时间、景别、动作、模型、声音、提示词核心都在一条时间轴上。",
-                "点“逐镜播放”只会走时间轴和镜头卡，不播放视频；它的用途是检查节奏，不是证明某个模型能力。",
+                "点\"逐镜播放\"只会走时间轴和镜头卡，不播放视频；它的用途是检查节奏，不是证明某个模型能力。",
             ], "html": tabs},
             {"h": "10 秒选工具：四个问题，三张卡", "p": [
-                "先选交付物，再看硬件和预算，最后选优先级。结果不是“最强”，而是“在这个条件下先跑什么、备用什么、先别碰什么”。",
+                "先选交付物，再看硬件和预算，最后选优先级。结果不是\"最强\"，而是\"在这个条件下先跑什么、备用什么、先别碰什么\"。",
                 "每次只改一个变量；先用 5 秒、720p、同题 3 条跑通，再谈 1080p/4K 和 30 秒。",
             ], "html": PICKER_ZH + LAB_JS},
         ],
@@ -326,10 +326,10 @@ def page_en():
         "sections": [
             {"h": "Three demos: structure first, not the highlight reel", "p": [
                 "This is not model footage and not a rendered still. It is three shot recipes you can run: time, shot size, action, model, sound and prompt core on one timeline.",
-                "“Play shot strip” only walks the timeline and highlights cards. It does not play video; it is for pacing, not proof of model quality.",
+                "\"Play shot strip\" only walks the timeline and highlights cards. It does not play video; it is for pacing, not proof of model quality.",
             ], "html": tabs},
             {"h": "10-second tool picker: four questions, three cards", "p": [
-                "Pick the deliverable, then hardware and budget, then priority. The result is not “the best”; it is what to run first, what to keep as backup, and what to avoid under these conditions.",
+                "Pick the deliverable, then hardware and budget, then priority. The result is not \"the best\"; it is what to run first, what to keep as backup, and what to avoid under these conditions.",
                 "Change one variable at a time. Run 5s, 720p, three takes on the same prompt before 1080p/4K or 30s.",
             ], "html": PICKER_EN + LAB_JS},
         ],

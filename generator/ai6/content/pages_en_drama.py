@@ -22,7 +22,7 @@ PAGES = [
     "sections": [
         {"h": "Task conclusion: approve the script before opening a generator", "p": [
             "The deliverable is a reusable `script-record`: a four-part logline, no more than five fixed facts, five timed beats, sixteen continuously numbered shots, exact dialogue and a total duration of 90 seconds. If a row still says author decision required, improvise or decide later, the script is not ready.",
-            "The worked example below is the fictional teaching story “The Radio Light.” Its characters, dialogue, IDs and timings illustrate a method; they are not client material, model test results or a promise that one generation will succeed.",
+            "The worked example below is the fictional teaching story \"The Radio Light.\" Its characters, dialogue, IDs and timings illustrate a method; they are not client material, model test results or a promise that one generation will succeed.",
         ], "figure": {
             "id": "script-core", "src": "/assets/diagrams/script.en.svg", "width": 1280, "height": 720,
             "alt": "Flowchart from a four-part logline through five timed beats and sixteen shot rows to dialogue timing, acceptance and storyboard handoff.",
@@ -185,7 +185,7 @@ PAGES = [
     "sections": [
         {"h": "Task conclusion: fifteen fields are the contract", "p": [
             "Use exactly `shot_id, scene, start, duration, shot_size, subject, action, dialogue, camera, light, model, refs, status, take, notes`. There is no separate end or aspect column: end is start plus duration, and 9:16 is a project-level constraint.",
-            "A completed row is executable, not merely filled in. The model is a candidate with a reason, each reference resolves to a file, each risk has a fallback and each status reflects reality. “The Radio Light” below is a planning example: all rows remain todo/T00, so it does not pretend anything has been generated or tested.",
+            "A completed row is executable, not merely filled in. The model is a candidate with a reason, each reference resolves to a file, each risk has a fallback and each status reflects reality. \"The Radio Light\" below is a planning example: all rows remain todo/T00, so it does not pretend anything has been generated or tested.",
         ], "figure": {
             "id": "storyboard-core", "src": "/assets/diagrams/storyboard.en.svg", "width": 1280, "height": 720,
             "alt": "Flowchart showing fifteen storyboard fields grouped as content, craft, routing and tracking, driving sixteen planned rows and allowing only accepted select or final rows into editing.",
@@ -547,7 +547,7 @@ PAGES = [
             ["Account lacks the target format", "Lower the tier or change channel", "Verify actual export settings", "Record the delivery limitation"],
         ]}},
         {"h": "Complete worked example: S04 through three passes", "p": [
-            "Input: S04 is a 6s living-room over-shoulder at 9:16. C01 sets down the box and says, “It broke years ago. Why keep fixing it?” Refs are `C01_front_v03;C02_front_v02;SET01_wide`; soft window light comes from camera left. The action ends on the father so S05 can continue.",
+            "Input: S04 is a 6s living-room over-shoulder at 9:16. C01 sets down the box and says, \"It broke years ago. Why keep fixing it?\" Refs are `C01_front_v03;C02_front_v02;SET01_wide`; soft window light comes from camera left. The action ends on the father so S05 can continue.",
             "Draft: record the actual route/version, run 480p/6s once and check only box contact, C01 identity/collar and final eyeline. If the hand intersects the box, replace carry and place with set down; keep every other parameter fixed and rerun once.",
             "Select: after the draft passes, run two 720p/6s takes with the same refs. Retain A and reject B for a specific reason such as excessive expression. Write the selected take back to the storyboard state.",
             "Final: run two 1080p/6s takes from the accepted select, compare landing and continuity with S03/S05, and choose one final. Log both real filenames, route/version, settings, date, actual invoice amount or clearly marked estimate, and QC result.",
@@ -701,7 +701,7 @@ PAGES = [
             ["Rights are unclear", "Order and licence scope", "Pause use and trace the source", "Replace with a licensable asset"],
         ]}},
         {"h": "Complete worked example: S02 from line to stems", "p": [
-            "Input: S02 runs from 00:05 to 00:08. C01 enters carrying a box and says, “Dad, I'm moving tomorrow.” Delivery is restrained at a normal rate, using the licensed `C01_voice_v01`.",
+            "Input: S02 runs from 00:05 to 00:08. C01 enters carrying a box and says, \"Dad, I'm moving tomorrow.\" Delivery is restrained at a normal rate, using the licensed `C01_voice_v01`.",
             "Voice: schedule the CSV row, record or generate WAV 48kHz/24-bit, and measure the real file. If it cannot fit with a reaction, cut words or split delivery; do not accelerate it into unintelligibility. A possible working name is `S02_DX_C01_v02.wav`.",
             "Lip sync: use S02 final as picture and process roughly 00:05:01–00:05:06. Review at 0.5× for b/p/m closures, mouth opening and the closed mouth at line end. A strong profile or occlusion is a picture fallback, not a failed lip file to hide in select.",
             "Mix: approve DX solo; carry living-room tone from 00:04:15 to 00:15:00; add the box effect at its final visible landing; add music last with ducking. Mute native reference audio.",
