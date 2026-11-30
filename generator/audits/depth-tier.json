@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T23:25:07+08:00",
+    "generated_at": "2026-11-30T23:27:59+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -16,19 +16,19 @@
     },
     "figure_sequence": {
       "scoped_files": 404,
-      "failing_files": 326
+      "failing_files": 316
     },
     "link_paths": {
-      "files": 950,
-      "pairs": 475,
-      "body_links_total": 2220,
+      "files": 940,
+      "pairs": 470,
+      "body_links_total": 2260,
       "template_download_links": 1007
     },
     "generic_caption_tail": {
       "files": 24,
       "note": "Extra observation, not part of the four E0 checks. Reserved for E4."
     },
-    "pass_files": 60,
+    "pass_files": 70,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -24506,23 +24506,25 @@
       "numeric_evidence": [
         "| 3 | Battery: a full battery that drops over 20% at start, or two batteries with a big voltage difference, are ageing | Batteries are stored at 40–60%, with health recorded"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 4,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 2,
+      "body_links": 6,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/deep-lighting-safety.md",
@@ -24728,23 +24730,25 @@
         "It needs a client review version and a website version, both 1920×1080 at 25 fps; the client review package also includes sidecar Chinese subtitles",
         "| 2 | Estimate video load from 90 seconds and the assumed average 20 Mbps | 20 Mbps ÷ 8 × 90 = 225 MB; an idealised average, not a measured file size |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 4,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 2,
+      "body_links": 6,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/delivery/publish-checklist.md",
@@ -24760,23 +24764,25 @@
         "Conditions: a hypothetical 90-second product film for a 16:9 platform, exported at 1080p, 25 fps and stereo",
         "| Technical 3 | Play the complete export | No black frames, clipping or sync drift; record 00:00–01:30 watched |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 1,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 2,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 7,
+      "body_links": 11,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/dof-calculator.md",
@@ -25885,23 +25891,25 @@
         "Assume usable light ends at 17:00, a move needs 30 minutes and the last exterior take is planned before 16:20. All names, addresses and times are fictional.",
         "| 1 | Call at 06:30, breakfast and safety briefing at 06:45, loading at 07:10 | Arrival, food and loading have separate blocks; call is not roll |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 3,
+      "body_links": 7,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/producing/casting.md",
@@ -26811,23 +26819,25 @@
         "Conditions: a hypothetical two-day shoot with two cameras recording 480 minutes each per day; camera A at 200 Mbps and camera B at 100 Mbps; three retained copies; 20% planning headroom",
         "| 1 | Camera A for one day: 200 × 480 × 60 ÷ 8 ÷ 1000 | 720 GB |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 1,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 2,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 3,
+      "body_links": 7,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/zoom-lens.md",
@@ -28304,23 +28314,25 @@
       "numeric_evidence": [
         "| 3 | 电池存放保持 40–60%，不要长期 100%；"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 4,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 2,
+      "body_links": 6,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/deep-lighting-safety.md",
@@ -28528,23 +28540,25 @@
         "两者均为 1920×1080、25 fps，客户审片版另附一份外挂中文字幕。",
         "| 2 | 以 90 秒和假设平均 20 Mbps 估算视频负载 | 20 Mbps ÷ 8 × 90 = 225 MB；"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 2,
+      "body_links": 6,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/delivery/publish-checklist.md",
@@ -28560,23 +28574,25 @@
         "条件：假设一条 90 秒产品短片，发布到 16:9 平台，成片为 1080p、25 fps、立体声；",
         "| 技术 3 | 完整播放成片 | 无黑帧、爆音或音画偏移，记录 00:00–01:30 已看 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 7,
+      "body_links": 11,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/dof-calculator.md",
@@ -29693,23 +29709,25 @@
         "假设可用光到 17:00，转场需 30 分钟，外景最后一条计划在 16:20 前完成。",
         "| 1 | 集合 06:30，早餐与安全提示 06:45，装车 07:10 | 到岗、吃饭、装车有各自时间，不把集合当开机 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 3,
+      "body_links": 7,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/producing/casting.md",
@@ -30621,23 +30639,25 @@
         "A 机 200 Mbps，B 机 100 Mbps；",
         "| 1 | A 机一天：200 × 480 × 60 ÷ 8 ÷ 1000 | 720 GB |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 3,
+      "body_links": 7,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/zoom-lens.md",

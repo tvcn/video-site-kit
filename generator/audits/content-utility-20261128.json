@@ -5634,15 +5634,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2893,
-      "words_en": 1799,
+      "words_zh": 3007,
+      "words_en": 1854,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "call-sheet-core"
+        "call-sheet-core",
+        "path-producing-core"
       ],
       "media_ids_en": [
-        "call-sheet-core"
+        "call-sheet-core",
+        "path-producing-core"
       ],
       "files": {
         "zh": "tools/zh/producing/call-sheet.md",
@@ -5968,15 +5970,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2193,
-      "words_en": 1534,
+      "words_zh": 2299,
+      "words_en": 1581,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-camera-maintenance-core"
+        "deep-camera-maintenance-core",
+        "dit-data-handoff-core"
       ],
       "media_ids_en": [
-        "deep-camera-maintenance-core"
+        "deep-camera-maintenance-core",
+        "dit-data-handoff-core"
       ],
       "files": {
         "zh": "tools/zh/deep-camera-maintenance.md",
@@ -6199,15 +6203,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3155,
-      "words_en": 1989,
+      "words_zh": 3255,
+      "words_en": 2034,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "delivery-specs-core"
+        "delivery-specs-core",
+        "deep-master-delivery-core"
       ],
       "media_ids_en": [
-        "delivery-specs-core"
+        "delivery-specs-core",
+        "deep-master-delivery-core"
       ],
       "files": {
         "zh": "tools/zh/delivery/delivery-specs.md",
@@ -6892,15 +6898,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3019,
-      "words_en": 1885,
+      "words_zh": 3125,
+      "words_en": 1933,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "publish-checklist-core"
+        "publish-checklist-core",
+        "deep-copyright-chain-core"
       ],
       "media_ids_en": [
-        "publish-checklist-core"
+        "publish-checklist-core",
+        "deep-copyright-chain-core"
       ],
       "files": {
         "zh": "tools/zh/delivery/publish-checklist.md",
@@ -7090,15 +7098,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2545,
-      "words_en": 1679,
+      "words_zh": 2643,
+      "words_en": 1729,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "storage-core"
+        "storage-core",
+        "deep-backup-321-core"
       ],
       "media_ids_en": [
-        "storage-core"
+        "storage-core",
+        "deep-backup-321-core"
       ],
       "files": {
         "zh": "tools/zh/workflow/storage.md",
