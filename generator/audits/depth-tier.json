@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T19:33:06+08:00",
+    "generated_at": "2026-11-30T19:56:26+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 294,
-      "en_files": 333,
-      "pairs": 342
+      "zh_files": 288,
+      "en_files": 326,
+      "pairs": 335
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -21644,8 +21644,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "Use 1 script of 30 seconds with 2 languages, 1 number, 1 name and 1 emotional line; check 3 listening items (sibilance, phrasing, tails) and read 2 license layers (clone scope, output ownership).",
+        "| 1 | Write 1 script of 30 seconds with 2 languages, 1 number, 1 name and 1 emotional line | 5 content types have 1 checkable object each |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21657,7 +21660,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21702,8 +21705,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "| 1 | Pick 1 squeeze ratio to match the sensor and desqueeze; shoot 1 circular object in 2 images | After desqueeze the circle is round in 2 images with 0 horizontal stretch |",
+        "| 2 | Shoot 1 clip of night neon and look for 2 features, oval bokeh and a horizontal blue line | Both features appear in 1 clip, or 0 appear and it is only a crop |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21715,7 +21721,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21731,8 +21737,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "| 1 | Pick 1 bounce action of 5 seconds as the sample; all 3 workflows use it | 3 versions use the same 1 action and are comparable |",
+        "| 2 | Make 1 version in 2D; check 3 items, layers, camera and compositing; log 1 duration | The 2D version has 1 duration and 1 blocked item |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21742,7 +21751,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21817,8 +21826,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "Use 1 dynamic mic and 2 separate tests: record 30 seconds of silence at 70% gain for noise, then raise gain to capture quiet speech at 1 metre for usability.",
+        "| 1 | Connect 1 dynamic mic, set gain to 70%, record 30 seconds of silence | The 30-second sample exists and replays in 2 passes |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21830,7 +21842,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21875,8 +21887,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "Every copy must read back: take 1 random file from each of 3 copies, replay it and check 2 items, filename and duration",
+        "| 2 | Copy to a second drive and confirm 2 media types are readable | 2 types hold 1 copy each, with 1 drive offsite or in cloud |"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 3,
@@ -21888,7 +21903,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -22709,8 +22724,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "Use 1 CFexpress body and 2 cards with different advertised speeds; record 10 minutes at the highest bitrate and copy to 1 SSD; size the card count for 2 copies.",
+        "| 2 | Record 10 minutes at top bitrate; log 2 items, stops and card temperature | 0 stops in 10 minutes and 1 temperature reading |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22720,7 +22738,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -22736,8 +22754,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "Fit 1 of your own lenses and 1 card, record 5 minutes of 4K 60p in the project format; prove continuous recording, a safe mount and usable footage before talking rental price.",
+        "| 1 | Fit your own prime lens and 1 card; record 5 minutes of 4K 60p | The file lands complete with 0 stops and 0 dropped frames in 5 minutes |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22749,7 +22770,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -22792,9 +22813,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 6,
       "numeric_evidence": [
-        "| 1 | 90 cm box, one meter from the face, 50% power | Light passes through the box, no bare lamp on the face |"
+        "Use 1 COB light with 1 softbox of 90 cm, lamp at 1 metre from the face and power from 50%; judge by the shadow edge and change 1 variable at a time.",
+        "| 1 | Fit 1 softbox of 90 cm, place the lamp 1 metre from the face, set power to 50% | Light passes through the box with 0 bare-light hits |"
       ],
       "figures": 1,
       "captions": 3,
@@ -25216,8 +25238,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 11,
+      "numeric_evidence": [
+        "用 1 条 30 秒自写稿，含中文、英文、数字、人名和 1 句情绪句；",
+        "逐项听齿音、断句、尾音 3 项，授权读到克隆范围与输出归属 2 层。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -25229,7 +25254,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -25274,8 +25299,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "用 1 支变形镜头，对齐 1 档挤压倍率（1.33x、1.5x 或 2x）与去挤压设置，再拍 1 张圆形物、1 条夜景霓虹和 1 张人脸样张。",
+        "| 1 | 选 1 档挤压倍率对齐传感器与去挤压，拍 1 张圆形物 | 去挤压后圆形物恢复为圆，0 处横向拉伸 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -25287,7 +25315,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -25303,8 +25331,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "用同 1 段 5 秒弹跳动作，在 2D、3D、定格 3 条流程各做 1 版；",
+        "| 1 | 选 1 段 5 秒弹跳动作作样本，3 条流程用同 1 段 | 3 版用的是同 1 个动作，可比 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -25314,7 +25345,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -25387,9 +25418,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 9,
       "numeric_evidence": [
-        "| 1 | 动圈麦接 70% 增益，录 30 秒静音 | 静音样本存在，可回放 |"
+        "用 1 支动圈麦、2 组独立测试：70% 增益录 30 秒静音测底噪，增益推到录清 1 米外小声对白测可用性。",
+        "| 1 | 接 1 支动圈麦，增益开到 70%，录 30 秒静音 | 30 秒静音样本存在，可回放 2 遍 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -25447,8 +25479,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 11,
+      "numeric_evidence": [
+        "条件：3-2-1 备份当天做完：3 份、2 种介质、1 份异地；",
+        "每份都要能读——从 3 份各随机抽 1 个文件回放，核对文件名与时长 2 项；"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 2,
@@ -25460,7 +25495,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -26288,8 +26323,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "用 1 台支持 CFexpress 的机身、2 张不同标称速度的卡，在最高码率下连录 10 分钟并拷入 1 块 SSD；",
+        "| 1 | 查 1 个机身写入上限与 1 个目标码率，确认 1 个卡型 | 写入上限有 1 个明确数字，卡型对得上 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -26299,7 +26337,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26315,8 +26353,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "用 1 支自己的镜头和 1 张卡，按项目格式连录 5 分钟 4K 60p；",
+        "| 1 | 装 1 支自己的镜头和 1 张卡，录制 5 分钟 4K 60p | 文件完整落卡，5 分钟内 0 次停录、0 处掉帧 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -26328,7 +26369,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26373,10 +26414,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 2,
+      "numeric_chains": 9,
       "numeric_evidence": [
-        "| 1 | 装 90 厘米柔光箱，灯距人脸 1 米，功率 50% | 灯经柔光箱出光，没有裸灯直打 |",
-        "| 2 | 看影子边缘 | 1 米、50% 下有样张，边缘软硬可判断 |"
+        "1 盏 COB 灯配 1 个 90 厘米柔光箱，灯距人脸 1 米、功率从 50% 起；",
+        "| 1 | 装 1 个 90 厘米柔光箱，灯距人脸 1 米，功率 50% | 灯经柔光箱出光，0 处裸灯直打 |"
       ],
       "figures": 1,
       "captions": 3,
