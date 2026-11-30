@@ -9,13 +9,23 @@
 | Mixed Light: Keep the Two Temperatures | Single page and project file | Do not white-balance every source to white; fighting temperatures… |  |
 | Practical Light: Use the Lamp in the Frame | Single page and reviewer | Do not make the visible bulb the only key; it cannot light the fa… |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| lamp at 45 degrees and shadow landing |  |
+| whether features are cut |  |
+| 10 cm adjustment log |  |
+| white balance for two sources |  |
+| bulb down 1 stop plus 1 fill |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] The shadow falls on the background or wall and becomes part of the composition
 - [ ] Eyes and mouth are not cut by shadow and features remain readable
 - [ ] The fix moved the lamp or actor ten centimeters instead of swapping in a softbox
@@ -26,7 +36,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

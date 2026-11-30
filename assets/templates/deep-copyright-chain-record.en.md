@@ -9,13 +9,23 @@
 | Contract Scope: Price the “One More Revision” Before It Happens | Single page and project file | Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory. |  |
 | Music Licensing: Sync, Performance, and Platform Libraries | Single page and reviewer | Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory. |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| use/term/territory 3 columns |  |
+| 2 revisions plus overage |  |
+| 1-line library platform check |  |
+| 1 sole approver |  |
+| 4 deliverable values |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] Deliverables have count, duration, ratio, language
 - [ ] Revision rounds and overage rate are written
 - [ ] Acceptance standard and one approver
@@ -26,7 +36,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

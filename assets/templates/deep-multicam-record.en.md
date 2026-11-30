@@ -9,13 +9,23 @@
 | Coverage: Do Not Shoot One Angle | Single page and project file | Do not shoot the whole scene in one size; that is repetition, not… |  |
 | Blocking: Let the Body Tell the Story | Single page and reviewer | Do not pose people like a poster; a false body makes a false rela… |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| A/B/C map and distinct sizes |  |
+| shared timecode and frame alignment |  |
+| 1 clip of 10 seconds per camera |  |
+| 1 distinct information per size |  |
+| independent beat in the hand insert |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] The map shows what A, B, and C each cover with no duplicate size
 - [ ] All three angles align frame-accurately on the timeline
 - [ ] Each angle offers different information, so cuts have a reason
@@ -26,7 +36,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

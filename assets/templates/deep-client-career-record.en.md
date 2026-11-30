@@ -9,13 +9,23 @@
 | How to Get the First Client | Single page and project file | Do not say “let me win it first”; the low price becomes the new s… |  |
 | Your Quote Is Too Low | Single page and reviewer | Only the result is kept, not the condition |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 3 profile boxes with dates |  |
+| 30-second portfolio retelling |  |
+| 4 quote parts and revision count |  |
+| 2 roles on 1 sampled shot |  |
+| 6 contract terms and 1 approver |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] The client profile names industry, budget range, and cadence
 - [ ] The portfolio reads in thirty seconds
 - [ ] The showreel uses only your shots and does not inflate roles
@@ -26,7 +36,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

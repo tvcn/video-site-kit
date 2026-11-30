@@ -9,13 +9,23 @@
 | Brand Film Breakdown: Build a World in Ninety Seconds | Single page and project file | Only the result is kept, not the condition |  |
 | Corporate Video Structure: Six Beats | Single page and reviewer | A brand film is not a company profile; one selling point, one person and one remembered action beat ten departments. |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| action in the first 5 seconds |  |
+| 1 opposable claim and 1 counterexample |  |
+| evidence of 1 person and 1 action |  |
+| 1 visible ending action |  |
+| 90-second structure check |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] The claim can be opposed and a counterexample exists
 - [ ] Evidence is specific to one person and one action
 - [ ] The ending lands on an action, not a slogan
@@ -26,7 +36,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

@@ -9,13 +9,23 @@
 | Documentary Breakdown: One Person, One Event, One Change | Single page and project file | Do not treat “he agreed” as ethical clearance; he may not know wh… |  |
 | Documentary Ethics: Filming Vulnerable People | Single page and reviewer | Only the result is kept, not the condition |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| action in the first 10 seconds |  |
+| 3 items within 30 seconds |  |
+| position of 2 interview lines |  |
+| 2 same-angle frames for 1 change |  |
+| rights log matched shot by shot |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] The film has one person and one task in progress
 - [ ] Interview does not open the piece; action comes first
 - [ ] A visible change occurs, not only the subject saying so
@@ -26,7 +36,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

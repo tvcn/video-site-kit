@@ -9,13 +9,23 @@
 | Wireless Lav: Hide It, Back It Up | Single page and project file | Do not drop the transmitter in a pocket or record one track; rub … |  |
 | Boom Operator: Follow the Action, Not the Line | Single page and reviewer | Do not swing the boom on every line; the tip will enter frame and… |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 3 claps per take as sync point |  |
+| clap-slate-timecode 3 steps |  |
+| 1 backup track per person |  |
+| boom still through 1 line |  |
+| lip drift on full playback |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] Every take starts with three claps visible and audible
 - [ ] Timecode or slate notes are complete enough for post to match audio by scene
 - [ ] After sync, playback stays in lip-sync from head to tail
@@ -26,7 +36,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

@@ -1,18 +1,18 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T17:55:43+08:00",
+    "generated_at": "2026-11-30T18:05:55+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
     "template_deep_case": {
-      "zh_files": 34,
-      "en_files": 34,
-      "pairs": 34
+      "zh_files": 20,
+      "en_files": 20,
+      "pairs": 20
     },
     "numeric_chain": {
-      "zh_files": 369,
-      "en_files": 412,
-      "pairs": 422
+      "zh_files": 356,
+      "en_files": 396,
+      "pairs": 408
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -2576,14 +2576,11 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 3 | Two reviewers log 4 error types at 1 timecode | They point to the same 1 mismatch |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -2592,8 +2589,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -2635,14 +2632,11 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 3 | Check the library platform list; swap 1 track if uncovered | Track, platform and term sit on 1 line |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -2651,8 +2645,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -2667,14 +2661,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "The 1839 condition is 1 line; 1895 changes only the screening variable across 2 versions; each failure takes 3 lines with 1 year tag.",
+        "| 1 | Write 1839 medium, exposure, viewing in 1 line; ask for a retelling | The other person retells 1 line and names 1839 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -2683,8 +2675,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -2699,14 +2691,11 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Save 3 items first, check 4 items with at least 3 matching, and compare a 2nd account for the feed."
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -2715,8 +2704,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -3907,13 +3896,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "抽 3 个生成镜头核对标识，导出前后各留 1 张属性截图，审片人在 1 个统一时间点记录 4 处异常。",
+        "| 1 | 抽 3 个生成镜头，对齐角标、声明与工程元数据 | 3 个镜头各找到 1 条对应记录 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -3922,8 +3910,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -3965,13 +3953,11 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 5 | 交付物数量、时长、比例、语言 4 项入表 | 4 项各有数值，能按条款追溯 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -3980,8 +3966,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -3996,13 +3982,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "1839 条件写成 1 行，1895 只改放映条件 1 个变量做 2 版，失败写成 3 行并标注年份。",
+        "| 2 | 1895 分拍摄与售票放映，各写设备/观众 2 项条件 | 2 项条件分开，不混为 1 条 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -4011,8 +3996,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -4027,13 +4012,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "先存最早账号、原始文件、时间戳 3 项，用 4 项核对且至少 3 项一致，换第 2 个账号对照推荐。",
+        "| 1 | 存最早账号、原始文件、时间戳 3 项 | 3 项齐全，第二人能按序打开 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -4042,8 +4026,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -5200,14 +5184,11 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Open with an action in the first 5 seconds, run the film to 90 seconds, keep evidence to 1 person and 1 action, and land on 1 visible action."
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -5216,8 +5197,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -5259,14 +5240,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Show an action in the first 10 seconds, establish person, place and task within 30, and compare 2 time points for 1 visible change.",
+        "| 1 | First 10 seconds show 1 person working; 3 items clear within 30 seconds | With sound off, a viewer says who is where doing what |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -5275,8 +5254,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -7030,13 +7009,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "前 5 秒给动作，90 秒成片，证据只留 1 人 1 动作，结尾落在 1 个可见动作。",
+        "| 1 | 前 5 秒给 1 个进行中的动作，logo 移到落点 | 遮住品牌名也能说出人物想做什么 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -7045,8 +7023,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -7088,13 +7066,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "前 10 秒给动作，30 秒内交代人物地点任务，用 2 个时间点对照 1 个可见变化。",
+        "| 1 | 前 10 秒给 1 个做事的人，30 秒内交代 3 项 | 静音看前 30 秒能说出谁在哪做什么 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -7103,8 +7080,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -9106,14 +9083,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "Client profile has 3 dated boxes, portfolio runs 30 seconds, quote has 4 parts plus a revision count, contract has 6 terms and 1 approver.",
+        "| 2 | Cut 1 portfolio of 30 seconds; ask 1 person to retell | They say what you do within 30 seconds |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -9122,8 +9097,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -9165,14 +9140,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "The idea is 1 sentence, only 3 action shots are filmed, the call sheet has 1 location and the film runs 60 seconds.",
+        "| 1 | Idea in 1 sentence: who wants what, what blocks them | A third reader names 2 items: protagonist and obstacle |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -9181,8 +9154,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -11236,13 +11209,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "客户画像 3 项各带日期，作品集 30 秒，报价 4 项+修改次数，合同 6 项与 1 位验收人。",
+        "| 1 | 画像写行业、预算带、交付频率 3 项，各勾 1 个日期 | 3 项都有日期，别人能读出客户 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -11251,8 +11223,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -11294,13 +11266,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "想法压成 1 句话，只拍 3 个动作镜头，通告单 1 个地点，片长 60 秒。",
+        "| 1 | 想法压成 1 句话：谁想要什么、被什么挡住 | 第 3 人读出主角与阻碍 2 项 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -11309,8 +11280,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16097,9 +16068,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 2,
       "numeric_evidence": [
-        "Conditions: 25fps, 180-degree shutter and 50Hz fixtures; 50mm lens; actor about 3m from camera; T2.8 required for shallow depth; an external calibrated waveform monitors a Rec.709 output; the project "
+        "Conditions: 25fps, 180-degree shutter and 50Hz fixtures; 50mm lens; actor about 3m from camera; T2.8 required for shallow depth; an external calibrated waveform monitors a Rec.709 output; the project ",
+        "| 3 | T2.8 is required: opening T5.6 to T2.8 adds 2 stops | With everything else fixed, the image is 2 stops brighter than the recommendation |"
       ],
       "figures": 1,
       "captions": 3,
@@ -16214,14 +16186,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "The same walk is shot at 24mm and 50mm for 10 seconds of three steps each; focal length is the only variable",
+        "| 1 | 24mm, feet shoulder-width, 10 seconds of three steps; draw a level line on playback | Vertical drift stays within 2 percent of frame height; cadence is readable |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16230,8 +16200,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16246,14 +16216,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "The lamp starts 45 degrees behind and to the side and moves 10 cm at a time; the warm and cool sources each keep 1 frame, and the softbox is not used until shadow direction is confirmed.",
+        "| 1 | Lamp 45 degrees behind and to the side; sketch position, shoot 1 frame | Shadow lands at 1 point on the wall, not on the face |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16262,8 +16230,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16279,8 +16247,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 2 | Face-to-background ratio: the face is 1.5–2 stops brighter than the background; equal brightness flattens the person against the wall | The face is 1.5–2 stops above the background, and the back"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -16290,7 +16260,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16305,14 +16275,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "The face sits about 1 stop above middle grey; pull back 1 stop at the brightest area to test clipping; shoot 1 chart frame per setup and log ND stop with the exposure triangle.",
+        "| 1 | Grey card: face about 1 stop above middle grey, pull back 1 stop at highlights | Waveform shows the face 1 stop above middle grey; no clipped highlights or crushed shadows |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16321,8 +16289,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16364,14 +16332,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "Three cameras cover the same conversation: A wide, B reverse medium, C hand insert, synced to 1 timecode, with 1 clip of 10 seconds cut from each",
+        "| 2 | Sync 1 timecode, slate once, align 3 sources frame-accurately | No offset; any cut point matches the same instant |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16380,8 +16346,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16396,14 +16362,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "Keep 1 walkway of 1 meter clear, sandbag every stand and assign 1 spotter to high stands; the risk form is read aloud once before rolling and only one hazard is fixed at a time.",
+        "| 1 | Move stands in pairs, sandbag on landing, tape cables, keep 1 walkway of 1 meter clear | No bare cable crosses the walkway; 1 person can pass |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16412,8 +16376,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16428,14 +16392,11 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 6 | Attach clap points, timecode and 1 backup note; ask for 1 take to be synced | The next person syncs without 1 line of notes |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16444,8 +16405,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16682,9 +16643,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 3,
       "numeric_evidence": [
-        "Put the camera front-right, use an 85mm full-frame lens from about 2.5m, and start with a 60×90cm white foam board on the shadow side at chest height, about 0.6m from the face"
+        "Put the camera front-right, use an 85mm full-frame lens from about 2.5m, and start with a 60×90cm white foam board on the shadow side at chest height, about 0.6m from the face",
+        "| 3 | Calculate illuminance ratio: (4 ÷ 2)² = 4 | 4:1, with the shadow-side contribution about 2 stops lower |"
       ],
       "figures": 1,
       "captions": 3,
@@ -16738,8 +16700,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 1 | Measure upload speed; 1.5 times the target bitrate is the safe margin | Uplink is at least 1.5 times the target bitrate and the margin is recorded |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16749,7 +16713,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -17629,15 +17593,11 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
-      ],
-      "numeric_chains": 2,
+      "template_hits": [],
+      "numeric_chains": 5,
       "numeric_evidence": [
-        "| 1 | 按「24mm 和 50mm 各拍 10 秒三步；",
-        "| 2 | 做 A 版，只执行「手持：让呼吸进画面」 | 「24mm 和 50mm 各拍 10 秒三步；"
+        "同一段直线走位用 24mm 和 50mm 各拍 10 秒三步，焦距是唯一变量；",
+        "| 1 | 24mm、双脚与肩同宽拍 10 秒三步，回放画水平线 | 地平线漂移不超过画幅高的 2%，能读出步频 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -17647,7 +17607,7 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
+        "template_deep_case": true,
         "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
@@ -17663,13 +17623,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "冷暖 2 种光源各保留 1 张，柔光箱在影子方向确认前不使用。",
+        "| 1 | 灯置侧后方 45 度，画下灯位后拍 1 张 | 影子落在背景墙上 1 处，不与脸上的污点相连 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -17678,8 +17637,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17721,13 +17680,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "人脸以中灰偏上 1 档为基线，最亮处先收 1 档看是否贴顶；",
+        "| 1 | 灰卡定曝光，人脸落在中灰偏上 1 档，收 1 档看高光 | 波形上人脸在中灰偏上 1 档，高光没贴顶、暗部没死黑 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -17736,8 +17694,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17779,13 +17737,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "用 A 全景、B 反打中景、C 手部插入 3 个机位，统一时码后各剪 1 条 10 秒片段；",
+        "| 1 | 画机位图，A 全景、B 反打中景、C 手部插入 3 个景别 | 3 个机位没有 1 个重复景别，职责可辨 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -17794,8 +17751,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17810,13 +17767,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "开机前留 1 条 1 米宽过道，每个灯架压沙袋、高处安排 1 人扶；",
+        "| 4 | 开机前口头过风险表，每人复述 1 遍应急信息 | 任意组员说出医院、集合点和联系人 3 项 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -17825,8 +17781,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17841,13 +17797,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "给主要说话人留 1 条备份轨，每次只引入 1 个变量。",
+        "| 1 | 素材开头拍 3 次手，画面声音都录到 | 波形与画面各有 1 个清晰同步点 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -17856,8 +17811,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -22900,9 +22855,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 3,
       "numeric_evidence": [
-        "| 5 | Recheck 2 cameras at noon and in the afternoon | Afternoon media still has matching timecode across 2 cameras |"
+        "A director's pick must be retrievable 1 clip within 30 s, and timecode is checked at noon and again in the afternoon.",
+        "| 4 | Tag clips good or bad with scene and shot number between takes, and back them up | The director's pick is on screen 1 clip within 30 s |"
       ],
       "figures": 1,
       "captions": 3,

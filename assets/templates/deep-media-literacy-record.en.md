@@ -9,13 +9,23 @@
 | Source Check: Who Posted It First? | Single page and project file | Do not mistake the feed for the world; it reflects your watch tim… |  |
 | Algorithm Feed: Why the Same Thing Again? | Single page and reviewer | Only the result is kept, not the condition |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 3 items: earliest account, file, timestamp |  |
+| search steps for 2nd source |  |
+| 4 checks with at least 3 matching |  |
+| 2 repeat behaviours from 2nd account |  |
+| pending flags |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] The earliest account, original file, and timestamp are saved
 - [ ] Reverse image or keyframe search found a second independent source
 - [ ] At least three of four match: time, place, weather, signage
@@ -26,7 +36,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason
