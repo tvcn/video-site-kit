@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T20:06:08+08:00",
+    "generated_at": "2026-11-30T21:41:10+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 284,
-      "en_files": 320,
-      "pairs": 329
+      "zh_files": 277,
+      "en_files": 313,
+      "pairs": 322
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -23614,8 +23614,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "One gimbal, all 3 axis locks and the full 3-item build: lens, matte box and cables; level each axis once at 45 degrees for 2 seconds, then listen to the motor for 10 seconds after power-on.",
+        "| 2 | Lock tilt, set roll left/right, then tilt roll by 45 degrees for 2 seconds and release | Roll returns to the same spot in 2 checks with 0 drift |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -23625,7 +23628,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -23702,8 +23705,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "30 seconds of indoor room tone as reference, 2 pairs of headphones (consumer noise-canceling Bluetooth and closed monitoring cans), 1 listening pass on each, 2 posture changes and 1 meter cross-check.",
+        "| 1 | Record 30 seconds of on-set room tone before the shoot; keep playback at 1 fixed volume | The same room tone replays in 2 passes with no level change |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -23713,7 +23719,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -23783,8 +23789,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "1 indoor walkthrough, 2 minutes of frequency scanning with 1 clean channel logged, 2 walking steps with the transmitter at the lower back, 1 main track plus 1 separate 32-bit backup, and 2 tracks play",
+        "| 2 | Hide the transmitter at the lower back, run the cable inside clothing, walk 2 steps and make 2 checks | 0 exposed cable and 0 clothing rustle in 2 steps |"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 3,
@@ -23796,7 +23805,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -23812,8 +23821,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "1 LED panel, 1 sheet of white paper, 1 hand, 1 piece of red cloth and 1 green plant; 3 samples at fixed white balance, dimming swept from 100% to 10% in 3 steps, and 1 illuminance reading at 1 metre.",
+        "| 1 | Set the panel to 5600K and 100% and shoot the paper and the hand at fixed white balance | 2 samples share the same white balance and can be compared side by side |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -23825,7 +23837,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -23841,8 +23853,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "1 stand with 1 lamp and 1 softbox, 2 sandbags at the base of the tripod with total weight at least 2 times the lamp, 1 gentle push at full height and 1 cable loop kept clear of the walkway.",
+        "| 1 | Hang 2 sandbags at the tripod base and weigh them against the lamp in 2 checks | 2 bags are logged at the base, with 2 times the lamp weight or more |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -23854,7 +23869,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -23928,9 +23943,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 3,
       "numeric_evidence": [
-        "| 1 | Copy 1 TB from LTO to disk and time it | A measured 1 TB restore time |"
+        "1 LTO tape and 1 drive, timed while restoring 1 TB to disk; a 12 TB archive with a 2-day cycle and 2 off-site copies.",
+        "| 1 | Copy 1 TB from LTO to disk with a timer and log 1 elapsed figure | The 1 TB restore has a measured time, not an estimate |"
       ],
       "figures": 1,
       "captions": 3,
@@ -23959,8 +23975,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "1 zoom lens and 1 piece of black velvet shot in backlight by an indoor window; 1 polarizer rotated once in 2 passes at the widest setting, then 2 NDs rotated once more in 2 passes.",
+        "| 1 | Shoot black velvet in backlight at the shooting aperture | 1 bright edge outside the frame is logged in 2 frames, or 0 edges |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -23970,7 +23989,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -23986,8 +24005,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "| 1 | Record 30 minutes at 4K 25p and note temperature and warning time | 30 minutes finish with 0 stops, or 1 warning time is logged |",
+        "| 2 | Pan across a railing once and play back | Skew is read from 2 frames and described in 1 reviewable sentence against the project tolerance |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -23999,7 +24021,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -27239,8 +27261,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "每轴倾斜 45 度停 2 秒测 1 次，通电后听电机 10 秒。",
+        "| 2 | 锁俯仰调横滚左右，再把横滚倾斜 45 度停 2 秒 | 横滚回到同一位置，2 次检查 0 处偏移 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27250,7 +27275,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -27327,8 +27352,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "1 段 30 秒室内底噪作基准、2 副耳机（消费蓝牙降噪与封闭式监听）各听 1 遍，换 2 个姿势复听，对照电平表 1 次。",
+        "| 1 | 开机前录 30 秒现场底噪，回放音量固定 1 档不动 | 同一段底噪可重复播放 2 遍，音量不变 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -27338,7 +27366,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -27408,8 +27436,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "1 次室内走场，到场扫频 2 分钟记 1 个干净频点；",
+        "发射器藏后腰走 2 步，主轨之外另录 1 条 32-bit 备份，收工回放 2 条轨。"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 2,
@@ -27421,7 +27452,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -27437,8 +27468,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 10,
+      "numeric_evidence": [
+        "1 盏 LED 面板灯、1 张白纸、1 只手背、1 块红布与 1 盆绿植；",
+        "固定白平衡拍 3 张样张，调光从 100% 扫到 10% 分 3 档，测 1 米照度 1 次。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27450,7 +27484,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -27466,8 +27500,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "1 根灯架配 1 盏灯和 1 个柔光箱，三脚底部挂 2 个沙袋、总重不低于灯具 2 倍；",
+        "升到最高后轻推 1 次，电缆留 1 个防绊环。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27479,7 +27516,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -27557,9 +27594,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 5,
       "numeric_evidence": [
-        "| 1 | 从 LTO 拷 1 TB 到磁盘并计时 | 1 TB 恢复时间有实测数字 |"
+        "1 卷 LTO 磁带和 1 台驱动器，实测 1 TB 恢复到磁盘的耗时；",
+        "| 1 | 从 LTO 拷 1 TB 到磁盘并计时，记下 1 个耗时 | 1 TB 恢复耗时有实测数字，不是估算 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -27588,8 +27626,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "1 支变焦镜头和 1 块黑绒布，在室内窗边逆光拍 1 次；",
+        "最广端装 1 片偏振转 1 圈，再加到 2 片 ND 转 1 圈。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27599,7 +27640,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -27615,8 +27656,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "1 台微单在室内连录 30 分钟 4K 25p，横摇栏杆 1 次，切 4K 60p 对比 1 次视角，HDMI 与外接电源各测 1 次。",
+        "| 1 | 按 4K 25p 连录 30 分钟，记录温度与警告出现时间 | 30 分钟录满 0 次停机，或记下 1 个警告时间点 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27628,7 +27672,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
