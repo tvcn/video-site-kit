@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T21:57:02+08:00",
+    "generated_at": "2026-11-30T22:04:02+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 272,
-      "en_files": 306,
-      "pairs": 315
+      "zh_files": 265,
+      "en_files": 299,
+      "pairs": 308
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -215,7 +215,7 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 7,
       "numeric_evidence": [
         "8 shots at 24 fps, a 30-second target, a 33-second ceiling (110 percent), and 1 scratch voice pass at real speaking speed.",
         "| 1 | Record 1 scratch pass at real speed and time 8 lines | All 8 shot lengths come from 1 pass and can be checked line by line |"
@@ -535,7 +535,7 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 4,
+      "numeric_chains": 5,
       "numeric_evidence": [
         "The box figure has 3 blocks, the animatic first frame locks 10 seconds, and 2 silhouette overlays compare low-poly against blockout.",
         "| 1 | Boxes set figure and door height; mark 3 blocks and ask for naming | 3 blocks named without notes; door and figure proportions agree |"
@@ -625,7 +625,7 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 7,
       "numeric_evidence": [
         "A 30-second data film explains 3 numbers (growth 40 percent, cost down 18 percent, dwell 2 minutes), at most 3 easings, a 0.5-second hold, and 5 viewers watching 1 muted pass.",
         "| 1 | Write 3 levels: 40 percent first, 18 percent second, 2 minutes third | 3 levels each take 1 line and read in order in 1 muted pass |"
@@ -987,7 +987,7 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 5,
+      "numeric_chains": 6,
       "numeric_evidence": [
         "Rotate shoulder, elbow and knee for 10 frames each (30 frames total), fix any collapse with 1 weight set and no new bones, and keep 1 rig version.",
         "| 1 | Rotate 3 joints — shoulder, elbow and knee — for 10 frames each | 3 joints give 30 frames and each reaches 1 limit |"
@@ -2627,7 +2627,7 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 5,
+      "numeric_chains": 6,
       "numeric_evidence": [
         "1 reel of 1968 16mm family footage, 1 preserved original with 4 metadata fields, 3 parties confirming 1 deleted argument, and 1 on-screen line listing 4 change types.",
         "| 1 | Preserve 1 unprocessed original and log source, date, format and hash — 4 fields | 1 original is stored apart and all 4 metadata fields are present |"
@@ -10098,7 +10098,7 @@
       "depth": "deep",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 4,
+      "numeric_chains": 5,
       "numeric_evidence": [
         "1 sixty-second film, 3 quote tiers (basic/standard/rush), a break-even line from days × day rate plus 4 costs, a 10–20 percent risk margin, and written revision rounds and overtime fees.",
         "| 1 | Compute break-even: days × day rate, plus equipment, venue, post and tax — 4 items | 1 formula and 1 result exist with 0 omitted items |"
@@ -13481,7 +13481,7 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 2,
+      "numeric_chains": 3,
       "numeric_evidence": [
         "| 2 | Room tone crosses 1 cut; listen to ambience alone once | 0 gaps in tone across the cut |",
         "| 3 | Meter integrated loudness and true peak once each; change 1 gain | Loudness nears the platform target; true peak stays at or below -1 dB |"
@@ -19287,7 +19287,7 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 2,
+      "numeric_chains": 3,
       "numeric_evidence": [
         "2 scenes share 1 object, 2 inserts each replace 1 line, review changes 3 panels, and 1 viewer watches the card-free cut.",
         "| 1 | Find 1 shared action, object or sound across 2 scenes | Both scenes share 1 object and the cut connects |"
@@ -21737,10 +21737,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 4,
+      "numeric_chains": 6,
       "numeric_evidence": [
-        "| 1 | Pick 1 bounce action of 5 seconds as the sample; all 3 workflows use it | 3 versions use the same 1 action and are comparable |",
-        "| 2 | Make 1 version in 2D; check 3 items, layers, camera and compositing; log 1 duration | The 2D version has 1 duration and 1 blocked item |"
+        "Use the same 5-second bounce action as 1 sample and make 1 version in each of 3 workflows: 2D, 3D and stop motion; choose by the weak step, not the feature count.",
+        "| 1 | Pick 1 bounce action of 5 seconds as the sample; all 3 workflows use it | 3 versions use the same 1 action and are comparable |"
       ],
       "figures": 1,
       "captions": 3,
@@ -22901,7 +22901,7 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 7,
       "numeric_evidence": [
         "| 1 | Create 5 nodes, exposure, white balance, contrast, look, output; name each | 5 nodes have clear jobs and a readable order |",
         "| 2 | Do 3 nodes first, exposure, white balance and contrast; keep style and LUT last of 5 nodes | The tint is removed at white balance and 0 tints stay locked by the LUT |"
@@ -23584,7 +23584,7 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 3,
+      "numeric_chains": 4,
       "numeric_evidence": [
         "1 lens, 1 follow-focus unit and 1 walking assistant; mark 3 distances on the floor, 1 metre, 1.5 metres and 2 metres, run 10 pulls and require at least 8 within 5 cm.",
         "| 1 | Mark 3 distances on the floor: 1 metre, 1.5 metres and 2 metres | 3 distances have clear, checkable marks |"
@@ -23614,7 +23614,7 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 5,
+      "numeric_chains": 6,
       "numeric_evidence": [
         "One gimbal, all 3 axis locks and the full 3-item build: lens, matte box and cables; level each axis once at 45 degrees for 2 seconds, then listen to the motor for 10 seconds after power-on.",
         "| 2 | Lock tilt, set roll left/right, then tilt roll by 45 degrees for 2 seconds and release | Roll returns to the same spot in 2 checks with 0 drift |"
@@ -23789,7 +23789,7 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 5,
+      "numeric_chains": 6,
       "numeric_evidence": [
         "1 indoor walkthrough, 2 minutes of frequency scanning with 1 clean channel logged, 2 walking steps with the transmitter at the lower back, 1 main track plus 1 separate 32-bit backup, and 2 tracks play",
         "| 2 | Hide the transmitter at the lower back, run the cable inside clothing, walk 2 steps and make 2 checks | 0 exposed cable and 0 clothing rustle in 2 steps |"
@@ -23821,7 +23821,7 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 7,
       "numeric_evidence": [
         "1 LED panel, 1 sheet of white paper, 1 hand, 1 piece of red cloth and 1 green plant; 3 samples at fixed white balance, dimming swept from 100% to 10% in 3 steps, and 1 illuminance reading at 1 metre.",
         "| 1 | Set the panel to 5600K and 100% and shoot the paper and the hand at fixed white balance | 2 samples share the same white balance and can be compared side by side |"
@@ -23853,7 +23853,7 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 3,
+      "numeric_chains": 4,
       "numeric_evidence": [
         "1 stand with 1 lamp and 1 softbox, 2 sandbags at the base of the tripod with total weight at least 2 times the lamp, 1 gentle push at full height and 1 cable loop kept clear of the walkway.",
         "| 1 | Hang 2 sandbags at the tripod base and weigh them against the lamp in 2 checks | 2 bags are logged at the base, with 2 times the lamp weight or more |"
@@ -23975,7 +23975,7 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 5,
+      "numeric_chains": 6,
       "numeric_evidence": [
         "1 zoom lens and 1 piece of black velvet shot in backlight by an indoor window; 1 polarizer rotated once in 2 passes at the widest setting, then 2 NDs rotated once more in 2 passes.",
         "| 1 | Shoot black velvet in backlight at the shooting aperture | 1 bright edge outside the frame is logged in 2 frames, or 0 edges |"
@@ -24005,7 +24005,7 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 3,
+      "numeric_chains": 4,
       "numeric_evidence": [
         "| 1 | Record 30 minutes at 4K 25p and note temperature and warning time | 30 minutes finish with 0 stops, or 1 warning time is logged |",
         "| 2 | Pan across a railing once and play back | Skew is read from 2 frames and described in 1 reviewable sentence against the project tolerance |"
@@ -24125,7 +24125,7 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 7,
       "numeric_evidence": [
         "1 window and 1 lamp in a mixed scene, with CTO, CTB and ND gels; add 1/4 strength at a time, stack at most 2 layers and shoot 1 frame per step.",
         "| 1 | Label CTO, CTB and ND with 1 name and strength tag each | 3 gel types are told apart by label in 1 check, with 0 guesses by colour |"
@@ -24155,10 +24155,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 5,
+      "numeric_chains": 7,
       "numeric_evidence": [
-        "| 2 | Fill the face from 45 degrees to the side with 1 small light, leaving the background dark, and shoot 1 frame | The face has a side direction and 0 background lift in 2 checks |",
-        "| 3 | Play back 10 seconds and watch 2 things in the shadows: blocks and flicker | 0 colour blocks and 0 flicker in 10 seconds, or 1 time is logged |"
+        "1 indoor night take with 1 practical in frame at 30 percent brightness, 1 small side light for the face, a dark background, and 10 seconds of playback to inspect shadows.",
+        "| 1 | Keep the practical in frame at 30 percent brightness and shoot 1 frame | The lamp does not clip and 30 percent is logged in 1 check |"
       ],
       "figures": 1,
       "captions": 3,
@@ -24185,7 +24185,7 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 3,
+      "numeric_chains": 4,
       "numeric_evidence": [
         "1 clip with camera format and audio, 3 candidate apps cutting 1 minute each, walking through import, proxies, subtitles and export, with 4 items scored.",
         "| 2 | Cut 1 minute in each app and generate proxies | 3 apps finish 1 minute and 3 proxy times are logged |"
@@ -24242,7 +24242,7 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 4,
+      "numeric_chains": 5,
       "numeric_evidence": [
         "1 indoor table lamp, 1 dimmable bulb, 1 dimmer and 1 grey card; set the bulb to 3200K within 0.5 stop of the key, sweep 100 percent to 10 percent in 5 steps, then play back 10 seconds.",
         "| 1 | Set the bulb to 3200K and compare with the key using 1 grey card frame | The gap is within 0.5 stop in 1 check, not two different spaces |"
@@ -24761,8 +24761,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "1 rail, 1 cup of water and 1 interior dialogue playback; choose the rail by the heaviest rig, ease in, travel and ease out in 1 pass each, then dry-run once with headphones for wheel noise.",
+        "| 2 | Put the cup on the slider and ease in, travel and ease out in 1 pass each | 0 spills and 0 visible shake across 3 phases |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -24774,7 +24777,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -24790,8 +24793,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "1 COB lamp and 1 interchangeable softbox with power and camera fixed; shoot the same box at 1.5 metres and 0.8 metres, then return to 1.5 metres with a larger box for 1 more frame.",
+        "| 1 | Box at 1.5 metres with fixed power, shoot 1 frame | 1 baseline sample with a harder shadow edge and small eye light |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -24803,7 +24809,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -24819,8 +24825,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "| 2 | With the booster, same position and settings, shoot 1 frame | 2 frames compare; framing widens and exposure rises |",
+        "| 3 | Compare 2 exposures on a histogram | Gain is close to 1 stop and measurable, not a feeling |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -24832,7 +24841,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -25021,8 +25030,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "3 jam-sync cameras and 1 recorder indoors for 1 day; jam once at start, re-check after 30 minutes, compare head and tail codes at wrap, then sample 1 action for frame offset.",
+        "| 1 | Choose 1 master and jam the other 3 cameras before the shoot | 4 devices show the same timecode with 1 logged jam time |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -25032,7 +25044,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -25075,8 +25087,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "Mount body, lens, monitor and batteries for 1 weigh-in with 30 percent headroom; lock the head at working height and push 3 times, then take 1 two-second exposure at the longest focal length.",
+        "| 1 | Weigh the full rig once against the rating | 3 accessories included and 30 percent headroom remains |"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 3,
@@ -25088,7 +25103,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -25133,8 +25148,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "1 camera, 1 monitor and 1 backup drive; the director names 1 scene and take at random and retrieval must land within 30 seconds, with 3 takes sampled for marks and 1 verification run on the backup.",
+        "| 4 | Director names 1 scene and take; time the retrieval | The take plays within 30 seconds |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -25144,7 +25162,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -25189,8 +25207,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "| 1 | Film monitor and stopwatch together on a phone for 1 reading | 1 concrete end-to-end latency figure verified in 2 checks, not a \"low latency\" label |",
+        "| 4 | Add antennas and change channel at 2 dropouts, then walk again | Original dropouts are gone or reduced, with 2 passes to compare |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -25200,7 +25221,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -28441,8 +28462,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "按最重配置选轨道，慢起、匀走、缓停各 1 次，戴耳机空跑 1 遍听轮子声。",
+        "| 2 | 杯水放滑车上，慢起、匀走、缓停各 1 次 | 3 段动作水 0 处洒出，画面 0 处抖 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -28454,7 +28478,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -28470,8 +28494,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "同一箱在 1.5 米和 0.8 米各拍 1 张，再移回 1.5 米换大箱拍 1 张。",
+        "| 1 | 箱放 1.5 米，固定功率拍 1 张 | 1 张基准样张，影子边缘较硬、眼神光小 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -28483,7 +28510,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -28499,8 +28526,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "1 支全画幅定焦、1 台小画幅机身，同机位装与不装增光减焦各拍 1 张，机位与机内参数不变。",
+        "| 1 | 不装增光减焦，固定机位拍 1 张 | 1 张基准取景与曝光 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -28512,7 +28542,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -28699,8 +28729,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "3 台支持 jam sync 的机器加 1 台录音机，室内拍 1 天；",
+        "开机 jam 1 次、拍 30 分钟复对 1 次、收工对比首尾码，抽 1 个动作看帧位差。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -28710,7 +28743,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -28753,8 +28786,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "装上机身、镜头、监视器和电池称 1 次，按整机重留 30% 余量；",
+        "常用高度锁紧云台轻推 3 下，最长焦做 1 次 2 秒曝光。"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 2,
@@ -28766,7 +28802,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -28811,8 +28847,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "1 台相机、1 个监视器和 1 个备份盘，请导演随机报 1 个场次镜号，30 秒内调到对应那条；",
+        "抽 3 条查标记，备份跑 1 次校验。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -28822,7 +28861,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -28867,8 +28906,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "手机同框拍监看与秒表量 1 次延迟，带接收机走遍机位标 2 处断点。",
+        "| 1 | 手机同框拍监看画面和秒表，量 1 次延迟 | 读出 1 个具体端到端延迟，2 次读数一致，不是“低延迟”标签 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -28878,7 +28920,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
