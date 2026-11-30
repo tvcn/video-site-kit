@@ -18,6 +18,7 @@ FM = re.compile(r"^---\s*\n(.*?)\n---\s*\n", re.S)
 H2 = re.compile(r"<h2[^>]*>(.*?)</h2>", re.S | re.I)
 TAG = re.compile(r"<[^>]+>")
 CJK = re.compile(r"[\u3400-\u9fff]")
+FULLWIDTH_PUNCT = re.compile(r"[：，。；？！]")
 WORDS = re.compile(r"[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*")
 
 
@@ -97,6 +98,7 @@ def metrics(meta: dict, body: str) -> dict:
     ]
     template_hits = [phrase for phrase in template_signals if phrase in text]
     en_cjk = len(CJK.findall(text)) if meta.get("lang") == "en" else 0
+    en_fullwidth_punct = len(FULLWIDTH_PUNCT.findall(text)) if meta.get("lang") == "en" else 0
     thin = (meta.get("lang") == "zh" and zh_units < 300) or (meta.get("lang") == "en" and en_units < 180)
     return {
         "words_zh": zh_units,
@@ -114,6 +116,7 @@ def metrics(meta: dict, body: str) -> dict:
         "score": score,
         "template_hits": template_signals and template_hits,
         "en_cjk": en_cjk,
+        "en_fullwidth_punct": en_fullwidth_punct,
         "thin": thin,
     }
 
@@ -155,7 +158,7 @@ def main() -> int:
         avg = round((zh["score"] + en["score"]) / 2)
         importance = 35 if zh["type"] in {"case", "calculator", "path"} else 30 if zh["depth"] == "deep" else 20 if zh["site"] == "main" else 10
         priority_score = round((100 - avg) * 0.75 + importance)
-        if avg < 45 or zh["template_hits"] or en["en_cjk"] > 0:
+        if avg < 45 or zh["template_hits"] or en["en_cjk"] > 0 or en["en_fullwidth_punct"] > 0:
             priority = "P0"
         elif avg < 70:
             priority = "P1"
@@ -176,6 +179,7 @@ def main() -> int:
             "missing_en": [name for name, ok in en["checks"].items() if not ok],
             "template_hits": zh["template_hits"],
             "en_cjk": en["en_cjk"],
+            "en_fullwidth_punct": en["en_fullwidth_punct"],
             "duplicate_h2": zh["duplicate_h2"] + en["duplicate_h2"],
             "thin": zh["thin"] or en["thin"],
             "words_zh": zh["words_zh"],
@@ -194,13 +198,14 @@ def main() -> int:
         "score_bands": dict(Counter("0-39" if x["score_avg"] < 40 else "40-59" if x["score_avg"] < 60 else "60-79" if x["score_avg"] < 80 else "80-100" for x in output)),
         "template_pairs": sum(bool(x["template_hits"]) for x in output),
         "english_cjk_pairs": sum(x["en_cjk"] > 0 for x in output),
+        "english_fullwidth_punct_pairs": sum(x["en_fullwidth_punct"] > 0 for x in output),
         "duplicate_h2_pairs": sum(x["duplicate_h2"] > 0 for x in output),
         "thin_pairs": sum(x["thin"] for x in output),
         "note": "Heuristic inventory for prioritisation only; it does not prove editorial usefulness or replace review.",
     }
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"content-utility-{STAMP}.json").write_text(json.dumps({"summary": summary, "items": output}, ensure_ascii=False, indent=2), encoding="utf-8")
-    fields = ["translation_key", "site", "type", "slug", "priority", "priority_score", "score_zh", "score_en", "score_avg", "words_zh", "words_en", "tables_zh", "tables_en", "media_ids_zh", "media_ids_en", "template_hits", "en_cjk", "duplicate_h2", "thin", "missing_zh", "missing_en", "files"]
+    fields = ["translation_key", "site", "type", "slug", "priority", "priority_score", "score_zh", "score_en", "score_avg", "words_zh", "words_en", "tables_zh", "tables_en", "media_ids_zh", "media_ids_en", "template_hits", "en_cjk", "en_fullwidth_punct", "duplicate_h2", "thin", "missing_zh", "missing_en", "files"]
     with (OUT / f"content-utility-{STAMP}.csv").open("w", encoding="utf-8", newline="") as fh:
         writer = csv.DictWriter(fh, fieldnames=fields)
         writer.writeheader()
