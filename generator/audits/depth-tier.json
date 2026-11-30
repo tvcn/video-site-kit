@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T18:31:34+08:00",
+    "generated_at": "2026-11-30T19:22:10+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 335,
-      "en_files": 372,
-      "pairs": 386
+      "zh_files": 329,
+      "en_files": 362,
+      "pairs": 376
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -215,8 +215,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "8 shots at 24 fps, a 30-second target, a 33-second ceiling (110 percent), and 1 scratch voice pass at real speaking speed.",
+        "| 2 | Mark 8 in/out pairs on the 24 fps timeline; cut 1 line per 1 second over | 8 pairs are locked and the 30-second target holds under 33 seconds |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -226,7 +229,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -269,8 +272,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "1 action (reach for a cup), 2 principles (anticipation and ease), and 12 frames = 5 of anticipation + 3 of action + 4 of settle.",
+        "| 1 | Choose 1 action: a character reaches for 1 cup | 1 action carries 1 main principle and you can name what it solves |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -280,7 +286,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -377,8 +383,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "A box figure in 3 blocks (head, chest, pelvis), 1 locked camera and a 10-second duration, laid out on 4 cut points.",
+        "| 1 | Set 3 proportions with a box figure: 1 block each for head, chest and pelvis | 3 blocks read as a height relation in 1 screenshot |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -388,7 +397,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -464,8 +473,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "| 1 | Write 1 line of intent: not open the door, but check if anyone is inside | 1 second before the door opens a viewer can name the intent |",
+        "| 2 | Add 2 breakdowns between 4 key poses to decide how weight transfers | 4 poses plus 2 breakdowns give 6 countable poses |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -475,7 +487,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -610,8 +622,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "A 30-second data film explains 3 numbers (growth 40 percent, cost down 18 percent, dwell 2 minutes), at most 3 easings, a 0.5-second hold, and 5 viewers watching 1 muted pass.",
+        "| 1 | Write 3 levels: 40 percent first, 18 percent second, 2 minutes third | 3 levels each take 1 line and read in order in 1 muted pass |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -621,7 +636,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -969,8 +984,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "Rotate shoulder, elbow and knee for 10 frames each (30 frames total), fix any collapse with 1 weight set and no new bones, and keep 1 rig version.",
+        "| 1 | Rotate 3 joints — shoulder, elbow and knee — for 10 frames each | 3 joints give 30 frames and each reaches 1 limit |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -980,7 +998,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -1137,8 +1155,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "The same character lifts an empty and a full box in 2 versions: accelerate for 2 frames before contact, hold 2 frames after it, rebound for 3 frames, and give the full box 1 extra frame of delay.",
+        "| 1 | Shoot 2 versions of 1 character lifting an empty and a full box | 2 versions sit side by side and differ in 1 weight condition |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -1148,7 +1169,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -1338,9 +1359,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 8,
       "numeric_evidence": [
-        "| 2 | 每镜写秒数，总时长控制在目标 110% | 总时长不超过目标 110%，时间先锁死。"
+        "8 个镜头、24 fps、目标 30 秒、上限 33 秒（110%），scratch 配音按真实语速录 1 遍。",
+        "| 1 | 按真实语速录 1 遍 scratch 配音，给 8 句台词各定 1 个时长 | 8 个镜头时长都来自这 1 遍配音，逐句可核对 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -1394,9 +1416,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 8,
       "numeric_evidence": [
-        "| 2 | 只用预备和缓入缓出，画 5 帧预备、3 帧动作、4 帧缓冲 | 预备、动作、缓冲三段的帧数是写下来的，不是随手画。"
+        "1 个动作（伸手拿杯），只用 2 条原则（预备 + 缓入缓出），12 帧 = 5 帧预备 + 3 帧动作 + 4 帧缓冲。",
+        "| 1 | 选 1 个动作：角色伸手拿 1 个杯子 | 1 个动作只挂 1 条主要原则，能说出它解决什么 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -1509,9 +1532,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 8,
       "numeric_evidence": [
-        "| 2 | 先锁机位和 10 秒时长 | 机位和 10 秒时长已经锁死，有截图和参数。"
+        "盒子人 3 块（头、胸、骨盆），锁 1 个机位与 10 秒时长，按 4 个剪接点排镜。",
+        "| 1 | 用盒子人定 3 块比例：头、胸、骨盆各 1 块 | 3 块比例在 1 张截图里能读出高矮关系 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -1598,8 +1622,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "4 个关键姿势（站、伸手、拉门、迈步）加 2 个 breakdown，眼睛—头—手分 3 个到达时间，拍 1 遍手机参考。",
+        "| 1 | 写 1 句意图：不是开门，是确认房间里有没有人 | 门开前 1 秒观众能说出角色想要什么 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -1609,7 +1636,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -1744,8 +1771,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "30 秒数据片讲 3 个数字（增长 40%、成本降 18%、停留 2 分钟），缓动不超过 3 种，落定后留 0.5 秒，请 5 人静音看 1 遍。",
+        "| 1 | 写 3 层信息：第一眼 40%、第二眼 18%、第三眼 2 分钟 | 3 层各 1 句，静音 1 遍能说出顺序 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -1755,7 +1785,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -2111,8 +2141,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "肩、肘、膝 3 个关节各转 10 帧（共 30 帧），塌陷处只调 1 组权重不加骨骼，留 1 个 rig 版本号。",
+        "| 1 | 转肩、肘、膝 3 个关节，各录 10 帧 | 3 个关节共 30 帧，各到 1 次极限 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -2122,7 +2155,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -2279,9 +2312,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 8,
       "numeric_evidence": [
-        "| 2 | 接触后 2 帧停住，再 3 帧回弹 | 重物比轻物多 1 到 2 帧延迟，重量有差别。"
+        "同 1 个角色搬空箱与满箱 2 版，落地前 2 帧加速、接触后 2 帧停、3 帧回弹，满箱比空箱多 1 帧延迟。",
+        "| 1 | 同 1 个角色搬空箱与满箱 2 版，各录 1 遍 | 2 版可并排看，只差 1 个重量条件 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -2586,8 +2620,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "1 reel of 1968 16mm family footage, 1 preserved original with 4 metadata fields, 3 parties confirming 1 deleted argument, and 1 on-screen line listing 4 change types.",
+        "| 1 | Preserve 1 unprocessed original and log source, date, format and hash — 4 fields | 1 original is stored apart and all 4 metadata fields are present |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -2597,7 +2634,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -2728,8 +2765,11 @@
       "depth": "deep",
       "type": "literacy",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "| 1 | Step through 5 seconds for teeth, ears and blinks — 3 cues | 5 seconds yield 3 noted cues, each with 1 timecode |",
+        "| 3 | Look for 3 sources: original upload, the person's response and a second angle | Each of 3 sources is marked present or absent with 0 guesses |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -2739,7 +2779,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -3384,8 +3424,11 @@
       "depth": "deep",
       "type": "history",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "| 1 | Watch The Jazz Singer once and log 2 synchronized types: dialogue and song | 2 types each get 1 timecode and take visibly less time than title cards |",
+        "| 4 | Write 2 lines comparing shooting practice before and after 1927 | 2 practices each take 1 line and the technical limit enters the camera language |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -3395,7 +3438,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -3907,8 +3950,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "1 段 1968 年 16mm 家庭影像，存 1 份原件加 4 项元数据，删 1 段争吵要 3 方确认，片中 1 行说明列 4 类改动。",
+        "| 1 | 存 1 份未处理原件，写来源、日期、格式、哈希 4 项 | 原件 1 份独立存放，4 项元数据齐全 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -3918,7 +3964,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -4052,8 +4098,11 @@
       "depth": "deep",
       "type": "literacy",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "逐帧看 5 秒，查牙齿、耳朵、眨眼 3 项物理现象与背景文字、招牌、眼镜反光 3 项连贯性，再查原始来源、本人回应、第二角度 3 项证据。",
+        "| 1 | 逐帧看 5 秒，查牙齿、耳朵、眨眼 3 项 | 5 秒记下 3 项现象，各标 1 个时间码 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -4063,7 +4112,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -4716,8 +4765,11 @@
       "depth": "deep",
       "type": "history",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "看《爵士歌手》1 遍，记 2 类同步段落与 2 处字幕卡，找 1 处麦克风限制机位的画面，把 1927 年前后 2 种拍法写成 2 条。",
+        "| 1 | 看《爵士歌手》1 遍，记同步对白与歌曲 2 类段落 | 2 类同步段落各记 1 个时间码，占比明显少于字幕卡 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -4727,7 +4779,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -13162,10 +13214,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 2,
+      "numeric_chains": 3,
       "numeric_evidence": [
-        "| 1 | Pick 1 reference shot per scene; align 2 points, black and white | 2 cameras cut without a jump; both points sit in 1 range |",
-        "| 5 | Make 2 versions with and without LUT; check once with it off | Image still passes 2 checks with the LUT off |"
+        "Each scene has 1 reference shot, 2 alignment points, 2 camera versions, and 1 separate style-LUT node.",
+        "| 1 | Pick 1 reference shot per scene; align 2 points, black and white | 2 cameras cut without a jump; both points sit in 1 range |"
       ],
       "figures": 1,
       "captions": 3,

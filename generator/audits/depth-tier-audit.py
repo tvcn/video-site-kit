@@ -108,7 +108,10 @@ NUMERIC_TOKEN = re.compile(
     r"figures?|replays?|scenes?|stakes?|conditions?|transitions?|"
     r"escalations?|obstacles?|retellings?|reorders?|objects?|sounds?|"
     r"inserts?|panels?|redraws?|recuts?|cards?|comparisons?|columns?|"
-    r"proofs?|cues?|sets?)"
+    r"proofs?|cues?|sets?|breakdowns?|poses?|signals?|arrivals?|"
+    r"decisions?|references?|retellings?|intents?|easings?|rebound|"
+    r"beats?|segments?|credits?|metadata|copies|aches?|positions?|"
+    r"approvals?|restorations?|dubbing|subtitles?)"
     r"|\d+\s*[×x]\s*\d+"
     r")",
     re.I,
