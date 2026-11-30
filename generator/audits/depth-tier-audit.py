@@ -177,7 +177,7 @@ def sections(body: str) -> list[tuple[str, str]]:
 def worked_example(body: str) -> str:
     for head, chunk in sections(body):
         # 章节名变体：完整算例 / 完整例子：… / 案例 / Worked example: …
-        if head in EXAMPLE_HEADS or any(head.startswith(h) for h in ("完整例子", "完整算例", "案例", "Worked example")):
+        if head in EXAMPLE_HEADS or any(head.startswith(h) for h in ("完整例子", "完整算例", "案例", "Worked example", "Case")):
             return chunk
     return ""
 

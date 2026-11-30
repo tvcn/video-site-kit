@@ -2399,15 +2399,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3148,
-      "words_en": 1805,
+      "words_zh": 3255,
+      "words_en": 1861,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "documentary-core"
+        "documentary-core",
+        "documentary-ethics-core"
       ],
       "media_ids_en": [
-        "documentary-core"
+        "documentary-core",
+        "documentary-ethics-core"
       ],
       "files": {
         "zh": "formats/zh/documentary/documentary.md",
@@ -2564,15 +2566,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 4047,
-      "words_en": 2648,
+      "words_zh": 4217,
+      "words_en": 2749,
       "tables_zh": 7,
       "tables_en": 7,
       "media_ids_zh": [
-        "interview-structure-core"
+        "interview-structure-core",
+        "interview-questions-core"
       ],
       "media_ids_en": [
-        "interview-structure-core"
+        "interview-structure-core",
+        "interview-questions-core"
       ],
       "files": {
         "zh": "formats/zh/interview-structure.md",
@@ -2663,15 +2667,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2613,
-      "words_en": 1633,
+      "words_zh": 2732,
+      "words_en": 1691,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "product-ad-core"
+        "product-ad-core",
+        "case-brand-product-composite-core"
       ],
       "media_ids_en": [
-        "product-ad-core"
+        "product-ad-core",
+        "case-brand-product-composite-core"
       ],
       "files": {
         "zh": "formats/zh/ad/product-ad.md",
@@ -2696,15 +2702,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2657,
-      "words_en": 1698,
+      "words_zh": 2762,
+      "words_en": 1750,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "talking-head-core"
+        "talking-head-core",
+        "dialogue-core"
       ],
       "media_ids_en": [
-        "talking-head-core"
+        "talking-head-core",
+        "dialogue-core"
       ],
       "files": {
         "zh": "formats/zh/talk/talking-head.md",
@@ -2762,15 +2770,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1922,
-      "words_en": 1514,
+      "words_zh": 2037,
+      "words_en": 1599,
       "tables_zh": 2,
       "tables_en": 3,
       "media_ids_zh": [
-        "tutorial-structure-core"
+        "tutorial-structure-core",
+        "deep-course-video-core"
       ],
       "media_ids_en": [
-        "tutorial-structure-core"
+        "tutorial-structure-core",
+        "deep-course-video-core"
       ],
       "files": {
         "zh": "formats/zh/tutorial-structure.md",
@@ -2795,15 +2805,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2621,
-      "words_en": 1680,
+      "words_zh": 2728,
+      "words_en": 1735,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "vertical-drama-core"
+        "vertical-drama-core",
+        "case-short-drama-composite-core"
       ],
       "media_ids_en": [
-        "vertical-drama-core"
+        "vertical-drama-core",
+        "case-short-drama-composite-core"
       ],
       "files": {
         "zh": "formats/zh/drama/vertical-drama.md",
