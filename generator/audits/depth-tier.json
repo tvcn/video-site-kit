@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T00:26:09+08:00",
+    "generated_at": "2026-12-01T00:28:52+08:00",
     "mode": "fail",
     "files": 1014,
     "pairs": 507,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 166,
+      "zh_files": 165,
       "en_files": 199,
-      "pairs": 203
+      "pairs": 202
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -33,7 +33,7 @@
       "failing_files": 0,
       "note": "E6: linked work record must exist, be non-empty and carry page-specific fields traceable to the page body."
     },
-    "pass_files": 619,
+    "pass_files": 620,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -2659,8 +2659,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：同一盏灯下试 3 块球，粗糙度从 0.2 到 0.8，看 0.2 与 0.8 两球的高光大小差别，先定材质再贴 1 张纹理。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -2680,12 +2682,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/zh/mg-infographic.md",

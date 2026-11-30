@@ -268,7 +268,7 @@ animation.pipeline.asset-handoff,animation,article,asset-handoff,P2,10,100,100,1
 animation.3d.layout,animation,article,layout,P2,10,100,100,100,1616,1085,4,4,layout-core,layout-core,,0,0,0,False,,,animation/zh/layout.md | animation/en/layout.md
 animation.3d.lighting-3d,animation,article,lighting-3d,P2,10,100,100,100,1505,1048,4,4,lighting-3d-core,lighting-3d-core,,0,0,0,False,,,animation/zh/lighting-3d.md | animation/en/lighting-3d.md
 animation.2d.loop-cycle,animation,article,loop-cycle,P2,10,100,100,100,1294,944,3,3,loop-cycle-core,loop-cycle-core,,0,0,0,False,,,animation/zh/loop-cycle.md | animation/en/loop-cycle.md
-animation.3d.materials,animation,article,materials,P2,10,100,100,100,1669,1150,4,4,materials-core,materials-core,,0,0,0,False,,,animation/zh/materials.md | animation/en/materials.md
+animation.3d.materials,animation,article,materials,P2,10,100,100,100,1667,1150,4,4,materials-core,materials-core,,0,0,0,False,,,animation/zh/materials.md | animation/en/materials.md
 animation.motion-graphics.mg-infographic,animation,article,mg-infographic,P2,10,100,100,100,1406,897,3,3,mg-infographic-core,mg-infographic-core,,0,0,0,False,,,animation/zh/mg-infographic.md | animation/en/mg-infographic.md
 animation.motion-graphics.mg-rhythm,animation,article,mg-rhythm,P2,10,100,100,100,1523,1010,3,3,mg-rhythm-core,mg-rhythm-core,,0,0,0,False,,,animation/zh/mg-rhythm.md | animation/en/mg-rhythm.md
 animation.motion-graphics.mg-transition,animation,article,mg-transition,P2,10,100,100,100,1313,949,3,3,mg-transition-core,mg-transition-core,,0,0,0,False,,,animation/zh/mg-transition.md | animation/en/mg-transition.md
