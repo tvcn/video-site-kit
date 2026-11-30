@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T00:38:00+08:00",
+    "generated_at": "2026-12-01T00:41:43+08:00",
     "mode": "fail",
     "files": 1014,
     "pairs": 507,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 135,
-      "en_files": 169,
-      "pairs": 172
+      "zh_files": 120,
+      "en_files": 156,
+      "pairs": 157
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -33,7 +33,7 @@
       "failing_files": 0,
       "note": "E6: linked work record must exist, be non-empty and carry page-specific fields traceable to the page body."
     },
-    "pass_files": 680,
+    "pass_files": 708,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -4713,8 +4713,10 @@
       "depth": "",
       "type": "literacy",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: a clip of 47 seconds gives 10:00 and 10:07 as two time points, the original file is 1920×1080, and an authority calendar supplies 1 source independent of the uploader."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -4734,12 +4736,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "context/en/sponsorship-disclosure.md",
@@ -6530,8 +6532,11 @@
       "depth": "",
       "type": "literacy",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "条件：一段 47 秒视频声称青禾社区活动中心于 2026 年 11 月 20 日上午 10:00 开放。",
+        "复算：47 秒视频给出 10:00 与 10:07 两个时间点，原始文件为 1920×1080，再用 11 月 18 日主管部门日历补第 2 个独立来源，逐步核对画面细节。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -6551,12 +6556,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "context/zh/sponsorship-disclosure.md",
@@ -7063,8 +7068,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: fill the 6-row sheet 24 hours before the shoot, shoot the cold-store door and temperature record for 5 to 8 seconds and close on 8 to 10 seconds of room tone, and check all 6 pass lines bef"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -7084,12 +7091,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/deep-brand-film.md",
@@ -7830,8 +7837,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: fill the 6-row sheet 24 hours before the shoot, make the texture close-up last 5 to 6 seconds, and check all 6 pass lines before wrap."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -7851,12 +7860,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/food-video-breakdown.md",
@@ -8177,8 +8186,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: fill the 6-row sheet 24 hours before the show, ask the question within 15 seconds, let the guest finish the counter-view and get a reply, and check all 6 pass lines before wrap."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -8197,12 +8208,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/music-video-breakdown.md",
@@ -9585,8 +9596,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：开机前 24 小时填完 6 条通过线，第一拍写手部打开冷库门对阵温度记录，拍 5 至 8 秒，结尾留 8 至 10 秒环境声，收工前逐条核对素材。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -9606,12 +9619,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/deep-brand-film.md",
@@ -10354,8 +10367,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：开机前 24 小时填完 6 条通过线，材质近景写能看见唇纹的哑光表面，拍 5 至 6 秒，收工前逐条核对素材。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -10375,12 +10390,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/food-video-breakdown.md",
@@ -10702,8 +10717,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：开机前 24 小时填完 6 条通过线，一个问题在 15 秒内抛出，反方由另一位嘉宾讲完并回应，收工前 6 条通过线都有素材。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -10722,12 +10739,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/music-video-breakdown.md",
@@ -19794,9 +19811,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 2,
       "numeric_evidence": [
-        "| 1 | Place three points: a textured corner, a high-contrast mark, and a backup | Reprojection error at delivery size is 1–2px or less; no slide at 200% |"
+        "| 1 | Place three points: a textured corner, a high-contrast mark, and a backup | Reprojection error at delivery size is 1–2px or less; no slide at 200% |",
+        "Recompute: place 3 points on a textured corner, a high-contrast mark and a spare, keep reprojection under 2 pixels, and review the whole shot for drift."
       ],
       "figures": 1,
       "captions": 3,
@@ -21915,8 +21933,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：贴 3 个跟踪点，一个有纹理的角、一个高对比标记、一个备用，整段回放误差不超过 2 像素，遮挡段补 3 个手动关键帧。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21936,12 +21956,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/zh/versioning.md",
@@ -22757,8 +22777,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: put the face in the skin zone, keep highlights out of the red warning, change light or add ND before raising ISO, and review 30 seconds twice over 10 minutes."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -22777,12 +22799,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/en/frame-rate.md",
@@ -23152,9 +23174,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 2,
       "numeric_evidence": [
-        "| 1 | Measure upload speed; 1.5 times the target bitrate is the safe margin | Uplink is at least 1.5 times the target bitrate and the margin is recorded |"
+        "| 1 | Measure upload speed; 1.5 times the target bitrate is the safe margin | Uplink is at least 1.5 times the target bitrate and the margin is recorded |",
+        "Recompute: measure uplink at 1.5 times the target bitrate, keep 1 backup and 1 local file, check the bitrate every 10 minutes, and rehearse 1 network switch."
       ],
       "figures": 1,
       "captions": 3,
@@ -24775,8 +24798,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：人脸落在肤色区，高光避开红色警告，天空保留层次，先改光或加 ND 再升 ISO，10 分钟练习里用 30 秒素材回放 2 遍。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -24795,12 +24820,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/frame-rate.md",
@@ -25171,8 +25196,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：上行带宽先留 1.5 倍余量，主推流外留 1 路热点备份和 1 份本地录制，每 10 分钟看一次码率，彩排 1 次断网切换。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -25192,12 +25219,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/log-footage.md",
@@ -26961,8 +26988,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: give 1 note for the next take, walk half a beat slower, run 30 seconds, and spend 5 minutes reviewing only that change."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -26981,12 +27010,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/en/obstacle-escalation.md",
@@ -28812,8 +28841,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：下一条 take 只改 1 件事，走慢半拍，先按 30 秒片段给 1 条动词笔记，排练 5 分钟只回看这一处。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -28832,12 +28863,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/zh/obstacle-escalation.md",
@@ -30440,8 +30471,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: recover 2 stops in the window highlights, carry the kit for 10 minutes without imbalance, fill a card without dropped frames, and clear all 5 checks."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -30461,12 +30494,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/buy-gimbal-first.md",
@@ -30551,8 +30584,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: run a 1m breathing test, hold the lens handheld for 5 minutes, fit 77mm and 82mm filters, and clear all 5 checks before purchase."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -30571,12 +30606,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/buy-light-kit.md",
@@ -30777,8 +30812,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: move media from card to backup, run an export test of 5 minutes, verify 3 files by checksum, and switch tools if the step takes over 50% of the day."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -30798,12 +30835,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/buy-storage-cards.md",
@@ -30966,8 +31003,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: carry 2 times the real load, hold a long-lens exposure for 2 seconds, lock the head for 30 seconds without drift, and clear all 5 checks."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -30986,12 +31025,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/buy-used-gear.md",
@@ -31041,8 +31080,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: walk the full set without a dropout, survive a turn and occlusion, cover 8 hours on one battery, run 2 kits together, and clear all 5 checks."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -31062,12 +31103,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/calculators/fov.md",
@@ -34149,8 +34190,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: save as UTF-8, align captions to 1 frame, check timecodes on 3 lines, and review 30 seconds of footage within 5 minutes."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -34169,12 +34212,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/sync-multicam.md",
@@ -34185,8 +34228,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: sync timecode to 1 frame, clap a backup take, build 1 clip, and switch 3 shots from the chart so each shot can be traced back."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -34205,12 +34250,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/test-protocols.md",
@@ -35317,8 +35362,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：窗外高光可回收 2 档，肩扛 10 分钟不失衡，满卡测试不丢帧，5 项检查全过才采购。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -35338,12 +35385,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/buy-gimbal-first.md",
@@ -35430,8 +35477,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：近距推拉做 1 米测试不看呼吸，手持 5 分钟不抖，77mm 与 82mm 滤镜都能通用，5 项全过才买。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -35450,12 +35499,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/buy-light-kit.md",
@@ -35659,8 +35708,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：素材从相机卡到双备份再到校验，先做 5 分钟试导，用 3 个文件核对 checksum，超一半拍摄时间就换方案。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -35680,12 +35731,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/buy-storage-cards.md",
@@ -35848,8 +35899,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：整机承重达到真实重量 2 倍以上，最长焦 2 秒曝光锐利，云台锁紧 30 秒不下垂，5 项检查全过才采购。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -35868,12 +35921,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/buy-used-gear.md",
@@ -35924,8 +35977,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：走动测试在真实场地全程不断，遮挡转身也不断，电池覆盖 8 小时拍摄日，双套同场不串频，5 项全过才买。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -35945,12 +36000,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/calculators/fov.md",
@@ -39048,8 +39103,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：字幕存 UTF-8，1 帧对齐画面，检查 3 条字幕的时间码，用 30 秒素材在 5 分钟内回放核对。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -39068,12 +39125,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/sync-multicam.md",
@@ -39084,8 +39141,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：时间码同步后再拍手 1 次兜底，剪辑里建 1 个多机位片段，按机位图切换 3 台机位，回放能说清每个镜头来自哪台。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -39104,12 +39163,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/test-protocols.md",
