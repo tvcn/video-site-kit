@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T00:16:27+08:00",
+    "generated_at": "2026-12-01T00:20:46+08:00",
     "mode": "fail",
     "files": 1014,
     "pairs": 507,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 190,
-      "en_files": 222,
-      "pairs": 227
+      "zh_files": 175,
+      "en_files": 209,
+      "pairs": 212
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -33,7 +33,7 @@
       "failing_files": 0,
       "note": "E6: linked work record must exist, be non-empty and carry page-specific fields traceable to the page body."
     },
-    "pass_files": 572,
+    "pass_files": 600,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -1221,9 +1221,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 2,
       "numeric_evidence": [
-        "| 4 | Review at phone size; minimum type is 24px at 1080 width | The static version reads at phone width and the longest line stays in frame |"
+        "| 4 | Review at phone size; minimum type is 24px at 1080 width | The static version reads at phone width and the longest line stays in frame |",
+        "Recompute: make a still version readable at phone width, then add 6 frames of entrance moving only position and opacity; at 24 fps, review once muted and confirm the reading order and that no line ove"
       ],
       "figures": 1,
       "captions": 3,
@@ -2795,8 +2796,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "24 fps 下静音看 1 遍，信息顺序能说出且最长一行不出画。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -2816,12 +2819,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/zh/modeling.md",
@@ -6920,8 +6923,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: a brand film of 30 seconds states 1 arguable position and proves it with 1 person and 1 action; a cut of 45 seconds adds 1 counter-example but still lands on an action, not a slogan."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -6940,12 +6945,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/corporate-video-breakdown.md",
@@ -7600,8 +7605,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: split a 60-second event film into 3 parts with the result in the first 10 seconds; keep 3 highlights with room tone and state time and how to join within the final 30 seconds."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -7620,12 +7627,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/experimental-breakdown.md",
@@ -8027,8 +8034,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: in a 60-second interview shoot 30 seconds of the person working before 30 seconds seated; ask 3 questions around 1 concrete action and none about birthplace or résumé."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -8047,12 +8056,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/live-podcast-breakdown.md",
@@ -9018,8 +9027,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: a 60-second tutorial states its goal in the first 5 seconds, breaks into 3 steps with 1 observable result each, and gives a checkable acceptance before 30 seconds."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -9039,12 +9050,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/vlog-breakdown.md",
@@ -9254,8 +9265,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: a 60-second wedding film opens with 1 action in the first 10 seconds, keeps the vow intact, and closes in 15 seconds with 1 specific honest line; all 3 parts stand alone."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -9274,12 +9287,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/ad/product-ad.md",
@@ -9409,8 +9422,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：30 秒品牌片写 1 句能被反对的立场，用 1 个人和 1 个动作证明；",
+        "45 秒版多加 1 个反例，落点仍是动作不是口号。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -9429,12 +9445,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/corporate-video-breakdown.md",
@@ -10090,8 +10106,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：60 秒活动片按开场、现场、收束 3 段拆，开场 10 秒给结果；",
+        "现场 3 个亮点保留环境声，收束在 30 秒内说清时间与参加方式。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -10110,12 +10129,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/experimental-breakdown.md",
@@ -10517,8 +10536,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：60 秒访谈先在人物做事时拍 30 秒，再坐下访谈 30 秒；",
+        "问题围绕 1 个具体动作问 3 次，不问出生地与履历。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -10537,12 +10559,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/live-podcast-breakdown.md",
@@ -11515,8 +11537,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：60 秒教程开头 5 秒说清目标，拆 3 步各留 1 个可观察结果；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -11536,12 +11560,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/vlog-breakdown.md",
@@ -11751,8 +11775,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：60 秒婚礼片开场 10 秒用 1 个动作定调，仪式段完整不切誓言；",
+        "收束 15 秒留 1 句具体真话，3 段都能独立成立。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -11771,12 +11798,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/en/case-brand-product-composite.md",
@@ -12103,8 +12130,10 @@
       "depth": "",
       "type": "case",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: this MV ran in 5 passes with 3 variables locked, compared at 11:00 and 13:00 on the timeline; reuse footage only when a third person restates the task and 1 failure traces to 1 variable."
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 3,
@@ -12124,12 +12153,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/en/case-news.md",
@@ -12296,8 +12325,10 @@
       "depth": "",
       "type": "case",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: this vlog is cut to 07:30 with 3 change points and 5 review passes; only after the 3rd pass traces a failure to 1 variable is the segment reused."
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 3,
@@ -12317,12 +12348,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/en/case-wedding.md",
@@ -12678,8 +12709,10 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: switch off air conditioning, fridge and lights, record 30 seconds of silence to locate the hiss, then record 60 seconds to confirm the noise floor stays flat; keep 1 clean room-tone file se"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -12698,12 +12731,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/en/method-axis-jump.md",
@@ -12945,8 +12978,10 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: drop ISO to native, shoot 30 seconds across 3 stops to compare noise; accept 1 stop darker rather than raising ISO into colour noise, and pick 1 usable take before the real shoot."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -12965,12 +13000,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/en/method-deadline.md",
@@ -13476,8 +13511,10 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: use ND or stop down to bring highlights back into scope, shoot 30 seconds at each of 4 stops; pick 1 stop only when highlights fall below 75% and skin stays clean."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -13497,12 +13534,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/en/method-pacing-flat.md",
@@ -15034,8 +15071,10 @@
       "depth": "",
       "type": "case",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：这条 MV 分 5 次执行、锁定 3 个变量，时间线在 11:00 与 13:00 两处对照；"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 1,
@@ -15055,12 +15094,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/zh/case-news.md",
@@ -15229,8 +15268,11 @@
       "depth": "",
       "type": "case",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：这条 Vlog 按 07:30 成片拆 3 个变化点、5 次复核；",
+        "第 3 次复核把失败归因到 1 个变量后，才决定这一段是否复用。"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 1,
@@ -15250,12 +15292,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/zh/case-wedding.md",
@@ -15616,8 +15658,10 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "再录 60 秒确认降噪后底噪没有随人声起伏，1 条干净房间声单独留档。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -15636,12 +15680,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/zh/method-axis-jump.md",
@@ -15882,8 +15926,11 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：把 ISO 降到原生档，试拍 30 秒对比 3 档噪点；",
+        "画面宁可暗 1 档也不要抬 ISO 出彩噪，选 1 条能用的再正式拍。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -15902,12 +15949,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/zh/method-deadline.md",
@@ -16421,8 +16468,11 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：用 ND 或收光圈把高光压回示波器范围，试拍 4 档各 30 秒；",
+        "高光回落 75% 以内且肤色不脏，才选其中 1 档正式拍。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16442,12 +16492,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/zh/method-pacing-flat.md",
@@ -27401,8 +27451,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: list 1 state change every 30 seconds, giving a 60-second drama 2 change points, with a hook in the first 3 seconds; choose 1 of identity, money or a locked door as the first change."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27421,12 +27473,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/en/short-film-economy.md",
@@ -29248,8 +29300,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：每 30 秒列 1 个局面变化，60 秒短剧有 2 个变化点；",
+        "第 3 秒先给钩子，身份、钱或门三者选 1 个当第一处变化。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -29268,12 +29323,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/zh/short-film-economy.md",
@@ -31809,8 +31864,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: clap 3 times with the recorder also running, align within a 30-second window, and accept sync only when all 3 claps land within 1 frame in 30 seconds."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -31829,12 +31886,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/export-fail-fix.md",
@@ -31887,9 +31944,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 2,
       "numeric_evidence": [
-        "Reproduce once with this page's object: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps"
+        "Reproduce once with this page's object: 1080p at 10 to 16 Mbps, 4K at 35 to 45 Mbps",
+        "Recompute: encode 1080p at 10 to 16 Mbps, export a sample of 20 seconds and a check of 30 seconds; bulk-export only when a clip of 60 seconds stays in range and plays without artifacts."
       ],
       "figures": 2,
       "captions": 4,
@@ -34020,8 +34078,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: for each of 10 protocols change only 1 variable at a time and keep at least 2 takes per condition; log a baseline of 30 seconds and a variable clip of 10 seconds, recording failures and suc"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -34040,12 +34100,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/timecode.md",
@@ -36667,8 +36727,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：拍手 3 次且录机也录，取 30 秒窗口对齐；",
+        "30 秒内 3 次拍手都落在 1 帧以内，才算双系统同步成立。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -36687,12 +36750,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/export-fail-fix.md",
@@ -36745,8 +36808,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：1080p 用 10–16 Mbps 编码，先导 20 秒样片、再导 30 秒确认；"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 2,
@@ -36765,12 +36830,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/export-prores.md",
@@ -38889,8 +38954,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：十项协议每项一次只改 1 个变量，每个条件至少留 2 条素材；",
+        "记录 30 秒基准与 10 秒变量段，失败和成功都写进同一张表。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -38909,12 +38977,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/timecode.md",
