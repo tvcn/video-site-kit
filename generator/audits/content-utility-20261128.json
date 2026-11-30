@@ -1332,15 +1332,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2058,
-      "words_en": 1414,
+      "words_zh": 2115,
+      "words_en": 1452,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "blockout-core"
+        "blockout-core",
+        "3d-pipeline-core"
       ],
       "media_ids_en": [
-        "blockout-core"
+        "blockout-core",
+        "3d-pipeline-core"
       ],
       "files": {
         "zh": "animation/zh/blockout.md",
@@ -1715,15 +1717,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2035,
-      "words_en": 1315,
+      "words_zh": 2092,
+      "words_en": 1350,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "rigging-core"
+        "rigging-core",
+        "deep-rig-handoff-core"
       ],
       "media_ids_en": [
-        "rigging-core"
+        "rigging-core",
+        "deep-rig-handoff-core"
       ],
       "files": {
         "zh": "animation/zh/rigging.md",
@@ -2133,15 +2137,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2337,
-      "words_en": 1483,
+      "words_zh": 2397,
+      "words_en": 1519,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deepfake-core"
+        "deepfake-core",
+        "deep-ai-regulation-core"
       ],
       "media_ids_en": [
-        "deepfake-core"
+        "deepfake-core",
+        "deep-ai-regulation-core"
       ],
       "files": {
         "zh": "context/zh/deepfake.md",
@@ -2411,15 +2417,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2363,
-      "words_en": 1607,
+      "words_zh": 2424,
+      "words_en": 1645,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-real-estate-video-core"
+        "deep-real-estate-video-core",
+        "real-estate-video-structure-core"
       ],
       "media_ids_en": [
-        "deep-real-estate-video-core"
+        "deep-real-estate-video-core",
+        "real-estate-video-structure-core"
       ],
       "files": {
         "zh": "formats/zh/deep-real-estate-video.md",
@@ -2580,15 +2588,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2450,
-      "words_en": 1587,
+      "words_zh": 2501,
+      "words_en": 1624,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "fashion-beauty-video-breakdown-core"
+        "fashion-beauty-video-breakdown-core",
+        "fashion-beauty-video-structure-core"
       ],
       "media_ids_en": [
-        "fashion-beauty-video-breakdown-core"
+        "fashion-beauty-video-breakdown-core",
+        "fashion-beauty-video-structure-core"
       ],
       "files": {
         "zh": "formats/zh/fashion-beauty-video-breakdown.md",
@@ -2613,15 +2623,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2370,
-      "words_en": 1552,
+      "words_zh": 2428,
+      "words_en": 1592,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "food-video-breakdown-core"
+        "food-video-breakdown-core",
+        "food-video-structure-core"
       ],
       "media_ids_en": [
-        "food-video-breakdown-core"
+        "food-video-breakdown-core",
+        "food-video-structure-core"
       ],
       "files": {
         "zh": "formats/zh/food-video-breakdown.md",
@@ -2817,15 +2829,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2856,
-      "words_en": 1812,
+      "words_zh": 2911,
+      "words_en": 1849,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "thumbnail-core"
+        "thumbnail-core",
+        "method-thumbnail-weak-core"
       ],
       "media_ids_en": [
-        "thumbnail-core"
+        "thumbnail-core",
+        "method-thumbnail-weak-core"
       ],
       "files": {
         "zh": "formats/zh/publish/thumbnail.md",
@@ -3336,15 +3350,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2757,
-      "words_en": 2148,
+      "words_zh": 2820,
+      "words_en": 2187,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "method-quote-low-core"
+        "method-quote-low-core",
+        "budget-quote-core"
       ],
       "media_ids_en": [
-        "method-quote-low-core"
+        "method-quote-low-core",
+        "budget-quote-core"
       ],
       "files": {
         "zh": "main/zh/method-quote-low.md",
@@ -3929,15 +3945,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2131,
-      "words_en": 1480,
+      "words_zh": 2192,
+      "words_en": 1514,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "project-structure-core"
+        "project-structure-core",
+        "deep-asset-management-core"
       ],
       "media_ids_en": [
-        "project-structure-core"
+        "project-structure-core",
+        "deep-asset-management-core"
       ],
       "files": {
         "zh": "post/zh/project-structure.md",
@@ -4032,15 +4050,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2186,
-      "words_en": 1548,
+      "words_zh": 2239,
+      "words_en": 1581,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "versioning-core"
+        "versioning-core",
+        "deep-asset-management-core"
       ],
       "media_ids_en": [
-        "versioning-core"
+        "versioning-core",
+        "deep-asset-management-core"
       ],
       "files": {
         "zh": "post/zh/versioning.md",
@@ -4450,15 +4470,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2060,
-      "words_en": 1379,
+      "words_zh": 2123,
+      "words_en": 1412,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-sound-rig-core"
+        "deep-sound-rig-core",
+        "deep-location-sound-chain-core"
       ],
       "media_ids_en": [
-        "deep-sound-rig-core"
+        "deep-sound-rig-core",
+        "deep-location-sound-chain-core"
       ],
       "files": {
         "zh": "shoot/zh/deep-sound-rig.md",
@@ -4483,15 +4505,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2094,
-      "words_en": 1493,
+      "words_zh": 2151,
+      "words_en": 1526,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "dual-system-sound-core"
+        "dual-system-sound-core",
+        "deep-sound-rig-core"
       ],
       "media_ids_en": [
-        "dual-system-sound-core"
+        "dual-system-sound-core",
+        "deep-sound-rig-core"
       ],
       "files": {
         "zh": "shoot/zh/dual-system-sound.md",
@@ -4551,15 +4575,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2204,
-      "words_en": 1539,
+      "words_zh": 2260,
+      "words_en": 1578,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "lighting-style-core"
+        "lighting-style-core",
+        "nd-gel-core"
       ],
       "media_ids_en": [
-        "lighting-style-core"
+        "lighting-style-core",
+        "nd-gel-core"
       ],
       "files": {
         "zh": "shoot/zh/lighting-style.md",
@@ -4759,15 +4785,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2101,
-      "words_en": 1404,
+      "words_zh": 2151,
+      "words_en": 1435,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "stabilizer-core"
+        "stabilizer-core",
+        "deep-camera-move-core"
       ],
       "media_ids_en": [
-        "stabilizer-core"
+        "stabilizer-core",
+        "deep-camera-move-core"
       ],
       "files": {
         "zh": "shoot/zh/stabilizer.md",
@@ -4862,15 +4890,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2178,
-      "words_en": 1524,
+      "words_zh": 2231,
+      "words_en": 1559,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "wireless-lav-core"
+        "wireless-lav-core",
+        "buy-wireless-lav-core"
       ],
       "media_ids_en": [
-        "wireless-lav-core"
+        "wireless-lav-core",
+        "buy-wireless-lav-core"
       ],
       "files": {
         "zh": "shoot/zh/wireless-lav.md",
@@ -5210,15 +5240,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2216,
-      "words_en": 1506,
+      "words_zh": 2274,
+      "words_en": 1546,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "ending-choice-core"
+        "ending-choice-core",
+        "voice-over-core"
       ],
       "media_ids_en": [
-        "ending-choice-core"
+        "ending-choice-core",
+        "voice-over-core"
       ],
       "files": {
         "zh": "story/zh/ending-choice.md",
@@ -5383,15 +5415,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2341,
-      "words_en": 1652,
+      "words_zh": 2405,
+      "words_en": 1693,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "script-format-core"
+        "script-format-core",
+        "deep-short-drama-core"
       ],
       "media_ids_en": [
-        "script-format-core"
+        "script-format-core",
+        "deep-short-drama-core"
       ],
       "files": {
         "zh": "story/zh/script-format.md",
@@ -5556,15 +5590,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2361,
-      "words_en": 1620,
+      "words_zh": 2426,
+      "words_en": 1659,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "ai-audio-tool-core"
+        "ai-audio-tool-core",
+        "music-license-core"
       ],
       "media_ids_en": [
-        "ai-audio-tool-core"
+        "ai-audio-tool-core",
+        "music-license-core"
       ],
       "files": {
         "zh": "tools/zh/ai-audio-tool.md",
@@ -6279,15 +6315,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2109,
-      "words_en": 1397,
+      "words_zh": 2172,
+      "words_en": 1438,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-location-sound-chain-core"
+        "deep-location-sound-chain-core",
+        "field-recorder-core"
       ],
       "media_ids_en": [
-        "deep-location-sound-chain-core"
+        "deep-location-sound-chain-core",
+        "field-recorder-core"
       ],
       "files": {
         "zh": "tools/zh/deep-location-sound-chain.md",
@@ -6312,15 +6350,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2021,
-      "words_en": 1345,
+      "words_zh": 2083,
+      "words_en": 1388,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-one-light-kit-core"
+        "deep-one-light-kit-core",
+        "reflector-core"
       ],
       "media_ids_en": [
-        "deep-one-light-kit-core"
+        "deep-one-light-kit-core",
+        "reflector-core"
       ],
       "files": {
         "zh": "tools/zh/deep-one-light-kit.md",
@@ -6553,15 +6593,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1853,
-      "words_en": 1311,
+      "words_zh": 1907,
+      "words_en": 1351,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "fluid-head-core"
+        "fluid-head-core",
+        "buy-tripod-fluid-core"
       ],
       "media_ids_en": [
-        "fluid-head-core"
+        "fluid-head-core",
+        "buy-tripod-fluid-core"
       ],
       "files": {
         "zh": "tools/zh/fluid-head.md",
@@ -6893,15 +6935,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1967,
-      "words_en": 1346,
+      "words_zh": 2034,
+      "words_en": 1388,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "mirrorless-video-core"
+        "mirrorless-video-core",
+        "dslr-video-core"
       ],
       "media_ids_en": [
-        "mirrorless-video-core"
+        "mirrorless-video-core",
+        "dslr-video-core"
       ],
       "files": {
         "zh": "tools/zh/mirrorless-video.md",
@@ -7233,15 +7277,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1854,
-      "words_en": 1330,
+      "words_zh": 1918,
+      "words_en": 1374,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "slider-core"
+        "slider-core",
+        "buy-tripod-fluid-core"
       ],
       "media_ids_en": [
-        "slider-core"
+        "slider-core",
+        "buy-tripod-fluid-core"
       ],
       "files": {
         "zh": "tools/zh/slider.md",
@@ -7299,15 +7345,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2235,
-      "words_en": 1394,
+      "words_zh": 2297,
+      "words_en": 1439,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "speedbooster-core"
+        "speedbooster-core",
+        "buy-lens-first-core"
       ],
       "media_ids_en": [
-        "speedbooster-core"
+        "speedbooster-core",
+        "buy-lens-first-core"
       ],
       "files": {
         "zh": "tools/zh/speedbooster.md",
@@ -7468,15 +7516,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2363,
-      "words_en": 1464,
+      "words_zh": 2433,
+      "words_en": 1509,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "wireless-video-core"
+        "wireless-video-core",
+        "buy-wireless-lav-core"
       ],
       "media_ids_en": [
-        "wireless-video-core"
+        "wireless-video-core",
+        "buy-wireless-lav-core"
       ],
       "files": {
         "zh": "tools/zh/wireless-video.md",

@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T23:38:32+08:00",
+    "generated_at": "2026-11-30T23:46:15+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -16,19 +16,19 @@
     },
     "figure_sequence": {
       "scoped_files": 404,
-      "failing_files": 80
+      "failing_files": 30
     },
     "link_paths": {
       "files": 0,
       "pairs": 0,
-      "body_links_total": 5316,
+      "body_links_total": 5366,
       "template_download_links": 1007
     },
     "generic_caption_tail": {
       "files": 0,
       "note": "Extra observation, not part of the four E0 checks. Reserved for E4."
     },
-    "pass_files": 462,
+    "pass_files": 512,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -433,12 +433,12 @@
         "A box figure in 3 blocks (head, chest, pelvis), 1 locked camera and a 10-second duration, laid out on 4 cut points.",
         "| 1 | Set 3 proportions with a box figure: 1 block each for head, chest and pelvis | 3 blocks read as a height relation in 1 screenshot |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -447,11 +447,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/en/deep-2d-layer-depth.md",
@@ -1110,12 +1110,12 @@
         "Rotate shoulder, elbow and knee for 10 frames each (30 frames total), fix any collapse with 1 weight set and no new bones, and keep 1 rig version.",
         "| 1 | Rotate 3 joints — shoulder, elbow and knee — for 10 frames each | 3 joints give 30 frames and each reaches 1 limit |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "lateral",
         "upstream"
@@ -1123,11 +1123,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/en/run-cycle.md",
@@ -1727,12 +1727,12 @@
         "盒子人 3 块（头、胸、骨盆），锁 1 个机位与 10 秒时长，按 4 个剪接点排镜。",
         "| 1 | 用盒子人定 3 块比例：头、胸、骨盆各 1 块 | 3 块比例在 1 张截图里能读出高矮关系 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -1741,11 +1741,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/zh/deep-2d-layer-depth.md",
@@ -2412,12 +2412,12 @@
         "肩、肘、膝 3 个关节各转 10 帧（共 30 帧），塌陷处只调 1 组权重不加骨骼，留 1 个 rig 版本号。",
         "| 1 | 转肩、肘、膝 3 个关节，各录 10 帧 | 3 个关节共 30 帧，各到 1 次极限 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "lateral",
         "upstream"
@@ -2425,11 +2425,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/zh/run-cycle.md",
@@ -3111,12 +3111,12 @@
         "| 1 | Step through 5 seconds for teeth, ears and blinks — 3 cues | 5 seconds yield 3 noted cues, each with 1 timecode |",
         "| 3 | Look for 3 sources: original upload, the person's response and a second angle | Each of 3 sources is marked present or absent with 0 guesses |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 0,
-      "body_links": 6,
+      "body_links": 7,
       "path_layers": [
         "downstream",
         "lateral",
@@ -3125,11 +3125,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "context/en/digital-cinema.md",
@@ -4610,12 +4610,12 @@
         "逐帧看 5 秒，查牙齿、耳朵、眨眼 3 项物理现象与背景文字、招牌、眼镜反光 3 项连贯性，再查原始来源、本人回应、第二角度 3 项证据。",
         "| 1 | 逐帧看 5 秒，查牙齿、耳朵、眨眼 3 项 | 5 秒记下 3 项现象，各标 1 个时间码 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 6,
+      "body_links": 7,
       "path_layers": [
         "downstream",
         "lateral",
@@ -4624,11 +4624,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "context/zh/digital-cinema.md",
@@ -6037,12 +6037,12 @@
         "| 3 | Follow the walker with a stabilizer at walking speed, 1 pass per space | 5 spaces each hold 1 use action: sit, switch on a light, set a bag down, boil water |",
         "Failure contrast: if step 3 sweeps every room in 3 seconds with no people, the viewer only remembers \"big.\" Give each space 1 real use action and 1 pass, and add 1 person or furniture piece for scale;"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 4,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -6051,11 +6051,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/deep-short-drama.md",
@@ -6401,12 +6401,12 @@
         "A 40-second matte lipstick film in six beats: 00:00-00:06 material, 00:06-00:14 action, 00:14-00:22 product, 00:22-00:28 light, 00:28-00:34 evidence, 00:34-00:40 close; previewed on MacBook Pro M1 / i",
         "| 1 | 00:00-00:06 material close-up: lip texture and matte surface in one frame | 1 visible lip texture in 6 seconds, not a \"matte\" subtitle |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 4,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -6415,11 +6415,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/fashion-beauty-video-structure.md",
@@ -6497,12 +6497,12 @@
         "A 75-second beef noodle film in six beats: 00:00-00:08 ingredient, 00:08-00:20 hand, 00:20-00:35 heat, 00:35-00:50 change, 00:50-01:05 eating, 01:05-01:15 aftertaste; previewed on MacBook Pro M1 / iPh",
         "| 1 | 00:00-00:08 ingredient close-up: noodle cross-section and steam | 1 cross-section and 1 steam detail visible in 8 seconds |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 4,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -6511,11 +6511,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/food-video-structure.md",
@@ -7039,12 +7039,12 @@
         "The master is 1280×720, subject bounds x=470-810 and y=140-580, or 340×440 pixels",
         "| 1 | Scale the master to 200 wide: 200÷1280=0.15625 | Proof is 200×112.5 pixels with 1 line recording the rounding rule |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -7053,11 +7053,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/real-estate-video-breakdown.md",
@@ -8106,12 +8106,12 @@
         "第 1 镜用 24–28mm，每个空间 1 个使用动作，结尾落在餐桌；",
         "| 1 | 画 1 条动线并按真实居住顺序走 1 遍 | 观众看 1 遍能复述 5 个空间的顺序，不按房间编号 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 4,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8120,11 +8120,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/deep-short-drama.md",
@@ -8470,12 +8470,12 @@
         "1 支哑光唇膏 40 秒短片，六拍时间码 00:00–00:06 材质、00:06–00:14 动作、00:14–00:22 产品、00:22–00:28 光线、00:28–00:34 证据、00:34–00:40 收尾；",
         "| 1 | 00:00–00:06 材质近景：唇纹与哑光表面同框 | 6 秒里 1 处唇纹可见，不靠字幕写“哑光” |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8484,11 +8484,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/fashion-beauty-video-structure.md",
@@ -8566,12 +8566,12 @@
         "1 碗牛肉面 75 秒短片，六拍 00:00–00:08 食材、00:08–00:20 手、00:20–00:35 热、00:35–00:50 变化、00:50–01:05 入口、01:05–01:15 余味；",
         "| 1 | 00:00–00:08 食材近景：面条断面与汤面热气同框 | 8 秒里 1 处断面与 1 处热气可见 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8580,11 +8580,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/food-video-structure.md",
@@ -9108,12 +9108,12 @@
         "母版 1280×720，主体边界 x=470–810、y=140–580，即 340×440 像素；",
         "| 1 | 母版缩到 200 宽：200÷1280=0.15625 | 小样 200×112.5 像素，取整方式记录 1 行 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9122,11 +9122,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/real-estate-video-breakdown.md",
@@ -11359,12 +11359,12 @@
         "1 sixty-second film, 3 quote tiers (basic/standard/rush), a break-even line from days × day rate plus 4 costs, a 10–20 percent risk margin, and written revision rounds and overtime fees.",
         "| 1 | Compute break-even: days × day rate, plus equipment, venue, post and tax — 4 items | 1 formula and 1 result exist with 0 omitted items |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 6,
+      "body_links": 7,
       "path_layers": [
         "lateral",
         "upstream"
@@ -11372,11 +11372,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/en/method-scene-boring.md",
@@ -13812,12 +13812,12 @@
         "1 条 60 秒片、3 档报价（基础/标准/加急）、保本线按天数乘日费加 4 项成本、风险 10%–20%、修改轮次与超时费写明。",
         "| 1 | 算保本价：天数 × 日费，加设备、场地、后期、税 4 项 | 保本价有 1 个算式与 1 个结果，0 项漏算 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 6,
+      "body_links": 7,
       "path_layers": [
         "lateral",
         "upstream"
@@ -13825,11 +13825,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/zh/method-scene-boring.md",
@@ -15915,12 +15915,12 @@
         "| 1 | Create 4 root folders: 01_media, 02_project, 03_exports, 04_docs | 4 folders present with 0 loose files at the root |",
         "| 2 | Sort media by 2 dates and 3 scenes and name files date_scene_shot_version | 5 filenames sort cleanly with 0 files called final |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 0,
-      "body_links": 6,
+      "body_links": 7,
       "path_layers": [
         "lateral",
         "upstream"
@@ -15928,11 +15928,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/en/proxy-cache.md",
@@ -16362,12 +16362,12 @@
         "| 3 | Write 3 log rows: what changed, why, and who approved it | 3 rows answer 3 questions with 0 rows saying only optimized |",
         "| 5 | Pick v1 and v3 and name 3 differences | 3 differences trace to the log with 0 answers from memory |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 6,
+      "body_links": 7,
       "path_layers": [
         "downstream",
         "lateral"
@@ -16375,11 +16375,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/en/vfx/vfx-composite.md",
@@ -17652,12 +17652,12 @@
         "条件：1 个项目、4 个根文件夹、5 个可排序文件名、当天 3 份备份、2 人交接 5 分钟找到原素材与最新工程的复合演练，不是客户案例。",
         "| 1 | 根目录建 4 个文件夹：01_media、02_project、03_exports、04_docs | 4 个文件夹齐全，根目录 0 个散落素材 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 6,
+      "body_links": 7,
       "path_layers": [
         "lateral",
         "upstream"
@@ -17665,11 +17665,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/zh/proxy-cache.md",
@@ -18101,12 +18101,12 @@
         "条件：一段 60 秒 web 片输出 v1、v2、v3 共 3 版、3 行改动表、工作目录只留 v3 与 v2、v1 归档的复合演练，不是客户案例。",
         "| 1 | 第一次输出就命名 20261122_web_60s_v1，不用“最终” | 1 个文件名含日期、平台、时长、版本 4 个字段 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 6,
+      "body_links": 7,
       "path_layers": [
         "downstream",
         "lateral"
@@ -18114,11 +18114,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/zh/vfx/vfx-composite.md",
@@ -18694,12 +18694,12 @@
         "| 2 | New setup: clap, slate, timecode in 3 steps | Slate words are readable; 2 items, scene and timecode, are findable |",
         "| 6 | Attach clap points, timecode and 1 backup note; ask for 1 take to be synced | The next person syncs without 1 line of notes |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 6,
+      "body_links": 7,
       "path_layers": [
         "downstream",
         "lateral",
@@ -18708,11 +18708,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/en/dual-system-sound.md",
@@ -18728,12 +18728,12 @@
         "Conditions: a composite drill of 2 cameras and 1 recorder at 48 kHz / 24 bit WAV, 3 claps, 0 frames of timecode difference and 3 lip-sync checks across a 30-minute take, not a client case.",
         "| 3 | Clap 3 times at the head of every take for both camera and recorder | 3 claps visible and audible with 0 takes missing a mark |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -18742,11 +18742,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/en/false-color.md",
@@ -19019,12 +19019,12 @@
         "Conditions: a composite drill of 3 references reduced to 1, 1 key direction, 3 intensities 1 stop apart, 1 bounce board and 1 re-shoot from a second camera, not a client case.",
         "| 1 | Choose 1 of 3 references and mark light direction, shadow hardness and face level | 1 reference and 3 marks with 0 choices made by colour |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -19033,11 +19033,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/en/live-encoding.md",
@@ -19692,12 +19692,12 @@
         "| 2 | Walk 20 metres empty with bent knees and heel-first steps | 1 twenty-metre empty walk with 0 changes in stride |",
         "| 4 | Turn once at the end of 20 metres using the feet, not the waist | 1 turn with 0 head whip or lateral snap |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -19706,11 +19706,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/en/waveform.md",
@@ -19759,12 +19759,12 @@
         "| 5 | Walk the actor through the whole set once, then listen for 30 seconds | 1 full lap with 0 dropouts or static |",
         "Final decision: 10-centimetre hide, 2 tracks, 0 dropouts over 1 full lap and 0 rub or static in 30 seconds; the transmitter never goes in a pocket."
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -19773,11 +19773,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/blocking.md",
@@ -20320,12 +20320,12 @@
         "给主要说话人留 1 条备份轨，每次只引入 1 个变量。",
         "| 1 | 素材开头拍 3 次手，画面声音都录到 | 波形与画面各有 1 个清晰同步点 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 4,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 6,
+      "body_links": 7,
       "path_layers": [
         "downstream",
         "lateral",
@@ -20334,11 +20334,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/dual-system-sound.md",
@@ -20354,12 +20354,12 @@
         "条件：2 台摄影机 + 1 台录音机、48 kHz / 24 bit WAV、3 次拍手、时间码差 0 帧、1 条 30 分钟素材抽查 3 处的复合演练，不是客户案例。",
         "| 1 | 录音机设 48 kHz / 24 bit，保留原始 WAV | 2 个参数正确，0 处现场降噪或压缩 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -20368,11 +20368,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/false-color.md",
@@ -20645,12 +20645,12 @@
         "条件：3 张参考图选 1 张、1 个主光方向、3 档强度各差 1 档、1 块反光板、换 1 个机位复拍 1 张的复合演练，不是客户案例。",
         "| 1 | 从 3 张参考图里选 1 张，标出光向、影子硬度与脸亮多少 | 1 张参考、3 个标注，0 处靠色调挑图 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -20659,11 +20659,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/live-encoding.md",
@@ -21318,12 +21318,12 @@
         "条件：20 米空走 + 20 米带机走、2 次节奏对照、1 次脚步转弯、3 段回放（直线/转弯/终点）的复合演练，不是客户案例。",
         "| 1 | 先做相机校正与稳定，最后做构图微调 | 3 步顺序写进场记，0 处先裁再稳 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -21332,11 +21332,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "shoot/zh/waveform.md",
@@ -21385,12 +21385,12 @@
         "条件：1 个干净频道、咪头领口下 10 厘米、发射器后腰、2 条录音轨、全场走 1 圈 + 30 秒监听、2 块备用电池的复合演练，不是客户案例。",
         "| 1 | 开拍前扫频，选 1 个干净频道 | 1 个频道，0 处与其他无线设备撞频 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral",
@@ -21399,11 +21399,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/en/actor-adjustment.md",
@@ -21956,12 +21956,12 @@
         "Conditions: a composite drill of a 15-second ending, 2 shots (action plus reaction), A/B versions differing by 10 seconds and 3 viewers watching once each, not a client case.",
         "| 2 | Keep 1 reaction shot lasting 3 seconds | 2 shots total 15 seconds with 0 second twist |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 6,
+      "body_links": 7,
       "path_layers": [
         "downstream",
         "lateral"
@@ -21969,11 +21969,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/en/ensemble-scene.md",
@@ -22586,12 +22586,12 @@
         "Conditions: a composite drill of 3 scenes with 3 header fields each, action blocks under 4 lines, 3 capitalised first names, 3 sound cues and 1 read by each of camera, sound and edit, not a client cas",
         "| 2 | Keep action blocks under 4 lines and capitalise first appearances | 3 action blocks under 4 lines with 3 names capitalised |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral"
@@ -22599,11 +22599,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/en/sequence-board.md",
@@ -23473,12 +23473,12 @@
         "条件：1 个 15 秒结尾、2 个镜头（动作 + 反应）、A/B 两版相差 10 秒、3 位观众各看 1 遍的复合演练，不是客户案例。",
         "| 1 | 最后一个镜头拍选择后的动作：放下钥匙 | 1 个动作，0 句解释旁白 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 6,
+      "body_links": 7,
       "path_layers": [
         "downstream",
         "lateral"
@@ -23486,11 +23486,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/zh/ensemble-scene.md",
@@ -24107,12 +24107,12 @@
         "条件：3 场剧本、每场 3 个字段、动作段落 ≤4 行、3 个人名首次大写、3 个声音提示、摄影/录音/剪辑各读 1 遍的复合演练，不是客户案例。",
         "| 1 | 每场开头写清内/外景、地点、时间，场号连续 | 3 场各 3 个字段，0 处缺项 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral"
@@ -24120,11 +24120,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/zh/sequence-board.md",
@@ -24457,24 +24457,25 @@
         "Use 1 script of 30 seconds with 2 languages, 1 number, 1 name and 1 emotional line; check 3 listening items (sibilance, phrasing, tails) and read 2 license layers (clone scope, output ownership).",
         "| 1 | Write 1 script of 30 seconds with 2 languages, 1 number, 1 name and 1 emotional line | 5 content types have 1 checkable object each |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 5,
       "path_layers": [
         "downstream",
-        "lateral"
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/ai-video-tool.md",
@@ -26048,12 +26049,12 @@
         "One repeated line is recorded at 1 m, 2 m and 3 m; quiet peaks are set near -12 dB and the site is scanned for 2 min",
         "| 3 | Record the same line at 1 m, 2 m and 3 m | You can name the distance where ambience takes over; shots beyond 2 m get a lav or boompole |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral"
@@ -26061,11 +26062,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/deep-one-light-kit.md",
@@ -26081,12 +26082,12 @@
         "The light stays at 45 degrees and one metre from the face; the same softbox shoots once at 0.8 m and once at 1.5 m, with white reflector first and gold second.",
         "| 3 | Shoot the same softbox at 0.8 m and 1.5 m | The closer frame has softer shadow edges and a larger catchlight; distance is the only difference |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral"
@@ -26094,11 +26095,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/deep-post-workstation.md",
@@ -26504,12 +26505,12 @@
         "1 fluid head with the full camera build, run 3 seconds of start, 5 seconds of pan and 3 seconds of stop (3-5-3), then check the playback for a jerk.",
         "| 1 | Fit 3 items, lens, matte box and monitor; confirm load and balance point | Under full weight the head drops 0 times when released |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 4,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 5,
       "path_layers": [
         "downstream",
         "lateral"
@@ -26517,11 +26518,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/follow-focus-practice.md",
@@ -27016,12 +27017,12 @@
         "| 1 | Record 30 minutes at 4K 25p and note temperature and warning time | 30 minutes finish with 0 stops, or 1 warning time is logged |",
         "| 2 | Pan across a railing once and play back | Skew is read from 2 frames and described in 1 reviewable sentence against the project tolerance |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 5,
       "path_layers": [
         "downstream",
         "lateral",
@@ -27030,11 +27031,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/nas.md",
@@ -27840,12 +27841,12 @@
         "1 rail, 1 cup of water and 1 interior dialogue playback; choose the rail by the heaviest rig, ease in, travel and ease out in 1 pass each, then dry-run once with headphones for wheel noise.",
         "| 2 | Put the cup on the slider and ease in, travel and ease out in 1 pass each | 0 spills and 0 visible shake across 3 phases |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 5,
       "path_layers": [
         "downstream",
         "lateral"
@@ -27853,11 +27854,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/softbox.md",
@@ -27907,12 +27908,12 @@
         "| 2 | With the booster, same position and settings, shoot 1 frame | 2 frames compare; framing widens and exposure rises |",
         "| 3 | Compare 2 exposures on a histogram | Gain is close to 1 stop and measurable, not a feeling |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 5,
       "path_layers": [
         "downstream",
         "lateral",
@@ -27921,11 +27922,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/ssd-raid.md",
@@ -28319,12 +28320,12 @@
         "| 1 | Film monitor and stopwatch together on a phone for 1 reading | 1 concrete end-to-end latency figure verified in 2 checks, not a \"low latency\" label |",
         "| 4 | Add antennas and change channel at 2 dropouts, then walk again | Original dropouts are gone or reduced, with 2 passes to compare |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 4,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 3,
+      "body_links": 4,
       "path_layers": [
         "downstream",
         "lateral",
@@ -28333,11 +28334,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/workflow/first-shoot-day.md",
@@ -28451,24 +28452,25 @@
         "用 1 条 30 秒自写稿，含中文、英文、数字、人名和 1 句情绪句；",
         "逐项听齿音、断句、尾音 3 项，授权读到克隆范围与输出归属 2 层。"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 5,
       "path_layers": [
         "downstream",
-        "lateral"
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/ai-video-tool.md",
@@ -30047,12 +30049,12 @@
         "对象是一句重复台词，分别在 1 米、2 米、3 米录制；",
         "小声峰值按 −12 dB 设置，到场扫频 2 分钟。"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 4,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral"
@@ -30060,11 +30062,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/deep-one-light-kit.md",
@@ -30080,12 +30082,12 @@
         "灯位固定在 45 度、距脸 1 米；",
         "同一柔光箱分别在 0.8 米和 1.5 米各拍一张，反光面先用白面再试金面。"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 1,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 2,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 6,
       "path_layers": [
         "downstream",
         "lateral"
@@ -30093,11 +30095,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/deep-post-workstation.md",
@@ -30504,12 +30506,12 @@
         "1 台液压云台、完整机身配置，做 1 次 3 秒起幅、5 秒横摇、3 秒落幅（3-5-3），回放看起停是否顿。",
         "| 4 | 做 3 秒起幅、5 秒横摇、3 秒落幅 | 3-5-3 走完，节奏稳定 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 5,
       "path_layers": [
         "downstream",
         "lateral"
@@ -30517,11 +30519,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/follow-focus-practice.md",
@@ -31022,12 +31024,12 @@
         "1 台微单在室内连录 30 分钟 4K 25p，横摇栏杆 1 次，切 4K 60p 对比 1 次视角，HDMI 与外接电源各测 1 次。",
         "| 1 | 按 4K 25p 连录 30 分钟，记录温度与警告出现时间 | 30 分钟录满 0 次停机，或记下 1 个警告时间点 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 5,
       "path_layers": [
         "downstream",
         "lateral",
@@ -31036,11 +31038,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/nas.md",
@@ -31853,12 +31855,12 @@
         "按最重配置选轨道，慢起、匀走、缓停各 1 次，戴耳机空跑 1 遍听轮子声。",
         "| 2 | 杯水放滑车上，慢起、匀走、缓停各 1 次 | 3 段动作水 0 处洒出，画面 0 处抖 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 5,
       "path_layers": [
         "downstream",
         "lateral"
@@ -31866,11 +31868,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/softbox.md",
@@ -31920,12 +31922,12 @@
         "1 支全画幅定焦、1 台小画幅机身，同机位装与不装增光减焦各拍 1 张，机位与机内参数不变。",
         "| 1 | 不装增光减焦，固定机位拍 1 张 | 1 张基准取景与曝光 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 5,
       "path_layers": [
         "downstream",
         "lateral",
@@ -31934,11 +31936,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/ssd-raid.md",
@@ -32330,12 +32332,12 @@
         "手机同框拍监看与秒表量 1 次延迟，带接收机走遍机位标 2 处断点。",
         "| 1 | 手机同框拍监看画面和秒表，量 1 次延迟 | 读出 1 个具体端到端延迟，2 次读数一致，不是“低延迟”标签 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 1,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 2,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 3,
+      "body_links": 4,
       "path_layers": [
         "downstream",
         "lateral",
@@ -32344,11 +32346,11 @@
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
+        "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/workflow/first-shoot-day.md",
