@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T23:21:10+08:00",
+    "generated_at": "2026-11-30T23:25:07+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,25 +10,25 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 223,
-      "en_files": 254,
-      "pairs": 262
+      "zh_files": 220,
+      "en_files": 250,
+      "pairs": 257
     },
     "figure_sequence": {
       "scoped_files": 404,
-      "failing_files": 338
+      "failing_files": 326
     },
     "link_paths": {
-      "files": 962,
-      "pairs": 481,
-      "body_links_total": 2172,
+      "files": 950,
+      "pairs": 475,
+      "body_links_total": 2220,
       "template_download_links": 1007
     },
     "generic_caption_tail": {
       "files": 24,
       "note": "Extra observation, not part of the four E0 checks. Reserved for E4."
     },
-    "pass_files": 48,
+    "pass_files": 60,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -23110,25 +23110,29 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Reproduce the drill with 3 shots at fixed parameters, then judge 3 checks: character, camera and duration; name the drifting shot instead of re-rolling."
+      ],
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 1,
+      "body_links": 5,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
-        "figure_sequence": false,
-        "link_paths": false
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/anamorphic.md",
@@ -23231,27 +23235,30 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 2,
       "numeric_evidence": [
+        "Reproduce it with 30 seconds of room tone, 3 lavalier positions and 3 lines per position; change only 1 setup at a time",
         "| 4 | Change only the boom distance from about 50 cm to 35 cm above and in front | Direct speech becomes more prominent relative to the room without added plosives |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 8,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/audio-interface.md",
@@ -23767,23 +23774,29 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Reproduce the check with 5 checks, a 30 minute warm-up and 100 nit, 400 nit and 1000 nit patterns; record measured values instead of writing pass by eye."
+      ],
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 0,
-      "path_layers": [],
+      "body_links": 4,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
-        "figure_sequence": false,
-        "link_paths": false
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/buy-monitor.md",
@@ -24120,23 +24133,25 @@
         "| 2 | Assume the target codec averages 200 Mbps and calculate six hours of data | 200 Mbps is about 25 MB/s; six hours is about 540 GB |",
         "| 3 | Add 20% capacity headroom and account for a backup copy | One copy is about 648 GB; an independent copy and sustained writing are still required |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 9,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/camera-black-balance.md",
@@ -24238,23 +24253,28 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Reproduce with a 10 GB upload sample and a 10 second test shot, then price 3 rounds including reruns; if the three bills do not beat local, keep the job local."
+      ],
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 0,
-      "path_layers": [],
+      "body_links": 4,
+      "path_layers": [
+        "downstream",
+        "upstream"
+      ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
-        "figure_sequence": false,
-        "link_paths": false
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/cob-light.md",
@@ -26818,25 +26838,29 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Record the saving as 2 fewer lenses and 3 changes, then check edge, distortion and breathing at 3 positions before deciding."
+      ],
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 1,
+      "body_links": 5,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
-        "figure_sequence": false,
-        "link_paths": false
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/ai-audio-tool.md",
@@ -26879,25 +26903,29 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复做时固定参数连出 3 个镜头，再核对 3 项（角色、镜头、时长），漂移要指出是哪一镜，不能靠重抽碰运气。"
+      ],
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 1,
+      "body_links": 5,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
-        "figure_sequence": false,
-        "link_paths": false
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/anamorphic.md",
@@ -27000,25 +27028,29 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复做时先录 30 秒房间声，再按 3 个位置（衣领外、胸口中线、再靠近 3 cm）各录 3 句，回放时一次只改 1 个变量。"
+      ],
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 4,
+      "body_links": 8,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
-        "figure_sequence": false,
-        "link_paths": false
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/audio-interface.md",
@@ -27543,21 +27575,25 @@
       "numeric_evidence": [
         "| 8 | 预算：屏幕 18000＋校准 2500＋遮光 2000＋支架线材 1500＋两次后续校准 3600＋教学预备金 1500 | 合计 29100 元，未分配 900 元；"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 0,
-      "path_layers": [],
+      "body_links": 4,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/buy-monitor.md",
@@ -27894,23 +27930,25 @@
         "条件：教学设定为 4K25、10-bit、4:2:2 访谈交付，单条最长 90 分钟，全天计划录制 6 小时，需手持约 2 小时，已有两支镜头，预算上限为 100 个成本单位。",
         "| 1 | 把交付、90 分钟连续录制、6 小时总量和 2 小时手持写成硬条件 | 只有全部通过才进入下一轮 |"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 5,
+      "body_links": 9,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/camera-black-balance.md",
@@ -28016,21 +28054,24 @@
       "numeric_evidence": [
         "一个 10 秒测试镜头、10 GB 上传样本，按平台实际计价方式估算。"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 0,
-      "path_layers": [],
+      "body_links": 4,
+      "path_layers": [
+        "downstream",
+        "upstream"
+      ],
       "checks": {
         "template_deep_case": true,
         "numeric_chain": true,
-        "figure_sequence": false,
-        "link_paths": false
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/cob-light.md",
@@ -30607,25 +30648,29 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 2,
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "写下省掉的具体步骤：少带 2 支定焦、少换 3 次镜头，再在 3 个机位检查边缘、畸变和呼吸；"
+      ],
+      "figures": 2,
+      "captions": 4,
+      "observable_captions": 3,
       "generic_caption_tail": false,
       "template_links": 1,
-      "body_links": 1,
+      "body_links": 5,
       "path_layers": [
-        "lateral"
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
-        "figure_sequence": false,
-        "link_paths": false
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     }
   ]
 }

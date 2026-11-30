@@ -5397,15 +5397,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2146,
-      "words_en": 1315,
+      "words_zh": 2284,
+      "words_en": 1382,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "ai-video-tool-core"
+        "ai-video-tool-core",
+        "deep-ai-toolchain-core"
       ],
       "media_ids_en": [
-        "ai-video-tool-core"
+        "ai-video-tool-core",
+        "deep-ai-toolchain-core"
       ],
       "files": {
         "zh": "tools/zh/ai-video-tool.md",
@@ -5529,15 +5531,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2988,
-      "words_en": 1919,
+      "words_zh": 3139,
+      "words_en": 1997,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "audio-position-core"
+        "audio-position-core",
+        "mix-dialogue-core"
       ],
       "media_ids_en": [
-        "audio-position-core"
+        "audio-position-core",
+        "mix-dialogue-core"
       ],
       "files": {
         "zh": "tools/zh/audio/audio-position.md",
@@ -5595,15 +5599,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2840,
-      "words_en": 1687,
+      "words_zh": 2952,
+      "words_en": 1768,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "buy-monitor-hdr-core"
+        "buy-monitor-hdr-core",
+        "scope-monitor-core"
       ],
       "media_ids_en": [
-        "buy-monitor-hdr-core"
+        "buy-monitor-hdr-core",
+        "scope-monitor-core"
       ],
       "files": {
         "zh": "tools/zh/buy-monitor-hdr.md",
@@ -5661,15 +5667,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2998,
-      "words_en": 1844,
+      "words_zh": 3103,
+      "words_en": 1893,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "camera-choice-core"
+        "camera-choice-core",
+        "deep-camera-lens-kit-core"
       ],
       "media_ids_en": [
-        "camera-choice-core"
+        "camera-choice-core",
+        "deep-camera-lens-kit-core"
       ],
       "files": {
         "zh": "tools/zh/camera/camera-choice.md",
@@ -5760,15 +5768,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2046,
-      "words_en": 1311,
+      "words_zh": 2141,
+      "words_en": 1389,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "cloud-render-core"
+        "cloud-render-core",
+        "deep-render-budget-core"
       ],
       "media_ids_en": [
-        "cloud-render-core"
+        "cloud-render-core",
+        "deep-render-budget-core"
       ],
       "files": {
         "zh": "tools/zh/cloud-render.md",
@@ -7245,15 +7255,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2186,
-      "words_en": 1368,
+      "words_zh": 2328,
+      "words_en": 1444,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "zoom-lens-core"
+        "zoom-lens-core",
+        "lens-distance-core"
       ],
       "media_ids_en": [
-        "zoom-lens-core"
+        "zoom-lens-core",
+        "lens-distance-core"
       ],
       "files": {
         "zh": "tools/zh/zoom-lens.md",
