@@ -34,15 +34,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2636,
-      "words_en": 1708,
+      "words_zh": 2753,
+      "words_en": 1748,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "case-brand-product-composite-core"
+        "case-brand-product-composite-core",
+        "first-film-core"
       ],
       "media_ids_en": [
-        "case-brand-product-composite-core"
+        "case-brand-product-composite-core",
+        "first-film-core"
       ],
       "files": {
         "zh": "main/zh/case-brand-product-composite.md",
@@ -67,15 +69,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3708,
-      "words_en": 2120,
+      "words_zh": 3798,
+      "words_en": 2151,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "case-corporate-composite-core"
+        "case-corporate-composite-core",
+        "method-shoot-alone-core"
       ],
       "media_ids_en": [
-        "case-corporate-composite-core"
+        "case-corporate-composite-core",
+        "method-shoot-alone-core"
       ],
       "files": {
         "zh": "main/zh/case-corporate-composite.md",
@@ -100,15 +104,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2748,
-      "words_en": 1690,
+      "words_zh": 2832,
+      "words_en": 1729,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "case-documentary-composite-core"
+        "case-documentary-composite-core",
+        "case-interview-composite-core"
       ],
       "media_ids_en": [
-        "case-documentary-composite-core"
+        "case-documentary-composite-core",
+        "case-interview-composite-core"
       ],
       "files": {
         "zh": "main/zh/case-documentary-composite.md",
@@ -133,15 +139,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2868,
-      "words_en": 1962,
+      "words_zh": 2982,
+      "words_en": 2003,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "case-event-composite-core"
+        "case-event-composite-core",
+        "case-music-performance-composite-core"
       ],
       "media_ids_en": [
-        "case-event-composite-core"
+        "case-event-composite-core",
+        "case-music-performance-composite-core"
       ],
       "files": {
         "zh": "main/zh/case-event-composite.md",
@@ -166,15 +174,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2827,
-      "words_en": 2026,
+      "words_zh": 2931,
+      "words_en": 2066,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "case-experimental-core"
+        "case-experimental-core",
+        "deep-budget-control-core"
       ],
       "media_ids_en": [
-        "case-experimental-core"
+        "case-experimental-core",
+        "deep-budget-control-core"
       ],
       "files": {
         "zh": "main/zh/case-experimental.md",
@@ -199,15 +209,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2863,
-      "words_en": 2021,
+      "words_zh": 2958,
+      "words_en": 2049,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "case-food-composite-core"
+        "case-food-composite-core",
+        "method-shoot-alone-core"
       ],
       "media_ids_en": [
-        "case-food-composite-core"
+        "case-food-composite-core",
+        "method-shoot-alone-core"
       ],
       "files": {
         "zh": "main/zh/case-food-composite.md",
@@ -232,15 +244,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3120,
-      "words_en": 2083,
+      "words_zh": 3241,
+      "words_en": 2121,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "case-interview-composite-core"
+        "case-interview-composite-core",
+        "case-documentary-composite-core"
       ],
       "media_ids_en": [
-        "case-interview-composite-core"
+        "case-interview-composite-core",
+        "case-documentary-composite-core"
       ],
       "files": {
         "zh": "main/zh/case-interview-composite.md",
@@ -265,15 +279,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3243,
-      "words_en": 2030,
+      "words_zh": 3335,
+      "words_en": 2058,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "case-music-performance-composite-core"
+        "case-music-performance-composite-core",
+        "method-shoot-alone-core"
       ],
       "media_ids_en": [
-        "case-music-performance-composite-core"
+        "case-music-performance-composite-core",
+        "method-shoot-alone-core"
       ],
       "files": {
         "zh": "main/zh/case-music-performance-composite.md",
@@ -298,15 +314,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1495,
-      "words_en": 1003,
+      "words_zh": 1566,
+      "words_en": 1043,
       "tables_zh": 2,
       "tables_en": 2,
       "media_ids_zh": [
-        "case-music-video-core"
+        "case-music-video-core",
+        "case-food-composite-core"
       ],
       "media_ids_en": [
-        "case-music-video-core"
+        "case-music-video-core",
+        "case-food-composite-core"
       ],
       "files": {
         "zh": "main/zh/case-music-video.md",
@@ -331,15 +349,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1640,
-      "words_en": 1124,
+      "words_zh": 1744,
+      "words_en": 1162,
       "tables_zh": 2,
       "tables_en": 2,
       "media_ids_zh": [
-        "case-news-core"
+        "case-news-core",
+        "method-ai-rights-core"
       ],
       "media_ids_en": [
-        "case-news-core"
+        "case-news-core",
+        "method-ai-rights-core"
       ],
       "files": {
         "zh": "main/zh/case-news.md",
@@ -364,15 +384,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3109,
-      "words_en": 2108,
+      "words_zh": 3227,
+      "words_en": 2150,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "case-short-drama-composite-core"
+        "case-short-drama-composite-core",
+        "case-sports-composite-core"
       ],
       "media_ids_en": [
-        "case-short-drama-composite-core"
+        "case-short-drama-composite-core",
+        "case-sports-composite-core"
       ],
       "files": {
         "zh": "main/zh/case-short-drama-composite.md",
@@ -397,15 +419,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3080,
-      "words_en": 1934,
+      "words_zh": 3198,
+      "words_en": 1976,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "case-sports-composite-core"
+        "case-sports-composite-core",
+        "case-short-drama-composite-core"
       ],
       "media_ids_en": [
-        "case-sports-composite-core"
+        "case-sports-composite-core",
+        "case-short-drama-composite-core"
       ],
       "files": {
         "zh": "main/zh/case-sports-composite.md",
@@ -430,15 +454,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3059,
-      "words_en": 2221,
+      "words_zh": 3177,
+      "words_en": 2262,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "case-vertical-series-composite-core"
+        "case-vertical-series-composite-core",
+        "case-short-drama-composite-core"
       ],
       "media_ids_en": [
-        "case-vertical-series-composite-core"
+        "case-vertical-series-composite-core",
+        "case-short-drama-composite-core"
       ],
       "files": {
         "zh": "main/zh/case-vertical-series-composite.md",
@@ -463,15 +489,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1448,
-      "words_en": 990,
+      "words_zh": 1536,
+      "words_en": 1031,
       "tables_zh": 2,
       "tables_en": 2,
       "media_ids_zh": [
-        "case-vlog-core"
+        "case-vlog-core",
+        "case-vertical-series-composite-core"
       ],
       "media_ids_en": [
-        "case-vlog-core"
+        "case-vlog-core",
+        "case-vertical-series-composite-core"
       ],
       "files": {
         "zh": "main/zh/case-vlog.md",
@@ -496,15 +524,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1444,
-      "words_en": 1029,
+      "words_zh": 1531,
+      "words_en": 1071,
       "tables_zh": 2,
       "tables_en": 2,
       "media_ids_zh": [
-        "case-wedding-core"
+        "case-wedding-core",
+        "case-vertical-series-composite-core"
       ],
       "media_ids_en": [
-        "case-wedding-core"
+        "case-wedding-core",
+        "case-vertical-series-composite-core"
       ],
       "files": {
         "zh": "main/zh/case-wedding.md",
@@ -1162,15 +1192,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2235,
-      "words_en": 1547,
+      "words_zh": 2336,
+      "words_en": 1579,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "animatic-pipeline-core"
+        "animatic-pipeline-core",
+        "method-ai-uncanny-core"
       ],
       "media_ids_en": [
-        "animatic-pipeline-core"
+        "animatic-pipeline-core",
+        "method-ai-uncanny-core"
       ],
       "files": {
         "zh": "animation/zh/animatic-pipeline.md",
@@ -1195,15 +1227,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2088,
-      "words_en": 1410,
+      "words_zh": 2193,
+      "words_en": 1450,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "animation-principles-core"
+        "animation-principles-core",
+        "deep-animation-acting-core"
       ],
       "media_ids_en": [
-        "animation-principles-core"
+        "animation-principles-core",
+        "deep-animation-acting-core"
       ],
       "files": {
         "zh": "animation/zh/animation-principles.md",
@@ -1298,7 +1332,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2044,
+      "words_zh": 2058,
       "words_en": 1414,
       "tables_zh": 3,
       "tables_en": 3,
@@ -1331,15 +1365,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2089,
-      "words_en": 1438,
+      "words_zh": 2162,
+      "words_en": 1471,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-2d-layer-depth-core"
+        "deep-2d-layer-depth-core",
+        "2d-animation-core"
       ],
       "media_ids_en": [
-        "deep-2d-layer-depth-core"
+        "deep-2d-layer-depth-core",
+        "2d-animation-core"
       ],
       "files": {
         "zh": "animation/zh/deep-2d-layer-depth.md",
@@ -1364,15 +1400,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1950,
-      "words_en": 1364,
+      "words_zh": 2006,
+      "words_en": 1397,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-3d-light-material-core"
+        "deep-3d-light-material-core",
+        "3d-pipeline-core"
       ],
       "media_ids_en": [
-        "deep-3d-light-material-core"
+        "deep-3d-light-material-core",
+        "3d-pipeline-core"
       ],
       "files": {
         "zh": "animation/zh/deep-3d-light-material.md",
@@ -1397,15 +1435,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2270,
-      "words_en": 1568,
+      "words_zh": 2327,
+      "words_en": 1604,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-animation-acting-core"
+        "deep-animation-acting-core",
+        "2d-animation-core"
       ],
       "media_ids_en": [
-        "deep-animation-acting-core"
+        "deep-animation-acting-core",
+        "2d-animation-core"
       ],
       "files": {
         "zh": "animation/zh/deep-animation-acting.md",
@@ -1465,15 +1505,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1871,
-      "words_en": 1298,
+      "words_zh": 1965,
+      "words_en": 1338,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-blockout-to-animatic-core"
+        "deep-blockout-to-animatic-core",
+        "deep-animation-acting-core"
       ],
       "media_ids_en": [
-        "deep-blockout-to-animatic-core"
+        "deep-blockout-to-animatic-core",
+        "deep-animation-acting-core"
       ],
       "files": {
         "zh": "animation/zh/deep-blockout-to-animatic.md",
@@ -1498,15 +1540,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2036,
-      "words_en": 1395,
+      "words_zh": 2148,
+      "words_en": 1435,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-compositing-2d3d-core"
+        "deep-compositing-2d3d-core",
+        "deep-motion-graphics-core"
       ],
       "media_ids_en": [
-        "deep-compositing-2d3d-core"
+        "deep-compositing-2d3d-core",
+        "deep-motion-graphics-core"
       ],
       "files": {
         "zh": "animation/zh/deep-compositing-2d3d.md",
@@ -1531,15 +1575,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1918,
-      "words_en": 1390,
+      "words_zh": 2013,
+      "words_en": 1434,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-loop-cycle-design-core"
+        "deep-loop-cycle-design-core",
+        "animation-walk-core"
       ],
       "media_ids_en": [
-        "deep-loop-cycle-design-core"
+        "deep-loop-cycle-design-core",
+        "animation-walk-core"
       ],
       "files": {
         "zh": "animation/zh/deep-loop-cycle-design.md",
@@ -1564,15 +1610,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2205,
-      "words_en": 1554,
+      "words_zh": 2286,
+      "words_en": 1598,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-motion-graphics-core"
+        "deep-motion-graphics-core",
+        "animation-timing-core"
       ],
       "media_ids_en": [
-        "deep-motion-graphics-core"
+        "deep-motion-graphics-core",
+        "animation-timing-core"
       ],
       "files": {
         "zh": "animation/zh/deep-motion-graphics.md",
@@ -1597,15 +1645,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1974,
-      "words_en": 1332,
+      "words_zh": 2069,
+      "words_en": 1375,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-render-budget-core"
+        "deep-render-budget-core",
+        "deep-motion-graphics-core"
       ],
       "media_ids_en": [
-        "deep-render-budget-core"
+        "deep-render-budget-core",
+        "deep-motion-graphics-core"
       ],
       "files": {
         "zh": "animation/zh/deep-render-budget.md",
@@ -1630,15 +1680,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1909,
-      "words_en": 1290,
+      "words_zh": 2008,
+      "words_en": 1322,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-rig-handoff-core"
+        "deep-rig-handoff-core",
+        "deep-animation-qc-core"
       ],
       "media_ids_en": [
-        "deep-rig-handoff-core"
+        "deep-rig-handoff-core",
+        "deep-animation-qc-core"
       ],
       "files": {
         "zh": "animation/zh/deep-rig-handoff.md",
@@ -1663,7 +1715,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2018,
+      "words_zh": 2035,
       "words_en": 1315,
       "tables_zh": 3,
       "tables_en": 3,
@@ -1731,15 +1783,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1902,
-      "words_en": 1366,
+      "words_zh": 1987,
+      "words_en": 1407,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "weight-core"
+        "weight-core",
+        "animation-timing-core"
       ],
       "media_ids_en": [
-        "weight-core"
+        "weight-core",
+        "animation-timing-core"
       ],
       "files": {
         "zh": "animation/zh/weight.md",
@@ -1869,15 +1923,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2079,
-      "words_en": 1284,
+      "words_zh": 2171,
+      "words_en": 1320,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-ai-regulation-core"
+        "deep-ai-regulation-core",
+        "ai-label-law-core"
       ],
       "media_ids_en": [
-        "deep-ai-regulation-core"
+        "deep-ai-regulation-core",
+        "ai-label-law-core"
       ],
       "files": {
         "zh": "context/zh/deep-ai-regulation.md",
@@ -1902,15 +1958,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2409,
-      "words_en": 1545,
+      "words_zh": 2530,
+      "words_en": 1577,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-archive-ethics-core"
+        "deep-archive-ethics-core",
+        "source-check-core"
       ],
       "media_ids_en": [
-        "deep-archive-ethics-core"
+        "deep-archive-ethics-core",
+        "source-check-core"
       ],
       "files": {
         "zh": "context/zh/deep-archive-ethics.md",
@@ -1935,15 +1993,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2058,
-      "words_en": 1281,
+      "words_zh": 2120,
+      "words_en": 1325,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-copyright-chain-core"
+        "deep-copyright-chain-core",
+        "copyright-core"
       ],
       "media_ids_en": [
-        "deep-copyright-chain-core"
+        "deep-copyright-chain-core",
+        "copyright-core"
       ],
       "files": {
         "zh": "context/zh/deep-copyright-chain.md",
@@ -1968,15 +2028,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1981,
-      "words_en": 1284,
+      "words_zh": 2084,
+      "words_en": 1324,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-image-history-core"
+        "deep-image-history-core",
+        "1895-core"
       ],
       "media_ids_en": [
-        "deep-image-history-core"
+        "deep-image-history-core",
+        "1895-core"
       ],
       "files": {
         "zh": "context/zh/deep-image-history.md",
@@ -2001,15 +2063,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2047,
-      "words_en": 1273,
+      "words_zh": 2125,
+      "words_en": 1310,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-media-literacy-core"
+        "deep-media-literacy-core",
+        "media-literacy-core"
       ],
       "media_ids_en": [
-        "deep-media-literacy-core"
+        "deep-media-literacy-core",
+        "media-literacy-core"
       ],
       "files": {
         "zh": "context/zh/deep-media-literacy.md",
@@ -2102,15 +2166,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2302,
-      "words_en": 1532,
+      "words_zh": 2403,
+      "words_en": 1574,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "sound-era-core"
+        "sound-era-core",
+        "1895-core"
       ],
       "media_ids_en": [
-        "sound-era-core"
+        "sound-era-core",
+        "1895-core"
       ],
       "files": {
         "zh": "context/zh/sound-era.md",
@@ -2135,15 +2201,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2957,
-      "words_en": 1835,
+      "words_zh": 3051,
+      "words_en": 1879,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "brand-film-core"
+        "brand-film-core",
+        "product-ad-core"
       ],
       "media_ids_en": [
-        "brand-film-core"
+        "brand-film-core",
+        "product-ad-core"
       ],
       "files": {
         "zh": "formats/zh/brand/brand-film.md",
@@ -2168,15 +2236,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1929,
-      "words_en": 1312,
+      "words_zh": 2015,
+      "words_en": 1355,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-brand-film-core"
+        "deep-brand-film-core",
+        "brand-film-core"
       ],
       "media_ids_en": [
-        "deep-brand-film-core"
+        "deep-brand-film-core",
+        "brand-film-core"
       ],
       "files": {
         "zh": "formats/zh/deep-brand-film.md",
@@ -2201,15 +2271,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2372,
-      "words_en": 1591,
+      "words_zh": 2463,
+      "words_en": 1640,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-course-video-core"
+        "deep-course-video-core",
+        "vertical-drama-core"
       ],
       "media_ids_en": [
-        "deep-course-video-core"
+        "deep-course-video-core",
+        "vertical-drama-core"
       ],
       "files": {
         "zh": "formats/zh/deep-course-video.md",
@@ -2234,15 +2306,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1952,
-      "words_en": 1280,
+      "words_zh": 2033,
+      "words_en": 1321,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-documentary-core"
+        "deep-documentary-core",
+        "deep-course-video-core"
       ],
       "media_ids_en": [
-        "deep-documentary-core"
+        "deep-documentary-core",
+        "deep-course-video-core"
       ],
       "files": {
         "zh": "formats/zh/deep-documentary.md",
@@ -2267,15 +2341,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1987,
-      "words_en": 1324,
+      "words_zh": 2083,
+      "words_en": 1369,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-food-tabletop-core"
+        "deep-food-tabletop-core",
+        "deep-real-estate-video-core"
       ],
       "media_ids_en": [
-        "deep-food-tabletop-core"
+        "deep-food-tabletop-core",
+        "deep-real-estate-video-core"
       ],
       "files": {
         "zh": "formats/zh/deep-food-tabletop.md",
@@ -2300,15 +2376,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1810,
-      "words_en": 1159,
+      "words_zh": 1887,
+      "words_en": 1204,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-music-video-core"
+        "deep-music-video-core",
+        "deep-course-video-core"
       ],
       "media_ids_en": [
-        "deep-music-video-core"
+        "deep-music-video-core",
+        "deep-course-video-core"
       ],
       "files": {
         "zh": "formats/zh/deep-music-video.md",
@@ -2366,15 +2444,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2008,
-      "words_en": 1448,
+      "words_zh": 2089,
+      "words_en": 1496,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-short-drama-core"
+        "deep-short-drama-core",
+        "vertical-drama-core"
       ],
       "media_ids_en": [
-        "deep-short-drama-core"
+        "deep-short-drama-core",
+        "vertical-drama-core"
       ],
       "files": {
         "zh": "formats/zh/deep-short-drama.md",
@@ -2941,15 +3021,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2039,
-      "words_en": 1361,
+      "words_zh": 2111,
+      "words_en": 1404,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-client-career-core"
+        "deep-client-career-core",
+        "method-first-client-core"
       ],
       "media_ids_en": [
-        "deep-client-career-core"
+        "deep-client-career-core",
+        "method-first-client-core"
       ],
       "files": {
         "zh": "main/zh/deep-client-career.md",
@@ -2974,15 +3056,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2381,
-      "words_en": 1580,
+      "words_zh": 2465,
+      "words_en": 1615,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-delivery-risk-core"
+        "deep-delivery-risk-core",
+        "path-post-core"
       ],
       "media_ids_en": [
-        "deep-delivery-risk-core"
+        "deep-delivery-risk-core",
+        "path-post-core"
       ],
       "files": {
         "zh": "main/zh/deep-delivery-risk.md",
@@ -3007,15 +3091,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2040,
-      "words_en": 1281,
+      "words_zh": 2129,
+      "words_en": 1325,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-first-film-core"
+        "deep-first-film-core",
+        "method-first-client-core"
       ],
       "media_ids_en": [
-        "deep-first-film-core"
+        "deep-first-film-core",
+        "method-first-client-core"
       ],
       "files": {
         "zh": "main/zh/deep-first-film.md",
@@ -3040,15 +3126,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2785,
-      "words_en": 2023,
+      "words_zh": 2896,
+      "words_en": 2069,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "method-client-revision-core"
+        "method-client-revision-core",
+        "deep-delivery-risk-core"
       ],
       "media_ids_en": [
-        "method-client-revision-core"
+        "method-client-revision-core",
+        "deep-delivery-risk-core"
       ],
       "files": {
         "zh": "main/zh/method-client-revision.md",
@@ -3073,15 +3161,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2717,
-      "words_en": 1906,
+      "words_zh": 2801,
+      "words_en": 1938,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "method-deadline-core"
+        "method-deadline-core",
+        "method-one-location-core"
       ],
       "media_ids_en": [
-        "method-deadline-core"
+        "method-deadline-core",
+        "method-one-location-core"
       ],
       "files": {
         "zh": "main/zh/method-deadline.md",
@@ -3106,15 +3196,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2382,
-      "words_en": 1463,
+      "words_zh": 2476,
+      "words_en": 1497,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "method-first-client-core"
+        "method-first-client-core",
+        "method-ai-rights-core"
       ],
       "media_ids_en": [
-        "method-first-client-core"
+        "method-first-client-core",
+        "method-ai-rights-core"
       ],
       "files": {
         "zh": "main/zh/method-first-client.md",
@@ -3139,15 +3231,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2750,
-      "words_en": 1988,
+      "words_zh": 2839,
+      "words_en": 2024,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "method-no-budget-core"
+        "method-no-budget-core",
+        "deep-budget-control-core"
       ],
       "media_ids_en": [
-        "method-no-budget-core"
+        "method-no-budget-core",
+        "deep-budget-control-core"
       ],
       "files": {
         "zh": "main/zh/method-no-budget.md",
@@ -3172,15 +3266,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1995,
-      "words_en": 1369,
+      "words_zh": 2081,
+      "words_en": 1409,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "method-no-coverage-core"
+        "method-no-coverage-core",
+        "case-brand-product-composite-core"
       ],
       "media_ids_en": [
-        "method-no-coverage-core"
+        "method-no-coverage-core",
+        "case-brand-product-composite-core"
       ],
       "files": {
         "zh": "main/zh/method-no-coverage.md",
@@ -3205,15 +3301,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2668,
-      "words_en": 1883,
+      "words_zh": 2760,
+      "words_en": 1917,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "method-portfolio-empty-core"
+        "method-portfolio-empty-core",
+        "path-history-core"
       ],
       "media_ids_en": [
-        "method-portfolio-empty-core"
+        "method-portfolio-empty-core",
+        "path-history-core"
       ],
       "files": {
         "zh": "main/zh/method-portfolio-empty.md",
@@ -3306,15 +3404,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2229,
-      "words_en": 1544,
+      "words_zh": 2318,
+      "words_en": 1575,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "method-too-long-core"
+        "method-too-long-core",
+        "method-one-location-core"
       ],
       "media_ids_en": [
-        "method-too-long-core"
+        "method-too-long-core",
+        "method-one-location-core"
       ],
       "files": {
         "zh": "main/zh/method-too-long.md",
@@ -3339,15 +3439,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1946,
-      "words_en": 1267,
+      "words_zh": 2061,
+      "words_en": 1304,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-asset-management-core"
+        "deep-asset-management-core",
+        "deep-remote-review-core"
       ],
       "media_ids_en": [
-        "deep-asset-management-core"
+        "deep-asset-management-core",
+        "deep-remote-review-core"
       ],
       "files": {
         "zh": "post/zh/deep-asset-management.md",
@@ -3372,15 +3474,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1882,
-      "words_en": 1286,
+      "words_zh": 1969,
+      "words_en": 1324,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-color-pipeline-core"
+        "deep-color-pipeline-core",
+        "deep-dialogue-edit-core"
       ],
       "media_ids_en": [
-        "deep-color-pipeline-core"
+        "deep-color-pipeline-core",
+        "deep-dialogue-edit-core"
       ],
       "files": {
         "zh": "post/zh/deep-color-pipeline.md",
@@ -3405,15 +3509,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2302,
-      "words_en": 1566,
+      "words_zh": 2384,
+      "words_en": 1610,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-dialogue-edit-core"
+        "deep-dialogue-edit-core",
+        "edit-pacing-core"
       ],
       "media_ids_en": [
-        "deep-dialogue-edit-core"
+        "deep-dialogue-edit-core",
+        "edit-pacing-core"
       ],
       "files": {
         "zh": "post/zh/deep-dialogue-edit.md",
@@ -3438,15 +3544,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1922,
-      "words_en": 1268,
+      "words_zh": 1997,
+      "words_en": 1311,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-edit-rhythm-core"
+        "deep-edit-rhythm-core",
+        "edit-pacing-core"
       ],
       "media_ids_en": [
-        "deep-edit-rhythm-core"
+        "deep-edit-rhythm-core",
+        "edit-pacing-core"
       ],
       "files": {
         "zh": "post/zh/deep-edit-rhythm.md",
@@ -3471,15 +3579,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1896,
-      "words_en": 1255,
+      "words_zh": 1990,
+      "words_en": 1295,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-master-delivery-core"
+        "deep-master-delivery-core",
+        "deep-delivery-risk-core"
       ],
       "media_ids_en": [
-        "deep-master-delivery-core"
+        "deep-master-delivery-core",
+        "deep-delivery-risk-core"
       ],
       "files": {
         "zh": "post/zh/deep-master-delivery.md",
@@ -3504,15 +3614,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2365,
-      "words_en": 1669,
+      "words_zh": 2443,
+      "words_en": 1714,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-remote-review-core"
+        "deep-remote-review-core",
+        "edit-pacing-core"
       ],
       "media_ids_en": [
-        "deep-remote-review-core"
+        "deep-remote-review-core",
+        "edit-pacing-core"
       ],
       "files": {
         "zh": "post/zh/deep-remote-review.md",
@@ -3537,15 +3649,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1753,
-      "words_en": 1155,
+      "words_zh": 1844,
+      "words_en": 1194,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-sound-mix-core"
+        "deep-sound-mix-core",
+        "deep-dialogue-edit-core"
       ],
       "media_ids_en": [
-        "deep-sound-mix-core"
+        "deep-sound-mix-core",
+        "deep-dialogue-edit-core"
       ],
       "files": {
         "zh": "post/zh/deep-sound-mix.md",
@@ -3570,15 +3684,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3125,
-      "words_en": 1917,
+      "words_zh": 3203,
+      "words_en": 1956,
       "tables_zh": 5,
       "tables_en": 5,
       "media_ids_zh": [
-        "deep-subtitle-delivery-core"
+        "deep-subtitle-delivery-core",
+        "cutting-points-core"
       ],
       "media_ids_en": [
-        "deep-subtitle-delivery-core"
+        "deep-subtitle-delivery-core",
+        "cutting-points-core"
       ],
       "files": {
         "zh": "post/zh/deep-subtitle-delivery.md",
@@ -3603,15 +3719,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2854,
-      "words_en": 1822,
+      "words_zh": 2959,
+      "words_en": 1861,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "edit-pacing-core"
+        "edit-pacing-core",
+        "deep-dialogue-edit-core"
       ],
       "media_ids_en": [
-        "edit-pacing-core"
+        "edit-pacing-core",
+        "deep-dialogue-edit-core"
       ],
       "files": {
         "zh": "post/zh/editing/edit-pacing.md",
@@ -3636,15 +3754,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2324,
-      "words_en": 1579,
+      "words_zh": 2431,
+      "words_en": 1618,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "fine-cut-core"
+        "fine-cut-core",
+        "deep-dialogue-edit-core"
       ],
       "media_ids_en": [
-        "fine-cut-core"
+        "fine-cut-core",
+        "deep-dialogue-edit-core"
       ],
       "files": {
         "zh": "post/zh/fine-cut.md",
@@ -3669,15 +3789,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2307,
-      "words_en": 1569,
+      "words_zh": 2384,
+      "words_en": 1612,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "foley-core"
+        "foley-core",
+        "edit-pacing-core"
       ],
       "media_ids_en": [
-        "foley-core"
+        "foley-core",
+        "edit-pacing-core"
       ],
       "files": {
         "zh": "post/zh/foley.md",
@@ -3702,15 +3824,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2071,
-      "words_en": 1530,
+      "words_zh": 2141,
+      "words_en": 1572,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "loudness-core"
+        "loudness-core",
+        "sound-post-core"
       ],
       "media_ids_en": [
-        "loudness-core"
+        "loudness-core",
+        "sound-post-core"
       ],
       "files": {
         "zh": "post/zh/loudness.md",
@@ -3735,15 +3859,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2210,
-      "words_en": 1567,
+      "words_zh": 2286,
+      "words_en": 1610,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "music-editing-core"
+        "music-editing-core",
+        "cutting-points-core"
       ],
       "media_ids_en": [
-        "music-editing-core"
+        "music-editing-core",
+        "cutting-points-core"
       ],
       "files": {
         "zh": "post/zh/music-editing.md",
@@ -3768,15 +3894,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2269,
-      "words_en": 1619,
+      "words_zh": 2347,
+      "words_en": 1651,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "primary-correction-core"
+        "primary-correction-core",
+        "color-core"
       ],
       "media_ids_en": [
-        "primary-correction-core"
+        "primary-correction-core",
+        "color-core"
       ],
       "files": {
         "zh": "post/zh/primary-correction.md",
@@ -3834,15 +3962,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2309,
-      "words_en": 1516,
+      "words_zh": 2409,
+      "words_en": 1556,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "proxy-workflow-core"
+        "proxy-workflow-core",
+        "deep-dialogue-edit-core"
       ],
       "media_ids_en": [
-        "proxy-workflow-core"
+        "proxy-workflow-core",
+        "deep-dialogue-edit-core"
       ],
       "files": {
         "zh": "post/zh/proxy-workflow.md",
@@ -3867,15 +3997,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2836,
-      "words_en": 1853,
+      "words_zh": 2916,
+      "words_en": 1891,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "sound-bridge-core"
+        "sound-bridge-core",
+        "transitions-core"
       ],
       "media_ids_en": [
-        "sound-bridge-core"
+        "sound-bridge-core",
+        "transitions-core"
       ],
       "files": {
         "zh": "post/zh/editing/sound-bridge.md",
@@ -3970,15 +4102,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2282,
-      "words_en": 1573,
+      "words_zh": 2392,
+      "words_en": 1611,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "blocking-core"
+        "blocking-core",
+        "deep-interview-light-core"
       ],
       "media_ids_en": [
-        "blocking-core"
+        "blocking-core",
+        "deep-interview-light-core"
       ],
       "files": {
         "zh": "shoot/zh/blocking.md",
@@ -4038,15 +4172,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2357,
-      "words_en": 1601,
+      "words_zh": 2449,
+      "words_en": 1639,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "coverage-core"
+        "coverage-core",
+        "axis-line-core"
       ],
       "media_ids_en": [
-        "coverage-core"
+        "coverage-core",
+        "axis-line-core"
       ],
       "files": {
         "zh": "shoot/zh/coverage.md",
@@ -4071,15 +4207,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2210,
-      "words_en": 1458,
+      "words_zh": 2317,
+      "words_en": 1500,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-camera-move-core"
+        "deep-camera-move-core",
+        "deep-low-light-core"
       ],
       "media_ids_en": [
-        "deep-camera-move-core"
+        "deep-camera-move-core",
+        "deep-low-light-core"
       ],
       "files": {
         "zh": "shoot/zh/deep-camera-move.md",
@@ -4104,15 +4242,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2079,
-      "words_en": 1458,
+      "words_zh": 2194,
+      "words_en": 1497,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-hard-light-core"
+        "deep-hard-light-core",
+        "deep-low-light-core"
       ],
       "media_ids_en": [
-        "deep-hard-light-core"
+        "deep-hard-light-core",
+        "deep-low-light-core"
       ],
       "files": {
         "zh": "shoot/zh/deep-hard-light.md",
@@ -4137,15 +4277,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2244,
-      "words_en": 1811,
+      "words_zh": 2337,
+      "words_en": 1850,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-interview-light-core"
+        "deep-interview-light-core",
+        "exposure-core"
       ],
       "media_ids_en": [
-        "deep-interview-light-core"
+        "deep-interview-light-core",
+        "exposure-core"
       ],
       "files": {
         "zh": "shoot/zh/deep-interview-light.md",
@@ -4170,15 +4312,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2066,
-      "words_en": 1457,
+      "words_zh": 2161,
+      "words_en": 1492,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-log-exposure-core"
+        "deep-log-exposure-core",
+        "exposure-core"
       ],
       "media_ids_en": [
-        "deep-log-exposure-core"
+        "deep-log-exposure-core",
+        "exposure-core"
       ],
       "files": {
         "zh": "shoot/zh/deep-log-exposure.md",
@@ -4203,15 +4347,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2141,
-      "words_en": 1792,
+      "words_zh": 2230,
+      "words_en": 1835,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-low-light-core"
+        "deep-low-light-core",
+        "lens-distance-core"
       ],
       "media_ids_en": [
-        "deep-low-light-core"
+        "deep-low-light-core",
+        "lens-distance-core"
       ],
       "files": {
         "zh": "shoot/zh/deep-low-light.md",
@@ -4236,15 +4382,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2038,
-      "words_en": 1343,
+      "words_zh": 2107,
+      "words_en": 1384,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-multicam-core"
+        "deep-multicam-core",
+        "lens-distance-core"
       ],
       "media_ids_en": [
-        "deep-multicam-core"
+        "deep-multicam-core",
+        "lens-distance-core"
       ],
       "files": {
         "zh": "shoot/zh/deep-multicam.md",
@@ -4368,15 +4516,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2150,
-      "words_en": 1609,
+      "words_zh": 2217,
+      "words_en": 1646,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "frame-rate-core"
+        "frame-rate-core",
+        "composition-core"
       ],
       "media_ids_en": [
-        "frame-rate-core"
+        "frame-rate-core",
+        "composition-core"
       ],
       "files": {
         "zh": "shoot/zh/frame-rate.md",
@@ -4434,15 +4584,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1961,
-      "words_en": 1575,
+      "words_zh": 2055,
+      "words_en": 1614,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "nd-filter-core"
+        "nd-filter-core",
+        "exposure-core"
       ],
       "media_ids_en": [
-        "nd-filter-core"
+        "nd-filter-core",
+        "exposure-core"
       ],
       "files": {
         "zh": "shoot/zh/nd-filter.md",
@@ -4467,15 +4619,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2181,
-      "words_en": 1518,
+      "words_zh": 2294,
+      "words_en": 1559,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "night-interior-core"
+        "night-interior-core",
+        "deep-low-light-core"
       ],
       "media_ids_en": [
-        "night-interior-core"
+        "night-interior-core",
+        "deep-low-light-core"
       ],
       "files": {
         "zh": "shoot/zh/night-interior.md",
@@ -4500,15 +4654,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2360,
-      "words_en": 1657,
+      "words_zh": 2441,
+      "words_en": 1697,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "sensor-size-core"
+        "sensor-size-core",
+        "lens-distance-core"
       ],
       "media_ids_en": [
-        "sensor-size-core"
+        "sensor-size-core",
+        "lens-distance-core"
       ],
       "files": {
         "zh": "shoot/zh/sensor-size.md",
@@ -4533,15 +4689,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2290,
-      "words_en": 1530,
+      "words_zh": 2386,
+      "words_en": 1573,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "set-safety-core"
+        "set-safety-core",
+        "camera-move-core"
       ],
       "media_ids_en": [
-        "set-safety-core"
+        "set-safety-core",
+        "camera-move-core"
       ],
       "files": {
         "zh": "shoot/zh/set-safety.md",
@@ -4566,15 +4724,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1911,
-      "words_en": 1505,
+      "words_zh": 1993,
+      "words_en": 1541,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "shutter-angle-core"
+        "shutter-angle-core",
+        "exposure-core"
       ],
       "media_ids_en": [
-        "shutter-angle-core"
+        "shutter-angle-core",
+        "exposure-core"
       ],
       "files": {
         "zh": "shoot/zh/shutter-angle.md",
@@ -4632,15 +4792,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2157,
-      "words_en": 1577,
+      "words_zh": 2245,
+      "words_en": 1614,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "waveform-core"
+        "waveform-core",
+        "exposure-core"
       ],
       "media_ids_en": [
-        "waveform-core"
+        "waveform-core",
+        "exposure-core"
       ],
       "files": {
         "zh": "shoot/zh/waveform.md",
@@ -4733,15 +4895,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1819,
-      "words_en": 1205,
+      "words_zh": 1898,
+      "words_en": 1240,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-coverage-board-core"
+        "deep-coverage-board-core",
+        "conflict-core"
       ],
       "media_ids_en": [
-        "deep-coverage-board-core"
+        "deep-coverage-board-core",
+        "conflict-core"
       ],
       "files": {
         "zh": "story/zh/deep-coverage-board.md",
@@ -4766,15 +4930,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1883,
-      "words_en": 1214,
+      "words_zh": 1996,
+      "words_en": 1257,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-dialogue-subtext-core"
+        "deep-dialogue-subtext-core",
+        "deep-silent-scene-core"
       ],
       "media_ids_en": [
-        "deep-dialogue-subtext-core"
+        "deep-dialogue-subtext-core",
+        "deep-silent-scene-core"
       ],
       "files": {
         "zh": "story/zh/deep-dialogue-subtext.md",
@@ -4834,15 +5000,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1800,
-      "words_en": 1185,
+      "words_zh": 1911,
+      "words_en": 1226,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-scene-engine-core"
+        "deep-scene-engine-core",
+        "deep-silent-scene-core"
       ],
       "media_ids_en": [
-        "deep-scene-engine-core"
+        "deep-scene-engine-core",
+        "deep-silent-scene-core"
       ],
       "files": {
         "zh": "story/zh/deep-scene-engine.md",
@@ -4867,15 +5035,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2317,
-      "words_en": 1809,
+      "words_zh": 2422,
+      "words_en": 1845,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-scene-object-core"
+        "deep-scene-object-core",
+        "character-arc-core"
       ],
       "media_ids_en": [
-        "deep-scene-object-core"
+        "deep-scene-object-core",
+        "character-arc-core"
       ],
       "files": {
         "zh": "story/zh/deep-scene-object.md",
@@ -4900,15 +5070,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1837,
-      "words_en": 1231,
+      "words_zh": 1958,
+      "words_en": 1276,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-scene-stitch-core"
+        "deep-scene-stitch-core",
+        "deep-silent-scene-core"
       ],
       "media_ids_en": [
-        "deep-scene-stitch-core"
+        "deep-scene-stitch-core",
+        "deep-silent-scene-core"
       ],
       "files": {
         "zh": "story/zh/deep-scene-stitch.md",
@@ -4933,15 +5105,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2275,
-      "words_en": 1775,
+      "words_zh": 2356,
+      "words_en": 1813,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "deep-silent-scene-core"
+        "deep-silent-scene-core",
+        "dialogue-core"
       ],
       "media_ids_en": [
-        "deep-silent-scene-core"
+        "deep-silent-scene-core",
+        "dialogue-core"
       ],
       "files": {
         "zh": "story/zh/deep-silent-scene.md",
@@ -4966,15 +5140,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1832,
-      "words_en": 1238,
+      "words_zh": 1920,
+      "words_en": 1272,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-structure-turn-core"
+        "deep-structure-turn-core",
+        "conflict-core"
       ],
       "media_ids_en": [
-        "deep-structure-turn-core"
+        "deep-structure-turn-core",
+        "conflict-core"
       ],
       "files": {
         "zh": "story/zh/deep-structure-turn.md",
@@ -5067,15 +5243,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2297,
-      "words_en": 1553,
+      "words_zh": 2390,
+      "words_en": 1591,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "midpoint-turn-core"
+        "midpoint-turn-core",
+        "three-act-core"
       ],
       "media_ids_en": [
-        "midpoint-turn-core"
+        "midpoint-turn-core",
+        "three-act-core"
       ],
       "files": {
         "zh": "story/zh/midpoint-turn.md",
@@ -5100,15 +5278,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2167,
-      "words_en": 1490,
+      "words_zh": 2265,
+      "words_en": 1524,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "rehearsal-core"
+        "rehearsal-core",
+        "deep-performance-direction-core"
       ],
       "media_ids_en": [
-        "rehearsal-core"
+        "rehearsal-core",
+        "deep-performance-direction-core"
       ],
       "files": {
         "zh": "story/zh/rehearsal.md",
@@ -5133,15 +5313,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2296,
-      "words_en": 1575,
+      "words_zh": 2379,
+      "words_en": 1617,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "scene-description-core"
+        "scene-description-core",
+        "storyboard-core"
       ],
       "media_ids_en": [
-        "scene-description-core"
+        "scene-description-core",
+        "storyboard-core"
       ],
       "files": {
         "zh": "story/zh/scene-description.md",
@@ -5166,15 +5348,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2146,
-      "words_en": 1456,
+      "words_zh": 2257,
+      "words_en": 1496,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "scene-sequence-core"
+        "scene-sequence-core",
+        "deep-silent-scene-core"
       ],
       "media_ids_en": [
-        "scene-sequence-core"
+        "scene-sequence-core",
+        "deep-silent-scene-core"
       ],
       "files": {
         "zh": "story/zh/scene-sequence.md",
@@ -5232,15 +5416,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2118,
-      "words_en": 1497,
+      "words_zh": 2195,
+      "words_en": 1539,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "shot-sheet-core"
+        "shot-sheet-core",
+        "storyboard-core"
       ],
       "media_ids_en": [
-        "shot-sheet-core"
+        "shot-sheet-core",
+        "storyboard-core"
       ],
       "files": {
         "zh": "story/zh/shot-sheet.md",
@@ -5265,15 +5451,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2137,
-      "words_en": 1489,
+      "words_zh": 2227,
+      "words_en": 1528,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "table-read-core"
+        "table-read-core",
+        "dialogue-core"
       ],
       "media_ids_en": [
-        "table-read-core"
+        "table-read-core",
+        "dialogue-core"
       ],
       "files": {
         "zh": "story/zh/table-read.md",
@@ -5298,15 +5486,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2161,
-      "words_en": 1468,
+      "words_zh": 2258,
+      "words_en": 1507,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "theme-through-action-core"
+        "theme-through-action-core",
+        "character-arc-core"
       ],
       "media_ids_en": [
-        "theme-through-action-core"
+        "theme-through-action-core",
+        "character-arc-core"
       ],
       "files": {
         "zh": "story/zh/theme-through-action.md",
@@ -5331,15 +5521,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2342,
-      "words_en": 1551,
+      "words_zh": 2434,
+      "words_en": 1593,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "want-stakes-core"
+        "want-stakes-core",
+        "dialogue-core"
       ],
       "media_ids_en": [
-        "want-stakes-core"
+        "want-stakes-core",
+        "dialogue-core"
       ],
       "files": {
         "zh": "story/zh/want-stakes.md",
@@ -5465,15 +5657,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2351,
-      "words_en": 1502,
+      "words_zh": 2425,
+      "words_en": 1537,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "animation-software-core"
+        "animation-software-core",
+        "3d-pipeline-core"
       ],
       "media_ids_en": [
-        "animation-software-core"
+        "animation-software-core",
+        "3d-pipeline-core"
       ],
       "files": {
         "zh": "tools/zh/animation-software.md",
@@ -5498,15 +5692,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2235,
-      "words_en": 1542,
+      "words_zh": 2308,
+      "words_en": 1584,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "audio-interface-core"
+        "audio-interface-core",
+        "scope-monitor-core"
       ],
       "media_ids_en": [
-        "audio-interface-core"
+        "audio-interface-core",
+        "scope-monitor-core"
       ],
       "files": {
         "zh": "tools/zh/audio-interface.md",
@@ -5704,15 +5900,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2241,
-      "words_en": 1533,
+      "words_zh": 2339,
+      "words_en": 1575,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "cfexpress-core"
+        "cfexpress-core",
+        "camera-choice-core"
       ],
       "media_ids_en": [
-        "cfexpress-core"
+        "cfexpress-core",
+        "camera-choice-core"
       ],
       "files": {
         "zh": "tools/zh/cfexpress.md",
@@ -5737,15 +5935,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2154,
-      "words_en": 1491,
+      "words_zh": 2253,
+      "words_en": 1533,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "cine-camera-core"
+        "cine-camera-core",
+        "camera-choice-core"
       ],
       "media_ids_en": [
-        "cine-camera-core"
+        "cine-camera-core",
+        "camera-choice-core"
       ],
       "files": {
         "zh": "tools/zh/cine-camera.md",
@@ -5838,15 +6038,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2322,
-      "words_en": 1473,
+      "words_zh": 2411,
+      "words_en": 1509,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "davinci-node-core"
+        "davinci-node-core",
+        "deep-lighting-safety-core"
       ],
       "media_ids_en": [
-        "davinci-node-core"
+        "davinci-node-core",
+        "deep-lighting-safety-core"
       ],
       "files": {
         "zh": "tools/zh/davinci-node.md",
@@ -5871,15 +6073,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2313,
-      "words_en": 1442,
+      "words_zh": 2385,
+      "words_en": 1477,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-ai-toolchain-core"
+        "deep-ai-toolchain-core",
+        "publish-checklist-core"
       ],
       "media_ids_en": [
-        "deep-ai-toolchain-core"
+        "deep-ai-toolchain-core",
+        "publish-checklist-core"
       ],
       "files": {
         "zh": "tools/zh/deep-ai-toolchain.md",
@@ -5904,15 +6108,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2086,
-      "words_en": 1472,
+      "words_zh": 2186,
+      "words_en": 1510,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-backup-321-core"
+        "deep-backup-321-core",
+        "storage-core"
       ],
       "media_ids_en": [
-        "deep-backup-321-core"
+        "deep-backup-321-core",
+        "storage-core"
       ],
       "files": {
         "zh": "tools/zh/deep-backup-321.md",
@@ -6038,15 +6244,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2119,
-      "words_en": 1335,
+      "words_zh": 2210,
+      "words_en": 1370,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-live-stream-chain-core"
+        "deep-live-stream-chain-core",
+        "deep-lighting-safety-core"
       ],
       "media_ids_en": [
-        "deep-live-stream-chain-core"
+        "deep-live-stream-chain-core",
+        "deep-lighting-safety-core"
       ],
       "files": {
         "zh": "tools/zh/deep-live-stream-chain.md",
@@ -6137,15 +6345,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2145,
-      "words_en": 1323,
+      "words_zh": 2252,
+      "words_en": 1357,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-post-workstation-core"
+        "deep-post-workstation-core",
+        "location-scout-core"
       ],
       "media_ids_en": [
-        "deep-post-workstation-core"
+        "deep-post-workstation-core",
+        "location-scout-core"
       ],
       "files": {
         "zh": "tools/zh/deep-post-workstation.md",
@@ -6170,15 +6380,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2023,
-      "words_en": 1434,
+      "words_zh": 2123,
+      "words_en": 1472,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "deep-storage-chain-core"
+        "deep-storage-chain-core",
+        "storage-core"
       ],
       "media_ids_en": [
-        "deep-storage-chain-core"
+        "deep-storage-chain-core",
+        "storage-core"
       ],
       "files": {
         "zh": "tools/zh/deep-storage-chain.md",
@@ -6271,15 +6483,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1949,
-      "words_en": 1357,
+      "words_zh": 2041,
+      "words_en": 1396,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "field-monitor-core"
+        "field-monitor-core",
+        "buy-monitor-hdr-core"
       ],
       "media_ids_en": [
-        "field-monitor-core"
+        "field-monitor-core",
+        "buy-monitor-hdr-core"
       ],
       "files": {
         "zh": "tools/zh/field-monitor.md",
@@ -6304,15 +6518,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1940,
-      "words_en": 1306,
+      "words_zh": 2035,
+      "words_en": 1344,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "field-recorder-core"
+        "field-recorder-core",
+        "audio-position-core"
       ],
       "media_ids_en": [
-        "field-recorder-core"
+        "field-recorder-core",
+        "audio-position-core"
       ],
       "files": {
         "zh": "tools/zh/field-recorder.md",
@@ -6403,15 +6619,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1788,
-      "words_en": 1255,
+      "words_zh": 1880,
+      "words_en": 1295,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "gimbal-core"
+        "gimbal-core",
+        "deep-camera-maintenance-core"
       ],
       "media_ids_en": [
-        "gimbal-core"
+        "gimbal-core",
+        "deep-camera-maintenance-core"
       ],
       "files": {
         "zh": "tools/zh/gimbal.md",
@@ -6436,15 +6654,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2180,
-      "words_en": 1534,
+      "words_zh": 2283,
+      "words_en": 1575,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "gimbal-balance-core"
+        "gimbal-balance-core",
+        "deep-camera-maintenance-core"
       ],
       "media_ids_en": [
-        "gimbal-balance-core"
+        "gimbal-balance-core",
+        "deep-camera-maintenance-core"
       ],
       "files": {
         "zh": "tools/zh/gimbal-balance.md",
@@ -6535,15 +6755,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2147,
-      "words_en": 1527,
+      "words_zh": 2253,
+      "words_en": 1571,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "led-panel-core"
+        "led-panel-core",
+        "camera-choice-core"
       ],
       "media_ids_en": [
-        "led-panel-core"
+        "led-panel-core",
+        "camera-choice-core"
       ],
       "files": {
         "zh": "tools/zh/led-panel.md",
@@ -6568,15 +6790,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1971,
-      "words_en": 1438,
+      "words_zh": 2060,
+      "words_en": 1476,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "light-stand-core"
+        "light-stand-core",
+        "deep-lighting-safety-core"
       ],
       "media_ids_en": [
-        "light-stand-core"
+        "light-stand-core",
+        "deep-lighting-safety-core"
       ],
       "files": {
         "zh": "tools/zh/light-stand.md",
@@ -6601,15 +6825,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2126,
-      "words_en": 1420,
+      "words_zh": 2210,
+      "words_en": 1461,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "lto-archive-core"
+        "lto-archive-core",
+        "storage-core"
       ],
       "media_ids_en": [
-        "lto-archive-core"
+        "lto-archive-core",
+        "storage-core"
       ],
       "files": {
         "zh": "tools/zh/lto-archive.md",
@@ -6700,15 +6926,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1963,
-      "words_en": 1338,
+      "words_zh": 2056,
+      "words_en": 1374,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "nas-core"
+        "nas-core",
+        "storage-core"
       ],
       "media_ids_en": [
-        "nas-core"
+        "nas-core",
+        "storage-core"
       ],
       "files": {
         "zh": "tools/zh/nas.md",
@@ -6733,15 +6961,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1768,
-      "words_en": 1308,
+      "words_zh": 1867,
+      "words_en": 1347,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "nd-gel-core"
+        "nd-gel-core",
+        "buy-monitor-hdr-core"
       ],
       "media_ids_en": [
-        "nd-gel-core"
+        "nd-gel-core",
+        "buy-monitor-hdr-core"
       ],
       "files": {
         "zh": "tools/zh/nd-gel.md",
@@ -6766,15 +6996,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1989,
-      "words_en": 1459,
+      "words_zh": 2092,
+      "words_en": 1504,
       "tables_zh": 3,
       "tables_en": 3,
       "media_ids_zh": [
-        "night-practical-core"
+        "night-practical-core",
+        "deep-low-light-core"
       ],
       "media_ids_en": [
-        "night-practical-core"
+        "night-practical-core",
+        "deep-low-light-core"
       ],
       "files": {
         "zh": "tools/zh/night-practical.md",
@@ -6799,15 +7031,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1958,
-      "words_en": 1230,
+      "words_zh": 2066,
+      "words_en": 1271,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "nle-compare-core"
+        "nle-compare-core",
+        "camera-choice-core"
       ],
       "media_ids_en": [
-        "nle-compare-core"
+        "nle-compare-core",
+        "camera-choice-core"
       ],
       "files": {
         "zh": "tools/zh/nle-compare.md",
@@ -7133,15 +7367,17 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2032,
-      "words_en": 1360,
+      "words_zh": 2137,
+      "words_en": 1405,
       "tables_zh": 4,
       "tables_en": 4,
       "media_ids_zh": [
-        "timecode-core"
+        "timecode-core",
+        "deep-camera-maintenance-core"
       ],
       "media_ids_en": [
-        "timecode-core"
+        "timecode-core",
+        "deep-camera-maintenance-core"
       ],
       "files": {
         "zh": "tools/zh/timecode.md",
@@ -8620,7 +8856,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1614,
+      "words_zh": 1626,
       "words_en": 1185,
       "tables_zh": 4,
       "tables_en": 4,
@@ -8653,7 +8889,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1679,
+      "words_zh": 1692,
       "words_en": 1127,
       "tables_zh": 4,
       "tables_en": 4,
@@ -8686,7 +8922,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1253,
+      "words_zh": 1277,
       "words_en": 774,
       "tables_zh": 2,
       "tables_en": 1,
@@ -8752,7 +8988,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1415,
+      "words_zh": 1431,
       "words_en": 1041,
       "tables_zh": 3,
       "tables_en": 3,
@@ -8785,7 +9021,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1516,
+      "words_zh": 1533,
       "words_en": 1130,
       "tables_zh": 4,
       "tables_en": 4,
@@ -8818,7 +9054,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1402,
+      "words_zh": 1417,
       "words_en": 1012,
       "tables_zh": 3,
       "tables_en": 3,
@@ -8851,7 +9087,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1600,
+      "words_zh": 1616,
       "words_en": 1085,
       "tables_zh": 4,
       "tables_en": 4,
@@ -8884,7 +9120,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1484,
+      "words_zh": 1505,
       "words_en": 1048,
       "tables_zh": 4,
       "tables_en": 4,
@@ -8917,7 +9153,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1272,
+      "words_zh": 1294,
       "words_en": 944,
       "tables_zh": 3,
       "tables_en": 3,
@@ -8950,7 +9186,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1618,
+      "words_zh": 1632,
       "words_en": 1119,
       "tables_zh": 4,
       "tables_en": 4,
@@ -8983,7 +9219,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1352,
+      "words_zh": 1364,
       "words_en": 862,
       "tables_zh": 3,
       "tables_en": 3,
@@ -9016,7 +9252,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1504,
+      "words_zh": 1523,
       "words_en": 1010,
       "tables_zh": 3,
       "tables_en": 3,
@@ -9049,7 +9285,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1288,
+      "words_zh": 1313,
       "words_en": 949,
       "tables_zh": 3,
       "tables_en": 3,
@@ -9082,7 +9318,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1633,
+      "words_zh": 1650,
       "words_en": 1260,
       "tables_zh": 4,
       "tables_en": 4,
@@ -9115,7 +9351,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1523,
+      "words_zh": 1533,
       "words_en": 1075,
       "tables_zh": 4,
       "tables_en": 4,
@@ -9148,7 +9384,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1678,
+      "words_zh": 1692,
       "words_en": 1119,
       "tables_zh": 4,
       "tables_en": 4,
@@ -9181,7 +9417,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1404,
+      "words_zh": 1423,
       "words_en": 936,
       "tables_zh": 3,
       "tables_en": 3,
@@ -9214,7 +9450,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1384,
+      "words_zh": 1407,
       "words_en": 907,
       "tables_zh": 3,
       "tables_en": 3,
@@ -9247,7 +9483,7 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1645,
+      "words_zh": 1664,
       "words_en": 1126,
       "tables_zh": 4,
       "tables_en": 4,
