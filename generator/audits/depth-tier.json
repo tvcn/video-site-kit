@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T22:45:52+08:00",
+    "generated_at": "2026-11-30T22:49:18+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 235,
-      "en_files": 268,
-      "pairs": 276
+      "zh_files": 229,
+      "en_files": 262,
+      "pairs": 270
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -19450,8 +19450,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 1 kitchen breakup scene, 3 pages of dialogue with 1 explanation cut, 1 cup, 1 active action per character, 1 visible change, 1 final position and 1 silent viewer, not ",
+        "| 1 | Cut 1 explanatory line and choose 1 cup as the centre object | 1 line cut with 1 object chosen and 0 decorative props |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -19461,7 +19464,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -19507,8 +19510,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "Conditions: a composite drill of a 2-minute short, 8 narration lines cut to 0, 3 actions, 1 visible obstacle, 2 attempts, 4 environment sounds and 1 viewer watching once, not a client case.",
+        "| 2 | Give the want 1 action each: place the lunchbox, wait for the phone, write the name | 3 actions with 0 interior states |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -19518,7 +19524,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -19620,8 +19626,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "Conditions: a composite drill of a 15-second ending, 2 shots (action plus reaction), A/B versions differing by 10 seconds and 3 viewers watching once each, not a client case.",
+        "| 2 | Keep 1 reaction shot lasting 3 seconds | 2 shots total 15 seconds with 0 second twist |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19633,7 +19642,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -19733,8 +19742,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "| 1 | Write 1 goal line on A4 and keep it identical across the midpoint | 1 goal line with 0 changes across 2 copies |",
+        "| 2 | Fill the old column with 3 actions: wait, message, reread old photos | 3 actions with 0 abstract words |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19744,7 +19756,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -19874,8 +19886,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 20 minutes of blocking, 3 tape marks, 2 passes without lines plus a third with lines, 1 joint camera-and-sound walk checking 3 blockers and 0 rehearsal takes in the cu",
+        "| 1 | Spend 20 minutes on blocking and tape door, chair and camera at 3 marks | 3 marks with 0 lines in the first 20 minutes |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -19885,7 +19900,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -19928,8 +19943,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 1 scene page, 1-2 actions per paragraph, 1 state turned into an action, 2 objects with 1 use each and 1 read by camera plus 1 by sound, not a client case.",
+        "| 1 | Rewrite 1 page as visible and audible facts: who sits where, what is in hand, what is outside | 1 page with 0 interior-state sentences |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19939,7 +19957,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20793,8 +20811,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "条件：1 场厨房分手戏、3 页台词删去 1 句解释、1 只杯子、2 人各 1 个主动动作、1 处可见变化、1 个结尾位置、1 位陌生人静音看 1 遍的复合演练，不是客户案例。",
+        "| 1 | 删掉 1 句解释台词，选 1 只杯子作中心物件 | 1 句删掉、1 个物件入选，0 个装饰道具 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -20804,7 +20825,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20850,8 +20871,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "条件：1 条 2 分钟短片、8 句旁白删到 0、3 个动作、1 处可见障碍、2 次尝试、4 类环境声、1 位陌生人看 1 遍的复合演练，不是客户案例。",
+        "| 1 | 把 8 句旁白删到 0，写 1 句可拍的“想要什么” | 1 个可拍目标，0 句解释 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -20861,7 +20885,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20963,8 +20987,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "条件：1 个 15 秒结尾、2 个镜头（动作 + 反应）、A/B 两版相差 10 秒、3 位观众各看 1 遍的复合演练，不是客户案例。",
+        "| 1 | 最后一个镜头拍选择后的动作：放下钥匙 | 1 个动作，0 句解释旁白 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -20976,7 +21003,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21078,8 +21105,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "条件：1 张 A4、1 行目标前后不变、左右两栏各 3 个可拍动作、1 个由主角独立完成的转向、1 位观众静音看 1 遍的复合演练，不是客户案例。",
+        "| 1 | 在 A4 上写 1 行目标，中点前后完全一样 | 1 行目标，2 次抄写 0 处改动 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21089,7 +21119,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21219,8 +21249,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "条件：20 分钟走位、3 个胶带标记、2 遍无词 + 第 3 遍带词、摄影与录音同行 1 遍查 3 项遮挡、0 条排练素材的复合演练，不是客户案例。",
+        "| 1 | 前 20 分钟只走位，用胶带标门、椅、机位 3 处 | 3 个标记，0 句台词 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21230,7 +21263,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21273,8 +21306,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "条件：1 页场景、每段 1–2 个动作、1 个状态换成动作、2 个物件各有 1 个用途、摄影与录音各读 1 遍的复合演练，不是客户案例。",
+        "| 2 | 每段只留 1–2 个动作，删掉纯装饰物 | 3 段各 1–2 个动作，装饰物 0 个 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21284,7 +21320,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },

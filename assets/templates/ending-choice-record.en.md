@@ -9,20 +9,34 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 15 seconds / 2 shots |  |
+| 3-second reaction |  |
+| A/B differ by 10 seconds |  |
+| 3 viewers, 1 pass each |  |
+
 ## Step log
+
 | Step | Action | Observation | Pass |
 |---|---|---|---|
-| 1 | Make the last shot an action after the choice: keys down, door closed, walking away |  |  |
-| 2 | Do not add voice-over explaining why |  |  |
-| 3 | Cut two endings, one stopping on the action and one with ten extra seconds, and compare |  |  |
+| 1 | Make the last shot the action after the choice: put the keys down | 1 action with 0 explanatory voice-over |  |
+| 2 | Keep 1 reaction shot lasting 3 seconds | 2 shots total 15 seconds with 0 second twist |  |
+| 3 | Cut version A stopping on the action and version B adding 10 seconds | 2 versions differ by 10 seconds |  |
+| 4 | Ask 3 viewers to watch once and name what she chose | 3 viewers name the same choice with 0 why questions |  |
+| 5 | Drop the voice-over and second twist; keep version A | 1 version with 0 voice-over lines and 0 extra twists |  |
+| 6 | Keep 1 caption line that does not explain the future | 1 caption line with 0 what-happens-next sentences |  |
 
 ## Failure attribution
+
 | Failed step | Symptom | Real cause | Fix |
 |---|---|---|---|
-|  |  |  |  |
+| 3 · Cut version A stopping on the action and version B adding 10 seconds | 2 of 3 viewers say version B with 10 extra seconds loses force | explanation does the judging that the audience should do | return to A, stop on the keys and hold the reaction for 3 seconds |
 
 ## Acceptance
-- [ ] Every step completed
-- [ ] Source boundary checked
-- [ ] Failure recorded
-- [ ] Another person repeated from the record
+- [ ] 1 post-choice action with 0 explanatory voice-over
+- [ ] 2 shots totalling 15 seconds with 0 second twist
+- [ ] 3 viewers naming the same choice with 0 why questions
+- [ ] 1 caption line with 0 future explanation
