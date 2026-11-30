@@ -134,12 +134,12 @@ shoot.lighting.lighting-style,shoot,article,lighting-style,P2,30,100,100,100,216
 shoot.camera.nd-filter,shoot,article,nd-filter,P2,30,100,100,100,1918,1549,3,3,nd-filter-core,nd-filter-core,,0,0,0,False,,,shoot/zh/nd-filter.md | shoot/en/nd-filter.md
 shoot.lighting.night-interior,shoot,article,night-interior,P2,30,100,100,100,2134,1489,3,3,night-interior-core,night-interior-core,,0,0,0,False,,,shoot/zh/night-interior.md | shoot/en/night-interior.md
 shoot.camera.sensor-size,shoot,article,sensor-size,P2,30,100,100,100,2321,1634,3,3,sensor-size-core,sensor-size-core,,0,0,0,False,,,shoot/zh/sensor-size.md | shoot/en/sensor-size.md
-shoot.safety.set-safety,shoot,article,set-safety,P2,30,100,100,100,2077,1360,3,3,set-safety-core,set-safety-core,,0,0,0,False,,,shoot/zh/set-safety.md | shoot/en/set-safety.md
-shoot.camera.shutter-angle,shoot,article,shutter-angle,P2,30,100,100,100,1786,1343,3,3,shutter-angle-core,shutter-angle-core,,0,0,0,False,,,shoot/zh/shutter-angle.md | shoot/en/shutter-angle.md
-shoot.movement.stabilizer,shoot,article,stabilizer,P2,30,100,100,100,1865,1274,3,3,stabilizer-core,stabilizer-core,,0,0,0,False,,,shoot/zh/stabilizer.md | shoot/en/stabilizer.md
-shoot.exposure.waveform,shoot,article,waveform,P2,30,100,100,100,2032,1477,3,3,waveform-core,waveform-core,,0,0,0,False,,,shoot/zh/waveform.md | shoot/en/waveform.md
+shoot.safety.set-safety,shoot,article,set-safety,P2,30,100,100,100,2255,1511,3,3,set-safety-core,set-safety-core,,0,0,0,False,,,shoot/zh/set-safety.md | shoot/en/set-safety.md
+shoot.camera.shutter-angle,shoot,article,shutter-angle,P2,30,100,100,100,1874,1481,3,3,shutter-angle-core,shutter-angle-core,,0,0,0,False,,,shoot/zh/shutter-angle.md | shoot/en/shutter-angle.md
+shoot.movement.stabilizer,shoot,article,stabilizer,P2,30,100,100,100,2060,1382,3,3,stabilizer-core,stabilizer-core,,0,0,0,False,,,shoot/zh/stabilizer.md | shoot/en/stabilizer.md
+shoot.exposure.waveform,shoot,article,waveform,P2,30,100,100,100,2113,1552,3,3,waveform-core,waveform-core,,0,0,0,False,,,shoot/zh/waveform.md | shoot/en/waveform.md
 shoot.lighting.window-light,shoot,article,window-light,P2,30,100,100,100,3253,2242,4,4,window-light-core,window-light-core,,0,0,0,False,,,shoot/zh/lighting/window-light.md | shoot/en/lighting/window-light.md
-shoot.sound.wireless-lav,shoot,article,wireless-lav,P2,30,100,100,100,2023,1386,3,3,wireless-lav-core,wireless-lav-core,,0,0,0,False,,,shoot/zh/wireless-lav.md | shoot/en/wireless-lav.md
+shoot.sound.wireless-lav,shoot,article,wireless-lav,P2,30,100,100,100,2136,1501,3,3,wireless-lav-core,wireless-lav-core,,0,0,0,False,,,shoot/zh/wireless-lav.md | shoot/en/wireless-lav.md
 story.deep.deep-coverage-board,story,article,deep-coverage-board,P2,30,100,100,100,1783,1186,4,4,deep-coverage-board-core,deep-coverage-board-core,,0,0,0,False,,,story/zh/deep-coverage-board.md | story/en/deep-coverage-board.md
 story.deep.deep-dialogue-subtext,story,article,deep-dialogue-subtext,P2,30,100,100,100,1843,1192,4,4,deep-dialogue-subtext-core,deep-dialogue-subtext-core,,0,0,0,False,,,story/zh/deep-dialogue-subtext.md | story/en/deep-dialogue-subtext.md
 story.deep.deep-performance-direction,story,article,deep-performance-direction,P2,30,100,100,100,2934,1912,5,5,deep-performance-direction-core,deep-performance-direction-core,,0,0,0,False,,,story/zh/deep-performance-direction.md | story/en/deep-performance-direction.md

@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T22:42:35+08:00",
+    "generated_at": "2026-11-30T22:45:52+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 239,
-      "en_files": 272,
-      "pairs": 280
+      "zh_files": 235,
+      "en_files": 268,
+      "pairs": 276
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -17543,8 +17543,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 1 shoot day, 3 hazard types (cables, stands, road), 4 stands with 2 sandbags each, 2 spotters, 6 hi-vis vests and 6 crew members recalling 3 call-sheet points, not a c",
+        "| 2 | Tape every walkway cable flat and give each of 4 stands 2 sandbags | 0 untaped cables with 8 sandbag points across 4 stands |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -17554,7 +17557,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17570,9 +17573,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 5,
       "numeric_evidence": [
-        "| 2 | Use 90 degrees for crisper action or 360 degrees for more smear | Motion blur matches the choice: crisp action or softer smear"
+        "Conditions: a composite drill of a 25p project with 3 angles (180 degrees at 1/50, 90 degrees at 1/100, 360 degrees at 1/25) and 3 test takes reviewed under 50Hz lights, not a client case.",
+        "| 3 | Shoot 1 take at 90 degrees / 1/100 for crisper action | 2 takes compare with 1 crisper take and 0 flicker |"
       ],
       "figures": 1,
       "captions": 3,
@@ -17599,8 +17603,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "| 2 | Walk 20 metres empty with bent knees and heel-first steps | 1 twenty-metre empty walk with 0 changes in stride |",
+        "| 4 | Turn once at the end of 20 metres using the feet, not the waist | 1 turn with 0 head whip or lateral snap |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -17610,7 +17617,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17626,8 +17633,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "Conditions: a composite drill of a face at 55-65 IRE, sky or window below 95 IRE, zebras at 95 percent, 1 skin-tone vector line and 2 review passes after cutting light or adding ND, not a client case.",
+        "| 3 | Set zebras to 95 percent and check where highlights sit | 1 highlight range is locatable with 0 guesses |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -17637,7 +17647,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17653,8 +17663,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "| 5 | Walk the actor through the whole set once, then listen for 30 seconds | 1 full lap with 0 dropouts or static |",
+        "Final decision: 10-centimetre hide, 2 tracks, 0 dropouts over 1 full lap and 0 rub or static in 30 seconds; the transmitter never goes in a pocket."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -17664,7 +17677,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -18979,8 +18992,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "条件：1 个拍摄日、3 类风险（电缆/灯架/道路）、4 个灯架各压 2 袋沙袋、2 名扶架人、6 件反光背心、6 人复述 3 项通告信息的复合演练，不是客户案例。",
+        "| 1 | 开机前走场 1 圈，标出电缆、灯架、道路 3 类风险 | 3 类风险各 1 张标记，0 类漏项 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -18990,7 +19006,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -19006,9 +19022,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 9,
       "numeric_evidence": [
-        "| 2 | 要更利落的动作可用 90 度，要更多拖影可用 360 度 | 动作的拖影程度符合要利落还是要柔和的选择。"
+        "条件：25p 项目、180°=1/50 / 90°=1/100 / 360°=1/25 三档、50Hz 现场灯光、3 条试拍各回放 1 遍的复合演练，不是客户案例。",
+        "| 1 | 按 25p × 180° 算出 1/50，写进场记 | 1 个算式成立，0 处凭感觉拧快门 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -19035,8 +19052,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "条件：20 米空走 + 20 米带机走、2 次节奏对照、1 次脚步转弯、3 段回放（直线/转弯/终点）的复合演练，不是客户案例。",
+        "| 1 | 先做相机校正与稳定，最后做构图微调 | 3 步顺序写进场记，0 处先裁再稳 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19046,7 +19066,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -19062,8 +19082,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "条件：人脸 55–65 IRE、天空/窗 <95 IRE、斑马设 95%、矢量肤色线 1 条、减光或加 ND 后回放 2 遍的复合演练，不是客户案例。",
+        "| 1 | 波形图先把人脸放到 55–65 IRE | 1 个人脸区间读数落在 55–65 IRE，0 处死白 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19073,7 +19096,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -19089,8 +19112,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 10,
+      "numeric_evidence": [
+        "条件：1 个干净频道、咪头领口下 10 厘米、发射器后腰、2 条录音轨、全场走 1 圈 + 30 秒监听、2 块备用电池的复合演练，不是客户案例。",
+        "| 1 | 开拍前扫频，选 1 个干净频道 | 1 个频道，0 处与其他无线设备撞频 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19100,7 +19126,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
