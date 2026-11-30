@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T00:20:46+08:00",
+    "generated_at": "2026-12-01T00:26:09+08:00",
     "mode": "fail",
     "files": 1014,
     "pairs": 507,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 175,
-      "en_files": 209,
-      "pairs": 212
+      "zh_files": 166,
+      "en_files": 199,
+      "pairs": 203
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -33,7 +33,7 @@
       "failing_files": 0,
       "note": "E6: linked work record must exist, be non-empty and carry page-specific fields traceable to the page body."
     },
-    "pass_files": 600,
+    "pass_files": 619,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -204,8 +204,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: split background, character, foreground and light into 4 layers with 1 grade each; move only 1 layer when the acting changes, with 0 repaints of background and light, matching position befo"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -224,12 +226,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/en/3d/3d-pipeline.md",
@@ -1076,8 +1078,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: test 3 spheres under 1 lamp with roughness from 0.2 to 0.8; state the highlight difference between the 0.2 and 0.8 balls before applying 1 texture."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -1097,12 +1101,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/en/mg-infographic.md",
@@ -1113,8 +1117,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: at 24 fps make a still version readable, then add 5 seconds of entrance moving only position and opacity; after 1 muted review the 3 information beats are clear without colour carrying the "
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -1133,12 +1139,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/en/mg-rhythm.md",
@@ -1261,8 +1267,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: build 3 primary forms at 24 fps, rotate 1 full turn to check the silhouette, fix proportion before subdivision, and lock the shape within 10 minutes before materials."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -1282,12 +1290,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/en/render.md",
@@ -1490,8 +1498,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: measure the puppet height into 1 file, derive set size from perspective, and align every prop to 1 line from camera to background so the puppet reads correctly at the door and table with 0 "
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -1510,12 +1520,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/en/timing/animation-timing.md",
@@ -1766,8 +1776,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "改角色动作时只动 1 层，背景和光效 0 次重画，合成先对位置再对光影。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -1786,12 +1798,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/zh/3d/3d-pipeline.md",
@@ -2684,8 +2696,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：24 fps 下先做静止版读清，再补 5 秒入场只动位置与透明度；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -2704,12 +2718,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/zh/mg-rhythm.md",
@@ -2835,8 +2849,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：24 fps 场景下先搭 3 圈主要结构，转 1 圈检查轮廓；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -2856,12 +2872,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/zh/render.md",
@@ -3066,8 +3082,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "用 1 条透视线从镜头连到背景，人偶站在门桌旁比例成立，0 处靠镜头藏。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -3086,12 +3104,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "animation/zh/timing/animation-timing.md",
@@ -3335,8 +3353,10 @@
       "depth": "",
       "type": "literacy",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: scroll 2 accounts for 10 minutes each on one topic, log the first 20 posts into 1 file and mark repeats, then search for 1 opposing view and clear 1 interest tag to compare the recommendati"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -3356,12 +3376,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "context/en/camera-obscura.md",
@@ -5138,8 +5158,10 @@
       "depth": "",
       "type": "literacy",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：同一话题用 2 个账号各刷 10 分钟，记录前 20 条并标重复；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -5159,12 +5181,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "context/zh/camera-obscura.md",
@@ -7446,8 +7468,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: in 60 seconds of documentary, film 1 person doing 1 real task, keep the interview out of the first 10 seconds, and set the structure only after 1 visible change occurs in 1 scene."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -7467,12 +7491,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/drama/vertical-drama.md",
@@ -8262,8 +8286,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: cut a 90-second music video into 3 blocks of 30, 25 and 35 seconds to the song, establish the motif in the first 30 seconds, give each block 1 visual change, and explain nothing in the last"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -8282,12 +8308,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/news-breakdown.md",
@@ -8379,8 +8405,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: split 60 seconds of news into 3 parts (scene, background, impact), each answering 1 question, keep only directly relevant background, and close with 1 actionable step or a stated uncertaint"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -8400,12 +8428,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/product-ad-breakdown.md",
@@ -9148,8 +9176,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: a vlog in 60 seconds runs 3 sections (depart, encounter, change), gives the reason to go in the first 10 seconds, keeps 1 unplanned event in the middle, and lands 1 visible small change in "
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -9168,12 +9198,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/wedding-breakdown.md",
@@ -9947,8 +9977,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：60 秒纪录片先拍 1 个人做 1 件正在做的事，采访不放在前 10 秒；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -9968,12 +10000,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/drama/vertical-drama.md",
@@ -10765,8 +10797,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：90 秒 MV 按 30 秒、25 秒、35 秒 3 段配歌的结构，前 30 秒立住母题；",
+        "每段落 1 个视觉变化，最后 45 秒不靠旁白解释。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -10785,12 +10820,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/news-breakdown.md",
@@ -10882,8 +10917,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：60 秒新闻按现场、背景、影响 3 段拆，每段回答 1 个问题；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -10903,12 +10940,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/product-ad-breakdown.md",
@@ -11658,8 +11695,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：60 秒 Vlog 按出发、遇到、改变 3 段，开头 10 秒给出发理由；",
+        "中段保留 1 个计划外的人或事，结尾落在 1 个看得见的小改变。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -11678,12 +11718,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/wedding-breakdown.md",
