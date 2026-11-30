@@ -9,21 +9,34 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 5 photography lessons / 12 minutes each |  |
+| goal: open waveform and adjust 1 stop in 10 minutes |  |
+| 30-second demo / 3 checkpoints |  |
+| learner fills a 3-row sheet |  |
+
 ## Step log
+
 | Step | Action | Observation | Pass |
 |---|---|---|---|
-| 1 | Doable goal: “understand exposure” cannot be checked; “open the waveform on your camera and adjust one stop” can |  |  |
-| 2 | Practice inside the video: does the video ask the learner to pause and do it once? Without practice, information only passes through the eyes |  |  |
-| 3 | Specific error demo: not “do not overexpose” but “when the highlight hits the top, which part of the waveform turns red” |  |  |
-| 4 | Checkable result: the learner can say pass or fail without waiting for the teacher |  |  |
+| 1 | Write a doable goal: open the waveform and adjust 1 stop in 10 minutes | 1 line uses a verb and can be observed, not "understand exposure" |  |
+| 2 | Show the correct result once in 30 seconds, then explain why | 1 result is visible in 30 seconds before the explanation |  |
+| 3 | Teach 1 action per lesson; exposure, sound and framing are separate | 12 minutes carry 1 new concept with 0 three-concept stuffing |  |
+| 4 | Add a "pause and do it once" prompt with 3 checkpoints | 3 checkpoints each hold 1 judgeable action and the learner does 1 |  |
+| 5 | Learner fills 3 rows: done / not done / where stuck | 3 rows are filled the same day and the next lesson starts where they stuck |  |
 
 ## Failure attribution
+
 | Failed step | Symptom | Real cause | Fix |
 |---|---|---|---|
-|  |  |  |  |
+| 1 · Write a doable goal: open the waveform and adjust 1 stop in 10 minutes | the goal says "understand exposure" and the learner names no button | the goal is not doable or observable | rewrite as 1 action in 10 minutes and verify with 3 rows |
 
 ## Acceptance
-- [ ] Every step completed
-- [ ] Source boundary checked
-- [ ] Failure recorded
-- [ ] Another person repeated from the record
+- [ ] 1 goal line uses an observable verb
+- [ ] 1 result visible in the 30-second demo
+- [ ] 12 minutes carry 1 new concept with 0 stuffing
+- [ ] 3 checkpoints each hold 1 judgeable action
+- [ ] 3 rows filled the same day with the next lesson from the stuck point

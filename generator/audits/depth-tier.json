@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T22:04:02+08:00",
+    "generated_at": "2026-11-30T22:11:22+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 265,
-      "en_files": 299,
-      "pairs": 308
+      "zh_files": 259,
+      "en_files": 292,
+      "pairs": 301
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -5053,10 +5053,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 7,
       "numeric_evidence": [
-        "Establish action 00:00–00:12 The repairer lifts the loose back, inspects it and chooses an approach Check repairability first",
-        "Show resistance 00:12–00:28 Old adhesive blocks disassembly; retain the pause and tool choice Repair is not easy or instant"
+        "| 1 | Establish action 00:00-00:12: lift the loose back, inspect, then choose | 1 inspection is visible within 12 seconds, not a staged pose |",
+        "| 2 | Show resistance 00:12-00:28: old adhesive blocks disassembly, keep the pause and tool change | 16 seconds hold 1 pause and 1 tool change that can be named |"
       ],
       "figures": 1,
       "captions": 3,
@@ -5256,8 +5256,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "Lesson 1 is exposure: the learner opens the waveform on their own camera and adjusts 1 stop within 10 minutes; a 30-second opening demo, 3 checkpoints and a 3-row acceptance sheet.",
+        "| 1 | Write a doable goal: open the waveform and adjust 1 stop in 10 minutes | 1 line uses a verb and can be observed, not \"understand exposure\" |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -5267,7 +5270,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -5373,8 +5376,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "| 3 | Follow the walker with a stabilizer at walking speed, 1 pass per space | 5 spaces each hold 1 use action: sit, switch on a light, set a bag down, boil water |",
+        "Failure contrast: if step 3 sweeps every room in 3 seconds with no people, the viewer only remembers \"big.\" Give each space 1 real use action and 1 pass, and add 1 person or furniture piece for scale;"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -5384,7 +5390,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -5670,8 +5676,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "Set 1 rule: a locked camera for 10 minutes, 1 room only, 1 colour only",
+        "Follow the 0-15s rule, 15-30s repeat one, 30-45s repeat two, 45-55s break, 55-60s aftermath and a 2s end card, then ask 1 person who has not read the script to verify."
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 3,
@@ -5681,7 +5690,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -5697,8 +5706,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "A 40-second matte lipstick film in six beats: 00:00-00:06 material, 00:06-00:14 action, 00:14-00:22 product, 00:22-00:28 light, 00:28-00:34 evidence, 00:34-00:40 close; previewed on MacBook Pro M1 / i",
+        "| 1 | 00:00-00:06 material close-up: lip texture and matte surface in one frame | 1 visible lip texture in 6 seconds, not a \"matte\" subtitle |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -5708,7 +5720,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -5778,8 +5790,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "A 75-second beef noodle film in six beats: 00:00-00:08 ingredient, 00:08-00:20 hand, 00:20-00:35 heat, 00:35-00:50 change, 00:50-01:05 eating, 01:05-01:15 aftertaste; previewed on MacBook Pro M1 / iPh",
+        "| 1 | 00:00-00:08 ingredient close-up: noodle cross-section and steam | 1 cross-section and 1 steam detail visible in 8 seconds |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -5789,7 +5804,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -6062,8 +6077,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "A 3-minute song with 3 marked boundaries: verse 0:30-1:00, chorus 1:00-1:30, bridge 2:00-2:15; long takes for the verse, 1 memory action every 4 beats in the chorus, timed at 120 BPM.",
+        "| 1 | Import the song and mark 3 section boundaries on the timeline | 3 time points for verse, chorus and bridge are visible before shots |"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 3,
@@ -6073,7 +6091,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -6146,8 +6164,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "A 30-second news item in 3 beats: 0-5 seconds the scene, 5-15 seconds verification, 15-30 seconds context and impact",
+        "| 1 | 0-5 seconds: scene footage or sound, not an anchor intro | 1 piece of scene sound and picture in 5 seconds with 0 anchor lines |"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 3,
@@ -6157,7 +6178,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -6884,10 +6905,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 9,
       "numeric_evidence": [
-        "建立动作 00:00–00:12 维修师拿起松动椅背，先检查再决定处理方式 先判断是否可修",
-        "显示阻力 00:12–00:28 旧胶层阻碍拆解，镜头保留停顿与工具选择 承认修复不轻松"
+        "1 位维修师、1 张工作台、2 个拍摄日，目标 90 秒无旁白；",
+        "| 1 | 建立动作 00:00–00:12：拿起松动椅背，先检查再决定 | 12 秒内 1 次检查动作可见，不是摆拍 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -7088,8 +7109,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "取第 1 节曝光：目标是学员在 10 分钟内打开自己相机的波形并调整 1 档；",
+        "开场 30 秒示范，片中 3 个检查点，学员填 3 行验收表。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -7099,7 +7123,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -7205,8 +7229,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "第 1 镜用 24–28mm，每个空间 1 个使用动作，结尾落在餐桌；",
+        "| 1 | 画 1 条动线并按真实居住顺序走 1 遍 | 观众看 1 遍能复述 5 个空间的顺序，不按房间编号 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -7216,7 +7243,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -7502,8 +7529,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 10,
+      "numeric_evidence": [
+        "立 1 条规则：固定机位 10 分钟、只拍 1 个房间、只用 1 种颜色；",
+        "按 0–15s 规则段、15–30s 重复 1、30–45s 重复 2、45–55s 打破、55–60s 余波、2s 片尾走 1 遍，找 1 位没看过脚本的人验收。"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 2,
@@ -7513,7 +7543,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -7529,8 +7559,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "1 支哑光唇膏 40 秒短片，六拍时间码 00:00–00:06 材质、00:06–00:14 动作、00:14–00:22 产品、00:22–00:28 光线、00:28–00:34 证据、00:34–00:40 收尾；",
+        "| 1 | 00:00–00:06 材质近景：唇纹与哑光表面同框 | 6 秒里 1 处唇纹可见，不靠字幕写“哑光” |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -7540,7 +7573,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -7610,8 +7643,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "1 碗牛肉面 75 秒短片，六拍 00:00–00:08 食材、00:08–00:20 手、00:20–00:35 热、00:35–00:50 变化、00:50–01:05 入口、01:05–01:15 余味；",
+        "| 1 | 00:00–00:08 食材近景：面条断面与汤面热气同框 | 8 秒里 1 处断面与 1 处热气可见 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -7621,7 +7657,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -7894,8 +7930,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "1 首 3 分钟歌，标 3 段边界：主歌 0:30–1:00、副歌 1:00–1:30、桥段 2:00–2:15；",
+        "| 2 | 主歌 0:30–1:00 用长镜头建立空间 | 30 秒主歌里 1 个连续镜头，副歌切点更密 |"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 2,
@@ -7905,7 +7944,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -7978,9 +8017,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 7,
       "numeric_evidence": [
-        "| 1 | 0 到 5 秒给现场 | 前 5 秒是现场画面或现场声音，不是主播口播。"
+        "1 条 30 秒短新闻按 0–5 秒现场、5–15 秒核实、15–30 秒背景和影响 3 段走；",
+        "| 1 | 0–5 秒给现场：现场画面或现场声，不是主播口播 | 前 5 秒 1 处现场声画，0 句主播开场 |"
       ],
       "figures": 2,
       "captions": 4,
