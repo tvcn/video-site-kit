@@ -9,13 +9,25 @@
 | AI Audio Tool: Rights and Quality | Single page and project file | Do not judge timbre alone; a personal-use license still blocks co… |  |
 | Cloud Render: Cost and Transfer | Single page and reviewer | Do not look at price per frame alone; uploading 10 GB can take lo… |  |
 
-## A/B variable log
-| Version | Only change | Before | After | Observable signal | Keep/revert |
-|---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
 
-## Three gates
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| Character reference and seed |  |
+| item-by-item checks on three shots |  |
+| three ten-second shots |  |
+| sibilance, pauses and tails |  |
+| upload speed and three time segments for 10 GB |  |
+| written commercial licence scope |  |
+
+## Variable log
+| Round | Only change | Before | After | Observable signal | Keep/revert |
+|---|---|---|---|---|---|
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
+
+## Checks
 - [ ] The same prompt keeps the character consistent across three shots
 - [ ] Camera motion and duration respond to specific controls
 - [ ] Failure cases are saved and the boundary is known
@@ -26,7 +38,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

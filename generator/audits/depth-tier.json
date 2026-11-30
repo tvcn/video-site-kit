@@ -1,18 +1,18 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T16:48:48+08:00",
+    "generated_at": "2026-11-30T17:09:56+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
     "template_deep_case": {
-      "zh_files": 42,
-      "en_files": 42,
-      "pairs": 42
+      "zh_files": 34,
+      "en_files": 34,
+      "pairs": 34
     },
     "numeric_chain": {
-      "zh_files": 401,
-      "en_files": 438,
-      "pairs": 448
+      "zh_files": 369,
+      "en_files": 412,
+      "pairs": 422
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -44,7 +44,7 @@
       "numeric_chains": 8,
       "numeric_evidence": [
         "Conditions: a seated character pushes a card from the middle of a table past the edge and stops; 24 fps, 48 frames, 1920 × 1080; separate body, right arm, card and hair layers; action test only, with ",
-        "The card's right edge touches it at f17 and stops at x=222, eight units beyond the edge."
+        "The table edge is at x=214. The card's right edge touches it at f17 and stops at x=222, eight units beyond the edge."
       ],
       "figures": 1,
       "captions": 3,
@@ -73,8 +73,8 @@
       "template_hits": [],
       "numeric_chains": 8,
       "numeric_evidence": [
-        ", 3 seconds, 24 fps, 72 frames, medium close-up; four mouth groups plus one neutral transition.",
-        "Calculate the range | 3 seconds × 24 fps | 72 frames, numbered 1–72 |"
+        "Conditions: English line Meet me by the map., 3 seconds, 24 fps, 72 frames, medium close-up; four mouth groups plus one neutral transition",
+        "| 1. Calculate the range | 3 seconds × 24 fps | 72 frames, numbered 1–72 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -101,10 +101,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 7,
+      "numeric_chains": 6,
       "numeric_evidence": [
-        "Conditions: side-view character walk at 24 fps, with 32 frames for one left-right gait at 1920 × 1080.",
-        "Left contact is f1, left down f5, passing f9 and up f13; right contact is f17, right down f21, passing f25 and up f29."
+        "Conditions: side-view character walk at 24 fps, with 32 frames for one left-right gait at 1920 × 1080. The camera is locked and the ground uses world coordinates",
+        "Left contact is f1, left down f5, passing f9 and up f13; right contact is f17, right down f21, passing f25 and up f29. During playback f33 returns to the same relative pose as f1 but is not exported a"
       ],
       "figures": 1,
       "captions": 3,
@@ -187,7 +187,7 @@
       "template_hits": [],
       "numeric_chains": 8,
       "numeric_evidence": [
-        "Conditions: shot SH014 shows a character pushing a card across a table to the right and stopping; 4 seconds, 24 fps, 96 frames, 1920 × 1080; locked side-view camera.",
+        "Conditions: shot SH014 shows a character pushing a card across a table to the right and stopping; 4 seconds, 24 fps, 96 frames, 1920 × 1080; locked side-view camera",
         "Card contact with the table edge occurs at f48 and the card stops at f96."
       ],
       "figures": 1,
@@ -1035,10 +1035,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 5,
+      "numeric_chains": 6,
       "numeric_evidence": [
         "Conditions: a wooden block travels right along a horizontal track and stops; 24 fps, 2 seconds, 48 exposures, 1920 × 1080; locked-off camera, continuous light and manual camera settings; total travel ",
-        "Plan acceleration | f1 to f9: 8 moves × 1 mm | f9 reaches 8 mm |"
+        "| 1. Count exposures | 2 seconds × 24 fps | 48 exposures, numbered 1–48 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -1122,7 +1122,7 @@
       "numeric_chains": 5,
       "numeric_evidence": [
         "Conditions: a metal strip is pushed left across a still table, accelerates through 288 screen units and stops at the table edge; 24 fps, 2 seconds, 48 frames; seven key poses only, with no rebound or ",
-        "Count frames | 2 seconds × 24 fps | 48 frames, numbered 1–48, with 47 frame intervals |"
+        "| 1. Count frames | 2 seconds × 24 fps | 48 frames, numbered 1–48, with 47 frame intervals |"
       ],
       "figures": 1,
       "captions": 3,
@@ -1208,8 +1208,8 @@
       "template_hits": [],
       "numeric_chains": 13,
       "numeric_evidence": [
-        "，3 秒，24 fps，总帧数 72，角色半身近景；",
-        "算范围 | 3 秒 × 24 fps | 72 帧，帧号 1–72 |"
+        "条件：英文台词 Meet me by the map.，3 秒，24 fps，总帧数 72，角色半身近景；",
+        "| 1. 算范围 | 3 秒 × 24 fps | 72 帧，帧号 1–72 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -1236,10 +1236,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 11,
+      "numeric_chains": 12,
       "numeric_evidence": [
         "条件：侧视角色走路，24 fps，32 帧完成一次左右步态，1920 × 1080；",
-        "左接触在 f1，左下 f5、经过 f9、上升 f13；"
+        "一个完整循环角色前进 160 个单位，脚长为 80 个单位。"
       ],
       "figures": 1,
       "captions": 3,
@@ -1990,8 +1990,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 1 | 把音乐波形放到时间线，标出 8 个重拍 | 时间线上标出 8 个重拍，每个都有对应关键帧。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -2001,7 +2003,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -2183,10 +2185,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 9,
+      "numeric_chains": 11,
       "numeric_evidence": [
         "24 fps，2 秒，48 次曝光，1920 × 1080；",
-        "算曝光 | 2 秒 × 24 fps | 48 次曝光，编号 1–48 |"
+        "| 1. 算曝光 | 2 秒 × 24 fps | 48 次曝光，编号 1–48 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -2267,10 +2269,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 7,
       "numeric_evidence": [
         "24 fps，2 秒，48 帧；",
-        "算总帧数 | 2 秒 × 24 fps | 48 帧，帧号 1–48，共 47 个帧间隔 |"
+        "| 1. 算总帧数 | 2 秒 × 24 fps | 48 帧，帧号 1–48，共 47 个帧间隔 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -2411,7 +2413,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "Conditions: this is a hypothetical 24-second, 1920×1080, 24fps concept plan, not a client project and not a claim that any model passed a test."
+        "Conditions: this is a hypothetical 24-second, 1920×1080, 24fps concept plan, not a client project and not a claim that any model passed a test"
       ],
       "figures": 1,
       "captions": 3,
@@ -2467,7 +2469,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "5 mm pinhole, screen 15 cm from the hole | [ ] The shoebox projects an inverted image with a 0 |"
+        "| 1 | Build one from a shoebox: 0.5 mm pinhole, screen 15 cm from the hole | [ ] The shoebox projects an inverted image with a 0 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -2919,9 +2921,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 2,
       "numeric_evidence": [
-        "The total is 2 × 24 = 48 frames."
+        "The total is 2 × 24 = 48 frames",
+        "| 5. Check local average velocity | Frames 0–8: 1÷8=0.125; frames 32–40: 11÷8=1.375 pixels per frame | Values describe screen displacement, not real gravitational acceleration |"
       ],
       "figures": 1,
       "captions": 3,
@@ -2948,8 +2951,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Use a digital camera capable of recording 60 seconds continuously, 25fps, a tripod and a courtyard where filming is permitted",
+        "| 1 | Mark entry, pass and stop on paper at roughly 0–20 seconds, 20–45 seconds and 45–60 seconds | The action has a complete arc without hidden pickups |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -2959,7 +2965,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -3625,10 +3631,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 7,
+      "numeric_chains": 9,
       "numeric_evidence": [
-        "Conditions for this teaching calculation: A is a 55-inch 16:9 3840×2160 display at 250 cm.",
-        "1-inch 1080×2400 display at 35 cm, with 180 px top and 300 px bottom UI overlays."
+        "Conditions for this teaching calculation: A is a 55-inch 16:9 3840×2160 display at 250 cm",
+        "B is a 6.1-inch 1080×2400 display at 35 cm, with 180 px top and 300 px bottom UI overlays"
       ],
       "figures": 1,
       "captions": 3,
@@ -4246,7 +4252,7 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 4,
+      "numeric_chains": 7,
       "numeric_evidence": [
         "条件：一个球在 2 秒内下落并接触平面，交付帧率 24fps，画面坐标向下为正。",
         "若编号从第 0 帧到第 47 帧，则共有 47 个帧间隔。"
@@ -4555,8 +4561,10 @@
       "depth": "",
       "type": "history",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 1 | 沿跑道摆 24 台相机，每台只触发一次 | [ ] 能说出 24 台相机沿跑道排列、每台只触发一次 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -4566,7 +4574,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -4962,10 +4970,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 9,
       "numeric_evidence": [
         "条件是教学计算：A 为 55 英寸 16:9、3840×2160，D=250 cm；",
-        "1 英寸 1080×2400，D=35 cm，播放器顶部和底部 UI 分别遮挡 180 px 与 300 px。"
+        "B 为 6.1 英寸 1080×2400，D=35 cm，播放器顶部和底部 UI 分别遮挡 180 px 与 300 px。"
       ],
       "figures": 1,
       "captions": 3,
@@ -4992,8 +5000,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "| 1 | 0–3 seconds: the closed side table stands beside a sofa; a hand starts to place a cup on it and withdraws because no surface is ready | The problem is visible without narration, 3 seconds |",
+        "| 2 | 3–10 seconds: the same position shows the top opening and the support deploying, without speed-up or hidden cuts | One action supports unfolds without tools, 7 seconds |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -5003,7 +5014,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -5050,8 +5061,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:05 | Picture: a world already running, no location title.",
-        "| 2 | 0:05–0:15 | Picture: one person doing one concrete task; wardrobe, hands, tool recognizable."
+        "| 1 | 0:00–0:05 | Picture: a world already running, no location title",
+        "| 2 | 0:05–0:15 | Picture: one person doing one concrete task; wardrobe, hands, tool recognizable"
       ],
       "figures": 1,
       "captions": 3,
@@ -5435,8 +5446,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:10 | Picture: an action already in progress: hands, door, rain, tool.",
-        "| 2 | 0:10–0:30 | Picture: person and place; three facts: where, with whom, what for."
+        "| 1 | 0:00–0:10 | Picture: an action already in progress: hands, door, rain, tool",
+        "| 2 | 0:10–0:30 | Picture: person and place; three facts: where, with whom, what for"
       ],
       "figures": 1,
       "captions": 3,
@@ -5492,8 +5503,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "| 3 | 10–14 seconds: prop close-up shows the paid receipt in A's hand while B stays outside the frame | The audience knows first, 4 seconds |",
+        "| 4 | 14–22 seconds: A pushes the receipt to the table centre; B looks from the key to the receipt | Discovery occurs without a new secret, 8 seconds |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -5503,7 +5517,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -5521,8 +5535,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:05 | Picture: arrival: door, check-in, first look.",
-        "| 2 | 0:05–0:15 | Picture: scale: three things show crowd/set/theme."
+        "| 1 | 0:00–0:05 | Picture: arrival: door, check-in, first look",
+        "| 2 | 0:05–0:15 | Picture: scale: three things show crowd/set/theme"
       ],
       "figures": 1,
       "captions": 3,
@@ -5607,8 +5621,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:10 | Picture: before the rule: an empty space, object, or preparation.",
-        "| 2 | 0:10–0:20 | Picture: rule established: locked frame, left to right, one action."
+        "| 1 | 0:00–0:10 | Picture: before the rule: an empty space, object, or preparation",
+        "| 2 | 0:10–0:20 | Picture: rule established: locked frame, left to right, one action"
       ],
       "figures": 1,
       "captions": 3,
@@ -5828,8 +5842,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:08 | Picture: the person is already speaking; first line is an answer/conflict.",
-        "| 2 | 0:08–0:25 | Picture: the person works/walks/operates; interview continues."
+        "| 1 | 0:00–0:08 | Picture: the person is already speaking; first line is an answer/conflict",
+        "| 2 | 0:08–0:25 | Picture: the person works/walks/operates; interview continues"
       ],
       "figures": 1,
       "captions": 3,
@@ -5999,8 +6013,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:10 | Picture: intro gives one visual motif, no plot.",
-        "| 2 | 0:10–0:30 | Picture: verse gives space and relationships; camera can slow."
+        "| 1 | 0:00–0:10 | Picture: intro gives one visual motif, no plot",
+        "| 2 | 0:10–0:30 | Picture: verse gives space and relationships; camera can slow"
       ],
       "figures": 1,
       "captions": 3,
@@ -6083,8 +6097,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:05 | Picture: one verified fact/place, no emotional verdict.",
-        "| 2 | 0:05–0:15 | Picture: scene: signs, street, notice board."
+        "| 1 | 0:00–0:05 | Picture: one verified fact/place, no emotional verdict",
+        "| 2 | 0:05–0:15 | Picture: scene: signs, street, notice board"
       ],
       "figures": 1,
       "captions": 3,
@@ -6167,8 +6181,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:03 | Picture: the problem happens, fumbling or one failed action.",
-        "| 2 | 0:03–0:08 | Picture: the old fix fails, reaction; product still absent."
+        "| 1 | 0:00–0:03 | Picture: the problem happens, fumbling or one failed action",
+        "| 2 | 0:03–0:08 | Picture: the old fix fails, reaction; product still absent"
       ],
       "figures": 1,
       "captions": 3,
@@ -6336,8 +6350,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:02 | Picture: an odd image/action, no explanation.",
-        "| 2 | 0:02–0:05 | Picture: one claim/goal that makes viewers think they understand."
+        "| 1 | 0:00–0:02 | Picture: an odd image/action, no explanation",
+        "| 2 | 0:02–0:05 | Picture: one claim/goal that makes viewers think they understand"
       ],
       "figures": 1,
       "captions": 3,
@@ -6476,8 +6490,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 1 | Compare three paper plans: A has 45 seconds of claims, 75 of examples and 30 of brand introduction; B has 20 of background, 70 of feature list and 20 of close; C uses 3, 18, 18, 15 and 6 seconds"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -6487,7 +6503,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -6505,8 +6521,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:03 | Picture: the person is already speaking; first line is the claim.",
-        "| 2 | 0:03–0:10 | Picture: medium, frontal; hands in frame."
+        "| 1 | 0:00–0:03 | Picture: the person is already speaking; first line is the claim",
+        "| 2 | 0:03–0:10 | Picture: medium, frontal; hands in frame"
       ],
       "figures": 1,
       "captions": 3,
@@ -6562,8 +6578,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:10 | Picture: show the finished result, no table of contents.",
-        "| 2 | 0:10–0:25 | Picture: materials/tools, all in frame."
+        "| 1 | 0:00–0:10 | Picture: show the finished result, no table of contents",
+        "| 2 | 0:10–0:25 | Picture: materials/tools, all in frame"
       ],
       "figures": 1,
       "captions": 3,
@@ -6646,8 +6662,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:03 | Picture: an action already happening: running, opening a door, boarding.",
-        "| 2 | 0:03–0:10 | Picture: place in three facts: where, with whom, what for."
+        "| 1 | 0:00–0:03 | Picture: an action already happening: running, opening a door, boarding",
+        "| 2 | 0:03–0:10 | Picture: place in three facts: where, with whom, what for"
       ],
       "figures": 1,
       "captions": 3,
@@ -6730,8 +6746,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "| 1 | 0:00–0:10 | Picture: small prep actions: hands, clothing, doorway.",
-        "| 2 | 0:10–0:25 | Picture: arrival: car, door, first look."
+        "| 1 | 0:00–0:10 | Picture: small prep actions: hands, clothing, doorway",
+        "| 2 | 0:10–0:25 | Picture: arrival: car, door, first look"
       ],
       "figures": 1,
       "captions": 3,
@@ -8646,8 +8662,11 @@
       "depth": "",
       "type": "case",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "| 2. Allocate six shots | 4 + 6 + 8 + 4 + 4 + 4 seconds | 30 seconds total, with no extra transition allowance |",
+        "A workable shot plan is S1: the commuter enters with cold coffee, 4 seconds; S2: fill and press at the desk, 6 seconds; S3: a continuous timer view of the wait, 8 seconds; S4: coffee and visible steam"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -8657,7 +8676,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -8676,7 +8695,7 @@
       "numeric_chains": 3,
       "numeric_evidence": [
         "The 180-second film contains 180 × 25 = 4500 frames.",
-        "Allocate evidence | R&D 25 s, production 30 s, quality 25 s, after-sales 30 s | Four main actions total 110 s |"
+        "| 2. Allocate evidence | R&D 25 s, production 30 s, quality 25 s, after-sales 30 s | Four main actions total 110 s |"
       ],
       "figures": 1,
       "captions": 3,
@@ -8703,10 +8722,10 @@
       "depth": "",
       "type": "case",
       "template_hits": [],
-      "numeric_chains": 2,
+      "numeric_chains": 3,
       "numeric_evidence": [
         "All conditions are teaching assumptions: 24 fps, 100 Mb/s, 90 minutes of footage, 48 kHz/24-bit stereo sound, a three-person team, a ¥26,000 budget and an 18-minute 1080p24 delivery.",
-        "4 GB with 25% headroom |"
+        "| 1 | 90 minutes = 5,400 seconds; 100 Mb/s × 5,400 ÷ 8 | About 67.5 GB of picture; 84.4 GB with 25% headroom |"
       ],
       "figures": 1,
       "captions": 3,
@@ -9565,8 +9584,10 @@
       "depth": "deep",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 1 | Scope states 45 seconds, 16:9, 1080p, Chinese captions, one scene and two rounds | Client confirms; vertical recuts and extra voice-over are excluded |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -9576,7 +9597,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -9619,8 +9640,11 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "| 1. Fix the baseline | 50 mm, camera 1.4 m high and 3.2 m from subject; subject 1.5 m from wall; exposure locked | Comparable image A |",
+        "| 5. Compare only distance | Move subject from 0.5 m to 1.5 m off the wall, keeping camera and lens | Shadow separation increases; blur is not the main change |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -9630,7 +9654,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -9918,7 +9942,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "Teaching conditions: one phone, one stand and one lav; target 1920×1080 at 25 fps and 100 megabits per second; 45 minutes of planned recording with a 30-gigabyte reserve."
+        "Teaching conditions: one phone, one stand and one lav; target 1920×1080 at 25 fps and 100 megabits per second; 45 minutes of planned recording with a 30-gigabyte reserve"
       ],
       "figures": 1,
       "captions": 3,
@@ -10001,7 +10025,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "| 2 | 30% after rough-cut approval, 20% before final delivery."
+        "| 2 | 30% after rough-cut approval, 20% before final delivery"
       ],
       "figures": 1,
       "captions": 3,
@@ -10057,8 +10081,8 @@
       "template_hits": [],
       "numeric_chains": 2,
       "numeric_evidence": [
-        "Design the action | Entry 0–4 s, pick up 4–10 s, place 10–16 s, hold 16–20 s | A beginning, peak and ending without improvised cues |",
-        "Calculate timing | 20 s × 25fps = 500 frames; frames 0–499 contain 499 intervals | Frame count is not confused with interval count |"
+        "| 1. Design the action | Entry 0–4 s, pick up 4–10 s, place 10–16 s, hold 16–20 s | A beginning, peak and ending without improvised cues |",
+        "| 2. Calculate timing | 20 s × 25fps = 500 frames; frames 0–499 contain 499 intervals | Frame count is not confused with interval count |"
       ],
       "figures": 1,
       "captions": 3,
@@ -10112,10 +10136,10 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 3,
+      "numeric_chains": 2,
       "numeric_evidence": [
-        "Teaching conditions: a 25 fps sequence starts at 01:00:00:00.",
-        "Speech begins at 01:00:12:00 while the caption begins at 01:00:11:20."
+        "Teaching conditions: a 25 fps sequence starts at 01:00:00:00. Speech begins at 01:00:12:00 while the caption begins at 01:00:11:20. The offset is five frames, or 0.2 seconds; numbers and widths are te",
+        "| 1 | 12:00 − 11:20 at 25 frames/s | Five frames, or 0.2 seconds |"
       ],
       "figures": 1,
       "captions": 3,
@@ -10412,8 +10436,10 @@
       "depth": "",
       "type": "path",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 3 | Remove 22 seconds of repeated demonstration and ineffective pauses; mark two information gaps | 112 − 22 = 90 seconds; the structural version reaches the target runtime |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -10423,7 +10449,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -10493,8 +10519,10 @@
       "depth": "",
       "type": "path",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 2 | Assign the eight panels 6, 7, 8, 10, 9, 12, 8 and 15 seconds | 75 seconds in total |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -10504,7 +10532,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -10765,8 +10793,8 @@
       "template_hits": [],
       "numeric_chains": 2,
       "numeric_evidence": [
-        "排六镜头 | 4 + 6 + 8 + 4 + 4 + 4 秒 | 合计 30 秒，没有额外转场占用 |",
-        "演算预算 | 产品道具 3,000 + 场地 4,000 + 摄影灯光 8,000 + 后期 3,000 元 | 合计 18,000 元，仅为本案例排期假设，不是报价 |"
+        "| 2. 排六镜头 | 4 + 6 + 8 + 4 + 4 + 4 秒 | 合计 30 秒，没有额外转场占用 |",
+        "| 4. 演算预算 | 产品道具 3,000 + 场地 4,000 + 摄影灯光 8,000 + 后期 3,000 元 | 合计 18,000 元，仅为本案例排期假设，不是报价 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -11012,8 +11040,10 @@
       "depth": "",
       "type": "case",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 3 | 周期：1 个拍摄日 + 1 个后期日 | 资料画面是否标了日期与授权？ |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -11023,7 +11053,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -11149,8 +11179,10 @@
       "depth": "",
       "type": "case",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 3 | 周期：1 个拍摄日 + 4 个后期日 | officiant 有没有上麦？ |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -11160,7 +11192,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -11734,8 +11766,11 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "| 1. 固定基准 | 50毫米、机位高1.4米、距主体3.2米；",
+        "| 5. 只改距离对照 | 主体由0.5米移到1.5米离墙，机位与焦距不变 | 人物与墙的阴影距离增加；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -11745,7 +11780,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -11896,8 +11931,11 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "若以约 1 档明暗差作为构图目标，较亮面与较暗面的亮度比可按 **相对亮度比 = 2 的档数次方** 理解，1 档对应约 2 倍。",
+        "本例的决定是“窗边侧光加小幅反光”，不是 45°、1 米或 1 档适用于所有房间。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -11907,7 +11945,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -11950,8 +11988,10 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "原创人物罗伊和画外母亲在一间约 4 米×3 米的房间内；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -11961,7 +12001,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -12171,7 +12211,7 @@
       "numeric_chains": 4,
       "numeric_evidence": [
         "目标是拍“把杯放到桌上标记处”的 20 秒素材，交付按 25fps 记录。",
-        "设计动作 | 入画 0–4 秒、取杯 4–10 秒、放下 10–16 秒、停住 16–20 秒 | 动作有开始、顶点和结束，不依赖临时口头提示 |"
+        "| 1. 设计动作 | 入画 0–4 秒、取杯 4–10 秒、放下 10–16 秒、停住 16–20 秒 | 动作有开始、顶点和结束，不依赖临时口头提示 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -12225,7 +12265,7 @@
       "depth": "",
       "type": "template",
       "template_hits": [],
-      "numeric_chains": 4,
+      "numeric_chains": 5,
       "numeric_evidence": [
         "教学条件：25 帧序列，起始时间码 01:00:00:00；",
         "一句语音从 01:00:12:00 开始，原字幕从 01:00:11:20 开始。"
@@ -12390,8 +12430,10 @@
       "depth": "",
       "type": "path",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "产出：3 条作品 + 3 段角色说明 | 作品集 30 秒能看懂你会做什么。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -12401,7 +12443,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -12417,8 +12459,10 @@
       "depth": "",
       "type": "path",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "产出：5 个标题、3 张封面、1 个选择理由 | 标题只承诺片子里有的东西。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -12428,7 +12472,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -12721,8 +12765,10 @@
       "depth": "",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "先把 30 秒对白和 10 个镜头拍完 | 四件设备各对应一项能力，能说出来。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -12732,7 +12778,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -13738,7 +13784,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "5 to 1 dB of margin | True peak stays at or below -1 dB with no continuous red |"
+        "| 2 | Set true peak at -1 dB and leave another 0.5 to 1 dB of margin | True peak stays at or below -1 dB with no continuous red |"
       ],
       "figures": 1,
       "captions": 3,
@@ -15249,7 +15295,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "5 到 1 dB 余量 | 真峰值不超过 -1 dB，没有连续红区。"
+        "| 2 | 真峰值压到 -1 dB，再留 0.5 到 1 dB 余量 | 真峰值不超过 -1 dB，没有连续红区。"
       ],
       "figures": 1,
       "captions": 3,
@@ -15882,7 +15928,7 @@
       "template_hits": [],
       "numeric_chains": 2,
       "numeric_evidence": [
-        "背景是 3840 × 2160、24 fps 的 SDR Rec.",
+        "背景是 3840 × 2160、24 fps 的 SDR Rec.709 阴天外景；",
         "| 6 | 取转身、手部遮挡和高光扫过共 3 秒，按 24 fps 播放并放大到 200% 检查 | 得到一份可定位到帧的测试记录 |"
       ],
       "figures": 1,
@@ -15991,10 +16037,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 3,
+      "numeric_chains": 4,
       "numeric_evidence": [
-        "Assume a six-second corridor reveal at 24 fps, totaling 144 frames.",
-        "5 s launch, 4 s travel and 1."
+        "Assume a six-second corridor reveal at 24 fps, totaling 144 frames",
+        "The path is about 1.2 m, the route is clear and delivery is 16:9."
       ],
       "figures": 1,
       "captions": 3,
@@ -16021,10 +16067,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 2,
+      "numeric_chains": 3,
       "numeric_evidence": [
-        "| 2 | Treat frame width as 100%; place A’s eyes near 38% horizontally and B near 72% | A is left of centre without hugging the edge; B remains readable |",
-        "| 3 | Point A’s nose right, keep bright props out of roughly 55%–68%, reserve roughly the bottom 18% for subtitles | Lead room and subtitle space have separate jobs |"
+        "Use a 50mm full-frame lens, camera near A’s eye height and A about 2.4m from the camera",
+        "| 2 | Treat frame width as 100%; place A’s eyes near 38% horizontally and B near 72% | A is left of centre without hugging the edge; B remains readable |"
       ],
       "figures": 1,
       "captions": 3,
@@ -16053,7 +16099,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "Conditions: 25fps, 180-degree shutter and 50Hz fixtures; 50mm lens; actor about 3m from camera; T2."
+        "Conditions: 25fps, 180-degree shutter and 50Hz fixtures; 50mm lens; actor about 3m from camera; T2.8 required for shallow depth; an external calibrated waveform monitors a Rec.709 output; the project "
       ],
       "figures": 1,
       "captions": 3,
@@ -16080,9 +16126,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 8,
       "numeric_evidence": [
-        "Assume a full-frame 36 × 24 mm sensor, 16:9 recording and no additional crop."
+        "Assume a full-frame 36 × 24 mm sensor, 16:9 recording and no additional crop",
+        "One performer at 3.0 m with a 50mm lens produces a medium close-up"
       ],
       "figures": 1,
       "captions": 3,
@@ -16111,8 +16158,8 @@
       "template_hits": [],
       "numeric_chains": 6,
       "numeric_evidence": [
-        "70 m tall with arms at their sides; recording frame is 16:9 with 1080 pixels of height.",
-        "| 1 | Capture a full baseline with the person occupying 90% of frame height | 1080 × 0."
+        "The person is 1.70 m tall with arms at their sides; recording frame is 16:9 with 1080 pixels of height",
+        "| 1 | Capture a full baseline with the person occupying 90% of frame height | 1080 × 0.90 = 972 pixels |"
       ],
       "figures": 1,
       "captions": 3,
@@ -16605,8 +16652,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "| 3 | For 2:1, fill distance d = 1.50 × √2 | About 2.12 m |",
+        "| 5 | Move fill to 3.00 m: 1000 ÷ 3.00² ≈ 111.1 lux | Incident ratio about 4:1, a two-stop difference |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -16616,7 +16666,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -16632,8 +16682,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Put the camera front-right, use an 85mm full-frame lens from about 2.5m, and start with a 60×90cm white foam board on the shadow side at chest height, about 0.6m from the face"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16643,7 +16695,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16929,10 +16981,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 3,
+      "numeric_chains": 4,
       "numeric_evidence": [
-        "Main footage is 16:9 at 25fps; B-roll uses the same specification.",
-        "| 4 | Add 12 minutes for moves, playback, positioning and waiting | Shooting and review subtotal: 24 minutes |"
+        "Main footage is 16:9 at 25fps; B-roll uses the same specification",
+        "| 3 | Reserve at least ten seconds before and after each action; estimate a 20-second handle window plus action time | 24 × about 30 seconds = about 12 minutes recording |"
       ],
       "figures": 2,
       "captions": 4,
@@ -16959,8 +17011,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "The camera is 2.00 metres away horizontally, using a 50 mm lens and a fixed frame",
+        "| 2 | Initial height difference: 1.35 − 1.20 = +0.15 m | The initial camera is 0.15 m high |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16970,7 +17025,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -16986,8 +17041,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "The room is 5.00 m × 4.00 m with origin (0,0) at lower left",
+        "The table is 0.75 m high and the person's eye height is 1.60 m"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -16997,7 +17055,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -17202,8 +17260,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 2 | Use 90 degrees for crisper action or 360 degrees for more smear | Motion blur matches the choice: crisp action or softer smear"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -17213,7 +17273,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -17391,10 +17451,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 3,
+      "numeric_chains": 4,
       "numeric_evidence": [
         "假设一条 6 秒走廊揭示镜头，24 fps，共 144 帧；",
-        "5 秒、移动 4 秒、停止 1."
+        "移动路径约 1.2 m，现场无障碍，目标为 16:9。"
       ],
       "figures": 1,
       "captions": 3,
@@ -17421,10 +17481,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 2,
+      "numeric_chains": 3,
       "numeric_evidence": [
-        "| 2 | 以画框宽度为 100%，先把甲的眼部放在约 38% 横向位置，乙在约 72% | 甲偏左但不贴边，乙可读 |",
-        "| 3 | 甲的鼻尖朝右，右侧约 55%–68% 不放高亮道具，底部约 18% 留给字幕 | 视线前方和字幕区各自明确 |"
+        "镜头为 50mm 全画幅，机位高度接近甲的眼高，甲距摄影机约 2.4m。",
+        "| 2 | 以画框宽度为 100%，先把甲的眼部放在约 38% 横向位置，乙在约 72% | 甲偏左但不贴边，乙可读 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -17451,10 +17511,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 2,
+      "numeric_chains": 3,
       "numeric_evidence": [
         "| 1 | 25fps 使用 1/50 秒，拍一段人物转身和手部动作 | 运动与频闪通过后才继续；",
-        "| 6 | 再拍 10 秒，100% 回放脸、窗和暗部 | 脸部可读、窗有纹理、无频闪则锁定；"
+        "| 3 | 剧情需要 T2.8：T5.6 到 T2.8 增加 2 档进光 | 若保持其他条件，画面比建议亮 2 档 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -17481,9 +17541,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 8,
       "numeric_evidence": [
-        "假设全画幅 36 × 24 mm 传感器、16:9 录制、无额外裁切；"
+        "假设全画幅 36 × 24 mm 传感器、16:9 录制、无额外裁切；",
+        "同一人物在 3.0 m 处用 50mm，得到中等近景。"
       ],
       "figures": 1,
       "captions": 3,
@@ -17513,7 +17574,7 @@
       "numeric_chains": 6,
       "numeric_evidence": [
         "录制画幅 16:9，画面高 1080 像素。",
-        "| 1 | 拍完整基线，人物从头顶到脚底占画面高度 90% | 1080 × 0."
+        "| 1 | 拍完整基线，人物从头顶到脚底占画面高度 90% | 1080 × 0.90 = 972 像素 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -18003,8 +18064,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "| 3 | 要得到 2:1，补光距离 d = 1.50 × √2 | 约 2.12 m |",
+        "R ≈ 2.00 | 入射照度比约 2:1，档差 1 档 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -18014,7 +18078,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -18030,8 +18094,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "摄影机在人物右前，使用 85mm 全画幅镜头，机位约 2.5m。",
+        "使用 60×90cm 白色泡沫板，先放在暗侧胸口高度、距脸约 0.6m。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -18041,7 +18108,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -18329,10 +18396,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 4,
+      "numeric_chains": 5,
       "numeric_evidence": [
         "主镜头为 16:9、25fps，B-roll 使用相同规格。",
-        "| 3 | 每条预留动作前后各 10 秒，录制窗口按至少 20 秒加动作时间估算 | 24 × 约 30 秒 = 约 12 分钟录制 |"
+        "每个动作再拍完整版和局部版 | 每个单元规划 6 条，总计 24 条 |"
       ],
       "figures": 2,
       "captions": 4,
@@ -18359,8 +18426,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "摄影机距眼睛水平距离 2.00 米，使用 50 mm 镜头与固定画幅。",
+        "| 2 | 计算初始高度差：1.35 − 1.20 = +0.15 m | 初始为高机位 0.15 m |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -18370,7 +18440,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -18386,8 +18456,11 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "房间 5.00 m × 4.00 m，左下角为 (0,0)；",
+        "桌高 0.75 m，人物眼高 1.60 m。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -18397,7 +18470,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -18602,8 +18675,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 2 | 要更利落的动作可用 90 度，要更多拖影可用 360 度 | 动作的拖影程度符合要利落还是要柔和的选择。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -18613,7 +18688,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -19281,9 +19356,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 2,
       "numeric_evidence": [
-        "Timing budget: consent and condition check 3 minutes, background warm-up 4, key scene 8, detail follow-ups 7, fact verification 4, boundary check and close 4, for 30 minutes total."
+        "Timing budget: consent and condition check 3 minutes, background warm-up 4, key scene 8, detail follow-ups 7, fact verification 4, boundary check and close 4, for 30 minutes total.",
+        "| 7 | Design a 45-second candidate: 18 seconds of action answer, 2-second pause, 5-second interior insert, 8-second neighbor answer, 4 seconds of room tone and 8-second closing reflection | 45 seconds"
       ],
       "figures": 1,
       "captions": 3,
@@ -19644,8 +19720,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 1 | Split 45 seconds into 18 seconds of dialogue, 12 seconds of action, 9 seconds of pauses and reactions, and 6 seconds of opening and closing transitions | 45 seconds total, with a separate reacti"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -19655,7 +19733,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -20311,8 +20389,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "50mm 镜头，机位距演员约 3 米；"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -20322,7 +20402,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -21019,8 +21099,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 3 | 删掉其中 4 个，只留下你最想拍的那个 | 这句话能直接想出至少 3 个画面。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -21030,7 +21112,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -21524,9 +21606,9 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 3,
+      "numeric_chains": 6,
       "numeric_evidence": [
-        "A 3840×2160, 16:9, square-pixel source with no additional in-camera crop; target ratio 9:16, with 1080×1920 used separately as a teaching delivery size.",
+        "A 3840×2160, 16:9, square-pixel source with no additional in-camera crop; target ratio 9:16, with 1080×1920 used separately as a teaching delivery size",
         "| 4 | Retained width = 2160 × 9 ÷ 16 | 1215px; rounded result 1215×2160 |"
       ],
       "figures": 1,
@@ -21670,10 +21752,10 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 3,
+      "numeric_chains": 9,
       "numeric_evidence": [
-        "A 600-second delivery has a decimal 4GB total-file ceiling; audio and container receive a 10% planning allowance of the total.",
-        "6×8000÷600 | 48Mbps; used only for this teaching budget |"
+        "A 600-second delivery has a decimal 4GB total-file ceiling; audio and container receive a 10% planning allowance of the total",
+        "| 1 | Duration: 10×60 | 600 seconds |"
       ],
       "figures": 1,
       "captions": 3,
@@ -21813,8 +21895,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| Noise floor | No obvious hiss in a quiet room at 50% gain | 30 seconds of room tone |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -21826,7 +21910,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -22671,14 +22755,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "The object is one thirty-second line in 3 shots of 10 s, with a 10 GB media package",
+        "| 1 | Write the character reference and seed, 3 shots of 10 s, and the commercial licence scope | 3 rows with checkable objects; another person can restate the input |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22687,8 +22769,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -22703,14 +22785,11 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 6 | Format the card after 3 confirmations; ask the next person to find all 3 | They independently find 3 copies and count N files in each |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22719,8 +22798,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -22735,14 +22814,11 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 3 | Record 10 s each at 25p and 60p from the same position | The 2 frames show what each edge lost; the crop has a before-and-after |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22751,8 +22827,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -22770,7 +22846,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "| 3 | Battery: a full battery that drops over 20% at start, or two batteries with a big voltage difference, are ageing | Batteries are stored at 40–60%, with health recorded."
+        "| 3 | Battery: a full battery that drops over 20% at start, or two batteries with a big voltage difference, are ageing | Batteries are stored at 40–60%, with health recorded"
       ],
       "figures": 1,
       "captions": 3,
@@ -22823,14 +22899,11 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 5 | Recheck 2 cameras at noon and in the afternoon | Afternoon media still has matching timecode across 2 cameras |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22839,8 +22912,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -22855,14 +22928,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "One repeated line is recorded at 1 m, 2 m and 3 m; quiet peaks are set near -12 dB and the site is scanned for 2 min",
+        "| 3 | Record the same line at 1 m, 2 m and 3 m | You can name the distance where ambience takes over; shots beyond 2 m get a lav or boompole |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22871,8 +22942,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -22887,14 +22958,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "The light stays at 45 degrees and one metre from the face; the same softbox shoots once at 0.8 m and once at 1.5 m, with white reflector first and gold second.",
+        "| 3 | Shoot the same softbox at 0.8 m and 1.5 m | The closer frame has softer shadow edges and a larger catchlight; distance is the only difference |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22903,8 +22972,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -22919,14 +22988,11 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 1 | Cut the same 10 s segment in 3 apps | 3 results can sit side by side with identical input footage |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22935,8 +23001,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -22951,14 +23017,11 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 6 | Format the card after 3 confirmations; archive location and failure logs | They find all 3 copies and count N files in each |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22967,8 +23030,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -22986,7 +23049,7 @@
       "template_hits": [],
       "numeric_chains": 2,
       "numeric_evidence": [
-        "It needs a client review version and a website version, both 1920×1080 at 25 fps; the client review package also includes sidecar Chinese subtitles.",
+        "It needs a client review version and a website version, both 1920×1080 at 25 fps; the client review package also includes sidecar Chinese subtitles",
         "| 2 | Estimate video load from 90 seconds and the assumed average 20 Mbps | 20 Mbps ÷ 8 × 90 = 225 MB; an idealised average, not a measured file size |"
       ],
       "figures": 1,
@@ -23016,7 +23079,7 @@
       "template_hits": [],
       "numeric_chains": 2,
       "numeric_evidence": [
-        "Conditions: a hypothetical 90-second product film for a 16:9 platform, exported at 1080p, 25 fps and stereo.",
+        "Conditions: a hypothetical 90-second product film for a 16:9 platform, exported at 1080p, 25 fps and stereo",
         "| Technical 3 | Play the complete export | No black frames, clipping or sync drift; record 00:00–01:30 watched |"
       ],
       "figures": 1,
@@ -23044,8 +23107,11 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "Full-frame capture, actual focal length 35mm, aperture f/2.8, focus distance 3m and CoC 0.03mm",
+        "The performer is planned to move slowly between 2.8m and 3.4m."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -23055,7 +23121,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -23181,10 +23247,9 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 2,
+      "numeric_chains": 1,
       "numeric_evidence": [
-        "| 1 | Waveform: skin at 60–75%, white wall under 95%.",
-        "Do not crush the whole frame to 50% | Waveform: skin at 60–75%, white wall under 95%."
+        "| 1 | Waveform: skin at 60–75%, white wall under 95%. Do not crush the whole frame to 50% | Waveform: skin at 60–75%, white wall under 95%. |"
       ],
       "figures": 1,
       "captions": 3,
@@ -24061,7 +24126,7 @@
       "template_hits": [],
       "numeric_chains": 7,
       "numeric_evidence": [
-        "Assume usable light ends at 17:00, a move needs 30 minutes and the last exterior take is planned before 16:20.",
+        "Assume usable light ends at 17:00, a move needs 30 minutes and the last exterior take is planned before 16:20. All names, addresses and times are fictional.",
         "| 1 | Call at 06:30, breakfast and safety briefing at 06:45, loading at 07:10 | Arrival, food and loading have separate blocks; call is not roll |"
       ],
       "figures": 1,
@@ -24118,9 +24183,9 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 7,
       "numeric_evidence": [
-        "The simultaneous load is two 100 W lights, an 80 W camera, a 150 W fridge and 30 W of sound equipment.",
+        "The simultaneous load is two 100 W lights, an 80 W camera, a 150 W fridge and 30 W of sound equipment",
         "The door is 90 cm wide, the lift is 120 × 100 cm, the cable route is 18 m and the budget is ¥3,200."
       ],
       "figures": 1,
@@ -24150,8 +24215,8 @@
       "template_hits": [],
       "numeric_chains": 4,
       "numeric_evidence": [
-        "5 + 2 hours of shooting blocks | 7 hours shooting; 60 minutes load/light, 60 meal, 30 + 30 changeovers and 60 wrap total 11 hours |",
-        "5 hours shooting; 60 load, 60 meal, 30 changeover and 30 wrap total 11 hours |"
+        "| 2 | Day one A/B/C: 1.5 + 2 + 1.5 + 2 hours of shooting blocks | 7 hours shooting; 60 minutes load/light, 60 meal, 30 + 30 changeovers and 60 wrap total 11 hours |",
+        "| 3 | Day two D: 2 + 2 + 1.5 + 2 hours of shooting blocks | 7.5 hours shooting; 60 load, 60 meal, 30 changeover and 30 wrap total 11 hours |"
       ],
       "figures": 1,
       "captions": 3,
@@ -24572,9 +24637,9 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 4,
+      "numeric_chains": 9,
       "numeric_evidence": [
-        "One nominal 128GB decimal-capacity card, average video bitrate 200Mbps, reserve 10%, planned continuous recording 70 minutes and two independent backup drives.",
+        "One nominal 128GB decimal-capacity card, average video bitrate 200Mbps, reserve 10%, planned continuous recording 70 minutes and two independent backup drives",
         "| 1 | 1GB = 8000Mb; convert nominal capacity to Mb | 128 × 8000 = 1,024,000Mb |"
       ],
       "figures": 1,
@@ -24604,8 +24669,10 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 8 | Option C: split into two 12-character cues, each shown for 2.0 seconds | 6 CPS per cue; 4.0 seconds of total display time required |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -24615,7 +24682,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -24936,9 +25003,9 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 7,
       "numeric_evidence": [
-        "Conditions: a hypothetical two-day shoot with two cameras recording 480 minutes each per day; camera A at 200 Mbps and camera B at 100 Mbps; three retained copies; 20% planning headroom.",
+        "Conditions: a hypothetical two-day shoot with two cameras recording 480 minutes each per day; camera A at 200 Mbps and camera B at 100 Mbps; three retained copies; 20% planning headroom",
         "| 1 | Camera A for one day: 200 × 480 × 60 ÷ 8 ÷ 1000 | 720 GB |"
       ],
       "figures": 1,
@@ -25109,7 +25176,7 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 4,
+      "numeric_chains": 6,
       "numeric_evidence": [
         "源片 3840×2160、16:9、方形像素，无额外机内裁切；",
         "目标比例 9:16，另以 1080×1920 作为教学交付尺寸。"
@@ -25255,7 +25322,7 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 10,
       "numeric_evidence": [
         "交付版 600 秒，目标总文件上限 4GB（十进制），音频与封装按总量的 10% 做规划余量；",
         "| 1 | 时长换算：10×60 | 600 秒 |"
@@ -25601,8 +25668,9 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 2,
       "numeric_evidence": [
+        "| 噪声 | 1 米录音无风扇声 | 30 秒同期 |",
         "| 控光 | 能做出 2:1–4:1 光比 | 柔光/旗板 |"
       ],
       "figures": 1,
@@ -26151,8 +26219,11 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "| 1 | 装 90 厘米柔光箱，灯距人脸 1 米，功率 50% | 灯经柔光箱出光，没有裸灯直打 |",
+        "| 2 | 看影子边缘 | 1 米、50% 下有样张，边缘软硬可判断 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -26164,7 +26235,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26264,14 +26335,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定",
-        "按「同一条提示下角色在三个镜头里保持一致」写条件表并锁定素材与设备"
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "对象是一条 30 秒台词、三个各 10 秒的镜头，素材包按 10 GB 计；",
+        "| 1 | 写下角色参考图与种子、每段 10 秒共 30 秒的台词、商用授权范围 | 三行都有可核对对象；"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -26280,8 +26349,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26296,13 +26365,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "文件数记为 N，3 份拷贝、2 种介质。",
+        "| 3 | 把3 份文件数与 N 逐一比对 | 3 个数字都等于 N；"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -26311,8 +26379,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26327,13 +26395,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "录制格式为 4K 25p 与 4K 60p，连续录制 30 分钟，走位相差 2 米。",
+        "| 1 | 4K 25p 连录 30 分钟，每 5 分钟记一次温度或警告 | 录满 30 分钟；"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -26342,8 +26409,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26414,13 +26481,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "导演点 1 条素材要在 30 秒内放到，时间码在中午和下午各复核 1 次。",
+        "| 2 | 导演监看与跟焦监看各走1 路信号，断其中1 路 | 另1 路仍能看；"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -26429,8 +26495,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26445,13 +26511,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "对象是一句重复台词，分别在 1 米、2 米、3 米录制；",
+        "小声峰值按 −12 dB 设置，到场扫频 2 分钟。"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -26460,8 +26525,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26476,13 +26541,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "灯位固定在 45 度、距脸 1 米；",
+        "同一柔光箱分别在 0.8 米和 1.5 米各拍一张，反光面先用白面再试金面。"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -26491,8 +26555,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26507,13 +26571,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "| 1 | 同一段素材在3 个软件里各剪同一个 10 秒片段 | 三份结果能并排对照，输入素材完全相同 |",
+        "| 2 | 对代理、协作、字幕、导出4 项逐项记录 | 4 项都有可核对的结论，不是「都还行」 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -26522,8 +26585,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26538,13 +26601,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "| 3 | 3 份文件数与 N 逐一比对 | 3 个数字都等于 N；",
+        "| 4 | 核对介质种类，记下每份容量、介质、速度与位置 | 至少2 种介质，1 份在异地或云端；"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -26553,8 +26615,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -26600,7 +26662,7 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 2,
+      "numeric_chains": 3,
       "numeric_evidence": [
         "条件：假设一条 90 秒产品短片，发布到 16:9 平台，成片为 1080p、25 fps、立体声；",
         "| 技术 3 | 完整播放成片 | 无黑帧、爆音或音画偏移，记录 00:00–01:30 已看 |"
@@ -26630,8 +26692,11 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "全画幅拍摄，实际焦距 35mm、光圈 f/2.8、对焦距离 3m、CoC 0.03mm；",
+        "| 1 | 统一单位：s = 3m × 1000 | s = 3000mm |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -26641,7 +26706,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -26888,8 +26953,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 1 | 在 1 米、2 米、3 米贴标记 | 2、3 米有地面标记，顺序是 1-2-3-2-1。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -26899,7 +26966,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -26915,8 +26982,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 1 | 地面标 1 米、1.5 米、2 米三个距离 | 三个距离在地面有清晰标记 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -26926,7 +26995,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -27195,8 +27264,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 1 | 灯放 45 度，距人脸 1 米 | 灯在 45 度、距人脸 1 米，有位置记录。"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 2,
@@ -27208,7 +27279,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -27224,8 +27295,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 1 | 反光板放阴影侧，距人脸 1 米 | 反光板在阴影侧，距人脸 1 米、约 45 度。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27237,7 +27310,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": false
       },
@@ -27564,8 +27637,10 @@
       "depth": "deep",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "| 2 | 前后走 2 米找构图 | 能说出前后 2 米带来的背景和透视变化 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -27577,7 +27652,7 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -28161,10 +28236,10 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 3,
+      "numeric_chains": 9,
       "numeric_evidence": [
         "一张标称 128GB 的十进制容量卡，平均视频码率 200Mbps，预留比例 10%，计划连续录制 70 分钟，另有两块独立备份媒体。",
-        "| 6 | 计算器结果 = 128 × 8000 ÷ 200 ÷ 60 × 0."
+        "| 3 | 每分钟占用 = 25 × 60 | 1500MB = 1.5GB/min |"
       ],
       "figures": 1,
       "captions": 3,
@@ -28525,7 +28600,7 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 6,
+      "numeric_chains": 7,
       "numeric_evidence": [
         "A 机 200 Mbps，B 机 100 Mbps；",
         "| 1 | A 机一天：200 × 480 × 60 ÷ 8 ÷ 1000 | 720 GB |"

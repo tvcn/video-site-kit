@@ -82,8 +82,11 @@ NUMERIC_TOKEN = re.compile(
     r"|x\s*[=：:]\s*\d+"
     r"|\d+\s*[：:]\s*\d+(?:\s*[：:]\s*\d+)*"  # ratio 1:2:4 or timecode
     r"|\d+\s*比\s*\d+"                          # Chinese ratio 1 比 2
-    r"|\d+(?:\.\d+)?\s*(?:fps|frames?|帧|秒|s\b|minutes?|分钟|小时|hours?|"
-    r"mm|cm|px|pixels?|像素|dB|W\b|瓦|¥|元|%|kbps|Mbps|GB|TB)"
+    r"|\d+(?:\.\d+)?\s*(?:fps|frames?|帧|秒|seconds?|degrees?|metres?|meters?|"
+    r"s\b|minutes?|分钟|小时|hours?|mm|cm|m\b|米|度|px|pixels?|像素|dB|W\b|"
+    r"瓦|¥|元|%|kbps|Mbps|GB|TB|份|种|路|项|条|张|次|遍|个|台|支|句|档|机|"
+    r"copies|types|links|items|shots|clips|nodes|apps|versions|rounds|checks|positions|camera|"
+    r"counts|confirmations|sample|files|rows|minutes|changes|applications|passes)"
     r"|\d+\s*[×x]\s*\d+"
     r")",
     re.I,
@@ -152,7 +155,7 @@ def numeric_chains(text: str) -> list[str]:
         if not line.strip():
             continue
         # HTML paragraphs often arrive as one long line; split on sentence ends.
-        pieces = re.split(r"(?<=[。；.!?])\s*|</p>|</li>|</tr>", line)
+        pieces = re.split(r"(?<=[。；!?])\s*|(?<=[A-Za-z])\.(?=\s)|</p>|</li>|</tr>", line)
         for piece in pieces:
             tokens = NUMERIC_TOKEN.findall(piece)
             if len(tokens) >= 2:
