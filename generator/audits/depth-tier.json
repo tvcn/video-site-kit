@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T00:33:28+08:00",
+    "generated_at": "2026-12-01T00:38:00+08:00",
     "mode": "fail",
     "files": 1014,
     "pairs": 507,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 150,
-      "en_files": 184,
-      "pairs": 187
+      "zh_files": 135,
+      "en_files": 169,
+      "pairs": 172
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -33,7 +33,7 @@
       "failing_files": 0,
       "note": "E6: linked work record must exist, be non-empty and carry page-specific fields traceable to the page body."
     },
-    "pass_files": 650,
+    "pass_files": 680,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -8102,8 +8102,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: ask the question in the first 15 seconds, close 1 topic by 03:00, give the counter-view and reply by 06:00, and wrap by 09:00 with both voices balanced."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -8122,12 +8124,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/live-podcast-structure.md",
@@ -8645,8 +8647,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: fill the 6-row sheet 24 hours before the shoot, walk from entry to kitchen in 1 shot for circulation, and check all 6 pass lines before wrap."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -8666,12 +8670,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/short-drama-breakdown.md",
@@ -8835,8 +8839,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: fill the 6-row sheet 24 hours before the shoot, make the tipping point 1 shot with breathing and footfall visible and audible, and keep 1 body-reaction take for the aftermath."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -8856,12 +8862,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/en/talk/talking-head.md",
@@ -10621,8 +10627,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：双人播客前 15 秒抛出问题，00:00–03:00 说完一个问题，03:00–06:00 给反方并回应，06:00–09:00 收束，两人收音平衡。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -10641,12 +10649,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/live-podcast-structure.md",
@@ -11166,8 +11174,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：开机前 24 小时填完 6 条通过线，空间动线写从门口连续走到厨房，90㎡ 老房的光线按朝向拍，收工前 6 条通过线都有素材。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -11187,12 +11197,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/short-drama-breakdown.md",
@@ -11357,8 +11367,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：开机前 24 小时填完 6 行表，临界点写喘息与步频在同一镜头可见可听，起跑前目标用 1 个动作拍出，余波留 1 条身体反应素材。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -11378,12 +11390,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "formats/zh/talk/talking-head.md",
@@ -12111,8 +12123,11 @@
       "depth": "",
       "type": "case",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "All conditions are teaching assumptions: 25 fps, 100 Mb/s on each of A/B and 2,700 seconds of formal recording; the subject is a fictional independent designer in a studio with controllable window lig",
+        "| Total | 45 minutes of complete recording | Every sensitive item has a timecode and status | 480 seconds = eight minutes |"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 1,
@@ -12132,12 +12147,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/en/case-music-performance-composite.md",
@@ -15054,8 +15069,11 @@
       "depth": "",
       "type": "case",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 12,
+      "numeric_evidence": [
+        "条件均为教学设定：25 fps、A/B 各 100 Mb/s、正式录制 2,700 秒；",
+        "| Q1 当前工作 | 0—5 分钟：最近在做哪一个具体对象？要名称或可描述特征 | 是否公开作品名与客户关系 | 20 秒 |"
+      ],
       "figures": 2,
       "captions": 4,
       "observable_captions": 1,
@@ -15075,12 +15093,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": true,
-      "pass": false
+      "pass": true
     },
     {
       "file": "main/zh/case-music-performance-composite.md",
@@ -17858,8 +17876,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: leave 1 gap in 30 seconds of dialogue, cover who moves, where and what they hold in 3 lines, and add 0 emotion labels."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -17878,12 +17898,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/en/backup-recovery.md",
@@ -19736,8 +19756,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: keep two or three characters per line, make 1 pass in white on black readable first, then compare 3 screenshots and 1 phone pass for the safe area."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19756,12 +19778,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/en/tracking.md",
@@ -19963,8 +19985,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：每 20 到 30 秒留 1 个描述空，只讲谁在动、往哪走、手里是什么，3 条描述都落在对白空隙，0 处解释情绪。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19983,12 +20007,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/zh/backup-recovery.md",
@@ -21853,8 +21877,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：片名每行 2 到 3 个字，最长一行按手机宽度测，先做白字黑底 1 版读清，再做 3 版截图和 1 张字号表核对安全区。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -21873,12 +21899,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "post/zh/tracking.md",
@@ -26194,8 +26220,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: give both actors the same 30 seconds of action, keep 1 camera position and the same lines, then spend 5 minutes comparing 2 takes on reaction."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -26214,12 +26242,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/en/child-actors.md",
@@ -28041,8 +28069,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：两名演员做同一段 30 秒动作，进门、找东西、发现不对，机位和台词相同，回放 2 版只看反应差别，5 分钟里只改 1 个变量。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -28061,12 +28091,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "story/zh/child-actors.md",
@@ -30372,8 +30402,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: shoot 2 seconds of pan, run 30 minutes at 4K 30p without a heat warning, record 90 minutes on the stock battery, and clear all 5 checks before buying."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -30392,12 +30424,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/buy-camera-cine.md",
@@ -30481,8 +30513,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: log 1 day of shooting, keep ISO at or below 3200 in low light, match 77mm and 82mm filters, and pass all 5 checks before purchase."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -30501,12 +30535,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/buy-lens-zoom.md",
@@ -30894,8 +30928,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: release the head and check it settles within 3 seconds, confirm the -70 to +90 degree tilt, fit both 75mm and 100mm plates, and clear all 5 checks."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -30914,12 +30950,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/buy-tripod.md",
@@ -31042,8 +31078,11 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "Conditions: 36mm full-frame sensor width, 35mm lens, 6m-wide target doorway and a current camera distance of 3m.",
+        "| 4. Find coverage at 3m | 2 × 3 × 0.5143 | 3.09m |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -31062,12 +31101,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/camera/camera-choice.md",
@@ -31352,8 +31391,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: send the call sheet 24 hours ahead, log 7:30 call, 8:30 roll and 10:40 move, and keep 1 copy of the weather backup for the day."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -31372,12 +31413,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/davinci-node.md",
@@ -32434,8 +32475,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: build 3 points at chest, elbow and left hand, hold breath for 5 seconds, review 10 static seconds, and stay under 35mm for a steady wide."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -32454,12 +32497,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/headphone-monitor.md",
@@ -32983,8 +33026,10 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: start at 1/50, f/2.8 and ISO 100, fit 2 stops of ND, record 30 seconds for each 1-stop change, and log up to 10 stops before opening the shoot."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -33004,12 +33049,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/nd-gel.md",
@@ -33986,8 +34031,10 @@
       "depth": "",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: build RAID 0 for working media only, move 30 seconds of footage, run 5 read checks, and relink the project within 30 minutes."
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -34006,12 +34053,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/en/storage-calculator.md",
@@ -35232,8 +35279,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：拍 2 秒横摇看直线，4K 30p 连续 30 分钟不报警，原厂电池实际录 90 分钟以上，5 项检查全过才买。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -35252,12 +35301,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/buy-camera-cine.md",
@@ -35343,8 +35392,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：一天记录里焦段不用频繁换镜，暗光人像 ISO 不超过 3200，滤镜口径与现有 77mm、82mm 通用，5 项检查全过才进入采购。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -35363,12 +35414,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/buy-lens-zoom.md",
@@ -35759,8 +35810,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：松手 3 秒内云台不点头，俯仰 -70° 到 +90° 可用，75mm 与 100mm 接口都能装，5 项全过才采购。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -35779,12 +35832,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/buy-tripod.md",
@@ -35908,8 +35961,11 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "条件：全画幅传感器宽 36mm，镜头 35mm，目标门框宽 6m，当前机位距离 3m。",
+        "| 4. 求 3m 处覆盖宽度 | 2 × 3 × 0.5143 | 3.09m |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -35928,12 +35984,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/camera/camera-choice.md",
@@ -36218,8 +36274,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：通告单提前 24 小时发出，含地址、联系人、医院和天气备用，7:30 集合、8:30 开机、10:40 转场，逐项回填实际时间。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 0,
@@ -36238,12 +36296,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/davinci-node.md",
@@ -37306,8 +37364,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：胸口、肘、左手 3 个接触点都建立，先憋气 5 秒再换动作，拍 10 秒静态回放只看轻微呼吸，35mm 以内不用稳定器也站得住。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -37326,12 +37386,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/headphone-monitor.md",
@@ -37859,8 +37919,10 @@
       "depth": "",
       "type": "calculator",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：输入 1/50、f/2.8、ISO 100，先定 2 档 ND，每换 1 档就录 30 秒对比，10 档以内记录实际减光，曝光落在目标内才开拍。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -37880,12 +37942,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/nd-gel.md",
@@ -38869,8 +38931,10 @@
       "depth": "",
       "type": "tool",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：建 RAID 0 只放工作素材，用 10Gb 链路，写 30 秒素材后读取校验 5 次，30 分钟内能回套原项目才算可用。"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -38889,12 +38953,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": false
+      "pass": true
     },
     {
       "file": "tools/zh/storage-calculator.md",
