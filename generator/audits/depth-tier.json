@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T22:19:26+08:00",
+    "generated_at": "2026-11-30T22:31:18+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 256,
-      "en_files": 288,
-      "pairs": 297
+      "zh_files": 249,
+      "en_files": 281,
+      "pairs": 290
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -13846,8 +13846,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 7,
+      "numeric_evidence": [
+        "Conditions: a composite drill of a 40-second interview with 3 burrs (a cut half a frame early, an overlapping breath, an empty shot 1 second too long) and 2 viewers watching once each, not a client ca",
+        "| 1 | Cut the 40-second scene into 4 segments, each carrying 1 idea | 4 segments with 1 idea each and 0 repeated lines |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -13857,7 +13860,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -13873,8 +13876,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "| 1 | Watch 30 seconds muted and mark 3 visible action types | 3 action types marked with 0 sounds for unseen actions |",
+        "| 3 | Keep cloth rub only on visible movement, 12-18 dB under dialogue | 2 takes give 1 usable take with 0 words covered |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -13884,7 +13890,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -13983,9 +13989,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 4,
       "numeric_evidence": [
-        "| 2 | Set true peak at -1 dB and leave another 0.5 to 1 dB of margin | True peak stays at or below -1 dB with no continuous red |"
+        "Conditions: a composite drill of a 60-second web delivery at -14 LUFS, true peak at -1 dBTP with 0.5-1 dB of margin, 2 meter reads and 1 phone-speaker check, not a client case.",
+        "| 2 | Measure again 30 seconds later and record 2 true-peak readings | 2 readings at or below -1 dBTP with 0.5 dB or less between them |"
       ],
       "figures": 1,
       "captions": 3,
@@ -14093,8 +14100,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 10,
+      "numeric_evidence": [
+        "Conditions: a composite drill of a 45-second scene with 3 action points (door opens, turn, sit-down), music entering at the first, changing at the second and exiting at the third, plus 1 breath of 3-4",
+        "| 1 | Watch 45 seconds muted and mark 3 action points | 3 points marked with 0 beats guessed from the temp track |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -14104,7 +14114,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -14174,8 +14184,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 2 cameras and 4 shots in one scene, black at 0-5 and white at or below 100 on a gray chart, 4 skin lines in 1 region, and 1 check with the style LUT off, not a client ",
+        "| 1 | Shoot 1 gray chart and read black and white on the scope | 2 readings inside 0-5 and 100 or below with 0 guesses by eye |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -14185,7 +14198,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -14201,8 +14214,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "| 1 | Create 4 root folders: 01_media, 02_project, 03_exports, 04_docs | 4 folders present with 0 loose files at the root |",
+        "| 2 | Sort media by 2 dates and 3 scenes and name files date_scene_shot_version | 5 filenames sort cleanly with 0 files called final |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -14212,7 +14228,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -14255,8 +14271,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "Conditions: a composite drill of 3 cameras of 4K originals, quarter-resolution proxies on a separate SSD, 3 streams played on 1 machine and 3 random shots checked after relinking, not a client case.",
+        "Failure contrast: if step 5 relinks only 1 of 3 shots before export, 2 shots stay soft in the finished file"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -14266,7 +14285,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -14596,8 +14615,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "| 3 | Write 3 log rows: what changed, why, and who approved it | 3 rows answer 3 questions with 0 rows saying only optimized |",
+        "| 5 | Pick v1 and v3 and name 3 differences | 3 differences trace to the log with 0 answers from memory |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -14607,7 +14629,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -15391,8 +15413,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "条件：一场 40 秒采访、3 处毛边（切点早半帧、呼吸重叠、空镜多 1 秒）、2 位陌生人各看 1 遍的复合演练，不是客户案例。",
+        "| 1 | 把 40 秒场景按 4 个动作点分段，每段只记 1 个信息 | 4 段各 1 个信息，0 段重复解释 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -15402,7 +15427,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -15418,8 +15443,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "条件：一段 30 秒走廊戏、脚步/衣服/门把手 3 类可见动作、近场话筒录 1 条干声、衣服比对白低 12–18 dB 的复合演练，不是客户案例。",
+        "| 1 | 静音看 30 秒片段，标出脚步、衣服、门把手 3 类可见动作 | 3 类动作各 1 张标记表，0 处画面外动作被配音 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -15429,7 +15457,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -15528,9 +15556,10 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 10,
       "numeric_evidence": [
-        "| 2 | 真峰值压到 -1 dB，再留 0.5 到 1 dB 余量 | 真峰值不超过 -1 dB，没有连续红区。"
+        "条件：一段 60 秒 web 交付、平台目标 −14 LUFS、真峰值 −1 dBTP、再留 0.5–1 dB 余量、2 次读数与 1 次手机外放的复合演练，不是客户案例。",
+        "| 1 | 按平台目标测 1 次 60 秒混音，目标 −14 LUFS | 1 次读数落在目标 ±1 LUFS 内，0 处靠耳朵猜 |"
       ],
       "figures": 1,
       "captions": 3,
@@ -15638,8 +15667,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 10,
+      "numeric_evidence": [
+        "条件：一段 45 秒戏、开门/转身/落座 3 个动作点、音乐在第 1 点进第 2 点变第 3 点出、留 1 段 3–4 秒无音乐呼吸的复合演练，不是客户案例。",
+        "| 1 | 静音看 45 秒片段，标出开门、转身、落座 3 个动作点 | 3 个点各 1 个标记，0 处凭临时曲的节拍猜点 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -15649,7 +15681,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -15719,8 +15751,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 10,
+      "numeric_evidence": [
+        "条件：2 台机器、同场 4 个镜头、灰卡黑位 0–5 与白位 ≤100、4 条肤色线落在 1 个区域、关掉风格 LUT 检查 1 遍的复合演练，不是客户案例。",
+        "| 1 | 同场拍 1 张灰卡，在示波器上读黑位 0–5、白位 ≤100 | 2 个读数都落在区间，0 处靠肉眼估 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -15730,7 +15765,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -15746,8 +15781,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "条件：1 个项目、4 个根文件夹、5 个可排序文件名、当天 3 份备份、2 人交接 5 分钟找到原素材与最新工程的复合演练，不是客户案例。",
+        "| 1 | 根目录建 4 个文件夹：01_media、02_project、03_exports、04_docs | 4 个文件夹齐全，根目录 0 个散落素材 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -15757,7 +15795,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -15802,8 +15840,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "条件：3 条机位 4K 原素材、四分之一分辨率代理放独立 SSD、1 台机器同时播放 3 条、回套后抽 3 个镜头核对的复合演练，不是客户案例。",
+        "| 1 | 先在 1 台机器上测 3 条 4K 流播放 | 3 条里至少 2 条掉帧，确认需要代理 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -15813,7 +15854,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -16143,8 +16184,11 @@
       "depth": "deep",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
+      "numeric_chains": 9,
+      "numeric_evidence": [
+        "条件：一段 60 秒 web 片输出 v1、v2、v3 共 3 版、3 行改动表、工作目录只留 v3 与 v2、v1 归档的复合演练，不是客户案例。",
+        "| 1 | 第一次输出就命名 20261122_web_60s_v1，不用“最终” | 1 个文件名含日期、平台、时长、版本 4 个字段 |"
+      ],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -16154,7 +16198,7 @@
       "path_layers": [],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": false,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
