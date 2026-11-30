@@ -1,18 +1,18 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T18:23:18+08:00",
+    "generated_at": "2026-11-30T18:26:51+08:00",
     "mode": "warn",
     "files": 1012,
     "pairs": 506,
     "template_deep_case": {
-      "zh_files": 3,
-      "en_files": 3,
-      "pairs": 3
+      "zh_files": 0,
+      "en_files": 0,
+      "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 340,
-      "en_files": 377,
-      "pairs": 391
+      "zh_files": 337,
+      "en_files": 374,
+      "pairs": 388
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -5250,14 +5250,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "3 action parts run 30 seconds, 3 sound types are recorded separately, version 2 changes 1 variable, and failures take 3 lines with 1 timecode.",
+        "| 1 | One-table conditions in 1 line; ask for 1 retelling | Conditions and 3 parts retold without prompts |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -5266,8 +5264,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -5282,14 +5280,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "3 section timecodes sit on the timeline, the chorus gesture repeats 3 times, the bridge changes 1 space or relationship, and 1 pass is watched with vocals off.",
+        "| 2 | Mark 3 timecodes for verse, chorus and bridge | All 3 points have positions and can be checked |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -5298,8 +5294,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -5341,14 +5337,12 @@
       "lang": "en",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "all three gates are judged item by item",
-        "versions A and B differ in one variable",
-        "The template contains a condition sheet, an A/B variable log",
-        "three gate checks, a failure record and an acceptance column"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "3 sections each carry 1 new fact, the first 2 seconds hold an unusual action, 3 setup items are allowed, and version 2 changes only the hook.",
+        "| 3 | First 5 seconds get 2 gap columns: viewer and character | Both columns hold concrete facts, no vague \"suspense\" |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 3,
@@ -5357,8 +5351,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -7076,13 +7070,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "3 段动作共 30 秒，3 类现场声单独录，第 2 版只改 1 个变量，失败记录 3 行带 1 个时间码。",
+        "| 4 | 第 2 版只改食材状态 1 个变量 | 2 版除该变量外步骤与结果仍复现 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -7091,8 +7084,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -7107,13 +7100,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "3 个段落时间点上时间线，副歌动作重复 3 次，桥段只换 1 处空间或关系，关人声看 1 遍。",
+        "| 1 | 主歌用 1 个空间与 1 个可重复动作，静音看 1 遍 | 观众说出地点与人物，不是歌词插画 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -7122,8 +7114,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },
@@ -7165,13 +7157,12 @@
       "lang": "zh",
       "depth": "deep",
       "type": "article",
-      "template_hits": [
-        "三条门槛任意一条不成立",
-        "单次 20 分钟，A/B 两版只差一个变量",
-        "模板包含条件表、A/B 变量日志、三道门槛判定"
+      "template_hits": [],
+      "numeric_chains": 8,
+      "numeric_evidence": [
+        "3 段时间线各 1 条新信息，前 2 秒有反常画面，3 条设定，第 2 版只改钩子 1 处。",
+        "| 1 | 0–5/5–35/35–60 各写 1 条新信息或阻碍 | 3 段各 1 条，0 段是纯过场 |"
       ],
-      "numeric_chains": 0,
-      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 1,
@@ -7180,8 +7171,8 @@
       "body_links": 0,
       "path_layers": [],
       "checks": {
-        "template_deep_case": false,
-        "numeric_chain": false,
+        "template_deep_case": true,
+        "numeric_chain": true,
         "figure_sequence": false,
         "link_paths": false
       },

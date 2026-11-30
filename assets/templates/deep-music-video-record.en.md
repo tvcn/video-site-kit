@@ -9,13 +9,24 @@
 | Music Video Structure: The Song Is the Timeline | Single page and project file | Do not illustrate every lyric; that is a slideshow, not an MV. |  |
 | Music Video Breakdown: Map Song Structure to Image | Single page and reviewer | Only the result is kept, not the condition |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 1 verse space and 1 repeatable gesture |  |
+| 3 timecodes for verse, chorus and bridge |  |
+| 3 chorus repetitions cut on drum hits |  |
+| verse/chorus cut-density comparison |  |
+| 1 bridge space or relationship change |  |
+| 1 vocals-off retelling of 3 sections |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] The verse establishes where the person is
 - [ ] The chorus hook appears at least twice and is memorable
 - [ ] The bridge changes space or relationship, not just volume
@@ -26,7 +37,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason

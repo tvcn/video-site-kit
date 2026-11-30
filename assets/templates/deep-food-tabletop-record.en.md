@@ -9,13 +9,24 @@
 | Food & Table Structure: Six Beats | Single page and project file | Food film is not a reel of close-ups; tabletop, sound and a 30-second action order decide appetite. |  |
 | Food & Table Breakdown: Six Beats in Practice | Single page and reviewer | Food film is not a reel of close-ups; tabletop, sound and a 30-second action order decide appetite. |  |
 
-## A/B variable log
+## Page-specific fields
+
+| Field | This run |
+|---|---|
+| 1 line of one-table conditions |  |
+| 3 parts in 30 seconds: prep, pan, finish |  |
+| 3 recorded sound types: chop, pan, bite |  |
+| 2 versions differing in 1 variable |  |
+| ingredient continuity and original file |  |
+| 3 failure lines with 1 timecode |  |
+
+## Variable log
 | Version | Only change | Before | After | Observable signal | Keep/revert |
 |---|---|---|---|---|---|
-| Fallback A | Baseline |  |  |  |  |
-| Candidate B |  |  |  |  |  |
+| Baseline | Starting state |  |  |  |  |
+| Changed |  |  |  |  |  |
 
-## Three gates
+## Checks
 - [ ] The condition from Food & Table Template: One Sheet to Shoot fits on one line and can be r…
 - [ ] Only one variable changes and the other page's result still reproduces
 - [ ] A failure is recorded as condition, action and result, not a feeling
@@ -26,7 +37,7 @@
 |  |  |  |  |  |
 
 ## Acceptance
-- [ ] The two versions differ in one variable
+- [ ] One variable changed per round, with the change and signal recorded
 - [ ] Failed version archived
 - [ ] Another person repeated the run from the record
 - [ ] Keep/revert decision has a written reason
