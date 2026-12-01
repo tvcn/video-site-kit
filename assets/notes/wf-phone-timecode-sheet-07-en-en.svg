@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Stage 5 - eight-shot timecode sheet">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="34" font-weight="700" fill="#12263a">Stage 5 - eight-shot timecode sheet</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="146" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="183" font-family="sans-serif" font-size="20" fill="#1c3247">S01 00:00-00:08 establish the window (8 seconds)</text>
+<rect x="80" y="218" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="255" font-family="sans-serif" font-size="20" fill="#1c3247">S02-S04 00:08-00:37 three search actions (9+10+10 seconds)</text>
+<rect x="80" y="290" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="327" font-family="sans-serif" font-size="20" fill="#1c3247">S05 00:37-00:49 stall and failure point (12 seconds)</text>
+<rect x="80" y="362" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="399" font-family="sans-serif" font-size="20" fill="#1c3247">S06-S08 00:49-01:15 find and close (10+9+7 seconds)</text>
+<rect x="80" y="610" width="1120" height="46" rx="10" fill="#eef4fa"/>
+<text x="100" y="640" font-family="sans-serif" font-size="17" fill="#35506b">See the timecode at left, compare the shot and seconds, and check your clips cover each range.</text>
+<text x="1120" y="640" font-family="sans-serif" font-size="13" fill="#7b8b9c">TVCN</text>
+</svg>

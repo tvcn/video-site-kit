@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="阶段 5 · 8 镜时间码接触表">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="34" font-weight="700" fill="#12263a">阶段 5 · 8 镜时间码接触表</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="146" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="183" font-family="sans-serif" font-size="20" fill="#1c3247">S01 00:00-00:08 交代窗边空间（8 秒）</text>
+<rect x="80" y="218" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="255" font-family="sans-serif" font-size="20" fill="#1c3247">S02-S04 00:08-00:37 找旧物的三个动作（9+10+10 秒）</text>
+<rect x="80" y="290" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="327" font-family="sans-serif" font-size="20" fill="#1c3247">S05 00:37-00:49 卡住与失败点（12 秒）</text>
+<rect x="80" y="362" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="399" font-family="sans-serif" font-size="20" fill="#1c3247">S06-S08 00:49-01:15 找到与收尾（10+9+7 秒）</text>
+<rect x="80" y="610" width="1120" height="46" rx="10" fill="#eef4fa"/>
+<text x="100" y="640" font-family="sans-serif" font-size="17" fill="#35506b">看左侧时间码，比中间镜号与右侧秒数，据此核对自己的素材是否覆盖每个区间。</text>
+<text x="1120" y="640" font-family="sans-serif" font-size="13" fill="#7b8b9c">TVCN</text>
+</svg>

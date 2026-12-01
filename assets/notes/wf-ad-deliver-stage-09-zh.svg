@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="阶段 6 · 竖版交付">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="34" font-weight="700" fill="#12263a">阶段 6 · 竖版交付</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="146" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="183" font-family="sans-serif" font-size="20" fill="#1c3247">唯一母版 ad15_master</text>
+<rect x="80" y="218" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="255" font-family="sans-serif" font-size="20" fill="#1c3247">派生竖版 / 封面 / 字幕版</text>
+<rect x="80" y="290" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="327" font-family="sans-serif" font-size="20" fill="#1c3247">7 道交付门逐项打勾</text>
+<rect x="80" y="362" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="399" font-family="sans-serif" font-size="20" fill="#1c3247">交出 delivery-manifest.md</text>
+<rect x="80" y="610" width="1120" height="46" rx="10" fill="#eef4fa"/>
+<text x="100" y="640" font-family="sans-serif" font-size="17" fill="#35506b">看母版到下流的箭头，比七道门是否打勾，据此决定是否交付。</text>
+<text x="1120" y="640" font-family="sans-serif" font-size="13" fill="#7b8b9c">TVCN</text>
+</svg>

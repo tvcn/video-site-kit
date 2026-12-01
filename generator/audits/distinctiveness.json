@@ -1,13 +1,13 @@
 {
   "summary": {
-    "pages": 1014,
+    "pages": 1020,
     "duplicate_decision_groups": 0,
     "duplicate_decision_files": 0,
     "largest_duplicate_group": 0,
     "generic_hit_files": 0,
     "generic_hits_total": 0,
     "missing_unique_judgement_files": 0,
-    "clean_files": 1014,
+    "clean_files": 1020,
     "note": "Distinctiveness gate. Duplicate means two or more pages share the exact decision table body after normalisation."
   },
   "duplicate_groups": [],

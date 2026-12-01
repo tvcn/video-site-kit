@@ -1,12 +1,15 @@
 {
   "summary": {
     "audited_at": "2026-11-28",
-    "pairs": 507,
+    "pairs": 510,
     "priority_counts": {
+      "P1": 3,
       "P2": 502,
       "P0": 5
     },
     "score_bands": {
+      "40-59": 2,
+      "60-79": 1,
       "80-100": 507
     },
     "template_pairs": 5,
@@ -17,6 +20,188 @@
     "note": "Heuristic inventory for prioritisation only; it does not prove editorial usefulness or replace review."
   },
   "items": [
+    {
+      "translation_key": "main.playbook.spine-phone-75s",
+      "site": "main",
+      "type": "playbook",
+      "slug": "spine-phone-75s",
+      "title_zh": "贯通主干：7 天用手机做一条 75 秒短片",
+      "score_zh": 55,
+      "score_en": 50,
+      "score_avg": 52,
+      "priority": "P1",
+      "priority_score": 56,
+      "missing_zh": [
+        "conditions",
+        "steps",
+        "decision_table",
+        "acceptance"
+      ],
+      "missing_en": [
+        "task",
+        "conditions",
+        "steps",
+        "acceptance"
+      ],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1496,
+      "words_en": 1073,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "wf-phone-route-overview-01",
+        "wf-phone-brief-stage-02",
+        "wf-phone-structure-stage-03",
+        "wf-phone-prepare-stage-04",
+        "wf-phone-decision-branch-05",
+        "wf-phone-shoot-stage-06",
+        "wf-phone-deliver-stage-09",
+        "wf-phone-failure-phenomenon-08",
+        "wf-phone-timecode-sheet-07",
+        "wf-phone-version-chain-10"
+      ],
+      "media_ids_en": [
+        "wf-phone-route-overview-01",
+        "wf-phone-brief-stage-02",
+        "wf-phone-structure-stage-03",
+        "wf-phone-prepare-stage-04",
+        "wf-phone-decision-branch-05",
+        "wf-phone-shoot-stage-06",
+        "wf-phone-deliver-stage-09",
+        "wf-phone-failure-phenomenon-08",
+        "wf-phone-timecode-sheet-07",
+        "wf-phone-version-chain-10"
+      ],
+      "files": {
+        "zh": "main/zh/spine-phone-75s.md",
+        "en": "main/en/spine-phone-75s.md"
+      }
+    },
+    {
+      "translation_key": "main.playbook.spine-product-15s",
+      "site": "main",
+      "type": "playbook",
+      "slug": "spine-product-15s",
+      "title_zh": "贯通主干：15 秒竖版产品广告",
+      "score_zh": 55,
+      "score_en": 50,
+      "score_avg": 52,
+      "priority": "P1",
+      "priority_score": 56,
+      "missing_zh": [
+        "conditions",
+        "steps",
+        "decision_table",
+        "acceptance"
+      ],
+      "missing_en": [
+        "task",
+        "conditions",
+        "steps",
+        "acceptance"
+      ],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1400,
+      "words_en": 1000,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "wf-ad-route-overview-01",
+        "wf-ad-brief-stage-02",
+        "wf-ad-structure-stage-03",
+        "wf-ad-prepare-stage-04",
+        "wf-ad-decision-branch-05",
+        "wf-ad-shoot-stage-06",
+        "wf-ad-timecode-sheet-07",
+        "wf-ad-failure-phenomenon-08",
+        "wf-ad-deliver-stage-09",
+        "wf-ad-version-chain-10"
+      ],
+      "media_ids_en": [
+        "wf-ad-route-overview-01",
+        "wf-ad-brief-stage-02",
+        "wf-ad-structure-stage-03",
+        "wf-ad-prepare-stage-04",
+        "wf-ad-decision-branch-05",
+        "wf-ad-shoot-stage-06",
+        "wf-ad-timecode-sheet-07",
+        "wf-ad-failure-phenomenon-08",
+        "wf-ad-deliver-stage-09",
+        "wf-ad-version-chain-10"
+      ],
+      "files": {
+        "zh": "main/zh/spine-product-15s.md",
+        "en": "main/en/spine-product-15s.md"
+      }
+    },
+    {
+      "translation_key": "main.playbook.spine-course-5m",
+      "site": "main",
+      "type": "playbook",
+      "slug": "spine-course-5m",
+      "title_zh": "贯通主干：5 分钟课程视频",
+      "score_zh": 55,
+      "score_en": 65,
+      "score_avg": 60,
+      "priority": "P1",
+      "priority_score": 50,
+      "missing_zh": [
+        "conditions",
+        "steps",
+        "decision_table",
+        "acceptance"
+      ],
+      "missing_en": [
+        "conditions",
+        "steps",
+        "acceptance"
+      ],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 1392,
+      "words_en": 994,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "wf-course-route-overview-01",
+        "wf-course-brief-stage-02",
+        "wf-course-structure-stage-03",
+        "wf-course-prepare-stage-04",
+        "wf-course-decision-branch-05",
+        "wf-course-shoot-stage-06",
+        "wf-course-timecode-sheet-07",
+        "wf-course-failure-phenomenon-08",
+        "wf-course-deliver-stage-09",
+        "wf-course-version-chain-10"
+      ],
+      "media_ids_en": [
+        "wf-course-route-overview-01",
+        "wf-course-brief-stage-02",
+        "wf-course-structure-stage-03",
+        "wf-course-prepare-stage-04",
+        "wf-course-decision-branch-05",
+        "wf-course-shoot-stage-06",
+        "wf-course-timecode-sheet-07",
+        "wf-course-failure-phenomenon-08",
+        "wf-course-deliver-stage-09",
+        "wf-course-version-chain-10"
+      ],
+      "files": {
+        "zh": "main/zh/spine-course-5m.md",
+        "en": "main/en/spine-course-5m.md"
+      }
+    },
     {
       "translation_key": "main.case.case-brand-product-composite",
       "site": "main",

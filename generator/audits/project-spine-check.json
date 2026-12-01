@@ -1,0 +1,46 @@
+{
+  "spine-phone-75s/zh": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 11,
+    "figures": 10,
+    "captions3": 10
+  },
+  "spine-phone-75s/en": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 11,
+    "figures": 10,
+    "captions3": 9
+  },
+  "spine-product-15s/zh": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 9,
+    "figures": 10,
+    "captions3": 10
+  },
+  "spine-product-15s/en": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 9,
+    "figures": 10,
+    "captions3": 9
+  },
+  "spine-course-5m/zh": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 9,
+    "figures": 10,
+    "captions3": 10
+  },
+  "spine-course-5m/en": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 9,
+    "figures": 10,
+    "captions3": 9
+  },
+  "errors": 0,
+  "error_list": []
+}

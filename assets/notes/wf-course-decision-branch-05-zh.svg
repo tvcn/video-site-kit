@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="决策分支 · 概念怎么讲">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="34" font-weight="700" fill="#12263a">决策分支 · 概念怎么讲</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="146" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="183" font-family="sans-serif" font-size="20" fill="#1c3247">条件：能用画面演示 -&gt; 录演示</text>
+<rect x="80" y="218" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="255" font-family="sans-serif" font-size="20" fill="#1c3247">条件：不能 -&gt; 换一个例子</text>
+<rect x="80" y="290" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="327" font-family="sans-serif" font-size="20" fill="#1c3247">条件：解释仍讲不通 -&gt; 回到目标重写</text>
+<rect x="80" y="362" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="399" font-family="sans-serif" font-size="20" fill="#1c3247">每条分支都有可观察条件</text>
+<rect x="80" y="610" width="1120" height="46" rx="10" fill="#eef4fa"/>
+<text x="100" y="640" font-family="sans-serif" font-size="17" fill="#35506b">看左侧概念类型，比中间处理动作，据此决定演示换例或重写目标。</text>
+<text x="1120" y="640" font-family="sans-serif" font-size="13" fill="#7b8b9c">TVCN</text>
+</svg>

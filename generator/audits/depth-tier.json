@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T10:04:51+08:00",
+    "generated_at": "2026-12-01T10:27:08+08:00",
     "mode": "fail",
-    "files": 1014,
-    "pairs": 507,
+    "files": 1020,
+    "pairs": 510,
     "template_deep_case": {
       "zh_files": 0,
       "en_files": 0,
@@ -21,7 +21,7 @@
     "link_paths": {
       "files": 0,
       "pairs": 0,
-      "body_links_total": 5788,
+      "body_links_total": 5884,
       "template_download_links": 1009
     },
     "generic_caption_tail": {
@@ -33,7 +33,7 @@
       "failing_files": 0,
       "note": "E6: linked work record must exist, be non-empty and carry page-specific fields traceable to the page body."
     },
-    "pass_files": 708,
+    "pass_files": 714,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -14525,6 +14525,120 @@
       "pass": true
     },
     {
+      "file": "main/en/spine-course-5m.md",
+      "translation_key": "main.playbook.spine-course-5m",
+      "site": "main",
+      "slug": "spine-course-5m",
+      "lang": "en",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: four parts of 30 seconds, 150 seconds, 90 seconds and 30 seconds add to 300 seconds, or five minutes; eight shots of 20 seconds, 40 seconds, 60 seconds, 50 seconds, 40 seconds, 30 seconds, "
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 11,
+      "generic_caption_tail": false,
+      "template_links": 0,
+      "template_check": {
+        "linked": false,
+        "ok": true,
+        "reason": "no template link"
+      },
+      "body_links": 16,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/en/spine-phone-75s.md",
+      "translation_key": "main.playbook.spine-phone-75s",
+      "site": "main",
+      "slug": "spine-phone-75s",
+      "lang": "en",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: eight shots of 8 seconds, 9 seconds, 10 seconds, 10 seconds, 12 seconds, 10 seconds, 9 seconds and 7 seconds add to 75 seconds; three takes per shot make 24 clips, backed up as 3 copies on "
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 11,
+      "generic_caption_tail": false,
+      "template_links": 0,
+      "template_check": {
+        "linked": false,
+        "ok": true,
+        "reason": "no template link"
+      },
+      "body_links": 16,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/en/spine-product-15s.md",
+      "translation_key": "main.playbook.spine-product-15s",
+      "site": "main",
+      "slug": "spine-product-15s",
+      "lang": "en",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: six shots of 3 seconds, 5 seconds, 2 seconds, 3 seconds, 1 second and 1 second add to 15 seconds, with the demo segment S02-S03 taking 7 seconds; each claim gets one visible demo, six shots"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 10,
+      "generic_caption_tail": false,
+      "template_links": 0,
+      "template_check": {
+        "linked": false,
+        "ok": true,
+        "reason": "no template link"
+      },
+      "body_links": 16,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
       "file": "main/en/tool-card-accessibility.md",
       "translation_key": "main.tool.tool-card-accessibility",
       "site": "main",
@@ -17481,6 +17595,123 @@
         "template": "first-film-record.zh.md"
       },
       "body_links": 3,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/zh/spine-course-5m.md",
+      "translation_key": "main.playbook.spine-course-5m",
+      "site": "main",
+      "slug": "spine-course-5m",
+      "lang": "zh",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "复算：4 段分别 30 秒、150 秒、90 秒、30 秒相加为 300 秒即 5 分钟；",
+        "8 个镜头分别 20 秒、40 秒、60 秒、50 秒、40 秒、30 秒、30 秒、30 秒相加也为 300 秒；"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 0,
+      "template_check": {
+        "linked": false,
+        "ok": true,
+        "reason": "no template link"
+      },
+      "body_links": 16,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/zh/spine-phone-75s.md",
+      "translation_key": "main.playbook.spine-phone-75s",
+      "site": "main",
+      "slug": "spine-phone-75s",
+      "lang": "zh",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：8 个镜头分别 8 秒、9 秒、10 秒、10 秒、12 秒、10 秒、9 秒、7 秒，相加为 75 秒；",
+        "每镜 3 条共 24 条素材，按 3 份、2 种介质、1 份异地做备份，镜头号从 S01 连续到 S08。"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 0,
+      "template_check": {
+        "linked": false,
+        "ok": true,
+        "reason": "no template link"
+      },
+      "body_links": 16,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/zh/spine-product-15s.md",
+      "translation_key": "main.playbook.spine-product-15s",
+      "site": "main",
+      "slug": "spine-product-15s",
+      "lang": "zh",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：6 个镜头分别 3 秒、5 秒、2 秒、3 秒、1 秒、1 秒相加为 15 秒，其中演示段 S02–S03 共 7 秒；",
+        "每条主张配 1 个可见演示，6 个镜头各拍 2 条共 12 条素材，按 3 份、2 种介质、1 份异地做备份。"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 0,
+      "template_check": {
+        "linked": false,
+        "ok": true,
+        "reason": "no template link"
+      },
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",

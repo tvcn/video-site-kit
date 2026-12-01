@@ -82,8 +82,8 @@
       }
     },
     "main": {
-      "html_pages": 1242,
-      "article_pages": 154,
+      "html_pages": 1248,
+      "article_pages": 160,
       "compat_pages": 1028,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -92,7 +92,7 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 6,
+        "e2to3": 12,
         "e4to9": 148,
         "e10plus": 0
       },
@@ -354,7 +354,7 @@
     }
   },
   "totals": {
-    "article_pages": 1014,
+    "article_pages": 1020,
     "compat_pages": 1028,
     "orphan_pages": 0,
     "orphan_list": [],

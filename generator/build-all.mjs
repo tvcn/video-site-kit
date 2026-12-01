@@ -19,6 +19,13 @@ runPy('generator/audits/media-audit.py');
 if (!process.env.DEPTH_TIER_MODE) process.env.DEPTH_TIER_MODE = 'fail';
 runPy('generator/audits/depth-tier-audit.py');
 
+// Outcome-layer gates (V1/V2): route contract + content lifecycle coverage,
+// three benchmark project spines, and bilingual workflow imagery.
+if (!process.env.OUTCOME_MODE) process.env.OUTCOME_MODE = 'fail';
+runPy('generator/audits/outcome-route-audit.py');
+runPy('generator/audits/project-spine-audit.py');
+runPy('generator/audits/workflow-image-audit.py');
+
 for (const site of sites) {
   run('generator/build-site.mjs', [`--site=${site}`]);
   run('generator/assemble-site.mjs', [`--site=${site}`]);

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="阶段 2 · 3-7-3-2 六镜结构">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="34" font-weight="700" fill="#12263a">阶段 2 · 3-7-3-2 六镜结构</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="146" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="183" font-family="sans-serif" font-size="20" fill="#1c3247">S01 问题 3 秒 -&gt; S02-S03 演示 7 秒</text>
+<rect x="80" y="218" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="255" font-family="sans-serif" font-size="20" fill="#1c3247">S04 结果 3 秒 -&gt; S05-S06 行动 2 秒</text>
+<rect x="80" y="290" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="327" font-family="sans-serif" font-size="20" fill="#1c3247">6 镜秒数相加 = 15 秒</text>
+<rect x="80" y="362" width="1120" height="58" rx="8" fill="#f4f7fa"/>
+<text x="104" y="399" font-family="sans-serif" font-size="20" fill="#1c3247">交出 shot-sheet.csv（6 行）</text>
+<rect x="80" y="610" width="1120" height="46" rx="10" fill="#eef4fa"/>
+<text x="100" y="640" font-family="sans-serif" font-size="17" fill="#35506b">看六镜时间分配，比演示段是否占 7 秒，据此核对自己的分镜。</text>
+<text x="1120" y="640" font-family="sans-serif" font-size="13" fill="#7b8b9c">TVCN</text>
+</svg>

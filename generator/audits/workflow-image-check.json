@@ -1,0 +1,21 @@
+{
+  "zh": {
+    "files": 30,
+    "routes": {
+      "ad": 10,
+      "course": 10,
+      "phone": 10
+    }
+  },
+  "en": {
+    "files": 30,
+    "routes": {
+      "ad": 10,
+      "course": 10,
+      "phone": 10
+    }
+  },
+  "paired_page_figures": 60,
+  "errors": 0,
+  "error_list": []
+}

@@ -46,7 +46,7 @@ for (const cfg of registry.sites.filter((s) => s.kind !== 'ai')) {
   const htmlFiles = walk(out, '.html');
   const zhDirs = fs.readdirSync(path.join(out, 'article'), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name);
   const enDirs = fs.readdirSync(path.join(out, 'en/article'), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name);
-  const expectedPairs = site === 'main' ? 77 : pairsBySite[site];
+  const expectedPairs = pairsBySite[site];
   // main is the aggregation site: it emits a compat dir for every non-ai
   // article plus every legacy/AI slug. Derive from data instead of a literal
   // so adding a page in any site does not require editing this gate.
@@ -84,7 +84,8 @@ for (const cfg of registry.sites.filter((s) => s.kind !== 'ai')) {
 
   const sitemap = fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8');
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  const expectedSitemap = site === 'main' ? 210 : 4 + expectedPairs * 2;
+  // main sitemap baseline was 210 URLs at 77 pairs; each added pair adds 2 URLs.
+  const expectedSitemap = site === 'main' ? 210 + (expectedPairs - 77) * 2 : 4 + expectedPairs * 2;
   if (locs.length !== expectedSitemap) fail(site, `sitemap ${locs.length} != ${expectedSitemap}`);
   for (const loc of locs) {
     const u = new URL(loc);
