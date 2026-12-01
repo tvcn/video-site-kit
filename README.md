@@ -128,7 +128,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 
 ## QA 基线
 
-> 2026-12-01 V7 当前口径：513 对 / 1,026 篇；content-utility 513/513 P2，模板句 / 英文全角标点 / 中文残留 / 重复 H2 / 薄页均为 0；source-consistency 507 页有真实来源 + 6 页经验说明，0 缺失/逾期；source-claim 507 A；media 559 assets / 1,478 rendered figures / 0 错误；qa-links 101,167 条 0 broken；季度审查 0 alerts；视觉基线 9 站 × 3 页。下面条目为历史基线，冲突时以本行和 `generator/audits/*.json` 为准。
+> 2026-12-01 V7 当前口径：513 对 / 1,026 篇；content-utility 513/513 P2，模板句 / 英文全角标点 / 中文残留 / 重复 H2 / 薄页均为 0；source-consistency 507 页有真实来源 + 6 页经验说明，0 缺失/逾期；source-claim 513 A；media 559 assets / 1,478 rendered figures / 0 错误；qa-links 101,167 条 0 broken；季度审查 0 alerts；视觉基线 9 站 × 3 页。下面条目为历史基线，冲突时以本行和 `generator/audits/*.json` 为准。
 
 - `qa-sites.mjs`：每站文章归属、canonical、sitemap、搜索索引、资源缺失、跨站链接。
 - `qa-links.mjs`：全站内链与资源，当前 101,167 条，0 broken。

@@ -1,24 +1,24 @@
-# TVCN AI 团队交接文档
+# TVCN 后续 AI 交接文档
 
-- 最后更新：2026-12-01
+- 最后更新：2026-12-01（V0–V7 全量复验、发布与线上核验完成后重写）
 - 交接对象：下一支接手 TVCN 的 AI / 工程 / 内容团队
-- 当前结论：E0–E6 与 V0–V7 均已完成并发布；本地内容规模 513 对 / 1,026 篇，content-utility 513/513 P2，完整构建 101,167 内链 0 broken。九站线上已按 2026-12-01 HEAD 核验通过，线上状态见 1.5。
+- 当前结论：E0–E6 与 V0–V7 均已完成并发布。本地 513 对 / 1,026 篇，content-utility 513/513 P2，完整构建 101,167 内链 0 broken；九站线上已按 2026-12-01 HEAD 核验通过，线上状态见 1.3。工作区干净，转入常态化质量维护。
 - 配套阅读：`README.md`、`docs/项目总结.md`、`docs/部署与密钥.md`、`docs/用户任务测试与内容保鲜机制-2026-12-01.md`、`docs/用户成片能力远景计划-2026-12-01.md`。
 
-> 2026-12-01 已完成全量复验、story canary → 九站全量发布与线上核验；工作区干净。不要 reset、clean、checkout 或覆盖现有工作区。
+> 不要 reset、clean、checkout 或覆盖现有工作区。两仓已推送、九 deploy 副本已发布且干净。
 
 ## 0. 先记住 12 件事
 
 1. **规模**：513 对中英 Markdown = 1,026 篇；187 对深读；22 主题 / 46 页；100 条术语；9 条路径。
-2. **本地进度**：V0–V7 全部完成；513/513 对 P2，模板句 0、英文全角标点 0、英文中文残留 0；完整构建 EXIT=0、101,167 内链 0 broken；两仓工作区干净，源仓已推送。
-3. **线上进度**：story canary → 九站全量已发布并核验，Pages 全部 `built`，9 站首页与 sitemap 200、sitemap 计数与本地一致；线上 HEAD 见 1.5。
+2. **质量**：V0–V7 全部完成；513/513 对 P2，模板句 0、英文全角标点 0、英文中文残留 0；完整构建 EXIT=0、101,167 内链 0 broken。
+3. **线上**：story canary → 九站全量 → 两个源仓已发布并核验；Pages 全部 `built`，首页与 sitemap 200，HEAD 见 1.3。
 4. **一篇文章只属于一个站**，以 `article.site` 为唯一归属。
 5. **正文只有一个来源**：`content/<site>/<zh|en>/<slug>.md`；AI 站源文件在 `generator/ai6/content/`。
 6. **canonical 自指**：每站文章 canonical 指向本站域名。
-7. **主站保留 429 对旧 URL 兼容页**和 84 对旧 AI 兼容页；不要删除。
+7. **主站保留 429 对旧 URL 兼容页和 84 对旧 AI 兼容页**（合计约 1,028 个兼容页面），不要删除。
 8. **共享页只在主站**：about / glossary / paths / topics / 全站索引 / `/app/` 不在分站重复发布。
 9. **构建链**：`content → generator → out → deploy → GitHub Pages`；`out/` 与 `deploy/` 都是可重建产物。
-10. **一条命令完成构建**：`node generator/build-all.mjs`，自动重建索引、同步正文、构建 8 站和 AI 站、跑 QA 与审计。
+10. **一条命令完成构建**：`node generator/build-all.mjs`，自动重建索引、同步正文、构建 8 站和 AI 站、跑 QA 与审计；E0–E6 与 V0–V7 硬门禁已接入。
 11. **发布先 canary**：先发 story，再发布改动站点；推送和发布必须获得用户明确授权。
 12. **token 在项目外**：`C:\Users\chenhua\.config\gh_api_env\tvcn.org.env`，发布时必须显式传 `-TokenFile`。不要打印、不要写进仓库或聊天。
 
@@ -28,53 +28,35 @@
 
 ```text
 513 对 / 1,026 篇 / 187 对深读
+347 sourced + 166 experience
 main 83 / story 48 / shoot 51 / post 54
 animation 40 / formats 64 / tools 125 / context 48
-content-utility 513/513 P2，模板句 0
-AI 站 29 中文页面 + 22 英文页面（均含首页）
-out/ 8,165 files / 81.2MB
+AI 站 29 中文页面 + 22 英文页面（均含首页），58 HTML / 55 sitemap
+out/ 8,165 files / 81.2MB；sitemap 合计 1,165
 ```
 
-### 1.2 实用性剩余分布
-
-`generator/audits/content-utility-20261128.json` 当前为：
+### 1.2 质量基线
 
 ```text
-P0 0 / P1 0 / P2 513
-template_pairs 0
-english_cjk_pairs 0
-english_fullwidth_punct_pairs 0
-duplicate_h2_pairs 0
-thin_pairs 0
+content-utility      P0 0 / P1 0 / P2 513；template_pairs 0
+                     english_cjk_pairs 0 / english_fullwidth_punct_pairs 0
+                     duplicate_h2_pairs 0 / thin_pairs 0
+content-quality      513 对 483 A + 30 S，0 缺陷；AI 57 页 53 A + 4 S
+source-claim         513 A（347 sourced + 166 experience）
+source-consistency   61 来源 ID / 60 被引用 / 0 缺失；507 真实 URL + 6 经验说明
+                     deep_no_external 0 / no_external 2 / review_overdue 0
+distinctiveness      1,026 页全清：重复 0 / 通用句 0 / 缺独有判断 0
+media                559 assets / 1,462 registered figures / 1,478 rendered figures / 0 errors
+external links       71 checked / 50 ok / 21 manual / 0 broken
+internal links       101,167 checked / 0 broken
+browser             累计 1,034/1,034 通过；阶段 A 662/662；batch-15 14/14
+quarterly review     0 alerts / 0 retired / 0 unpaired（213 time-sensitive pages）
+visual baseline      9 站 × 3 页 = 27 页
 ```
 
-这是启发式排序，不是最终质量结论。模板化深读和英文中文残留已清零；下一批从剩余 P0 中选择，优先拍摄清单、预算表、工具卡与低分历史/素养文章。
+这是启发式审计 + 结构检查的组合，不代替编辑判断。P0/P1 已清零，不再有「下一批」；转入月度审计与季度抽检。
 
-### 1.3 媒体与验收
-
-```text
-registry_assets 559
-registered_figures 1462
-rendered_figures 1478
-media errors 0 / warnings 0
-browser pages 1,034 passed (batch-15 14/14)
-internal links/assets 101,167 / broken 0
-intent clusters 20 / unresolved 0
-```
-
-### 1.4 batch-06 中断修复
-
-`batch-06` 的六路并行生成曾因每日调用额度中断，主代理已完成修复：
-
-- 12 个英文 frontmatter 中未加引号的 ASCII 冒号全部修复；
-- 竖屏系列英文正文重写，与中文版同任务、算例、决策、失败、验收和边界；
-- 重做 30 张与正文脱节的旧/通用图解，改为每页三路径、检查门和验收句；
-- 补齐 26 份记录模板；
-- 发现并修复 `method-subtitle-bad` 双语 SVG 的未闭合 `<g>`，该错误会造成浏览器破图；
-- 修正竖屏案例音频算术：48 kHz / 24-bit 双声道按 288 kB/s 计，86,400 秒约 24.9 GB，不再使用 192 kbps 公式；
-- 48 个语言页面最终浏览器验收 48/48。
-
-### 1.5 线上 HEAD
+### 1.3 线上 HEAD
 
 | 站 | HEAD |
 |---|---|
@@ -88,11 +70,29 @@ intent clusters 20 / unresolved 0
 | tools | `c5f2b42` |
 | context | `ff211a8` |
 
-上表为 2026-12-01 发布后的线上 HEAD，与 9 个 `deploy/` 工作副本及远端 `main` 一致；Pages builds 状态均为 `built`，commit 与上表逐站匹配。
+上表为 2026-12-01 发布后的线上 HEAD，与 9 个 `deploy/` 工作副本及远端 `main` 一致；Pages builds 均为 `built`，commit 逐站匹配。内容仓 `video-production-handbook`、构建仓 `video-site-kit` 均已推送。根仓最近提交 `0484b6d`。sitemap 计数：main 222、story 100、shoot 106、post 112、animation 84、formats 132、tools 254、context 100、ai 55，合计 1,165。
 
-### 1.6 sitemap 计数
+### 1.4 V0–V7 成果与保鲜机制（必须接住）
 
-main 222、story 100、shoot 106、post 112、animation 84、formats 132、tools 254、context 100、ai 55；合计 1,165。
+| 期 | 关键交付 | 门禁脚本 |
+|---|---|---|
+| V0 | 三份基线 + 8 角色 / 6 阶段 / 3 标杆路线数据契约 | `outcome-route-audit.py` |
+| V1 | 交付时 1,014 页 `route_role`（当前 1,026/1,026）、19 对片型 route-card、59 路径节点产出物、应用 `?r=match` | `outcome-route-audit.py` |
+| V2 | 3 条双语项目主干 × 6 阶段 × 5 要素 + 60 张演示图 | `project-spine-audit.py`、`workflow-image-audit.py` |
+| V3 | 340 个专属练习块、三级练习 | `exercise-specificity-audit.py` |
+| V4 | 1,016 份工作记录已填示例、0 空列 | `template-delivery-audit.py` |
+| V5 | 6 个拉片实验室、24 张接触表 / A/B 对照 SVG | `sample-media-audit.py` |
+| V6 | 3 个双语方法页、44 个 AI 桥接、19/19 release gate | `outcome-coverage-audit.py` |
+| V7 | 任务测试协议 + 10 份报告模板、9 站结构基线、季度审查 | `quarterly-review.py`、`visual-baseline.py` |
+
+上述 8 个硬门禁已全部接入 `build-all.mjs`（另有 `depth-tier-audit.py` 覆盖 E0–E6），当前 errors 均为 0。保鲜工具可重复运行：
+
+```powershell
+python generator\audits\quarterly-review.py        # 写回 generator/audits/quarterly-review.json
+python generator\audits\visual-baseline.py         # 写回 generator/audits/visual-baseline.json
+```
+
+V7 测试协议在 `docs/用户任务测试与内容保鲜机制-2026-12-01.md`，10 份任务报告模板在 `docs/user-tests/`，视觉复核产物在 `docs/visual-checks/`，季度输出在 `docs/quarterly-review/`。改版前后跑基线，每季度跑保鲜审查；不要为了制造变化而修改测试结论。
 
 ## 2. 文档与事实源
 
@@ -100,7 +100,7 @@ main 222、story 100、shoot 106、post 112、animation 84、formats 132、tools
 
 1. 代码与产物：`content/index.json`、`out/` 实际文件、`generator/audits/*.json`、QA 输出。
 2. `README.md`、`docs/项目总结.md`、本文。
-3. `docs/部署与密钥.md`、`docs/内容运营手册.md`、`docs/UI规范.md`。
+3. `docs/部署与密钥.md`、`docs/内容运营手册.md`、`docs/UI规范.md`、两份 2026-12-01 计划文档。
 4. Git 历史；`docs/archive/` 已删除，不再保留按日期分叉的历史文档。
 
 发生冲突时以代码和产物为准，并在同一天更新文档。批次状态以 `generator/data/content-rollout.json` 为准，不要只凭聊天记录判断完成度。
@@ -122,7 +122,7 @@ main 222、story 100、shoot 106、post 112、animation 84、formats 132、tools
 | `generator/legacy-ai/` | 源 | 84 对旧 AI 兼容页模板 |
 | `out/` | 生成物 | 每站构建产物（gitignored） |
 | `deploy/` | 发布副本 | 9 个站点仓工作副本，各自带 `.git`（gitignored） |
-| `docs/` | 文档 | 当前 5 份文档 |
+| `docs/` | 文档 | 14 份 Markdown + `user-tests/` `visual-checks/` `quarterly-review/` |
 
 根目录本身是仓库，远端 `tvcn/video-site-kit`，收 `generator / site-kit / app / assets / docs`。`content/`、`deploy/`、`out/` 被根 `.gitignore` 排除；规则写成 `/content/` 这类根路径，避免误伤 `generator/ai6/content/`。
 
@@ -157,11 +157,7 @@ main 222、story 100、shoot 106、post 112、animation 84、formats 132、tools
 | token 文件 | `C:\Users\chenhua\.config\gh_api_env\tvcn.org.env`（发布时显式 `-TokenFile`） |
 | DNS/HTTPS | Cloudflare，用户侧维护 |
 
-缺依赖：
-
-```powershell
-python -m pip install markdown pyyaml requests
-```
+缺依赖时执行 `python -m pip install markdown pyyaml requests`。注意线上 HTML 有 Cloudflare beacon 注入，做 hash 比对时要先剔除注入段，不要把注入当成内容改动。
 
 ## 5. 内容模型与不变量
 
@@ -176,7 +172,7 @@ python -m pip install markdown pyyaml requests
 
 `id`、`site`、`type`、`lang`、`translation_key`、`title`、`summary`、`slug`、`canonical_site`、`canonical_path`、`status`、`difficulty`、`stage`、`format`、`authors`、`last_verified`、`review_due`、`related`、`source_kind`、`diagram`、`diagram_alt`、`diagram_caption`。
 
-常见可选：`cover`、`aliases`、`sources`、`depth`、`tools`、`verified`、`test_context`、`known_failures`。
+常见可选：`cover`、`aliases`、`sources`、`depth`、`tools`、`verified`、`test_context`、`known_failures`、`route_role`、`experience_note`。
 
 ### 5.3 canonical
 
@@ -186,25 +182,13 @@ python -m pip install markdown pyyaml requests
 
 ### 5.4 实用性标准
 
-重要文章必须包含：
-
-1. 任务与结论；
-2. 适用条件；
-3. 可执行步骤；
-4. 完整案例或代入例；
-5. 决策表；
-6. 不同的失败、原因与修复；
-7. 验收清单；
-8. 可复用产出；
-9. 解释性视觉。
-
-模板：`assets/templates/blueprints/utility-article.zh.md` 和英文版。不要只填模板文字，所有数值、条件和判断必须具体化。
+重要文章必须包含：任务与结论、适用条件、可执行步骤、完整案例或代入例、决策表、不同失败/原因/修复、验收清单、可复用产出、解释性视觉。模板在 `assets/templates/blueprints/utility-article.zh.md` 及英文版；不要只填模板文字，数值、条件和判断必须具体化。
 
 **批次改造必须含去重检查**：只补 `content-utility-audit.py` 的缺项不算完成。每页决策表三行、完整例子验证列和「先看结论」必须来自该页原有的边界、常见走偏与验收素材；改造后运行 `content-distinctiveness-audit.py`，重复对、通用句、缺独有判断三项必须为 0。新补 H2 与原有 `<section>` 语义重复时合并，不得保留两套相近内容；深读、来源块、图解、案例披露不可删除。
 
 ### 5.5 正文约定
 
-- 每页 `## 图解` 放主图，使用 `<!-- DIAGRAM_START -->` / `<!-- DIAGRAM_END -->` 包裹。
+- 每页 `## 图解` 放主图，用 `<!-- DIAGRAM_START -->` / `<!-- DIAGRAM_END -->` 包裹。
 - 主 figure 使用 `class="article-diagram"` 和 `data-media-id="<slug>-core"`。
 - 图片必须有 `width`、`height`、`alt`；图注写「看哪里、据此做什么」。
 - 来源或经验说明放文末 `<!-- SOURCES_START -->` → `## 参考与延伸阅读` 或 `## 经验说明` → `<!-- SOURCES_END -->`。
@@ -230,17 +214,7 @@ python -m pip install markdown pyyaml requests
 
 ### 6.1 台账
 
-`assets/media/registry.json` 是唯一权利台账，记录：
-
-- 素材 ID、双语文件、类型、作者；
-- 许可名称与链接、商业使用状态；
-- 署名、检查日期、来源页、获取日期；
-- 修改说明、授权证据；
-- SHA256；
-- AI 图工具与版本；
-- 人物、商标、场地等额外权利。
-
-只有 `commercial_use=yes` 且 `status=approved` 的素材能进入重要文章。
+`assets/media/registry.json` 是唯一权利台账，记录素材 ID、双语文件、类型、作者、许可名称与链接、商业使用状态、署名、检查日期、来源页、获取日期、修改说明、授权证据、SHA256、AI 图工具与版本、人物/商标/场地等额外权利。只有 `commercial_use=yes` 且 `status=approved` 的素材能进入重要文章。当前 559 个登记素材、0 错误/0 警告。
 
 ### 6.2 原创图解
 
@@ -253,20 +227,11 @@ AI 站图解放 `generator/ai6/diagrams/<slug>.zh.svg` 和 `.en.svg`，页面字
 
 ### 6.3 真实照片与 AI 图
 
-- 真实照片必须逐张核验作者、来源、许可、人物和商标权利。
-- 官方公开页截图不自动等于可自由商用。
-- AI 图只能作演示，必须标注，不能冒充实测、现场或客户案例。
-- 表格保持 HTML，不截成图片。
+真实照片逐张核验作者、来源、许可、人物和商标权利；官方公开页截图不自动等于可自由商用；AI 图只能作演示，必须标注，不能冒充实测、现场或客户案例；表格保持 HTML，不截成图片。
 
 ### 6.4 图片性质与署名
 
-`generator/build-site.mjs` 根据台账生成：
-
-- `editorial-illustration` 或 `licensed-photo`；
-- 图注中的作者、许可名称和许可链接；
-- 页面图片说明。
-
-不要绕过构建器手写许可声明。
+`generator/build-site.mjs` 根据台账生成 `editorial-illustration` 或 `licensed-photo`、图注中的作者/许可名称/许可链接、页面图片说明。不要绕过构建器手写许可声明。
 
 ## 7. 标准工作流
 
@@ -287,9 +252,7 @@ intent clusters unresolved 0
 OUT: 8165 files, 81.2 MB
 ```
 
-文件数会随内容增加而变化，以实际输出为准。
-
-确认工作区：
+文件数会随内容增加而变化，以实际输出为准。确认工作区：
 
 ```powershell
 git status --short
@@ -297,7 +260,7 @@ git -C content status --short
 git -C deploy\main status --porcelain
 ```
 
-当前有大量未提交改动，这是已知状态，不要清理。
+当前两仓与九 deploy 副本干净。不要 reset / clean / checkout 覆盖现有工作区。
 
 ### 7.2 改一篇现有 Markdown 文章
 
@@ -315,53 +278,36 @@ git -C deploy\main status --porcelain
 3. 图解源文件放 `content/images/diagrams/<lang>/<slug>.svg`。
 4. 在 `generator/data/static-articles-data.json` 的 `zh` / `en` 数组各加一条页面壳；复制同站相近条目，保留 `<article class="article-body">`。
 5. 新增下载模板到 `assets/templates/`。
-6. 新来源先在 `content/SOURCES.md` 登记。
+6. 新来源先在 `content/SOURCES.md` 登记，并同步 `generator/audits/data/source-registry-20261126.json`。
 7. 跑全量构建、审计和浏览器验收。
 
 ### 7.4 改站点配置或 UI
 
-- 站点配置：`site-kit/sites.json`。
-- 文章样式唯一真源：`site-kit/assets/article.css`。
-- 外壳函数：`generator/build-site.mjs`。
-- 交互壳：`app/tvcn-ui-v2.html`，只发布到主站。
-- 404 / robots / manifest / sw：`site-kit/shell/`。
-- 改完跑全量构建，并检查 390px、1280px。
+站点配置在 `site-kit/sites.json`；文章样式唯一真源是 `site-kit/assets/article.css`；外壳函数在 `generator/build-site.mjs`；交互壳在 `app/tvcn-ui-v2.html`，只发布到主站；404 / robots / manifest / sw 在 `site-kit/shell/`。改完跑全量构建，并检查 390px、1280px。
 
 ### 7.5 改 AI 站
 
 ```powershell
-python generator\ai6\build_site.py --out generator\ai6/site
-python generator\ai6\qa_site.py --site generator\ai6/site
+python generator\ai6\build_site.py --out generator\ai6\site
+python generator\ai6\qa_site.py --site generator\ai6\site
 node generator\build-all.mjs
 ```
 
-- 中文页在 `pages_drama.py`、`pages_drama2.py`、`pages_short.py` 等模块。
-- 英文页在 `pages_en.py`、`pages_en_drama.py`、`pages_en_short.py` 等模块。
-- 新英文路由必须加入 `generator/ai6/schema.py` 的 `EN_PATHS`。
-- 新模块必须加入 `generator/ai6/build_site.py` 的 import 和 `EN_PAGES`。
-- AI QA 的 HTML、搜索和 sitemap 数量已改为动态计算。
-- 不要使用 `TBD`、`TODO`、`待补` 等占位词，QA 会直接失败。
+中文页在 `pages_drama.py`、`pages_drama2.py`、`pages_short.py` 等模块；英文页在 `pages_en.py`、`pages_en_drama.py`、`pages_en_short.py` 等模块。新英文路由必须加入 `generator/ai6/schema.py` 的 `EN_PATHS`；新模块必须加入 `generator/ai6/build_site.py` 的 import 和 `EN_PAGES`。AI QA 的 HTML、搜索和 sitemap 数量已动态计算。不要使用 `TBD`、`TODO`、`待补` 等占位词，QA 会直接失败。
 
 ### 7.6 发布与线上核验
 
 ```powershell
+$tokenFile = 'C:\Users\chenhua\.config\gh_api_env\tvcn.org.env'
+
 # 先镜像并本地提交，不推送
-powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story
+powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -TokenFile $tokenFile
 
 # 用户明确授权后推送
-powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
+powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push -TokenFile $tokenFile
 ```
 
-核验：
-
-1. 发布站首页和文章页 200。
-2. canonical 为本站域名。
-3. sitemap 计数与本地一致。
-4. 主站旧 URL 跳转到正确分站。
-5. 旧 AI 页 `noindex`，canonical 指向 AI 站。
-6. 分站不出现其他站正文。
-7. 图片、模板、署名和许可链接线上可访问。
-8. Pages 构建状态 `built`，`deploy/<site>` 工作区干净。
+核验：发布站首页和文章页 200；canonical 为本站域名；sitemap 计数与本地一致；主站旧 URL 跳转到正确分站；旧 AI 页 `noindex` 且 canonical 指向 AI 站；分站不出现其他站正文；图片、模板、署名和许可链接线上可访问；Pages 构建状态 `built`，`deploy/<site>` 工作区干净。做 hash 比对时先剔除 Cloudflare beacon 注入段。
 
 ## 8. 浏览器验收
 
@@ -369,10 +315,10 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 
 ```powershell
 python -m http.server 8765 --directory out
-python generator\audits\browser-batch-check.py --batch-id batch-06
+python generator\audits\browser-batch-check.py --batch-id batch-15
 ```
 
-脚本检查 HTTP 200、最终 URL、390px 横向溢出、H1、空 alt、破图、空图注、表格内部溢出、资源 404、计算器占位与初始化输出，以及英文计算器结果中的中文残留。SVG 还必须先用 XML 解析器校验；HTTP 200 不能替代渲染校验。预览服务超时后必须重启，不能把“无浏览器结果”判成通过。
+脚本检查 HTTP 200、最终 URL、390px 横向溢出、H1、空 alt、破图、空图注、表格内部溢出、资源 404、计算器占位与初始化输出，以及英文计算器结果中的中文残留。SVG 必须先用 XML 解析器校验；HTTP 200 不能替代渲染校验。预览服务超时后必须重启，不能把「无浏览器结果」判成通过。
 
 ### 8.2 AI 批次
 
@@ -392,39 +338,44 @@ python generator\audits\browser-batch-check.py --batch-id batch-03-ai --base-url
 | `node generator/qa-sites.mjs` | 归属、canonical、sitemap、搜索、资源、跨站链接 | 通过 |
 | `node generator/qa-links.mjs` | 全站内链与资源 | 101,167 条，0 broken |
 | `python generator/audits/content-utility-audit.py` | 513 对实用性优先级 | 513/513 P2，模板句/英文全角标点 0 |
-| `python generator/audits/content-quality-audit.py` | 结构与可观察缺陷 | 513 对：483 A + 30 S，0 缺陷；AI 53 A + 4 S |
+| `python generator/audits/content-quality-audit.py` | 结构与可观察缺陷 | 513 对 483 A + 30 S，0 缺陷；AI 53 A + 4 S |
 | `python generator/audits/source-claim-audit-20261126.py` | 来源/经验/claim 绑定 | 513 A；347 sourced + 166 experience |
-| `python generator/audits/audit-source-consistency-20261126.py` | 来源块与注册表一致 | 61 来源 ID、60 被引用、0 缺失；507 真实 URL、6 经验说明块、0 逾期 |
-| `python generator/audits/audit-intent-clusters.py` | 20 个意图簇 | 0 未解决 |
-| `python generator/audits/content-distinctiveness-audit.py` | 去同质化门禁 | 1,026 页全清；重复 0、通用句 0、缺独有判断 0；已纳入构建 |
-| `python generator/audits/a11y-contrast-audit.py` | 明暗主题对比度 | 18/18 组达标（正文 4.5:1、SVG 图形 3:1）；已纳入构建 |
-| `python generator/audits/seo-audit.py` | hreflang/dateModified/sitemap | 1,127 页 0 问题；已纳入构建；跨站桩页与 noindex 页按规则排除 |
-| `python generator/audits/media-audit.py --rendered` | 媒体权利与渲染 | 559 素材、1,478 figure、0 错误；每页 figure 均有 `data-media-id` |
+| `python generator/audits/audit-source-consistency-20261126.py` | 来源块与注册表一致 | 61 来源 ID、60 被引用、0 缺失；507 真实 URL + 6 经验说明；0 逾期 |
+| `python generator/audits/audit-intent-clusters.py` | 20 个意图簇 | 96 支撑页，0 未解决 |
+| `python generator/audits/content-distinctiveness-audit.py` | 去同质化门禁 | 1,026 页全清；已纳入构建 |
+| `python generator/audits/a11y-contrast-audit.py` | 明暗主题对比度 | 18/18 组达标；已纳入构建 |
+| `python generator/audits/seo-audit.py` | hreflang/dateModified/sitemap | 1,127 页 0 问题；已纳入构建 |
+| `python generator/audits/media-audit.py --rendered` | 媒体权利与渲染 | 559 素材、1,478 figure、0 错误 |
+| `python generator/audits/check-external-links-20261126.py` | 外链健康 | 71 条、0 broken、21 manual 已复核 |
 | `python generator/ai6/qa_site.py` | AI 站 | 58 HTML / 55 sitemap / 0 失败 |
-| `python generator/audits/browser-batch-check.py` | 批次浏览器验收 | 累计 1,034/1,034；batch-11 52/52、batch-12 48/48、batch-13 514/514、batch-15 14/14 |
+| `python generator/audits/browser-batch-check.py` | 批次浏览器验收 | 累计 1,034/1,034；阶段 A 662/662；batch-15 14/14 |
 
-来源编号以 `content/SOURCES.md` 为内容仓真源；新增来源必须同时检查 `generator/audits/data/source-registry-20261126.json`，不能只改一处。S85 已分配给官方《人工智能生成合成内容标识办法》，S84 仍属 Manhattan Theatre Club。`no_external=9` 是九篇不依赖外部来源的经验页（光比、场景空间、打板连续性、屏幕尺寸、器材保险、HDR 监视器验收、预算预备金、勘景和拍摄顺序），`deep_no_external=2` 是两篇深读经验页，均属预期；sourced 页缺块或来源 ID 缺失仍是阻断。
+来源编号以 `content/SOURCES.md` 为内容仓真源；新增来源必须同时检查 `generator/audits/data/source-registry-20261126.json`，不能只改一处。S85 已分配给官方《人工智能生成合成内容标识办法》，S84 仍属 Manhattan Theatre Club。`no_external=2` 是两篇不依赖外部来源的经验页，`deep_no_external=0`；这是预期，不是缺块。sourced 页缺块或来源 ID 缺失仍是阻断。
+
+E0–E6 / V0–V7 硬门禁（`depth-tier-audit.py`、`outcome-route-audit.py`、`project-spine-audit.py`、`workflow-image-audit.py`、`exercise-specificity-audit.py`、`template-delivery-audit.py`、`sample-media-audit.py`、`outcome-coverage-audit.py`）全部接入 `build-all.mjs`，当前 errors 0。不要单独修改它们的 JSON 快照来掩盖问题。
 
 ## 10. 已知风险与待办
 
 **P0**
 
 1. 页面壳仍是整段 HTML 缓存：新增一对要加壳；改版式要在旧壳上增量。
-2. 两仓改动已提交并推送、站点已发布、工作区干净；不要覆盖或清理现有工作区。
+2. 两仓已提交并推送、站点已发布、工作区干净；不要覆盖或清理现有工作区。
 3. 发布链路不能跳步：`build-all` → `publish.ps1` → 线上核验。
+4. Cloudflare beacon 注入会污染线上 hash 比对，需先剔除再比较。
 
 **P1**
 
-4. P0/P1 已清零；513 对全部 P2，转入常态化质量维护，不再按批扩量。
-5. 未做 9 站所有页面全量视觉截图回归，只完成本轮 1,034 个改造页面。
-6. `generator/data/editorial-*.mjs` 仍有旧增量文案，新内容不要再写进去。
-7. 部分脚本硬编码项目根目录，换机器时需要调整。
-8. `deploy/` Git 历史约 160MB，可评估压缩。
+5. P0/P1 内容已清零；513 对全部 P2，转入常态化质量维护，不再按批扩量。
+6. 未做 9 站所有页面全量视觉截图回归，只完成 27 页 DOM 结构基线。
+7. `generator/data/editorial-*.mjs` 仍有旧增量文案，新内容不要再写进去。
+8. 部分脚本硬编码项目根目录，换机器时需要调整。
+9. `deploy/` Git 历史约 283 MB，可评估压缩。
 
 **P2**
 
-9. `site-kit/assets/app-shell.css` 未被当前 app 引用，app 使用内联样式。
-10. 外链 manual 项需要定期人工复核，不能把反爬 403 当 broken。
+10. `site-kit/assets/app-shell.css` 未被当前 app 引用，app 使用内联样式。
+11. 外链 manual 项需要定期人工复核，不能把反爬 403 当 broken。
+12. 用户任务测试协议已建立，但真实用户测试结果尚未回填，不能宣称「用户成功率 ≥80%」已验证。
 
 ## 11. 前 48 小时
 
@@ -432,34 +383,35 @@ python generator\audits\browser-batch-check.py --batch-id batch-03-ai --base-url
 
 1. 读 `README.md`、`docs/项目总结.md`、本文。
 2. 跑 `node generator/build-all.mjs`，记录实际输出。
-3. 读 `generator/data/content-rollout.json`，确认六个已完成批次和尚待规划的下一批。
-4. 读 `content-utility-20261128.json`，选择下一批 P0。
+3. 读 `generator/data/content-rollout.json`，确认 13 批实用性改造、阶段 A–F、E0–E6 与 V0–V7 均已完成；不存在「下一批」。
+4. 读 `generator/audits/content-utility-20261128.json`，复核 513/513 P2 基线。
 5. 抽查 `out/main/`、`out/tools/`、`generator/ai6/site/` 的文章、搜索、主题、术语、404。
 6. 检查媒体台账和至少一张原创图、一张授权照片的渲染。
 
 **第二天：审计与复核**
 
-1. 跑内容质量、来源一致性、来源 claim、媒体审计和意图簇。
-2. 检查 `git diff`，确认本轮未提交改动的范围。
-3. 核对 `out/` 与 `deploy/` 的差异；当前 `deploy/` 尚未包含本轮改动。
-4. 确定下一批 20–24 对内容，不先批量生成图片。
-5. 若要发布，先取得用户明确授权，再按 canary 流程执行。
+1. 跑内容质量、来源一致性、来源 claim、媒体审计、独有性、外链和意图簇。
+2. 跑 `quarterly-review.py` 与 `visual-baseline.py`，确认与现有 JSON 的差异是真实变化而非取样噪声。
+3. 检查 `git status`；当前两仓与九 deploy 副本干净，`deploy/` 已包含全部发布内容。
+4. 按季度节奏安排保鲜，不主动发起新批次扩量。
+5. 若要改线上，先取得用户明确授权，再按 canary 流程执行。
 
 ## 12. 交接验收清单
 
 - [ ] 能说出 513 对 / 1,026 篇 / 187 对深读 / 22 主题。
-- [ ] 能区分本地已完成与线上已发布。
+- [ ] 能区分本地已完成、线上已发布、以及 V7 用户测试尚未回填的部分。
 - [ ] 能解释一篇文章只属于一个站，以及 canonical 自指。
 - [ ] 能解释主站兼容页和旧 AI 页的区别。
-- [ ] 能跑 `build-all` 并复现两条 OK。
-- [ ] 能按实用性模板修改一对 Markdown。
+- [ ] 能跑 `build-all` 并复现两条 OK，确认 E0–E6 / V0–V7 门禁 errors 0。
+- [ ] 能按实用性模板修改一对 Markdown，并跑独有性审计。
 - [ ] 能说明有媒体 ID 与 legacy figure 的同步差异。
 - [ ] 能登记原创图解并运行媒体审计。
 - [ ] 能修改 AI 中文页、英文页、路由和下载模板。
 - [ ] 能用正确根目录运行 Markdown 与 AI 浏览器验收。
+- [ ] 能运行季度审查与视觉基线，并解释 0 alerts 与 27 页基线的含义。
 - [ ] 能定位 token 文件但不打印 token。
 - [ ] 能在获得授权后按 canary 发布并线上核验。
-- [ ] 不把「结构拆分完成」或「批次写完」说成「全站质量提升完成」。
+- [ ] 不把「结构拆分完成」或「批次写完」说成「全站质量提升完成」，也不把「协议已建立」说成「用户测试已通过」。
 
 ## 13. 命令速查
 
@@ -481,23 +433,30 @@ python generator\audits\content-quality-audit.py
 python generator\audits\source-claim-audit-20261126.py
 python generator\audits\audit-source-consistency-20261126.py
 python generator\audits\audit-intent-clusters.py
+python generator\audits\content-distinctiveness-audit.py
+python generator\audits\check-external-links-20261126.py
 python generator\audits\media-audit.py --rendered
 
+# 保鲜
+python generator\audits\quarterly-review.py
+python generator\audits\visual-baseline.py
+
 # AI 站
-python generator\ai6\build_site.py --out generator/ai6/site
-python generator\ai6\qa_site.py --site generator/ai6/site
+python generator\ai6\build_site.py --out generator\ai6\site
+python generator\ai6\qa_site.py --site generator\ai6\site
 
 # Markdown 浏览器验收
 python -m http.server 8765 --directory out
-python generator\audits\browser-batch-check.py --batch-id batch-06
+python generator\audits\browser-batch-check.py --batch-id batch-15
 
 # AI 浏览器验收
 python -m http.server 8766 --directory generator/ai6/site
 python generator\audits\browser-batch-check.py --batch-id batch-03-ai --base-url http://127.0.0.1:8766 --wrapper-dir generator/ai6/site
 
-# 发布
-powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story
-powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
+# 发布（默认不推送；token 必须显式传）
+$tokenFile = 'C:\Users\chenhua\.config\gh_api_env\tvcn.org.env'
+powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -TokenFile $tokenFile
+powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push -TokenFile $tokenFile
 
 # 仓库状态
 git -C content status
@@ -522,7 +481,9 @@ git -C deploy\main status --porcelain
 | 推送 403 / 401 | 检查 token 文件两行格式；不要把 token 写进 remote URL 或 `.git/config`。 |
 | 外链显示 404 | 先人工确认；确认可用就在外链脚本登记 `KNOWN_BLOCKED`，否则换源或删除。 |
 | canonical 指错站 | 检查 frontmatter `canonical_site` / `site` 与 `site-kit/sites.json`。 |
+| 线上 hash 与本地不一致 | 先剔除 Cloudflare beacon 注入段再比较；注入不是内容改动。 |
+| 季度审查出现 alerts | 先核对是真实时效变化还是误判；不要直接改 JSON 掩盖警告。 |
 
 ## 15. 一句话交接
 
-**首版已上线；E0–E6 与 V0–V7 本地改造已完成并通过全量复验（513 对 / 1,026 篇，全门禁 0 错误、101,167 内链 0 broken）。当前按 story canary → 九站全量 → 两个源仓顺序上传；上传并线上核验后再回填线上状态。转入常态化质量维护，不要返工为无目的的扩量。**
+**首版已上线；实用性改造、阶段 A–F、E0–E6 与 V0–V7 全部完成并通过全量复验（513 对 / 1,026 篇，全门禁 0 错误、101,167 内链 0 broken），九站已按 2026-12-01 HEAD 发布并核验通过。当前转入常态化质量维护：按季保鲜、按需改页、改版前跑视觉基线；不要返工为无目的的扩量，也不要把「协议已建立」当作「用户测试已通过」。**
