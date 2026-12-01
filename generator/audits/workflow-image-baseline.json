@@ -1,0 +1,35 @@
+{
+  "generated": "2026-12-01",
+  "existing": {
+    "zh_figures": 698,
+    "figure_type_classification": {
+      "concept_diagram": 681,
+      "contact_sheet": 8,
+      "floor_plan": 6,
+      "ab_comparison": 3
+    },
+    "diagram_svg_zh": 532,
+    "diagram_svg_en": 532,
+    "photo_assets": 1
+  },
+  "workflow_demonstration_types": {
+    "V1_route_overview": 0,
+    "V2_stage_operation": 0,
+    "V3_decision_branch": 0,
+    "V4_ab_comparison": 0,
+    "V5_failure_phenomenon": 0,
+    "V6_floor_plan": 0,
+    "V7_timecode_contact_sheet": 0,
+    "V8_file_version_chain": 0,
+    "V9_tool_ui_annotation": 0,
+    "V10_printable_field_card": 0
+  },
+  "wf_named_files_on_disk": 0,
+  "targets": {
+    "V2_benchmark_routes": 30,
+    "V5_lab_sheets": 12,
+    "V6_all_formats": 190,
+    "V4_field_cards": 30
+  },
+  "note": "Concept diagrams exist on every page but no workflow-demonstration image (route/stage/decision/A-B/contact/floor/version) exists. Classification by figure caption keywords; human spot-check recommended."
+}

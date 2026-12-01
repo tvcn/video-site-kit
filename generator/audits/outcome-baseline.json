@@ -1,0 +1,114 @@
+{
+  "generated": "2026-12-01",
+  "note": "Measured from live repository. Plan-doc figures superseded where measured values differ (app templates measured 22 = 18 CSV + 4 MD, all carry sample rows; plan said 12).",
+  "content_scale": {
+    "items_total": 1014,
+    "zh_pages": 507,
+    "en_pages": 507,
+    "zh_by_type": {
+      "path": 9,
+      "article": 357,
+      "template": 40,
+      "tool": 48,
+      "case": 15,
+      "calculator": 8,
+      "history": 16,
+      "literacy": 14
+    },
+    "zh_by_site": {
+      "main": 77,
+      "story": 48,
+      "shoot": 51,
+      "post": 54,
+      "animation": 40,
+      "formats": 64,
+      "tools": 125,
+      "context": 48
+    }
+  },
+  "D1": {
+    "format_pages": 64,
+    "format_pages_linking_to_path": 0,
+    "target": 64
+  },
+  "D2": {
+    "paths": 9,
+    "nodes": 59,
+    "node_field_counts": {
+      "id": 59,
+      "title": 59,
+      "task": 59,
+      "check": 59,
+      "href": 28
+    },
+    "nodes_with_artifact_fields": 0,
+    "target": 59
+  },
+  "D3": {
+    "zh_pages_with_worked_example": 63,
+    "zh_pages": 507,
+    "project_spines": 0,
+    "target": 3
+  },
+  "D4": {
+    "zh_pages_with_exercise": 161,
+    "en_pages_with_exercise": 161,
+    "exercise_blocks_total": 322,
+    "pages_with_identical_weight_tail": 24,
+    "target": 0
+  },
+  "D5": {
+    "work_record_templates": 1054,
+    "templates_with_filled_example": 4,
+    "app_download_templates": 22,
+    "app_csv": 18,
+    "app_md": 4,
+    "target_templates_with_example": 1054,
+    "target_app_templates": 30
+  },
+  "D6": {
+    "content_pages_with_embedded_video": 0,
+    "photos": 1,
+    "target_samples": "12-20"
+  },
+  "D7": {
+    "content_to_ai_links": 0,
+    "target_bridges": 30
+  },
+  "D8": {
+    "role_handoff_packets": 0,
+    "target": 8
+  },
+  "D9": {
+    "delivery_factory_spines": 0,
+    "target": 1
+  },
+  "D10": {
+    "release_gate_routes": 0,
+    "target": 19
+  },
+  "D11": {
+    "pages_mention_region": 14,
+    "pages_mention_price": 12,
+    "pages_with_review_due": 67,
+    "spec_registry": 0
+  },
+  "D12": {
+    "user_task_tests": 0,
+    "visual_baseline_sites": 0,
+    "target_tests": 10,
+    "target_sites": 9
+  },
+  "images": {
+    "zh_figures": 698,
+    "diagrams_zh": 532,
+    "diagrams_en": 532,
+    "workflow_diagram_sets": 0,
+    "contact_sheets": 0,
+    "ab_comparisons": 0
+  },
+  "compat": {
+    "ai_legacy_pairs": 84,
+    "url_compat_pages": 429
+  }
+}
