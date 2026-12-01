@@ -5,7 +5,7 @@ TVCN 是面向中文影像创作者的双语知识库，主站 `https://tvcn.org
 ## 架构
 
 ```text
-content/                 唯一内容源：506 对中英 Markdown、图解与来源
+content/                 唯一内容源：513 对中英 Markdown、图解与来源
         +
 site-kit/                共享核心：article.css、UI 契约、站点清单
         +
@@ -76,14 +76,14 @@ docs/                    当前 5 份文档（无历史归档）
 | context | `context.tvcn.org` | `media-literacy` | 48 | 48 | 100 |
 | ai | `ai.tvcn.org` | `ai-video` | 8 个已升级任务页 | 58 HTML | 55 |
 
-内容合计 506 对 / 1,012 篇 Markdown；`out/` 当前 7,981 文件 / 78.2MB，9 站 sitemap 合计 1,151 条。
+内容合计 513 对 / 1,026 篇 Markdown；`out/` 当前 8,165 文件 / 81.2MB，9 站 sitemap 合计 1,165 条。
 
-实用性提升进度：全部 506 对 Markdown 内容和 8 个 AI 任务页已完成双语实用性升级（十三轮，累计验收 1,020 个语言页面）；P0/P1 清零，全部 P2。全站内容与体验改善计划已完成阶段 A–F 的本地改造与门禁：
+实用性提升进度：全部 513 对 Markdown 内容和 8 个 AI 任务页已完成双语实用性升级（累计验收 1,034 个语言页面）；P0/P1 清零，全部 P2。全站内容与体验改善计划已完成阶段 A–F 的本地改造与门禁：
 
-- 阶段 A（去同质化）：1,012 页独有性审计全清、0 重复决策表、0 通用句；通用模板句全部替换为逐页独有判断。
+- 阶段 A（去同质化）：1,026 页独有性审计全清、0 重复决策表、0 通用句；通用模板句全部替换为逐页独有判断。
 - 阶段 B（媒体与下载）：560 个 figure 补 `data-media-id`，108 页补模板下载入口，媒体登记从 233 增至 513。
 - 阶段 C（深度与外链）：16 条外链人工复核闭环（均为官方入口被反爬拦截，链接有效）；案例披露保持全 A。深读从 129 对扩充到 300 对的目标尚未执行，见 `docs/深读扩充清单.md`。
-- 阶段 D（发现与导航）：英文页 related 本地化，编辑入链 <2 从 448 页降到 0、孤儿页 0；搜索页改为全站 506 篇索引并加站点筛选；文章页新增阅读时长、最后核对日期、上/下篇、复制链接。
+- 阶段 D（发现与导航）：英文页 related 本地化，编辑入链 <2 从 448 页降到 0、孤儿页 0；搜索页改为全站 513 对索引并加站点筛选；文章页新增阅读时长、最后核对日期、上/下篇、复制链接。
 - 阶段 E（SEO/a11y）：决策表 `<th scope="col">`、明暗主题 18/18 对比度达标、hreflang 双向配对与 sitemap 覆盖 0 问题，三项已纳入 `build-all.mjs` 门禁。
 - 阶段 F（流程门禁）：新增独有性/对比度/SEO 审计命令，更新运营手册与交接文档，建立月度审计与季度抽检机制。
 
@@ -115,33 +115,37 @@ python generator\ai6\qa_site.py --site generator\ai6\site
 ## 发布
 
 ```powershell
-# 只镜像到 deploy 并本地提交，不推送
-powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story
+$tokenFile = 'C:\Users\chenhua\.config\gh_api_env\tvcn.org.env'
 
-# 推送（需要 C:\Users\chenhua\.config\tvcn\github.env）
-powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
+# 只镜像到 deploy 并本地提交，不推送
+powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -TokenFile $tokenFile
+
+# 推送（token 文件只放项目外）
+powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push -TokenFile $tokenFile
 ```
 
 `publish.ps1` 会用 `out/<site>` 覆盖 `deploy/<site>`，保留 `.git`；默认只提交，不推送。token 只在项目外，不写入仓库。
 
 ## QA 基线
 
+> 2026-12-01 V7 当前口径：513 对 / 1,026 篇；content-utility 513/513 P2，模板句 / 英文全角标点 / 中文残留 / 重复 H2 / 薄页均为 0；source-consistency 507 页有真实来源 + 6 页经验说明，0 缺失/逾期；source-claim 507 A；media 559 assets / 1,478 rendered figures / 0 错误；qa-links 101,167 条 0 broken；季度审查 0 alerts；视觉基线 9 站 × 3 页。下面条目为历史基线，冲突时以本行和 `generator/audits/*.json` 为准。
+
 - `qa-sites.mjs`：每站文章归属、canonical、sitemap、搜索索引、资源缺失、跨站链接。
-- `qa-links.mjs`：全站内链与资源，当前 95,465 条，0 broken。
+- `qa-links.mjs`：全站内链与资源，当前 101,167 条，0 broken。
 - `qa-sites.mjs` 当前输出：8 个内容站 + AI 站全部通过。
-- `generator/audits/content-quality-audit.py`：506 对 476 A + 30 S，0 缺陷；AI 57 页 53 A + 4 S。
-- `generator/audits/source-claim-audit-20261126.py`：506 对 A；347 sourced + 159 experience。
+- `generator/audits/content-quality-audit.py`：513 对 483 A + 30 S，0 缺陷；AI 57 页 53 A + 4 S。
+- `generator/audits/source-claim-audit-20261126.py`：513 对 A；347 sourced + 166 experience。
 - `generator/audits/case-disclosure-audit-20261126.py`：15/15 A。
-- `generator/audits/audit-source-consistency-20261126.py`：61 个来源 ID、60 个被引用、0 缺失；348 页有真实 URL、159 页有经验说明。
+- `generator/audits/audit-source-consistency-20261126.py`：61 个来源 ID、60 个被引用、0 缺失；507 页有真实 URL、6 页为经验说明块、0 缺失/逾期。
 - `generator/audits/check-external-links-20261126.py`：43 ok + 16 manual，0 broken；16 条 manual 均为官方入口被反爬拦截（HEAD/GET 403/404），已逐条标注人工复核结论 2026-11-29，链接有效。
-- `generator/audits/audit-inbound-links.mjs`：扫描 `out/`，1,012 正文页 0 孤立页、0 页编辑入链 <2（英文页 related 已本地化到对应英文 URL）；主站 46 个主题页最少 15 个子链接，0 失效。
+- `generator/audits/audit-inbound-links.mjs`：扫描 `out/`，1,026 正文页 0 孤立页、0 页编辑入链 <2（英文页 related 已本地化到对应英文 URL）；主站 46 个主题页最少 15 个子链接，0 失效。
 - `generator/audits/audit-intent-clusters.py`：20 个意图簇，96 个支撑页，0 未解决。
-- `generator/audits/content-distinctiveness-audit.py`：1,012 页全清，重复决策表 0、通用句 0、缺独有判断 0；已纳入 `build-all.mjs` 门禁。
-- `generator/audits/media-audit.py --rendered`：513 个登记素材、470 个发布页 figure，0 错误；每页图解均有 `data-media-id`。
+- `generator/audits/content-distinctiveness-audit.py`：1,026 页全清，重复决策表 0、通用句 0、缺独有判断 0；已纳入 `build-all.mjs` 门禁。
+- `generator/audits/media-audit.py --rendered`：559 个登记素材、1,478 个发布页 figure，0 错误；每页图解均有 `data-media-id`。
 - `generator/audits/a11y-contrast-audit.py`：明暗两套主题 18/18 组前景/背景对比度达标（正文 4.5:1、SVG 图形 3:1）；已纳入 `build-all.mjs` 门禁。
-- `generator/audits/seo-audit.py`：1,113 页 hreflang 双向配对、dateModified、sitemap 覆盖，0 问题；已纳入 `build-all.mjs` 门禁。
-- `generator/audits/browser-batch-check.py`：累计 1,020/1,020 语言页面通过（第十二批 48/48、第十三批 514/514）；阶段 A 批次 662/662 通过，改善计划统一构建后正在复验；额外检查 SVG 渲染失败、资源 404、计算器占位、初始化输出与英文计算器中文残留。
-- 页面结构检查：1,012 篇正文没有重复 H2（2026-11-27 修完 47 页的历史重复段）。
+- `generator/audits/seo-audit.py`：1,127 页 hreflang 双向配对、dateModified、sitemap 覆盖，0 问题；已纳入 `build-all.mjs` 门禁。
+- `generator/audits/browser-batch-check.py`：累计 1,034/1,034 语言页面通过（第十二批 48/48、第十三批 514/514、batch-15 14/14）；阶段 A 批次 662/662 通过；额外检查 SVG 渲染失败、资源 404、计算器占位、初始化输出与英文计算器中文残留。
+- 页面结构检查：1,026 篇正文没有重复 H2（2026-11-27 修完 47 页的历史重复段）。
 - 移动端/桌面烟测：390 与 1280 宽无横向溢出，页头/页脚/底栏齐全。
 
 ## SEO
@@ -154,7 +158,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 
 ## 文档
 
-当前文档只有 5 份，全部无日期、唯一口径；历史决策看 Git 历史，不再保留旧总结与 `docs/archive/`。
+当前核心文档为 5 份无日期口径（`项目总结`、`AI交接文档`、`部署与密钥`、`内容运营手册`、`UI规范`）；另有日期化计划、复审与验收文档保留决策过程。状态口径以 `docs/项目总结.md` 第 0 节为准，历史决策看 Git 历史。
 
 - `docs/项目总结.md`：当前状态总览（规模、架构、QA 基线、技术债）
 - `docs/AI交接文档.md`：接手执行手册（不变量、工作流、命令、故障处理）
@@ -162,7 +166,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 - `docs/内容运营手册.md`：来源分级、经验说明、篇幅门槛、发布前检查
 - `docs/UI规范.md`：外壳、导航、宽度轨、设计令牌
 
-9 站首版于 2026-11-27 发布，2026-11-29 完成十三轮共 506 对 Markdown 内容和 8 个 AI 任务页的双语实用性提升；P0/P1 已清零，十三批全部达标。十三轮共 506 对已全部发布上线。发布后 Pages 全部 `built`，9 个首页 200，sitemap 计数与本地一致。线上 HEAD：main `40ce547`、story `2e61e17`、shoot `7172d75`、post `1f90c88`、ai `585f23c`、animation `3a9a62e`、formats `0fb1a6b`、tools `3b34d4a`、context `b319c12`；源仓库 `video-site-kit`、`video-production-handbook` 已推送到远端，与本地一致。
+2026-12-01 V7 本地复验已通过：513 对 / 1,026 篇、content-utility 513/513 P2、完整构建 101,167 内链 0 broken、8,165 文件。当前等待按 story canary → 九站全量 → 两个源仓顺序上传；上传并线上核验后回填 9 个部署 HEAD，旧发布状态不再代表当前版本。
 
 ## 许可
 

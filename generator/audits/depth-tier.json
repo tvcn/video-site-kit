@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T11:30:55+08:00",
+    "generated_at": "2026-12-01T12:06:51+08:00",
     "mode": "fail",
     "files": 1026,
     "pairs": 513,
@@ -10,9 +10,9 @@
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 120,
-      "en_files": 156,
-      "pairs": 157
+      "zh_files": 121,
+      "en_files": 157,
+      "pairs": 159
     },
     "figure_sequence": {
       "scoped_files": 404,
@@ -33,7 +33,7 @@
       "failing_files": 0,
       "note": "E6: linked work record must exist, be non-empty and carry page-specific fields traceable to the page body."
     },
-    "pass_files": 716,
+    "pass_files": 714,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -19496,7 +19496,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "Recompute: separate 3 LUT types, lower strength to 50%, and check 30 seconds of footage for 10 minutes so highlights and skin still hold."
+        "Recompute: separate 3 LUT types, lower strength to 50%, and check 2 shots for 10 seconds each so highlights and skin still hold."
       ],
       "figures": 1,
       "captions": 3,
@@ -19534,7 +19534,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "Recompute: derive 3 versions from 1 master, keep 1 copy offline, and confirm that 30 seconds of footage relinks on a clean machine after only the filename changes."
+        "Recompute: keep 2 copies of the master with 1 offline, derive 3 versions from it, and pass 3 relink checks on a clean machine using only filenames."
       ],
       "figures": 1,
       "captions": 3,
@@ -19883,7 +19883,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "Recompute: check 6 items at 1x, review only 10 minutes at a time, and recheck a 30-second clip on a calibrated monitor instead of laptop speakers."
+        "Recompute: log 6 checks with timecodes, watch the full cut at 1x, pause every 10 minutes, and do 1 recheck on the master for each marked timecode instead of the platform copy."
       ],
       "figures": 1,
       "captions": 3,
@@ -19959,10 +19959,8 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
-      "numeric_evidence": [
-        "Recompute: keep black above 0 and white below 100, take 2 screenshots before and after the change, and recheck 30 seconds of footage so the difference maps to a specific parameter."
-      ],
+      "numeric_chains": 0,
+      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -19982,12 +19980,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": true,
+        "numeric_chain": false,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": true
+      "pass": false
     },
     {
       "file": "post/en/sdh.md",
@@ -20000,7 +19998,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "Recompute: label 3 speaker types, write ambience in brackets, keep captions within 2 lines, and review 30 seconds of footage so mouths and hands stay visible."
+        "Recompute: label 3 speaker types, write ambience in brackets, keep captions within 2 lines, and check 3 caption clips for 10 seconds each so mouths and hands stay visible."
       ],
       "figures": 1,
       "captions": 3,
@@ -21611,7 +21609,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "复算：技术、创意、校准 3 种 LUT 分开，强度先降到 50% 看黑位和高光，拿 30 秒素材做 10 分钟 A/B，画面仍成立才保留。"
+        "在高光镜与肤色镜共 2 个镜头上各看 10 秒，画面仍成立才保留。"
       ],
       "figures": 1,
       "captions": 3,
@@ -21647,9 +21645,10 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
+      "numeric_chains": 2,
       "numeric_evidence": [
-        "复算：母版存 2 份，1 份离线，平台版、竖版、字幕版共 3 个版本都从母版派生，拿 30 秒素材做 10 分钟 A/B，只改文件名就能看出能否追溯。"
+        "复算：母版存 2 份，1 份离线；",
+        "在干净机器上按 1 个母版文件名回套 3 个版本，3 次都能定位到同一母版才算可追溯。"
       ],
       "figures": 1,
       "captions": 3,
@@ -22001,10 +22000,8 @@
       "depth": "",
       "type": "article",
       "template_hits": [],
-      "numeric_chains": 1,
-      "numeric_evidence": [
-        "复算：黑帧、静帧、断音、字幕、声道、响度 6 项都按时间码标出，1x 全片过一遍，一次只看 10 分钟，拿 30 秒素材复查同一位置。"
-      ],
+      "numeric_chains": 0,
+      "numeric_evidence": [],
       "figures": 1,
       "captions": 3,
       "observable_captions": 2,
@@ -22024,12 +22021,12 @@
       ],
       "checks": {
         "template_deep_case": true,
-        "numeric_chain": true,
+        "numeric_chain": false,
         "figure_sequence": true,
         "link_paths": true
       },
       "scoped_figure_check": false,
-      "pass": true
+      "pass": false
     },
     {
       "file": "post/zh/rotoscoping.md",
@@ -22081,7 +22078,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "复算：黑位不低于 0、白位不高于 100，肤色线落在肤色区，调整前后各截 1 张示波器图，拿 30 秒素材做 10 分钟 A/B，差别能对应到具体参数。"
+        "调整前后各截 1 张示波器图，在 2 个参数上各做 1 次改动，差别能对应到具体参数。"
       ],
       "figures": 1,
       "captions": 3,
@@ -22120,7 +22117,7 @@
       "template_hits": [],
       "numeric_chains": 1,
       "numeric_evidence": [
-        "复算：男声、女声、电话 3 类说话人分别标出，门响和雨声写进字幕，字幕保持 2 行以内，拿 30 秒素材做 10 分钟复查，不挡嘴和手。"
+        "抽查 3 条字幕各 10 秒，嘴和手都不被挡才算通过。"
       ],
       "figures": 1,
       "captions": 3,

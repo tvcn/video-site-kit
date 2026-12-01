@@ -2054,6 +2054,30 @@
       "status": "A"
     },
     {
+      "translation_key": "main.method.ai-shoot-decision",
+      "station": "main",
+      "type": "article",
+      "source_kind": "experience",
+      "front_sources": "",
+      "visible_sources": "",
+      "claim_headings": "",
+      "has_claim_phrase": false,
+      "generic_opening_claim": false,
+      "status": "A"
+    },
+    {
+      "translation_key": "main.method.delivery-gate",
+      "station": "main",
+      "type": "article",
+      "source_kind": "experience",
+      "front_sources": "",
+      "visible_sources": "",
+      "claim_headings": "",
+      "has_claim_phrase": false,
+      "generic_opening_claim": false,
+      "status": "A"
+    },
+    {
       "translation_key": "main.method.method-actor-stiff",
       "station": "main",
       "type": "template",
@@ -2534,6 +2558,18 @@
       "status": "A"
     },
     {
+      "translation_key": "main.method.role-handoff",
+      "station": "main",
+      "type": "article",
+      "source_kind": "experience",
+      "front_sources": "",
+      "visible_sources": "",
+      "claim_headings": "",
+      "has_claim_phrase": false,
+      "generic_opening_claim": false,
+      "status": "A"
+    },
+    {
       "translation_key": "main.path.path-career",
       "station": "main",
       "type": "path",
@@ -2637,6 +2673,42 @@
       "front_sources": "",
       "visible_sources": "",
       "claim_headings": "经验说明",
+      "has_claim_phrase": false,
+      "generic_opening_claim": false,
+      "status": "A"
+    },
+    {
+      "translation_key": "main.playbook.spine-course-5m",
+      "station": "main",
+      "type": "playbook",
+      "source_kind": "experience",
+      "front_sources": "",
+      "visible_sources": "",
+      "claim_headings": "",
+      "has_claim_phrase": false,
+      "generic_opening_claim": false,
+      "status": "A"
+    },
+    {
+      "translation_key": "main.playbook.spine-phone-75s",
+      "station": "main",
+      "type": "playbook",
+      "source_kind": "experience",
+      "front_sources": "",
+      "visible_sources": "",
+      "claim_headings": "",
+      "has_claim_phrase": false,
+      "generic_opening_claim": false,
+      "status": "A"
+    },
+    {
+      "translation_key": "main.playbook.spine-product-15s",
+      "station": "main",
+      "type": "playbook",
+      "source_kind": "experience",
+      "front_sources": "",
+      "visible_sources": "",
+      "claim_headings": "",
       "has_claim_phrase": false,
       "generic_opening_claim": false,
       "status": "A"

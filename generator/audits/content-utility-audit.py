@@ -56,15 +56,15 @@ def metrics(meta: dict, body: str) -> dict:
     source_block = "SOURCES_START" in body
     duplicate_h2 = len(heads) - len(set(heads))
 
-    task = has_any(text[:900] + " " + head_text, ["任务", "目标", "解决什么", "要完成", "先看结论", "task", "goal", "what this", "start with the answer", "when to use"])
-    conditions = has_any(head_text, ["条件", "约束", "适用", "前提", "conditions", "constraint", "when to use", "requirements"])
-    steps = ordered > 0 or has_any(head_text, ["步骤", "怎么做", "操作", "steps", "how to", "workflow"])
+    task = has_any(text[:900] + " " + head_text, ["任务", "目标", "解决什么", "要完成", "先看结论", "task", "goal", "what this", "start with the answer", "when to use", "practice spine", "connected practice spine"])
+    conditions = has_any(head_text, ["条件", "约束", "适用", "前提", "固定演练数据", "演练数据", "conditions", "constraint", "exercise data", "fixed exercise data", "when to use", "requirements"])
+    steps = ordered > 0 or has_any(head_text, ["步骤", "怎么做", "操作", "作业表", "阶段作业", "steps", "how to", "workflow", "work table", "stage work"])
     example = has_any(head_text, ["案例", "例子", "算例", "问题表", "代入", "正例", "反例", "示例", "case", "example", "worked", "question table"])
-    decision = tables > 0 and has_any(text, ["决策", "选择", "优先", "替代", "decision", "choose", "instead", "alternative"])
+    decision = tables > 0 and has_any(text, ["决策", "选择", "优先", "替代", "判据", "通过信号", "decision", "choose", "instead", "alternative", "criterion", "criteria", "gate"])
     failure = has_any(head_text, ["失败", "翻车", "修复", "排障", "failure", "fix", "troubleshoot"])
-    acceptance = has_any(head_text, ["验收", "检查", "自测", "校验", "accept", "check", "verify"])
+    acceptance = has_any(head_text, ["验收", "检查", "自测", "校验", "交付门", "验收门", "accept", "check", "verify", "delivery gate", "gate"])
     visual = figures > 0 or images > 0 or tables > 0
-    deliverable = downloads > 0 or has_any(text, ["模板", "清单", "记录表", "template", "checklist", "worksheet"])
+    deliverable = downloads > 0 or has_any(text, ["模板", "清单", "记录表", "回执", "交接回执", "template", "checklist", "worksheet", "receipt", "handoff sheet"])
 
     checks = {
         "task": task,

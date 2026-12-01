@@ -170,6 +170,8 @@ main.deep-budget-control,main,article,sourced,S38;S41,[S38];[S41],参考与延�
 main.deep-delivery-risk,main,article,sourced,S28;S29,[S28];[S29],参考与延伸阅读,True,False,A
 main.deep.deep-client-career,main,article,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
 main.deep.deep-first-film,main,article,sourced,S19;S20;S04,[S04];[S19];[S20],参考与延伸阅读,True,False,A
+main.method.ai-shoot-decision,main,article,experience,,,,False,False,A
+main.method.delivery-gate,main,article,experience,,,,False,False,A
 main.method.method-actor-stiff,main,template,experience,,,经验说明,False,False,A
 main.method.method-ai-consistency,main,template,experience,,,经验说明,False,False,A
 main.method.method-ai-rights,main,template,experience,,,经验说明,True,False,A
@@ -210,6 +212,7 @@ main.method.method-title-boring,main,template,experience,,,经验说明,False,Fa
 main.method.method-too-long,main,template,experience,,,经验说明,False,False,A
 main.method.method-transition-jarring,main,template,experience,,,经验说明,False,False,A
 main.method.method-wind-noise,main,template,experience,,,经验说明,False,False,A
+main.method.role-handoff,main,article,experience,,,,False,False,A
 main.path.path-career,main,path,experience,,,经验说明,False,False,A
 main.path.path-distribution,main,path,experience,,,经验说明,False,False,A
 main.path.path-history,main,path,experience,,,经验说明,False,False,A
@@ -219,6 +222,9 @@ main.path.path-post,main,path,experience,,,经验说明,False,False,A
 main.path.path-producing,main,path,experience,,,经验说明,False,False,A
 main.path.path-story,main,path,experience,,,经验说明,False,False,A
 main.paths.first-film,main,path,experience,,,经验说明,False,False,A
+main.playbook.spine-course-5m,main,playbook,experience,,,,False,False,A
+main.playbook.spine-phone-75s,main,playbook,experience,,,,False,False,A
+main.playbook.spine-product-15s,main,playbook,experience,,,,False,False,A
 main.tool.tool-card-accessibility,main,tool,experience,,,经验说明,False,False,A
 main.tool.tool-card-ai-kit,main,tool,experience,,,经验说明,False,False,A
 main.tool.tool-card-audio-kit,main,tool,experience,,,经验说明,False,False,A

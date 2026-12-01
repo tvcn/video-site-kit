@@ -6633,6 +6633,64 @@
         "tools": "18f1bcd",
         "context": "12f8771"
       }
+    },
+    {
+      "id": "batch-15",
+      "status": "verification",
+      "scope": "V0-V7 final re-verification: V2 spines, V6 method pages and E5-3 interval shooting",
+      "articles": [
+        {
+          "translation_key": "main.method.ai-shoot-decision",
+          "site": "main",
+          "slug": "ai-shoot-decision",
+          "type": "method",
+          "status": "verification"
+        },
+        {
+          "translation_key": "main.method.delivery-gate",
+          "site": "main",
+          "slug": "delivery-gate",
+          "type": "method",
+          "status": "verification"
+        },
+        {
+          "translation_key": "main.method.role-handoff",
+          "site": "main",
+          "slug": "role-handoff",
+          "type": "method",
+          "status": "verification"
+        },
+        {
+          "translation_key": "main.playbook.spine-phone-75s",
+          "site": "main",
+          "slug": "spine-phone-75s",
+          "type": "playbook",
+          "status": "verification"
+        },
+        {
+          "translation_key": "main.playbook.spine-product-15s",
+          "site": "main",
+          "slug": "spine-product-15s",
+          "type": "playbook",
+          "status": "verification"
+        },
+        {
+          "translation_key": "main.playbook.spine-course-5m",
+          "site": "main",
+          "slug": "spine-course-5m",
+          "type": "playbook",
+          "status": "verification"
+        },
+        {
+          "translation_key": "shoot.camera.interval-shooting",
+          "site": "shoot",
+          "slug": "interval-shooting",
+          "type": "article",
+          "status": "verification"
+        }
+      ],
+      "completed_at": null,
+      "verification": {}
     }
   ]
 }
