@@ -21,15 +21,6 @@
       "note": "Adobe Help 反爬，HEAD/GET 返回 403；Premiere Pro 官方用户指南，人工复核 2026-11-29"
     },
     {
-      "url": "https://pro.sony/ue_US/support",
-      "status": 403,
-      "final_url": "https://pro.sony/ue_US/support",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual",
-      "note": "Sony 专业支持反爬，HEAD/GET 返回 403；官方支持入口，人工复核 2026-11-29"
-    },
-    {
       "url": "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v",
       "status": 403,
       "final_url": "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v",
@@ -39,117 +30,13 @@
       "note": "Sony 专业产品反爬，HEAD/GET 返回 403；FX6 官方产品页，人工复核 2026-11-29"
     },
     {
-      "url": "https://www.ap.org/about/news-values-and-principles/",
+      "url": "https://pro.sony/ue_US/support",
       "status": 403,
-      "final_url": "https://www.ap.org/about/news-values-and-principles/",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual"
-    },
-    {
-      "url": "https://www.britannica.com/technology/photography",
-      "status": 403,
-      "final_url": "https://www.britannica.com/technology/photography",
+      "final_url": "https://pro.sony/ue_US/support",
       "method": "HEAD",
       "error": null,
       "classification": "manual",
-      "note": "Britannica 反爬，HEAD/GET 返回 403；摄影词条官方地址，人工复核 2026-11-29"
-    },
-    {
-      "url": "https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm",
-      "status": 429,
-      "final_url": "https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual"
-    },
-    {
-      "url": "https://www.loc.gov/pictures/collection/dag/background.html",
-      "status": 403,
-      "final_url": "https://www.loc.gov/pictures/collection/dag/background.html",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual",
-      "note": "美国国会图书馆反爬，HEAD/GET 返回 403；达盖尔摄影术官方馆藏页，人工复核 2026-11-29"
-    },
-    {
-      "url": "https://www.moma.org/visit/film",
-      "status": 403,
-      "final_url": "https://www.moma.org/visit/film",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual",
-      "note": "MoMA 反爬，HEAD/GET 返回 403；官方电影放映入口，人工复核 2026-11-29"
-    },
-    {
-      "url": "https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap",
-      "status": 403,
-      "final_url": "https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual"
-    },
-    {
-      "url": "https://www.britannica.com/art/animation",
-      "status": 403,
-      "final_url": "https://www.britannica.com/art/animation",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual",
-      "note": "Britannica 反爬，HEAD/GET 返回 403；动画词条官方地址，人工复核 2026-11-29"
-    },
-    {
-      "url": "https://www.oscars.org/film-archive",
-      "status": 403,
-      "final_url": "https://www.oscars.org/film-archive",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual",
-      "note": "奥斯卡官方站反爬，HEAD/GET 返回 403；电影资料馆官方入口，人工复核 2026-11-29"
-    },
-    {
-      "url": "https://www.w3.org/TR/webvtt1/",
-      "status": 403,
-      "final_url": "https://www.w3.org/TR/webvtt1/",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual",
-      "note": "W3C 反爬，HEAD/GET 返回 403；WebVTT 官方规范地址，人工复核 2026-11-29"
-    },
-    {
-      "url": "https://www.w3.org/WAI/media/av/captions/",
-      "status": 403,
-      "final_url": "https://www.w3.org/WAI/media/av/captions/",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual",
-      "note": "W3C 反爬，HEAD/GET 返回 403；WAI 字幕指南官方地址，人工复核 2026-11-29"
-    },
-    {
-      "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
-      "status": 403,
-      "final_url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual",
-      "note": "W3C 反爬，HEAD/GET 返回 403；WCAG 官方标准地址，人工复核 2026-11-29"
-    },
-    {
-      "url": "https://www.usa.canon.com/support",
-      "status": 403,
-      "final_url": "https://www.usa.canon.com/support",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual",
-      "note": "Canon USA 反爬，HEAD/GET 返回 403；官方支持入口，人工复核 2026-11-29"
-    },
-    {
-      "url": "https://www.bbc.co.uk/editorialguidelines/",
-      "status": null,
-      "final_url": "https://www.bbc.co.uk/editorialguidelines/",
-      "method": null,
-      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
-      "classification": "manual"
+      "note": "Sony 专业支持反爬，HEAD/GET 返回 403；官方支持入口，人工复核 2026-11-29"
     },
     {
       "url": "https://support.google.com/websearch/answer/1325808?hl=en",
@@ -178,6 +65,83 @@
       "note": "Google Help 反爬，HEAD/GET 返回 404；YouTube 社区准则官方条目，人工复核 2026-11-29"
     },
     {
+      "url": "https://www.ap.org/about/news-values-and-principles/",
+      "status": 403,
+      "final_url": "https://www.ap.org/about/news-values-and-principles/",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual"
+    },
+    {
+      "url": "https://www.bbc.co.uk/editorialguidelines/",
+      "status": null,
+      "final_url": "https://www.bbc.co.uk/editorialguidelines/",
+      "method": null,
+      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
+      "classification": "manual"
+    },
+    {
+      "url": "https://www.britannica.com/art/animation",
+      "status": 403,
+      "final_url": "https://www.britannica.com/art/animation",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "Britannica 反爬，HEAD/GET 返回 403；动画词条官方地址，人工复核 2026-11-29"
+    },
+    {
+      "url": "https://www.britannica.com/technology/photography",
+      "status": 403,
+      "final_url": "https://www.britannica.com/technology/photography",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "Britannica 反爬，HEAD/GET 返回 403；摄影词条官方地址，人工复核 2026-11-29"
+    },
+    {
+      "url": "https://www.loc.gov/pictures/collection/dag/background.html",
+      "status": 403,
+      "final_url": "https://www.loc.gov/pictures/collection/dag/background.html",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "美国国会图书馆反爬，HEAD/GET 返回 403；达盖尔摄影术官方馆藏页，人工复核 2026-11-29"
+    },
+    {
+      "url": "https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm",
+      "status": null,
+      "final_url": "https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm",
+      "method": null,
+      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
+      "classification": "manual"
+    },
+    {
+      "url": "https://www.moma.org/visit/film",
+      "status": 403,
+      "final_url": "https://www.moma.org/visit/film",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "MoMA 反爬，HEAD/GET 返回 403；官方电影放映入口，人工复核 2026-11-29"
+    },
+    {
+      "url": "https://www.oscars.org/film-archive",
+      "status": 403,
+      "final_url": "https://www.oscars.org/film-archive",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "奥斯卡官方站反爬，HEAD/GET 返回 403；电影资料馆官方入口，人工复核 2026-11-29"
+    },
+    {
+      "url": "https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap",
+      "status": 403,
+      "final_url": "https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual"
+    },
+    {
       "url": "https://www.tiktok.com/community-guidelines/en/",
       "status": null,
       "final_url": "https://www.tiktok.com/community-guidelines/en/",
@@ -185,18 +149,46 @@
       "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
       "classification": "manual",
       "note": "TikTok 区域/反爬，HEAD/GET 返回 404；社区准则官方地址，人工复核 2026-11-29"
+    },
+    {
+      "url": "https://www.usa.canon.com/support",
+      "status": 403,
+      "final_url": "https://www.usa.canon.com/support",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "Canon USA 反爬，HEAD/GET 返回 403；官方支持入口，人工复核 2026-11-29"
+    },
+    {
+      "url": "https://www.w3.org/TR/webvtt1/",
+      "status": 403,
+      "final_url": "https://www.w3.org/TR/webvtt1/",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "W3C 反爬，HEAD/GET 返回 403；WebVTT 官方规范地址，人工复核 2026-11-29"
+    },
+    {
+      "url": "https://www.w3.org/WAI/media/av/captions/",
+      "status": 403,
+      "final_url": "https://www.w3.org/WAI/media/av/captions/",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "W3C 反爬，HEAD/GET 返回 403；WAI 字幕指南官方地址，人工复核 2026-11-29"
+    },
+    {
+      "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "status": 403,
+      "final_url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "W3C 反爬，HEAD/GET 返回 403；WCAG 官方标准地址，人工复核 2026-11-29"
     }
   ],
   "broken": [],
   "results": {
-    "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html": {
-      "url": "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
-      "status": 200,
-      "final_url": "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
     "http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html": {
       "url": "http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html",
       "status": 200,
@@ -205,10 +197,66 @@
       "error": null,
       "classification": "ok"
     },
+    "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html": {
+      "url": "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
+      "status": 200,
+      "final_url": "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
     "https://acescentral.com/": {
       "url": "https://acescentral.com/",
       "status": 200,
       "final_url": "https://acescentral.com/",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://arxiv.org/abs/1406.2661": {
+      "url": "https://arxiv.org/abs/1406.2661",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/1406.2661",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://arxiv.org/abs/2006.11239": {
+      "url": "https://arxiv.org/abs/2006.11239",
+      "status": 200,
+      "final_url": "https://arxiv.org/abs/2006.11239",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf": {
+      "url": "https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf",
+      "status": 200,
+      "final_url": "https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://datatracker.ietf.org/doc/html/rfc8216": {
+      "url": "https://datatracker.ietf.org/doc/html/rfc8216",
+      "status": 200,
+      "final_url": "https://datatracker.ietf.org/doc/html/rfc8216",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai": {
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "status": 200,
+      "final_url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html": {
+      "url": "https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html",
+      "status": 200,
+      "final_url": "https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
@@ -229,26 +277,18 @@
       "error": null,
       "classification": "ok"
     },
+    "https://docs.toonboom.com/": {
+      "url": "https://docs.toonboom.com/",
+      "status": 200,
+      "final_url": "https://docs.toonboom.com/",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
     "https://ffmpeg.org/documentation.html": {
       "url": "https://ffmpeg.org/documentation.html",
       "status": 200,
       "final_url": "https://ffmpeg.org/documentation.html",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
-    "https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html": {
-      "url": "https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html",
-      "status": 200,
-      "final_url": "https://docs.blender.org/manual/en/5.3/files/blend/compatibility.html",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
-    "https://arxiv.org/abs/1406.2661": {
-      "url": "https://arxiv.org/abs/1406.2661",
-      "status": 200,
-      "final_url": "https://arxiv.org/abs/1406.2661",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
@@ -262,38 +302,6 @@
       "classification": "manual",
       "note": "Adobe Help 反爬，HEAD/GET 返回 403；After Effects 官方用户指南，人工复核 2026-11-29"
     },
-    "https://datatracker.ietf.org/doc/html/rfc8216": {
-      "url": "https://datatracker.ietf.org/doc/html/rfc8216",
-      "status": 200,
-      "final_url": "https://datatracker.ietf.org/doc/html/rfc8216",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
-    "https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf": {
-      "url": "https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf",
-      "status": 200,
-      "final_url": "https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
-    "https://docs.toonboom.com/": {
-      "url": "https://docs.toonboom.com/",
-      "status": 200,
-      "final_url": "https://docs.toonboom.com/",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
-    "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai": {
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "status": 200,
-      "final_url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
     "https://helpx.adobe.com/premiere-pro/user-guide.html": {
       "url": "https://helpx.adobe.com/premiere-pro/user-guide.html",
       "status": 403,
@@ -303,10 +311,36 @@
       "classification": "manual",
       "note": "Adobe Help 反爬，HEAD/GET 返回 403；Premiere Pro 官方用户指南，人工复核 2026-11-29"
     },
-    "https://arxiv.org/abs/2006.11239": {
-      "url": "https://arxiv.org/abs/2006.11239",
+    "https://partnerhelp.netflixstudios.com/": {
+      "url": "https://partnerhelp.netflixstudios.com/",
       "status": 200,
-      "final_url": "https://arxiv.org/abs/2006.11239",
+      "final_url": "https://partnerhelp.netflixstudios.com/hc/en-us",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v": {
+      "url": "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v",
+      "status": 403,
+      "final_url": "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "Sony 专业产品反爬，HEAD/GET 返回 403；FX6 官方产品页，人工复核 2026-11-29"
+    },
+    "https://pro.sony/ue_US/support": {
+      "url": "https://pro.sony/ue_US/support",
+      "status": 403,
+      "final_url": "https://pro.sony/ue_US/support",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "Sony 专业支持反爬，HEAD/GET 返回 403；官方支持入口，人工复核 2026-11-29"
+    },
+    "https://reutersagency.com/about/our-trust-principles/": {
+      "url": "https://reutersagency.com/about/our-trust-principles/",
+      "status": 200,
+      "final_url": "https://reutersagency.com/about/our-trust-principles/",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
@@ -319,23 +353,39 @@
       "error": null,
       "classification": "ok"
     },
-    "https://pro.sony/ue_US/support": {
-      "url": "https://pro.sony/ue_US/support",
-      "status": 403,
-      "final_url": "https://pro.sony/ue_US/support",
+    "https://support.apple.com/guide/final-cut-pro/welcome/mac": {
+      "url": "https://support.apple.com/guide/final-cut-pro/welcome/mac",
+      "status": 200,
+      "final_url": "https://support.apple.com/guide/final-cut-pro/welcome/mac",
       "method": "HEAD",
       "error": null,
-      "classification": "manual",
-      "note": "Sony 专业支持反爬，HEAD/GET 返回 403；官方支持入口，人工复核 2026-11-29"
+      "classification": "ok"
     },
-    "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v": {
-      "url": "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v",
-      "status": 403,
-      "final_url": "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v",
-      "method": "HEAD",
-      "error": null,
+    "https://support.google.com/websearch/answer/1325808?hl=en": {
+      "url": "https://support.google.com/websearch/answer/1325808?hl=en",
+      "status": null,
+      "final_url": "https://support.google.com/websearch/answer/1325808?hl=en",
+      "method": null,
+      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
+      "classification": "manual"
+    },
+    "https://support.google.com/youtube/answer/1722171": {
+      "url": "https://support.google.com/youtube/answer/1722171",
+      "status": null,
+      "final_url": "https://support.google.com/youtube/answer/1722171",
+      "method": null,
+      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
       "classification": "manual",
-      "note": "Sony 专业产品反爬，HEAD/GET 返回 403；FX6 官方产品页，人工复核 2026-11-29"
+      "note": "Google Help 反爬，HEAD/GET 返回 404；YouTube 上传编码建议官方条目，人工复核 2026-11-29"
+    },
+    "https://support.google.com/youtube/answer/2801973": {
+      "url": "https://support.google.com/youtube/answer/2801973",
+      "status": null,
+      "final_url": "https://support.google.com/youtube/answer/2801973",
+      "method": null,
+      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
+      "classification": "manual",
+      "note": "Google Help 反爬，HEAD/GET 返回 404；YouTube 社区准则官方条目，人工复核 2026-11-29"
     },
     "https://www.ap.org/about/news-values-and-principles/": {
       "url": "https://www.ap.org/about/news-values-and-principles/",
@@ -345,26 +395,10 @@
       "error": null,
       "classification": "manual"
     },
-    "https://www.avid.com/resource-center": {
-      "url": "https://www.avid.com/resource-center",
+    "https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35": {
+      "url": "https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35",
       "status": 200,
-      "final_url": "https://www.avid.com/resource-center",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
-    "https://support.apple.com/guide/final-cut-pro/welcome/mac": {
-      "url": "https://support.apple.com/guide/final-cut-pro/welcome/mac",
-      "status": 200,
-      "final_url": "https://support.apple.com/guide/final-cut-pro/welcome/mac",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
-    "https://www.bfi.org.uk/": {
-      "url": "https://www.bfi.org.uk/",
-      "status": 200,
-      "final_url": "https://www.bfi.org.uk/",
+      "final_url": "https://www.arri.com/en/cine-systems/cine-cameras/legacy-cine-cameras/alexa-35",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
@@ -377,14 +411,6 @@
       "error": null,
       "classification": "ok"
     },
-    "https://www.bfi.org.uk/bfi-national-archive": {
-      "url": "https://www.bfi.org.uk/bfi-national-archive",
-      "status": 200,
-      "final_url": "https://www.bfi.org.uk/bfi-national-archive",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
     "https://www.arri.com/en/learn/camera-systems/frequently-asked-questions/amira-faq": {
       "url": "https://www.arri.com/en/learn/camera-systems/frequently-asked-questions/amira-faq",
       "status": 200,
@@ -393,18 +419,50 @@
       "error": null,
       "classification": "ok"
     },
-    "https://reutersagency.com/about/our-trust-principles/": {
-      "url": "https://reutersagency.com/about/our-trust-principles/",
+    "https://www.avid.com/resource-center": {
+      "url": "https://www.avid.com/resource-center",
       "status": 200,
-      "final_url": "https://reutersagency.com/about/our-trust-principles/",
+      "final_url": "https://www.avid.com/resource-center",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
     },
-    "https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35": {
-      "url": "https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35",
+    "https://www.bbc.co.uk/editorialguidelines/": {
+      "url": "https://www.bbc.co.uk/editorialguidelines/",
+      "status": null,
+      "final_url": "https://www.bbc.co.uk/editorialguidelines/",
+      "method": null,
+      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
+      "classification": "manual"
+    },
+    "https://www.bfi.org.uk/": {
+      "url": "https://www.bfi.org.uk/",
       "status": 200,
-      "final_url": "https://www.arri.com/en/cine-systems/cine-cameras/legacy-cine-cameras/alexa-35",
+      "final_url": "https://www.bfi.org.uk/",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://www.bfi.org.uk/bfi-national-archive": {
+      "url": "https://www.bfi.org.uk/bfi-national-archive",
+      "status": 200,
+      "final_url": "https://www.bfi.org.uk/bfi-national-archive",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs": {
+      "url": "https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs",
+      "status": 200,
+      "final_url": "http://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs": {
+      "url": "https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs",
+      "status": 200,
+      "final_url": "http://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
@@ -417,13 +475,39 @@
       "error": null,
       "classification": "ok"
     },
-    "https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs": {
-      "url": "https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs",
+    "https://www.blackmagicdesign.com/products/smartview/scopes": {
+      "url": "https://www.blackmagicdesign.com/products/smartview/scopes",
       "status": 200,
-      "final_url": "http://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs",
+      "final_url": "http://www.blackmagicdesign.com/products/smartview/scopes",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
+    },
+    "https://www.blackmagicdesign.com/products/smartview/techspecs/W-HDL-07": {
+      "url": "https://www.blackmagicdesign.com/products/smartview/techspecs/W-HDL-07",
+      "status": 200,
+      "final_url": "http://www.blackmagicdesign.com/products/smartview/techspecs/W-HDL-07",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://www.britannica.com/art/animation": {
+      "url": "https://www.britannica.com/art/animation",
+      "status": 403,
+      "final_url": "https://www.britannica.com/art/animation",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "Britannica 反爬，HEAD/GET 返回 403；动画词条官方地址，人工复核 2026-11-29"
+    },
+    "https://www.britannica.com/technology/photography": {
+      "url": "https://www.britannica.com/technology/photography",
+      "status": 403,
+      "final_url": "https://www.britannica.com/technology/photography",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "Britannica 反爬，HEAD/GET 返回 403；摄影词条官方地址，人工复核 2026-11-29"
     },
     "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm": {
       "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
@@ -441,22 +525,6 @@
       "error": null,
       "classification": "ok"
     },
-    "https://www.blackmagicdesign.com/products/smartview/scopes": {
-      "url": "https://www.blackmagicdesign.com/products/smartview/scopes",
-      "status": 200,
-      "final_url": "http://www.blackmagicdesign.com/products/smartview/scopes",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
-    "https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs": {
-      "url": "https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs",
-      "status": 200,
-      "final_url": "http://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
     "https://www.chinatax.gov.cn/": {
       "url": "https://www.chinatax.gov.cn/",
       "status": 200,
@@ -465,27 +533,18 @@
       "error": null,
       "classification": "ok"
     },
-    "https://www.britannica.com/technology/photography": {
-      "url": "https://www.britannica.com/technology/photography",
-      "status": 403,
-      "final_url": "https://www.britannica.com/technology/photography",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual",
-      "note": "Britannica 反爬，HEAD/GET 返回 403；摄影词条官方地址，人工复核 2026-11-29"
-    },
-    "https://www.blackmagicdesign.com/products/smartview/techspecs/W-HDL-07": {
-      "url": "https://www.blackmagicdesign.com/products/smartview/techspecs/W-HDL-07",
+    "https://www.dcimovies.com/dci-specification/": {
+      "url": "https://www.dcimovies.com/dci-specification/",
       "status": 200,
-      "final_url": "http://www.blackmagicdesign.com/products/smartview/techspecs/W-HDL-07",
+      "final_url": "https://www.dcimovies.com/dci-specification/",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
     },
-    "https://partnerhelp.netflixstudios.com/": {
-      "url": "https://partnerhelp.netflixstudios.com/",
+    "https://www.institut-lumiere.org/en/lumiere-museum": {
+      "url": "https://www.institut-lumiere.org/en/lumiere-museum",
       "status": 200,
-      "final_url": "https://partnerhelp.netflixstudios.com/hc/en-us",
+      "final_url": "https://www.institut-lumiere.org/en/lumiere-museum",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
@@ -502,14 +561,6 @@
       "url": "https://www.itu.int/rec/R-REC-BT.2020/en",
       "status": 200,
       "final_url": "https://www.itu.int/rec/R-REC-BT.2020/en",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
-    "https://www.dcimovies.com/dci-specification/": {
-      "url": "https://www.dcimovies.com/dci-specification/",
-      "status": 200,
-      "final_url": "https://www.dcimovies.com/dci-specification/",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
@@ -538,34 +589,18 @@
       "error": null,
       "classification": "ok"
     },
-    "https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm": {
-      "url": "https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm",
-      "status": 429,
-      "final_url": "https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual"
-    },
-    "https://www.institut-lumiere.org/en/lumiere-museum": {
-      "url": "https://www.institut-lumiere.org/en/lumiere-museum",
-      "status": 200,
-      "final_url": "https://www.institut-lumiere.org/en/lumiere-museum",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
-    "https://www.nrta.gov.cn/": {
-      "url": "https://www.nrta.gov.cn/",
-      "status": 200,
-      "final_url": "https://www.nrta.gov.cn/",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
     "https://www.khanacademy.org/partner-content/pixar": {
       "url": "https://www.khanacademy.org/partner-content/pixar",
       "status": 200,
       "final_url": "https://www.khanacademy.org/partner-content/pixar",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://www.kodak.com/en/motion/home": {
+      "url": "https://www.kodak.com/en/motion/home",
+      "status": 200,
+      "final_url": "https://www.kodak.com/en/motion/home/",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
@@ -579,10 +614,60 @@
       "classification": "manual",
       "note": "美国国会图书馆反爬，HEAD/GET 返回 403；达盖尔摄影术官方馆藏页，人工复核 2026-11-29"
     },
-    "https://www.kodak.com/en/motion/home": {
-      "url": "https://www.kodak.com/en/motion/home",
+    "https://www.manhattantheatreclub.com/learning/theatrelink-2025/": {
+      "url": "https://www.manhattantheatreclub.com/learning/theatrelink-2025/",
       "status": 200,
-      "final_url": "https://www.kodak.com/en/motion/home/",
+      "final_url": "https://www.manhattantheatreclub.com/learning/theatrelink-2025/",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm": {
+      "url": "https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm",
+      "status": null,
+      "final_url": "https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm",
+      "method": null,
+      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
+      "classification": "manual"
+    },
+    "https://www.moma.org/visit/film": {
+      "url": "https://www.moma.org/visit/film",
+      "status": 403,
+      "final_url": "https://www.moma.org/visit/film",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "MoMA 反爬，HEAD/GET 返回 403；官方电影放映入口，人工复核 2026-11-29"
+    },
+    "https://www.nrta.gov.cn/": {
+      "url": "https://www.nrta.gov.cn/",
+      "status": 200,
+      "final_url": "https://www.nrta.gov.cn/",
+      "method": "HEAD",
+      "error": null,
+      "classification": "ok"
+    },
+    "https://www.oscars.org/film-archive": {
+      "url": "https://www.oscars.org/film-archive",
+      "status": 403,
+      "final_url": "https://www.oscars.org/film-archive",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "奥斯卡官方站反爬，HEAD/GET 返回 403；电影资料馆官方入口，人工复核 2026-11-29"
+    },
+    "https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap": {
+      "url": "https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap",
+      "status": 403,
+      "final_url": "https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual"
+    },
+    "https://www.rtdna.org/ethics": {
+      "url": "https://www.rtdna.org/ethics",
+      "status": 200,
+      "final_url": "https://www.rtdna.org/ethics",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
@@ -595,55 +680,29 @@
       "error": null,
       "classification": "ok"
     },
-    "https://www.moma.org/visit/film": {
-      "url": "https://www.moma.org/visit/film",
-      "status": 403,
-      "final_url": "https://www.moma.org/visit/film",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual",
-      "note": "MoMA 反爬，HEAD/GET 返回 403；官方电影放映入口，人工复核 2026-11-29"
-    },
-    "https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap": {
-      "url": "https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap",
-      "status": 403,
-      "final_url": "https://www.osha.gov/etools/evacuation-plans-procedures/expert-systems/create-eap",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual"
-    },
-    "https://www.manhattantheatreclub.com/learning/theatrelink-2025/": {
-      "url": "https://www.manhattantheatreclub.com/learning/theatrelink-2025/",
+    "https://www.smpte.org/standards": {
+      "url": "https://www.smpte.org/standards",
       "status": 200,
-      "final_url": "https://www.manhattantheatreclub.com/learning/theatrelink-2025/",
+      "final_url": "https://www.smpte.org/standards/overview",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
     },
-    "https://www.britannica.com/art/animation": {
-      "url": "https://www.britannica.com/art/animation",
-      "status": 403,
-      "final_url": "https://www.britannica.com/art/animation",
-      "method": "HEAD",
-      "error": null,
+    "https://www.tiktok.com/community-guidelines/en/": {
+      "url": "https://www.tiktok.com/community-guidelines/en/",
+      "status": null,
+      "final_url": "https://www.tiktok.com/community-guidelines/en/",
+      "method": null,
+      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
       "classification": "manual",
-      "note": "Britannica 反爬，HEAD/GET 返回 403；动画词条官方地址，人工复核 2026-11-29"
+      "note": "TikTok 区域/反爬，HEAD/GET 返回 404；社区准则官方地址，人工复核 2026-11-29"
     },
-    "https://www.oscars.org/film-archive": {
-      "url": "https://www.oscars.org/film-archive",
-      "status": 403,
-      "final_url": "https://www.oscars.org/film-archive",
-      "method": "HEAD",
-      "error": null,
-      "classification": "manual",
-      "note": "奥斯卡官方站反爬，HEAD/GET 返回 403；电影资料馆官方入口，人工复核 2026-11-29"
-    },
-    "https://www.rtdna.org/ethics": {
-      "url": "https://www.rtdna.org/ethics",
+    "https://www.unesco.org/mil4teachers/en/module1": {
+      "url": "https://www.unesco.org/mil4teachers/en/module1",
       "status": 200,
-      "final_url": "https://www.rtdna.org/ethics",
+      "final_url": "https://www.unesco.org/mil4teachers/en/module1",
       "method": "HEAD",
-      "error": null,
+      "error": "ProxyError: HTTPSConnectionPool(host='www.unesco.org', port=443): Max retries exceeded with url: /mil4teachers/en/module1 (Caused by ProxyError('Cannot connect to proxy.', RemoteDisconnected('Remote end closed connection without response')))",
       "classification": "ok"
     },
     "https://www.unesco.org/mil4teachers/en/module3/unit3": {
@@ -653,6 +712,15 @@
       "method": "HEAD",
       "error": null,
       "classification": "ok"
+    },
+    "https://www.usa.canon.com/support": {
+      "url": "https://www.usa.canon.com/support",
+      "status": 403,
+      "final_url": "https://www.usa.canon.com/support",
+      "method": "HEAD",
+      "error": null,
+      "classification": "manual",
+      "note": "Canon USA 反爬，HEAD/GET 返回 403；官方支持入口，人工复核 2026-11-29"
     },
     "https://www.w3.org/TR/webvtt1/": {
       "url": "https://www.w3.org/TR/webvtt1/",
@@ -672,30 +740,6 @@
       "classification": "manual",
       "note": "W3C 反爬，HEAD/GET 返回 403；WAI 字幕指南官方地址，人工复核 2026-11-29"
     },
-    "https://www.wga.org/": {
-      "url": "https://www.wga.org/",
-      "status": 200,
-      "final_url": "https://www.wga.org/",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
-    "https://www.unesco.org/mil4teachers/en/module1": {
-      "url": "https://www.unesco.org/mil4teachers/en/module1",
-      "status": 200,
-      "final_url": "https://www.unesco.org/mil4teachers/en/module1",
-      "method": "GET",
-      "error": "ProxyError: HTTPSConnectionPool(host='www.unesco.org', port=443): Max retries exceeded with url: /mil4teachers/en/module1 (Caused by ProxyError('Cannot connect to proxy.', RemoteDisconnected('Remote end closed connection without response')))",
-      "classification": "ok"
-    },
-    "https://www.wipo.int/en/web/copyright/faq-copyright": {
-      "url": "https://www.wipo.int/en/web/copyright/faq-copyright",
-      "status": 200,
-      "final_url": "https://www.wipo.int/en/web/copyright/faq-copyright",
-      "method": "HEAD",
-      "error": null,
-      "classification": "ok"
-    },
     "https://www.w3.org/WAI/standards-guidelines/wcag/": {
       "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
       "status": 403,
@@ -705,19 +749,18 @@
       "classification": "manual",
       "note": "W3C 反爬，HEAD/GET 返回 403；WCAG 官方标准地址，人工复核 2026-11-29"
     },
-    "https://www.usa.canon.com/support": {
-      "url": "https://www.usa.canon.com/support",
-      "status": 403,
-      "final_url": "https://www.usa.canon.com/support",
+    "https://www.wga.org/": {
+      "url": "https://www.wga.org/",
+      "status": 200,
+      "final_url": "https://www.wga.org/",
       "method": "HEAD",
       "error": null,
-      "classification": "manual",
-      "note": "Canon USA 反爬，HEAD/GET 返回 403；官方支持入口，人工复核 2026-11-29"
+      "classification": "ok"
     },
-    "https://www.smpte.org/standards": {
-      "url": "https://www.smpte.org/standards",
+    "https://www.wipo.int/en/web/copyright/faq-copyright": {
+      "url": "https://www.wipo.int/en/web/copyright/faq-copyright",
       "status": 200,
-      "final_url": "https://www.smpte.org/standards/overview",
+      "final_url": "https://www.wipo.int/en/web/copyright/faq-copyright",
       "method": "HEAD",
       "error": null,
       "classification": "ok"
@@ -729,50 +772,7 @@
       "method": "HEAD",
       "error": null,
       "classification": "ok"
-    },
-    "https://www.bbc.co.uk/editorialguidelines/": {
-      "url": "https://www.bbc.co.uk/editorialguidelines/",
-      "status": null,
-      "final_url": "https://www.bbc.co.uk/editorialguidelines/",
-      "method": null,
-      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
-      "classification": "manual"
-    },
-    "https://support.google.com/websearch/answer/1325808?hl=en": {
-      "url": "https://support.google.com/websearch/answer/1325808?hl=en",
-      "status": null,
-      "final_url": "https://support.google.com/websearch/answer/1325808?hl=en",
-      "method": null,
-      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
-      "classification": "manual"
-    },
-    "https://support.google.com/youtube/answer/1722171": {
-      "url": "https://support.google.com/youtube/answer/1722171",
-      "status": null,
-      "final_url": "https://support.google.com/youtube/answer/1722171",
-      "method": null,
-      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
-      "classification": "manual",
-      "note": "Google Help 反爬，HEAD/GET 返回 404；YouTube 上传编码建议官方条目，人工复核 2026-11-29"
-    },
-    "https://support.google.com/youtube/answer/2801973": {
-      "url": "https://support.google.com/youtube/answer/2801973",
-      "status": null,
-      "final_url": "https://support.google.com/youtube/answer/2801973",
-      "method": null,
-      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
-      "classification": "manual",
-      "note": "Google Help 反爬，HEAD/GET 返回 404；YouTube 社区准则官方条目，人工复核 2026-11-29"
-    },
-    "https://www.tiktok.com/community-guidelines/en/": {
-      "url": "https://www.tiktok.com/community-guidelines/en/",
-      "status": null,
-      "final_url": "https://www.tiktok.com/community-guidelines/en/",
-      "method": null,
-      "error": "unverified after retries: HEAD:ProxyError, GET:ProxyError, HEAD:ProxyError, GET:ProxyError",
-      "classification": "manual",
-      "note": "TikTok 区域/反爬，HEAD/GET 返回 404；社区准则官方地址，人工复核 2026-11-29"
     }
   },
-  "checked_at": "2026-11-30"
+  "checked_at": "2026-12-01"
 }

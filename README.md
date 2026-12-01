@@ -137,7 +137,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 - `generator/audits/source-claim-audit-20261126.py`：513 对 A；347 sourced + 166 experience。
 - `generator/audits/case-disclosure-audit-20261126.py`：15/15 A。
 - `generator/audits/audit-source-consistency-20261126.py`：61 个来源 ID、60 个被引用、0 缺失；507 页有真实 URL、6 页为经验说明块、0 缺失/逾期。
-- `generator/audits/check-external-links-20261126.py`：43 ok + 16 manual，0 broken；16 条 manual 均为官方入口被反爬拦截（HEAD/GET 403/404），已逐条标注人工复核结论 2026-11-29，链接有效。
+- `generator/audits/check-external-links-20261126.py`：71 条外链，0 broken；manual 项均为官方入口被反爬拦截（HEAD/GET 403/404/429 或连接超时），已逐条标注人工复核结论，链接有效；报告按 URL 稳定排序，重跑 diff 只反映真实状态变化。
 - `generator/audits/audit-inbound-links.mjs`：扫描 `out/`，1,026 正文页 0 孤立页、0 页编辑入链 <2（英文页 related 已本地化到对应英文 URL）；主站 46 个主题页最少 15 个子链接，0 失效。
 - `generator/audits/audit-intent-clusters.py`：20 个意图簇，96 个支撑页，0 未解决。
 - `generator/audits/content-distinctiveness-audit.py`：1,026 页全清，重复决策表 0、通用句 0、缺独有判断 0；已纳入 `build-all.mjs` 门禁。

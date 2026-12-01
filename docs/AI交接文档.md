@@ -111,7 +111,7 @@ main 222、story 100、shoot 106、post 112、animation 84、formats 132、tools
 
 | 路径 | 性质 | 用途 |
 |---|---|---|
-| `content/` | 源（独立仓库） | 506 对 Markdown、图解、`SOURCES.md`、`index.json` |
+| `content/` | 源（独立仓库） | 513 对 Markdown、图解、`SOURCES.md`、`index.json` |
 | `assets/` | 源 | 封面、图解、音频、模板、图标、媒体台账 |
 | `assets/media/` | 源 | 素材权利台账、授权照片、许可证据 |
 | `app/` | 源 | `tvcn-ui-v2.html`，只发布到主站 `/app/` |

@@ -93,12 +93,15 @@ def main():
             r = fut.result()
             results[r["url"]] = r
             print(f"[{i}/{len(urls)}] {r['classification']:7} {r['status']} {r['url'][:100]}")
+    # ThreadPoolExecutor completes out of order; write a deterministic report
+    # so re-runs only produce a diff when link health actually changes.
+    ordered = {url: results[url] for url in sorted(results)}
     summary = {
-        "checked": len(results),
-        "ok": sum(1 for r in results.values() if r["classification"] == "ok"),
-        "manual": [r for r in results.values() if r["classification"] == "manual"],
-        "broken": [r for r in results.values() if r["classification"] == "broken"],
-        "results": results,
+        "checked": len(ordered),
+        "ok": sum(1 for r in ordered.values() if r["classification"] == "ok"),
+        "manual": [r for r in ordered.values() if r["classification"] == "manual"],
+        "broken": [r for r in ordered.values() if r["classification"] == "broken"],
+        "results": ordered,
         "checked_at": date.today().isoformat(),
     }
     OUT.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
