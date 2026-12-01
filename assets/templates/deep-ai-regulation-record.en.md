@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Sample 3 generated shots, align on-screen label, credit and metadata | Sample 3 generated shots, align on-screen label, credit and metadata | Each of the 3 shots has 1 matching record |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

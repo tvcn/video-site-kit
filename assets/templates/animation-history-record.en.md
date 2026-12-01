@@ -2,6 +2,12 @@
 
 Use: duplicate this sheet for one historical proposition, craft comparison or contemporary blockout. Write the proposition and source limits before building the timeline, production migration and frame calculation. Save each version separately rather than overwriting an earlier conclusion.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Define time units | 1. Define time units | 48 frames, 47 intervals and 24 on-twos drawing positions |
+
 ## Project and proposition
 
 | Item | Entry |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Put the face in the skin-tone zone with no red warning | Put the face in the skin-tone zone with no red warning | The face sits in the skin-tone band with no red patch |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

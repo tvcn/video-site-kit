@@ -2,6 +2,12 @@
 
 Use one copy per scene or premix round. Save the no-music baseline, then treat intelligibility, dynamics and masking line by line. Change one main variable per round.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 60 seconds × 24 fps = 1440 frames; listen twice to D02 without subtitles | 60 seconds × 24 fps = 1440 frames; listen twice to D02 without subtitles | Its word starts, negation and ending are complete, so it becomes the normal anchor |
+
 ## Project and reference conditions
 
 | Item | Entry |

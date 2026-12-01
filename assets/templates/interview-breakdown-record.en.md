@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 0:00–0:08 | 0:00–0:08 | Picture: the person is already speaking; first line is an answer/conflict. Sound: sync… |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -18,6 +18,12 @@
 | 2 candidates: 24 and 50 |  |
 | gimbal re-levelled in 1 pass after lens change |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shoot the same half-body portrait at 35mm in 3 positions | Shoot the same half-body portrait at 35mm in 3 positions | 1 person has 3 frames with the focal length unchanged at 35mm |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

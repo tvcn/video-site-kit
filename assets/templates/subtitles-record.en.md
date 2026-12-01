@@ -2,6 +2,12 @@
 
 Use one sheet per locked master, language and release region. Record specifications and counting rules first, then process text, timing, placement and playback verification cue by cue.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Show all 71 counted characters for 4.0 seconds | Show all 71 counted characters for 4.0 seconds | 71 ÷ 4.0 = 17.75 characters per second, above the project line |
+
 ## Master and delivery card
 
 | Item | Entry |

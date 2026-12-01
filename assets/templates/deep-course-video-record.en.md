@@ -18,6 +18,12 @@
 | 30-second demo / 3 checkpoints |  |
 | learner fills a 3-row sheet |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write a doable goal: open the waveform and adjust 1 stop in 10 minutes | Write a doable goal: open the waveform and adjust 1 stop in 10 minutes | 1 line uses a verb and can be observed, not "understand exposure" |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

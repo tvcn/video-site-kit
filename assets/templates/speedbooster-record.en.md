@@ -18,6 +18,12 @@
 | histogram of 2 exposures |  |
 | 4 corners / 1-stop-down comparison |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Without the booster, fixed position, shoot 1 frame | Without the booster, fixed position, shoot 1 frame | 1 baseline frame of framing and exposure |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

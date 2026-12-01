@@ -18,6 +18,12 @@
 | 3 intensities 1 stop apart |  |
 | 1 bounce / 2 cameras |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Choose 1 of 3 references and mark light direction, shadow hardness and face level | Choose 1 of 3 references and mark light direction, shadow hardness and face level | 1 reference and 3 marks with 0 choices made by colour |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

@@ -18,6 +18,12 @@
 | 1 checkable piece of evidence per beat |  |
 | 0 key sounds buried by music |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 00:00-00:06 material close-up: lip texture and matte surface in one frame | 00:00-00:06 material close-up: lip texture and matte surface in one frame | 1 visible lip texture in 6 seconds, not a "matte" subtitle |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

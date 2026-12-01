@@ -2,6 +2,12 @@
 
 Use: keep the scene objective, blocking, one-note changes, shot scale and playback decision on one sheet. Copy it for each scene and write observable facts rather than “it felt wrong.”
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Scene | Scene | Objective |
+
 ## Setup conditions
 
 | Item | Entry |

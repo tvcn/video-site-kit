@@ -18,6 +18,12 @@
 | conflict warning when 2 people write 1 file |  |
 | offline copy readable after 1 power cut |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Create 3 accounts: 2 editors read/write, 1 client read-only, and keep 1 permission table | Create 3 accounts: 2 editors read/write, 1 client read-only, and keep 1 permission table | 3 roles are visible in 2 checks and the client has 0 write permissions |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

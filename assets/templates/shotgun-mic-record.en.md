@@ -18,6 +18,12 @@
 | 3 takes at 1, 2 and 3 metres |  |
 | boom to 1 metre beyond the 2-metre ceiling |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Record the line at 1 metre in 1 take | Record the line at 1 metre in 1 take | Dialogue is clear and ambience stays behind it in 1 check |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

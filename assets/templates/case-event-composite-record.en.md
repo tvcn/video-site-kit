@@ -2,6 +2,12 @@
 
 Use: turn an event agenda into camera, sound, unrepeatable-action and delivery records. Duplicate once per project. Leave unknowns blank, separate assumptions from measurements, and add versions for changes instead of overwriting earlier records.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Segments: 20 + 30 + 20 + 30 minutes | Segments: 20 + 30 + 20 + 30 minutes | 100 minutes of continuous coverage; A records 6,000 seconds |
+
 ## 1. Project and delivery conditions
 
 | Item | Entry |

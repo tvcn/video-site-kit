@@ -18,6 +18,12 @@
 | target shutter 1/50 |  |
 | 3 reviews / 1 chart |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| At noon, set f/2.8 and ISO 100 and meter once without ND | At noon, set f/2.8 and ISO 100 and meter once without ND | 1 exposure pair recorded with the shutter value written down |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

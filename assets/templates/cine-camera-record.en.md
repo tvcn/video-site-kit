@@ -19,6 +19,12 @@
 | 2 straight lines in a pan |  |
 | shadows lifted 2 stops |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Fit your own prime lens and 1 card; record 5 minutes of 4K 60p | Fit your own prime lens and 1 card; record 5 minutes of 4K 60p | The file lands complete with 0 stops and 0 dropped frames in 5 minutes |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

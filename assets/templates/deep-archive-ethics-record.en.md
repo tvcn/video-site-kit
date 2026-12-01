@@ -19,6 +19,12 @@
 | 1 on-screen line, 4 change types |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Preserve 1 unprocessed original and log source, date, format and hash — 4 fields | Preserve 1 unprocessed original and log source, date, format and hash — 4 fields | 1 original is stored apart and all 4 metadata fields are present |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

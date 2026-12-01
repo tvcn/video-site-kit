@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| One beat per row. Picture is what the viewer sees, not "premium"; sound is what they… | Diagram: six columns filled before rolling; a missing column makes the set guess. | Diagram: six columns filled before rolling; a missing column makes the set guess. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

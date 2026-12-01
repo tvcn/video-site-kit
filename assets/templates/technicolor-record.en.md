@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| See how a beam splitter records three colors at once | See how a beam splitter records three colors at once | [ ] The three-strip beam-splitter process is described |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

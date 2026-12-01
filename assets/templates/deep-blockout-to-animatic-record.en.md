@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Boxes set figure and door height; mark 3 blocks and ask for naming | Boxes set figure and door height; mark 3 blocks and ask for naming | 3 blocks named without notes; door and figure proportions agree |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

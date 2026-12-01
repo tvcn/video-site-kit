@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Schedule only one scene on day one | Schedule only one scene on day one | Day one has one scene and the actor gets full rehearsal time |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

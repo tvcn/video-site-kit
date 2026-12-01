@@ -19,6 +19,12 @@
 | 1 manifest with version |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Tag the 1 QC-approved version with date, resolution, colour space, loudness and filename | Tag the 1 QC-approved version with date, resolution, colour space, loudness and filename | Only 1 master tag remains on the timeline and 0 stray `final_v4` files |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Count card files as N and play back 1 sample; confirm RAID 0 is working media only | Count card files as N and play back 1 sample; confirm RAID 0 is working media only | N is recorded, the sample decodes, and RAID is not the only store |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

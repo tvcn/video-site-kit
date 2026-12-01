@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Label speakers: male, female, phone | Label speakers: male, female, phone | Each caption identifies the speaker and distinguishes phone or off-screen voice |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

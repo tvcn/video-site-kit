@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Real: job, age, physicality. Casting an actual worker often reads truer than casting an… | Real: job, age, physicality. Casting an actual worker often reads truer than casting an… | You have hands, back, profile, and shadow shots. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

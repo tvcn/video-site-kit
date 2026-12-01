@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Feeling of the day: which action explains today? Not the dress | Feeling of the day: which action explains today? Not the dress | The opening is an action or sound, not a dress still life |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

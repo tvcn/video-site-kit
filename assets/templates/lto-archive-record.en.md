@@ -18,6 +18,12 @@
 | catalogue locates 1 file to volume and partition |  |
 | cost per TB / 2 off-site copies |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Copy 1 TB from LTO to disk with a timer and log 1 elapsed figure | Copy 1 TB from LTO to disk with a timer and log 1 elapsed figure | The 1 TB restore has a measured time, not an estimate |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

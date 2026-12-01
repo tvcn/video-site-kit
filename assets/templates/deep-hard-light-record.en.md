@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Lamp 45 degrees behind and to the side; sketch position, shoot 1 frame | Lamp 45 degrees behind and to the side; sketch position, shoot 1 frame | Shadow lands at 1 point on the wall, not on the face |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

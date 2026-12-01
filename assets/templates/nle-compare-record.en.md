@@ -18,6 +18,12 @@
 | 4 items: import, proxies, subtitles, export |  |
 | the project 1 weakest item |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Import the same clip into 3 apps once each and log transcoding | Import the same clip into 3 apps once each and log transcoding | 3 import records exist with 0 forced transcodes |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

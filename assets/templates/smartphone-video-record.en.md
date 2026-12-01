@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shoot the same scene on a phone and a large-format camera | Shoot the same scene on a phone and a large-format camera | [ ] Phone and large-format footage cover the same scene |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

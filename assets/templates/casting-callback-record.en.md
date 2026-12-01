@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Callbacks should compare the same action, not new monologues. | Watch "Give the same thirty-second task: enter, search, notice" and "Use the same camera… | Watch "Give the same thirty-second task: enter, search, notice" and "Use the same camera… |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

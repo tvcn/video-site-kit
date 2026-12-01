@@ -18,6 +18,12 @@
 | 1 clap with timecode per camera |  |
 | 1 sampled action within 1 frame |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Choose 1 master and jam the other 3 cameras before the shoot | Choose 1 master and jam the other 3 cameras before the shoot | 4 devices show the same timecode with 1 logged jam time |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Standardize controller names: left/right, FK/IK, mirror rules on one page. Animators… | Standardize controller names: left/right, FK/IK, mirror rules on one page. Animators… | The puppet stands ten seconds without wobble and the feet are weighted |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

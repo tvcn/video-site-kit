@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Build one from a shoebox: 0.5 mm pinhole, screen 15 cm from the hole | Build one from a shoebox: 0.5 mm pinhole, screen 15 cm from the hole | [ ] The shoebox projects an inverted image with a 0 |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

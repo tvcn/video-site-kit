@@ -19,6 +19,12 @@
 | problem-action-result in 3 lines |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Define 3 thirty-second films: 1 interview, 1 product texture, 1 narrative turn | Define 3 thirty-second films: 1 interview, 1 product texture, 1 narrative turn | 3 films each show 1 capability and cover people, objects and story |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

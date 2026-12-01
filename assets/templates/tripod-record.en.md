@@ -18,6 +18,12 @@
 | 1 two-second exposure at longest focal length |  |
 | 1 push at full and working height each |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Weigh the full rig once against the rating | Weigh the full rig once against the rating | 3 accessories included and 30 percent headroom remains |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

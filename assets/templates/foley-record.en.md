@@ -18,6 +18,12 @@
 | cloth 12-18 dB under dialogue |  |
 | 2 dialogue lines checked |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Watch 30 seconds muted and mark 3 visible action types | Watch 30 seconds muted and mark 3 visible action types | 3 action types marked with 0 sounds for unseen actions |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

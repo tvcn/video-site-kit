@@ -2,6 +2,12 @@
 
 Use: duplicate this sheet for one corporate film or chapter. Record the claim, object and publication boundaries before connecting departmental handoffs, shots and factual review. Label which entries are real project records and which are method calculations.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Establish the object | 1. Establish the object | Link sample, production record, inspection record and delivery through O-01; keep… |
+
 ## Case type and project
 
 | Item | Entry |

@@ -18,6 +18,12 @@
 | 1 separate 32-bit backup track |  |
 | 2 tracks played back after wrap |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Scan for 2 minutes on arrival and log 1 clean channel | Scan for 2 minutes on arrival and log 1 clean channel | The log holds 1 channel instead of the factory setting |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

@@ -18,6 +18,12 @@
 | 8-second ceiling |  |
 | 3 departments / 1 recital |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Fill shots 1, 3 and 5 first with 1 verb and 1 duration each | Fill shots 1, 3 and 5 first with 1 verb and 1 duration each | 3 shots with 1 verb and 1 duration each and 0 empty columns |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

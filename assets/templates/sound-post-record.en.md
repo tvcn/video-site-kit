@@ -2,6 +2,12 @@
 
 Use one copy per delivery destination or mastering round. Write the brief first, then log routing, master measurements, encode retests and the receiving chain. Add a row for every export. Mark unknown specifications pending; never write a planned value as a measured one.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 90 seconds × 24 fps = 2160 frames; copy master, distribution, loudness, peak and channel… | 90 seconds × 24 fps = 2160 frames; copy master, distribution, loudness, peak and channel… | Creates checkable targets instead of "common values" |
+
 ## Delivery brief
 
 | Field | Written requirement | Source / confirmed by / date |

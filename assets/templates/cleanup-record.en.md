@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| List what must stay: faces, text, action | List what must stay: faces, text, action | Faces, text, and action remain; only the error object is gone |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

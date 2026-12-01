@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Follow the actor's hands and footsteps instead of swinging on every line | Follow the actor's hands and footsteps instead of swinging on every line | The boom tip never enters frame and casts no edge shadow |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

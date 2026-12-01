@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| With 5600K daylight outside and 3200K bulbs inside, do not force one white balance | With 5600K daylight outside and 3200K bulbs inside, do not force one white balance | The frame shows a cool window and a warm bulb as an intentional contrast |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

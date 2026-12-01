@@ -19,6 +19,12 @@
 | 2 practices around 1927 |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Watch The Jazz Singer once and log 2 synchronized types: dialogue and song | Watch The Jazz Singer once and log 2 synchronized types: dialogue and song | 2 types each get 1 timecode and take visibly less time than title cards |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

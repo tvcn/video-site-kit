@@ -18,6 +18,12 @@
 | 3 takes sampled / 1 verification run |  |
 | 1 take left unmarked as a failure check |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Measure camera-to-monitor delay once | Measure camera-to-monitor delay once | 1 delay figure is logged and the director accepts or rejects it |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

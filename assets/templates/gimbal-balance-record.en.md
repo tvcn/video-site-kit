@@ -18,6 +18,12 @@
 | 45 degrees for 2 seconds per axis |  |
 | listen to the motor for 10 seconds / walk 5 metres |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Cut power, lock all 3 axes and fit the full 3-item build; set tilt front/back first | Cut power, lock all 3 axes and fit the full 3-item build; set tilt front/back first | Tilt holds its position when released; 0 axes swing on their own |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

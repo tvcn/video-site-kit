@@ -2,6 +2,12 @@
 
 Use: complete one sheet for each locked master and release region. Confirm inputs before choosing formats, then record playback acceptance. Do not leave blank fields at delivery.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Check the reference: 75.000 seconds, 25 fps, starting at 00:00:00:00 | Check the reference: 75.000 seconds, 25 fps, starting at 00:00:00:00 | 1 frame-rate and start record with 0 unlocked proxies used for final timing |
+
 ## Project and timebase
 
 | Item | Entry |

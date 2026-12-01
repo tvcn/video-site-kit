@@ -2,6 +2,12 @@
 
 Use: one rule card per set of repetitions; record actual variable, fixed items, anomalies and retests per take. Leave unknowns blank and never mix technical failures, artistic candidates and controlled passes.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Lock camera, 35 mm focal length, 3-metre path and 0.75-metre table; change only 2/4/6 kg… | Lock camera, 35 mm focal length, 3-metre path and 0.75-metre table; change only 2/4/6 kg… | The three rule cards differ only in mass |
+
 ## 1. Project and rule card
 
 | Item | Entry |

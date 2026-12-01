@@ -2,6 +2,12 @@
 
 Purpose: connect scene, shoot day, shot, setup, take, file, match status and changes through a unique identity chain. Reference stills, take rows and change entries must cross-reference one another.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| S2 / D1 / M3 / A / T01, file C003_1128_001 | S2 / D1 / M3 / A / T01, file C003_1128_001 | A unique index is created; card is logged separately |
+
 ## Daily Rules and Identity
 
 | Item | Entry |

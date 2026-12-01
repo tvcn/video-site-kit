@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Result: what does the viewer end with? A screenshot or file | Result: what does the viewer end with? A screenshot or file | The opening states what the viewer will have. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -2,6 +2,12 @@
 
 Use: record character wants, playable actions, listener response, exposition rewrites, timing and matched reads for each scene. Duplicate one sheet per scene. Record reproducible words and actions, not preferences presented as test results.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Split 45 seconds into 18 seconds of dialogue, 12 seconds of action, 9 seconds of pauses… | Split 45 seconds into 18 seconds of dialogue, 12 seconds of action, 9 seconds of pauses… | 45 seconds total, with a separate reaction budget |
+
 ## Scene conditions
 
 | Item | Entry |

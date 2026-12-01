@@ -18,6 +18,12 @@
 | 4 beats equal 2 seconds at 120 BPM |  |
 | 1 repeatable memory action in chorus |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Import the song and mark 3 section boundaries on the timeline | Import the song and mark 3 section boundaries on the timeline | 3 time points for verse, chorus and bridge are visible before shots |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

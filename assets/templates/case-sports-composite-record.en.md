@@ -2,6 +2,12 @@
 
 Use: duplicate one record per project and turn the article into an auditable sheet. Write “unconfirmed” for unknown values. Evidence, not intentions, thumbnails or verbal promises, closes an item. Add a new version after repair; do not overwrite the original record.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Start equipment and signal, 20 s; ridge approach and pass, 45 s; turn direction, 30 s | Start equipment and signal, 20 s; ridge approach and pass, 45 s; turn direction, 30 s | All three irreplaceable states have planned coverage |
+
 ## 1. Record object
 
 | Item | Record |

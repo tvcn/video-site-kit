@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Place three points: a textured corner, a high-contrast mark, and a backup | Place three points: a textured corner, a high-contrast mark, and a backup | Reprojection error at delivery size is 1–2px or less; no slide at 200% |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

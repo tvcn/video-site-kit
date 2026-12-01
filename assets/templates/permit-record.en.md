@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Ask: can we set a light, can we block the pavement, can we show the storefront? | Ask: can we set a light, can we block the pavement, can we show the storefront? | Lighting, pavement, and storefront questions all have clear answers. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

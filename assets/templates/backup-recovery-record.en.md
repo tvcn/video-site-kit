@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Follow 3-2-1: three copies, two media types, one off-site | Follow 3-2-1: three copies, two media types, one off-site | Three copies, two media types and one offsite copy are identifiable |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -18,6 +18,12 @@
 | background 1 stop down |  |
 | 2 cameras / 10-second review |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Switch off every off-camera source and leave 1 visible table lamp on | Switch off every off-camera source and leave 1 visible table lamp on | 0 ceiling lamps with 1 practical explaining the face light |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

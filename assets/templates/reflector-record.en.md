@@ -18,6 +18,12 @@
 | 1 frame per surface |  |
 | board fixed on a stand outdoors |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Place the white side at 45 degrees on the shadow side and shoot 1 frame | Place the white side at 45 degrees on the shadow side and shoot 1 frame | A white-side sample exists with lifted shadows and 1 nose shadow kept |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

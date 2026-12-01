@@ -19,6 +19,12 @@
 | 2 use types (factual/non-factual) |  |
 | 1 person redoes in 10 minutes |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write 1 script of 30 seconds with 2 languages, 1 number, 1 name and 1 emotional line | Write 1 script of 30 seconds with 2 languages, 1 number, 1 name and 1 emotional line | 5 content types have 1 checkable object each |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

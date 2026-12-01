@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Where the entry is: does the viewer open a channel, search a title or get pushed by a… | Where the entry is: does the viewer open a channel, search a title or get pushed by a… | Can name the entry for each of the three stages. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

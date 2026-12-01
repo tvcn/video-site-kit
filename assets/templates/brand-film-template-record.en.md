@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Claim: write a sentence a counter-example could challenge; if it cannot be opposed, it is… | Claim: write a sentence a counter-example could challenge; if it cannot be opposed, it is… | The claim can be opposed and a counterexample exists. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

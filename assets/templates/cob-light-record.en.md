@@ -19,6 +19,12 @@
 | 2 shadow-edge comparison stills |  |
 | 10 seconds of fan recording |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Fit 1 softbox of 90 cm, place the lamp 1 metre from the face, set power to 50% | Fit 1 softbox of 90 cm, place the lamp 1 metre from the face, set power to 50% | Light passes through the box with 0 bare-light hits |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

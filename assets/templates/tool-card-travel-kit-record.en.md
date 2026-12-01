@@ -2,6 +2,12 @@
 
 > Copy one sheet per check. Record only tickable facts.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write Light with one body, one 24–70mm-equivalent zoom, one small shotgun or lav, one ND… | Write Light with one body, one 24–70mm-equivalent zoom, one small shotgun or lav, one ND… | Three rows complete; another person can restate the input |
+
 ## Three-tier condition sheet
 | Tier | Criterion | This run | Pass |
 |---|---|---|---|

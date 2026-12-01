@@ -2,6 +2,12 @@
 
 Use: record claims, provenance, independent evidence, emotional framing and repost chains separately. Duplicate and complete one row per source. Write “unconfirmed” where evidence is missing. This tool does not prove a video true or false.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Save the video, 12 repost pages, account IDs and titles | Save the video, 12 repost pages, account IDs and titles | All use the same crop and copy one another |
+
 ## Project and claim
 
 | Item | Entry |

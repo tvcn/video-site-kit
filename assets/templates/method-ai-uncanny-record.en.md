@@ -2,6 +2,12 @@
 
 Use: copy one sheet per clip. Record only what can be seen or heard; do not use an uncanny-valley score or audience-study conclusions. A blank field means it has not been checked yet.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Timecode | Timecode | Observation |
+
 ## 1. Clip and review conditions
 
 | Item | Fill in |

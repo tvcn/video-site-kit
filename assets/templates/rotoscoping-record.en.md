@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Test five frames: hair, fingers, and a transparent object | Test five frames: hair, fingers, and a transparent object | In the five-frame test, hair, fingers, and transparent edges are clean |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

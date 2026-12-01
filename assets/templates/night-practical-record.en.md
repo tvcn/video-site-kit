@@ -18,6 +18,12 @@
 | 1 small side light at 45 degrees |  |
 | 10 seconds of playback for shadows |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Keep the practical in frame at 30 percent brightness and shoot 1 frame | Keep the practical in frame at 30 percent brightness and shoot 1 frame | The lamp does not clip and 30 percent is logged in 1 check |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

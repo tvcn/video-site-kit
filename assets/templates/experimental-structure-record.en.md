@@ -18,6 +18,12 @@
 | 1 break at second 45 / aftermath at 55 |  |
 | 1 newcomer answers 2 questions |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write the rule in 1 sentence: who, in what space, repeating what action | Write the rule in 1 sentence: who, in what space, repeating what action | 1 sentence states the rule; if it cannot be written, do not shoot |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

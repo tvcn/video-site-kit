@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Every camera has one role, and at least one holds the wide | once with this page's object: Every camera has one role, and at least one holds the wide | Every camera has one role and at least one holds the wide |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

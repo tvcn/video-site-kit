@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Keep two or three characters per line and measure the longest line at phone width | Keep two or three characters per line and measure the longest line at phone width | The title reads on a phone without zoom and the longest line stays in frame |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

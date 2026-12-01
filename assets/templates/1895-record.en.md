@@ -2,6 +2,12 @@
 
 Use: keep the historical proposition, sources, timeline and present production decision separate. Copy for each film-history lesson, short-film development or archive project and for each new version. Write unconfirmed for unknowns; never record an assumption as historical fact.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Mark entry, pass and stop on paper at roughly 0–20 seconds, 20–45 seconds and 45–60… | Mark entry, pass and stop on paper at roughly 0–20 seconds, 20–45 seconds and 45–60… | The action has a complete arc without hidden pickups |
+
 ## Project and task
 
 | Item | Entry |

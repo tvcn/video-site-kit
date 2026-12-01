@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Press the shoulder three frames before raising the arm; bend the knees four frames before… | Press the shoulder three frames before raising the arm; bend the knees four frames before… | Four to six frames of reverse action precede the main move |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Draw a top-down map and label what size A, B, and C shoot | Draw a top-down map and label what size A, B, and C shoot | The map shows what A, B, and C each cover with no duplicate size |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

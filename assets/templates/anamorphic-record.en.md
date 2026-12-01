@@ -19,6 +19,12 @@
 | 2 style features (bokeh/blue line) |  |
 | 3 comparison stills |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Pick 1 squeeze ratio to match the sensor and desqueeze; shoot 1 circular object in 2… | Pick 1 squeeze ratio to match the sensor and desqueeze; shoot 1 circular object in 2… | After desqueeze the circle is round in 2 images with 0 horizontal stretch |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

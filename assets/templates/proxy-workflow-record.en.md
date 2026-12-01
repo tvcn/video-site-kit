@@ -18,6 +18,12 @@
 | separate SSD / originals read-only |  |
 | 3 shots relink check |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Test 3 4K streams on 1 machine before generating proxies | Test 3 4K streams on 1 machine before generating proxies | at least 2 of 3 streams drop frames, confirming the need for proxies |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

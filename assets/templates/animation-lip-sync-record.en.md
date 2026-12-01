@@ -2,6 +2,12 @@
 
 Use: split one locked voice track into reviewable closure events, a mouth-timing chart and expression offsets. Duplicate one sheet per line. Create a new version after an audio, dialogue or shot-start change instead of overwriting an approved record.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Calculate the range | 1. Calculate the range | 3 seconds × 24 fps |
+
 ## Sound and shot conditions
 
 | Item | Entry |

@@ -2,6 +2,12 @@
 
 Purpose: record room, person, furniture, entrance, sightlines and camera in one coordinate system. Add a version when furniture, performer or camera changes; do not overwrite the old layout.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Entrance centre is (2.50,0.00); initial person position is (2.00,1.20) | Entrance centre is (2.50,0.00); initial person position is (2.00,1.20) | Entrance and person coordinates are fixed |
+
 ## Space and Task
 
 | Item | Entry |

@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Verse uses 1 space and 1 repeatable gesture; watch 1 muted pass | Verse uses 1 space and 1 repeatable gesture; watch 1 muted pass | Viewers name place and person, not lyric illustrations |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

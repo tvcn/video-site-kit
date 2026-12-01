@@ -19,6 +19,12 @@
 | 1 out-of-scope change quote |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write 1 sentence in the brief: who should do what, confirmed by both sides | Write 1 sentence in the brief: who should do what, confirmed by both sides | The brief holds 1 confirmed goal and 0 vague "feels wrong" notes |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

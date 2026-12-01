@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shoot with a wide lens and watch depth of field and grain | Shoot with a wide lens and watch depth of field and grain | [ ] Visible grain and deeper focus appear in the image |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

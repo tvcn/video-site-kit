@@ -2,6 +2,12 @@
 
 Use one sheet per pacing round. State the main question first, then log shot changes, action cut points, reaction purposes and A/B results. Average shot length is not a substitute for judgement.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| S01 corridor: trim the waiting tail from 6 to 4 seconds | S01 corridor: trim the waiting tail from 6 to 4 seconds | Space is established with 1 wait removed |
+
 ## Project and version conditions
 
 | Item | Entry |

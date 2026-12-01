@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Toggle every element and make a list. One missing shadow or contact shadow makes the… | Toggle every element and make a list. One missing shadow or contact shadow makes the… | Background, character, foreground, and light are separate layers with clear structure |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

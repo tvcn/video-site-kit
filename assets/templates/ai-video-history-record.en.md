@@ -2,6 +2,12 @@
 
 Use: separate automatic processing, compositing and generation inside one project. Preserve input, version, human control, rights and disclosure for every AI-involved shot. Open a new record for each model version or new use instead of overwriting earlier candidates. Write unconfirmed for unknowns.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 8 + 8 + 8 = 24 seconds; enter all three shots and their asset identities in the shot list | 8 + 8 + 8 = 24 seconds; enter all three shots and their asset identities in the shot list | Duration closes and each source remains traceable |
+
 ## Project and use conditions
 
 | Item | Entry |

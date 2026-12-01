@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Take one filmable core from the real event: one person, one room, one decision | Take one filmable core from the real event: one person, one room, one decision | The adaptation keeps one core event and one character&#x27;s decision. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

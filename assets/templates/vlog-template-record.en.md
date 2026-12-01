@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Reason: why this place, this time? One line | Reason: why this place, this time? One line | The opening states why the trip happens before scenery. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

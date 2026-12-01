@@ -19,6 +19,12 @@
 | 3 fixed time blocks |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Ask for 3 dates: client review, platform go-live and latest delivery | Ask for 3 dates: client review, platform go-live and latest delivery | 3 dates each have 1 value and 0 "next week" placeholders |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

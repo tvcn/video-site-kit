@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Delete lines that explain; keep only want and obstacle. | once with this page's object: Delete lines that explain; keep only want and obstacle. | Explanatory lines are gone; only want and obstacle remain. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

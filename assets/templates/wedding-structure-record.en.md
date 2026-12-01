@@ -18,6 +18,12 @@
 | music ducked 1 stop |  |
 | 1 three-second quiet reaction |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Use 2 cameras: wide master for flow and close-up for hands and rings | Use 2 cameras: wide master for flow and close-up for hands and rings | 90-second ceremony has 0 flow gaps and 2 usable camera sources |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

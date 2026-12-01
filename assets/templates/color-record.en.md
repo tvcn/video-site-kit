@@ -2,6 +2,12 @@
 
 Record the color pipeline and viewing conditions first, then diagnose cast and luminance shot by shot. Enable the shared look only after matching. Write unconfirmed for unknown items rather than guessing.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shot | Shot | Gray-card ROI R / G / B |
+
 ## Project and delivery conditions
 
 | Item | Entry |

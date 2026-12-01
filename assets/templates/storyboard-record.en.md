@@ -2,6 +2,12 @@
 
 Use: turn one sentence into eight shootable shots and record information order, five core fields, sound sync, coverage priority and continuity. Duplicate one sheet per scene. Save a new version after a change instead of overwriting an approved sheet.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shot | Shot | Framing and move |
+
 ## Scene conditions
 
 | Item | Entry |

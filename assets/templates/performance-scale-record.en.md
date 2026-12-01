@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Rehearse the wide with larger actions so spatial relationships read | Rehearse the wide with larger actions so spatial relationships read | Wide and close actions differ visibly, with the close halved. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Take the Odessa Steps sequence and log each shot's duration and direction | Take the Odessa Steps sequence and log each shot's duration and direction | [ ] Each shot's duration and direction are logged, not just the total count |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

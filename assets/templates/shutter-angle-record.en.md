@@ -18,6 +18,12 @@
 | 360 degrees = 1/25 |  |
 | 3 reviews / 50Hz |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Compute 1/50 from 25p times 180 degrees and slate it | Compute 1/50 from 25p times 180 degrees and slate it | 1 calculation holds with 0 shutter values guessed |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

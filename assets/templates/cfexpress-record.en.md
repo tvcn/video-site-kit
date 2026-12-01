@@ -19,6 +19,12 @@
 | 1 SSD / 1 write curve |  |
 | 8 hours a day / 2 copies |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Look up 1 body write limit and 1 target bitrate; confirm 1 card type | Look up 1 body write limit and 1 target bitrate; confirm 1 card type | The write limit has 1 clear number and the type matches |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

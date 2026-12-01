@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Turn off AC, fridge, and lights; record thirty seconds of… | once with this page's object: Turn off AC, fridge, and lights; record thirty seconds of… | Thirty seconds of silence was recorded with AC, fridge, and lights off |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

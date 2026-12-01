@@ -2,6 +2,12 @@
 
 Use: duplicate for one scene. Test the real format before planning resources and change one variable per test. Blank means unverified, not passed.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 100 megabits/s ÷ 8 × 60 seconds | 100 megabits/s ÷ 8 × 60 seconds | About 750 megabytes per minute |
+
 ## Project and delivery
 
 | Item | Entry |

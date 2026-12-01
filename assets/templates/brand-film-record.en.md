@@ -2,6 +2,12 @@
 
 Use: complete one copy per brand-film version. Connect the stance, human action, product role, result sources and rights review. Any unsupported item must be marked for evidence or removed.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Establish action 00:00-00:12: lift the loose back, inspect, then choose | Establish action 00:00-00:12: lift the loose back, inspect, then choose | 1 inspection is visible within 12 seconds, not a staged pose |
+
 ## Project and version conditions
 
 | Item | Entry |

@@ -2,6 +2,12 @@
 
 Use: duplicate once per film. Record food safety, window light and shared safety frames before logging three batches and three complete actions. Leave unknowns blank and separate estimates from measurements.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Capture references every 15 minutes from 08:00 to 09:00; prepare food only after window… | Capture references every 15 minutes from 08:00 to 09:00; prepare food only after window… | Light position is fixed before ingredients; references are archived |
+
 ## 1. Project and delivery conditions
 
 | Item | Entry |

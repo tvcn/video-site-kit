@@ -2,6 +2,12 @@
 
 Use: record screen direction, camera side, bridges and axis updates for each dialogue or related-subject setup. Duplicate or append the record after every blocking change. Accept the result through continuous playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Mark A, B and the south-side master on a top view; shoot the reference wide | Mark A, B and the south-side master on a top view; shoot the reference wide | Record A left, B right and both eyelines |
+
 ## Scene and spatial reference
 
 | Item | Entry |

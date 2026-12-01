@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| One line: who wants what : Each line under forty Chinese characters with one concrete… | One line: who wants what : Each line under forty Chinese characters with one concrete… | The line is repeatable and ends on an action. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

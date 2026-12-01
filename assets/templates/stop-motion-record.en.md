@@ -2,6 +2,12 @@
 
 Use: duplicate this sheet for one production shot or test section. Lock equipment and lights first, then calculate exposures and travel. Keep failed entries and add a separate retest after each fix.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Count exposures | 1. Count exposures | 2 seconds × 24 fps |
+
 ## Shot and delivery conditions
 
 | Item | Entry |

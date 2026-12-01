@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Write the three steps the audience expects. | once with this page's object: Write the three steps the audience expects. | The first two steps set a clear expectation and the third is predictable |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

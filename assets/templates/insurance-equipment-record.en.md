@@ -2,6 +2,12 @@
 
 Use: reconcile equipment, policy fields, exclusions, value evidence and incident records. Write “pending” where confirmation is missing. This record gives no insurance or legal advice and guarantees no payout.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Match body and lens serials, photographs, invoices and rental contract | Match body and lens serials, photographs, invoices and rental contract | The camera body is absent from the schedule; lens accessories remain pending |
+
 ## Policy pack and entities
 
 | Field | Entry |

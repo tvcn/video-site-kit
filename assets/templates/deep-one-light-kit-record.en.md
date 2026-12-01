@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Place the light at 45 degrees and one metre away, log it, shoot one frame | Place the light at 45 degrees and one metre away, log it, shoot one frame | Angle and distance are in the record; the nose shadow has a clear direction |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

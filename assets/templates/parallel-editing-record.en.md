@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Give each line a countdown: A has ten minutes, B has three | Give each line a countdown: A has ten minutes, B has three | Each line has a readable countdown so the audience can calculate who arrives first |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

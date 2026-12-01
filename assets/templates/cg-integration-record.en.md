@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Match the key direction so CG and live plate receive the same light | Match the key direction so CG and live plate receive the same light | CG and plate share the key direction and shadows fall on the same side |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

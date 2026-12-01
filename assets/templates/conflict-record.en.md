@@ -2,6 +2,12 @@
 
 Use: define both goals, the shared obstacle, each cost and escalating consequences for one scene. Duplicate per scene. The example is original fictional teaching material, not a client review or audience test.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Lin He's goal: hand over key and ledger tonight and stop covering shop duties | Lin He's goal: hand over key and ledger tonight and stop covering shop duties | Goal names objects, deadline and responsibility |
+
 ## Task and conditions
 
 | Item | Entry |

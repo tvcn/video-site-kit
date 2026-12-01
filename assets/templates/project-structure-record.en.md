@@ -18,6 +18,12 @@
 | 3 same-day backups |  |
 | 2 people / 5-minute handoff |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Create 4 root folders: 01_media, 02_project, 03_exports, 04_docs | Create 4 root folders: 01_media, 02_project, 03_exports, 04_docs | 4 folders present with 0 loose files at the root |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

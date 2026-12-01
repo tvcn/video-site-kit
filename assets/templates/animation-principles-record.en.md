@@ -19,6 +19,12 @@
 | 1 new camera |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Choose 1 action: a character reaches for 1 cup | Choose 1 action: a character reaches for 1 cup | 1 action carries 1 main principle and you can name what it solves |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Render a 50% test first to confirm composition, materials and light. Do not wait for 4K… | Render a 50% test first to confirm composition, materials and light. Do not wait for 4K… | A 50 percent low-sample pass shows whether noise comes from light or material |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

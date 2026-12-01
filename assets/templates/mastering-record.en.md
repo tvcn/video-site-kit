@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Make the master in the highest-quality ProRes or DNxHR and name it master | Make the master in the highest-quality ProRes or DNxHR and name it master | The master is the highest-quality format and its filename says master |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

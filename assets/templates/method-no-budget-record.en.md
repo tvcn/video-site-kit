@@ -19,6 +19,12 @@
 | 1-page process record |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write 3 boundaries: no rented gear, no paid actors, no location shoot — or keep only 1 | Write 3 boundaries: no rented gear, no paid actors, no location shoot — or keep only 1 | All 3 boundaries are posted on site and 0 are broken on the spur of the moment |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

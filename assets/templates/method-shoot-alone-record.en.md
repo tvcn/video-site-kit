@@ -2,6 +2,12 @@
 
 Use: duplicate this sheet for one scene or group of solo shots. Write the action sentence and positions before equipment, sound, coverage and backups. Change one variable per revision. A blank cell means unverified, not passed.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Design the action | 1. Design the action | Entry 0–4 s, pick up 4–10 s, place 10–16 s, hold 16–20 s |
+
 ## Project and conditions
 
 | Item | Entry |

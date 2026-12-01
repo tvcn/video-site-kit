@@ -2,6 +2,12 @@
 
 Use: record posture eye height, optical-axis height, horizontal distance, height difference and offset angle for each narrative setup. Append one record for each posture or significant height change. Separate measured values, targets and visual judgements.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Measure seated eye height at 1.20 m and mark the optical axis | Measure seated eye height at 1.20 m and mark the optical axis | Establish a real baseline rather than standing eye height |
+
 ## Task and equipment
 
 | Item | Entry |

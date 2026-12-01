@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| First refusal costs one sentence | First refusal costs one sentence | All three refusals come from the same obstacle, not three new troubles |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Set monitor luminance to the delivery standard, not the TV's "vivid" mode; keep room… | Set monitor luminance to the delivery standard, not the TV's "vivid" mode; keep room… | Footage is 10-bit Log and the monitoring chain truly supports HDR |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

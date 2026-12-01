@@ -2,6 +2,12 @@
 
 Use: record the relationship between window light, subject position, bounce and negative fill when no lighting kit is available. Keep one sheet per setup. Preserve a baseline, then change one variable at a time.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Photograph three positions | 1. Photograph three positions | Window-side, one metre away and back to window, with other settings locked |
+
 ## 1. Location and equipment
 
 | Item | Entry |

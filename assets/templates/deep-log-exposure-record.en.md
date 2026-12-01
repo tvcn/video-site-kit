@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Grey card: face about 1 stop above middle grey, pull back 1 stop at highlights | Grey card: face about 1 stop above middle grey, pull back 1 stop at highlights | Waveform shows the face 1 stop above middle grey; no clipped highlights or crushed shadows |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

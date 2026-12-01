@@ -2,6 +2,12 @@
 
 Use: organize a linear story as “start—trigger—pressure—midpoint—low point—choice” and write a because-therefore link for every scene. Minute ratios are not the primary acceptance measure. The example is original fictional teaching material, not a client review or audience test.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Act one start: Shen hides old cracks with quick paint and values same-day payment | Act one start: Shen hides old cracks with quick paint and values same-day payment | Old state favors speed over disclosed defects |
+
 ## Task and conditions
 
 | Item | Entry |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Label speakers and name them when voices change | Label speakers and name them when voices change | [ ] Speaker labels appear when voices change |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

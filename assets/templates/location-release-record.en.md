@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| State dates, hours, and exact areas | State dates, hours, and exact areas | [ ] The release states dates, hours, and exact areas |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

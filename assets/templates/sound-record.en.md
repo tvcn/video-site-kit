@@ -2,6 +2,12 @@
 
 Use one sheet per scene or mix round. Save the no-music baseline first, then work through dialogue, ambience and music. Allow one main variable per round.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 45 seconds × 24 fps = 1080 frames; mute music and listen to all six lines | 45 seconds × 24 fps = 1080 frames; mute music and listen to all six lines | A no-music baseline isolates the problems to D04's first consonant and D06's ending |
+
 ## Project and reference conditions
 
 | Item | Entry |

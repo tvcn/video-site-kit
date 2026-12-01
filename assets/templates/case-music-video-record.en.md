@@ -1,5 +1,11 @@
 # Music Video Case: Three Motifs Hold the Song · review template
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Lock one verifiable task and its constraints | Lock one verifiable task and its constraints | A third person can restate the task |
+
 ## Task card
 | Item | This run |
 |---|---|

@@ -2,6 +2,12 @@
 
 Use: check footage, music, fonts, likeness, location, extended assets and AI involvement before publication. Record territory, use, effective date, term and evidence for every item. Write unconfirmed for unknowns; never invent a perpetual term. This is a production checklist, not legal advice. Send disputes, statutory exceptions and cross-border projects to local counsel.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Record territory, platform, use, release and removal dates | Record territory, platform, use, release and removal dates | Conditions are fixed before asset selection |
+
 ## 1. Project and publication conditions
 
 | Item | Entry |

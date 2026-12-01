@@ -2,6 +2,12 @@
 
 Use: turn each moving shot's information change, start and end frames, timing budget and comparison versions into a reviewable record. Copy one per important shot. Examples show how to fill the form; they are not measured results.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write the task: begin with "someone is behind the door"; end with "the evidence is on the… | Write the task: begin with "someone is behind the door"; end with "the evidence is on the… | Choose reveal; do not add follow or push-in |
+
 ## Shot task
 
 | Item | Entry |

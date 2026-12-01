@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Stand feet shoulder-width apart and keep elbows against the ribs; breathe between takes | Stand feet shoulder-width apart and keep elbows against the ribs; breathe between takes | Shoot 10-second three-step takes at 24mm and 50mm; horizon drift under 2% of frame height |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Place 24 cameras along the track, each firing once | Place 24 cameras along the track, each firing once | [ ] Twenty-four cameras line the track and each fires once |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shoot shallow depth and low light on a 5D Mark II | Shoot shallow depth and low light on a 5D Mark II | [ ] Shallow depth and low-light performance are visible |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

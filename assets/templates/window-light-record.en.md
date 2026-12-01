@@ -2,6 +2,12 @@
 
 Use: record window direction, diffusion, fill, colour and background separation. Duplicate it for every camera setup. Meter readings must come from the set; never present targets as measurements.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Turn from facing the window to about 45° side-front; capture a ten-second speaking action | Turn from facing the window to about 45° side-front; capture a ten-second speaking action | Expected nose shadow to one side and detail in both eyes |
+
 ## Task and target
 
 | Item | Entry |

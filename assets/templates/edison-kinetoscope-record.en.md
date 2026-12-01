@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Build a box model with a peephole | Build a box model with a peephole | [ ] The model has a peephole and admits one viewer at a time |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

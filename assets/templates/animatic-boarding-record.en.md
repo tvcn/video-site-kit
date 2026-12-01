@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Record the dialogue on a phone and time it at real speaking speed | Record the dialogue on a phone and time it at real speaking speed | Every shot duration comes from recorded speech at real speed, not a guess |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

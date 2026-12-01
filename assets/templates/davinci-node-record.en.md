@@ -18,6 +18,12 @@
 | switch each one off |  |
 | 1 named version |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Create 5 nodes, exposure, white balance, contrast, look, output; name each | Create 5 nodes, exposure, white balance, contrast, look, output; name each | 5 nodes have clear jobs and a readable order |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

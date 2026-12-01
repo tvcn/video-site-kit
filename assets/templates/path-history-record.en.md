@@ -2,6 +2,12 @@
 
 Use: keep one row per technology node and separate the old method, new capability, new limit and present-day action. Write pending when evidence is missing rather than filling a fact. Examples demonstrate entry style and are not archival records.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Note whether the camera moves during speech and whether sound continues | Note whether the camera moves during speech and whether sound continues | Record "visible sound-continuity constraint," not a guessed equipment model |
+
 ## Exercise scope
 
 | Item | Entry |

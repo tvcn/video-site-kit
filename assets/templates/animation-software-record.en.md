@@ -19,6 +19,12 @@
 | 3 process checks per workflow |  |
 | 1 handoff weakness |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Pick 1 bounce action of 5 seconds as the sample; all 3 workflows use it | Pick 1 bounce action of 5 seconds as the sample; all 3 workflows use it | 3 versions use the same 1 action and are comparable |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

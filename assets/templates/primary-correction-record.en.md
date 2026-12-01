@@ -18,6 +18,12 @@
 | 4 skin lines / 1 region |  |
 | 1 check with the LUT off |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shoot 1 gray chart and read black and white on the scope | Shoot 1 gray chart and read black and white on the scope | 2 readings inside 0-5 and 100 or below with 0 guesses by eye |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shoot a pan and a push-in to check background tracking and latency | Shoot a pan and a push-in to check background tracking and latency | Ten-second pan and push-in: no lag, drift or frame jump at the background edge |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

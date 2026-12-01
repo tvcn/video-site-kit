@@ -18,6 +18,12 @@
 | 1 forced choice |  |
 | 2 action joins / 3 deletion tests |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Split the sequence into 3 scenes and write 1 from-to sentence each | Split the sequence into 3 scenes and write 1 from-to sentence each | 3 changes stated with 0 atmosphere-only scenes |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

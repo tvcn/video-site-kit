@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write the character reference and seed, 3 shots of 10 s, and the commercial licence scope | Write the character reference and seed, 3 shots of 10 s, and the commercial licence scope | 3 rows with checkable objects; another person can restate the input |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

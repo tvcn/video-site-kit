@@ -18,6 +18,12 @@
 | dimming 100% to 10% in 3 steps |  |
 | 1 illuminance reading at 1 metre / 1 frame before and after the grid |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Set the panel to 5600K and 100% and shoot the paper and the hand at fixed white balance | Set the panel to 5600K and 100% and shoot the paper and the hand at fixed white balance | 2 samples share the same white balance and can be compared side by side |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

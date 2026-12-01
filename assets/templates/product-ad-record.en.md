@@ -2,6 +2,12 @@
 
 Use: bind the user problem, advertising claim, evidence source, 15-second boards and product state item by item. Copy one sheet per single-benefit ad and per new version. Write unconfirmed for unknowns; never turn one demonstration into a universal performance claim.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 0–3 seconds: the closed side table stands beside a sofa; a hand starts to place a cup on… | 0–3 seconds: the closed side table stands beside a sofa; a hand starts to place a cup on… | The problem is visible without narration, 3 seconds |
+
 ## Project and task
 
 | Item | Entry |

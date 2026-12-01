@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Leave an action unfinished at the end of one shot and pick… | once with this page's object: Leave an action unfinished at the end of one shot and pick… | An unfinished action ends one shot and continues in the next |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

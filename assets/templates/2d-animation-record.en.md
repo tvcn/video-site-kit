@@ -2,6 +2,12 @@
 
 Use: duplicate this sheet for one action, cycle or action test. Record conditions first, draw key poses second, and enter failures and retests last. Do not copy constructed examples as actual results.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Set the range | 1. Set the range | 2 seconds × 24 fps |
+
 ## Project and action conditions
 
 | Item | Entry |

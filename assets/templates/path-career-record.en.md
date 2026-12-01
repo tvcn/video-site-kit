@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Step 1: Target client : Not "brands" or "all companies." Write "a local coffee-shop owner… | Step 1: Target client : Not "brands" or "all companies." Write "a local coffee-shop owner… | The client profile names industry, budget range, and cadence. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -2,6 +2,12 @@
 
 Use one copy per sequence or scene. Establish a reference version, then log information, action, eye-line and sound evidence cut by cut. Leave unknowns blank; “it feels smooth” is not verification.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 12 seconds × 24 fps = 288 frames; list three candidates: A notices the door, B crosses… | 12 seconds × 24 fps = 288 frames; list three candidates: A notices the door, B crosses… | New information arrives as "someone comes," "enters the space," then "intention" |
+
 ## Reference conditions
 
 | Item | Entry |

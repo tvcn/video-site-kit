@@ -2,6 +2,12 @@
 
 Use: fill the evidence pack before changing files. Classify only from the notice and verifiable materials; write “not stated” for missing reasons. This form promises no approval.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Save notice, content ID, rejected V1 file and submission time | Save notice, content ID, rejected V1 file and submission time | Read-only evidence pack |
+
 ## Rejection evidence pack
 
 | Item | Entry |

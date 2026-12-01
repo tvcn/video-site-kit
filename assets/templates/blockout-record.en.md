@@ -19,6 +19,12 @@
 | 1 settings screenshot |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Set 3 proportions with a box figure: 1 block each for head, chest and pelvis | Set 3 proportions with a box figure: 1 block each for head, chest and pelvis | 3 blocks read as a height relation in 1 screenshot |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

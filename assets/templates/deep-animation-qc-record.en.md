@@ -2,6 +2,12 @@
 
 Use: record versions, dependencies, checks, failures and delivery acceptance for one shot or shot batch. Duplicate and complete the sheet. Keep failed entries and add retest results after fixes.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| A passing rig does not prove the animation passes; passing extreme poses do not prove… | A passing rig does not prove the animation passes; passing extreme poses do not prove… | A passing rig does not prove the animation passes; passing extreme poses do not prove… |
+
 ## Project and shot conditions
 
 | Item | Entry |

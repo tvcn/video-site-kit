@@ -2,6 +2,12 @@
 
 Use: break a locked script into movable scene strips, then schedule around location, cast, light, transitions and daily completion signals. Duplicate once per project. Add versions for changes instead of overwriting a released call sheet. This record replaces no contract, labour rule, venue permit or safety plan.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Split 11 scenes into 11 strips: six at location A and five at B | Split 11 scenes into 11 strips: six at location A and five at B | Colours separate before any narrative-order scheduling |
+
 ## 1. File control
 
 | Item | Record |

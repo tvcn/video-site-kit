@@ -2,6 +2,12 @@
 
 Use: duplicate for one delivered version. Record the timebase before editing subtitles and keep old files for each revision. Blank means unverified.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 12:00 − 11:20 at 25 frames/s | 12:00 − 11:20 at 25 frames/s | Five frames, or 0.2 seconds |
+
 ## Timebase
 
 | Item | Entry |

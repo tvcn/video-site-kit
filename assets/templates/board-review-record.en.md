@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Give the DP a setup question list and the editor a gap list | Give the DP a setup question list and the editor a gap list | Camera and edit each arrive with a question list. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

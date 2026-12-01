@@ -19,6 +19,12 @@
 | 30 seconds cut from distraction |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Tag each scene with the 1 new piece of information it gives; delete scenes with none | Tag each scene with the 1 new piece of information it gives; delete scenes with none | Each scene has 1 line of new information and 0 survive on "atmosphere" |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

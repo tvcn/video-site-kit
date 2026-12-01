@@ -20,6 +20,12 @@
 | Clip seconds 3600 / 25 = 144 |  |
 | Exposure M mode / fixed white balance K |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Set the delivery project to 25fps | Set the delivery project to 25fps | 1 frame rate, timeline and clip agree |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

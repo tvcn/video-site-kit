@@ -18,6 +18,12 @@
 | 2-second hold |  |
 | 2 camera reviews |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Tape 1 door mark, 1 chair and 1 camera mark at 2 metres | Tape 1 door mark, 1 chair and 1 camera mark at 2 metres | 3 positions marked with 0 reliance on memory |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

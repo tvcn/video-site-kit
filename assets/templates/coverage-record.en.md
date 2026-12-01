@@ -18,6 +18,12 @@
 | 4 information beats |  |
 | 8 takes |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write 1 coverage sheet before camera: 4 sizes x 2 takes = 8, each with 1 information beat | Write 1 coverage sheet before camera: 4 sizes x 2 takes = 8, each with 1 information beat | 8 rows filled with 0 rows saying anything goes |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

@@ -18,6 +18,12 @@
 | TC on in the review copy |  |
 | 1 four-column sheet and 1 turnaround sheet |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Create 1 read-only link per review with v3, date and 6m in the filename | Create 1 read-only link per review with v3, date and 6m in the filename | 3 versions are distinguishable with 0 link overwrites |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Place a known-size reference (coin, A4 sheet) in the scene and calibrate texture repeats… | Place a known-size reference (coin, A4 sheet) in the scene and calibrate texture repeats… | Three spheres show clearly different highlight sizes under one light. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -2,6 +2,12 @@
 
 Use: keep the claim, spoken blocks, real read-through, proof inserts and repair decisions separate. Copy one sheet per single-claim talking head and save a new version after changes. Write unconfirmed for unknowns; never record a designed duration as an actual speaking rate.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Compare three paper plans: A has 45 seconds of claims, 75 of examples and 30 of brand… | Compare three paper plans: A has 45 seconds of claims, 75 of examples and 30 of brand… | C is designed for 60 seconds; A and C still need real timing and make no speech-rate claim |
+
 ## Project and task
 
 | Item | Entry |

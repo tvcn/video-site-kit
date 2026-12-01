@@ -2,6 +2,12 @@
 
 > Copy one sheet per check. Record only tickable facts.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write Minimum with main camera on a medium shot, second camera on a wide; lav into the… | Write Minimum with main camera on a medium shot, second camera on a wide; lav into the… | Three rows complete; another person can restate the input |
+
 ## Three-tier condition sheet
 | Tier | Criterion | This run | Pass |
 |---|---|---|---|

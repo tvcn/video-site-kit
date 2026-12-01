@@ -18,6 +18,12 @@
 | 1 foot-driven turn |  |
 | 3 review segments |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Calibrate the camera, stabilise, then trim the frame last | Calibrate the camera, stabilise, then trim the frame last | 3 steps logged in order with 0 cropping before stabilisation |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

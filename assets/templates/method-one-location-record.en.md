@@ -2,6 +2,12 @@
 
 Use: duplicate one record per project and turn the article into an auditable sheet. Write “unconfirmed” for unknown values. Evidence, not intentions, thumbnails or verbal promises, closes an item. Add a new version after repair; do not overwrite the original record.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Fix the space | 1. Fix the space | Door at 0,0; table centre 2.0,1.5; window mark B at 2.8,0.6; keep a 1 m path |
+
 ## 1. Record object
 
 | Item | Record |

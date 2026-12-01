@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| One information point per gap; prioritize relationships, spatial position and key action | One information point per gap; prioritize relationships, spatial position and key action | Description lands in dialogue gaps and never covers a key line |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

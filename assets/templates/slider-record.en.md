@@ -18,6 +18,12 @@
 | 1 dry run with headphones |  |
 | towel or silent wheels with 1 re-record |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Measure the move distance, choose 1 rail by the heaviest rig and level it | Measure the move distance, choose 1 rail by the heaviest rig and level it | The rail covers the distance and the 1 used section is level |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

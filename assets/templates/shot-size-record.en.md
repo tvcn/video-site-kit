@@ -2,6 +2,12 @@
 
 Purpose: keep information task, required boundaries, subject occupancy and viewing conditions in one record. Add a version for every format or significant framing change.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Capture a full baseline with the person occupying 90% of frame height | Capture a full baseline with the person occupying 90% of frame height | 1080 × 0.90 = 972 pixels |
+
 ## Task and Conditions
 
 | Item | Entry |

@@ -18,6 +18,12 @@
 | 0.3-0.5 seconds of breath per exchange |  |
 | 1 check with music off |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Rough cut to "who wants what, who blocks whom" without audio fixes | Rough cut to "who wants what, who blocks whom" without audio fixes | 1 piece of information per line with 0 repeated explanations |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

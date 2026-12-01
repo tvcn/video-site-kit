@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Shoot a wide or neutral shot between the two people to… | once with this page's object: Shoot a wide or neutral shot between the two people to… | A wide or neutral shot sits between the two people. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

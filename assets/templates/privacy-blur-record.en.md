@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Find house numbers, plates, medical records, and minors frame by frame | Find house numbers, plates, medical records, and minors frame by frame | [ ] Addresses, plates, records, and minors are checked frame by frame |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

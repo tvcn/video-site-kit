@@ -18,6 +18,12 @@
 | 1 short path / 2 times space |  |
 | one item at a time |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Read the raw error and log 2 items, the failure time and percentage | Read the raw error and log 2 items, the failure time and percentage | The error text and 2 locating records are recorded |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

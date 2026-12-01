@@ -18,6 +18,12 @@
 | 2 spotters / 6 vests |  |
 | 6 crew recall 3 points |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Walk the site once before roll and mark 3 hazard types: cables, stands and road | Walk the site once before roll and mark 3 hazard types: cables, stands and road | 3 hazard types marked with 0 missed categories |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

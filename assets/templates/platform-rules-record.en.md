@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Check for reposted or re-edited material; add your own narration, footage, or verifiable… | Check for reposted or re-edited material; add your own narration, footage, or verifiable… | [ ] Reposted or re-edited material now carries narration, original footage, or verifiable… |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

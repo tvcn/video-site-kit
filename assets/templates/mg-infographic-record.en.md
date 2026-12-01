@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Each line carries one variable only | Each line carries one variable only | Each line maps to one variable and its title names it |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

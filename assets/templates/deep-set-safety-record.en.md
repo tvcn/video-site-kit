@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Move stands in pairs, sandbag on landing, tape cables, keep 1 walkway of 1 meter clear | Move stands in pairs, sandbag on landing, tape cables, keep 1 walkway of 1 meter clear | No bare cable crosses the walkway; 1 person can pass |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

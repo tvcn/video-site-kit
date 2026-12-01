@@ -2,6 +2,12 @@
 
 Use: record technical marks, audience-visible labels and platform disclosure separately, then check law and platform rules by publishing region. Write “unconfirmed” where evidence is missing. This record is not legal advice and guarantees neither compliance nor platform acceptance.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Build two regional rows | Build two regional rows | China mainland and EU separately record platform, audience, role and release date |
+
 ## Project and region matrix
 
 | Field | Region row 1 | Region row 2 | Region row 3 |

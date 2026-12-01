@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shoot a ten-frame test: does the hand block light or hit the set? | Shoot a ten-frame test: does the hand block light or hit the set? | Puppet height and set size have a conversion record. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

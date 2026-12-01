@@ -2,6 +2,12 @@
 
 Use: assess material provenance, the specific event claim and publishing context separately. Duplicate and complete one row per source. Write unconfirmed where evidence is missing. Examples explain the method and are not real cases.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Save the full video, page, account ID and publication time | Save the full video, page, account ID and publication time | The earliest visible upload is from a center staff account at 10:07 that day |
+
 ## Claim and intended use
 
 | Item | Entry |

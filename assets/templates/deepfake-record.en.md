@@ -19,6 +19,12 @@
 | Timecode plus location |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Step through 5 seconds for teeth, ears and blinks — 3 cues | Step through 5 seconds for teeth, ears and blinks — 3 cues | 5 seconds yield 3 noted cues, each with 1 timecode |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

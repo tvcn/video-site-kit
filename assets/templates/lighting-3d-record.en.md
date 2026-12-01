@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Turn off all atmosphere and judge the silhouette on key light alone. If the silhouette… | Turn off all atmosphere and judge the silhouette on key light alone. If the silhouette… | With HDRI off, the key already defines form. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

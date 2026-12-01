@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| A stiff actor needs a concrete task and a reason to move. Once the body works, the lines… | Watch "Turn the line into an action: look for" and "Have them actually do it, not perform… | Watch "Turn the line into an action: look for" and "Have them actually do it, not perform… |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

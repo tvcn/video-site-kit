@@ -2,6 +2,12 @@
 
 Use: duplicate one record per project and turn the article into an auditable sheet. Write “unconfirmed” for unknown values. Evidence, not intentions, thumbnails or verbal promises, closes an item. Add a new version after repair; do not overwrite the original record.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Episode 1: 0-5 s, B takes back the key; 5-25 s, A states the move-out goal; 25-55 s, B… | Episode 1: 0-5 s, B takes back the key; 5-25 s, A states the move-out goal; 25-55 s, B… | The first shot changes control; goal and obstacle are visible |
+
 ## 1. Record object
 
 | Item | Record |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Prep: gear, location or crew days grew. Cut scope, never insurance or safety | Prep: gear, location or crew days grew. Cut scope, never insurance or safety | Spending is split into incurred and pending; pending nonessentials are cut |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

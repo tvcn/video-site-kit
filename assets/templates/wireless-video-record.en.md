@@ -18,6 +18,12 @@
 | 3 positions walked, 2 dropouts marked |  |
 | 1 independent feed each for director and focus |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Film monitor and stopwatch together on a phone for 1 reading | Film monitor and stopwatch together on a phone for 1 reading | 1 concrete end-to-end latency figure verified in 2 checks, not a "low latency" label |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

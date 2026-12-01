@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Fill four boxes: who can be hurt, what can fall, who owns the risk, and the nearest… | Fill four boxes: who can be hurt, what can fall, who owns the risk, and the nearest… | All four boxes contain specifics, not "be careful." |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

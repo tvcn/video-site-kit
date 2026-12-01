@@ -2,6 +2,12 @@
 
 Use: record the narrative subject, viewing order, frame boundaries and corrective action for one frame. Duplicate it for each important setup. Examples are not measured results.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write the task: A objects; B’s reaction is the second cue | Write the task: A objects; B’s reaction is the second cue | A is the single narrative subject |
+
 ## Task and target
 
 | Item | Entry |

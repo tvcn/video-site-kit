@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Problem: who loses what, where? It must be visible | Problem: who loses what, where? It must be visible | The cut follows 0–3, 3–13, 13–18 timing. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

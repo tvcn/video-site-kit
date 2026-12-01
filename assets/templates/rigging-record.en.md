@@ -19,6 +19,12 @@
 | 1 rig version |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Rotate 3 joints — shoulder, elbow and knee — for 10 frames each | Rotate 3 joints — shoulder, elbow and knee — for 10 frames each | 3 joints give 30 frames and each reaches 1 limit |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

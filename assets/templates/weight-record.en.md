@@ -19,6 +19,12 @@
 | 1 character |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shoot 2 versions of 1 character lifting an empty and a full box | Shoot 2 versions of 1 character lifting an empty and a full box | 2 versions sit side by side and differ in 1 weight condition |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

@@ -2,6 +2,12 @@
 
 Use: record one walk cycle's delivery conditions, eight key poses, support-foot world positions, balance, layer offsets and loop seam. Duplicate one sheet per cycle or emotional variant. Keep the old version after a fix and add a new retest result.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Calculate duration | 1. Calculate duration | 32 frames ÷ 24 fps |
+
 ## Cycle conditions
 
 | Item | Entry |

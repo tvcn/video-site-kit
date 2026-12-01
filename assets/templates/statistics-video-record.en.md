@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| See whether the vertical axis starts at zero; truncation exaggerates difference | See whether the vertical axis starts at zero; truncation exaggerates difference | [ ] The vertical axis start is checked |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

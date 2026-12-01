@@ -18,6 +18,12 @@
 | 1.2-metre boom / 2 sandbags |  |
 | 0 cables in walkway |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Add 3 lamps of 300W with 20% headroom; split circuits if over 1 line of 10A | Add 3 lamps of 300W with 20% headroom; split circuits if over 1 line of 10A | Power and circuits have 1 record, within 1 line's headroom |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

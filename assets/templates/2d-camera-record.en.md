@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Build the background at twice final size to give the camera room. Do not push a… | Build the background at twice final size to give the camera room. Do not push a… | Far, mid, and near layers move at different speeds near 1:2:4 |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

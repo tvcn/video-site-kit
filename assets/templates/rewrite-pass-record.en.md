@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Search for "because," "so," and "feels"; delete every hit. | once with this page's object: Search for "because," "so," and "feels"; delete every hit. | The page has no "because," "so," or "feels" explaining the action |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

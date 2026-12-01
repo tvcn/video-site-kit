@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Write the next take as one change: walk half a beat slower | once with this page's object: Write the next take as one change: walk half a beat slower | Each note contains one executable action. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

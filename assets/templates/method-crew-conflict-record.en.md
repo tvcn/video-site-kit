@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Unclear ownership: two people direct the camera. Write final authority for each… | Unclear ownership: two people direct the camera. Write final authority for each… | Each side wrote "what I am waiting for, where I am stuck |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -19,6 +19,12 @@
 | 3 risks: changes/delays/rights |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Compute break-even: days × day rate, plus equipment, venue, post and tax — 4 items | Compute break-even: days × day rate, plus equipment, venue, post and tax — 4 items | 1 formula and 1 result exist with 0 omitted items |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

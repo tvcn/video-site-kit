@@ -18,6 +18,12 @@
 | 6 readers / 2 questions |  |
 | 1 fix / 8 logged |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Use 3 sticky notes: blue for confusing, red for boring, yellow for out of character | Use 3 sticky notes: blue for confusing, red for boring, yellow for out of character | 3 types in 3 colours with 0 mixed discussions |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Minimum: one usable generator, a set of character references, an upscale/repair tool, an… | Minimum: one usable generator, a set of character references, an upscale/repair tool, an… | [ ] The same character across three angles keeps face, hair, wardrobe and light direction |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

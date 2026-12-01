@@ -2,6 +2,12 @@
 
 Use: check one specific claim per sheet. Keep evidence IDs and record facts, context, generation traces, interests and permissions separately. The example is a hypothetical format, not a real event.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write the claim as "vehicles collided on a named street on a stated date" | Write the claim as "vehicles collided on a named street on a stated date" | Do not investigate an unverified narrated cause |
+
 ## Claim and intended use
 
 | Item | Entry |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Gap: who does not know what, and when does the audience know? | Gap: who does not know what, and when does the audience know? | 0–5, 5–35, and 35–60 each add new information or an obstacle |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Use two accounts on the same topic for ten minutes each and log the first twenty posts | Use two accounts on the same topic for ten minutes each and log the first twenty posts | [ ] Two accounts watched the same topic for ten minutes each and logged twenty posts |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -21,6 +21,12 @@
 | 2-second transition handles |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| List cut points by line with 3 items: speaker, listener, hand action | List cut points by line with 3 items: speaker, listener, hand action | All 3 items are filled; no line says only "talks" |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

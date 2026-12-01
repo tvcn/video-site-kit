@@ -4,6 +4,12 @@ Use: keep question chains, consent, privacy, unrepeatable events, sound and edit
 
 Anonymised composite teaching note: this record supports merged teaching reviews of multiple similar projects. People, places, clients and amounts do not correspond to one real project. Every project, amount, duration and result is a teaching assumption; there are no real client data or effectiveness statistics. Real projects require actual consent and rights documents.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 90 minutes = 5,400 seconds; 100 Mb/s × 5,400 ÷ 8 | 90 minutes = 5,400 seconds; 100 Mb/s × 5,400 ÷ 8 | About 67.5 GB of picture; 84.4 GB with 25% headroom |
+
 ## 1. File control and task
 
 | Item | Record |

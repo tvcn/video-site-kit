@@ -18,6 +18,12 @@
 | 1 five-second score-free ambient stretch |  |
 | 1 visible change at the end |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Give a concrete reason in the first 10 seconds: a friend waits at this shop | Give a concrete reason in the first 10 seconds: a friend waits at this shop | The reason is named within 10 seconds in 2 checks with 0 drone opening |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

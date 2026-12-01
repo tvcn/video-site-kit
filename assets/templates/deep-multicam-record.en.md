@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Draw the map: A wide, B reverse medium, C hand insert, 3 distinct sizes | Draw the map: A wide, B reverse medium, C hand insert, 3 distinct sizes | No 2 cameras share a size; each role is readable |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

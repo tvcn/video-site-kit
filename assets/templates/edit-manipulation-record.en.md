@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Find the unedited footage or full interview and watch ten seconds on each side | Find the unedited footage or full interview and watch ten seconds on each side | [ ] The unedited footage or full interview was found and ten seconds on each side watched |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

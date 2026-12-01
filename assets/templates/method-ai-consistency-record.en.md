@@ -2,6 +2,12 @@
 
 Use: copy one sheet per scene. Lock five reference types first, then change one variable per shot. A blank field means unverified, not passed. Use original fictional or authorised material.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shot | Shot | Locked reference |
+
 ## 1. Project and generation conditions
 
 | Item | Entry |

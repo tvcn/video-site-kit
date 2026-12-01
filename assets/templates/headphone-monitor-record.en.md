@@ -18,6 +18,12 @@
 | 2 posture changes |  |
 | 1 meter cross-check |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Record 30 seconds of on-set room tone before the shoot; keep playback at 1 fixed volume | Record 30 seconds of on-set room tone before the shoot; keep playback at 1 fixed volume | The same room tone replays in 2 passes with no level change |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

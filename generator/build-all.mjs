@@ -27,6 +27,8 @@ runPy('generator/audits/project-spine-audit.py');
 runPy('generator/audits/workflow-image-audit.py');
 // V3: exercises must be page-specific; generic shells and empty tails are banned.
 runPy('generator/audits/exercise-specificity-audit.py');
+// V4: every work-record template carries a sourced filled example row.
+runPy('generator/audits/template-delivery-audit.py');
 
 for (const site of sites) {
   run('generator/build-site.mjs', [`--site=${site}`]);

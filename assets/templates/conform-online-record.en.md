@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: EDL/XML timecode, frame rate, and reel match | once with this page's object: EDL/XML timecode, frame rate, and reel match | Shot-by-shot check of source, in/out, speed and transform matches frame numbers. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

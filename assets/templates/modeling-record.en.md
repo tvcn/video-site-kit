@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Block out proportions and camera relationship before topology. Do not sculpt detail on… | Block out proportions and camera relationship before topology. Do not sculpt detail on… | The black silhouette identifies the character without color or texture. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

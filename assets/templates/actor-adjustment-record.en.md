@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Give one verb at a time, then watch playback | Give one verb at a time, then watch playback | Each adjustment gives one verb with no adjective stack. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

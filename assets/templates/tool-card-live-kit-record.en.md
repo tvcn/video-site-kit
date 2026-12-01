@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Minimum: one camera, one capture card, one laptop, wired network, one lav or console… | Minimum: one camera, one capture card, one laptop, wired network, one lav or console… | [ ] The stream runs wired and the backup hotspot is speed-tested |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -2,6 +2,12 @@
 
 Use: record the viewing chain, three metering points, scene settings, stop arithmetic, flicker tests and playback decisions. Copy it for each camera position and add a row after a lens or lighting change instead of overwriting previous conditions.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Use 1/50 at 25fps and record a turn and hand movement | Use 1/50 at 25fps and record a turn and hand movement | Continue only if motion and flicker pass; otherwise change shutter or fixture |
+
 ## Viewing chain
 
 | Item | Entry |

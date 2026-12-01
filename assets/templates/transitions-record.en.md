@@ -2,6 +2,12 @@
 
 Use one sheet per candidate edit point. Evaluate the hard cut first, then write the transition task, and finally record effect frames, source handles, A/B conditions and recheck results.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Hard-cut version: A ends at 12:00 and B starts at 12:00 | Hard-cut version: A ends at 12:00 and B starts at 12:00 | The place reads, but the viewer cannot tell whether light changed or hours passed |
+
 ## Project and timebase
 
 | Item | Entry |

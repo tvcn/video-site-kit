@@ -2,6 +2,12 @@
 
 Purpose: log the information task, measurement type, point, key and fill readings, distances and final decision for every shot/setup. Values require units; incident and reflected measurements stay separate.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Assume each fixture produces 1000 lux at 1.00 m | Assume each fixture produces 1000 lux at 1.00 m | A calculation assumption, not a fixture specification |
+
 ## Task and Controlled Conditions
 
 | Item | Entry |

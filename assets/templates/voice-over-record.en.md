@@ -2,6 +2,12 @@
 
 Use: bind each line's information function, speaker, picture position, read timing and recording version. Copy one for each narration sequence or rewrite. Examples are not actor auditions or audience tests.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Watch silently and list visible information: rain, key, pause, no entry | Watch silently and list visible information: rain, key, pause, no entry | Do not narrate these actions |
+
 ## Scene and delivery conditions
 
 | Item | Entry |

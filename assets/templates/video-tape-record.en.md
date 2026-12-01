@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Edit linearly, without jumping back | Edit linearly, without jumping back | [ ] The edit proceeds linearly with no jump back |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

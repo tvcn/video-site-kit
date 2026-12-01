@@ -2,6 +2,12 @@
 
 Use: record the input chain, lighting relationship, contacts, moving edges and final acceptance for one composite shot. Duplicate it per shot. Keep targets separate from actual observations; never present targets, estimates or examples as measurements.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Confirm both plates are Rec.709 SDR and set the project to 24 fps | Confirm both plates are Rec.709 SDR and set the project to 24 fps | Range and frame-rate mismatch are excluded |
+
 ## Task and delivery
 
 | Item | Entry |

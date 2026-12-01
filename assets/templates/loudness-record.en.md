@@ -18,6 +18,12 @@
 | true peak at or below -1 dBTP |  |
 | margin 0.5-1 dB |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Measure the 60-second mix once against the -14 LUFS target | Measure the 60-second mix once against the -14 LUFS target | 1 read lands within 1 LUFS of target with 0 guesses by ear |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

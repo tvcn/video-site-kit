@@ -2,6 +2,12 @@
 
 Use: keep media integrity, structure, sound, grading, file QC, mastering and delivery in one record. Retain a version, evidence, failures and restore point at every gate. Add a retest after each repair instead of overwriting the previous result. Blank cells do not mean a gate has passed.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Check nine media files and create two verified source copies plus a separate proxy folder | Check nine media files and create two verified source copies plus a separate proxy folder | The list records file count, capacity, verification state and missing items; unverified… |
+
 ## Project control
 
 | Item | Entry |

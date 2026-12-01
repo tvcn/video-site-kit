@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Start with a grayscale blockout. Confirm silhouette and space before detail | Start with a grayscale blockout. Confirm silhouette and space before detail | Camera, character scale, and asset version are locked and versioned. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

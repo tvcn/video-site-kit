@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Claim: which sentence should remain? Write it, cut to fifteen words | Claim: which sentence should remain? Write it, cut to fifteen words | The claim fits one sentence with no second center. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

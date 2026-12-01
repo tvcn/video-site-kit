@@ -2,6 +2,12 @@
 
 Use: turn one candidate venue into a reviewable record of permission, power, noise, access, weather and fallback. Duplicate once per venue. Leave unknown cells blank, separate assumptions from measurements and add versions for changes. This record replaces no permit, electrical review, safety plan, insurance or professional legal advice.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Check written permission for the shop, building manager, area and 14:00–15:30 window | Check written permission for the shop, building manager, area and 14:00–15:30 window | Manager and building approval recorded; the public pavement is excluded |
+
 ## 1. File control and task
 
 | Item | Record |

@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| First 10 seconds show 1 person working; 3 items clear within 30 seconds | First 10 seconds show 1 person working; 3 items clear within 30 seconds | With sound off, a viewer says who is where doing what |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

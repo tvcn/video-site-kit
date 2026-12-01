@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| the recorded case: a tutorial of 5 minutes with 1 clip, cut from 8 minutes of menu… | the recorded case: a tutorial of 5 minutes with 1 clip, cut from 8 minutes of menu… | The whole piece teaches one action named in the title. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

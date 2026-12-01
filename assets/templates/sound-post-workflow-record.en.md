@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Dialogue is clear without captions | once with this page's object: Dialogue is clear without captions | Dialogue is clear without captions. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -18,6 +18,12 @@
 | 3 change-log rows |  |
 | 2 current + 1 archived |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Name the first export 20261122_web_60s_v1, never final | Name the first export 20261122_web_60s_v1, never final | 1 filename carries 4 fields: date, platform, duration and version |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

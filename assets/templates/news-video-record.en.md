@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Label which part is the reporter on scene and which is a user repost | Label which part is the reporter on scene and which is a user repost | [ ] Reporter footage and user reposts are labeled |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

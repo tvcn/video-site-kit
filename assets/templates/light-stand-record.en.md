@@ -18,6 +18,12 @@
 | 1 gentle push at full height |  |
 | 1 cable loop / lower before wrap |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Hang 2 sandbags at the tripod base and weigh them against the lamp in 2 checks | Hang 2 sandbags at the tripod base and weigh them against the lamp in 2 checks | 2 bags are logged at the base, with 2 times the lamp weight or more |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

@@ -18,6 +18,12 @@
 | 1 angle comparison at 4K 25p and 60p |  |
 | 1 check each of HDMI and external power |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Record 30 minutes at 4K 25p and note temperature and warning time | Record 30 minutes at 4K 25p and note temperature and warning time | 30 minutes finish with 0 stops, or 1 warning time is logged |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

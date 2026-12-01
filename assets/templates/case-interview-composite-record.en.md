@@ -2,6 +2,12 @@
 
 Use: duplicate once per interview session. Enter permission and withdrawal process first, then seven question blocks. Leave one timecode per sensitive answer and classify edit notes as factual, privacy, agreed or new scope. Leave unknowns blank. This record does not replace local legal advice.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Question block | Question block | Time / main question and evidence target |
+
 ## 1. Project and permission version
 
 | Item | Entry |

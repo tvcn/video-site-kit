@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Record 4K 25p for 30 min, logging temperature or warnings every 5 min | Record 4K 25p for 30 min, logging temperature or warnings every 5 min | The full run completes; if it stops, the stop time and settings are logged |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

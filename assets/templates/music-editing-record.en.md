@@ -18,6 +18,12 @@
 | music ducked 6-10 dB |  |
 | unscored breath 3-4 seconds |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Watch 45 seconds muted and mark 3 action points | Watch 45 seconds muted and mark 3 action points | 3 points marked with 0 beats guessed from the temp track |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

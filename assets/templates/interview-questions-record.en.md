@@ -2,6 +2,12 @@
 
 Use: rewrite questions and confirm consent before recording; log the original question, timecode, action, exact words, pause and follow-up during the session. Duplicate one sheet per interview. Do not enter written sample answers, AI, screenshots or staged action as simultaneous location evidence.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Replace "How did closing feel?" with "What did you do first before opening on the last… | Replace "How did closing feel?" with "What did you do first before opening on the last… | One concrete scene and the first action |
+
 ## Film question and interview conditions
 
 | Item | Entry |

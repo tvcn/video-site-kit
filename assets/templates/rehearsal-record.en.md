@@ -18,6 +18,12 @@
 | 1 joint department walk |  |
 | 3 blockers / 0 takes |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Spend 20 minutes on blocking and tape door, chair and camera at 3 marks | Spend 20 minutes on blocking and tape door, chair and camera at 3 marks | 3 marks with 0 lines in the first 20 minutes |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

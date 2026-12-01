@@ -2,6 +2,12 @@
 
 Use: copy one sheet per project to identify evidence gaps. This is not legal advice. Mark any unclear item as paused. A blank field means unverified. Keep original releases in secure internal storage, never in a public upload.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Item | Item | What to check |
+
 ## 1. Project scope
 
 | Item | Entry |

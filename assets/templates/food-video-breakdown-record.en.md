@@ -18,6 +18,12 @@
 | 1 visible piece of evidence per beat |  |
 | 0 slurp sounds buried by music |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 00:00-00:08 ingredient close-up: noodle cross-section and steam | 00:00-00:08 ingredient close-up: noodle cross-section and steam | 1 cross-section and 1 steam detail visible in 8 seconds |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Build a timeline across glass painting, miniatures, optical compositing, CG | Build a timeline across glass painting, miniatures, optical compositing, CG | [ ] The timeline covers glass painting, miniatures, optical compositing, and CG |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

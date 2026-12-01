@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Format: six-minute wedding film | Format: six-minute wedding film | Do entrance, rings, and vows each have a safe camera? |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

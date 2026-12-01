@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Lock the camera and let the train approach on a diagonal into depth | Lock the camera and let the train approach on a diagonal into depth | [ ] The camera is locked and the train enters on a diagonal into depth |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -18,6 +18,12 @@
 | zebras 95% / 1 skin line |  |
 | 2 reviews with 0 clips |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Place the face at 55-65 IRE on the waveform | Place the face at 55-65 IRE on the waveform | 1 face reading lands at 55-65 IRE with 0 flat white patches |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

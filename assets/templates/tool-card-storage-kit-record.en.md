@@ -2,6 +2,12 @@
 
 > Copy one sheet per check. Record only tickable facts.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write Minimum with one working SSD, one on-set drive, one drive or cloud copy taken away… | Write Minimum with one working SSD, one on-set drive, one drive or cloud copy taken away… | Three rows complete; another person can restate the input |
+
 ## Three-tier condition sheet
 | Tier | Criterion | This run | Pass |
 |---|---|---|---|

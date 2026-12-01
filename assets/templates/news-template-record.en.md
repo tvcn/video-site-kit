@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| What happened: one fact without adjectives | What happened: one fact without adjectives | The three parts answer what happened, why, and what next. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

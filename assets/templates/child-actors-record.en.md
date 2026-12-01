@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Give a concrete task and a time limit: put three things in a bag in thirty seconds | Give a concrete task and a time limit: put three things in a bag in thirty seconds | The child receives a concrete task and time limit, not an emotion direction |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

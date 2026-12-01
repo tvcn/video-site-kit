@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 0:00–0:05 | 0:00–0:05 | Picture: a world already running, no location title. Sound: ambience before music. Job… |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

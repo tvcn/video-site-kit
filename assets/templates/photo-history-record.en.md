@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Giving the invention to one person. The 1839 announcement sits on different lines of… | 1. Giving the invention to one person. The 1839 announcement sits on different lines of… | [ ] From Daguerreotype to Phone: Five Turns in Photography |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -18,6 +18,12 @@
 | add 1/4 at a time, at most 2 layers |  |
 | gel held 2 cm from the lamp |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Label CTO, CTB and ND with 1 name and strength tag each | Label CTO, CTB and ND with 1 name and strength tag each | 3 gel types are told apart by label in 1 check, with 0 guesses by colour |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

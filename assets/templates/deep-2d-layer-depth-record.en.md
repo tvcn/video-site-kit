@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Set far, mid and near offsets to 1:2:4; run a 10-second pan | Set far, mid and near offsets to 1:2:4; run a 10-second pan | 3 speeds differ; foreground travel is 4 times the far layer |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

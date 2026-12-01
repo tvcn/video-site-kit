@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Distribution: the platform did not show it to the right audience. Check publish time… | Distribution: the platform did not show it to the right audience. Check publish time… | [ ] The thumbnail has a person, an action, and contrast |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

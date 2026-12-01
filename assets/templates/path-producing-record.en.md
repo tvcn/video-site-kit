@@ -2,6 +2,12 @@
 
 Use: keep scope, budget, reverse schedule, people, permissions, risks, call sheets, wrap records and review together. Keep one master record per project and duplicate the time-block and wrap sheets for each shoot day. Raise the version when scope or a stop line changes and retain earlier decisions. This template does not replace contracts, permits, insurance, professional legal advice or an on-site safety plan.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Define scope: 90-second main film, 30-second vertical version, one subtitle language and… | Define scope: 90-second main film, 30-second vertical version, one subtitle language and… | Every deliverable has a format, owner, approver and completion signal |
+
 ## Project and version control
 
 | Item | Entry |

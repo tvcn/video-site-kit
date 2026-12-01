@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: One master; every platform version traces back | once with this page's object: One master; every platform version traces back | Vertical is recomposed, not center-cropped; the subject stays whole. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

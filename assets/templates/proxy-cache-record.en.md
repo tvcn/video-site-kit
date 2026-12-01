@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Put proxies and cache on a second SSD | Put proxies and cache on a second SSD | Proxies and cache sit on the second drive and the edit drive still has free space |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

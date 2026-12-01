@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Turn the ending into a choice where both options cost… | once with this page's object: Turn the ending into a choice where both options cost… | The ending is a choice where both options cost something. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

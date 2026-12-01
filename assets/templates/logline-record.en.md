@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write five "who wants what" lines | Write five "who wants what" lines | The sentence has a specific person, a specific want, and a specific obstacle |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

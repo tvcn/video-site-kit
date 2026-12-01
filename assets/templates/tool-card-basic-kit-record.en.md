@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Minimum: one camera with manual exposure, one 24–70mm-equivalent lens, one lav or… | Minimum: one camera with manual exposure, one 24–70mm-equivalent lens, one lav or… | Each of four items maps to one named capability. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

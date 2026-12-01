@@ -18,6 +18,12 @@
 | 2 objects / 1 use each |  |
 | 2 department reads |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Rewrite 1 page as visible and audible facts: who sits where, what is in hand, what is… | Rewrite 1 page as visible and audible facts: who sits where, what is in hand, what is… | 1 page with 0 interior-state sentences |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

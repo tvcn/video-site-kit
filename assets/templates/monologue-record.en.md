@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Place a listener: someone packing, a child with their back turned | Place a listener: someone packing, a child with their back turned | A listener is trapped in frame and their reaction is visible |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -2,6 +2,12 @@
 
 Use: turn one line into shootable, verifiable and recoverable information units. Duplicate it for every main location. Keep a whole, a detail and an action frame for every information unit.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Circle alarm clock, cart, steamer and old scale, plus set up, steam and weigh | Circle alarm clock, cart, steamer and old scale, plus set up, steam and weigh | 4 information units; no generic street coverage yet |
+
 ## Task and narrative information
 
 | Item | Entry |

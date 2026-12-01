@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Place: where do they really work? Why not a meeting room? | Place: where do they really work? Why not a meeting room? | The scene is where they actually work, not an empty meeting room |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

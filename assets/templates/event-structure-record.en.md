@@ -22,6 +22,12 @@
 | 3 questions after 1 muted pass |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Open with 1 busy moment in 3 seconds; subtitle time, place and attendance | Open with 1 busy moment in 3 seconds; subtitle time, place and attendance | Muted first 10 seconds name what the event became |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

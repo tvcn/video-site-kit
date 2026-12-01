@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Rewrite the title as a promise and the body as evidence | Rewrite the title as a promise and the body as evidence | [ ] The title is rewritten as a promise and the body as evidence |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -19,6 +19,12 @@
 | 2 items (filename/duration) |  |
 | 1 colleague redoes in 10 minutes |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Copy the card to 1 SSD the same day and check 1 file count | Copy the card to 1 SSD the same day and check 1 file count | 3 copies finish the same day with matching counts |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

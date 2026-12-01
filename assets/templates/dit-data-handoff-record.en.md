@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: Three copies are not three drives in one bag. | once with this page's object: Three copies are not three drives in one bag. | At least three copies, not in one physical location. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write 1839 medium, exposure, viewing in 1 line; ask for a retelling | Write 1839 medium, exposure, viewing in 1 line; ask for a retelling | The other person retells 1 line and names 1839 |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

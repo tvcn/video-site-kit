@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Place the hard source to the side so the shadow falls on the wall or background | Place the hard source to the side so the shadow falls on the wall or background | The shadow falls on the background or wall and becomes part of the composition |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

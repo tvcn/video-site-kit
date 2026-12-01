@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Archive three things: media, project files, and documentation | Archive three things: media, project files, and documentation | Media, project files, and documentation are all present with matching paths |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

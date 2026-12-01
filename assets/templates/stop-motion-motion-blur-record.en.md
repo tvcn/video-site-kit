@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shoot each pose twice | Shoot each pose twice | Each pose has two exposures and the second moves two to three millimeters |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

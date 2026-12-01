@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Balance exposure and white balance before the LUT | Balance exposure and white balance before the LUT | Before the LUT: exposure is correct and white balance neutral; black level neither lifts… |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

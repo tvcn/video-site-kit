@@ -2,6 +2,12 @@
 
 Use: replace “gets better” with three observable choices under the same pressure, a failed retreat and an explicit cost. Duplicate per arc. The example is original fictional teaching material, not a client review or audience test.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Xiaoman reports a gear noise; Zhou closes the parts box and repairs alone | Xiaoman reports a gear noise; Zhou closes the parts box and repairs alone | Protects "master" face; closed bench, no explanation |
+
 ## Task and conditions
 
 | Item | Entry |

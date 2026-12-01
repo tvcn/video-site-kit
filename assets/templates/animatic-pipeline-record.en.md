@@ -19,6 +19,12 @@
 | 8 in/out pairs |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Record 1 scratch pass at real speed and time 8 lines | Record 1 scratch pass at real speed and time 8 lines | All 8 shot lengths come from 1 pass and can be checked line by line |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

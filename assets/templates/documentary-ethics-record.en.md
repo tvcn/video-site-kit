@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Explain in plain language who will see the film after release | Explain in plain language who will see the film after release | [ ] Release scope and consequences are explained in plain language |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Give each person an action and a goal: find keys, avoid a call, wait for someone | Give each person an action and a goal: find keys, avoid a call, wait for someone | Everyone in frame has an action and a goal; nobody stands empty |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

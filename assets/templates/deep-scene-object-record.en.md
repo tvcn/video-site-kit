@@ -18,6 +18,12 @@
 | 1 action per character |  |
 | 1 change / 1 final position |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Cut 1 explanatory line and choose 1 cup as the centre object | Cut 1 explanatory line and choose 1 cup as the centre object | 1 line cut with 1 object chosen and 0 decorative props |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

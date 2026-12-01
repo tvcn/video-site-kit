@@ -18,6 +18,12 @@
 | 0-frame timecode gap |  |
 | 3 checks in 30 minutes |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Set the recorder to 48 kHz / 24 bit and keep the original WAV | Set the recorder to 48 kHz / 24 bit and keep the original WAV | 2 settings correct with 0 noise reduction or compression on location |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

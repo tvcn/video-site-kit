@@ -2,6 +2,12 @@
 
 Use: duplicate one record per project and turn the article into an auditable sheet. Write “unconfirmed” for unknown values. Evidence, not intentions, thumbnails or verbal promises, closes an item. Add a new version after repair; do not overwrite the original record.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Set shared time | 1. Set shared time | Only 0.5 seconds pass between the end of 03 and start of 04; Lin He does not stand |
+
 ## 1. Record object
 
 | Item | Record |

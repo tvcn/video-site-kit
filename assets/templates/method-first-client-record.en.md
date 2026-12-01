@@ -2,6 +2,12 @@
 
 Use: keep one small film job in a single reviewable record. Duplicate once per project. Leave unknown cells blank and add versions for changes. This is a working checklist, not contract wording, and gives no legal, tax or rights advice.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Scope states 45 seconds, 16:9, 1080p, Chinese captions, 1 scene and 2 rounds | Scope states 45 seconds, 16:9, 1080p, Chinese captions, 1 scene and 2 rounds | Client confirms and 0 vertical recuts or extra voice-overs slip in |
+
 ## 1. Project and discovery
 
 | Item | Record |

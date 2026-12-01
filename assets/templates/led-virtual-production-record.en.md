@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| once with this page's object: The background the actor must see is worth a wall | once with this page's object: The background the actor must see is worth a wall | The wall supplies what the actor must see and the frame edges hold up |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

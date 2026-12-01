@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Only atmosphere: the opening is a wide shot, titles and music, and nobody wants anything… | Only atmosphere: the opening is a wide shot, titles and music, and nobody wants anything… | The film starts where the character is already doing something. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

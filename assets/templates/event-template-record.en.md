@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Result: what happened by the end? One sentence | Result: what happened by the end? One sentence | The opening gives the result, not an emcee walking on. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

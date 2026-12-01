@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Days 1–2: Set scope : Write who wants what and what blocks them. List three things you… | Days 1–2: Set scope : Write who wants what and what blocks them. List three things you… | The film runs three to eight minutes and has one clear change |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

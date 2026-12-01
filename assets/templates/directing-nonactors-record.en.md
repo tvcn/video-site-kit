@@ -2,6 +2,12 @@
 
 Use: place informed consent, safety limits, action task, rehearsal, clip status and editorial meaning in one record. Duplicate per main sequence. The example is original fictional teaching material, not legal or safety advice.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Explain platform, visible area, stop word "stop" and withdrawal window; both repeat them… | Explain platform, visible area, stop word "stop" and withdrawal window; both repeat them… | Scope is checkable, not assumed from "okay" |
+
 ## Participant and use
 
 | Item | Entry |

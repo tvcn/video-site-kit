@@ -18,6 +18,12 @@
 | 1 wind passage with no windscreen |  |
 | 2 cards / swap 1 mid-take |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Record 1 quiet line with peaks near −12 dB | Record 1 quiet line with peaks near −12 dB | Peaks sit near −12 dB and noise is audible but under the line |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

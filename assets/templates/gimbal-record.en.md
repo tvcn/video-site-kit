@@ -18,6 +18,12 @@
 | walk 10 metres |  |
 | 1 clip before and 1 after |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Count 3 items, lens, matte box and cables, into the load and level all 3 axes in 2 passes | Count 3 items, lens, matte box and cables, into the load and level all 3 axes in 2 passes | 0 axes drift to a side when released |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

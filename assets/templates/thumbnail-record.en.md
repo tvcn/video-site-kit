@@ -2,6 +2,12 @@
 
 Use: complete one copy per candidate. Record the promise, rights and current publication specification first; calculate proof and crops second; preserve actual test words last. Leave results blank when no test occurred.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Scale the master to 200 wide: 200÷1280=0.15625 | Scale the master to 200 wide: 200÷1280=0.15625 | Proof is 200×112.5 pixels with 1 line recording the rounding rule |
+
 ## Project and publication conditions
 
 | Item | Entry |

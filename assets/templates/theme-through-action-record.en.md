@@ -18,6 +18,12 @@
 | 2 actions x 2 repeats |  |
 | 3 viewers read theme |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write 1 theme sentence the character will never say | Write 1 theme sentence the character will never say | 1 theme sentence spoken by 0 characters in the film |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

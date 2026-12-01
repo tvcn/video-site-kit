@@ -18,6 +18,12 @@
 | 3 names / 3 sound cues |  |
 | 3 department reads |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Open every scene with interior or exterior, location and time in continuous numbering | Open every scene with interior or exterior, location and time in continuous numbering | 3 scenes with 3 fields each and 0 missing items |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

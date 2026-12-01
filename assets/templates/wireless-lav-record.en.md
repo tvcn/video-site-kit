@@ -18,6 +18,12 @@
 | 2 audio tracks |  |
 | 1 full lap / 30-second listen |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Scan frequencies before roll and pick 1 clean channel | Scan frequencies before roll and pick 1 clean channel | 1 channel selected with 0 collisions with other wireless gear |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

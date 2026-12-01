@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| On first appearance, state what it owes the main line: a favor, a message, leverage | On first appearance, state what it owes the main line: a favor, a message, leverage | The subplot states its debt to the main line on first appearance |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

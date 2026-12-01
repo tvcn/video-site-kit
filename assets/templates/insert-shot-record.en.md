@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| List three filmable details per scene: fingers, cup rim, door gap | List three filmable details per scene: fingers, cup rim, door gap | The insert carries a specific piece of information, not just beauty |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

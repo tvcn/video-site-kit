@@ -2,6 +2,12 @@
 
 Evaluate every candidate picture cut as a hard cut first. Choose one sound bridge only when a describable place, emotion or information problem remains.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| First hard cut A to B at 12:00 with A's last line ending at 10:18 | First hard cut A to B at 12:00 with A's last line ending at 10:18 | Picture works but B's space arrives 24 frames late |
+
 ## Project and sequence conditions
 
 | Item | Entry |

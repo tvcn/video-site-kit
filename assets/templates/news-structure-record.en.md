@@ -18,6 +18,12 @@
 | 1 viewer question per beat |  |
 | 1 uncertainty label where needed |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 0-5 seconds: scene footage or sound, not an anchor intro | 0-5 seconds: scene footage or sound, not an anchor intro | 1 piece of scene sound and picture in 5 seconds with 0 anchor lines |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

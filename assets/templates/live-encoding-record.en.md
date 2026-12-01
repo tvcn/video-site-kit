@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Measure upload speed; 1.5 times the target bitrate is the safe margin | Measure upload speed; 1.5 times the target bitrate is the safe margin | Uplink is at least 1.5 times the target bitrate and the margin is recorded |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

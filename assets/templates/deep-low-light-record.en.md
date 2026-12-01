@@ -18,6 +18,12 @@
 | 1/50 walking / 1/40 static |  |
 | 4-point 10-second test |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Set the base on a waveform: keep highlight detail and allow shadows at 10-20 IRE | Set the base on a waveform: keep highlight detail and allow shadows at 10-20 IRE | 2 readings at 10-20 IRE with 0 clipped-highlight errors |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

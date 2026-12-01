@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Strike the three most expensive scenes: crowd, night exterior, vehicles | Strike the three most expensive scenes: crowd, night exterior, vehicles | The three costliest scenes are gone and the script stands without them |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

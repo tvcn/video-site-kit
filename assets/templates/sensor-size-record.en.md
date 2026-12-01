@@ -18,6 +18,12 @@
 | 3 matched frames |  |
 | 80 percent coverage |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Mount the same 50mm lens on M4/3, S35 and full-frame bodies | Mount the same 50mm lens on M4/3, S35 and full-frame bodies | 1 lens on 3 bodies with 0 adapter effects counted in the test |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

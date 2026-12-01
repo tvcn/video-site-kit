@@ -2,6 +2,12 @@
 
 Use: turn one product claim into a filmable, editable and acceptable six-shot chain. Duplicate once per setup. Leave unknown fields blank and separate assumptions from measurements.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Review the claim | 1. Review the claim | A timer can support 90 seconds; 92°C needs separate temperature evidence |
+
 ## 1. Project and delivery conditions
 
 | Item | Entry |

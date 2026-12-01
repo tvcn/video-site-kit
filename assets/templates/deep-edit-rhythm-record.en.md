@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| List and fix 3 rough cuts per scene; try 1 hard-cut version | List and fix 3 rough cuts per scene; try 1 hard-cut version | 3 joins per scene are nameable; none bites |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

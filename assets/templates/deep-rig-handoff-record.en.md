@@ -2,6 +2,12 @@
 
 > Copy one sheet per exercise. Record observable facts only; every conclusion must be checkable from ticks and playback.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Rotate shoulder, elbow and knee to limits; capture 1 frame each | Rotate shoulder, elbow and knee to limits; capture 1 frame each | 3 extreme frames keep their silhouettes; collapse is locatable |
+
 ## Condition sheet
 | Input or condition | Where to confirm | Not applicable / common error | This run |
 |---|---|---|---|

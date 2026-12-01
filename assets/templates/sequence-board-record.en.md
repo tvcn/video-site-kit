@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Draw three panels: what to show first, what to hide, what to reveal last | Draw three panels: what to show first, what to hide, what to reveal last | The first three panels show what is shown, hidden, and revealed last |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

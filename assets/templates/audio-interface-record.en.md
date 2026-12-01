@@ -19,6 +19,12 @@
 | 2 input channels |  |
 | 1 high-draw condenser for 5 minutes |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Connect 1 dynamic mic, set gain to 70%, record 30 seconds of silence | Connect 1 dynamic mic, set gain to 70%, record 30 seconds of silence | The 30-second sample exists and replays in 2 passes |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

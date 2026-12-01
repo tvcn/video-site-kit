@@ -2,6 +2,12 @@
 
 Use one copy per project or scene. Log permission and matched recording first, then track each ambience passage through cuts, transition jobs and used ranges. Unknown or unapproved items must be marked; a blank field never means cleared for use.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 40 seconds × 24 fps = 960 frames; list dialogue gaps, the office-to-corridor cut and the… | 40 seconds × 24 fps = 960 frames; list dialogue gaps, the office-to-corridor cut and the… | Separate positions needing continuity from positions needing a space change |
+
 ## Project and permission
 
 | Item | Entry |

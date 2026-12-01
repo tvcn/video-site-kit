@@ -2,6 +2,12 @@
 
 Use: keep character relationship, information gap, timing, vertical shots and viewing feedback separate. Copy one sheet per two-person, single-location scene and per new version. Write unconfirmed for unknowns; never record a designed duration as actual footage length.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 0–3 seconds: B holds the key; A reaches and is blocked. A says Key. | 0–3 seconds: B holds the key; A reaches and is blocked. A says Key. | Want and blocker are visible, 3 seconds |
+
 ## Project and task
 
 | Item | Entry |

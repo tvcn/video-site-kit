@@ -18,6 +18,12 @@
 | 1 scene / 2 visible things |  |
 | 1 reader / matched scale |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write 3 columns: want, cost of failure, price willing to pay | Write 3 columns: want, cost of failure, price willing to pay | 3 columns with 1 item each and 0 empty |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

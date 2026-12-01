@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write one origin line per prop: who bought it, how long they kept it, why it stayed | Write one origin line per prop: who bought it, how long they kept it, why it stayed | Every prop left in frame has an origin line you can say aloud |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

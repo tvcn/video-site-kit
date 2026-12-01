@@ -2,6 +2,12 @@
 
 Use: move one 3D shot from blockout to final output while recording versions, five stage handoffs, dependencies, fixes and retests. Duplicate one sheet per shot. Never overwrite an approved record; save changes as a new version. Keep targets and observed results in separate fields.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Lock the range | 1. Lock the range | 4 seconds × 24 fps |
+
 ## Shot and delivery conditions
 
 | Item | Entry |

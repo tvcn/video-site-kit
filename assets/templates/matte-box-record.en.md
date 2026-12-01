@@ -18,6 +18,12 @@
 | 1 polarizer in 2 passes / 2 NDs in 2 passes |  |
 | critical filter count and focal length |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Shoot black velvet in backlight at the shooting aperture | Shoot black velvet in backlight at the shooting aperture | 1 bright edge outside the frame is logged in 2 frames, or 0 edges |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

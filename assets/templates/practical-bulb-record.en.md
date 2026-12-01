@@ -18,6 +18,12 @@
 | 3200K within 0.5 stop of the key |  |
 | 100 percent to 10 percent in 5 steps / 10 seconds |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Set the bulb to 3200K and compare with the key using 1 grey card frame | Set the bulb to 3200K and compare with the key using 1 grey card frame | The gap is within 0.5 stop in 1 check, not two different spaces |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

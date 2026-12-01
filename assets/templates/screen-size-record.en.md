@@ -2,6 +2,12 @@
 
 Use: record inputs, formulas, results and target-device captures. PPI is pixel density only; angle calculations do not judge picture quality. Normalize lengths to cm or px and use radians for trigonometry.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| A: `√337≈18.3576`; calculate physical dimensions | A: `√337≈18.3576`; calculate physical dimensions | About 121.8 cm wide and 68.5 cm high |
+
 ## Delivery and device inputs
 
 | Field | Device A | Device B | Device C |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Keep the practical visibly on but dim it to 20 or 30 percent | Keep the practical visibly on but dim it to 20 or 30 percent | The practical is visibly on without clipping into a white block |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

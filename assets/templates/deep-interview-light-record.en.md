@@ -18,6 +18,12 @@
 | face 1.5-2 stops up |  |
 | 3 catchlight checks |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Set the key at 30-45 degrees side-front and turn the subject slightly toward the light | Set the key at 30-45 degrees side-front and turn the subject slightly toward the light | 2 cameras each show 1 stable catchlight |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

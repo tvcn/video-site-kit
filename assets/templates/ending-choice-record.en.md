@@ -18,6 +18,12 @@
 | A/B differ by 10 seconds |  |
 | 3 viewers, 1 pass each |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Make the last shot the action after the choice: put the keys down | Make the last shot the action after the choice: put the keys down | 1 action with 0 explanatory voice-over |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

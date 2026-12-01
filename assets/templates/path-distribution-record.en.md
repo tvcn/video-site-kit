@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Step 1: Master : The master never changes; every platform cut derives from it. Name it… | Step 1: Master : The master never changes; every platform cut derives from it. Name it… | One master; platform cuts trace back. |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

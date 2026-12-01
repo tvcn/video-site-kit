@@ -19,6 +19,12 @@
 | 1 phone reference take |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write 1 line of intent: not open the door, but check if anyone is inside | Write 1 line of intent: not open the door, but check if anyone is inside | 1 second before the door opens a viewer can name the intent |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

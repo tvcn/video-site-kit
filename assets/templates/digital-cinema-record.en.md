@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Check whether the projector is DCI 2K or 4K | Check whether the projector is DCI 2K or 4K | [ ] Projection resolution is identified as DCI 2K or 4K |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

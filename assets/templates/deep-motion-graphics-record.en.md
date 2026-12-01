@@ -19,6 +19,12 @@
 | 5 viewers, 1 muted pass |  |
 
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write 3 levels: 40 percent first, 18 percent second, 2 minutes third | Write 3 levels: 40 percent first, 18 percent second, 2 minutes third | 3 levels each take 1 line and read in order in 1 muted pass |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

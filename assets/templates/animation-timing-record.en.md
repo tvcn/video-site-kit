@@ -2,6 +2,12 @@
 
 Use: duplicate this sheet for one action or timing A/B test. Write the weight and force hypothesis first, then enter frames and displacement. Change only one variable per revision.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1. Count frames | 1. Count frames | 2 seconds × 24 fps |
+
 ## Project and timing conditions
 
 | Item | Entry |

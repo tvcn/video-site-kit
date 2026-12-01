@@ -2,6 +2,12 @@
 
 Use: rewrite questions and choose cameras before the session; record original questions, action, context, consent scope and pickups during recording. Duplicate one sheet per session. Do not log AI imagery, screenshots or staged action as simultaneous location material.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| The blank template is linked below. If one answer is split across several shots, identify… | The blank template is linked below. If one answer is split across several shots, identify… | The blank template is linked below. If one answer is split across several shots, identify… |
+
 ## Interview conditions
 
 | Item | Entry |

@@ -18,6 +18,12 @@
 | 1 obstacle / 2 attempts |  |
 | 4 environment sounds |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Cut 8 narration lines to 0 and write 1 filmable want | Cut 8 narration lines to 0 and write 1 filmable want | 1 filmable goal with 0 explanatory lines |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

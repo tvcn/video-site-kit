@@ -18,6 +18,12 @@
 | within 5 cm |  |
 | at least 8 passes |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Mark 3 distances on the floor: 1 metre, 1.5 metres and 2 metres | Mark 3 distances on the floor: 1 metre, 1.5 metres and 2 metres | 3 distances have clear, checkable marks |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

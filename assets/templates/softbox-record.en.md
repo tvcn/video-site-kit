@@ -18,6 +18,12 @@
 | 1 larger-box frame / 2 seconds near the edge |  |
 | 1 boundary record of max box size |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Box at 1.5 metres with fixed power, shoot 1 frame | Box at 1.5 metres with fixed power, shoot 1 frame | 1 baseline sample with a harder shadow edge and small eye light |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

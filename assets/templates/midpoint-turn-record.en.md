@@ -18,6 +18,12 @@
 | 3 new actions |  |
 | 1 silent review / 1 cause chain |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Write 1 goal line on A4 and keep it identical across the midpoint | Write 1 goal line on A4 and keep it identical across the midpoint | 1 goal line with 0 changes across 2 copies |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

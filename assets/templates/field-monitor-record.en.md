@@ -18,6 +18,12 @@
 | 1 grey card / 1 LUT |  |
 | waveform takes priority |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Outdoors set brightness to 800 nits and fit 1 hood | Outdoors set brightness to 800 nits and fit 1 hood | The screen is readable and 5% vs 10% black stays distinct |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

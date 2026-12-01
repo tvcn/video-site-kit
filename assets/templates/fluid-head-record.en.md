@@ -18,6 +18,12 @@
 | dynamic balance / 2 damping controls |  |
 | 1 damping-settings record |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Fit 3 items, lens, matte box and monitor; confirm load and balance point | Fit 3 items, lens, matte box and monitor; confirm load and balance point | Under full weight the head drops 0 times when released |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

@@ -18,6 +18,12 @@
 | 0.3 seconds of breath |  |
 | 2 viewers, 1 pass each |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Cut the 40-second scene into 4 segments, each carrying 1 idea | Cut the 40-second scene into 4 segments, each carrying 1 idea | 4 segments with 1 idea each and 0 repeated lines |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

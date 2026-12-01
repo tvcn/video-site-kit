@@ -18,6 +18,12 @@
 | 1 use action per space, end at the table |  |
 | area and title from text |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Draw 1 route and walk it once in real living order | Draw 1 route and walk it once in real living order | After 1 viewing the viewer repeats 5 spaces in order, not by room number |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

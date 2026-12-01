@@ -2,6 +2,12 @@
 
 Use: duplicate for one scene. Record the original noise and change one variable per test. Pick up or rewrite unintelligible key words; do not hide them in post.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Speak normally in the open, then raise an arm | Speak normally in the open, then raise an arm | Constant rush plus extra rub |
+
 ## Scene and signal path
 
 | Item | Entry |

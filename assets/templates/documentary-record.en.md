@@ -2,6 +2,12 @@
 
 Use: complete one copy for each shooting round or edit review. Confirm consent and the change hypothesis first, then record daily facts, footage evidence and acceptance. A blank field is not a pass.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| "Build an evidence chain from person, deadline, obstacle and visible change; obtain… | "Build an evidence chain from person, deadline, obstacle and visible change; obtain… | "Build an evidence chain from person, deadline, obstacle and visible change; obtain… |
+
 ## Project and version conditions
 
 | Item | Entry |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Photograph the table, hands, and wardrobe before the take, noting the cup handle direction | Photograph the table, hands, and wardrobe before the take, noting the cup handle direction | Cup handle, collar, and table objects face the same way across cuts |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

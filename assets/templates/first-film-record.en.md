@@ -2,6 +2,12 @@
 
 Use: keep one copy per film to record the seven-day plan, eight panels, clips, backups and acceptance. Duplicate and complete it. Entries marked example explain the format and are not measured records.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Story line: before leaving, the roommate cannot find the keys and finally picks them up… | Story line: before leaving, the roommate cannot find the keys and finally picks them up… | A clear character, obstacle and ending action |
+
 ## Project conditions
 
 | Item | Entry |

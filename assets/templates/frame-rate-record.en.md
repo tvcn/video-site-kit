@@ -18,6 +18,12 @@
 | shutter 1/100 |  |
 | 2 reviews / 1 two-second beat |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Set the project timeline to 25p and label footage at the same rate | Set the project timeline to 25p and label footage at the same rate | 2 frame rates match with 0 mismatches in the timeline |
+
 ## Step log
 
 | Step | Action | Observation | Pass |

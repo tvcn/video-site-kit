@@ -2,6 +2,12 @@
 
 Use: keep audience position, subject size, camera distance, focal length and perspective in one record instead of logging lens specifications alone. Copy one for each important two-shot or shot-size change. Examples are not equipment tests.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Record common conditions: 36 mm sensor width, same performer, same eye plane | Record common conditions: 36 mm sensor width, same performer, same eye plane | Both setups can use the same geometric model |
+
 ## Task and viewing position
 
 | Item | Entry |

@@ -9,6 +9,12 @@
 | Field conditions | Field practice |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| Check the font license for commercial use. Display and body fonts are licensed… | Check the font license for commercial use. Display and body fonts are licensed… | The static version reads at phone width and the longest line stays in frame |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

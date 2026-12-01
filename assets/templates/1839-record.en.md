@@ -9,6 +9,12 @@
 | Field conditions | On set |  |
 | Source boundary | Source block and original links |  |
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| 1839: Photography Becomes a Reproducible Image | 1839: Photography Becomes a Reproducible Image | [ ] 1839: Photography Becomes a Reproducible Image |
+
 ## Step log
 | Step | Action | Observation | Pass |
 |---|---|---|---|

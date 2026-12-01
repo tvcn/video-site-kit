@@ -2,6 +2,12 @@
 
 Use: complete one sheet for each structural rough-cut round. Write the one-sentence story first, compare versions second, and keep every deletion or trim traceable to source timecodes.
 
+## Filled example (from this page worked example, not client data)
+
+| Condition | Action | Pass signal |
+|---|---|---|
+| The 80-second to 57-second example below is fictional teaching material for version… | The 80-second to 57-second example below is fictional teaching material for version… | The 80-second to 57-second example below is fictional teaching material for version… |
+
 ## Version conditions
 
 | Item | Entry |
