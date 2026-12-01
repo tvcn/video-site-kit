@@ -29,6 +29,8 @@ runPy('generator/audits/workflow-image-audit.py');
 runPy('generator/audits/exercise-specificity-audit.py');
 // V4: every work-record template carries a sourced filled example row.
 runPy('generator/audits/template-delivery-audit.py');
+// V5: clip labs carry bilingual contact sheets and A/B frames, marked as diagrams.
+runPy('generator/audits/sample-media-audit.py');
 
 for (const site of sites) {
   run('generator/build-site.mjs', [`--site=${site}`]);

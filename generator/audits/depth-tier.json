@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T10:59:14+08:00",
+    "generated_at": "2026-12-01T11:08:35+08:00",
     "mode": "fail",
     "files": 1020,
     "pairs": 510,
@@ -7445,9 +7445,9 @@
         "| 1 | 0:00–0:10 | Picture: an action already in progress: hands, door, rain, tool",
         "| 2 | 0:10–0:30 | Picture: person and place; three facts: where, with whom, what for"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 5,
       "generic_caption_tail": false,
       "template_links": 1,
       "template_check": {
@@ -8002,9 +8002,9 @@
         "| 1 | 0:00–0:08 | Picture: the person is already speaking; first line is an answer/conflict",
         "| 2 | 0:08–0:25 | Picture: the person works/walks/operates; interview continues"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 5,
       "generic_caption_tail": false,
       "template_links": 1,
       "template_check": {
@@ -8233,9 +8233,9 @@
         "| 1 | 0:00–0:10 | Picture: intro gives one visual motif, no plot",
         "| 2 | 0:10–0:30 | Picture: verse gives space and relationships; camera can slow"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 5,
       "generic_caption_tail": false,
       "template_links": 1,
       "template_check": {
@@ -8474,9 +8474,9 @@
         "| 1 | 0:00–0:03 | Picture: the problem happens, fumbling or one failed action",
         "| 2 | 0:03–0:08 | Picture: the old fix fails, reaction; product still absent"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 5,
       "generic_caption_tail": false,
       "template_links": 1,
       "template_check": {
@@ -8940,9 +8940,9 @@
         "| 1 | 0:00–0:03 | Picture: the person is already speaking; first line is the claim",
         "| 2 | 0:03–0:10 | Picture: medium, frontal; hands in frame"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 5,
       "generic_caption_tail": false,
       "template_links": 1,
       "template_check": {
@@ -9133,9 +9133,9 @@
         "| 1 | 0:00–0:03 | Picture: an action already happening: running, opening a door, boarding",
         "| 2 | 0:03–0:10 | Picture: place in three facts: where, with whom, what for"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 3,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 5,
       "generic_caption_tail": false,
       "template_links": 1,
       "template_check": {
@@ -9981,9 +9981,9 @@
         "| 1 | 0:00–0:10 ｜画面：一个正在进行的动作：手、门、雨、工具。",
         "| 2 | 0:10–0:30 ｜画面：人物和地点；"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
       "template_check": {
@@ -10539,9 +10539,9 @@
         "| 1 | 0:00–0:08 ｜画面：人物已经在说，第一句就是答案/冲突。",
         "| 2 | 0:08–0:25 ｜画面：人物在工作/走路/操作，采访声继续。"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
       "template_check": {
@@ -10771,9 +10771,9 @@
         "| 1 | 0:00–0:10 ｜画面：前奏给一个视觉母题，不解释剧情。",
         "| 2 | 0:10–0:30 ｜画面：主歌给空间和人物关系；"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
       "template_check": {
@@ -11013,9 +11013,9 @@
         "| 1 | 0:00–0:03 ｜画面：问题正在发生，手忙脚乱或一次失败动作。",
         "| 2 | 0:03–0:08 ｜画面：旧办法失败，人物反应；"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
       "template_check": {
@@ -11482,9 +11482,9 @@
         "| 1 | 0:00–0:03 ｜画面：人物已经在说，第一句就是结论。",
         "| 2 | 0:03–0:10 ｜画面：中景，人物正面；"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
       "template_check": {
@@ -11679,9 +11679,9 @@
         "| 1 | 0:00–0:03 ｜画面：一个正在发生的动作：跑、开门、上车。",
         "| 2 | 0:03–0:10 ｜画面：地点三信息：在哪、和谁、做什么。"
       ],
-      "figures": 1,
-      "captions": 3,
-      "observable_captions": 0,
+      "figures": 3,
+      "captions": 5,
+      "observable_captions": 1,
       "generic_caption_tail": false,
       "template_links": 1,
       "template_check": {

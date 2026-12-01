@@ -11174,15 +11174,19 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2435,
-      "words_en": 1433,
+      "words_zh": 2516,
+      "words_en": 1481,
       "tables_zh": 4,
       "tables_en": 3,
       "media_ids_zh": [
-        "documentary-breakdown-core"
+        "documentary-breakdown-core",
+        "clip-lab-documentary-breakdown",
+        "ab-documentary-breakdown"
       ],
       "media_ids_en": [
-        "documentary-breakdown-core"
+        "documentary-breakdown-core",
+        "clip-lab-documentary-breakdown",
+        "ab-documentary-breakdown"
       ],
       "files": {
         "zh": "formats/zh/documentary-breakdown.md",
@@ -11471,15 +11475,19 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2750,
-      "words_en": 1638,
+      "words_zh": 2831,
+      "words_en": 1686,
       "tables_zh": 5,
       "tables_en": 4,
       "media_ids_zh": [
-        "interview-breakdown-core"
+        "interview-breakdown-core",
+        "clip-lab-interview-breakdown",
+        "ab-interview-breakdown"
       ],
       "media_ids_en": [
-        "interview-breakdown-core"
+        "interview-breakdown-core",
+        "clip-lab-interview-breakdown",
+        "ab-interview-breakdown"
       ],
       "files": {
         "zh": "formats/zh/interview-breakdown.md",
@@ -11636,15 +11644,19 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2464,
-      "words_en": 1478,
+      "words_zh": 2545,
+      "words_en": 1526,
       "tables_zh": 5,
       "tables_en": 4,
       "media_ids_zh": [
-        "music-video-breakdown-core"
+        "music-video-breakdown-core",
+        "clip-lab-music-video-breakdown",
+        "ab-music-video-breakdown"
       ],
       "media_ids_en": [
-        "music-video-breakdown-core"
+        "music-video-breakdown-core",
+        "clip-lab-music-video-breakdown",
+        "ab-music-video-breakdown"
       ],
       "files": {
         "zh": "formats/zh/music-video-breakdown.md",
@@ -11768,15 +11780,19 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2488,
-      "words_en": 1444,
+      "words_zh": 2569,
+      "words_en": 1492,
       "tables_zh": 4,
       "tables_en": 3,
       "media_ids_zh": [
-        "product-ad-breakdown-core"
+        "product-ad-breakdown-core",
+        "clip-lab-product-ad-breakdown",
+        "ab-product-ad-breakdown"
       ],
       "media_ids_en": [
-        "product-ad-breakdown-core"
+        "product-ad-breakdown-core",
+        "clip-lab-product-ad-breakdown",
+        "ab-product-ad-breakdown"
       ],
       "files": {
         "zh": "formats/zh/product-ad-breakdown.md",
@@ -12098,15 +12114,19 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2324,
-      "words_en": 1409,
+      "words_zh": 2405,
+      "words_en": 1457,
       "tables_zh": 4,
       "tables_en": 3,
       "media_ids_zh": [
-        "talking-head-breakdown-core"
+        "talking-head-breakdown-core",
+        "clip-lab-talking-head-breakdown",
+        "ab-talking-head-breakdown"
       ],
       "media_ids_en": [
-        "talking-head-breakdown-core"
+        "talking-head-breakdown-core",
+        "clip-lab-talking-head-breakdown",
+        "ab-talking-head-breakdown"
       ],
       "files": {
         "zh": "formats/zh/talking-head-breakdown.md",
@@ -12230,15 +12250,19 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2459,
-      "words_en": 1519,
+      "words_zh": 2540,
+      "words_en": 1567,
       "tables_zh": 5,
       "tables_en": 4,
       "media_ids_zh": [
-        "vlog-breakdown-core"
+        "vlog-breakdown-core",
+        "clip-lab-vlog-breakdown",
+        "ab-vlog-breakdown"
       ],
       "media_ids_en": [
-        "vlog-breakdown-core"
+        "vlog-breakdown-core",
+        "clip-lab-vlog-breakdown",
+        "ab-vlog-breakdown"
       ],
       "files": {
         "zh": "formats/zh/vlog-breakdown.md",

@@ -156,6 +156,138 @@
       }
     },
     {
+      "id": "ab-documentary-breakdown",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/ab-documentary-breakdown-en-en.svg",
+        "zh": "assets/notes/ab-documentary-breakdown-zh.svg"
+      },
+      "sha256": {
+        "en": "a3e4011d6df99685bfaae2e6226c977ae03559e50c50fac6f4a6072bd7dce5c5",
+        "zh": "5b7c80f355753a7cff118dd7f58caf32324bca27fe97a04dfe2f0c5a34489adf"
+      }
+    },
+    {
+      "id": "ab-interview-breakdown",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/ab-interview-breakdown-en-en.svg",
+        "zh": "assets/notes/ab-interview-breakdown-zh.svg"
+      },
+      "sha256": {
+        "en": "45422268e92736a79835d6aba31f1c1fa36c800dca3f0e94e1222f3b485ce512",
+        "zh": "42e9d2305f9ff6f25bc1c2920ae9361804d76b1a540a205f6e67c456ab07d4dc"
+      }
+    },
+    {
+      "id": "ab-music-video-breakdown",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/ab-music-video-breakdown-en-en.svg",
+        "zh": "assets/notes/ab-music-video-breakdown-zh.svg"
+      },
+      "sha256": {
+        "en": "859cf9fa2a3f5a6d49d57945f3f7fbb9cc6968b08809bb899ed7fb538bb465fa",
+        "zh": "fff3f4956bb441b5302a335839c602745f59a2267996e961886e354f31079a97"
+      }
+    },
+    {
+      "id": "ab-product-ad-breakdown",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/ab-product-ad-breakdown-en-en.svg",
+        "zh": "assets/notes/ab-product-ad-breakdown-zh.svg"
+      },
+      "sha256": {
+        "en": "c38a6f6bc0326bb1aadc4983acdb89eaea56066807585d46cf348898d816fca9",
+        "zh": "b58af446e14e2c1e20458e46fc5554cabbcf88a8c636b7e42fa17ab79a3c21fa"
+      }
+    },
+    {
+      "id": "ab-talking-head-breakdown",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/ab-talking-head-breakdown-en-en.svg",
+        "zh": "assets/notes/ab-talking-head-breakdown-zh.svg"
+      },
+      "sha256": {
+        "en": "76d0041bd1e3064949322939b1a97d21afee03f9238c5a50bfe1dc8fe67563ae",
+        "zh": "5c473903256611970e474ebdbf69c8eca8ace6375589c89b44de627d11cfae49"
+      }
+    },
+    {
+      "id": "ab-vlog-breakdown",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/ab-vlog-breakdown-en-en.svg",
+        "zh": "assets/notes/ab-vlog-breakdown-zh.svg"
+      },
+      "sha256": {
+        "en": "4f246009ec5cd1f0d99ebc44fb416abad837697510d2674475e4348f8693a94f",
+        "zh": "580e954c55ec5eadeda9d4e2aa5c4cc2c8fca6381d07fd7ae949a141ad60a8c6"
+      }
+    },
+    {
       "id": "accessibility-caption-core",
       "kind": "original-diagram",
       "creator": "TVCN",
@@ -2309,6 +2441,138 @@
       "sha256": {
         "en": "a69cbbecbc0f654715f824456cb92027931b484daea75c0fc2983caae46861dd",
         "zh": "f39e6c724f42baba30e805c947feb46df48bd8662d678a4a22efaae6669eecba"
+      }
+    },
+    {
+      "id": "clip-lab-documentary-breakdown",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/clip-lab-documentary-breakdown-en-en.svg",
+        "zh": "assets/notes/clip-lab-documentary-breakdown-zh.svg"
+      },
+      "sha256": {
+        "en": "e7fe0a4dff1a0948f483855edd228e907e447389ea4ff0a5e70c5f97b8738d7a",
+        "zh": "5f47ad38a01035ddcc04ae0f9970d4ad64070ed460184ac0dbf87c6e35a6f996"
+      }
+    },
+    {
+      "id": "clip-lab-interview-breakdown",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/clip-lab-interview-breakdown-en-en.svg",
+        "zh": "assets/notes/clip-lab-interview-breakdown-zh.svg"
+      },
+      "sha256": {
+        "en": "e42d7ecda7353f0fb4cc26ca449c271e8d430b28f82ef258a14f33c58910b80f",
+        "zh": "97a87d0e167d5d24d13c5dd4df41216b0ca14e43800cb951a6d392b5ea0c3dc9"
+      }
+    },
+    {
+      "id": "clip-lab-music-video-breakdown",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/clip-lab-music-video-breakdown-en-en.svg",
+        "zh": "assets/notes/clip-lab-music-video-breakdown-zh.svg"
+      },
+      "sha256": {
+        "en": "3345a23899ec3bb96b978723d5643438ceb42ef07df04157b37d7b0486725c42",
+        "zh": "701262504e18a32e53f8b323a6d893d49173afd43edd1ba328d380db9658951e"
+      }
+    },
+    {
+      "id": "clip-lab-product-ad-breakdown",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/clip-lab-product-ad-breakdown-en-en.svg",
+        "zh": "assets/notes/clip-lab-product-ad-breakdown-zh.svg"
+      },
+      "sha256": {
+        "en": "24c3027afa944ec34e4588b33685e3b93fcfcbd21bf7b85d08fd94ad1f86ad48",
+        "zh": "ef12af41f9471d255752b7761846a5707f56602e621a3fe0e439da3b9d23b9e3"
+      }
+    },
+    {
+      "id": "clip-lab-talking-head-breakdown",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/clip-lab-talking-head-breakdown-en-en.svg",
+        "zh": "assets/notes/clip-lab-talking-head-breakdown-zh.svg"
+      },
+      "sha256": {
+        "en": "2105a839ed3594da5b386020cb5ae0f21afef3edba697956f475965302a87c3b",
+        "zh": "2ffa6a51b8d9283bce5970b47c8b7de156e307e6423ba35e76b9f21e2c45485f"
+      }
+    },
+    {
+      "id": "clip-lab-vlog-breakdown",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/clip-lab-vlog-breakdown-en-en.svg",
+        "zh": "assets/notes/clip-lab-vlog-breakdown-zh.svg"
+      },
+      "sha256": {
+        "en": "89112970a712d6e49889e03b0044b010145fc9d3fd6156f06b078b6e88d8960c",
+        "zh": "b073ed16d37dbeca2ce2ba78b5b65b18c5b3838c94ffe4382c80902e8f29d364"
       }
     },
     {
