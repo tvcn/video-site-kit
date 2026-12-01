@@ -2208,10 +2208,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3051,
-      "words_en": 1879,
-      "tables_zh": 4,
-      "tables_en": 4,
+      "words_zh": 3323,
+      "words_en": 2043,
+      "tables_zh": 5,
+      "tables_en": 5,
       "media_ids_zh": [
         "brand-film-core",
         "product-ad-core"
@@ -2488,10 +2488,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 3255,
-      "words_en": 1861,
-      "tables_zh": 4,
-      "tables_en": 4,
+      "words_zh": 3528,
+      "words_en": 2023,
+      "tables_zh": 5,
+      "tables_en": 5,
       "media_ids_zh": [
         "documentary-core",
         "documentary-ethics-core"
@@ -2589,10 +2589,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2501,
-      "words_en": 1624,
-      "tables_zh": 4,
-      "tables_en": 4,
+      "words_zh": 2779,
+      "words_en": 1792,
+      "tables_zh": 5,
+      "tables_en": 5,
       "media_ids_zh": [
         "fashion-beauty-video-breakdown-core",
         "fashion-beauty-video-structure-core"
@@ -2624,10 +2624,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2428,
-      "words_en": 1592,
-      "tables_zh": 4,
-      "tables_en": 4,
+      "words_zh": 2706,
+      "words_en": 1760,
+      "tables_zh": 5,
+      "tables_en": 5,
       "media_ids_zh": [
         "food-video-breakdown-core",
         "food-video-structure-core"
@@ -2760,10 +2760,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2732,
-      "words_en": 1691,
-      "tables_zh": 5,
-      "tables_en": 5,
+      "words_zh": 3019,
+      "words_en": 1867,
+      "tables_zh": 6,
+      "tables_en": 6,
       "media_ids_zh": [
         "product-ad-core",
         "case-brand-product-composite-core"
@@ -2795,10 +2795,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2762,
-      "words_en": 1750,
-      "tables_zh": 5,
-      "tables_en": 5,
+      "words_zh": 3046,
+      "words_en": 1917,
+      "tables_zh": 6,
+      "tables_en": 6,
       "media_ids_zh": [
         "talking-head-core",
         "dialogue-core"
@@ -10890,10 +10890,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1798,
-      "words_en": 1065,
-      "tables_zh": 4,
-      "tables_en": 4,
+      "words_zh": 2076,
+      "words_en": 1230,
+      "tables_zh": 5,
+      "tables_en": 5,
       "media_ids_zh": [
         "corporate-video-breakdown-core"
       ],
@@ -11055,10 +11055,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2262,
-      "words_en": 1353,
-      "tables_zh": 4,
-      "tables_en": 3,
+      "words_zh": 2536,
+      "words_en": 1522,
+      "tables_zh": 5,
+      "tables_en": 4,
       "media_ids_zh": [
         "event-breakdown-core"
       ],
@@ -11121,10 +11121,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2177,
-      "words_en": 1291,
-      "tables_zh": 4,
-      "tables_en": 3,
+      "words_zh": 2440,
+      "words_en": 1445,
+      "tables_zh": 5,
+      "tables_en": 4,
       "media_ids_zh": [
         "experimental-breakdown-core"
       ],
@@ -11286,10 +11286,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2475,
-      "words_en": 1471,
-      "tables_zh": 4,
-      "tables_en": 3,
+      "words_zh": 2750,
+      "words_en": 1638,
+      "tables_zh": 5,
+      "tables_en": 4,
       "media_ids_zh": [
         "interview-breakdown-core"
       ],
@@ -11352,10 +11352,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1811,
-      "words_en": 1092,
-      "tables_zh": 4,
-      "tables_en": 4,
+      "words_zh": 2089,
+      "words_en": 1260,
+      "tables_zh": 5,
+      "tables_en": 5,
       "media_ids_zh": [
         "live-podcast-breakdown-core"
       ],
@@ -11451,10 +11451,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2192,
-      "words_en": 1312,
-      "tables_zh": 4,
-      "tables_en": 3,
+      "words_zh": 2464,
+      "words_en": 1478,
+      "tables_zh": 5,
+      "tables_en": 4,
       "media_ids_zh": [
         "music-video-breakdown-core"
       ],
@@ -11517,10 +11517,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2171,
-      "words_en": 1255,
-      "tables_zh": 4,
-      "tables_en": 3,
+      "words_zh": 2448,
+      "words_en": 1420,
+      "tables_zh": 5,
+      "tables_en": 4,
       "media_ids_zh": [
         "news-breakdown-core"
       ],
@@ -11649,10 +11649,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1727,
-      "words_en": 1064,
-      "tables_zh": 4,
-      "tables_en": 4,
+      "words_zh": 2005,
+      "words_en": 1235,
+      "tables_zh": 5,
+      "tables_en": 5,
       "media_ids_zh": [
         "real-estate-video-breakdown-core"
       ],
@@ -11748,10 +11748,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2248,
-      "words_en": 1412,
-      "tables_zh": 4,
-      "tables_en": 3,
+      "words_zh": 2514,
+      "words_en": 1580,
+      "tables_zh": 5,
+      "tables_en": 4,
       "media_ids_zh": [
         "short-drama-breakdown-core"
       ],
@@ -11814,10 +11814,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1748,
-      "words_en": 1054,
-      "tables_zh": 4,
-      "tables_en": 4,
+      "words_zh": 2026,
+      "words_en": 1219,
+      "tables_zh": 5,
+      "tables_en": 5,
       "media_ids_zh": [
         "sports-video-breakdown-core"
       ],
@@ -11979,10 +11979,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2308,
-      "words_en": 1386,
-      "tables_zh": 4,
-      "tables_en": 3,
+      "words_zh": 2581,
+      "words_en": 1547,
+      "tables_zh": 5,
+      "tables_en": 4,
       "media_ids_zh": [
         "tutorial-breakdown-core"
       ],
@@ -12045,10 +12045,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2198,
-      "words_en": 1356,
-      "tables_zh": 4,
-      "tables_en": 3,
+      "words_zh": 2459,
+      "words_en": 1519,
+      "tables_zh": 5,
+      "tables_en": 4,
       "media_ids_zh": [
         "vlog-breakdown-core"
       ],
@@ -12111,10 +12111,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2374,
-      "words_en": 1398,
-      "tables_zh": 4,
-      "tables_en": 3,
+      "words_zh": 2649,
+      "words_en": 1561,
+      "tables_zh": 5,
+      "tables_en": 4,
       "media_ids_zh": [
         "wedding-breakdown-core"
       ],

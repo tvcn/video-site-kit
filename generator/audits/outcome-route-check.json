@@ -1,8 +1,13 @@
 {
-  "mode": "warn",
+  "mode": "fail",
   "routes": 3,
   "errors": 0,
   "error_list": [],
   "built_routes": 3,
-  "planned_routes": 19
+  "planned_routes": 19,
+  "route_role_pages": 1014,
+  "route_card_zh": 19,
+  "route_card_en": 19,
+  "path_nodes_total": 59,
+  "path_nodes_with_artifact": 59
 }

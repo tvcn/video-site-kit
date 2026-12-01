@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T09:37:55+08:00",
+    "generated_at": "2026-12-01T10:04:51+08:00",
     "mode": "fail",
     "files": 1014,
     "pairs": 507,
@@ -21,7 +21,7 @@
     "link_paths": {
       "files": 0,
       "pairs": 0,
-      "body_links_total": 5372,
+      "body_links_total": 5788,
       "template_download_links": 1009
     },
     "generic_caption_tail": {
@@ -6849,7 +6849,7 @@
         "reason": "no specific-fields section",
         "template": "product-ad-record.en.md"
       },
-      "body_links": 7,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -6889,8 +6889,9 @@
         "reason": "no specific-fields section",
         "template": "brand-film-record.en.md"
       },
-      "body_links": 6,
+      "body_links": 17,
       "path_layers": [
+        "downstream",
         "lateral",
         "upstream"
       ],
@@ -7005,7 +7006,7 @@
         "reason": "no specific-fields section",
         "template": "corporate-video-breakdown-record.en.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -7415,7 +7416,7 @@
         "reason": "no specific-fields section",
         "template": "documentary-record.en.md"
       },
-      "body_links": 6,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -7574,7 +7575,7 @@
         "reason": "no specific-fields section",
         "template": "event-breakdown-record.en.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -7694,10 +7695,11 @@
         "reason": "no specific-fields section",
         "template": "experimental-breakdown-record.en.md"
       },
-      "body_links": 5,
+      "body_links": 15,
       "path_layers": [
         "downstream",
-        "lateral"
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
@@ -7776,7 +7778,7 @@
         "fields": 5,
         "overlap": 4
       },
-      "body_links": 6,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -7894,7 +7896,7 @@
         "fields": 5,
         "overlap": 4
       },
-      "body_links": 6,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8011,8 +8013,9 @@
         "reason": "no specific-fields section",
         "template": "interview-breakdown-record.en.md"
       },
-      "body_links": 4,
+      "body_links": 15,
       "path_layers": [
+        "downstream",
         "lateral",
         "upstream"
       ],
@@ -8126,8 +8129,9 @@
         "reason": "no specific-fields section",
         "template": "live-podcast-breakdown-record.en.md"
       },
-      "body_links": 6,
+      "body_links": 17,
       "path_layers": [
+        "downstream",
         "lateral",
         "upstream"
       ],
@@ -8240,10 +8244,11 @@
         "reason": "no specific-fields section",
         "template": "music-video-breakdown-record.en.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
-        "lateral"
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
@@ -8359,10 +8364,11 @@
         "reason": "no specific-fields section",
         "template": "news-breakdown-record.en.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
-        "lateral"
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
@@ -8597,7 +8603,7 @@
         "reason": "no specific-fields section",
         "template": "real-estate-video-breakdown-record.en.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8713,8 +8719,9 @@
         "reason": "no specific-fields section",
         "template": "short-drama-breakdown-record.en.md"
       },
-      "body_links": 4,
+      "body_links": 15,
       "path_layers": [
+        "downstream",
         "lateral",
         "upstream"
       ],
@@ -8789,7 +8796,7 @@
         "reason": "no specific-fields section",
         "template": "sports-video-breakdown-record.en.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8904,7 +8911,7 @@
         "reason": "no specific-fields section",
         "template": "talking-head-record.en.md"
       },
-      "body_links": 7,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9020,7 +9027,7 @@
         "reason": "no specific-fields section",
         "template": "tutorial-breakdown-record.en.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9137,7 +9144,7 @@
         "reason": "no specific-fields section",
         "template": "vlog-breakdown-record.en.md"
       },
-      "body_links": 6,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9257,7 +9264,7 @@
         "reason": "no specific-fields section",
         "template": "wedding-breakdown-record.en.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9376,7 +9383,7 @@
         "reason": "no specific-fields section",
         "template": "product-ad-record.zh.md"
       },
-      "body_links": 7,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9416,8 +9423,9 @@
         "reason": "no specific-fields section",
         "template": "brand-film-record.zh.md"
       },
-      "body_links": 6,
+      "body_links": 17,
       "path_layers": [
+        "downstream",
         "lateral",
         "upstream"
       ],
@@ -9533,7 +9541,7 @@
         "reason": "no specific-fields section",
         "template": "corporate-video-breakdown-record.zh.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9944,7 +9952,7 @@
         "reason": "no specific-fields section",
         "template": "documentary-record.zh.md"
       },
-      "body_links": 6,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10103,7 +10111,7 @@
         "reason": "no specific-fields section",
         "template": "event-breakdown-record.zh.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10224,10 +10232,11 @@
         "reason": "no specific-fields section",
         "template": "experimental-breakdown-record.zh.md"
       },
-      "body_links": 5,
+      "body_links": 15,
       "path_layers": [
         "downstream",
-        "lateral"
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
@@ -10306,7 +10315,7 @@
         "fields": 5,
         "overlap": 3
       },
-      "body_links": 6,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10424,7 +10433,7 @@
         "fields": 5,
         "overlap": 3
       },
-      "body_links": 6,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10541,8 +10550,9 @@
         "reason": "no specific-fields section",
         "template": "interview-breakdown-record.zh.md"
       },
-      "body_links": 4,
+      "body_links": 15,
       "path_layers": [
+        "downstream",
         "lateral",
         "upstream"
       ],
@@ -10657,8 +10667,9 @@
         "reason": "no specific-fields section",
         "template": "live-podcast-breakdown-record.zh.md"
       },
-      "body_links": 6,
+      "body_links": 17,
       "path_layers": [
+        "downstream",
         "lateral",
         "upstream"
       ],
@@ -10771,10 +10782,11 @@
         "reason": "no specific-fields section",
         "template": "music-video-breakdown-record.zh.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
-        "lateral"
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
@@ -10891,10 +10903,11 @@
         "reason": "no specific-fields section",
         "template": "news-breakdown-record.zh.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
-        "lateral"
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
@@ -11130,7 +11143,7 @@
         "reason": "no specific-fields section",
         "template": "real-estate-video-breakdown-record.zh.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11246,8 +11259,9 @@
         "reason": "no specific-fields section",
         "template": "short-drama-breakdown-record.zh.md"
       },
-      "body_links": 4,
+      "body_links": 15,
       "path_layers": [
+        "downstream",
         "lateral",
         "upstream"
       ],
@@ -11323,7 +11337,7 @@
         "reason": "no specific-fields section",
         "template": "sports-video-breakdown-record.zh.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11439,7 +11453,7 @@
         "reason": "no specific-fields section",
         "template": "talking-head-record.zh.md"
       },
-      "body_links": 7,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11557,7 +11571,7 @@
         "reason": "no specific-fields section",
         "template": "tutorial-breakdown-record.zh.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11676,7 +11690,7 @@
         "reason": "no specific-fields section",
         "template": "vlog-breakdown-record.zh.md"
       },
-      "body_links": 6,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11797,7 +11811,7 @@
         "reason": "no specific-fields section",
         "template": "wedding-breakdown-record.zh.md"
       },
-      "body_links": 5,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
