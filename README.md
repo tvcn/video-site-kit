@@ -166,7 +166,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 - `docs/内容运营手册.md`：来源分级、经验说明、篇幅门槛、发布前检查
 - `docs/UI规范.md`：外壳、导航、宽度轨、设计令牌
 
-2026-12-01 V7 本地复验已通过：513 对 / 1,026 篇、content-utility 513/513 P2、完整构建 101,167 内链 0 broken、8,165 文件。当前等待按 story canary → 九站全量 → 两个源仓顺序上传；上传并线上核验后回填 9 个部署 HEAD，旧发布状态不再代表当前版本。
+2026-12-01 V7 已完成全量复验并发布：513 对 / 1,026 篇、content-utility 513/513 P2、完整构建 101,167 内链 0 broken、8,165 文件。story canary → 九站全量已按顺序上传并核验，Pages 全部 `built`、9 站首页与 sitemap 200、sitemap 计数与本地一致。部署 HEAD：main `9c173e4`、story `ab3c520`、shoot `a11688a`、post `b848716`、ai `5960fe9`、animation `3b952d6`、formats `5fbed85`、tools `c5f2b42`、context `ff211a8`。
 
 ## 许可
 
