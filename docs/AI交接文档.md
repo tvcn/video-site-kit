@@ -2,16 +2,16 @@
 
 - 最后更新：2026-12-01
 - 交接对象：下一支接手 TVCN 的 AI / 工程 / 内容团队
-- 当前结论：E0–E6 与 V0–V7 均已完成；本地内容规模 513 对 / 1,026 篇，content-utility 513/513 P2，完整构建 101,167 内链 0 broken。上传前只做本地复验，上传并核验后再更新线上状态。
+- 当前结论：E0–E6 与 V0–V7 均已完成并发布；本地内容规模 513 对 / 1,026 篇，content-utility 513/513 P2，完整构建 101,167 内链 0 broken。九站线上已按 2026-12-01 HEAD 核验通过，线上状态见 1.5。
 - 配套阅读：`README.md`、`docs/项目总结.md`、`docs/部署与密钥.md`、`docs/用户任务测试与内容保鲜机制-2026-12-01.md`、`docs/用户成片能力远景计划-2026-12-01.md`。
 
-> 当前本地复验已完成、工作区等待上传；不要 reset、clean、checkout 或覆盖现有工作区。推送与发布只在用户明确授权后执行。
+> 2026-12-01 已完成全量复验、story canary → 九站全量发布与线上核验；工作区干净。不要 reset、clean、checkout 或覆盖现有工作区。
 
 ## 0. 先记住 12 件事
 
 1. **规模**：513 对中英 Markdown = 1,026 篇；187 对深读；22 主题 / 46 页；100 条术语；9 条路径。
-2. **本地进度**：V0–V7 全部完成；513/513 对 P2，模板句 0、英文全角标点 0、英文中文残留 0；完整构建 EXIT=0、101,167 内链 0 broken；两仓工作区干净，等待本次上传。
-3. **线上进度**：以上为本地复验结果；线上状态以本次 canary → 全量发布后的核验为准，不能沿用 2026-11-29 的旧 HEAD。
+2. **本地进度**：V0–V7 全部完成；513/513 对 P2，模板句 0、英文全角标点 0、英文中文残留 0；完整构建 EXIT=0、101,167 内链 0 broken；两仓工作区干净，源仓已推送。
+3. **线上进度**：story canary → 九站全量已发布并核验，Pages 全部 `built`，9 站首页与 sitemap 200、sitemap 计数与本地一致；线上 HEAD 见 1.5。
 4. **一篇文章只属于一个站**，以 `article.site` 为唯一归属。
 5. **正文只有一个来源**：`content/<site>/<zh|en>/<slug>.md`；AI 站源文件在 `generator/ai6/content/`。
 6. **canonical 自指**：每站文章 canonical 指向本站域名。
@@ -78,9 +78,17 @@ intent clusters 20 / unresolved 0
 
 | 站 | HEAD |
 |---|---|
-| main / story / shoot / post / ai / animation / formats / tools / context | 待本次上传核验后回填 |
+| main | `9c173e4` |
+| story | `ab3c520` |
+| shoot | `a11688a` |
+| post | `b848716` |
+| ai | `5960fe9` |
+| animation | `3b952d6` |
+| formats | `5fbed85` |
+| tools | `c5f2b42` |
+| context | `ff211a8` |
 
-上表旧 HEAD 已失效：本地已完成 V0–V7，当前等待按 story canary → 九站全量 → 两个源仓顺序上传。上传前不要沿用 2026-11-29 的线上状态判断当前站点。
+上表为 2026-12-01 发布后的线上 HEAD，与 9 个 `deploy/` 工作副本及远端 `main` 一致；Pages builds 状态均为 `built`，commit 与上表逐站匹配。
 
 ### 1.6 sitemap 计数
 
@@ -402,7 +410,7 @@ python generator\audits\browser-batch-check.py --batch-id batch-03-ai --base-url
 **P0**
 
 1. 页面壳仍是整段 HTML 缓存：新增一对要加壳；改版式要在旧壳上增量。
-2. 两仓改动已提交、工作区干净；站点待本次上传，不要覆盖或清理现有工作区。
+2. 两仓改动已提交并推送、站点已发布、工作区干净；不要覆盖或清理现有工作区。
 3. 发布链路不能跳步：`build-all` → `publish.ps1` → 线上核验。
 
 **P1**
