@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T11:08:35+08:00",
+    "generated_at": "2026-12-01T11:24:41+08:00",
     "mode": "fail",
-    "files": 1020,
-    "pairs": 510,
+    "files": 1026,
+    "pairs": 513,
     "template_deep_case": {
       "zh_files": 0,
       "en_files": 0,
@@ -19,9 +19,9 @@
       "failing_files": 30
     },
     "link_paths": {
-      "files": 0,
-      "pairs": 0,
-      "body_links_total": 5884,
+      "files": 4,
+      "pairs": 2,
+      "body_links_total": 5936,
       "template_download_links": 1009
     },
     "generic_caption_tail": {
@@ -33,7 +33,7 @@
       "failing_files": 0,
       "note": "E6: linked work record must exist, be non-empty and carry page-specific fields traceable to the page body."
     },
-    "pass_files": 714,
+    "pass_files": 716,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -6849,7 +6849,7 @@
         "reason": "no specific-fields section",
         "template": "product-ad-record.en.md"
       },
-      "body_links": 18,
+      "body_links": 19,
       "path_layers": [
         "downstream",
         "lateral",
@@ -6889,7 +6889,7 @@
         "reason": "no specific-fields section",
         "template": "brand-film-record.en.md"
       },
-      "body_links": 17,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -7006,7 +7006,7 @@
         "reason": "no specific-fields section",
         "template": "corporate-video-breakdown-record.en.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -7416,7 +7416,7 @@
         "reason": "no specific-fields section",
         "template": "documentary-record.en.md"
       },
-      "body_links": 17,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -7575,7 +7575,7 @@
         "reason": "no specific-fields section",
         "template": "event-breakdown-record.en.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -7695,7 +7695,7 @@
         "reason": "no specific-fields section",
         "template": "experimental-breakdown-record.en.md"
       },
-      "body_links": 15,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -7778,7 +7778,7 @@
         "fields": 5,
         "overlap": 4
       },
-      "body_links": 17,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -7896,7 +7896,7 @@
         "fields": 5,
         "overlap": 4
       },
-      "body_links": 17,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8013,7 +8013,7 @@
         "reason": "no specific-fields section",
         "template": "interview-breakdown-record.en.md"
       },
-      "body_links": 15,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8129,7 +8129,7 @@
         "reason": "no specific-fields section",
         "template": "live-podcast-breakdown-record.en.md"
       },
-      "body_links": 17,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8244,7 +8244,7 @@
         "reason": "no specific-fields section",
         "template": "music-video-breakdown-record.en.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8364,7 +8364,7 @@
         "reason": "no specific-fields section",
         "template": "news-breakdown-record.en.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8603,7 +8603,7 @@
         "reason": "no specific-fields section",
         "template": "real-estate-video-breakdown-record.en.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8719,7 +8719,7 @@
         "reason": "no specific-fields section",
         "template": "short-drama-breakdown-record.en.md"
       },
-      "body_links": 15,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8796,7 +8796,7 @@
         "reason": "no specific-fields section",
         "template": "sports-video-breakdown-record.en.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8911,7 +8911,7 @@
         "reason": "no specific-fields section",
         "template": "talking-head-record.en.md"
       },
-      "body_links": 18,
+      "body_links": 19,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9027,7 +9027,7 @@
         "reason": "no specific-fields section",
         "template": "tutorial-breakdown-record.en.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9144,7 +9144,7 @@
         "reason": "no specific-fields section",
         "template": "vlog-breakdown-record.en.md"
       },
-      "body_links": 17,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9264,7 +9264,7 @@
         "reason": "no specific-fields section",
         "template": "wedding-breakdown-record.en.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9383,7 +9383,7 @@
         "reason": "no specific-fields section",
         "template": "product-ad-record.zh.md"
       },
-      "body_links": 18,
+      "body_links": 19,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9423,7 +9423,7 @@
         "reason": "no specific-fields section",
         "template": "brand-film-record.zh.md"
       },
-      "body_links": 17,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9541,7 +9541,7 @@
         "reason": "no specific-fields section",
         "template": "corporate-video-breakdown-record.zh.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9952,7 +9952,7 @@
         "reason": "no specific-fields section",
         "template": "documentary-record.zh.md"
       },
-      "body_links": 17,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10111,7 +10111,7 @@
         "reason": "no specific-fields section",
         "template": "event-breakdown-record.zh.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10232,7 +10232,7 @@
         "reason": "no specific-fields section",
         "template": "experimental-breakdown-record.zh.md"
       },
-      "body_links": 15,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10315,7 +10315,7 @@
         "fields": 5,
         "overlap": 3
       },
-      "body_links": 17,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10433,7 +10433,7 @@
         "fields": 5,
         "overlap": 3
       },
-      "body_links": 17,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10550,7 +10550,7 @@
         "reason": "no specific-fields section",
         "template": "interview-breakdown-record.zh.md"
       },
-      "body_links": 15,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10667,7 +10667,7 @@
         "reason": "no specific-fields section",
         "template": "live-podcast-breakdown-record.zh.md"
       },
-      "body_links": 17,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10782,7 +10782,7 @@
         "reason": "no specific-fields section",
         "template": "music-video-breakdown-record.zh.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10903,7 +10903,7 @@
         "reason": "no specific-fields section",
         "template": "news-breakdown-record.zh.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11143,7 +11143,7 @@
         "reason": "no specific-fields section",
         "template": "real-estate-video-breakdown-record.zh.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11259,7 +11259,7 @@
         "reason": "no specific-fields section",
         "template": "short-drama-breakdown-record.zh.md"
       },
-      "body_links": 15,
+      "body_links": 16,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11337,7 +11337,7 @@
         "reason": "no specific-fields section",
         "template": "sports-video-breakdown-record.zh.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11453,7 +11453,7 @@
         "reason": "no specific-fields section",
         "template": "talking-head-record.zh.md"
       },
-      "body_links": 18,
+      "body_links": 19,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11571,7 +11571,7 @@
         "reason": "no specific-fields section",
         "template": "tutorial-breakdown-record.zh.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11690,7 +11690,7 @@
         "reason": "no specific-fields section",
         "template": "vlog-breakdown-record.zh.md"
       },
-      "body_links": 17,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11811,7 +11811,7 @@
         "reason": "no specific-fields section",
         "template": "wedding-breakdown-record.zh.md"
       },
-      "body_links": 16,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11896,6 +11896,44 @@
       "path_layers": [
         "downstream",
         "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/en/ai-shoot-decision.md",
+      "translation_key": "main.method.ai-shoot-decision",
+      "site": "main",
+      "slug": "ai-shoot-decision",
+      "lang": "en",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: answer 3 checks, film 2 clips, use 1 change, and keep 0 clips as evidence so the route holds."
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 0,
+      "template_check": {
+        "linked": false,
+        "ok": true,
+        "reason": "no template link"
+      },
+      "body_links": 7,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
@@ -12654,6 +12692,40 @@
       },
       "scoped_figure_check": true,
       "pass": true
+    },
+    {
+      "file": "main/en/delivery-gate.md",
+      "translation_key": "main.method.delivery-gate",
+      "site": "main",
+      "slug": "delivery-gate",
+      "lang": "en",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: derive 6 deliverables from 1 master, pass 3 replay points, verify 2 aspects, and leave 0 files without a version number."
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 0,
+      "template_check": {
+        "linked": false,
+        "ok": true,
+        "reason": "no template link"
+      },
+      "body_links": 0,
+      "path_layers": [],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "main/en/method-actor-stiff.md",
@@ -14525,6 +14597,40 @@
       "pass": true
     },
     {
+      "file": "main/en/role-handoff.md",
+      "translation_key": "main.method.role-handoff",
+      "site": "main",
+      "slug": "role-handoff",
+      "lang": "en",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recompute: make 6 handoffs, fill 6 shot rows, generate 1 transition, and deliver 0 items without a version, so the next person can continue."
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 0,
+      "template_check": {
+        "linked": false,
+        "ok": true,
+        "reason": "no template link"
+      },
+      "body_links": 0,
+      "path_layers": [],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "main/en/spine-course-5m.md",
       "translation_key": "main.playbook.spine-course-5m",
       "site": "main",
@@ -14965,6 +15071,44 @@
       },
       "scoped_figure_check": false,
       "pass": false
+    },
+    {
+      "file": "main/zh/ai-shoot-decision.md",
+      "translation_key": "main.method.ai-shoot-decision",
+      "site": "main",
+      "slug": "ai-shoot-decision",
+      "lang": "zh",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：3 个问题逐项回答，2 个证据镜实拍，1 个生成空镜只做转场，0 个生成镜冒充证据，路线成立。"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 0,
+      "template_check": {
+        "linked": false,
+        "ok": true,
+        "reason": "no template link"
+      },
+      "body_links": 7,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
     },
     {
       "file": "main/zh/case-brand-product-composite.md",
@@ -15722,6 +15866,41 @@
       },
       "scoped_figure_check": true,
       "pass": true
+    },
+    {
+      "file": "main/zh/delivery-gate.md",
+      "translation_key": "main.method.delivery-gate",
+      "site": "main",
+      "slug": "delivery-gate",
+      "lang": "zh",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "| 3 | 从母版第 37 秒抽帧做封面 | 缩到 200 像素仍看得出人物与动作 |",
+        "复算：1 条母版派生 6 份交付物，3 点回放通过，2 个画幅各自验收，0 份文件无版本号。"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 0,
+      "template_check": {
+        "linked": false,
+        "ok": true,
+        "reason": "no template link"
+      },
+      "body_links": 0,
+      "path_layers": [],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "main/zh/method-actor-stiff.md",
@@ -17608,6 +17787,40 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "main/zh/role-handoff.md",
+      "translation_key": "main.method.role-handoff",
+      "site": "main",
+      "slug": "role-handoff",
+      "lang": "zh",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复算：6 次交接，6 行镜头表，1 张生成转场，0 次无版本交付，下一个人可复做。"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 0,
+      "template_check": {
+        "linked": false,
+        "ok": true,
+        "reason": "no template link"
+      },
+      "body_links": 0,
+      "path_layers": [],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "main/zh/spine-course-5m.md",

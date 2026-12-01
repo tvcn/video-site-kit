@@ -1,0 +1,67 @@
+{
+  "version": "2026-12-01",
+  "note": "Time-sensitive facts registry. Each entry states source, effective date and review due date. Expired entries enter the review queue; they are not silently trusted.",
+  "entries": [
+    {
+      "id": "delivery-color",
+      "topic": "交付色彩空间",
+      "value_zh": "按项目设定交付；不擅自改色彩空间",
+      "value_en": "Deliver to the project colour space; do not change it silently",
+      "source": "post/delivery-specs",
+      "effective": "2026-01-01",
+      "review_due": "2027-01-01",
+      "region": "通用"
+    },
+    {
+      "id": "backup-321",
+      "topic": "素材备份",
+      "value_zh": "3 份、2 种介质、1 份异地",
+      "value_en": "3 copies, 2 media, 1 off-site",
+      "source": "context/backup-3-2-1",
+      "effective": "2026-01-01",
+      "review_due": "2027-01-01",
+      "region": "通用"
+    },
+    {
+      "id": "caption-cps",
+      "topic": "字幕读速",
+      "value_zh": "按 subtitle-cps 页工作线核对，不照搬平台数值",
+      "value_en": "Use the subtitle-cps working line, not copied platform numbers",
+      "source": "tools/subtitle-cps",
+      "effective": "2026-01-01",
+      "review_due": "2027-01-01",
+      "region": "通用"
+    },
+    {
+      "id": "ai-disclosure",
+      "topic": "AI 生成内容披露",
+      "value_zh": "生成镜头逐镜标注，审片版写明实拍/生成边界",
+      "value_en": "Label generated shots one by one; state shoot/generate boundaries in review copy",
+      "source": "context/ai-label-law",
+      "effective": "2026-01-01",
+      "review_due": "2027-01-01",
+      "region": "中国大陆",
+      "scope_note": "只记录本站可核对的做法；具体法律适用以官方原文与专业意见为准。"
+    },
+    {
+      "id": "music-license",
+      "topic": "音乐授权",
+      "value_zh": "每条音乐登记来源、授权范围与到期日",
+      "value_en": "Register source, licence scope and expiry for each music track",
+      "source": "context/music-license",
+      "effective": "2026-01-01",
+      "review_due": "2027-01-01",
+      "region": "通用"
+    },
+    {
+      "id": "location-release",
+      "topic": "场地许可",
+      "value_zh": "拍摄前书面许可，写清场地、日期、用途",
+      "value_en": "Written permission before shooting, stating place, date and use",
+      "source": "context/location-release",
+      "effective": "2026-01-01",
+      "review_due": "2027-01-01",
+      "region": "通用"
+    }
+  ]
+}

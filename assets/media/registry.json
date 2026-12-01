@@ -398,6 +398,28 @@
       }
     },
     {
+      "id": "ai-shoot-decision-core",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/ai-shoot-decision-en.svg",
+        "zh": "assets/notes/ai-shoot-decision.svg"
+      },
+      "sha256": {
+        "en": "dd972ac8fa67a7ddda47fa648db3b8d3619135bf38d5c670700e8783cee4a4c2",
+        "zh": "614e1b707a0aaffa5ba2071e8a738a0c0ac24b5b1fba823f653459e81a278bba"
+      }
+    },
+    {
       "id": "ai-video-history-core",
       "kind": "original-diagram",
       "creator": "TVCN",
@@ -4355,6 +4377,28 @@
       "sha256": {
         "en": "4f6836656c6fedfb56ee90af35c1143be9efa67aaf46831e975de5131631c87a",
         "zh": "ba841887d13f32727b3ba960a9b075455ecf76b01d20d1a3c4d62e2c82a6379f"
+      }
+    },
+    {
+      "id": "delivery-gate-core",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/delivery-gate-en.svg",
+        "zh": "assets/notes/delivery-gate.svg"
+      },
+      "sha256": {
+        "en": "8c5dfe813bfc211f720dd3f7d875f297a533798868a0f5de77046ab22d0feaf6",
+        "zh": "5e70e418ac86593a38048fa7507b329afffdf1e0ea3fe08403216a5a12ac380f"
       }
     },
     {
@@ -9088,6 +9132,28 @@
       "sha256": {
         "en": "fdee1b980131d98ebd7c8b49a309d5f03f9de5c40a3ba55d19c713f1c811b6f5",
         "zh": "9b4ddf43937c1d8be2f5f718e97a9db057291f56058bf13f80983e8ae0c06d97"
+      }
+    },
+    {
+      "id": "role-handoff-core",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/role-handoff-en.svg",
+        "zh": "assets/notes/role-handoff.svg"
+      },
+      "sha256": {
+        "en": "08d6681c5d34a8b1e64ab7194423fe481cc772ff4c44d3c8657f48dcf38b50ec",
+        "zh": "2f5beea57fb83087e5a946c2961420f65a5b6cc84fc8e552ec703e7e0469c7c8"
       }
     },
     {

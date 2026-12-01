@@ -82,8 +82,8 @@
       }
     },
     "main": {
-      "html_pages": 1248,
-      "article_pages": 160,
+      "html_pages": 1254,
+      "article_pages": 166,
       "compat_pages": 1028,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -92,8 +92,8 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 12,
-        "e4to9": 148,
+        "e2to3": 16,
+        "e4to9": 150,
         "e10plus": 0
       },
       "topic_hubs": 46,
@@ -136,7 +136,7 @@
         },
         {
           "page": "en/topics/main-business/index.html",
-          "child_links": 18
+          "child_links": 19
         },
         {
           "page": "en/topics/main-craft/index.html",
@@ -228,7 +228,7 @@
         },
         {
           "page": "topics/main-business/index.html",
-          "child_links": 18
+          "child_links": 19
         },
         {
           "page": "topics/main-craft/index.html",
@@ -354,7 +354,7 @@
     }
   },
   "totals": {
-    "article_pages": 1020,
+    "article_pages": 1026,
     "compat_pages": 1028,
     "orphan_pages": 0,
     "orphan_list": [],

@@ -31,6 +31,8 @@ runPy('generator/audits/exercise-specificity-audit.py');
 runPy('generator/audits/template-delivery-audit.py');
 // V5: clip labs carry bilingual contact sheets and A/B frames, marked as diagrams.
 runPy('generator/audits/sample-media-audit.py');
+// V6/V7: full outcome coverage across formats, roles, AI bridge and specs.
+runPy('generator/audits/outcome-coverage-audit.py');
 
 for (const site of sites) {
   run('generator/build-site.mjs', [`--site=${site}`]);
