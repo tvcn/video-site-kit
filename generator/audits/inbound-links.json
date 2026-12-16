@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-01",
+  "audited_at": "2026-12-16",
   "sites": {
     "ai": {
       "html_pages": 58,
@@ -30,22 +30,6 @@
         "e1": 0,
         "e2to3": 4,
         "e4to9": 76,
-        "e10plus": 0
-      }
-    },
-    "assets": {
-      "html_pages": 0,
-      "article_pages": 0,
-      "compat_pages": 0,
-      "orphan_pages": 0,
-      "orphan_list": [],
-      "editorial_lt2": 0,
-      "editorial_lt2_list": [],
-      "editorial_distribution": {
-        "e0": 0,
-        "e1": 0,
-        "e2to3": 0,
-        "e4to9": 0,
         "e10plus": 0
       }
     },
@@ -82,7 +66,7 @@
       }
     },
     "main": {
-      "html_pages": 1254,
+      "html_pages": 1258,
       "article_pages": 166,
       "compat_pages": 1028,
       "orphan_pages": 0,

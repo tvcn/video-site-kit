@@ -1,0 +1,5 @@
+# TVCN build/audit Python dependencies — pinned 2026-12-16 (Python 3.14)
+PyYAML==6.0.5
+Markdown==3.11.4
+requests==2.34.2
+Pillow==13.0.0

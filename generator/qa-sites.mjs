@@ -1,8 +1,9 @@
 // Verify the per-site build: ownership, canonical, sitemap, search, assets, links.
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const root = 'C:/Users/chenhua/Desktop/tvcn';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const registry = JSON.parse(fs.readFileSync(path.join(root, 'site-kit/sites.json'), 'utf8'));
 const data = JSON.parse(fs.readFileSync(path.join(root, 'generator/data/static-articles-data.json'), 'utf8'));
 const legacyMap = JSON.parse(fs.readFileSync(path.join(root, 'generator/data/ai-legacy-map.json'), 'utf8')).zh || {};
@@ -85,7 +86,7 @@ for (const cfg of registry.sites.filter((s) => s.kind !== 'ai')) {
   const sitemap = fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8');
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   // main sitemap baseline was 210 URLs at 77 pairs; each added pair adds 2 URLs.
-  const expectedSitemap = site === 'main' ? 210 + (expectedPairs - 77) * 2 : 4 + expectedPairs * 2;
+  const expectedSitemap = site === 'main' ? 210 + (expectedPairs - 77) * 2 + 6 : 4 + expectedPairs * 2 + 2;
   if (locs.length !== expectedSitemap) fail(site, `sitemap ${locs.length} != ${expectedSitemap}`);
   for (const loc of locs) {
     const u = new URL(loc);

@@ -1,0 +1,134 @@
+{
+  "audited_at": "2026-12-16",
+  "pairs": 513,
+  "average_score": 23.58,
+  "pass_threshold": 22,
+  "pass_ge_22": 513,
+  "pass_rate": 1.0,
+  "perfect_24": 328,
+  "perfect_rate": 0.6394,
+  "score_distribution": {
+    "22": 30,
+    "23": 155,
+    "24": 328
+  },
+  "criteria_zero_counts": {
+    "P1": 0,
+    "P10": 0,
+    "P11": 0,
+    "P12": 0,
+    "P2": 0,
+    "P3": 0,
+    "P4": 0,
+    "P5": 0,
+    "P6": 0,
+    "P7": 0,
+    "P8": 0,
+    "P9": 0
+  },
+  "criteria_two_counts": {
+    "P1": 513,
+    "P10": 510,
+    "P11": 513,
+    "P12": 513,
+    "P2": 505,
+    "P3": 336,
+    "P4": 496,
+    "P5": 512,
+    "P6": 513,
+    "P7": 513,
+    "P8": 513,
+    "P9": 504
+  },
+  "by_site": {
+    "animation": {
+      "pairs": 40,
+      "avg": 24.0,
+      "pass_ge_22": 40
+    },
+    "context": {
+      "pairs": 48,
+      "avg": 23.92,
+      "pass_ge_22": 48
+    },
+    "formats": {
+      "pairs": 64,
+      "avg": 23.75,
+      "pass_ge_22": 64
+    },
+    "main": {
+      "pairs": 83,
+      "avg": 22.82,
+      "pass_ge_22": 83
+    },
+    "post": {
+      "pairs": 54,
+      "avg": 23.83,
+      "pass_ge_22": 54
+    },
+    "shoot": {
+      "pairs": 51,
+      "avg": 23.84,
+      "pass_ge_22": 51
+    },
+    "story": {
+      "pairs": 48,
+      "avg": 23.75,
+      "pass_ge_22": 48
+    },
+    "tools": {
+      "pairs": 125,
+      "avg": 23.46,
+      "pass_ge_22": 125
+    }
+  },
+  "by_type": {
+    "article": {
+      "pairs": 360,
+      "avg": 23.81,
+      "pass_ge_22": 360
+    },
+    "calculator": {
+      "pairs": 8,
+      "avg": 22.88,
+      "pass_ge_22": 8
+    },
+    "case": {
+      "pairs": 15,
+      "avg": 22.2,
+      "pass_ge_22": 15
+    },
+    "history": {
+      "pairs": 16,
+      "avg": 23.88,
+      "pass_ge_22": 16
+    },
+    "literacy": {
+      "pairs": 14,
+      "avg": 24.0,
+      "pass_ge_22": 14
+    },
+    "path": {
+      "pairs": 9,
+      "avg": 22.22,
+      "pass_ge_22": 9
+    },
+    "playbook": {
+      "pairs": 3,
+      "avg": 23.0,
+      "pass_ge_22": 3
+    },
+    "template": {
+      "pairs": 40,
+      "avg": 23.07,
+      "pass_ge_22": 40
+    },
+    "tool": {
+      "pairs": 48,
+      "avg": 22.9,
+      "pass_ge_22": 48
+    }
+  },
+  "self_test": null,
+  "note": "Automatic heuristic baseline. P1/P2/P4/P5/P11 need human spot-check; see docs/出版级人工抽检表-2026-12-16.md."
+}

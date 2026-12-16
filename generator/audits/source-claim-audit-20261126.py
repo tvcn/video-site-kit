@@ -6,10 +6,11 @@ import csv
 import json
 import re
 from pathlib import Path
+import os
 
 import yaml
 
-ROOT = Path(r"C:\Users\chenhua\Desktop\tvcn")
+ROOT = Path(os.environ.get("TVCN_ROOT") or Path(__file__).resolve().parents[2]).resolve()
 INV = ROOT / "generator" / "audits" / "content-quality-inventory-2026-11-26.json"
 OUT = ROOT / "generator" / "audits" / "source-claim-audit-2026-11-26.csv"
 JSON = ROOT / "generator" / "audits" / "source-claim-audit-2026-11-26.json"

@@ -12,10 +12,11 @@ import re
 from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
+import os
 
 import yaml
 
-ROOT = Path(r"C:\Users\chenhua\Desktop\tvcn")
+ROOT = Path(os.environ.get("TVCN_ROOT") or Path(__file__).resolve().parents[2]).resolve()
 CONTENT = ROOT / "content"
 OUT = ROOT / "generator" / "audits" / "source-consistency-20261126.json"
 STATIONS = ["main", "story", "shoot", "post", "animation", "formats", "tools", "context"]

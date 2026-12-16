@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://tvcn.org/schemas/content-frontmatter.schema.json",
+  "title": "TVCN content frontmatter",
+  "description": "JSON Schema for the YAML frontmatter of every Markdown file under content/<site>/<lang>/. Validated by generator/audits/validate-content-schema.py before every build (W1-1).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "site",
+    "type",
+    "lang",
+    "route_role",
+    "translation_key",
+    "translation_status",
+    "title",
+    "summary",
+    "slug",
+    "canonical_site",
+    "canonical_path",
+    "status",
+    "diagram",
+    "diagram_alt",
+    "diagram_caption",
+    "difficulty",
+    "stage",
+    "format",
+    "authors",
+    "last_verified",
+    "review_due",
+    "related",
+    "source_kind"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]+$",
+      "description": "Stable content id. Bilingual pairs may share an id; ids must be unique within one language."
+    },
+    "site": { "$ref": "#/$defs/site" },
+    "type": {
+      "type": "string",
+      "enum": ["article", "tool", "template", "case", "path", "calculator", "playbook", "history", "literacy"]
+    },
+    "lang": { "type": "string", "enum": ["zh", "en"] },
+    "route_role": { "type": "string", "enum": ["core", "support", "reference"] },
+    "translation_key": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]+$" },
+    "translation_status": { "type": "string", "enum": ["source", "reviewed", "translation"] },
+    "title": { "type": "string", "minLength": 2, "maxLength": 180 },
+    "summary": { "type": "string", "minLength": 12, "maxLength": 400 },
+    "slug": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "aliases": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true,
+      "description": "Search aliases; may be Chinese or English keywords (spaces allowed)."
+    },
+    "canonical_site": { "$ref": "#/$defs/site" },
+    "canonical_path": {
+      "type": "string",
+      "pattern": "^/(en/)?[a-z0-9][a-z0-9/-]*/$",
+      "description": "Chinese pages start with /; English pages start with /en/."
+    },
+    "status": { "type": "string", "enum": ["published"] },
+    "diagram": {
+      "type": "string",
+      "pattern": "^/images/diagrams/(zh|en)/[a-z0-9-]+\\.(svg|png)$"
+    },
+    "diagram_alt": { "type": "string", "minLength": 4 },
+    "diagram_caption": { "type": "string", "minLength": 8 },
+    "difficulty": { "type": "string", "enum": ["beginner", "intermediate", "advanced"] },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "deep-guide", "field-note", "handbook", "gear", "prep", "deliver", "delivery",
+        "producing", "produce", "workflow", "directing", "story", "script", "shoot",
+        "post", "edit", "project-spine", "concept", "format", "publish", "context",
+        "rights", "history", "animate", "animation"
+      ],
+      "description": "Controlled vocabulary as observed on 2026-12-16. New values require a schema update and an explicit review."
+    },
+    "format": {
+      "type": "string",
+      "enum": [
+        "deep-guide", "handbook", "workflow", "guide", "protocol", "short-film", "all",
+        "checklist", "documentary", "dialogue", "case-study", "learning-path", "playbook",
+        "format", "brand-film", "short-drama", "talking-head", "law", "compliance",
+        "history", "animation", "3d"
+      ]
+    },
+    "authors": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "reviewers": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "last_verified": { "$ref": "#/$defs/isoDate" },
+    "review_due": { "$ref": "#/$defs/isoDate" },
+    "verified": { "$ref": "#/$defs/isoDate" },
+    "translation_reviewed": { "$ref": "#/$defs/isoDate" },
+    "related": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]+$" },
+      "uniqueItems": true,
+      "description": "Content ids that must resolve to an existing page (checked by the validator)."
+    },
+    "source_kind": { "type": "string", "enum": ["sourced", "experience"] },
+    "sources": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^S\\d{2,3}$" }
+    },
+    "deep_minutes": { "type": "integer", "minimum": 1, "maximum": 600 },
+    "depth": { "type": "string", "enum": ["deep"] },
+    "known_failures": { "type": "string", "minLength": 4 },
+    "test_context": { "type": "string", "minLength": 4 },
+    "tools": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    }
+  },
+  "$defs": {
+    "site": {
+      "type": "string",
+      "enum": ["main", "story", "shoot", "post", "animation", "formats", "tools", "context"]
+    },
+    "isoDate": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}

@@ -9,8 +9,9 @@ import csv
 import json
 import re
 from pathlib import Path
+import os
 
-ROOT = Path(r"C:\Users\chenhua\Desktop\tvcn")
+ROOT = Path(os.environ.get("TVCN_ROOT") or Path(__file__).resolve().parents[2]).resolve()
 OLD_SITEMAP = ROOT / "generator" / "ai6" / "legacy-sitemap.xml"
 OUT_JSON = ROOT / "generator" / "ai6" / "legacy_map.json"
 OUT_CSV = ROOT / "generator" / "ai6" / "legacy-url-map.csv"

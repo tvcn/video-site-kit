@@ -3,8 +3,9 @@
 // - all sites: 404, robots, manifest, CNAME, referenced assets only
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const root = 'C:/Users/chenhua/Desktop/tvcn';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const argv = Object.fromEntries(process.argv.slice(2).map((a) => {
   const m = a.match(/^--([^=]+)=(.*)$/);
   return m ? [m[1], m[2]] : [a.replace(/^--/, ''), 'true'];
@@ -96,7 +97,18 @@ if (IS_MAIN) {
 const robots = fs.readFileSync(path.join(root, 'site-kit/shell/robots.txt'), 'utf8')
   .replace('https://tvcn.org/sitemap.xml', `https://${cfg.domain}/sitemap.xml`);
 write('robots.txt', robots);
-copy('manifest.webmanifest', path.join(root, 'site-kit/shell/manifest.webmanifest'));
+// Manifest description is generated from the content index (no stale hard-coded counts).
+{
+  const manifest = JSON.parse(fs.readFileSync(path.join(root, 'site-kit/shell/manifest.webmanifest'), 'utf8'));
+  const meta = data.meta || {};
+  const pairs = meta.articles || data.zh.length;
+  const docs = meta.documents || (data.zh.length + (data.en || []).length);
+  manifest.description = `${pairs} 对中英双语影像制作知识（${docs} 篇）：故事、拍摄、后期、AI、动画、片型与工具，每篇给出做法与验收。`;
+  write('manifest.webmanifest', JSON.stringify(manifest, null, 2) + '\n');
+}
+const SW_CACHE_VERSION = 'tvcn-shell-2026-12-16-v9';
+const swSource = fs.readFileSync(path.join(root, 'site-kit/shell/sw.js'), 'utf8')
+  .replace(/const CACHE = "[^"]+";/, `const CACHE = "${SW_CACHE_VERSION}";`);
 write('.nojekyll', '');
 write('CNAME', cfg.domain);
 for (const name of ['icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'favicon-32.png', 'og-cover.png']) {
@@ -104,11 +116,21 @@ for (const name of ['icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-ico
   if (fs.existsSync(src)) copy(`assets/${name}`, src);
 }
 if (IS_MAIN) {
-  copy('sw.js', path.join(root, 'site-kit/shell/sw.js'));
+  write('sw.js', swSource);
+  const appMeta = data.meta || {};
+  const appPairs = appMeta.articles || data.zh.length;
   const app = fs.readFileSync(path.join(root, 'app/tvcn-ui-v2.html'), 'utf8')
-    .replace('<head>', '<head>\n<base href="/">\n<meta name="robots" content="noindex,follow">');
+    .replace('<head>', '<head>\n<base href="/">\n<meta name="robots" content="noindex,follow">')
+    .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="从第一条 60 秒短片到商业交付：故事、拍摄、后期、AI、动画、片型与工具，${appPairs} 对中英双语影像制作知识，每篇给出做法与验收。">`);
   write('app/index.html', app);
+  for (const ext of ['css', 'js']) {
+    const src = path.join(root, `app/tvcn-ui-v2.${ext}`);
+    if (fs.existsSync(src)) copy(`app/tvcn-ui-v2.${ext}`, src);
+  }
   fs.cpSync(path.join(root, 'assets'), path.join(outRoot, 'assets'), { recursive: true, force: true });
+  // The /app/ shell links the shared app-shell stylesheet; keep it beside the other site-kit CSS.
+  const appShellCss = path.join(root, 'site-kit/assets/app-shell.css');
+  if (fs.existsSync(appShellCss)) copy('assets/app-shell.css', appShellCss);
 }
 
 // 4. Link rewrite: every article link resolves to the owning site.

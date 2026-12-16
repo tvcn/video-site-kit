@@ -1,8 +1,10 @@
 from playwright.sync_api import sync_playwright
 import json
 from pathlib import Path
+import os
 
-OUT = Path(r"C:\Users\chenhua\Desktop\tvcn\build\ai6\shots")
+ROOT = Path(os.environ.get("TVCN_ROOT") or Path(__file__).resolve().parents[2]).resolve()
+OUT = ROOT / "build" / "ai6" / "shots"
 URLS = [
     ("home-390", "http://127.0.0.1:8765/", 390, 844),
     ("h3-390", "http://127.0.0.1:8765/models/h3/", 390, 844),

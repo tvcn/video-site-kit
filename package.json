@@ -1,0 +1,25 @@
+{
+  "name": "tvcn-site-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TVCN 9-site bilingual video-production knowledge base — static generator and audits",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node generator/build-all.mjs",
+    "test": "node --test generator/tests/",
+    "audit:axe": "node generator/audits/axe-browser-audit.mjs",
+    "audit:lighthouse": "node generator/audits/lighthouse-audit.mjs",
+    "audit:overflow": "node generator/audits/visual-overflow-audit.mjs",
+    "validate:content": "python generator/audits/validate-content-schema.py --self-test",
+    "audit:media": "python generator/audits/media-audit.py --rendered",
+    "audit:editorial": "python generator/audits/editorial-grade-audit.py --self-test"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "lighthouse": "^13.8.0",
+    "puppeteer-core": "^26.2.0"
+  }
+}

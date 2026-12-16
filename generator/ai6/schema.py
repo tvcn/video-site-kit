@@ -5,8 +5,9 @@ import html
 import json
 import re
 from pathlib import Path
+import os
 
-ROOT = Path(r"C:\Users\chenhua\Desktop\tvcn")
+ROOT = Path(os.environ.get("TVCN_ROOT") or Path(__file__).resolve().parents[2]).resolve()
 SITE_URL = "https://ai.tvcn.org"
 DATE = "2026-11-28"
 ASSET_VERSION = "20261128"

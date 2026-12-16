@@ -30,3 +30,9 @@ build/downloads/
 
 # Local agent working data
 /.workbuddy/
+
+# Tool caches and build timestamps
+node_modules/
+.pytest_cache/
+*.tsbuildinfo
+/generator/audits/.manifest-time

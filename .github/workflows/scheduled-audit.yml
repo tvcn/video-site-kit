@@ -1,0 +1,54 @@
+name: scheduled-audit
+
+on:
+  schedule:
+    - cron: '0 2 * * 1'   # every Monday: external links / overdue review report
+    - cron: '0 2 1 * *'   # first day of each month: full build + full audit set
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check content source
+        id: content
+        run: |
+          if [ -d content ] && [ -f content/index.json ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::content/ checkout not present; scheduled audit skipped."
+          fi
+      - uses: actions/setup-node@v4
+        if: steps.content.outputs.present == 'true'
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        if: steps.content.outputs.present == 'true'
+        with:
+          python-version: '3.14'
+      - name: Install Python dependencies
+        if: steps.content.outputs.present == 'true'
+        run: python -m pip install -r generator/requirements.txt
+      - name: Full build (read-only, never publishes)
+        if: steps.content.outputs.present == 'true'
+        run: node generator/build-all.mjs
+      - name: Live read-only verification
+        if: steps.content.outputs.present == 'true'
+        run: node generator/verify-online.mjs --warn-only
+      - name: Upload scheduled audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: tvcn-scheduled-audit-${{ github.run_number }}
+          if-no-files-found: ignore
+          retention-days: 30
+          path: |
+            generator/audits/*.json
+            docs/质量看板.md
+      # This workflow only reports; it never pushes to any deploy repository.

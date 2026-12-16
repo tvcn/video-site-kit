@@ -1,0 +1,12 @@
+{
+  "audited_at": "2026-12-16T10:30:43.138Z",
+  "stats": {
+    "pages_checked": 1298,
+    "blocks": 1298,
+    "image_objects": 1026,
+    "graph_pages": 1210
+  },
+  "error_count": 0,
+  "errors": [],
+  "ok": true
+}

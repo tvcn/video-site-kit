@@ -14,11 +14,12 @@ import html as html_mod
 import json
 import re
 from pathlib import Path
+import os
 
 import markdown
 import yaml
 
-ROOT = Path(r"C:\Users\chenhua\Desktop\tvcn")
+ROOT = Path(os.environ.get("TVCN_ROOT") or Path(__file__).resolve().parents[1]).resolve()
 DATA_PATH = ROOT / "generator" / "data" / "static-articles-data.json"
 INDEX_PATH = ROOT / "content" / "index.json"
 LOG_PATH = ROOT / "generator" / "data" / "sync-static-bodies.json"

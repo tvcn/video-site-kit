@@ -10,11 +10,12 @@ from __future__ import annotations
 import csv, json, re
 from collections import Counter, defaultdict
 from pathlib import Path
+import os
 
 import yaml
 import markdown
 
-ROOT = Path(r"C:\Users\chenhua\Desktop\tvcn")
+ROOT = Path(os.environ.get("TVCN_ROOT") or Path(__file__).resolve().parents[2]).resolve()
 CONTENT = ROOT / "content"
 STATIC = ROOT / "out"
 AI_SITE = ROOT / "generator" / "ai6" / "site"

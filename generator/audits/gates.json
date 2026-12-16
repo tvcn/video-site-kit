@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-16T10:30:52.334Z",
+  "strict": false,
+  "gates_total": 11,
+  "gates_pass": 10,
+  "gates_warn": 1,
+  "gates_failed": 0,
+  "gates": [
+    {
+      "name": "content-schema",
+      "source": "content-schema-audit.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "files": 1026,
+        "errors": 0,
+        "self_test": {
+          "ran": false,
+          "failures": []
+        }
+      },
+      "detail": ""
+    },
+    {
+      "name": "media-licence-unregistered",
+      "source": "media-audit-20261128.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "registry_assets": 1030,
+        "unregistered_rendered_images": 0,
+        "errors": 0,
+        "warnings": 397,
+        "kind_counts": {
+          "ai-illustration": 62,
+          "original-diagram": 967,
+          "stock-photo": 1
+        }
+      },
+      "detail": ""
+    },
+    {
+      "name": "editorial-grade",
+      "source": "editorial-grade.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "pairs": 513,
+        "average_score": 23.58,
+        "pass_ge_22": 513,
+        "pass_rate": 1,
+        "perfect_24": 328,
+        "below_target": 0
+      },
+      "detail": "W4-2 target: 100% of pairs >= 22/24; status warn until remediation completes"
+    },
+    {
+      "name": "depth-baseline",
+      "source": "depth-baseline.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "files_checked": 870,
+        "passed_all_six": 870,
+        "passed_all_pct": 100,
+        "coverage_pct": {
+          "numeric_chain": 100,
+          "decision_table": 100,
+          "failure_fixes": 100,
+          "acceptance": 100,
+          "figure": 100,
+          "template": 100
+        }
+      },
+      "detail": "W4-4 target: six baseline elements at 100%"
+    },
+    {
+      "name": "perf-budget",
+      "source": "perf-budget.json",
+      "status": "warn",
+      "ok": false,
+      "metrics": {
+        "html_max_bytes": 161302,
+        "css_sites": {
+          "ai": {
+            "bytes": 122236,
+            "gzip": 20097,
+            "files": [
+              "ai/assets/ai6.css",
+              "ai/assets/article.css"
+            ]
+          },
+          "animation": {
+            "bytes": 98897,
+            "gzip": 17824,
+            "files": [
+              "animation/assets/article.css",
+              "animation/assets/reading.css",
+              "animation/assets/tokens.css"
+            ]
+          },
+          "context": {
+            "bytes": 98897,
+            "gzip": 17824,
+            "files": [
+              "context/assets/article.css",
+              "context/assets/reading.css",
+              "context/assets/tokens.css"
+            ]
+          },
+          "formats": {
+            "bytes": 98897,
+            "gzip": 17824,
+            "files": [
+              "formats/assets/article.css",
+              "formats/assets/reading.css",
+              "formats/assets/tokens.css"
+            ]
+          },
+          "main": {
+            "bytes": 177569,
+            "gzip": 31083,
+            "files": [
+              "main/app/tvcn-ui-v2.css",
+              "main/assets/app-shell.css",
+              "main/assets/article.css",
+              "main/assets/reading.css",
+              "main/assets/tokens.css"
+            ]
+          },
+          "post": {
+            "bytes": 98897,
+            "gzip": 17824,
+            "files": [
+              "post/assets/article.css",
+              "post/assets/reading.css",
+              "post/assets/tokens.css"
+            ]
+          },
+          "shoot": {
+            "bytes": 98897,
+            "gzip": 17824,
+            "files": [
+              "shoot/assets/article.css",
+              "shoot/assets/reading.css",
+              "shoot/assets/tokens.css"
+            ]
+          },
+          "story": {
+            "bytes": 98897,
+            "gzip": 17824,
+            "files": [
+              "story/assets/article.css",
+              "story/assets/reading.css",
+              "story/assets/tokens.css"
+            ]
+          },
+          "tools": {
+            "bytes": 98897,
+            "gzip": 17824,
+            "files": [
+              "tools/assets/article.css",
+              "tools/assets/reading.css",
+              "tools/assets/tokens.css"
+            ]
+          }
+        },
+        "violations": 20,
+        "app_shell_bytes": 9420,
+        "sample_violations": [
+          "HTML main/en/glossary/index.html: 161302 > 51200",
+          "HTML main/glossary/index.html: 147379 > 51200",
+          "CSS ai: 122236 > 61440",
+          "CSS gzip ai: 20097 > 15360",
+          "CSS animation: 98897 > 61440",
+          "CSS gzip animation: 17824 > 15360"
+        ]
+      },
+      "detail": "超预算 20 项（目标值见 site-kit/perf-budget.json，未达标如实记录）"
+    },
+    {
+      "name": "a11y-static",
+      "source": "a11y-audit.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "pages_checked": 1306,
+        "error_count": 0
+      },
+      "detail": ""
+    },
+    {
+      "name": "docs-consistency",
+      "source": "docs-consistency.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "checks": 25,
+        "errors": 0
+      },
+      "detail": ""
+    },
+    {
+      "name": "seo",
+      "source": "seo-audit.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "pages": 1131,
+        "issues": 0
+      },
+      "detail": ""
+    },
+    {
+      "name": "jsonld",
+      "source": "jsonld-audit.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "pages": 1298,
+        "blocks": 1298,
+        "image_objects": 1026,
+        "errors": 0
+      },
+      "detail": ""
+    },
+    {
+      "name": "compat-pages",
+      "source": "compat-audit.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "redirect_pages": 860,
+        "old_ai_pages": 168,
+        "errors": 0
+      },
+      "detail": ""
+    },
+    {
+      "name": "contrast",
+      "source": "a11y-contrast.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "checked": 18,
+        "passed": 18,
+        "failed": 0,
+        "failures": []
+      },
+      "detail": ""
+    }
+  ]
+}

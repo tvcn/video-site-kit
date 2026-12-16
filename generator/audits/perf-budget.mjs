@@ -1,0 +1,86 @@
+// W2-5: static performance budget gate.
+// Checks rendered HTML / CSS / JS sizes in out/ against site-kit/perf-budget.json.
+// Usage: node generator/audits/perf-budget.mjs [--out=out] [--warn-only]
+import fs from 'node:fs';
+import path from 'node:path';
+import zlib from 'node:zlib';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
+const argv = Object.fromEntries(process.argv.slice(2).map((a) => {
+  const m = a.match(/^--([^=]+)=(.*)$/);
+  return m ? [m[1], m[2]] : [a.replace(/^--/, ''), 'true'];
+}));
+const outRoot = path.join(root, argv.out || 'out');
+const budget = JSON.parse(fs.readFileSync(path.join(root, 'site-kit/perf-budget.json'), 'utf8'));
+const reportPath = path.join(root, 'generator/audits/perf-budget.json');
+
+function walk(dir, out = []) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, e.name);
+    if (e.isDirectory()) walk(full, out);
+    else out.push(full);
+  }
+  return out;
+}
+const files = walk(outRoot);
+const violations = [];
+const rows = files.map((full) => {
+  const rel = path.relative(outRoot, full).split(path.sep).join('/');
+  const buf = fs.readFileSync(full);
+  const ext = path.extname(full).toLowerCase();
+  return { rel, ext, bytes: buf.length, gzip: zlib.gzipSync(buf, { level: 9 }).length };
+});
+// HTML budget (exclude the legacy /app/ interactive shell, tracked separately by W2-4).
+const isAppShell = (rel) => /(^|\/)app\//.test(rel);
+const htmlMax = budget.html_max_bytes;
+const htmlRows = rows.filter((r) => r.rel.endsWith('.html') && !isAppShell(r.rel));
+const htmlTop = htmlRows.slice().sort((a, b) => b.bytes - a.bytes).slice(0, 5);
+for (const r of htmlRows) {
+  if (r.bytes > htmlMax) violations.push(`HTML ${r.rel}: ${r.bytes} > ${htmlMax}`);
+}
+// CSS: 3 files per site; enforce combined per-site budget.
+const cssBudget = budget.css_total_max_bytes;
+const cssGzipBudget = budget.css_total_max_gzip_bytes;
+const cssBySite = {};
+for (const r of rows.filter((x) => x.ext === '.css')) {
+  const site = r.rel.includes('/') ? r.rel.split('/')[0] : '(root)';
+  if (!cssBySite[site]) cssBySite[site] = { bytes: 0, gzip: 0, files: [] };
+  cssBySite[site].bytes += r.bytes;
+  cssBySite[site].gzip += r.gzip;
+  cssBySite[site].files.push(r.rel);
+}
+for (const [site, info] of Object.entries(cssBySite)) {
+  if (info.bytes > cssBudget) violations.push(`CSS ${site}: ${info.bytes} > ${cssBudget}`);
+  if (info.gzip > cssGzipBudget) violations.push(`CSS gzip ${site}: ${info.gzip} > ${cssGzipBudget}`);
+}
+// JS per file (excluding /app/ assets if any).
+const jsBudget = budget.js_max_bytes;
+const jsRows = rows.filter((r) => r.ext === '.js' && !isAppShell(r.rel));
+for (const r of jsRows) {
+  if (r.bytes > jsBudget) violations.push(`JS ${r.rel}: ${r.bytes} > ${jsBudget}`);
+}
+// First-screen raster image budget: local image files referenced in out.
+const imageBudget = budget.first_image_max_bytes;
+const imageRows = rows.filter((r) => ['.jpg', '.jpeg', '.png', '.webp'].includes(r.ext) && !isAppShell(r.rel));
+const largestImages = imageRows.slice().sort((a, b) => b.bytes - a.bytes).slice(0, 5);
+const overImage = imageRows.filter((r) => r.bytes > imageBudget);
+// app shell budget (W2-4 target: first screen <= 200 KB)
+const appHtml = rows.find((r) => isAppShell(r.rel) && r.rel.endsWith('/app/index.html'));
+const appBytes = appHtml ? appHtml.bytes : 0;
+
+const report = {
+  checked_at: new Date().toISOString(),
+  out_dir: path.relative(root, outRoot).split(path.sep).join('/'),
+  budget,
+  html: { count: htmlRows.length, max_bytes: htmlTop[0]?.bytes || 0, top: htmlTop },
+  css: cssBySite,
+  js: { count: jsRows.length, max_bytes: jsRows.slice().sort((a, b) => b.bytes - a.bytes)[0]?.bytes || 0 },
+  images: { count: imageRows.length, largest: largestImages, over_budget_count: overImage.length },
+  app_shell: { bytes: appBytes },
+  violations,
+  ok: violations.length === 0,
+};
+fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\n', 'utf8');
+console.log(JSON.stringify({ ok: report.ok, violations: violations.length, html_max: report.html.max_bytes, css_gzip_max: Math.max(0, ...Object.values(cssBySite).map((x) => x.gzip)), violations_sample: violations.slice(0, 8) }, null, 2));
+if (!report.ok && !argv['warn-only']) process.exit(1);

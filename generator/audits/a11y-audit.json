@@ -1,0 +1,19 @@
+{
+  "audited_at": "2026-12-16T10:30:46.948Z",
+  "out_dir": "out",
+  "mode": "static-wcag22-aa",
+  "stats": {
+    "pages_checked": 1306,
+    "images": 1790,
+    "links": 86017,
+    "buttons": 7728,
+    "inputs": 72,
+    "skipped_compat": 860,
+    "skipped_ai": 58,
+    "skipped_app": 1
+  },
+  "errors": [],
+  "error_count": 0,
+  "warnings": [],
+  "ok": true
+}

@@ -1,0 +1,641 @@
+{
+  "audited_at": "2026-12-16T10:35:21.999Z",
+  "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "axe_version": "4.14.1",
+  "pages_checked": 90,
+  "violation_types": 0,
+  "screenshots": 126,
+  "ok": true,
+  "results": [
+    {
+      "site": "main",
+      "path": "/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "main",
+      "path": "/search/",
+      "violations": [],
+      "passes": 23,
+      "incomplete": 0
+    },
+    {
+      "site": "main",
+      "path": "/article/ai-shoot-decision/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "main",
+      "path": "/article/case-brand-product-composite/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "main",
+      "path": "/article/case-corporate-composite/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "main",
+      "path": "/article/case-documentary-composite/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "main",
+      "path": "/en/article/ai-shoot-decision/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "main",
+      "path": "/en/article/case-brand-product-composite/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "main",
+      "path": "/en/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "main",
+      "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "story",
+      "path": "/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "story",
+      "path": "/search/",
+      "violations": [],
+      "passes": 23,
+      "incomplete": 0
+    },
+    {
+      "site": "story",
+      "path": "/article/actor-adjustment/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "story",
+      "path": "/article/adaptation/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "story",
+      "path": "/article/animatic-boarding/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "story",
+      "path": "/article/board-review/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "story",
+      "path": "/en/article/actor-adjustment/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "story",
+      "path": "/en/article/adaptation/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "story",
+      "path": "/en/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "story",
+      "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "shoot",
+      "path": "/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "shoot",
+      "path": "/search/",
+      "violations": [],
+      "passes": 23,
+      "incomplete": 0
+    },
+    {
+      "site": "shoot",
+      "path": "/article/axis-line/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "shoot",
+      "path": "/article/b-roll/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "shoot",
+      "path": "/article/blocking/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "shoot",
+      "path": "/article/boom-operator/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "shoot",
+      "path": "/en/article/axis-line/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "shoot",
+      "path": "/en/article/b-roll/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "shoot",
+      "path": "/en/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "shoot",
+      "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "post",
+      "path": "/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "post",
+      "path": "/search/",
+      "violations": [],
+      "passes": 23,
+      "incomplete": 0
+    },
+    {
+      "site": "post",
+      "path": "/article/archive/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "post",
+      "path": "/article/archive-reuse/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "post",
+      "path": "/article/audio-description/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "post",
+      "path": "/article/backup-recovery/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "post",
+      "path": "/en/article/archive/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "post",
+      "path": "/en/article/archive-reuse/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "post",
+      "path": "/en/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "post",
+      "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "animation",
+      "path": "/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "animation",
+      "path": "/search/",
+      "violations": [],
+      "passes": 23,
+      "incomplete": 0
+    },
+    {
+      "site": "animation",
+      "path": "/article/2d-animation/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "animation",
+      "path": "/article/2d-camera/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "animation",
+      "path": "/article/2d-compositing/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "animation",
+      "path": "/article/3d-pipeline/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "animation",
+      "path": "/en/article/2d-animation/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "animation",
+      "path": "/en/article/2d-camera/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "animation",
+      "path": "/en/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "animation",
+      "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "formats",
+      "path": "/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "formats",
+      "path": "/search/",
+      "violations": [],
+      "passes": 23,
+      "incomplete": 0
+    },
+    {
+      "site": "formats",
+      "path": "/article/brand-film/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "formats",
+      "path": "/article/brand-film-breakdown/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "formats",
+      "path": "/article/brand-film-template/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "formats",
+      "path": "/article/corporate-video-breakdown/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "formats",
+      "path": "/en/article/brand-film/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "formats",
+      "path": "/en/article/brand-film-breakdown/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "formats",
+      "path": "/en/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "formats",
+      "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "tools",
+      "path": "/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "tools",
+      "path": "/search/",
+      "violations": [],
+      "passes": 23,
+      "incomplete": 0
+    },
+    {
+      "site": "tools",
+      "path": "/article/ai-audio-tool/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "tools",
+      "path": "/article/ai-video-tool/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "tools",
+      "path": "/article/anamorphic/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "tools",
+      "path": "/article/animation-software/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "tools",
+      "path": "/en/article/ai-audio-tool/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "tools",
+      "path": "/en/article/ai-video-tool/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "tools",
+      "path": "/en/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "tools",
+      "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "context",
+      "path": "/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "context",
+      "path": "/search/",
+      "violations": [],
+      "passes": 23,
+      "incomplete": 0
+    },
+    {
+      "site": "context",
+      "path": "/article/16mm/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "context",
+      "path": "/article/1839/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "context",
+      "path": "/article/1895/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "context",
+      "path": "/article/accessibility-caption/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "context",
+      "path": "/en/article/16mm/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "context",
+      "path": "/en/article/1839/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "context",
+      "path": "/en/",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "context",
+      "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "ai",
+      "path": "/",
+      "violations": [],
+      "passes": 15,
+      "incomplete": 0
+    },
+    {
+      "site": "ai",
+      "path": "/search/",
+      "violations": [],
+      "passes": 18,
+      "incomplete": 0
+    },
+    {
+      "site": "ai",
+      "path": "/about/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "ai",
+      "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "ai",
+      "path": "/start/route/",
+      "violations": [],
+      "passes": 20,
+      "incomplete": 1
+    },
+    {
+      "site": "ai",
+      "path": "/start/budget/",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 1
+    },
+    {
+      "site": "ai",
+      "path": "/drama/",
+      "violations": [],
+      "passes": 21,
+      "incomplete": 1
+    },
+    {
+      "site": "ai",
+      "path": "/drama/script/",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 1
+    },
+    {
+      "site": "ai",
+      "path": "/drama/storyboard/",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 1
+    },
+    {
+      "site": "ai",
+      "path": "/drama/character/",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 1
+    }
+  ]
+}

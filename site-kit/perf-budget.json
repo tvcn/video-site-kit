@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-16",
+  "note": "W2-5 static performance budget. HTML excludes the legacy /app/ shell (tracked separately for W2-4). CSS = tokens.css + article.css + reading.css per site (minified at build, gzip -9 measured).",
+  "html_max_bytes": 51200,
+  "css_total_max_bytes": 61440,
+  "css_total_max_gzip_bytes": 15360,
+  "js_max_bytes": 30720,
+  "first_image_max_bytes": 153600,
+  "app_shell_max_bytes": 204800
+}

@@ -1,0 +1,44 @@
+{
+  "_comment": "TVCN 媒体登记模板（图片来源与许可规范 V2，2026-12-16）。复制后删除 _comment，改 id 并写入 assets/media/registry.json 的 assets 数组，按 id 排序。",
+  "id": "example-photo-id",
+  "kind": "stock-photo",
+  "creator": "Author Name",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "license_version": "4.0",
+  "commercial_use": "yes",
+  "status": "approved",
+  "attribution_required": true,
+  "credit_zh": "摄影：Author Name · CC BY 4.0",
+  "credit_en": "Photo by Author Name · CC BY 4.0",
+  "license_checked_at": "2026-12-16",
+  "source_url": "https://example.org/source-page",
+  "source_platform": "Wikimedia Commons",
+  "source_page_url": "https://example.org/source-page",
+  "source_archived_url": "https://web.archive.org/web/2026/https://example.org/source-page",
+  "download_url": "https://upload.wikimedia.org/example.jpg",
+  "retrieved_at": "2026-12-16",
+  "modifications": "cropped 16:9, resized to 1280w",
+  "evidence_file": "assets/media/licenses/example-photo-id.txt",
+  "license_evidence_file": "assets/media/licenses/example-photo-id.txt",
+  "evidence_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "people_identifiable": "no",
+  "model_release": "not_required",
+  "trademark_visible": "no",
+  "trademark_note": "",
+  "review_due": "2027-12-16",
+  "ai_generated": false,
+  "editorial_note": "图库示意照片，不是本页实测。",
+  "files": {
+    "zh": "assets/media/photos/example-photo-id.jpg",
+    "en": "assets/media/photos/example-photo-id.jpg"
+  },
+  "sha256": {
+    "zh": "0000000000000000000000000000000000000000000000000000000000000000",
+    "en": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "derivatives": {
+    "webp": {"640": "assets/media/photos/example-photo-id-640.webp", "960": "assets/media/photos/example-photo-id-960.webp", "1280": "assets/media/photos/example-photo-id-1280.webp"},
+    "og": "assets/media/photos/example-photo-id-og.jpg"
+  }
+}

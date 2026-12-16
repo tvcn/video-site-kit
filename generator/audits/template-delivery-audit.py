@@ -24,7 +24,7 @@ for f in files:
         empty_cells.append(f.name)
 
 # app download templates: count ids directly from the shipped HTML
-html = (ROOT / 'app/tvcn-ui-v2.html').read_text(encoding='utf-8')
+html = (ROOT / 'app/tvcn-ui-v2.html').read_text(encoding='utf-8') + '\n' + ((ROOT / 'app/tvcn-ui-v2.js').read_text(encoding='utf-8') if (ROOT / 'app/tvcn-ui-v2.js').exists() else '')
 i = html.find('const TEMPLATES = ')
 app_ids = []
 if i >= 0:

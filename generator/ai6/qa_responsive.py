@@ -6,7 +6,8 @@ import os
 import re
 import json
 
-SITE = Path(r"C:\Users\chenhua\Desktop\tvcn\generator\ai6\site")
+ROOT = Path(os.environ.get("TVCN_ROOT") or Path(__file__).resolve().parents[2]).resolve()
+SITE = ROOT / "generator" / "ai6" / "site"
 BASE = os.environ.get("AI_QA_BASE", "http://127.0.0.1:8765")
 sitemap = (SITE / "sitemap.xml").read_text(encoding="utf-8")
 paths = re.findall(r"<loc>(.*?)</loc>", sitemap)

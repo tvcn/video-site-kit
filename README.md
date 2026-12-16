@@ -57,7 +57,7 @@ generator/
   ai6/                   AI 站独立管线
 out/                     每站构建产物（可重建）
 deploy/                  9 个站点仓工作副本（可重建）
-docs/                    当前 5 份文档（无历史归档）
+docs/                    计划、标准、看板、手册与交接文档（见「文档」）
 ```
 
 上面除 `content/` 与 `deploy/` 外的全部内容（含 `generator/`、`site-kit/`、`app/`、`assets/`）都在根仓库里，远端是 `tvcn/video-site-kit`。
@@ -76,7 +76,7 @@ docs/                    当前 5 份文档（无历史归档）
 | context | `context.tvcn.org` | `media-literacy` | 48 | 48 | 100 |
 | ai | `ai.tvcn.org` | `ai-video` | 8 个已升级任务页 | 58 HTML | 55 |
 
-内容合计 513 对 / 1,026 篇 Markdown；`out/` 当前 8,165 文件 / 81.2MB，9 站 sitemap 合计 1,165 条。
+内容合计 513 对 / 1,026 篇 Markdown；2026-12-16 本地 V2 构建 `out/` 为 **8,216 文件 / 106.3 MB**，9 站 sitemap 合计 1,165 条。V2 当前口径（以 `docs/质量看板.md` 为准）：出版级 513/513 ≥22 分（328 对满分、均分 23.58），深度底线六要素 870/870（100%），媒体台账 1,030 assets；门禁 10 pass / 1 warn / 0 fail（唯一 warn：CSS/glossary 性能预算）。W3 扩量与深读 400 对、600 张授权实拍、W1-2/W1-3/W2-4 等仍未完成，**未提交、未推送、未发布**。
 
 实用性提升进度：全部 513 对 Markdown 内容和 8 个 AI 任务页已完成双语实用性升级（累计验收 1,034 个语言页面）；P0/P1 清零，全部 P2。全站内容与体验改善计划已完成阶段 A–F 的本地改造与门禁：
 
@@ -158,13 +158,19 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 
 ## 文档
 
-当前核心文档为 5 份无日期口径（`项目总结`、`AI交接文档`、`部署与密钥`、`内容运营手册`、`UI规范`）；另有日期化计划、复审与验收文档保留决策过程。状态口径以 `docs/项目总结.md` 第 0 节为准，历史决策看 Git 历史。
-
+- `docs/质量看板.md`：自动生成的质量看板（构建规模、出版级评分、门禁状态），由 `node generator/audits/summary.mjs` 更新
+- `docs/全站最佳化改进计划-2026-12-16.md`：V2 全站改进计划与执行状态
+- `docs/出版级内容标准.md`：出版级 12 条评分卡与人工抽检办法
+- `docs/图片来源与许可规范.md`：免费可商用图片的图源、许可、证据、署名与复审规则
+- `docs/本地环境搭建.md`：Node/Python 依赖与运行环境
+- `docs/发布与回滚手册.md`：发布前检查、发布、线上巡检与回滚步骤
 - `docs/项目总结.md`：当前状态总览（规模、架构、QA 基线、技术债）
 - `docs/AI交接文档.md`：接手执行手册（不变量、工作流、命令、故障处理）
 - `docs/部署与密钥.md`：token 位置、发布、Pages、域名
 - `docs/内容运营手册.md`：来源分级、经验说明、篇幅门槛、发布前检查
 - `docs/UI规范.md`：外壳、导航、宽度轨、设计令牌
+
+状态口径以 `docs/质量看板.md`、`docs/项目总结.md` 第 0 节与 `generator/audits/dashboard.json` 为准，历史决策看 Git 历史。
 
 2026-12-01 V7 已完成全量复验并发布：513 对 / 1,026 篇、content-utility 513/513 P2、完整构建 101,167 内链 0 broken、8,165 文件。story canary → 九站全量已按顺序上传并核验，Pages 全部 `built`、9 站首页与 sitemap 200、sitemap 计数与本地一致。部署 HEAD：main `9c173e4`、story `ab3c520`、shoot `a11688a`、post `b848716`、ai `5960fe9`、animation `3b952d6`、formats `5fbed85`、tools `c5f2b42`、context `ff211a8`。
 

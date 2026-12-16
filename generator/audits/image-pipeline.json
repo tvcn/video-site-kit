@@ -1,0 +1,528 @@
+{
+  "generated_at": "2026-12-16",
+  "widths": [
+    640,
+    960,
+    1280
+  ],
+  "assets_processed": 63,
+  "assets_skipped": 0,
+  "source_jpg_bytes": 6448377,
+  "derived_webp_total_bytes": 5017878,
+  "og_variants_total_bytes": 4808118,
+  "default_og": {
+    "source": "assets/og-cover.png",
+    "source_bytes": 430120,
+    "output": "assets/og-cover.jpg",
+    "bytes": 66320,
+    "width": 1200,
+    "height": 630,
+    "sha256": "74284b5246a23e2d8bab1661f90b57da479357c834a28bb121be46a5029fb161"
+  },
+  "assets": [
+    {
+      "id": "ai-cover-2d-lightbox",
+      "source": "assets/2d-lightbox.jpg",
+      "source_bytes": 86940,
+      "webp": 81316,
+      "webp_count": 3,
+      "og_bytes": 76262
+    },
+    {
+      "id": "ai-cover-3d-desk",
+      "source": "assets/3d-desk.jpg",
+      "source_bytes": 95361,
+      "webp": 97034,
+      "webp_count": 3,
+      "og_bytes": 85092
+    },
+    {
+      "id": "ai-cover-ai-look",
+      "source": "assets/ai-look.jpg",
+      "source_bytes": 99533,
+      "webp": 32006,
+      "webp_count": 3,
+      "og_bytes": 48392
+    },
+    {
+      "id": "ai-cover-ai-room-consistency",
+      "source": "assets/ai-room-consistency.jpg",
+      "source_bytes": 108011,
+      "webp": 83292,
+      "webp_count": 3,
+      "og_bytes": 83857
+    },
+    {
+      "id": "ai-cover-animation-keyframes",
+      "source": "assets/animation-keyframes.jpg",
+      "source_bytes": 95546,
+      "webp": 95032,
+      "webp_count": 3,
+      "og_bytes": 84996
+    },
+    {
+      "id": "ai-cover-animation-lip-sync",
+      "source": "assets/animation-lip-sync.jpg",
+      "source_bytes": 114267,
+      "webp": 101210,
+      "webp_count": 3,
+      "og_bytes": 90892
+    },
+    {
+      "id": "ai-cover-animation-walk",
+      "source": "assets/animation-walk.jpg",
+      "source_bytes": 161181,
+      "webp": 108116,
+      "webp_count": 3,
+      "og_bytes": 96131
+    },
+    {
+      "id": "ai-cover-audio-boom",
+      "source": "assets/audio-boom.jpg",
+      "source_bytes": 75482,
+      "webp": 62344,
+      "webp_count": 3,
+      "og_bytes": 64509
+    },
+    {
+      "id": "ai-cover-axis-table",
+      "source": "assets/axis-table.jpg",
+      "source_bytes": 97853,
+      "webp": 93142,
+      "webp_count": 3,
+      "og_bytes": 85691
+    },
+    {
+      "id": "ai-cover-b-roll-street",
+      "source": "assets/b-roll-street.jpg",
+      "source_bytes": 180078,
+      "webp": 137418,
+      "webp_count": 3,
+      "og_bytes": 105660
+    },
+    {
+      "id": "ai-cover-brand-set",
+      "source": "assets/brand-set.jpg",
+      "source_bytes": 114305,
+      "webp": 120928,
+      "webp_count": 3,
+      "og_bytes": 95349
+    },
+    {
+      "id": "ai-cover-budget-desk",
+      "source": "assets/budget-desk.jpg",
+      "source_bytes": 81510,
+      "webp": 71370,
+      "webp_count": 3,
+      "og_bytes": 72285
+    },
+    {
+      "id": "ai-cover-budget-map",
+      "source": "assets/budget-map.jpg",
+      "source_bytes": 146213,
+      "webp": 122454,
+      "webp_count": 3,
+      "og_bytes": 104747
+    },
+    {
+      "id": "ai-cover-call-sheet",
+      "source": "assets/call-sheet.jpg",
+      "source_bytes": 118645,
+      "webp": 93206,
+      "webp_count": 3,
+      "og_bytes": 83697
+    },
+    {
+      "id": "ai-cover-camera-height",
+      "source": "assets/camera-height.jpg",
+      "source_bytes": 123655,
+      "webp": 86888,
+      "webp_count": 3,
+      "og_bytes": 83989
+    },
+    {
+      "id": "ai-cover-camera-move",
+      "source": "assets/camera-move.jpg",
+      "source_bytes": 85031,
+      "webp": 59224,
+      "webp_count": 3,
+      "og_bytes": 65690
+    },
+    {
+      "id": "ai-cover-camera-table",
+      "source": "assets/camera-table.jpg",
+      "source_bytes": 72492,
+      "webp": 60588,
+      "webp_count": 3,
+      "og_bytes": 62980
+    },
+    {
+      "id": "ai-cover-casting",
+      "source": "assets/casting.jpg",
+      "source_bytes": 99164,
+      "webp": 60872,
+      "webp_count": 3,
+      "og_bytes": 67064
+    },
+    {
+      "id": "ai-cover-character-arc",
+      "source": "assets/character-arc.jpg",
+      "source_bytes": 102413,
+      "webp": 60050,
+      "webp_count": 3,
+      "og_bytes": 67590
+    },
+    {
+      "id": "ai-cover-color-suite",
+      "source": "assets/color-suite.jpg",
+      "source_bytes": 74044,
+      "webp": 67186,
+      "webp_count": 3,
+      "og_bytes": 66039
+    },
+    {
+      "id": "ai-cover-composition-frame",
+      "source": "assets/composition-frame.jpg",
+      "source_bytes": 70786,
+      "webp": 33636,
+      "webp_count": 3,
+      "og_bytes": 56097
+    },
+    {
+      "id": "ai-cover-conflict-kitchen",
+      "source": "assets/conflict-kitchen.jpg",
+      "source_bytes": 94717,
+      "webp": 69568,
+      "webp_count": 3,
+      "og_bytes": 72847
+    },
+    {
+      "id": "ai-cover-cutting-points",
+      "source": "assets/cutting-points.jpg",
+      "source_bytes": 104587,
+      "webp": 73678,
+      "webp_count": 3,
+      "og_bytes": 72827
+    },
+    {
+      "id": "ai-cover-delivery-specs",
+      "source": "assets/delivery-specs.jpg",
+      "source_bytes": 101846,
+      "webp": 72460,
+      "webp_count": 3,
+      "og_bytes": 71531
+    },
+    {
+      "id": "ai-cover-dialogue-table",
+      "source": "assets/dialogue-table.jpg",
+      "source_bytes": 88449,
+      "webp": 65070,
+      "webp_count": 3,
+      "og_bytes": 68652
+    },
+    {
+      "id": "ai-cover-digital-human",
+      "source": "assets/digital-human.jpg",
+      "source_bytes": 79552,
+      "webp": 69540,
+      "webp_count": 3,
+      "og_bytes": 67639
+    },
+    {
+      "id": "ai-cover-documentary-field",
+      "source": "assets/documentary-field.jpg",
+      "source_bytes": 87990,
+      "webp": 78804,
+      "webp_count": 3,
+      "og_bytes": 74795
+    },
+    {
+      "id": "ai-cover-early-cinema",
+      "source": "assets/early-cinema.jpg",
+      "source_bytes": 76226,
+      "webp": 51072,
+      "webp_count": 3,
+      "og_bytes": 62188
+    },
+    {
+      "id": "ai-cover-edit-suite",
+      "source": "assets/edit-suite.jpg",
+      "source_bytes": 73673,
+      "webp": 50156,
+      "webp_count": 3,
+      "og_bytes": 61769
+    },
+    {
+      "id": "ai-cover-exposure-dial",
+      "source": "assets/exposure-dial.jpg",
+      "source_bytes": 61671,
+      "webp": 48018,
+      "webp_count": 3,
+      "og_bytes": 54610
+    },
+    {
+      "id": "ai-cover-interview-light",
+      "source": "assets/interview-light.jpg",
+      "source_bytes": 75176,
+      "webp": 60510,
+      "webp_count": 3,
+      "og_bytes": 64324
+    },
+    {
+      "id": "ai-cover-interview-two-person",
+      "source": "assets/interview-two-person.jpg",
+      "source_bytes": 90584,
+      "webp": 82270,
+      "webp_count": 3,
+      "og_bytes": 78780
+    },
+    {
+      "id": "ai-cover-lens-distance",
+      "source": "assets/lens-distance.jpg",
+      "source_bytes": 135283,
+      "webp": 93018,
+      "webp_count": 3,
+      "og_bytes": 90381
+    },
+    {
+      "id": "ai-cover-location-scout",
+      "source": "assets/location-scout.jpg",
+      "source_bytes": 114563,
+      "webp": 93334,
+      "webp_count": 3,
+      "og_bytes": 88983
+    },
+    {
+      "id": "ai-cover-logline-desk",
+      "source": "assets/logline-desk.jpg",
+      "source_bytes": 66306,
+      "webp": 50682,
+      "webp_count": 3,
+      "og_bytes": 57876
+    },
+    {
+      "id": "ai-cover-mix-dialogue",
+      "source": "assets/mix-dialogue.jpg",
+      "source_bytes": 93891,
+      "webp": 65956,
+      "webp_count": 3,
+      "og_bytes": 65973
+    },
+    {
+      "id": "ai-cover-phone-screen",
+      "source": "assets/phone-screen.jpg",
+      "source_bytes": 70491,
+      "webp": 53268,
+      "webp_count": 3,
+      "og_bytes": 59591
+    },
+    {
+      "id": "ai-cover-photo-studio",
+      "source": "assets/photo-studio.jpg",
+      "source_bytes": 92759,
+      "webp": 89016,
+      "webp_count": 3,
+      "og_bytes": 80541
+    },
+    {
+      "id": "ai-cover-product-table",
+      "source": "assets/product-table.jpg",
+      "source_bytes": 49916,
+      "webp": 30724,
+      "webp_count": 3,
+      "og_bytes": 41395
+    },
+    {
+      "id": "ai-cover-rights-desk",
+      "source": "assets/rights-desk.jpg",
+      "source_bytes": 102886,
+      "webp": 94046,
+      "webp_count": 3,
+      "og_bytes": 89565
+    },
+    {
+      "id": "ai-cover-room-tone",
+      "source": "assets/room-tone.jpg",
+      "source_bytes": 103006,
+      "webp": 66432,
+      "webp_count": 3,
+      "og_bytes": 70208
+    },
+    {
+      "id": "ai-cover-scene-room",
+      "source": "assets/scene-room.jpg",
+      "source_bytes": 93562,
+      "webp": 65962,
+      "webp_count": 3,
+      "og_bytes": 71571
+    },
+    {
+      "id": "ai-cover-screen-face",
+      "source": "assets/screen-face.jpg",
+      "source_bytes": 67767,
+      "webp": 41176,
+      "webp_count": 3,
+      "og_bytes": 50384
+    },
+    {
+      "id": "ai-cover-shot-list-clipboard",
+      "source": "assets/shot-list-clipboard.jpg",
+      "source_bytes": 139659,
+      "webp": 72760,
+      "webp_count": 3,
+      "og_bytes": 76827
+    },
+    {
+      "id": "ai-cover-shot-size",
+      "source": "assets/shot-size.jpg",
+      "source_bytes": 90547,
+      "webp": 49366,
+      "webp_count": 3,
+      "og_bytes": 59636
+    },
+    {
+      "id": "ai-cover-slate-continuity",
+      "source": "assets/slate-continuity.jpg",
+      "source_bytes": 132188,
+      "webp": 94974,
+      "webp_count": 3,
+      "og_bytes": 90044
+    },
+    {
+      "id": "ai-cover-sound-bridge",
+      "source": "assets/sound-bridge.jpg",
+      "source_bytes": 92520,
+      "webp": 71280,
+      "webp_count": 3,
+      "og_bytes": 71257
+    },
+    {
+      "id": "ai-cover-sound-post-desk",
+      "source": "assets/sound-post-desk.jpg",
+      "source_bytes": 118134,
+      "webp": 63796,
+      "webp_count": 3,
+      "og_bytes": 66351
+    },
+    {
+      "id": "ai-cover-sound-room",
+      "source": "assets/sound-room.jpg",
+      "source_bytes": 101490,
+      "webp": 92978,
+      "webp_count": 3,
+      "og_bytes": 86978
+    },
+    {
+      "id": "ai-cover-stop-motion",
+      "source": "assets/stop-motion.jpg",
+      "source_bytes": 102342,
+      "webp": 93254,
+      "webp_count": 3,
+      "og_bytes": 87450
+    },
+    {
+      "id": "ai-cover-storage-desk",
+      "source": "assets/storage-desk.jpg",
+      "source_bytes": 134142,
+      "webp": 152472,
+      "webp_count": 3,
+      "og_bytes": 117009
+    },
+    {
+      "id": "ai-cover-storyboard-desk",
+      "source": "assets/storyboard-desk.jpg",
+      "source_bytes": 106863,
+      "webp": 112360,
+      "webp_count": 3,
+      "og_bytes": 94153
+    },
+    {
+      "id": "ai-cover-stripboard",
+      "source": "assets/stripboard.jpg",
+      "source_bytes": 147293,
+      "webp": 120768,
+      "webp_count": 3,
+      "og_bytes": 104148
+    },
+    {
+      "id": "ai-cover-subtitles-desk",
+      "source": "assets/subtitles-desk.jpg",
+      "source_bytes": 106411,
+      "webp": 95584,
+      "webp_count": 3,
+      "og_bytes": 83294
+    },
+    {
+      "id": "ai-cover-talking-head",
+      "source": "assets/talking-head.jpg",
+      "source_bytes": 92780,
+      "webp": 55108,
+      "webp_count": 3,
+      "og_bytes": 63486
+    },
+    {
+      "id": "ai-cover-three-act-board",
+      "source": "assets/three-act-board.jpg",
+      "source_bytes": 126346,
+      "webp": 133904,
+      "webp_count": 3,
+      "og_bytes": 107794
+    },
+    {
+      "id": "ai-cover-thumbnail-phone",
+      "source": "assets/thumbnail-phone.jpg",
+      "source_bytes": 94629,
+      "webp": 42318,
+      "webp_count": 3,
+      "og_bytes": 51033
+    },
+    {
+      "id": "ai-cover-transitions",
+      "source": "assets/transitions.jpg",
+      "source_bytes": 114890,
+      "webp": 80580,
+      "webp_count": 3,
+      "og_bytes": 79083
+    },
+    {
+      "id": "ai-cover-vertical-drama",
+      "source": "assets/vertical-drama.jpg",
+      "source_bytes": 95388,
+      "webp": 73846,
+      "webp_count": 3,
+      "og_bytes": 72982
+    },
+    {
+      "id": "ai-cover-vfx-composite",
+      "source": "assets/vfx-composite.jpg",
+      "source_bytes": 126668,
+      "webp": 79470,
+      "webp_count": 3,
+      "og_bytes": 74580
+    },
+    {
+      "id": "ai-cover-voice-over",
+      "source": "assets/voice-over.jpg",
+      "source_bytes": 116651,
+      "webp": 87528,
+      "webp_count": 3,
+      "og_bytes": 81931
+    },
+    {
+      "id": "ai-cover-window-light-person",
+      "source": "assets/window-light-person.jpg",
+      "source_bytes": 66159,
+      "webp": 47662,
+      "webp_count": 3,
+      "og_bytes": 56299
+    },
+    {
+      "id": "red-carpet-photographer",
+      "source": "assets/media/photos/red-carpet-photographer.jpg",
+      "source_bytes": 215866,
+      "webp": 205798,
+      "webp_count": 2,
+      "og_bytes": 120344
+    }
+  ]
+}

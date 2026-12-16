@@ -70,10 +70,13 @@ def main() -> int:
             validate_original_svg(source)
             validate_original_svg(english)
             media_id = f"{base}-core"
-            found[media_id] = {
+            # Never overwrite a content diagram that already owns this media id
+            # (e.g. storyboard-core / talking-head-core); AI6's copies are
+            # covered by the AI6 site QA, not the main registry.
+            found.setdefault(media_id, {
                 "zh": source.relative_to(ROOT).as_posix(),
                 "en": english.relative_to(ROOT).as_posix(),
-            }
+            })
 
     added = 0
     for media_id, files in sorted(found.items()):

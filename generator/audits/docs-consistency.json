@@ -1,0 +1,141 @@
+{
+  "audited_at": "2026-12-16T10:37:47.174Z",
+  "expected": {
+    "pairs": 513,
+    "documents": 1026,
+    "deep_pairs": 187
+  },
+  "checks": [
+    {
+      "name": "index-documents",
+      "ok": true,
+      "detail": "content/index.json items=1026, data.meta.documents=1026"
+    },
+    {
+      "name": "index-pairs",
+      "ok": true,
+      "detail": "zh=513 en=513, meta.articles=513"
+    },
+    {
+      "name": "readme-pairs",
+      "ok": true,
+      "detail": "README should contain \"513 对中英 Markdown\""
+    },
+    {
+      "name": "readme-no-stale-462",
+      "ok": true,
+      "detail": "README contains stale \"462 篇\""
+    },
+    {
+      "name": "shell-no-stale-462",
+      "ok": true,
+      "detail": "manifest source contains stale \"462 篇\""
+    },
+    {
+      "name": "dashboard-pairs",
+      "ok": true,
+      "detail": "dashboard should list 内容对 = 513"
+    },
+    {
+      "name": "dashboard-documents",
+      "ok": true,
+      "detail": "dashboard should list 文档篇数 = 1026"
+    },
+    {
+      "name": "dashboard-deep",
+      "ok": true,
+      "detail": "dashboard should list 深读对 = 187"
+    },
+    {
+      "name": "manifest-main",
+      "ok": true,
+      "detail": "description should include \"513 对\""
+    },
+    {
+      "name": "manifest-main-no-462",
+      "ok": true,
+      "detail": "manifest description still mentions 462"
+    },
+    {
+      "name": "manifest-story",
+      "ok": true,
+      "detail": "description should include \"513 对\""
+    },
+    {
+      "name": "manifest-story-no-462",
+      "ok": true,
+      "detail": "manifest description still mentions 462"
+    },
+    {
+      "name": "manifest-shoot",
+      "ok": true,
+      "detail": "description should include \"513 对\""
+    },
+    {
+      "name": "manifest-shoot-no-462",
+      "ok": true,
+      "detail": "manifest description still mentions 462"
+    },
+    {
+      "name": "manifest-post",
+      "ok": true,
+      "detail": "description should include \"513 对\""
+    },
+    {
+      "name": "manifest-post-no-462",
+      "ok": true,
+      "detail": "manifest description still mentions 462"
+    },
+    {
+      "name": "manifest-animation",
+      "ok": true,
+      "detail": "description should include \"513 对\""
+    },
+    {
+      "name": "manifest-animation-no-462",
+      "ok": true,
+      "detail": "manifest description still mentions 462"
+    },
+    {
+      "name": "manifest-formats",
+      "ok": true,
+      "detail": "description should include \"513 对\""
+    },
+    {
+      "name": "manifest-formats-no-462",
+      "ok": true,
+      "detail": "manifest description still mentions 462"
+    },
+    {
+      "name": "manifest-tools",
+      "ok": true,
+      "detail": "description should include \"513 对\""
+    },
+    {
+      "name": "manifest-tools-no-462",
+      "ok": true,
+      "detail": "manifest description still mentions 462"
+    },
+    {
+      "name": "manifest-context",
+      "ok": true,
+      "detail": "description should include \"513 对\""
+    },
+    {
+      "name": "manifest-context-no-462",
+      "ok": true,
+      "detail": "manifest description still mentions 462"
+    },
+    {
+      "name": "build-manifest-files",
+      "ok": true,
+      "detail": "build-manifest files=8216, out/ has 8216"
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "out/ai/feed.xml missing (AI site has its own pipeline)",
+    "out/ai/en/feed.xml missing (AI site has its own pipeline)"
+  ],
+  "ok": true
+}

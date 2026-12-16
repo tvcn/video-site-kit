@@ -2,10 +2,12 @@ param(
   [string]$Site = 'all',
   [switch]$Push,
   [switch]$SkipAudit,
-  [string]$TokenFile = 'C:\Users\chenhua\.config\tvcn\github.env'
+  [switch]$DryRun,
+  [switch]$VerifyOnline,
+  [string]$TokenFile = ''
 )
 $ErrorActionPreference = 'Stop'
-$root = 'C:\Users\chenhua\Desktop\tvcn'
+$root = Split-Path -Parent $PSScriptRoot
 $git = (Get-Command git -ErrorAction SilentlyContinue).Source
 if (-not $git) {
   $git = Get-ChildItem 'C:\Program Files\WorkBuddy\versions\*\resources\vendor\PortableGit\mingw64\bin\git.exe' -ErrorAction SilentlyContinue |
@@ -30,6 +32,10 @@ foreach ($id in $targets) {
   if (-not (Test-Path -LiteralPath (Join-Path $dst '.git'))) { throw "missing deploy git: $id" }
 
   $tmpGit = Join-Path $root ("deploy\.publish-git-" + $id)
+  if ($DryRun) {
+    Write-Output "DRYRUN=$id src=$src dst=$dst push=$([bool]$Push) verifyOnline=$([bool]$VerifyOnline)"
+    continue
+  }
   if (Test-Path -LiteralPath $tmpGit) { Remove-Item -LiteralPath $tmpGit -Recurse -Force }
   Move-Item -LiteralPath (Join-Path $dst '.git') -Destination $tmpGit
   & 'C:\Windows\System32\robocopy.exe' $src $dst /MIR /NFL /NDL /NJH /NJS /NP | Out-Null
@@ -44,6 +50,7 @@ foreach ($id in $targets) {
   else { Write-Output "NO_CHANGES=$id" }
 
   if ($Push) {
+    if (-not $TokenFile) { throw 'TokenFile is required with -Push (pass -TokenFile <path outside the repo>)' }
     if (-not (Test-Path -LiteralPath $TokenFile)) { throw "token file not found: $TokenFile" }
     $envLines = @(Get-Content -LiteralPath $TokenFile)
     $kvLine = @($envLines | Where-Object { $_ -match '^\s*(?:GH_TOKEN|GITHUB_TOKEN|TOKEN|PAT)\s*=' } | Select-Object -First 1)
@@ -73,5 +80,10 @@ foreach ($id in $targets) {
   } else {
     Write-Output "STAGED=$id"
   }
+}
+if ($VerifyOnline -and -not $DryRun) {
+  # Read-only live check after publishing; Pages can lag behind push by a few minutes.
+  node (Join-Path $root 'generator\verify-online.mjs')
+  if ($LASTEXITCODE -ne 0) { throw 'online verification failed (see generator/audits/online-verify.json)' }
 }
 Write-Output 'DONE'

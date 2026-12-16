@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-16T10:13:50.693Z",
+  "duration_seconds": 96.2,
+  "files": 8216,
+  "bytes": 111419687,
+  "digest": "26350468013c4bb47595a21ead79c55c2eb77ebea7b2ad587dc5c2c76a80a22b",
+  "sites": {
+    "ai": {
+      "files": 138,
+      "bytes": 5195885,
+      "digest": "6d70c0b0d7204a0d9070796aab779001b9d762d64b5e501ed0776a5f8c967fdf"
+    },
+    "animation": {
+      "files": 300,
+      "bytes": 6156362,
+      "digest": "2b9950810602e77cb5e69c0c666dc3597c13a5f33fc8e8742a8e692ea395357d"
+    },
+    "context": {
+      "files": 345,
+      "bytes": 6292848,
+      "digest": "90c751ab1fe0967e28527d9e8381da6f300bc79198d9db266f58ba52d9a67598"
+    },
+    "formats": {
+      "files": 539,
+      "bytes": 9925911,
+      "digest": "8174d6da6cd9fb47e6c7ff16dc583b017be323801ac5f38d70b46fd108ce0a1c"
+    },
+    "main": {
+      "files": 4811,
+      "bytes": 44211962,
+      "digest": "b28d4206d69f9d86614b018bf750ccea15c28a85e54a2d8d614495a96ce4bc8f"
+    },
+    "post": {
+      "files": 409,
+      "bytes": 8150887,
+      "digest": "09f147439bc88e97e16a5160f1c73290d7a05f727b221baf1e6263c3d8e88528"
+    },
+    "shoot": {
+      "files": 408,
+      "bytes": 8737481,
+      "digest": "dffb69641615c3b4ea3c6d8efd21a25ee649f954c43bf24f9081a08459b450fd"
+    },
+    "story": {
+      "files": 363,
+      "bytes": 7317137,
+      "digest": "57701372692648e1236d5f51e100a5d324baf73ce547f7c1f097ee2ade4c24d8"
+    },
+    "tools": {
+      "files": 903,
+      "bytes": 15431214,
+      "digest": "9c699bc8f6cde7a2e04fbb87371afd1d1d219860b47057f74eeea544981e34de"
+    }
+  },
+  "gates": []
+}

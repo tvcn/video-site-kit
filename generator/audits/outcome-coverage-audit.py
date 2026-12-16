@@ -14,7 +14,7 @@ for lang, head in [('zh', '## 制作路线'), ('en', '## Production route')]:
         errors.append(f'{lang}: route cards {cards}/19')
 
 # 8 roles routed in app
-html = (ROOT/'app/tvcn-ui-v2.html').read_text(encoding='utf-8')
+html = (ROOT/'app/tvcn-ui-v2.html').read_text(encoding='utf-8') + '\n' + ((ROOT/'app/tvcn-ui-v2.js').read_text(encoding='utf-8') if (ROOT/'app/tvcn-ui-v2.js').exists() else '')
 roles = re.findall(r'"id":"(R[1-8])"', html)
 if len({r for r in roles}) < 8:
     errors.append(f'roles routed {len({r for r in roles})}/8')

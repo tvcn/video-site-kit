@@ -1,0 +1,201 @@
+{
+  "checked_at": "2026-12-16T10:30:50.234Z",
+  "out_dir": "out",
+  "budget": {
+    "schema_version": 1,
+    "updated_at": "2026-12-16",
+    "note": "W2-5 static performance budget. HTML excludes the legacy /app/ shell (tracked separately for W2-4). CSS = tokens.css + article.css + reading.css per site (minified at build, gzip -9 measured).",
+    "html_max_bytes": 51200,
+    "css_total_max_bytes": 61440,
+    "css_total_max_gzip_bytes": 15360,
+    "js_max_bytes": 30720,
+    "first_image_max_bytes": 153600,
+    "app_shell_max_bytes": 204800
+  },
+  "html": {
+    "count": 2224,
+    "max_bytes": 161302,
+    "top": [
+      {
+        "rel": "main/en/glossary/index.html",
+        "ext": ".html",
+        "bytes": 161302,
+        "gzip": 33349
+      },
+      {
+        "rel": "main/glossary/index.html",
+        "ext": ".html",
+        "bytes": 147379,
+        "gzip": 32490
+      },
+      {
+        "rel": "ai/drama/storyboard/index.html",
+        "ext": ".html",
+        "bytes": 48566,
+        "gzip": 13680
+      },
+      {
+        "rel": "ai/en/drama/storyboard/index.html",
+        "ext": ".html",
+        "bytes": 46891,
+        "gzip": 11929
+      },
+      {
+        "rel": "tools/index.html",
+        "ext": ".html",
+        "bytes": 45105,
+        "gzip": 16545
+      }
+    ]
+  },
+  "css": {
+    "ai": {
+      "bytes": 122236,
+      "gzip": 20097,
+      "files": [
+        "ai/assets/ai6.css",
+        "ai/assets/article.css"
+      ]
+    },
+    "animation": {
+      "bytes": 98897,
+      "gzip": 17824,
+      "files": [
+        "animation/assets/article.css",
+        "animation/assets/reading.css",
+        "animation/assets/tokens.css"
+      ]
+    },
+    "context": {
+      "bytes": 98897,
+      "gzip": 17824,
+      "files": [
+        "context/assets/article.css",
+        "context/assets/reading.css",
+        "context/assets/tokens.css"
+      ]
+    },
+    "formats": {
+      "bytes": 98897,
+      "gzip": 17824,
+      "files": [
+        "formats/assets/article.css",
+        "formats/assets/reading.css",
+        "formats/assets/tokens.css"
+      ]
+    },
+    "main": {
+      "bytes": 177569,
+      "gzip": 31083,
+      "files": [
+        "main/app/tvcn-ui-v2.css",
+        "main/assets/app-shell.css",
+        "main/assets/article.css",
+        "main/assets/reading.css",
+        "main/assets/tokens.css"
+      ]
+    },
+    "post": {
+      "bytes": 98897,
+      "gzip": 17824,
+      "files": [
+        "post/assets/article.css",
+        "post/assets/reading.css",
+        "post/assets/tokens.css"
+      ]
+    },
+    "shoot": {
+      "bytes": 98897,
+      "gzip": 17824,
+      "files": [
+        "shoot/assets/article.css",
+        "shoot/assets/reading.css",
+        "shoot/assets/tokens.css"
+      ]
+    },
+    "story": {
+      "bytes": 98897,
+      "gzip": 17824,
+      "files": [
+        "story/assets/article.css",
+        "story/assets/reading.css",
+        "story/assets/tokens.css"
+      ]
+    },
+    "tools": {
+      "bytes": 98897,
+      "gzip": 17824,
+      "files": [
+        "tools/assets/article.css",
+        "tools/assets/reading.css",
+        "tools/assets/tokens.css"
+      ]
+    }
+  },
+  "js": {
+    "count": 9,
+    "max_bytes": 8257
+  },
+  "images": {
+    "count": 694,
+    "largest": [
+      {
+        "rel": "animation/assets/og-cover.png",
+        "ext": ".png",
+        "bytes": 430120,
+        "gzip": 429289
+      },
+      {
+        "rel": "context/assets/og-cover.png",
+        "ext": ".png",
+        "bytes": 430120,
+        "gzip": 429289
+      },
+      {
+        "rel": "formats/assets/og-cover.png",
+        "ext": ".png",
+        "bytes": 430120,
+        "gzip": 429289
+      },
+      {
+        "rel": "main/assets/og-cover.png",
+        "ext": ".png",
+        "bytes": 430120,
+        "gzip": 429289
+      },
+      {
+        "rel": "post/assets/og-cover.png",
+        "ext": ".png",
+        "bytes": 430120,
+        "gzip": 429289
+      }
+    ],
+    "over_budget_count": 18
+  },
+  "app_shell": {
+    "bytes": 9420
+  },
+  "violations": [
+    "HTML main/en/glossary/index.html: 161302 > 51200",
+    "HTML main/glossary/index.html: 147379 > 51200",
+    "CSS ai: 122236 > 61440",
+    "CSS gzip ai: 20097 > 15360",
+    "CSS animation: 98897 > 61440",
+    "CSS gzip animation: 17824 > 15360",
+    "CSS context: 98897 > 61440",
+    "CSS gzip context: 17824 > 15360",
+    "CSS formats: 98897 > 61440",
+    "CSS gzip formats: 17824 > 15360",
+    "CSS main: 177569 > 61440",
+    "CSS gzip main: 31083 > 15360",
+    "CSS post: 98897 > 61440",
+    "CSS gzip post: 17824 > 15360",
+    "CSS shoot: 98897 > 61440",
+    "CSS gzip shoot: 17824 > 15360",
+    "CSS story: 98897 > 61440",
+    "CSS gzip story: 17824 > 15360",
+    "CSS tools: 98897 > 61440",
+    "CSS gzip tools: 17824 > 15360"
+  ],
+  "ok": false
+}

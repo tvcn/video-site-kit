@@ -1,0 +1,549 @@
+{
+  "generated_at": "2026-12-16T05:37:02.168Z",
+  "mode": "live-readonly",
+  "sites_checked": 9,
+  "issues": [
+    "main: /feed.xml status 404",
+    "main: /feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "main: /en/feed.xml status 404",
+    "main: /en/feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "main: /recent/ status 404",
+    "main: /en/recent/ status 404",
+    "main: /image-credits/ status 404",
+    "main: /en/image-credits/ status 404",
+    "story: /feed.xml status 404",
+    "story: /feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "story: /en/feed.xml status 404",
+    "story: /en/feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "shoot: /feed.xml status 404",
+    "shoot: /feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "shoot: /en/feed.xml status 404",
+    "shoot: /en/feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "post: /feed.xml status 404",
+    "post: /feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "post: /en/feed.xml status 404",
+    "post: /en/feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "animation: /feed.xml status 404",
+    "animation: /feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "animation: /en/feed.xml status 404",
+    "animation: /en/feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "formats: /feed.xml status 404",
+    "formats: /feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "formats: /en/feed.xml status 404",
+    "formats: /en/feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "tools: /feed.xml status 404",
+    "tools: /feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "tools: /en/feed.xml status 404",
+    "tools: /en/feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "context: /feed.xml status 404",
+    "context: /feed.xml content-type text/html; charset=utf-8 lacks xml",
+    "context: /en/feed.xml status 404",
+    "context: /en/feed.xml content-type text/html; charset=utf-8 lacks xml"
+  ],
+  "ok": false,
+  "sites": [
+    {
+      "site": "main",
+      "domain": "tvcn.org",
+      "sample_article": "/article/ai-shoot-decision/",
+      "checks": [
+        {
+          "path": "/",
+          "status": 200,
+          "ms": 1045,
+          "issues": []
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "ms": 902,
+          "issues": []
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "ms": 911,
+          "issues": []
+        },
+        {
+          "path": "/manifest.webmanifest",
+          "status": 200,
+          "ms": 304,
+          "issues": []
+        },
+        {
+          "path": "/feed.xml",
+          "status": 404,
+          "ms": 313,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/en/feed.xml",
+          "status": 404,
+          "ms": 296,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/recent/",
+          "status": 404,
+          "ms": 314,
+          "issues": [
+            "status 404"
+          ]
+        },
+        {
+          "path": "/en/recent/",
+          "status": 404,
+          "ms": 531,
+          "issues": [
+            "status 404"
+          ]
+        },
+        {
+          "path": "/image-credits/",
+          "status": 404,
+          "ms": 319,
+          "issues": [
+            "status 404"
+          ]
+        },
+        {
+          "path": "/en/image-credits/",
+          "status": 404,
+          "ms": 291,
+          "issues": [
+            "status 404"
+          ]
+        },
+        {
+          "path": "/app/",
+          "status": 200,
+          "ms": 2546,
+          "issues": []
+        },
+        {
+          "path": "/article/ai-shoot-decision/",
+          "status": 200,
+          "ms": 529,
+          "issues": []
+        }
+      ]
+    },
+    {
+      "site": "story",
+      "domain": "story.tvcn.org",
+      "sample_article": "/article/actor-adjustment/",
+      "checks": [
+        {
+          "path": "/",
+          "status": 200,
+          "ms": 1325,
+          "issues": []
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "ms": 310,
+          "issues": []
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "ms": 369,
+          "issues": []
+        },
+        {
+          "path": "/manifest.webmanifest",
+          "status": 200,
+          "ms": 328,
+          "issues": []
+        },
+        {
+          "path": "/feed.xml",
+          "status": 404,
+          "ms": 328,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/en/feed.xml",
+          "status": 404,
+          "ms": 2125,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/article/actor-adjustment/",
+          "status": 200,
+          "ms": 599,
+          "issues": []
+        }
+      ]
+    },
+    {
+      "site": "shoot",
+      "domain": "shoot.tvcn.org",
+      "sample_article": "/article/axis-line/",
+      "checks": [
+        {
+          "path": "/",
+          "status": 200,
+          "ms": 2270,
+          "issues": []
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "ms": 337,
+          "issues": []
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "ms": 363,
+          "issues": []
+        },
+        {
+          "path": "/manifest.webmanifest",
+          "status": 200,
+          "ms": 606,
+          "issues": []
+        },
+        {
+          "path": "/feed.xml",
+          "status": 404,
+          "ms": 363,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/en/feed.xml",
+          "status": 404,
+          "ms": 359,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/article/axis-line/",
+          "status": 200,
+          "ms": 609,
+          "issues": []
+        }
+      ]
+    },
+    {
+      "site": "post",
+      "domain": "post.tvcn.org",
+      "sample_article": "/article/archive/",
+      "checks": [
+        {
+          "path": "/",
+          "status": 200,
+          "ms": 1067,
+          "issues": []
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "ms": 332,
+          "issues": []
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "ms": 1100,
+          "issues": []
+        },
+        {
+          "path": "/manifest.webmanifest",
+          "status": 200,
+          "ms": 643,
+          "issues": []
+        },
+        {
+          "path": "/feed.xml",
+          "status": 404,
+          "ms": 394,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/en/feed.xml",
+          "status": 404,
+          "ms": 368,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/article/archive/",
+          "status": 200,
+          "ms": 914,
+          "issues": []
+        }
+      ]
+    },
+    {
+      "site": "ai",
+      "domain": "ai.tvcn.org",
+      "sample_article": "",
+      "checks": [
+        {
+          "path": "/",
+          "status": 200,
+          "ms": 828,
+          "issues": []
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "ms": 1093,
+          "issues": []
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "ms": 446,
+          "issues": []
+        }
+      ]
+    },
+    {
+      "site": "animation",
+      "domain": "animation.tvcn.org",
+      "sample_article": "/article/2d-animation/",
+      "checks": [
+        {
+          "path": "/",
+          "status": 200,
+          "ms": 748,
+          "issues": []
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "ms": 322,
+          "issues": []
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "ms": 306,
+          "issues": []
+        },
+        {
+          "path": "/manifest.webmanifest",
+          "status": 200,
+          "ms": 296,
+          "issues": []
+        },
+        {
+          "path": "/feed.xml",
+          "status": 404,
+          "ms": 302,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/en/feed.xml",
+          "status": 404,
+          "ms": 512,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/article/2d-animation/",
+          "status": 200,
+          "ms": 312,
+          "issues": []
+        }
+      ]
+    },
+    {
+      "site": "formats",
+      "domain": "formats.tvcn.org",
+      "sample_article": "/article/brand-film/",
+      "checks": [
+        {
+          "path": "/",
+          "status": 200,
+          "ms": 720,
+          "issues": []
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "ms": 342,
+          "issues": []
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "ms": 533,
+          "issues": []
+        },
+        {
+          "path": "/manifest.webmanifest",
+          "status": 200,
+          "ms": 500,
+          "issues": []
+        },
+        {
+          "path": "/feed.xml",
+          "status": 404,
+          "ms": 306,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/en/feed.xml",
+          "status": 404,
+          "ms": 299,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/article/brand-film/",
+          "status": 200,
+          "ms": 311,
+          "issues": []
+        }
+      ]
+    },
+    {
+      "site": "tools",
+      "domain": "tools.tvcn.org",
+      "sample_article": "/article/ai-audio-tool/",
+      "checks": [
+        {
+          "path": "/",
+          "status": 200,
+          "ms": 1348,
+          "issues": []
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "ms": 629,
+          "issues": []
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "ms": 353,
+          "issues": []
+        },
+        {
+          "path": "/manifest.webmanifest",
+          "status": 200,
+          "ms": 1066,
+          "issues": []
+        },
+        {
+          "path": "/feed.xml",
+          "status": 404,
+          "ms": 359,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/en/feed.xml",
+          "status": 404,
+          "ms": 581,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/article/ai-audio-tool/",
+          "status": 200,
+          "ms": 402,
+          "issues": []
+        }
+      ]
+    },
+    {
+      "site": "context",
+      "domain": "context.tvcn.org",
+      "sample_article": "/article/16mm/",
+      "checks": [
+        {
+          "path": "/",
+          "status": 200,
+          "ms": 1178,
+          "issues": []
+        },
+        {
+          "path": "/sitemap.xml",
+          "status": 200,
+          "ms": 651,
+          "issues": []
+        },
+        {
+          "path": "/robots.txt",
+          "status": 200,
+          "ms": 1604,
+          "issues": []
+        },
+        {
+          "path": "/manifest.webmanifest",
+          "status": 200,
+          "ms": 538,
+          "issues": []
+        },
+        {
+          "path": "/feed.xml",
+          "status": 404,
+          "ms": 565,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/en/feed.xml",
+          "status": 404,
+          "ms": 323,
+          "issues": [
+            "status 404",
+            "content-type text/html; charset=utf-8 lacks xml"
+          ]
+        },
+        {
+          "path": "/article/16mm/",
+          "status": 200,
+          "ms": 572,
+          "issues": []
+        }
+      ]
+    }
+  ]
+}

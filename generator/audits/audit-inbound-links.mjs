@@ -9,8 +9,9 @@
 // 通过条件：正文页 inbound_total 全不为 0；主站每个主题页至少 8 个子链接；主题页无失效子链接。
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const ROOT = 'C:/Users/chenhua/Desktop/tvcn';
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const OUT = path.join(ROOT, 'out');
 const REPORT = path.join(ROOT, 'generator/audits/inbound-links.json');
 const HREF = /href="([^"]+)"/g;

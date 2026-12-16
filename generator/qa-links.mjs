@@ -1,8 +1,9 @@
 // Internal link and asset existence check for out/<site>.
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const root = 'C:/Users/chenhua/Desktop/tvcn';
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const registry = JSON.parse(fs.readFileSync(path.join(root, 'site-kit/sites.json'), 'utf8'));
 let total = 0;
 const broken = [];

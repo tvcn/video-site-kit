@@ -7,10 +7,11 @@ import re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import date
 from pathlib import Path
+import os
 
 import requests
 
-ROOT = Path(r"C:\Users\chenhua\Desktop\tvcn")
+ROOT = Path(os.environ.get("TVCN_ROOT") or Path(__file__).resolve().parents[2]).resolve()
 REGISTRY = ROOT / "generator" / "audits" / "data" / "source-registry-20261126.json"
 CONTENT = ROOT / "content"
 OUT = ROOT / "generator" / "audits" / "external-link-health-20261126.json"
