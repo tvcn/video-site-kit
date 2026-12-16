@@ -2658,10 +2658,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 4217,
-      "words_en": 2749,
-      "tables_zh": 7,
-      "tables_en": 7,
+      "words_zh": 4511,
+      "words_en": 2923,
+      "tables_zh": 8,
+      "tables_en": 8,
       "media_ids_zh": [
         "interview-structure-core",
         "interview-questions-core"
@@ -2829,10 +2829,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2954,
-      "words_en": 1849,
-      "tables_zh": 4,
-      "tables_en": 4,
+      "words_zh": 3248,
+      "words_en": 2028,
+      "tables_zh": 5,
+      "tables_en": 5,
       "media_ids_zh": [
         "thumbnail-core",
         "method-thumbnail-weak-core"
@@ -2864,10 +2864,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2476,
-      "words_en": 1913,
-      "tables_zh": 3,
-      "tables_en": 3,
+      "words_zh": 2774,
+      "words_en": 2087,
+      "tables_zh": 4,
+      "tables_en": 4,
       "media_ids_zh": [
         "tutorial-structure-core",
         "deep-course-video-core"
@@ -2899,10 +2899,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2775,
-      "words_en": 1771,
-      "tables_zh": 5,
-      "tables_en": 5,
+      "words_zh": 3080,
+      "words_en": 1958,
+      "tables_zh": 6,
+      "tables_en": 6,
       "media_ids_zh": [
         "vertical-drama-core",
         "case-short-drama-composite-core"
@@ -2967,10 +2967,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 2282,
-      "words_en": 1529,
-      "tables_zh": 3,
-      "tables_en": 3,
+      "words_zh": 2580,
+      "words_en": 1703,
+      "tables_zh": 4,
+      "tables_en": 4,
       "media_ids_zh": [
         "wedding-structure-core"
       ],
@@ -11215,10 +11215,10 @@
       "en_fullwidth_punct": 0,
       "duplicate_h2": 0,
       "thin": false,
-      "words_zh": 1542,
-      "words_en": 821,
-      "tables_zh": 3,
-      "tables_en": 2,
+      "words_zh": 1835,
+      "words_en": 995,
+      "tables_zh": 4,
+      "tables_en": 3,
       "media_ids_zh": [
         "corporate-video-structure-core"
       ],

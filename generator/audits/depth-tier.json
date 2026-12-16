@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-16T18:54:46+08:00",
+    "generated_at": "2026-12-16T19:06:38+08:00",
     "mode": "fail",
     "files": 1026,
     "pairs": 513,
@@ -21,7 +21,7 @@
     "link_paths": {
       "files": 4,
       "pairs": 2,
-      "body_links_total": 5936,
+      "body_links_total": 6080,
       "template_download_links": 1022
     },
     "generic_caption_tail": {
@@ -7077,7 +7077,7 @@
         "reason": "no specific-fields section",
         "template": "corporate-video-structure-record.en.md"
       },
-      "body_links": 5,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -7567,7 +7567,7 @@
         "reason": "no specific-fields section",
         "template": "vertical-drama-record.en.md"
       },
-      "body_links": 7,
+      "body_links": 19,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8087,7 +8087,7 @@
         "reason": "no specific-fields section",
         "template": "interview-structure-record.en.md"
       },
-      "body_links": 6,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -8599,7 +8599,7 @@
         "reason": "no specific-fields section",
         "template": "thumbnail-record.en.md"
       },
-      "body_links": 6,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9104,7 +9104,7 @@
         "ok": true,
         "reason": "no template link"
       },
-      "body_links": 6,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -9345,10 +9345,11 @@
         "fields": 5,
         "overlap": 4
       },
-      "body_links": 5,
+      "body_links": 17,
       "path_layers": [
         "downstream",
-        "lateral"
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,
@@ -9619,7 +9620,7 @@
         "reason": "no specific-fields section",
         "template": "corporate-video-structure-record.zh.md"
       },
-      "body_links": 5,
+      "body_links": 17,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10110,7 +10111,7 @@
         "reason": "no specific-fields section",
         "template": "vertical-drama-record.zh.md"
       },
-      "body_links": 7,
+      "body_links": 19,
       "path_layers": [
         "downstream",
         "lateral",
@@ -10628,7 +10629,7 @@
         "reason": "no specific-fields section",
         "template": "interview-structure-record.zh.md"
       },
-      "body_links": 6,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11143,7 +11144,7 @@
         "reason": "no specific-fields section",
         "template": "thumbnail-record.zh.md"
       },
-      "body_links": 6,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11650,7 +11651,7 @@
         "reason": "no specific-fields section",
         "template": "tutorial-structure-record.zh.md"
       },
-      "body_links": 6,
+      "body_links": 18,
       "path_layers": [
         "downstream",
         "lateral",
@@ -11892,10 +11893,11 @@
         "fields": 5,
         "overlap": 3
       },
-      "body_links": 5,
+      "body_links": 17,
       "path_layers": [
         "downstream",
-        "lateral"
+        "lateral",
+        "upstream"
       ],
       "checks": {
         "template_deep_case": true,

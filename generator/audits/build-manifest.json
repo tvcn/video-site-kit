@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-16T10:13:50.693Z",
-  "duration_seconds": 94.8,
+  "duration_seconds": 92.7,
   "files": 8248,
-  "bytes": 111524098,
-  "digest": "8bdf748a616daaa60f9a869315ec278a4ad39bf2f9eb785d57d1bf59c007edf1",
+  "bytes": 111553926,
+  "digest": "f66282cdea007b34d6c5236e0dec268ae972b8fb8848af217c1497402352a0d2",
   "sites": {
     "ai": {
       "files": 138,
@@ -23,8 +23,8 @@
     },
     "formats": {
       "files": 539,
-      "bytes": 9876530,
-      "digest": "49359d3c7d5f2711e8f0bd8f6659e4e9385104fb4f9cd04b1370f0996c266c0e"
+      "bytes": 9906358,
+      "digest": "a4c7a56d4d759cf7e9b27a30cab6b67947827e8bdd48f5145a29342f295cd7e8"
     },
     "main": {
       "files": 4843,

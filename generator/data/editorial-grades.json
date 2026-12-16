@@ -2903,14 +2903,14 @@
     },
     "notes": {},
     "factors": {
-      "body_chars": 3254,
-      "en_body_chars": 5971,
+      "body_chars": 4394,
+      "en_body_chars": 7829,
       "figures": 1,
       "figures_with_alt": 1,
       "sources": 2,
       "source_kind": "sourced",
       "deep": false,
-      "tables": 3
+      "tables": 4
     }
   },
   "formats.corporate.corporate-video-template": {
@@ -3275,14 +3275,14 @@
     },
     "notes": {},
     "factors": {
-      "body_chars": 5072,
-      "en_body_chars": 12866,
+      "body_chars": 6216,
+      "en_body_chars": 14794,
       "figures": 2,
       "figures_with_alt": 2,
       "sources": 3,
       "source_kind": "sourced",
       "deep": true,
-      "tables": 5
+      "tables": 6
     }
   },
   "formats.event.event-breakdown": {
@@ -3678,14 +3678,14 @@
     },
     "notes": {},
     "factors": {
-      "body_chars": 9876,
-      "en_body_chars": 21973,
+      "body_chars": 11020,
+      "en_body_chars": 23851,
       "figures": 2,
       "figures_with_alt": 2,
       "sources": 2,
       "source_kind": "sourced",
       "deep": true,
-      "tables": 7
+      "tables": 8
     }
   },
   "formats.interview.interview-template": {
@@ -4081,14 +4081,14 @@
     },
     "notes": {},
     "factors": {
-      "body_chars": 6693,
-      "en_body_chars": 14597,
+      "body_chars": 7836,
+      "en_body_chars": 16448,
       "figures": 2,
       "figures_with_alt": 2,
       "sources": 2,
       "source_kind": "sourced",
       "deep": true,
-      "tables": 4
+      "tables": 5
     }
   },
   "formats.real-estate.real-estate-video-breakdown": {
@@ -4484,14 +4484,14 @@
     },
     "notes": {},
     "factors": {
-      "body_chars": 5613,
-      "en_body_chars": 13767,
+      "body_chars": 6750,
+      "en_body_chars": 15620,
       "figures": 3,
       "figures_with_alt": 2,
       "sources": 2,
       "source_kind": "sourced",
       "deep": true,
-      "tables": 3
+      "tables": 4
     }
   },
   "formats.tutorial.tutorial-template": {
@@ -4670,14 +4670,14 @@
     },
     "notes": {},
     "factors": {
-      "body_chars": 4500,
-      "en_body_chars": 10457,
+      "body_chars": 5634,
+      "en_body_chars": 12319,
       "figures": 2,
       "figures_with_alt": 1,
       "sources": 2,
       "source_kind": "sourced",
       "deep": true,
-      "tables": 3
+      "tables": 4
     }
   },
   "formats.wedding.wedding-template": {
