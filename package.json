@@ -9,19 +9,28 @@
   },
   "scripts": {
     "build": "node generator/build-all.mjs",
-    "test": "node --test generator/tests/",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "eslint generator/lib generator/audits/perf-budget.mjs generator/tests generator/build-site.mjs",
+    "test": "node --test --experimental-test-coverage --test-coverage-include=generator/lib/**/*.mjs --test-coverage-lines=70 --test-coverage-functions=70 generator/tests/",
+    "test:plain": "node --test generator/tests/",
+    "golden": "node generator/audits/golden-html.mjs",
+    "golden:update": "node generator/audits/golden-html.mjs --update",
     "audit:axe": "node generator/audits/axe-browser-audit.mjs",
     "audit:lighthouse": "node generator/audits/lighthouse-audit.mjs",
     "audit:overflow": "node generator/audits/visual-overflow-audit.mjs",
+    "audit:app": "node generator/audits/app-smoke.mjs",
     "validate:content": "python generator/audits/validate-content-schema.py --self-test",
     "audit:media": "python generator/audits/media-audit.py --rendered",
     "audit:editorial": "python generator/audits/editorial-grade-audit.py --self-test",
-    "check": "node --test generator/tests/ && node generator/audits/run-gates.mjs",
+    "check": "npm run typecheck && npm run lint && npm test && node generator/audits/run-gates.mjs && npm run golden",
     "audit:links": "python generator/audits/external-link-audit.py"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "axe-core": "^4.14.1",
+    "eslint": "^10.17.0",
     "lighthouse": "^13.8.0",
-    "puppeteer-core": "^26.2.0"
+    "puppeteer-core": "^26.2.0",
+    "typescript": "^7.0.2"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-16T16:11:01.061Z",
+  "audited_at": "2026-12-16T16:34:14.641Z",
   "expected": {
     "pairs": 670,
     "documents": 1340,
@@ -129,7 +129,7 @@
     {
       "name": "build-manifest-files",
       "ok": true,
-      "detail": "build-manifest files=12843, out/ has 12843"
+      "detail": "build-manifest files=12845, out/ has 12845"
     }
   ],
   "errors": [],

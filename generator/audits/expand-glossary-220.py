@@ -78,7 +78,7 @@ NEW = [
 
 assert len(NEW) == 60, len(NEW)
 
-app_path = ROOT / "app/tvcn-ui-v2.js"
+app_path = ROOT / "app/tvcn-ui-v2-data.js"
 s = app_path.read_text(encoding="utf-8")
 i = s.find("const GLOSSARY = [")
 j = s.find("const GLOSSARY_FORMAT_MAP")
@@ -117,7 +117,7 @@ const start=t.indexOf('const GLOSSARY = '); const s=t.indexOf('[',start); let d=
 for(;j<t.length;j++){const c=t[j]; if(c==='[')d++; else if(c===']'){d--; if(d===0)break;}}
 const arr=Function('return '+t.slice(s,j+1))();
 const terms=arr.map(x=>({zh:x.term.zh,en:x.term.en,site:x.site,slug_en:x.term.en,definition_en:x.def.en,action_en:x.action.en,guide:(x.href||'').replace('?r=article/','')}));
-const out={schema_version:1,generated_at:'2026-12-16',source:'app/tvcn-ui-v2.js GLOSSARY',term_count:terms.length,terms};
+const out={schema_version:1,generated_at:'2026-12-16',source:'app/tvcn-ui-v2-data.js GLOSSARY',term_count:terms.length,terms};
 fs.writeFileSync(process.argv[2], JSON.stringify(out,null,2)+'\n');
 console.log('terminology terms:',terms.length);
 """

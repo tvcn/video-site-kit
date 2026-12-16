@@ -1,96 +1,96 @@
 {
-  "generated_at": "2026-12-16T16:10:51.527Z",
-  "duration_seconds": 86.2,
+  "generated_at": "2026-12-16T16:34:17.200Z",
+  "duration_seconds": 85.6,
   "steps": [
     {
       "name": "validate-content-schema",
       "ok": true,
-      "ms": 1402
+      "ms": 1394
     },
     {
       "name": "make-content-index",
       "ok": true,
-      "ms": 216
+      "ms": 203
     },
     {
       "name": "build-content-data",
       "ok": true,
-      "ms": 6628
+      "ms": 6603
     },
     {
       "name": "register-original-media",
       "ok": true,
-      "ms": 2295
+      "ms": 2253
     },
     {
       "name": "image-pipeline",
       "ok": true,
-      "ms": 10606
+      "ms": 10708
     },
     {
       "name": "media-audit",
       "ok": true,
-      "ms": 2471
+      "ms": 2487
     },
     {
       "name": "depth-tier-audit",
       "ok": true,
-      "ms": 1980
+      "ms": 1961
     },
     {
       "name": "outcome-route-audit",
       "ok": true,
-      "ms": 223
+      "ms": 224
     },
     {
       "name": "project-spine-audit",
       "ok": true,
-      "ms": 49
+      "ms": 52
     },
     {
       "name": "workflow-image-audit",
       "ok": true,
-      "ms": 59
+      "ms": 58
     },
     {
       "name": "exercise-specificity-audit",
       "ok": true,
-      "ms": 263
+      "ms": 258
     },
     {
       "name": "template-delivery-audit",
       "ok": true,
-      "ms": 114
+      "ms": 115
     },
     {
       "name": "sample-media-audit",
       "ok": true,
-      "ms": 43
+      "ms": 42
     },
     {
       "name": "outcome-coverage-audit",
       "ok": true,
-      "ms": 166
+      "ms": 163
     },
     {
       "name": "build-site:main",
       "ok": true,
-      "ms": 1458
+      "ms": 1409
     },
     {
       "name": "assemble-site:main",
       "ok": true,
-      "ms": 3783
+      "ms": 3793
     },
     {
       "name": "build-site:story",
       "ok": true,
-      "ms": 583
+      "ms": 577
     },
     {
       "name": "assemble-site:story",
       "ok": true,
-      "ms": 342
+      "ms": 340
     },
     {
       "name": "build-site:shoot",
@@ -100,182 +100,182 @@
     {
       "name": "assemble-site:shoot",
       "ok": true,
-      "ms": 422
+      "ms": 443
     },
     {
       "name": "build-site:post",
       "ok": true,
-      "ms": 606
+      "ms": 612
     },
     {
       "name": "assemble-site:post",
       "ok": true,
-      "ms": 423
+      "ms": 434
     },
     {
       "name": "build-site:animation",
       "ok": true,
-      "ms": 575
+      "ms": 565
     },
     {
       "name": "assemble-site:animation",
       "ok": true,
-      "ms": 371
+      "ms": 382
     },
     {
       "name": "build-site:formats",
       "ok": true,
-      "ms": 712
+      "ms": 670
     },
     {
       "name": "assemble-site:formats",
       "ok": true,
-      "ms": 531
+      "ms": 541
     },
     {
       "name": "build-site:tools",
       "ok": true,
-      "ms": 935
+      "ms": 942
     },
     {
       "name": "assemble-site:tools",
       "ok": true,
-      "ms": 866
+      "ms": 821
     },
     {
       "name": "build-site:context",
       "ok": true,
-      "ms": 621
+      "ms": 623
     },
     {
       "name": "assemble-site:context",
       "ok": true,
-      "ms": 484
+      "ms": 438
     },
     {
       "name": "ai6-build",
       "ok": true,
-      "ms": 210
+      "ms": 208
     },
     {
       "name": "ai6-qa",
       "ok": true,
-      "ms": 1623
+      "ms": 1572
     },
     {
       "name": "purge-css",
       "ok": true,
-      "ms": 1306
+      "ms": 1305
     },
     {
       "name": "qa-sites",
       "ok": true,
-      "ms": 2200
+      "ms": 2112
     },
     {
       "name": "qa-links",
       "ok": true,
-      "ms": 2444
+      "ms": 2387
     },
     {
       "name": "media-audit-rendered",
       "ok": true,
-      "ms": 11652
+      "ms": 11463
     },
     {
       "name": "audit-inbound-links",
       "ok": true,
-      "ms": 452
+      "ms": 445
     },
     {
       "name": "audit-intent-clusters",
       "ok": true,
-      "ms": 58
+      "ms": 59
     },
     {
       "name": "content-utility-audit",
       "ok": true,
-      "ms": 6873
+      "ms": 6752
     },
     {
       "name": "content-distinctiveness-audit",
       "ok": true,
-      "ms": 2016
+      "ms": 2010
     },
     {
       "name": "a11y-contrast-audit",
       "ok": true,
-      "ms": 42
+      "ms": 39
     },
     {
       "name": "seo-audit",
       "ok": true,
-      "ms": 803
+      "ms": 807
     },
     {
       "name": "jsonld-audit",
       "ok": true,
-      "ms": 283
+      "ms": 285
     },
     {
       "name": "compat-audit",
       "ok": true,
-      "ms": 260
+      "ms": 265
     },
     {
       "name": "editorial-grade-audit",
       "ok": true,
-      "ms": 2164
+      "ms": 2178
     },
     {
       "name": "terminology-audit",
       "ok": true,
-      "ms": 124
+      "ms": 121
     },
     {
       "name": "depth-baseline-audit",
       "ok": true,
-      "ms": 1987
+      "ms": 1977
     },
     {
       "name": "a11y-audit",
       "ok": true,
-      "ms": 580
+      "ms": 582
     },
     {
       "name": "perf-budget",
       "ok": true,
-      "ms": 5879
+      "ms": 5830
     },
     {
       "name": "build-manifest",
       "ok": true,
-      "ms": 2435
+      "ms": 2640
     },
     {
       "name": "summary-initial",
       "ok": true,
-      "ms": 59
+      "ms": 56
     },
     {
       "name": "docs-consistency",
       "ok": true,
-      "ms": 184
+      "ms": 189
     },
     {
       "name": "run-gates",
       "ok": true,
-      "ms": 44
+      "ms": 45
     },
     {
       "name": "summary-final",
       "ok": true,
-      "ms": 57
+      "ms": 56
     },
     {
       "name": "build-manifest-final",
       "ok": true,
-      "ms": 2604
+      "ms": 2448
     }
   ]
 }

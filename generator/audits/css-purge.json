@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T16:10:08.312Z",
+  "generated_at": "2026-12-16T16:33:34.441Z",
   "note": "Post-build CSS purge: drops selectors whose classes appear in no rendered HTML; runtime state classes are safelisted.",
   "sites": [
     {

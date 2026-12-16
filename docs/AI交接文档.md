@@ -6,9 +6,9 @@
 ## 2026-12-16 先读这一段（V3 本地收口版）
 
 - 当前口径：**670 对 / 1,340 篇 / 深读 450 对 / 模板 1,394 / 术语 220 / 主题 36 / 路径 14 / route-card 30**；出版级 670/670 ≥22（430 满分、均分 23.63）；深度底线 1,144/1,144；媒体台账 2,030 assets（真实授权照片 651、原创图解 1,367、AI 示意 12）。
-- 工程：已删 16 MB `static-articles-data.json` 单源化；全量构建 **12,843 文件 / 227.6 MB / 81.1s**；门禁 **15 项：14 pass / 1 warn / 0 fail**（warn：外链 20 个 403/429 反爬 + 4 个超时，真死链 0）；`npm test` 96/96；axe 90 页 0 违规；六视口 54 项 0 溢出；Lighthouse 9 站四项 100；docs-consistency 25/25。详见 `docs/V3完成报告与交接-2026-12-16.md` 与 `docs/质量看板.md`。
-- 构建：`$env:PATH="C:\Python314;\Program Files\nodejs;$env:PATH"; $env:PYTHONPATH="C:\Users\chenhua\tvn-pydeps"`（实际路径 `C:\Users\chenhua\tvcn-pydeps`）；`node generator\build-all.mjs`。
-- **未完成的工程债**：`/app/tvcn-ui-v2.js` 仍约 2.7 MB 未按路由拆包；`generator/build-site.mjs` 未拆模块；未上 tsc/ESLint/覆盖率/golden。不要声称已达标。
+- 工程：已删 16 MB `static-articles-data.json` 单源化；全量构建 **12,845 文件 / 227.6 MB / 80.2s**；门禁 **15 项：14 pass / 1 warn / 0 fail**（warn：外链 20 个 403/429 反爬 + 4 个超时，真死链 0）；`npm test` **105/105**（覆盖率 line 97.58% / functions 89.66%）；`npm run typecheck` 与 `npm run lint` 0 error；`npm run golden` 21 页 HTML 快照通过；axe 90 页 0 违规；六视口 54 项 0 溢出；Lighthouse 9 站四项 100；docs-consistency 25/25。详见 `docs/V3完成报告与交接-2026-12-16.md` 与 `docs/质量看板.md`。
+- 构建：`$env:PATH="C:\Python314;\Program Files\nodejs;$env:PATH"; $env:PYTHONPATH="C:\Users\chenhua\tvcn-pydeps"`；`node generator\build-all.mjs`；日常改动用 `npm run check`（typecheck + lint + coverage tests + 15 项门禁 + golden）。
+- **工程硬化已完成**：`/app/tvcn-ui-v2.js` 为 1,981 B 启动入口（gzip 1,051 B），核心逻辑与目录数据拆为 `tvcn-ui-v2-core.js` / `tvcn-ui-v2-data.js` 首屏后 deferred chunks；`generator/build-site.mjs` 瘦身至 728 行并实际 import `generator/lib/{content,render,seo,media,ai,shell,feed}.mjs`。不要再写“工程债未完成”。
 - 线上发布：本轮已获用户明确授权，按 `docs/发布与回滚手册.md` 用 `C:\Users\chenhua\.config\gh_api_env\tvn.org.env` 中的账号/令牌（只在命令内读取，不打印）完成推送、发布与 `verify-online.mjs`；发布结果以 `generator/audits/online-verify.json` 为准。
 ---
 

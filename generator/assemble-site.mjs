@@ -114,7 +114,9 @@ write('robots.txt', robots);
 // Cache name is derived from the build inputs, so every shell/UI change invalidates old caches.
 const fp = crypto.createHash('sha256')
   .update(fs.readFileSync(path.join(root, 'site-kit/shell/sw.js')))
-  .update(fs.existsSync(path.join(root, 'app/tvcn-ui-v2.js')) ? fs.readFileSync(path.join(root, 'app/tvcn-ui-v2.js')) : Buffer.alloc(0))
+  .update(fs.readFileSync(path.join(root, 'app/tvcn-ui-v2.js')))
+  .update(fs.readFileSync(path.join(root, 'app/tvcn-ui-v2-core.js')))
+  .update(fs.readFileSync(path.join(root, 'app/tvcn-ui-v2-data.js')))
   .update(fs.readFileSync(path.join(root, 'site-kit/assets/reading.css')))
   .digest('hex').slice(0, 12);
 const SW_CACHE_VERSION = `tvcn-shell-${fp}`;
@@ -134,9 +136,9 @@ if (IS_MAIN) {
     .replace('<head>', '<head>\n<base href="/">\n<meta name="robots" content="noindex,follow">')
     .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="从第一条 60 秒短片到商业交付：故事、拍摄、后期、AI、动画、片型与工具，${appPairs} 对中英双语影像制作知识，每篇给出做法与验收。">`);
   write('app/index.html', app);
-  for (const ext of ['css', 'js']) {
-    const src = path.join(root, `app/tvcn-ui-v2.${ext}`);
-    if (fs.existsSync(src)) copy(`app/tvcn-ui-v2.${ext}`, src);
+  for (const file of ['tvcn-ui-v2.css', 'tvcn-ui-v2.js', 'tvcn-ui-v2-core.js', 'tvcn-ui-v2-data.js']) {
+    const src = path.join(root, 'app', file);
+    if (fs.existsSync(src)) copy(`app/${file}`, src);
   }
   // Copy shared assets except large media folders; referenced media is copied by the
   // selective pass below, keeping the main deployment small as the photo library grows.

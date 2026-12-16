@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-12-16T16:34:21.987Z",
+  "ok": true,
+  "errors": [],
+  "home": {
+    "title": "TVCN · 影像制作知识库",
+    "h1": "从第一条片，到专业交付",
+    "stat": "14路径 8专业分站 519双语文章 19片型",
+    "chunks": [
+      "/app/tvcn-ui-v2-core.js?v=20261216",
+      "/app/tvcn-ui-v2-data.js?v=20261216",
+      "/app/tvcn-ui-v2.js"
+    ]
+  },
+  "search": {
+    "h1": "搜索全站",
+    "hasInput": true
+  },
+  "path_title": "7 天第一条片"
+}

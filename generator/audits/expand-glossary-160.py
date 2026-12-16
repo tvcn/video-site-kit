@@ -81,7 +81,7 @@ for site, zh, en, en_label, dz, de, az, ae, slug in NEW:
         % (js_escape(site), js_escape(zh), js_escape(en_label), js_escape(dz), js_escape(de), js_escape(az), js_escape(ae), js_escape('?r=article/' + slug))
     )
 
-app_path = ROOT / 'app/tvcn-ui-v2.js'
+app_path = ROOT / 'app/tvcn-ui-v2-data.js'
 s = app_path.read_text(encoding='utf-8')
 marker = '\n];\n\nconst GLOSSARY_FORMAT_MAP'
 if marker not in s:
@@ -114,6 +114,6 @@ pat = re.compile(r'\{ site: "([^"]+)", term: \{ zh: "([^"]+)", en: "([^"]+)" \},
 for m in pat.finditer(seg):
     site, zh, en, dz, de, az, ae, href = [json.loads('"' + x + '"') if k in (1, 2, 3, 4, 5, 6) else x for k, x in enumerate(m.groups())]
     terms.append({'zh': zh, 'en': en, 'site': site, 'slug_en': en, 'definition_en': de, 'action_en': ae, 'guide': href.replace('?r=article/', '')})
-out = {'schema_version': 1, 'generated_at': '2026-12-16', 'source': 'app/tvcn-ui-v2.js GLOSSARY', 'term_count': len(terms), 'terms': terms}
+out = {'schema_version': 1, 'generated_at': '2026-12-16', 'source': 'app/tvcn-ui-v2-data.js GLOSSARY', 'term_count': len(terms), 'terms': terms}
 (ROOT / 'generator/data/terminology-en.json').write_text(json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 print('terminology terms:', len(terms))

@@ -4,6 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -199,6 +200,22 @@ test('app shell: metadata no longer mentions the stale 490 pair count', () => {
   const html = fs.readFileSync(path.join(root, 'out/main/app/index.html'), 'utf8');
   assert.doesNotMatch(html, /490 对/);
   assert.match(html, /670 对中英双语影像制作知识/);
+});
+test('app shell: first-screen JS <= 300 KB raw / 100 KB gzip; core and catalog are deferred chunks', () => {
+  const entry = fs.readFileSync(path.join(root, 'out/main/app/tvcn-ui-v2.js'));
+  assert.ok(entry.length <= 307200, `entry js ${entry.length} bytes`);
+  assert.ok(zlib.gzipSync(entry, { level: 9 }).length <= 102400, 'entry js gzip');
+  assert.ok(exists('out/main/app/tvcn-ui-v2-core.js'));
+  assert.ok(exists('out/main/app/tvcn-ui-v2-data.js'));
+  const boot = entry.toString('utf8');
+  assert.match(boot, /tvcn-ui-v2-core\.js/);
+  assert.match(boot, /tvcn-ui-v2-data\.js/);
+  const perf = readJson('generator/audits/perf-budget.json');
+  assert.equal(perf.ok, true);
+  assert.ok(perf.app_shell.first_screen_js.bytes <= 307200);
+  assert.ok(perf.app_shell.first_screen_js.gzip <= 102400);
+  assert.ok(perf.app_shell.deferred_chunks.some((x) => x.rel === 'main/app/tvcn-ui-v2-core.js'));
+  assert.ok(perf.app_shell.deferred_chunks.some((x) => x.rel === 'main/app/tvcn-ui-v2-data.js'));
 });
 test('deep ledger: 187 baseline plus 263 new pairs reaches the 450 target', () => {
   const ledger = readJson('generator/data/deep-expansion.json');

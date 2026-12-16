@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T16:10:46.128Z",
+  "checked_at": "2026-12-16T16:34:27.848Z",
   "out_dir": "out",
   "budget": {
     "schema_version": 1,
@@ -10,7 +10,9 @@
     "css_total_max_gzip_bytes": 15360,
     "js_max_bytes": 30720,
     "first_image_max_bytes": 153600,
-    "app_shell_max_bytes": 204800
+    "app_shell_max_bytes": 204800,
+    "app_first_screen_js_max_bytes": 307200,
+    "app_first_screen_js_max_gzip_bytes": 102400
   },
   "html": {
     "count": 2880,
@@ -172,7 +174,33 @@
     "over_budget_count": 204
   },
   "app_shell": {
-    "bytes": 9420
+    "bytes": 9420,
+    "first_screen_js": {
+      "files": [
+        {
+          "src": "/app/tvcn-ui-v2.js",
+          "rel": "main/app/tvcn-ui-v2.js",
+          "bytes": 1981,
+          "gzip": 1051
+        }
+      ],
+      "bytes": 1981,
+      "gzip": 1051,
+      "max_bytes": 307200,
+      "max_gzip_bytes": 102400
+    },
+    "deferred_chunks": [
+      {
+        "rel": "main/app/tvcn-ui-v2-core.js",
+        "bytes": 163042,
+        "gzip": 45934
+      },
+      {
+        "rel": "main/app/tvcn-ui-v2-data.js",
+        "bytes": 2585231,
+        "gzip": 689030
+      }
+    ]
   },
   "violations": [],
   "ok": true

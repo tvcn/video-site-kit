@@ -7,5 +7,7 @@
   "css_total_max_gzip_bytes": 15360,
   "js_max_bytes": 30720,
   "first_image_max_bytes": 153600,
-  "app_shell_max_bytes": 204800
+  "app_shell_max_bytes": 204800,
+  "app_first_screen_js_max_bytes": 307200,
+  "app_first_screen_js_max_gzip_bytes": 102400
 }

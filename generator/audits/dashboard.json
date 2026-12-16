@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:10:48.913Z",
+  "generated_at": "2026-12-16T16:34:14.743Z",
   "content": {
     "pairs": 670,
     "documents": 1340,
@@ -27,9 +27,9 @@
     "depth.coverage_acceptance": 100,
     "depth.coverage_figure": 100,
     "depth.coverage_template": 100,
-    "build.files": 12843,
-    "build.bytes": 238698180,
-    "build.duration_seconds": 80.8,
+    "build.files": 12845,
+    "build.bytes": 238697112,
+    "build.duration_seconds": 80.2,
     "perf.html_max_bytes": 50646,
     "perf.css_gzip_max_bytes": 12871,
     "a11y.error_count": 0,

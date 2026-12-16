@@ -29,7 +29,7 @@ tpl_ids=set()
 if app and 'TEMPLATES' in app: tpl_ids=set(x['id'] for x in app['TEMPLATES'])
 else:
     import re
-    h=(ROOT/'app/tvcn-ui-v2.html').read_text(encoding='utf-8') + '\n' + ((ROOT/'app/tvcn-ui-v2.js').read_text(encoding='utf-8') if (ROOT/'app/tvcn-ui-v2.js').exists() else '')
+    h=(ROOT/'app/tvcn-ui-v2.html').read_text(encoding='utf-8') + '\n' + ((ROOT/'app/tvcn-ui-v2-data.js').read_text(encoding='utf-8') if (ROOT/'app/tvcn-ui-v2-data.js').exists() else '')
     m=re.search(r'const TEMPLATES = (\[.*?\]);\s*\n', h, re.S)
     if m: tpl_ids=set(re.findall(r'id:\s*[\"\x27]([^\"\x27]+)', m.group(1)))
 calc_slugs=set(x['slug'] for x in idx if x['lang']=='zh' and x['type']=='calculator')
@@ -59,7 +59,7 @@ rc_zh=sum(1 for p in (ROOT/'content/formats/zh').rglob('*.md') if '## 制作路�
 rc_en=sum(1 for p in (ROOT/'content/formats/en').rglob('*.md') if '## Production route' in p.read_text(encoding='utf-8'))
 if rc_zh < 19: errors.append(f'route-card zh {rc_zh}/19')
 if rc_en < 19: errors.append(f'route-card en {rc_en}/19')
-html=(ROOT/'app/tvcn-ui-v2.html').read_text(encoding='utf-8') + '\n' + ((ROOT/'app/tvcn-ui-v2.js').read_text(encoding='utf-8') if (ROOT/'app/tvcn-ui-v2.js').exists() else '')
+html=(ROOT/'app/tvcn-ui-v2.html').read_text(encoding='utf-8') + '\n' + ((ROOT/'app/tvcn-ui-v2-data.js').read_text(encoding='utf-8') if (ROOT/'app/tvcn-ui-v2-data.js').exists() else '')
 pi=html.find('const PATHS = ')
 pdata=None
 if pi>=0:

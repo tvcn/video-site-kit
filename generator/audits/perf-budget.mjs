@@ -68,6 +68,39 @@ const overImage = imageRows.filter((r) => r.bytes > imageBudget);
 // app shell budget (W2-4 target: first screen <= 200 KB)
 const appHtml = rows.find((r) => isAppShell(r.rel) && r.rel.endsWith('/app/index.html'));
 const appBytes = appHtml ? appHtml.bytes : 0;
+// App first-screen JS: scripts referenced directly by the app entry HTML. The
+// entry shell is tiny; core logic and catalog data are deferred chunks loaded
+// after first paint and reported separately (not part of initial HTML bytes).
+const appFirstScreenJs = [];
+if (appHtml) {
+  const full = path.join(outRoot, appHtml.rel);
+  const html = fs.readFileSync(full, 'utf8');
+  const srcs = [...html.matchAll(/<script\b[^>]*\bsrc=["']([^"']+)["'][^>]*>/gi)].map((m) => m[1]);
+  const appSite = appHtml.rel.split('/')[0];
+  for (const src of srcs) {
+    if (/^https?:/i.test(src)) continue;
+    const clean = src.split('?')[0];
+    const rel = clean.startsWith('/')
+      ? clean.replace(/^\/+/, '')
+      : path.posix.join(path.dirname(appHtml.rel), clean);
+    const resolvedRel = clean.startsWith('/') ? `${appSite}/${clean.replace(/^\/+/, '')}` : rel;
+    const file = path.join(outRoot, resolvedRel);
+    if (!fs.existsSync(file)) continue;
+    const buf = fs.readFileSync(file);
+    appFirstScreenJs.push({ src, rel: resolvedRel, bytes: buf.length, gzip: zlib.gzipSync(buf, { level: 9 }).length });
+  }
+}
+const appJsRaw = appFirstScreenJs.reduce((sum, x) => sum + x.bytes, 0);
+const appJsGzip = appFirstScreenJs.reduce((sum, x) => sum + x.gzip, 0);
+const appJsRawBudget = budget.app_first_screen_js_max_bytes || 307200;
+const appJsGzipBudget = budget.app_first_screen_js_max_gzip_bytes || 102400;
+if (appHtml) {
+  if (appJsRaw > appJsRawBudget) violations.push(`APP first-screen JS: ${appJsRaw} raw > ${appJsRawBudget}`);
+  if (appJsGzip > appJsGzipBudget) violations.push(`APP first-screen JS gzip: ${appJsGzip} > ${appJsGzipBudget}`);
+}
+const appLazyChunks = rows
+  .filter((r) => isAppShell(r.rel) && r.ext === '.js' && !appFirstScreenJs.some((x) => x.rel === r.rel))
+  .map((r) => ({ rel: r.rel, bytes: r.bytes, gzip: r.gzip }));
 
 const report = {
   checked_at: new Date().toISOString(),
@@ -77,7 +110,11 @@ const report = {
   css: cssBySite,
   js: { count: jsRows.length, max_bytes: jsRows.slice().sort((a, b) => b.bytes - a.bytes)[0]?.bytes || 0 },
   images: { count: imageRows.length, largest: largestImages, over_budget_count: overImage.length },
-  app_shell: { bytes: appBytes },
+  app_shell: {
+    bytes: appBytes,
+    first_screen_js: { files: appFirstScreenJs, bytes: appJsRaw, gzip: appJsGzip, max_bytes: appJsRawBudget, max_gzip_bytes: appJsGzipBudget },
+    deferred_chunks: appLazyChunks,
+  },
   violations,
   ok: violations.length === 0,
 };

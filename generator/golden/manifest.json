@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "generated_by": "generator/audits/golden-html.mjs",
+  "files": {
+    "main/index.html": {
+      "snapshot": "generator/golden/main__index.html.html",
+      "bytes": 18007,
+      "sha256": "4a8b4d33ca72d9100feee3f0fb95ed5ab9bf2db9d45f32628130780f9b5be3d3"
+    },
+    "story/index.html": {
+      "snapshot": "generator/golden/story__index.html.html",
+      "bytes": 26350,
+      "sha256": "e3b235e0419d4eb980563d4d1d687e5f966ccc5210fc22f71e635f6b4b012e7f"
+    },
+    "shoot/index.html": {
+      "snapshot": "generator/golden/shoot__index.html.html",
+      "bytes": 25995,
+      "sha256": "983c169b70381c5c5b0fdd8a379de9e36edae9e6642ee5c6f0297c90be8c9517"
+    },
+    "post/index.html": {
+      "snapshot": "generator/golden/post__index.html.html",
+      "bytes": 28430,
+      "sha256": "9fd2f646ab67aa2922aaa50eea44ca82013e9220efadcc7d291e92076674a3aa"
+    },
+    "ai/index.html": {
+      "snapshot": "generator/golden/ai__index.html.html",
+      "bytes": 17047,
+      "sha256": "7b3deba44bd626db460a3dd09f68823dab58041fd3a2c5d85872f2c08e627a2a"
+    },
+    "animation/index.html": {
+      "snapshot": "generator/golden/animation__index.html.html",
+      "bytes": 25583,
+      "sha256": "515ea80a51013d4a7f03fea1a0492cdb6a7af41fa406e2edea6bcdd9953e11c1"
+    },
+    "formats/index.html": {
+      "snapshot": "generator/golden/formats__index.html.html",
+      "bytes": 32796,
+      "sha256": "af8203c64261f4d082886d3ca90ad1c28490af46fbda385d49979fca8126c4c1"
+    },
+    "tools/index.html": {
+      "snapshot": "generator/golden/tools__index.html.html",
+      "bytes": 47608,
+      "sha256": "235869b053a756a1080506b54a4b2f6ec3da3a0ddb5e275b3d89cd896b57f482"
+    },
+    "context/index.html": {
+      "snapshot": "generator/golden/context__index.html.html",
+      "bytes": 29251,
+      "sha256": "8685320b408489f344bf800cd1cb6bdae7d39601592947a7d780afa0ecf77ce0"
+    },
+    "main/search/index.html": {
+      "snapshot": "generator/golden/main__search__index.html.html",
+      "bytes": 20704,
+      "sha256": "1003a076fba4ea553aa277fe6f6950c6d3742a05382d9e5abe9d323439eb2b99"
+    },
+    "main/404.html": {
+      "snapshot": "generator/golden/main__404.html.html",
+      "bytes": 7131,
+      "sha256": "3337f68d73762ce88a26923bc71c4a7ffe3b3e4644824d5e3ee54d4bc1e8b5c7"
+    },
+    "main/glossary/index.html": {
+      "snapshot": "generator/golden/main__glossary__index.html.html",
+      "bytes": 11672,
+      "sha256": "82cedb912348f3c545cc223d14959adc81b5372af218bacfcd48a0464eb8a450"
+    },
+    "main/image-credits/index.html": {
+      "snapshot": "generator/golden/main__image-credits__index.html.html",
+      "bytes": 38639,
+      "sha256": "cad732d2446fb909a8233117a4f0e34f907dfbd3e052871ad031858df482a041"
+    },
+    "main/article/first-film/index.html": {
+      "snapshot": "generator/golden/main__article__first-film__index.html.html",
+      "bytes": 27124,
+      "sha256": "14af96f893c0254dbf02ff41e6095420c861c10507beb38a2831e86ee7c1a584"
+    },
+    "main/en/article/first-film/index.html": {
+      "snapshot": "generator/golden/main__en__article__first-film__index.html.html",
+      "bytes": 28835,
+      "sha256": "ce8ec91d96ef6a1722963b219136507caccab8f3bf231855ab3767321e3cd34c"
+    },
+    "story/article/logline/index.html": {
+      "snapshot": "generator/golden/story__article__logline__index.html.html",
+      "bytes": 24220,
+      "sha256": "e7668ce0c2a7b130ef2e06a0d09c3fc9982e27d9750c093e6651691d6e92a2ca"
+    },
+    "story/en/index.html": {
+      "snapshot": "generator/golden/story__en__index.html.html",
+      "bytes": 26235,
+      "sha256": "96a4cfa139ce35e87ffdc83cd9a30b8c7d937acd873d816daa1c4efceeb7117c"
+    },
+    "main/about/index.html": {
+      "snapshot": "generator/golden/main__about__index.html.html",
+      "bytes": 11030,
+      "sha256": "5636b6e5ce0f89911f7c881a1aea6e85554b314210e725ad00d921ac42c85a7e"
+    },
+    "main/recent/index.html": {
+      "snapshot": "generator/golden/main__recent__index.html.html",
+      "bytes": 27170,
+      "sha256": "49204c988dfbb8135fcbeca7c724babcc5f70f1b0466eb9ad9eaff60e3234c57"
+    },
+    "main/en/search/index.html": {
+      "snapshot": "generator/golden/main__en__search__index.html.html",
+      "bytes": 20804,
+      "sha256": "9bb800dc2788155d16a9f8a51739a1ab47a6f321098df7db16e4359cac17f001"
+    },
+    "main/en/index.html": {
+      "snapshot": "generator/golden/main__en__index.html.html",
+      "bytes": 18772,
+      "sha256": "54ac87db5980d25a2f08cc5d37645a3817511dd9dfc76cc36ac424dbc5c1c662"
+    }
+  }
+}
