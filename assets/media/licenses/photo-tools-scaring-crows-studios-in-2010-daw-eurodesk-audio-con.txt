@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-scaring-crows-studios-in-2010-daw-eurodesk-audio-con
+commons_title: File:Scaring Crows Studios in 2010 - DAW, Eurodesk audio console, near field monitor, and additional tape recorders (2010-03-14 00.31.33 by John Clift).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Scaring_Crows_Studios_in_2010_-_DAW,_Eurodesk_audio_console,_near_field_monitor,_and_additional_tape_recorders_(2010-03-14_00.31.33_by_John_Clift).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Scaring_Crows_Studios_in_2010_-_DAW%2C_Eurodesk_audio_console%2C_near_field_monitor%2C_and_additional_tape_recorders_%282010-03-14_00.31.33_by_John_Clift%29.jpg/1920px-Scaring_Crows_Studios_in_2010_-_DAW%2C_Eurodesk_audio_console%2C_near_field_monitor%2C_and_additional_tape_recorders_%282010-03-14_00.31.33_by_John_Clift%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/66/Scaring_Crows_Studios_in_2010_-_DAW%2C_Eurodesk_audio_console%2C_near_field_monitor%2C_and_additional_tape_recorders_%282010-03-14_00.31.33_by_John_Clift%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: John Clift
+credit: DSC_5968
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4256x2832
+saved_dimensions: 1600x1065
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: DSC_5968 from Flickr album "201003 New Studio" by John Clift Further reading About Scaring Crows. ScaringCrows.com. Scaring Crows Records. "Roster: John Clift, Michael Clift, The North" Scaring Crows Records - About. facebook. "Founded on February 29, 2012 / Record label with an interest in real music / Scaring Crows is a boutique record label and media publishing organisation. with their own studios, and very much a DIY ethic. We embrace both new and old technologies, but avoid anything that feels corporate."
+categories: Digital audio workstations|Taken with Nikon D700|Audio consoles|Tape recorders|Flickr images reviewed by FlickreviewR|Blue chairs|Near field monitors|Behringer mixers|Multitrack recorders by Fostex|Files from John Clift Flickr stream|Scaring Crows Studios
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

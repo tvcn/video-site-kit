@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-clapper-bridge-110
+commons_title: File:Clapper Bridge 110.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Clapper_Bridge_110.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Clapper_Bridge_110.jpg/1920px-Clapper_Bridge_110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/7b/Clapper_Bridge_110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Chris Light
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4479x3013
+saved_dimensions: 1600x1077
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Postbridge and the Clapper Bridge at Postbridge over the East Dart River in the Dartmoors.
+categories: Postbridge Clapper Bridge|Post Bridge, Postbridge|Self-published work|Postbridge n Clapper Image by CLight
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,6 +1,7 @@
 const CACHE = "tvcn-shell-2026-11-24-v7";
 const SHELL = [
   "./app/index.html",
+  "./offline.html",
   "./manifest.webmanifest",
   "./assets/icon-192.png",
   "./assets/icon-512.png",
@@ -32,7 +33,7 @@ self.addEventListener("fetch", (event) => {
           caches.open(CACHE).then((cache) => cache.put(request, copy));
           return response;
         })
-        .catch(() => caches.match(request).then((cached) => cached || caches.match("./app/index.html")))
+        .catch(() => caches.match(request).then((cached) => cached || caches.match("./offline.html") || caches.match("./app/index.html")))
     );
     return;
   }

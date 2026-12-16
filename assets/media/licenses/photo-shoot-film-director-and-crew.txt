@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-film-director-and-crew
+commons_title: File:Film Director and Crew.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Film_Director_and_Crew.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Film_Director_and_Crew.jpg/1920px-Film_Director_and_Crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/65/Film_Director_and_Crew.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: AiClassEland at English Wikibooks
+credit: Transferred from en.wikibooks to Commons by QuiteUnusual using CommonsHelper.
+license_short: CC-BY-SA-2.5
+license_raw: cc-by-sa-2.5
+usage_terms: Creative Commons Attribution-Share Alike 2.5
+license_url: https://creativecommons.org/licenses/by-sa/2.5/
+license_version: 2.5
+retrieved_at: 2026-12-16
+source_dimensions: 3504x2336
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: 
+categories: Taken with Canon EOS 20D|Media lacking a description|Film crews|Self-published work|People with video cameras|Females with headphones|AKG Acoustics headphones|Panasonic video cameras
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

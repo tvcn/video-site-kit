@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg
+commons_title: File:Filmmuseum Berlin - Frame By Frame - Metropolis lost negative.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Filmmuseum_Berlin_-_Frame_By_Frame_-_Metropolis_lost_negative.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Filmmuseum_Berlin_-_Frame_By_Frame_-_Metropolis_lost_negative.jpg/1920px-Filmmuseum_Berlin_-_Frame_By_Frame_-_Metropolis_lost_negative.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/1f/Filmmuseum_Berlin_-_Frame_By_Frame_-_Metropolis_lost_negative.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: SunOfErat
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4032x3024
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Part of the 16mm film negative with the famous lost scenes from Metropolis, then found at Museo del Cine Pablo Ducrós Hicken, Buenos Aires, and integrated into the movie. From Frame By Frame exhibition about film restoration on display at the Museum of Film and Television Berlin, Deutsche Kinemathek.
+categories: Metropolis (film)|Lost films|16 mm film|Film preservation|Museo del Cine Pablo Ducrós Hicken|Self-published work|Film reel canisters|Files with coordinates missing SDC location of creation|Frame By Frame exhibition, Filmmuseum Berlin
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

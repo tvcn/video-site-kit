@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-live-room-and-microphone-at-audio-mix-house-studio-c
+commons_title: File:Live room and microphone at Audio Mix House, Studio C (13431045144).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Live_room_and_microphone_at_Audio_Mix_House,_Studio_C_(13431045144).jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/4/45/Live_room_and_microphone_at_Audio_Mix_House%2C_Studio_C_%2813431045144%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/45/Live_room_and_microphone_at_Audio_Mix_House%2C_Studio_C_%2813431045144%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Audio Mix House from United States
+credit: Live room and microphone at Audio Mix House, Studio C
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 1351x900
+saved_dimensions: 1351x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Las Vegas, NV
+categories: Taken with Canon EOS 6D|Flickr images reviewed by FlickreviewR|Files with coordinates missing SDC location of creation|Microphone settings|Sound baffles on recording studios|Tracking rooms of recording studios|Audio Mix House|Files from Audio Mix House Flickr stream
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

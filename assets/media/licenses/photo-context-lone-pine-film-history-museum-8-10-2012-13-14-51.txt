@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-lone-pine-film-history-museum-8-10-2012-13-14-51
+commons_title: File:Lone Pine Film History Museum 8-10-2012 13-14-51.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:Lone_Pine_Film_History_Museum_8-10-2012_13-14-51.JPG
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Lone_Pine_Film_History_Museum_8-10-2012_13-14-51.JPG/1920px-Lone_Pine_Film_History_Museum_8-10-2012_13-14-51.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e8/Lone_Pine_Film_History_Museum_8-10-2012_13-14-51.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Paul Hermans
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 4271x2402
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Lone Pine Film History Museum te Lone Pine, CA, USA
+categories: GFDL|Taken with Nikon D90|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|Lone Pine Film History Museum|Self-published work|Files by User Paul Hermans - West America 2012
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

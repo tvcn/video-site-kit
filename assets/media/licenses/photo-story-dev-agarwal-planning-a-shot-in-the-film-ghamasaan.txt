@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan
+commons_title: File:Dev Agarwal planning a shot in the film Ghamasaan.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Dev_Agarwal_planning_a_shot_in_the_film_Ghamasaan.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Dev_Agarwal_planning_a_shot_in_the_film_Ghamasaan.jpg/1920px-Dev_Agarwal_planning_a_shot_in_the_film_Ghamasaan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/85/Dev_Agarwal_planning_a_shot_in_the_film_Ghamasaan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Devftii
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 2047x945
+saved_dimensions: 1600x738
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Dev Agarwal filming Ghamasaan
+categories: CC-Zero|Self-published work|All media needing categories as of 2026|Media needing categories as of 17 October 2026
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

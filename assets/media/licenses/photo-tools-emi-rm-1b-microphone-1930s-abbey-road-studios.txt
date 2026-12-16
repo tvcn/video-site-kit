@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-emi-rm-1b-microphone-1930s-abbey-road-studios
+commons_title: File:EMI RM-1B microphone (1930s), Abbey Road Studios.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:EMI_RM-1B_microphone_(1930s),_Abbey_Road_Studios.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/EMI_RM-1B_microphone_%281930s%29%2C_Abbey_Road_Studios.jpg/1920px-EMI_RM-1B_microphone_%281930s%29%2C_Abbey_Road_Studios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/6c/EMI_RM-1B_microphone_%281930s%29%2C_Abbey_Road_Studios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Josephenus P. Riley
+credit: Flickr: SAM_4391
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 2048x1536
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Microphones Since the 1930s, microphones have been a key element in any recording session. They are the 'ears' of the studio, as they transform sound into electronic signals which can then be recorded. Abbey Road Studios' large collection of microphone is one of the best in the world. Vintage microphones are extremely valuable and prized by any studio. Abbey Road's unique collection comprises a large number of originals, spanning decades. It is a working collection, as the microphones used on recording sessions today are often the very ones that have been used by legendary artists throughout the studios' long history. (quotes from the description) EMI RM-1B microphone (1930s) This microphone was designed by Alan Blumlein, an EMI engineer and pioneer of many recording advances of the 20th c
+categories: Alan Blumlein|Ribbon microphones|Recording the Beatles|Flickr images uploaded by Flickr upload bot|Uploaded by user Clusternote|Microphones in the 1930s|Abbey Road Studios (flat list)|Abbey Road Studios equipment|Vintage microphones|Files from Josephenus P. Riley Flickr stream
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

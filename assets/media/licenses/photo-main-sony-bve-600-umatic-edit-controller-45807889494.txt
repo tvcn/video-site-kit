@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-main-sony-bve-600-umatic-edit-controller-45807889494
+commons_title: File:Sony BVE-600 UMatic edit controller (45807889494).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sony_BVE-600_UMatic_edit_controller_(45807889494).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sony_BVE-600_UMatic_edit_controller_%2845807889494%29.jpg/1920px-Sony_BVE-600_UMatic_edit_controller_%2845807889494%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/70/Sony_BVE-600_UMatic_edit_controller_%2845807889494%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Richard Ash
+credit: IMG_5641
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4272x2848
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Sony BVE-600 UMatic edit controller for a three-machine video edit suite.
+categories: Video productions|U-Matic|Flickr images reviewed by FlickreviewR 2|Files with coordinates missing SDC location of creation (53° N, 3° W)|Collections of the Museum of Science and Industry in Manchester
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

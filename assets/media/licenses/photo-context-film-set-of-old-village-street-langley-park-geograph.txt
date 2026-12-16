@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-film-set-of-old-village-street-langley-park-geograph
+commons_title: File:Film set of old village street, Langley Park (geograph 5745502).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Film_set_of_old_village_street,_Langley_Park_(geograph_5745502).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Film_set_of_old_village_street%2C_Langley_Park_%28geograph_5745502%29.jpg/1920px-Film_set_of_old_village_street%2C_Langley_Park_%28geograph_5745502%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/ab/Film_set_of_old_village_street%2C_Langley_Park_%28geograph_5745502%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: David Hawgood
+credit: From geograph.org.uk
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 3648x2736
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Film set of old village street, Langley Park
+categories: Langley Park, Buckinghamshire|Images from Geograph Britain and Ireland|Information field template with formatting|Images by David Hawgood|Location shooting in the United Kingdom
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

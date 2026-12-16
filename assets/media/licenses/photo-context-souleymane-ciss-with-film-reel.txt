@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-souleymane-ciss-with-film-reel
+commons_title: File:Souleymane Cissé with film reel.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Souleymane_Ciss%C3%A9_with_film_reel.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/4/48/Souleymane_Ciss%C3%A9_with_film_reel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/48/Souleymane_Ciss%C3%A9_with_film_reel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Cines del Sur Granada Film Festival
+credit: originally posted to Flickr as Souleymane Cissé
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 1280x857
+saved_dimensions: 1280x857
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Souleymane Cissé with film reel at Cines del Sur 2009.
+categories: Film reels|Souleymane Cissé|Festival de Granada Cines del Sur|Flickr images uploaded by Flickr upload bot
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-spring-autumn-bronze-lidded-tripod-ding
+commons_title: File:Spring & Autumn Bronze Lidded Tripod Ding.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Spring_%26_Autumn_Bronze_Lidded_Tripod_Ding.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Spring_%26_Autumn_Bronze_Lidded_Tripod_Ding.jpg/1920px-Spring_%26_Autumn_Bronze_Lidded_Tripod_Ding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/24/Spring_%26_Autumn_Bronze_Lidded_Tripod_Ding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Gary Todd
+credit: https://www.flickr.com/photos/101561334@N08/10099669205/
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 5184x3456
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Shanxi Provincial Museum, Taiyuan. Complete indexed photo collection at www.WorldHistoryPics.com.
+categories: CC-Zero|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Spring and Autumn Period - Ding (vessels)|Bronzes in the Shanxi Museum - Spring and Autumn Period
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

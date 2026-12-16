@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-erupcja-cast-and-crew-at-the-2025-toronto-internatio
+commons_title: File:Erupcja cast and crew at the 2025 Toronto International Film Festival (1).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Erupcja_cast_and_crew_at_the_2025_Toronto_International_Film_Festival_(1).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Erupcja_cast_and_crew_at_the_2025_Toronto_International_Film_Festival_%281%29.jpg/1920px-Erupcja_cast_and_crew_at_the_2025_Toronto_International_Film_Festival_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/46/Erupcja_cast_and_crew_at_the_2025_Toronto_International_Film_Festival_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Kevin Payravi
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4818x3896
+saved_dimensions: 1600x1294
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Erupcja cast and crew at the 2025 Toronto International Film Festival for Erupcja
+categories: Personality rights warning|Self-published work|Information field template with formatting|WikiPortraits photos missing depicts statements|WikiPortraits at 2025 Toronto International Film Festival|2025 film premieres at the Toronto International Film Festival
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

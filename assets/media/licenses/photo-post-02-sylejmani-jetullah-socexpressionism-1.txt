@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-02-sylejmani-jetullah-socexpressionism-1
+commons_title: File:02 Sylejmani Jetullah Socexpressionism (1).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:02_Sylejmani_Jetullah_Socexpressionism_(1).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/02_Sylejmani_Jetullah_Socexpressionism_%281%29.jpg/1920px-02_Sylejmani_Jetullah_Socexpressionism_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/22/02_Sylejmani_Jetullah_Socexpressionism_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: JetullahSylejmani
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 2416x1604
+saved_dimensions: 1600x1062
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Socexpressionism 2017 Installation 2 x 200 x 160 cm Digital postproduction with various portions of socrealist paintings, composed as works of the modern art, by using the computer. UV printed on the canvas SOCEXPRESIONISM As is known, socrealism was the official art of communist states that had contoured art within ideological frames, by propagating and deforming the truth and by negating to the artists the opportunity to reflect the reality through their works of art. Therefore this work titled contradictory and ironically “Socexpresionism” as an unnatural and inexistent artistic movement, is a collage with parts from the Albanian socrealism paintings, in the form of postproduction, through which I intervene “violently” in history through an artistic and “chirurgical” intervention and br
+categories: Post-production|Art of Kosovo|Collages|Conceptual art|Installation art|Postmodern art|Self-published work|Jetullah Sylejmani|Postproduction
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

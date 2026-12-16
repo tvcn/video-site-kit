@@ -1,0 +1,24 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-me-in-the-coach-house-studio-control-room-5371950661
+commons_title: File:Me in the Coach House Studio control room (53719506612).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Me_in_the_Coach_House_Studio_control_room_(53719506612).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Me_in_the_Coach_House_Studio_control_room_%2853719506612%29.jpg/1920px-Me_in_the_Coach_House_Studio_control_room_%2853719506612%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/12/Me_in_the_Coach_House_Studio_control_room_%2853719506612%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Steve Knight from Halstead, United Kingdom
+credit: Me in the Coach House Studio control room
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 5233x3889
+saved_dimensions: 1600x1189
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is difficult to know where to start - beginning with Dave Edmunds "Can you hear me knocking?" and "How Long" by Ace (featuring Paul Carrack on vocals, through Silver Machine by Hawkwind, two Rush albums (A Farewell to Kings and Hemispheres) right up to today with Royal Blood and Paulo Nutini. But perhaps the most famous artists and certainly the most iconic instruments in the studios are the pianos used by Chris Martin (Coldplay) to write "Yellow", Freddie Mercury to practice "Bohemian Rhapsody" (he did not like the action of the keyboard and hired in a Beckstein instead) and Oasis to record Wonderwall. Guided by Lisa & Amanda, two members of the KIngsley-Ward family who grew up 
+categories: Focal|Studio monitors|Flickr images reviewed by FlickreviewR 2|500-Series racks|Files with coordinates missing SDC location of creation (51° N, 3° W)|Near field monitors|Files from Steve Knight Flickr stream|Control rooms of recording studios|Bantam (TT) patchbays|JBL studio monitors|Rockfield Studios (all files)|Rockfield Studios - recording equipments|Rockfield Studios - Studio 1 Coach House|Nev
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)
+
+replacement_use: replaces AI cover assets/sound-room.jpg with the same licensed real photo photo-post-me-in-the-coach-house-studio-control-room-5371950661.
+cover_transform: center-cropped to 16:9, resized to 1200x675 JPEG q86.

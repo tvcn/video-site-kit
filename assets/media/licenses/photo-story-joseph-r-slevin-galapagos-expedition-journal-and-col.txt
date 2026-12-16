@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-joseph-r-slevin-galapagos-expedition-journal-and-col
+commons_title: File:Joseph R. Slevin Galapagos expedition journal and collecting notebooks, 1905-1906 (inclusive). (20715209515).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Joseph_R._Slevin_Galapagos_expedition_journal_and_collecting_notebooks,_1905-1906_(inclusive)._(20715209515).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Joseph_R._Slevin_Galapagos_expedition_journal_and_collecting_notebooks%2C_1905-1906_%28inclusive%29._%2820715209515%29.jpg/1920px-Joseph_R._Slevin_Galapagos_expedition_journal_and_collecting_notebooks%2C_1905-1906_%28inclusive%29._%2820715209515%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/fb/Joseph_R._Slevin_Galapagos_expedition_journal_and_collecting_notebooks%2C_1905-1906_%28inclusive%29._%2820715209515%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Slevin, Joseph Richard
+credit: https://www.flickr.com/photos/internetarchivebookimages/20715209515/ Source book page: https://archive.org/stream/csfa788564467Part2/#page/n319/mode/1up
+license_short: Public-Domain
+license_raw: 
+usage_terms: No known copyright restrictions
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 2920x1482
+saved_dimensions: 1600x812
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Title: Joseph R. Slevin Galapagos expedition journal and collecting notebooks, 1905-1906 (inclusive). Identifier: csfa788564467Part2 (find matches) Year: [1] (s) Authors: Slevin, Joseph Richard Subjects: Scientific expeditions -- Galapagos Islands.; Scientific expeditions -- South America.; Herpetology -- Galapagos Islands -- Fieldwork.; Zoological specimens -- Collection and preservation -- Galapagos Islands.; Amphibians -- Behavior -- Galapagos Islands.; Amphibians -- Galapagos Islands -- Identification.; Amphibians -- Galapagos Islands -- Classification.; Amphibians -- Collection and preservation -- Galapagos Islands.; Reptiles -- Behavior -- Galapagos Islands. Publisher: Contributing Library: California Academy of Sciences Archives Digitizing Sponsor: IMLS View Book Page: Book Viewer A
+categories: Notebooks|Photos uploaded from Flickr by Fæ using a script|Flickr images reviewed by FlickreviewR|Files from Internet Archive Book Images Flickr stream|Files from Flickr's 'The Commons'|Internet Archive document csfa788564467Part2
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

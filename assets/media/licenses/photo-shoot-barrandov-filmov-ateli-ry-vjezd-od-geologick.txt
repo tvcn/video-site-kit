@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick
+commons_title: File:Barrandov, filmové ateliéry, vjezd od Geologické.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Barrandov,_filmov%C3%A9_ateli%C3%A9ry,_vjezd_od_Geologick%C3%A9.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Barrandov%2C_filmov%C3%A9_ateli%C3%A9ry%2C_vjezd_od_Geologick%C3%A9.jpg/1920px-Barrandov%2C_filmov%C3%A9_ateli%C3%A9ry%2C_vjezd_od_Geologick%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/7f/Barrandov%2C_filmov%C3%A9_ateli%C3%A9ry%2C_vjezd_od_Geologick%C3%A9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: ŠJů
+credit: Self-photographed
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 5037x3468
+saved_dimensions: 1600x1102
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Prague-Hlubočepy, Czech Republic. Barrandov, Slavínského street, film studios.
+categories: Czech Republic photographs taken on 2015-04-21|Barrandov Studios|Slavínského|Self-published work|Files with coordinates missing SDC location of creation
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="婚礼影像团队">
+<rect width="1280" height="720" fill="#f5f7fa"/>
+<rect x="40" y="36" width="1200" height="648" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<rect x="40" y="36" width="14" height="648" rx="7" fill="#8b3a62"/>
+<text x="88" y="100" font-family="sans-serif" font-size="31" font-weight="700" fill="#12263a">婚礼影像团队</text>
+<text x="88" y="132" font-family="sans-serif" font-size="17" fill="#5b6b7b">TVCN · 学习路径七步流程图</text>
+<line x1="88" y1="152" x2="1192" y2="152" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="88" y="170" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="217" r="22" fill="#8b3a62"/>
+<text x="132" y="225" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">1</text>
+<text x="174" y="208" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">套餐边界</text>
+<text x="174" y="236" font-family="sans-serif" font-size="15" fill="#4f6070">先写清机位数量、服务小时、交付内容、修改次数和超时单价。套餐 A 为 1 机位 8 小时</text>
+<text x="174" y="258" font-family="sans-serif" font-size="14" fill="#6b7c8c">一页套餐边界表；超时单价；客户签字确认。</text>
+<rect x="88" y="278" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="325" r="22" fill="#8b3a62"/>
+<text x="132" y="333" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">2</text>
+<text x="174" y="316" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">仪式时间线与关键人物</text>
+<text x="174" y="344" font-family="sans-serif" font-size="15" fill="#4f6070">婚前一周拿到流程表，标出开门、入场、交接、誓言、交换戒指、拥抱和父母致辞，每段写预计分钟</text>
+<text x="174" y="366" font-family="sans-serif" font-size="14" fill="#6b7c8c">带时间与机位的流程表；关键人物名单；现场联系人。</text>
+<rect x="88" y="386" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="433" r="22" fill="#8b3a62"/>
+<text x="132" y="441" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">3</text>
+<text x="174" y="424" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">双机位分工</text>
+<text x="174" y="452" font-family="sans-serif" font-size="15" fill="#4f6070">主机 A 用中长焦跟随人物，负责仪式主体、誓言口型和情绪反应；副机 B 用广角或稳定器负</text>
+<text x="174" y="474" font-family="sans-serif" font-size="14" fill="#6b7c8c">A/B 机位卡；同步方式；禁止越线规则。</text>
+<rect x="88" y="494" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="541" r="22" fill="#8b3a62"/>
+<text x="132" y="549" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">4</text>
+<text x="174" y="532" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">仪式收音与备电</text>
+<text x="174" y="560" font-family="sans-serif" font-size="15" fill="#4f6070">誓词收音优先把领夹麦夹在新郎与主婚人衣领内侧 10–15 厘米处，线缆做防拉环；同时从调</text>
+<text x="174" y="582" font-family="sans-serif" font-size="14" fill="#6b7c8c">三路声源；耳机实听记录；电池与卡余量表。</text>
+<rect x="88" y="602" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="649" r="22" fill="#8b3a62"/>
+<text x="132" y="657" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">5</text>
+<text x="174" y="640" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">关键镜头保底</text>
+<text x="174" y="668" font-family="sans-serif" font-size="15" fill="#4f6070">给每个关键瞬间设“双保险”：入场要全景与近景各一条；誓言要正面口型与手部特写；交换戒指要</text>
+<text x="174" y="690" font-family="sans-serif" font-size="14" fill="#6b7c8c">关键镜头清单逐项打勾；每条至少两条可用素材。</text>
+<rect x="88" y="710" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="757" r="22" fill="#8b3a62"/>
+<text x="132" y="765" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">6</text>
+<text x="174" y="748" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">备份与粗剪结构</text>
+<text x="174" y="776" font-family="sans-serif" font-size="15" fill="#4f6070">停机后 30 分钟内把两张卡的素材分别拷到两块独立硬盘，用校验工具比对文件数与大小，再保</text>
+<text x="174" y="798" font-family="sans-serif" font-size="14" fill="#6b7c8c">两份校验通过的备份；精剪时间线；完整版时间线。</text>
+<rect x="88" y="818" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="865" r="22" fill="#8b3a62"/>
+<text x="132" y="873" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">7</text>
+<text x="174" y="856" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">7 天交付与授权</text>
+<text x="174" y="884" font-family="sans-serif" font-size="15" fill="#4f6070">第 1 天备份与选片，第 2–3 天精剪，第 4 天调色与混音，第 5 天字幕与客户审片</text>
+<text x="174" y="906" font-family="sans-serif" font-size="14" fill="#6b7c8c">交付包、文件名清单、授权说明与客户确认邮件。</text>
+</svg>

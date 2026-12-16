@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-16T10:13:50.693Z",
-  "duration_seconds": 133.3,
-  "files": 9778,
-  "bytes": 119900205,
-  "digest": "9556e809b77c37a2bc5a7c11ed2b0c3fa355ddb29b6aee674da80b9be05cc7f7",
+  "duration_seconds": 81.1,
+  "files": 12843,
+  "bytes": 238698172,
+  "digest": "1607e1168761bf09afe1752a641c507c488c050fb568b950a1809a417690792c",
   "sites": {
     "ai": {
       "files": 138,
@@ -12,44 +12,44 @@
       "digest": "1b422be3d14df5758d204f5cd9c9826be669dc5d1fb0a6794924fcbf230174bd"
     },
     "animation": {
-      "files": 426,
-      "bytes": 7257255,
-      "digest": "6c4d3318aa3cf2c724d1ccab5565d2214b323db1cb9bd61dc55099d1541b6a21"
+      "files": 584,
+      "bytes": 12115634,
+      "digest": "ee5f2189ad6a1edaec7ef79ba3f659ca1bfd4baadf2bfd41629f888f8a7ecf78"
     },
     "context": {
-      "files": 467,
-      "bytes": 7228775,
-      "digest": "3264ade4592a5fa2f1a444374262eb2cdce0ec6a8dd287954b625786af255b76"
+      "files": 756,
+      "bytes": 24637244,
+      "digest": "48a4b2ea4f7bf03f5fcb6280a96b98daceeb9e06f5c10fda656bc52ae06d0ebe"
     },
     "formats": {
-      "files": 611,
-      "bytes": 10589434,
-      "digest": "cbddbbc51988f5e43af91b5ccf077ddd68228f6ee79e46dd38e7ead91e44f325"
+      "files": 936,
+      "bytes": 27787365,
+      "digest": "dc87e5ee797f81e1685541b391be49dc027fc489b980116762aa9298be950219"
     },
     "main": {
-      "files": 5729,
-      "bytes": 47658618,
-      "digest": "fc116dc69cf45a91be0edb760b0ab5be64a6ca76298dc3a5020095bb98ae9834"
+      "files": 6924,
+      "bytes": 61976583,
+      "digest": "41d0cc3cab280a81e5384a994e74c86cf1ca53da26376dd9f160678793927c8e"
     },
     "post": {
-      "files": 491,
-      "bytes": 8723888,
-      "digest": "9854725406199c2946c14d9e3485fb6897f16f39f99eb4a53eeb8c51ff49eae1"
+      "files": 727,
+      "bytes": 18091070,
+      "digest": "471a54e05b872460012cb05e9900704f3736d60da867bfbf609a488c0f36a0a8"
     },
     "shoot": {
-      "files": 470,
-      "bytes": 9184951,
-      "digest": "9535a51d4b340988cd963de66d3a3edb88139d44387a7726f1a91d0c6866205e"
+      "files": 726,
+      "bytes": 30106573,
+      "digest": "a813a0ccec0ecceeca58e75edb961dbf896201542ffe8cd234634681de32972d"
     },
     "story": {
-      "files": 449,
-      "bytes": 8005127,
-      "digest": "eb95fa6aedfad50b89ab6e16c216780476eb2f413da39ffc228855fa2d13b974"
+      "files": 596,
+      "bytes": 15846406,
+      "digest": "0485f9ecd68ceeb65267269e64bee2336ff0861c1bbb56d04adb6a97087b7065"
     },
     "tools": {
-      "files": 997,
-      "bytes": 16122061,
-      "digest": "e33ca25c4be3c58ca68e65acc9e257da78be08c560dc284f71e4b1081b4520a2"
+      "files": 1456,
+      "bytes": 43007201,
+      "digest": "2ba2cdb4ab3b1635b6d88256cde49b21cb407284812c05002c53a98f9381fd0c"
     }
   },
   "gates": []

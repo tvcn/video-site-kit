@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-television-outside-broadcast-unit-8724322710
+commons_title: File:Television Outside Broadcast Unit (8724322710).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Television_Outside_Broadcast_Unit_(8724322710).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Television_Outside_Broadcast_Unit_%288724322710%29.jpg/1920px-Television_Outside_Broadcast_Unit_%288724322710%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/57/Television_Outside_Broadcast_Unit_%288724322710%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: John K Thorne from Dor
+credit: Television Outside Broadcast Unit
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 4896x3672
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Television Outside Broadcast Unit
+categories: CC-Zero|Box rigid trucks|Flickr images reviewed by FlickreviewR 2|Files with coordinates missing SDC location of creation (51° N, 1° W)|Outside broadcast trucks|Patchbays on outside broadcasting vans|Outside broadcasting vans in London|Files from JOHN K THORNE Flickr stream|Flickr images missing SDC published in|Videndum
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

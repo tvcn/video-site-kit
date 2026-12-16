@@ -5,7 +5,8 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const registry = JSON.parse(fs.readFileSync(path.join(root, 'site-kit/sites.json'), 'utf8'));
-const data = JSON.parse(fs.readFileSync(path.join(root, 'generator/data/static-articles-data.json'), 'utf8'));
+const contentIndex = JSON.parse(fs.readFileSync(path.join(root, 'content/index.json'), 'utf8'));
+const data = { zh: contentIndex.items.filter((x) => x.lang === 'zh').map((x) => ({ id: x.slug, site: x.site })) };
 const legacyMap = JSON.parse(fs.readFileSync(path.join(root, 'generator/data/ai-legacy-map.json'), 'utf8')).zh || {};
 const slugSite = Object.fromEntries(data.zh.map((a) => [a.id, a.site]));
 for (const slug of Object.keys(legacyMap)) slugSite[slug] = 'ai';
@@ -92,7 +93,9 @@ for (const cfg of registry.sites.filter((s) => s.kind !== 'ai')) {
   const glossaryDirs = site === 'main'
     ? fs.readdirSync(path.join(out, 'glossary'), { withFileTypes: true }).filter((e) => e.isDirectory()).length
     : 0;
-  const expectedSitemap = site === 'main' ? 18 + expectedPairs * 2 + topicDirs * 2 + glossaryDirs * 2 : 4 + expectedPairs * 2 + 2;
+  const mediaReg = JSON.parse(fs.readFileSync(path.join(root, 'assets/media/registry.json'), 'utf8'));
+  const creditPages = Math.max(1, Math.ceil(mediaReg.assets.filter((a) => a.status === 'approved' && a.kind === 'stock-photo').length / 80));
+  const expectedSitemap = site === 'main' ? 18 + expectedPairs * 2 + topicDirs * 2 + glossaryDirs * 2 + (creditPages - 1) * 2 : 4 + expectedPairs * 2 + 2;
   if (locs.length !== expectedSitemap) fail(site, `sitemap ${locs.length} != ${expectedSitemap}`);
   for (const loc of locs) {
     const u = new URL(loc);

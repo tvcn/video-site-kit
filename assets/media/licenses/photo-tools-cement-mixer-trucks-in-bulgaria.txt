@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-cement-mixer-trucks-in-bulgaria
+commons_title: File:Cement mixer trucks in Bulgaria.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Cement_mixer_trucks_in_Bulgaria.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Cement_mixer_trucks_in_Bulgaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Cement_mixer_trucks_in_Bulgaria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Yordan Zanev
+credit: Транспорт строй
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 1600x1050
+saved_dimensions: 1600x1050
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Mercedes-Benz Actros based cement mixer trucks in Bulgaria.
+categories: Taken with Canon Digital IXUS 70|Files from Picasa Web Albums reviewed by trusted users|Cement mixer trucks in Bulgaria|Mercedes-Benz trucks in Bulgaria|Mercedes-Benz Actros 3236 (first generation)|Mercedes-Benz concrete mixer trucks|Rigid cement mixer trucks|Liebherr cement mixers|CIFA cement mixers
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

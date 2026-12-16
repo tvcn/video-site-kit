@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-animation-3d-medical-animation-corona-virus
+commons_title: File:3D medical animation corona virus.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:3D_medical_animation_corona_virus.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/e/eb/3D_medical_animation_corona_virus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/eb/3D_medical_animation_corona_virus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: https://www.scientificanimations.com
+credit: https://www.scientificanimations.com/wiki-images/
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 1920x1080
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Images combined from a 3D medical animation, depicting the shape of coronavirus as well as the cross-sectional view. Image shows the major elements including the Spike S protein, HE protein, viral envelope, and helical RNA
+categories: Items with VRTS permission confirmed|2020 illustrations|Diagrams about diseases and disorders from Scientific Animations|Illustrations of SARS-CoV-2 virions
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

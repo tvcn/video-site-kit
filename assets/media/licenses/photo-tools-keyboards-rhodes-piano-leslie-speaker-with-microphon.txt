@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-keyboards-rhodes-piano-leslie-speaker-with-microphon
+commons_title: File:Keyboards - Rhodes piano, Leslie speaker with microphone, Hammond C3, Grand piano with microphones - Studio A, In Your Ear Studios.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Keyboards_-_Rhodes_piano,_Leslie_speaker_with_microphone,_Hammond_C3,_Grand_piano_with_microphones_-_Studio_A,_In_Your_Ear_Studios.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Keyboards_-_Rhodes_piano%2C_Leslie_speaker_with_microphone%2C_Hammond_C3%2C_Grand_piano_with_microphones_-_Studio_A%2C_In_Your_Ear_Studios.jpg/1920px-Keyboards_-_Rhodes_piano%2C_Leslie_speaker_with_microphone%2C_Hammond_C3%2C_Grand_piano_with_microphones_-_Studio_A%2C_In_Your_Ear_Studios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e1/Keyboards_-_Rhodes_piano%2C_Leslie_speaker_with_microphone%2C_Hammond_C3%2C_Grand_piano_with_microphones_-_Studio_A%2C_In_Your_Ear_Studios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Will Fisher from Richmond, VA, United States
+credit: Keys
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4989x3326
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: In Your Ear Studios | Richmond, VA Studio A Our largest recording space was designed for optimum music recording. Studio A also comes with a full grande piano, B3 organ, drum kit, and a selection of guitars and guitar amps. Rhodes electric piano Leslie speaker with microphones Hammond C3 Grand piano with microphones
+categories: Taken with Canon EOS 550D|Leslie speakers|Rhodes pianos|Grand pianos|Flickr images reviewed by FlickreviewR|Hammond C3|Photographs by Will Fisher|Files with coordinates missing SDC location of creation|Piano recording|Piano recording microphone setting|Sound baffles on recording studios|Tracking rooms of recording studios|Rhodes Mark I Stage Piano 73-key|Microphone settings (music recording)|In Yo
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

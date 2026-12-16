@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-animation-3d-medical-animation-corona-virus-fa
+commons_title: File:3D-medical-animation-corona-virus-fa.png
+source_page_url: https://commons.wikimedia.org/wiki/File:3D-medical-animation-corona-virus-fa.png
+download_url: https://upload.wikimedia.org/wikipedia/commons/1/17/3D-medical-animation-corona-virus-fa.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/17/3D-medical-animation-corona-virus-fa.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: File:3D medical animation corona virus.jpg: https://www.scientificanimations.com derivative work: 4nn1l2
+credit: This file was derived from: 3D medical animation corona virus.jpg:
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 1920x1080
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Images combined from a 3D medical animation, depicting the shape of coronavirus as well as the cross-sectional view. Image shows the major elements including the Spike S protein, HE protein, viral envelope, and helical RNA
+categories: Retouched pictures|Featured diagrams|Featured pictures on Wikipedia, Persian|Derivative versions|Uploaded with derivativeFX|Persian-language diagrams|Files with Assessments template missing SDC Commons no value quality assessment|Diagrams about diseases and disorders from Scientific Animations|Translated images from Scientific Animations|Illustrations of SARS-CoV-2 virions
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

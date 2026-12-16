@@ -1,0 +1,24 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j
+commons_title: File:Camera and telescopic lens on a tripod -onithology-7July2007.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Camera_and_telescopic_lens_on_a_tripod_-onithology-7July2007.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Camera_and_telescopic_lens_on_a_tripod_-onithology-7July2007.jpg/1920px-Camera_and_telescopic_lens_on_a_tripod_-onithology-7July2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/c4/Camera_and_telescopic_lens_on_a_tripod_-onithology-7July2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Roland Tanglao
+credit: originally posted to Flickr as George Reifel Bird Sanctuary - 20070707-27
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 3504x2336
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Canon EOS Camera and Olivon telescopic lens set up on a on a tripod for taking photographs of birds.
+categories: Taken with Canon EOS 20D|Tripods (photography)|Canon digital SLR cameras|George C. Reifel Migratory Bird Sanctuary|Cameras mounted on tripods|Flickr images uploaded by Flickr upload bot|Photographs by Roland Tanglao|Bird digiscoping
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)
+
+replacement_use: replaces AI cover assets/camera-move.jpg with the same licensed real photo photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j.
+cover_transform: center-cropped to 16:9, resized to 1200x675 JPEG q86.

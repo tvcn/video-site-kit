@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-lens-ring-gaskets-01
+commons_title: File:Lens-ring-gaskets-01.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Lens-ring-gaskets-01.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Lens-ring-gaskets-01.jpg/1920px-Lens-ring-gaskets-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/42/Lens-ring-gaskets-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: CEphoto, Uwe Aranas
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 5092x3395
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: A set of lens ring gaskets (lens shaped joint rings) for high pressure technologie. From left to right BASF lens ring gasket, Steel 30CrNiMo8 (steel number 1.6580), nominal pressure 3600 bar, nominal diameter (i.d.) 50 mm, weight 4170 g BASF lens ring gasket, Steel 30CrNiMo8 (steel number 1.6580), nominal pressure 3600 bar, nominal diameter (i.d.) 25 mm, weight 266 g BASF lens ring gasket, Steel 20CrMoV13-5 (steel number 1.7779), nominal pressure 1600 bar, nominal diameter (i.d.) 10 mm, weight 32 g
+categories: Taken with Canon EOS 5D Mark III|Taken with Canon EF 100mm F2.8L Macro IS USM|High pressure|Self-published work|Information field template with formatting|Objects with white background|Images by Cccefalon|Featured pictures by Cccefalon|Tools on gray background|Featured pictures of optical devices|Focus stacking images of components and devices|Polyethylene production|Images of objects by User:Ccce
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -4,6 +4,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+import os from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { EDITORIAL_DEPTH } from './data/editorial-depth.mjs';
 import { EDITORIAL_HISTORY } from './data/editorial-history.mjs';
@@ -74,7 +76,11 @@ const SITE_CFG = SITE_REGISTRY.sites.find((s) => s.id === SITE_ID);
 if (!SITE_CFG) throw new Error(`unknown site: ${SITE_ID}`);
 const IS_MAIN = SITE_ID === 'main';
 const CONTENT_SITE = SITE_CFG.content_site || SITE_ID;
-const dataPath = path.join(root, 'generator/data/static-articles-data.json');
+let dataPath = process.env.TVCN_ARTICLES_DATA;
+if (!dataPath) {
+  dataPath = path.join(os.tmpdir(), `tvcn-articles-data-${process.pid}.json`);
+  execFileSync(process.env.PYTHON || 'python', [path.join(root, 'generator/build-content-data.py'), '--out', dataPath], { cwd: root, stdio: 'inherit' });
+}
 const outRoot = path.join(root, 'out', SITE_ID);
 fs.rmSync(outRoot, { recursive: true, force: true });
 fs.mkdirSync(outRoot, { recursive: true });
@@ -140,6 +146,12 @@ const TOPICS = [
 { slug: 'animation-motion', site: 'animation', zh: '动作与表演', en: 'Motion and acting', dz: '姿势、时间间距、口型与表演：动画的可信度来自动作里的意图，不是软件。', de: 'Pose, spacing, lip sync and acting: animation reads as believable when action carries intention.', keys: ['表演', '动作', '口型', '角色', '姿势'] },
 { slug: 'context-law', site: 'context', zh: '版权与合规', en: 'Rights and compliance', dz: '合同、授权、肖像与音乐许可：先写清权利范围，再谈创作和交付。', de: 'Contracts, consent, likeness and music licences: define rights before creation and delivery.', keys: ['版权', '授权', '肖像权', '合同', '合规', '许可'] },
 { slug: 'story-dialogue', site: 'story', zh: '对白与潜台词', en: 'Dialogue and subtext', dz: '台词、潜台词与停顿：人物说出口的越少，观众听见的越多。', de: 'Dialogue, subtext and pause: the less a character says aloud, the more the audience hears.', keys: ['对白', '潜台词', '台词', '对话', '停顿'] },
+  { slug: 'context-ai', site: 'context', zh: 'AI 与披露', en: 'AI and disclosure', dz: 'AI 生成、合成标识、模型授权与数据隐私：先让观众知道画面从哪里来，再谈效率。', de: 'AI generation, synthetic-media labels, model terms and data privacy: tell viewers where the image comes from before selling speed.', keys: ['AI', '标识', '合成', '模型', '披露', '数据隐私', '深度合成'] },
+  { slug: 'post-workflow', site: 'post', zh: '后期流程与归档', en: 'Post workflow and archive', dz: '代理、色彩管理、崩溃恢复与归档校验：工程能重开，交付才算完成。', de: 'Proxies, color management, crash recovery and archive checks: delivery is not done until the project can be reopened.', keys: ['代理', '归档', 'LTO', '崩溃', '色彩管理', '工程', '母版'] },
+  { slug: 'main-client', site: 'main', zh: '客户与项目交付', en: 'Clients and project delivery', dz: '启动会、排期、交接包与 KPI：把“拍片”拆成客户能确认的节点和可验收的文件。', de: 'Kickoff, scheduling, handover packs and KPIs: turn a shoot into milestones a client can approve and files they can inspect.', keys: ['客户', '启动', '交接', 'KPI', '排期', '项目', '交付'] },
+  { slug: 'shoot-field', site: 'shoot', zh: '现场应变', en: 'Field craft', dz: '窗光、稳定器、防风、夜景与双机采访：现场条件变了，镜头还要能剪。', de: 'Window light, gimbal steps, wind protection, night streets and two-camera interviews: when conditions change, the take must still cut.', keys: ['窗光', '稳定器', '防风', '夜景', '现场', '双机', '实拍'] },
+  { slug: 'tools-calc', site: 'tools', zh: '现场计算器', en: 'Field calculators', dz: '电池、功率、ND、存储与码率：先在纸上算清，再花现场时间试错。', de: 'Battery, power, ND, storage and bitrate: calculate on paper before spending shoot time on trial and error.', keys: ['计算', '功率', '电池', 'ND', '存储', '码率', '时长'] },
+  { slug: 'animation-principles', site: 'animation', zh: '动画原理', en: 'Animation principles', dz: '关键帧间距、预备动作、挤压拉伸、走路循环与口型：动作的重量藏在帧与帧之间。', de: 'Keyframe spacing, anticipation, squash and stretch, walk cycles and lip sync: the weight of a move lives between frames.', keys: ['关键帧', '预备动作', '挤压', '循环', '口型', '走', '间距'] },
 ];
 
 const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
@@ -815,7 +827,12 @@ function uiScript(lang) {
     large: zh ? '放大字号' : 'Larger text',
     tocShow: zh ? '展开目录' : 'Show contents',
     tocHide: zh ? '收起目录' : 'Hide contents',
-    top: zh ? '回到顶部' : 'Back to top'
+    top: zh ? '回到顶部' : 'Back to top',
+    photo: zh ? '图片查看器' : 'Photo viewer',
+    close: zh ? '关闭' : 'Close',
+    prev: zh ? '上一张' : 'Previous',
+    next: zh ? '下一张' : 'Next',
+    copied: zh ? '已复制' : 'Copied'
   });
   return `<script>(function(){
 var L=${labels};
@@ -854,6 +871,35 @@ document.addEventListener('keydown',function(e){
   if((e.key==='k'||e.key==='K')&&(e.metaKey||e.ctrlKey)){if(searchBtn){e.preventDefault();location.href=searchBtn.getAttribute('href')}return}
   if(e.key==='/'&&!typing&&!e.metaKey&&!e.ctrlKey&&!e.altKey){if(searchBtn){e.preventDefault();location.href=searchBtn.getAttribute('href')}}
 });
+// Reading 2.0: persistent checklist state scoped to this article URL.
+var checks=Array.prototype.slice.call(document.querySelectorAll('.article-body input[data-check]'));
+if(checks.length){
+  var ck='tvcn.checks:'+location.pathname;
+  var saved={};try{saved=JSON.parse(localStorage.getItem(ck)||'{}')||{}}catch(e){}
+  checks.forEach(function(c,i){if(saved[i])c.checked=true;c.addEventListener('change',function(){saved[i]=c.checked;try{localStorage.setItem(ck,JSON.stringify(saved))}catch(e){}})});
+}
+// Reading 2.0: accessible photo lightbox (Esc / arrows / focus return).
+var figures=Array.prototype.slice.call(document.querySelectorAll('.article-body figure img'));
+if(figures.length&&typeof HTMLDialogElement==='function'){
+  var dlg=document.createElement('dialog');dlg.className='lightbox-dialog';dlg.setAttribute('aria-label',L.photo||'Photo viewer');
+  dlg.innerHTML='<button type="button" class="lightbox-close" aria-label="'+(L.close||'Close')+'">×</button><button type="button" class="lightbox-prev" aria-label="'+(L.prev||'Previous')+'">‹</button><button type="button" class="lightbox-next" aria-label="'+(L.next||'Next')+'">›</button><figure><img alt=""><figcaption></figcaption></figure>';
+  document.body.appendChild(dlg);
+  var lbImg=dlg.querySelector('img'),lbCap=dlg.querySelector('figcaption'),cur=0,lastFocus=null;
+  var show=function(i){cur=(i+figures.length)%figures.length;var f=figures[cur].closest('figure');var im=figures[cur];lbImg.src=im.currentSrc||im.src;lbImg.alt=im.alt||'';var cap=f&&f.querySelector('figcaption');lbCap.textContent=cap?cap.textContent:'';};
+  var open=function(i){lastFocus=document.activeElement;show(i);if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');dlg.querySelector('.lightbox-close').focus();};
+  var close=function(){if(dlg.close)dlg.close();else dlg.removeAttribute('open');if(lastFocus&&lastFocus.focus)lastFocus.focus();};
+  figures.forEach(function(im,i){im.setAttribute('tabindex','0');im.setAttribute('role','button');im.addEventListener('click',function(){open(i)});im.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(i)}})});
+  dlg.querySelector('.lightbox-close').addEventListener('click',close);
+  dlg.querySelector('.lightbox-prev').addEventListener('click',function(){show(cur-1)});
+  dlg.querySelector('.lightbox-next').addEventListener('click',function(){show(cur+1)});
+  dlg.addEventListener('click',function(e){if(e.target===dlg)close()});
+  dlg.addEventListener('keydown',function(e){if(e.key==='Escape'){e.preventDefault();close()}else if(e.key==='ArrowLeft'){show(cur-1)}else if(e.key==='ArrowRight'){show(cur+1)}});
+  dlg.addEventListener('cancel',function(e){e.preventDefault();close()});
+}
+// Reading 2.0: copy Markdown template without leaving the page.
+document.querySelectorAll('[data-copy-template]').forEach(function(b){b.addEventListener('click',function(){var href=b.getAttribute('data-copy-template');if(!href)return;var old=b.textContent;b.textContent=L.copied||'✓';fetch(href).then(function(r){return r.text()}).then(function(t){if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(t);var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove()}).then(function(){setTimeout(function(){b.textContent=old},1600)}).catch(function(){b.textContent=old})})});
+document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});
+document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});
 })();</script>`;
 }
 
@@ -885,9 +931,7 @@ ${rewriteAiLegacyLinks(body.html, lang)}
 ${footer(prefix, lang, body.articleId || '', site)}
 ${tabbar(prefix, lang, site)}
 <button class="back-to-top" type="button" data-back-to-top aria-label="${lang === 'en' ? 'Back to top' : '回到顶部'}">↑</button>
-${uiScript(lang)}
-${themeToggleScript}
-${copyLinkScript}
+<script src="${prefix}assets/static-ui.${lang === 'en' ? 'en' : 'zh'}.js?v=${ASSET_VERSION}" defer></script>
 </body>
 </html>
 `;
@@ -901,6 +945,9 @@ write('assets/article.css', minifyCss(css));
 write('assets/tokens.css', minifyCss(fs.readFileSync(path.join(root, 'site-kit/assets/tokens.css'), 'utf8')));
 write('assets/reading.css', minifyCss(fs.readFileSync(path.join(root, 'site-kit/assets/reading.css'), 'utf8')));
 write('assets/calculators.js', CALCULATOR_JS);
+const uiJsBody = (lang) => uiScript(lang).replace(/^<script>/, '').replace(/<\/script>$/, '').trim();
+write('assets/static-ui.zh.js', uiJsBody('zh'));
+write('assets/static-ui.en.js', uiJsBody('en'));
 
 function addArticleNav(html, article, lang, verified, articles, prefix) {
   const zh = lang === 'zh';
@@ -916,6 +963,7 @@ function addArticleNav(html, article, lang, verified, articles, prefix) {
   const nav = `<nav class="article-pager" aria-label="${zh ? '上一篇下一篇' : 'Article navigation'}">
     ${link(prev, zh ? '← 上一篇' : '← Previous')}
     <button type="button" class="copy-link" data-copy-link>${zh ? '复制页面链接' : 'Copy link'}</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">${zh ? '发现错误？反馈' : 'Report an issue'}</a>
     ${link(next, zh ? '下一篇 →' : 'Next →')}
   </nav>`;
   return out + nav;
@@ -965,7 +1013,7 @@ for (const lang of ['zh', 'en']) {
     bodyHtml = fixReadingTime(bodyHtml, lang);
     bodyHtml = addArticleNav(bodyHtml, article, lang, verified, data[lang].filter((item) => item.site === CONTENT_SITE), prefix);
     if (TEMPLATE_IDS.includes(article.id)) {
-      bodyHtml += `<aside class="template-download"><p><strong>${lang === 'en' ? 'Reusable Markdown template' : '可套用的 Markdown 模板'}</strong><br>${lang === 'en' ? 'Same segments as the table above; replace the brackets with your own shots.' : '与上方分段表同一套内容，把方括号换成你的镜头即可。'}</p><a href="${prefix}assets/templates/${article.id}.${lang}.md" download>${lang === 'en' ? 'Download .md' : '下载 .md'}</a></aside>`;
+      bodyHtml += `<aside class="template-download"><p><strong>${lang === 'en' ? 'Reusable Markdown template' : '可套用的 Markdown 模板'}</strong><br>${lang === 'en' ? 'Same segments as the table above; replace the brackets with your own shots.' : '与上方分段表同一套内容，把方括号换成你的镜头即可。'}</p><a href="${prefix}assets/templates/${article.id}.${lang}.md" download>${lang === 'en' ? 'Download .md' : '下载 .md'}</a><button type="button" data-copy-template="${prefix}assets/templates/${article.id}.${lang}.md">${lang === 'en' ? 'Copy Markdown' : '复制 Markdown'}</button></div></aside>`;
     }
     const altHref = lang === 'en' ? `${prefix}article/${article.id}/` : `${prefix}en/article/${article.id}/`;
     const html = page({
@@ -1154,7 +1202,7 @@ function glossaryView(lang, prefix, siteId) {
     <article class="article-body glossary-body"><section class="glossary-group" data-glossary-group><h2>${esc(siteName)} <small>${rows.length}</small></h2><div class="glossary-grid">${cards}</div></section></article>
     <p class="glossary-siblings">${zh ? '其他站点' : 'Other desks'}：${siblings}</p>
     ${glossaryFilterScript(zh)}
-  </div>`;
+  </div>`.replace(/\n\s*/g, '');
 }
 
 function glossaryHubView(lang, prefix) {
@@ -1557,27 +1605,37 @@ function recentView(lang, prefix, items) {
   return `<div class="wrap"><header class="article-index-head"><p class="eyebrow">UPDATES / ${items.length}</p><h1>${zh ? '最近更新' : 'Recently updated'}</h1><p>${zh ? '按最后核对日期排序的最新 50 篇指南；完整时间线见各站 Atom 订阅。' : 'The latest 50 guides by last-verified date; full timelines are in each site Atom feed.'}</p></header><div class="article-index-grid">${rows}</div></div>`;
 }
 
-function imageCreditsView(lang, prefix) {
+function imageCreditsView(lang, prefix, photos, page, totalPages, pageBase) {
   const zh = lang === 'zh';
   const assets = MEDIA_REGISTRY.assets.filter((a) => a.status === 'approved');
   const diagrams = assets.filter((a) => a.kind === 'original-diagram');
   const ai = assets.filter((a) => a.kind === 'ai-illustration');
-  const photos = assets.filter((a) => a.kind === 'stock-photo');
-  const photoRows = photos.length
-    ? photos.map((p) => `<tr><td>${esc(zh ? p.credit_zh : p.credit_en)}</td><td>${esc(p.creator)}</td><td>${p.license_url ? `<a href="${esc(p.license_url)}" rel="noopener">${esc(p.license)}</a>` : esc(p.license)}</td><td>${p.source_page_url ? `<a href="${esc(p.source_page_url)}" rel="noopener">${zh ? '来源页' : 'Source'}</a>` : '—'}</td></tr>`).join('')
+  const allPhotos = assets.filter((a) => a.kind === 'stock-photo');
+  const pagePhotos = photos || allPhotos;
+  const photoRows = allPhotos.length
+    ? pagePhotos.map((p) => `<tr><td>${esc(zh ? p.credit_zh : p.credit_en)}</td><td>${esc(p.creator)}</td><td>${p.license_url ? `<a href="${esc(p.license_url)}" rel="noopener">${esc(p.license)}</a>` : esc(p.license)}</td><td>${p.source_page_url ? `<a href="${esc(p.source_page_url)}" rel="noopener">${zh ? '来源页' : 'Source'}</a>` : '—'}</td></tr>`).join('')
     : `<tr><td colspan="4">${zh ? '暂无外部授权照片。' : 'No third-party licensed photographs yet.'}</td></tr>`;
+  const total = totalPages || 1;
+  const pg = page || 1;
+  const base = pageBase || `${prefix}${zh ? '' : 'en/'}image-credits/`;
+  const navLinks = [];
+  if (pg > 1) navLinks.push(`<a href="${base}${pg - 1 === 1 ? '' : `${pg - 1}/`}" rel="prev">← ${zh ? '上一页' : 'Previous'}</a>`);
+  navLinks.push(`<span>${zh ? `第 ${pg} / ${total} 页 · 共 ${allPhotos.length} 张照片` : `Page ${pg} of ${total} · ${allPhotos.length} photos`}</span>`);
+  if (pg < total) navLinks.push(`<a href="${base}${pg + 1}/" rel="next">${zh ? '下一页' : 'Next'} →</a>`);
+  const pager = total > 1 ? `<nav class="pager" aria-label="${zh ? '署名分页' : 'Credit pages'}">${navLinks.join(' ')}</nav>` : '';
   return `<div class="wrap about-page">
     <header class="page-head"><p class="eyebrow">IMAGE CREDITS</p><h1>${zh ? '图片来源与许可' : 'Image credits and licences'}</h1><p>${zh ? 'TVCN 的每一张图片都可追溯到许可与作者；登记数据来自 assets/media/registry.json，由媒体审计算法校验。' : 'Every TVCN image traces back to a licence and creator; the registry data comes from assets/media/registry.json and is verified by the media audit.'}</p></header>
     <section><h2>${zh ? '四类图片' : 'Four kinds of images'}</h2>
       <ul>
         <li><strong>${zh ? '原创图解' : 'Original diagrams'}</strong>（${diagrams.length}）：${zh ? 'TVCN 编辑部绘制，CC BY-SA 4.0；使用时保留署名与相同方式共享。' : 'Drawn by TVCN editors, CC BY-SA 4.0; attribution and share-alike apply.'}</li>
-        <li><strong>${zh ? '授权纪实照片' : 'Licensed documentary photos'}</strong>（${photos.length}）：${zh ? '逐张留存来源页、作者、许可与证据文件；图注注明示意属性。' : 'Each keeps its source page, creator, licence and evidence file; captions mark context use.'}</li>
+        <li><strong>${zh ? '授权纪实照片' : 'Licensed documentary photos'}</strong>（${allPhotos.length}）：${zh ? '逐张留存来源页、作者、许可与证据文件；图注注明示意属性。' : 'Each keeps its source page, creator, licence and evidence file; captions mark context use.'}</li>
         <li><strong>${zh ? 'AI 示意图' : 'AI-assisted illustrations'}</strong>（${ai.length}）：${zh ? 'AI 辅助生成的概念示意，显式标注「AI 示意图」，不代表实拍或真实客户案例；不使用于器材识别或证据位置。' : 'AI-assisted concept illustrations, explicitly labelled “AI illustration”; never presented as photographs, test evidence or client work.'}</li>
         <li><strong>${zh ? '站点界面图标' : 'Site chrome icons'}</strong>：${zh ? 'TVCN 自有图标与 OG 封面。' : 'TVCN-owned icons and OG cover.'}</li>
       </ul>
     </section>
     <section><h2>${zh ? '外部照片署名' : 'Third-party photo credits'}</h2>
       <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">${zh ? '署名' : 'Credit'}</th><th scope="col">${zh ? '作者' : 'Creator'}</th><th scope="col">${zh ? '许可' : 'Licence'}</th><th scope="col">${zh ? '来源' : 'Source'}</th></tr></thead><tbody>${photoRows}</tbody></table></div>
+      ${pager}
     </section>
     <section><h2>${zh ? '许可与修改说明' : 'Licences and modifications'}</h2>
       <p>${zh ? '文字与图解采用 CC BY-SA 4.0，代码采用 MIT。外部照片按其原始许可使用；如做过裁切或缩放，会在对应证据文件与登记表 modifications 字段记录，并按相同许可发布衍生。' : 'Text and diagrams are CC BY-SA 4.0; code is MIT. Third-party photos follow their original licences; crops or resizes are recorded in the evidence file and the registry modifications field and derivatives are shared under the same licence.'}</p>
@@ -1698,15 +1756,23 @@ for (const lang of ['zh', 'en']) {
       type: 'collection', author: zh ? 'TVCN 编辑部' : 'TVCN Editorial', site: 'main',
       verified: DATE_MODIFIED, altHref: zh ? `${altPrefix}en/recent/` : `${altPrefix}recent/`, altLabel: zh ? 'EN' : '中文'
     }));
-    const creditsCanonical = zh ? `${SITE}/image-credits/` : `${SITE}/en/image-credits/`;
-    write(`${langPrefix}image-credits/index.html`, page({
-      lang, title: zh ? '图片来源与许可 · TVCN' : 'Image credits and licences · TVCN',
-      description: zh ? 'TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名与纠错说明。' : 'Licences, credits and corrections for TVCN diagrams, licensed photos, AI illustrations and site icons.',
-      canonical: creditsCanonical, altZh: `${SITE}/image-credits/`, altEn: `${SITE}/en/image-credits/`, image: ogImage(OG_FALLBACK), prefix,
-      body: { id: 'image-credits', html: imageCreditsView(lang, prefix) },
-      type: 'about', author: zh ? 'TVCN 编辑部' : 'TVCN Editorial', site: 'main',
-      verified: DATE_MODIFIED, altHref: zh ? `${altPrefix}en/image-credits/` : `${altPrefix}image-credits/`, altLabel: zh ? 'EN' : '中文'
-    }));
+    const allPhotos = MEDIA_REGISTRY.assets.filter((a) => a.status === 'approved' && a.kind === 'stock-photo');
+    const perPage = 80;
+    const totalPages = Math.max(1, Math.ceil(allPhotos.length / perPage));
+    for (let pg = 1; pg <= totalPages; pg += 1) {
+      const seg = pg === 1 ? '' : `${pg}/`;
+      const curPrefix = zh ? (pg === 1 ? '../' : '../../') : (pg === 1 ? '../../' : '../../../');
+      const creditsCanonical = zh ? `${SITE}/image-credits/${seg}` : `${SITE}/en/image-credits/${seg}`;
+      const relCredits = `${zh ? '' : 'en/'}image-credits/${seg}`;
+      write(`${langPrefix}image-credits/${seg}index.html`, page({
+        lang, title: (zh ? '图片来源与许可 · TVCN' : 'Image credits and licences · TVCN') + (pg > 1 ? ` · ${pg}/${totalPages}` : ''),
+        description: zh ? 'TVCN 四类图片（原创图解、授权照片、AI 示意图、界面图标）的许可、署名与纠错说明。' : 'Licences, credits and corrections for TVCN diagrams, licensed photos, AI illustrations and site icons.',
+        canonical: creditsCanonical, altZh: `${SITE}/image-credits/${seg}`, altEn: `${SITE}/en/image-credits/${seg}`, image: ogImage(OG_FALLBACK), prefix: curPrefix,
+        body: { id: 'image-credits', html: imageCreditsView(lang, curPrefix, allPhotos.slice((pg - 1) * perPage, pg * perPage), pg, totalPages, `${curPrefix}${zh ? '' : 'en/'}image-credits/`) },
+        type: 'about', author: zh ? 'TVCN 编辑部' : 'TVCN Editorial', site: 'main',
+        verified: DATE_MODIFIED, altHref: `${curPrefix}${zh ? 'en/' : ''}image-credits/${seg}`, altLabel: zh ? 'EN' : '中文'
+      }));
+    }
   }
 }
 
@@ -1776,6 +1842,12 @@ if (IS_MAIN) {
   urls.push({ loc: SITE + '/en/recent/', changefreq: 'daily', priority: '0.5', alternates: alternatesFor(SITE + '/recent/', SITE + '/en/recent/') });
   urls.push({ loc: SITE + '/image-credits/', changefreq: 'monthly', priority: '0.4', alternates: alternatesFor(SITE + '/image-credits/', SITE + '/en/image-credits/') });
   urls.push({ loc: SITE + '/en/image-credits/', changefreq: 'monthly', priority: '0.3', alternates: alternatesFor(SITE + '/image-credits/', SITE + '/en/image-credits/') });
+  const creditPhotos = MEDIA_REGISTRY.assets.filter((a) => a.status === 'approved' && a.kind === 'stock-photo');
+  const creditPages = Math.max(1, Math.ceil(creditPhotos.length / 80));
+  for (let pg = 2; pg <= creditPages; pg += 1) {
+    urls.push({ loc: `${SITE}/image-credits/${pg}/`, changefreq: 'monthly', priority: '0.2', alternates: alternatesFor(`${SITE}/image-credits/${pg}/`, `${SITE}/en/image-credits/${pg}/`) });
+    urls.push({ loc: `${SITE}/en/image-credits/${pg}/`, changefreq: 'monthly', priority: '0.2', alternates: alternatesFor(`${SITE}/image-credits/${pg}/`, `${SITE}/en/image-credits/${pg}/`) });
+  }
 }
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">

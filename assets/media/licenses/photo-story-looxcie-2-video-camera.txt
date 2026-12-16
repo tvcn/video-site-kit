@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-looxcie-2-video-camera
+commons_title: File:Looxcie 2 Video Camera.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Looxcie_2_Video_Camera.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Looxcie_2_Video_Camera.jpg/1920px-Looxcie_2_Video_Camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/45/Looxcie_2_Video_Camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Intel Free Press
+credit: https://www.flickr.com/photos/intelfreepress/6345166957/sizes/o/in/photostream/
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4976x3224
+saved_dimensions: 1600x1037
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: "Options from $120 to $180 allow you to share every moment of your life with family and friends. These cameras stream video over Bluetooth to your handset and double as a Bluetooth earpiece." -- Jason Blackwell, ABI Research. Intel Free Press story: Holiday Gift Guide: Tech Experts' Top Picks. Looxcie
+categories: Video cameras|Flickr images reviewed by FlickreviewR|Flickr images missing SDC source of file|Files from Intel Free Press Flickr stream|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

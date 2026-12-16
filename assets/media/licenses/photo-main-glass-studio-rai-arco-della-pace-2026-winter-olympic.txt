@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic
+commons_title: File:Glass studio RAI - Arco della Pace - 2026 Winter Olympics 01 (cropped).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Glass_studio_RAI_-_Arco_della_Pace_-_2026_Winter_Olympics_01_(cropped).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Glass_studio_RAI_-_Arco_della_Pace_-_2026_Winter_Olympics_01_%28cropped%29.jpg/1920px-Glass_studio_RAI_-_Arco_della_Pace_-_2026_Winter_Olympics_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/db/Glass_studio_RAI_-_Arco_della_Pace_-_2026_Winter_Olympics_01_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Original: Dispe / Derivative work: Danyele
+credit: This image has been extracted from another file
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 4096x3072
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Milano (Italia), febbraio 2026. Il glass studio della RAI a Porta Sempione in occasione dei XXV Giochi olimpici invernali.
+categories: 2026 Winter Olympics|CC-Zero|Porta Sempione (Milan)|RAI (broadcaster)|Extracted images|Taken on missing SDC inception|Italy photographs taken on 2026-02-13
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-main-4rk-studio-rocky
+commons_title: File:4RK studio Rocky.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:4RK_studio_Rocky.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/4RK_studio_Rocky.jpg/1920px-4RK_studio_Rocky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/ab/4RK_studio_Rocky.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: RegionalQueenslander
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4275x2999
+saved_dimensions: 1600x1122
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The local studios of Central Queensland's local ABC station, ABC Capricornia, located on the riverfront of the regional Queensland city of Rockhampton. Originally known as 4RK, ABC Capricornia is part of the ABC Local Radio network and broadcasts on a number of AM and FM transmitters located throughout Central Queensland. Until 1985, it also housed a television studio where a number of local programs were produced including a local news bulletin.
+categories: ABC Radio Studios, Rockhampton|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

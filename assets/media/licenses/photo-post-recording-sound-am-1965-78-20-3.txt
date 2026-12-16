@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-recording-sound-am-1965-78-20-3
+commons_title: File:Recording, sound (AM 1965.78.20-3).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Recording,_sound_(AM_1965.78.20-3).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Recording%2C_sound_%28AM_1965.78.20-3%29.jpg/1920px-Recording%2C_sound_%28AM_1965.78.20-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/63/Recording%2C_sound_%28AM_1965.78.20-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Metropolitan Phonograph Co.
+credit: API data Catalogue record Photo
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 5472x3648
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Phonograph record of historic message from Sir George Grey Phonogram record (wax cylinder) in container; rectangular wooden box put together tongue and groove style; brass hinges and brass lock mechanism; inside is a cardboard cylinder which contains the phonogram; top of box inscribed "Phonogram Sir George Grey" markings- box top- "PHONOGRAM - SIR G. GREY" cylinder top- "Message from Sir G. Grey to the citizens of Auckland; 10 revs per 5 secs; No. of Machine 4233; Reproduce 2 revs per sec. It is written that the original record is alleged to have been broken and another record of the message spoken by another voice was made. See Town Clerk's minute of 20th July 1933.
+categories: Phonograph cylinders|Images uploaded by Fæ|Artworks without Wikidata item|Images from Auckland Museum|Unsupported object|Artworks with known accession number|Sound recording in Auckland Museum|1890s in Auckland Museum|Phonograph cylinders in Auckland Museum
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

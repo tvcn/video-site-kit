@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-video-tech-vec1013-video-processor-audio-mixer
+commons_title: File:Video Tech VEC1013 Video Processor & Audio Mixer.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Video_Tech_VEC1013_Video_Processor_%26_Audio_Mixer.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Video_Tech_VEC1013_Video_Processor_%26_Audio_Mixer.jpg/1920px-Video_Tech_VEC1013_Video_Processor_%26_Audio_Mixer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e7/Video_Tech_VEC1013_Video_Processor_%26_Audio_Mixer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Antonio Roberts from Birmingham, Britain
+credit: Video Tech VEC1013
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 3648x2736
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: www.ebay.co.uk/itm/231414961474?ssPageName=STRK:MESELX:IT... This pre-owned Video Tech VEC1030 is in good working condition. All components have been tested and work. All pictures are of the actual item being sold. The Video Tech VEC1030 is a combined video processor and 3-channel audio mixer. Facilities include brightness, saturation and sharpness controls, split/wipe to a variable shade background (black to white), bypass and fader. PACKAGE INCLUDES: Video Tech VEC1030 video processor Power cord & adaptor Box Manual can be download from the internet: www.questronix.com.au/downloads/VEC1030_Handbook.pdf BASIC FEATURES: Enhances and corrects picture, adds fades, wipes, and mixes sound as you copy from one video recorder or camcorder to another. Adjusts picture detail, colour and brightness
+categories: Products of the United Kingdom|Audio mixers|Video consoles|Power adapters|Flickr images reviewed by FlickreviewR|Uploaded by user Clusternote|Video effects units|Files from Antonio Roberts Flickr stream|Video Tech designs
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-microphone-in-spnn-podcast-studio
+commons_title: File:Microphone in SPNN Podcast studio.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Microphone_in_SPNN_Podcast_studio.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Microphone_in_SPNN_Podcast_studio.jpg/1920px-Microphone_in_SPNN_Podcast_studio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/60/Microphone_in_SPNN_Podcast_studio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Myotus
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4769x3577
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Microphone in SPNN Podcast studio Saint Paul Neighborhood Network (SPNN) 550 Vandalia St #170 St Paul, Minnesota 55114 Founded in 1984, SPNN is a community media and technology center that serves the Twin Cities.
+categories: Self-published work|Files with coordinates missing SDC location of creation|Saint Paul Neighborhood Network (SPNN)|Podcast studios
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

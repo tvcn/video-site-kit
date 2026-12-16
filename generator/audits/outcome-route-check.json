@@ -5,9 +5,9 @@
   "error_list": [],
   "built_routes": 3,
   "planned_routes": 19,
-  "route_role_pages": 1146,
+  "route_role_pages": 1340,
   "route_card_zh": 25,
   "route_card_en": 25,
-  "path_nodes_total": 59,
-  "path_nodes_with_artifact": 59
+  "path_nodes_total": 89,
+  "path_nodes_with_artifact": 89
 }

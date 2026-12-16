@@ -42,6 +42,7 @@ for (const full of walk(outRoot)) {
   if (/<meta[^>]+http-equiv=["']?refresh/i.test(html)) { stats.skipped_compat += 1; continue; }
   if (!/<main\b/.test(html) && !/class="static-page"/.test(html)) { stats.skipped_compat += 1; continue; }
   stats.pages_checked += 1;
+  const scan = html.replace(/<script\b[\s\S]*?<\/script>/gi, '').replace(/<style\b[\s\S]*?<\/style>/gi, '');
   const push = (code, detail) => errors.push({ page: rel, code, detail });
 
   const htmlTag = html.match(/<html\b([^>]*)>/i);
@@ -52,11 +53,11 @@ for (const full of walk(outRoot)) {
   if (!/<main\b[^>]*\bid="main"/i.test(html) && !/<main\b/i.test(html)) push('main-landmark', 'missing main landmark');
   if (!/class="skip-link"/i.test(html)) push('skip-link', 'missing skip link');
 
-  const h1s = [...html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)];
+  const h1s = [...scan.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)];
   if (h1s.length !== 1) push('h1-count', `expected 1 h1, found ${h1s.length}`);
 
   // Heading order (ignore headings inside template/noscript? simple scan).
-  const headingSeq = [...html.matchAll(/<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].map((m) => ({ level: Number(m[1]), text: strip(m[2]) }));
+  const headingSeq = [...scan.matchAll(/<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi)].map((m) => ({ level: Number(m[1]), text: strip(m[2]) }));
   let prev = 0;
   for (const h of headingSeq) {
     if (prev && h.level > prev + 1) push('heading-order', `h${prev} -> h${h.level} (${h.text.slice(0, 40)})`);
@@ -65,7 +66,7 @@ for (const full of walk(outRoot)) {
   }
 
   // Images need alt text.
-  for (const m of html.matchAll(/<img\b([^>]*)>/gi)) {
+  for (const m of scan.matchAll(/<img\b([^>]*)>/gi)) {
     stats.images += 1;
     const attrs = m[1];
     if (/\baria-hidden="true"/i.test(attrs)) continue;
@@ -74,7 +75,7 @@ for (const full of walk(outRoot)) {
   }
 
   // Buttons need accessible names.
-  for (const m of html.matchAll(/<button\b([^>]*)>([\s\S]*?)<\/button>/gi)) {
+  for (const m of scan.matchAll(/<button\b([^>]*)>([\s\S]*?)<\/button>/gi)) {
     stats.buttons += 1;
     const attrs = m[1];
     if (/\btype="submit"/i.test(attrs)) continue; // search fallback handled by JS; still prefer label below
@@ -83,7 +84,7 @@ for (const full of walk(outRoot)) {
   }
 
   // Links need accessible names.
-  for (const m of html.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)) {
+  for (const m of scan.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/gi)) {
     stats.links += 1;
     const attrs = m[1];
     const inner = m[2];
@@ -93,19 +94,19 @@ for (const full of walk(outRoot)) {
 
   // Form controls need labels.
   const insideLabel = (idx) => {
-    const before = html.slice(0, idx).toLowerCase();
+    const before = scan.slice(0, idx).toLowerCase();
     return before.lastIndexOf('<label') > before.lastIndexOf('</label>');
   };
-  for (const m of html.matchAll(/<input\b([^>]*)>/gi)) {
+  for (const m of scan.matchAll(/<input\b([^>]*)>/gi)) {
     const attrs = m[1];
     if (/\btype="(hidden|submit|button)"/i.test(attrs)) continue;
     stats.inputs += 1;
     const id = attrs.match(/\bid="([^"]+)"/i)?.[1];
     const hasLabel = insideLabel(m.index) || /\baria-label="[^"]+"/i.test(attrs) || /\baria-labelledby="[^"]+"/i.test(attrs) || /\btitle="[^"]+"/i.test(attrs)
-      || (id && new RegExp(`<label[^>]*\\bfor="${id.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`, 'i').test(html));
+      || (id && new RegExp(`<label[^>]*\\bfor="${id.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`, 'i').test(scan));
     if (!hasLabel) push('input-label', `input without label: ${attrs.slice(0, 80)}`);
   }
-  for (const m of html.matchAll(/<select\b([^>]*)>/gi)) {
+  for (const m of scan.matchAll(/<select\b([^>]*)>/gi)) {
     stats.inputs += 1;
     const attrs = m[1];
     if (!insideLabel(m.index) && !/\baria-label="[^"]+"/i.test(attrs) && !/\baria-labelledby="[^"]+"/i.test(attrs)) push('select-label', `select without label: ${attrs.slice(0, 80)}`);
@@ -113,9 +114,9 @@ for (const full of walk(outRoot)) {
 
   // Duplicate ids and positive tabindex.
   const ids = new Map();
-  for (const m of html.matchAll(/\bid="([^"]+)"/g)) ids.set(m[1], (ids.get(m[1]) || 0) + 1);
+  for (const m of scan.matchAll(/\bid="([^"]+)"/g)) ids.set(m[1], (ids.get(m[1]) || 0) + 1);
   for (const [id, count] of ids) if (count > 1) push('duplicate-id', `id="${id}" appears ${count} times`);
-  for (const m of html.matchAll(/\btabindex="(\d+)"/gi)) if (Number(m[1]) > 0) push('positive-tabindex', `tabindex="${m[1]}"`);
+  for (const m of scan.matchAll(/\btabindex="(\d+)"/gi)) if (Number(m[1]) > 0) push('positive-tabindex', `tabindex="${m[1]}"`);
 
   // Language switch needs hreflang; static pages always have header.
   if (!/<header\b/i.test(html)) warnings.push(`${rel}: missing header landmark`);

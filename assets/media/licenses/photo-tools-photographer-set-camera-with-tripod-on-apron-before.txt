@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-photographer-set-camera-with-tripod-on-apron-before
+commons_title: File:Photographer Set Camera with Tripod on Apron before Event Opening 20151121.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Photographer_Set_Camera_with_Tripod_on_Apron_before_Event_Opening_20151121.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Photographer_Set_Camera_with_Tripod_on_Apron_before_Event_Opening_20151121.jpg/1920px-Photographer_Set_Camera_with_Tripod_on_Apron_before_Event_Opening_20151121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Photographer_Set_Camera_with_Tripod_on_Apron_before_Event_Opening_20151121.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: 玄史生
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 4896x3264
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: ​2015年新竹空軍基地營區開放活動清晨，跑道旁的最佳位置一早便無立錐之地。重砲布陣不易，退而求其次，在停機坪後方才有充裕空間。
+categories: Taken with Fujifilm X-T1|CC-Zero|Self-published work|People with cameras on tripods|玄史生写真文庫|People using tablet computers in the 2010s|2015 Hsinchu Air Force Base Open Day
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

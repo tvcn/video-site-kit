@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-diversity-sounds-recording-studio-in-ratingen-german
+commons_title: File:Diversity Sounds recording studio in Ratingen, Germany.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Diversity_Sounds_recording_studio_in_Ratingen,_Germany.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Diversity_Sounds_recording_studio_in_Ratingen%2C_Germany.jpg/1920px-Diversity_Sounds_recording_studio_in_Ratingen%2C_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/94/Diversity_Sounds_recording_studio_in_Ratingen%2C_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Xalo Mustafa
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 5999x3999
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Interior of the Diversity Sounds recording and music production studio in Ratingen, Germany, showing professional audio equipment, a digital audio workstation, acoustic treatment and an illuminated “ON AIR” sign. Photo by Xalo Mustafa.
+categories: Recording studios in Germany|Digital audio workstations|Studio monitors|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

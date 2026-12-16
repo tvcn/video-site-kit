@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin
+commons_title: File:Bob Odenkirk Lavell Crawford during shooting Breaking Bad.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Bob_Odenkirk_Lavell_Crawford_during_shooting_Breaking_Bad.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/d/da/Bob_Odenkirk_Lavell_Crawford_during_shooting_Breaking_Bad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/da/Bob_Odenkirk_Lavell_Crawford_during_shooting_Breaking_Bad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Irmin Wehmeier (iwpfw)
+credit: Flickr.com
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 1600x1063
+saved_dimensions: 1600x1063
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Bob Odenkirk as Saul Goodman and Lavell Crawford as Huell (with "Security" on his back) during shooting of the episode 4x08 Hermanos of Breaking Bad. Director Johan Renck looks on the monitor under the tailing.
+categories: Lavell Crawford|Taken with Nikon D300|Johan Renck|Flickr images reviewed by FlickreviewR|April 2011 in New Mexico|1997 Cadillac DeVille|Bob Odenkirk in 2011|Location shooting in the United States|Breaking Bad film locations
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

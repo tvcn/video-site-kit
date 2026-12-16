@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-gulzar-calligraphic-panel-gulzar-script
+commons_title: File:Gulzar calligraphic panel (Gulzar script).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Gulzar_calligraphic_panel_(Gulzar_script).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Gulzar_calligraphic_panel_%28Gulzar_script%29.jpg/1920px-Gulzar_calligraphic_panel_%28Gulzar_script%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Gulzar_calligraphic_panel_%28Gulzar_script%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Hasan Zarrin Qalam
+credit: Library of Congress
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 4774x2992
+saved_dimensions: 1600x1002
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: This calligraphic panel executed in black and red on a white ground decorated in gold contains a number of prayers (du'as) directed to God, the Prophet Muhammad, and his son-in-law 'Ali. The letters of the larger words are executed in nasta'liq script and filled with various decorative motifs, animals, and human figures. The human figures standing side-by-side in the central horizontal letter represent the eleven Shi'i imams and (a kneeling) Imam ‘Ali, holding his double-edged sword Dhu al-Fiqar. All around the larger letters composed in the nasta'liq style and filled with motifs appear smaller Shi'i prayers purposefully executed in a number of different scripts. These include thuluth, naskh, nasta'liq, shikastah, tawqi', and Kufi. One inscription is even written in reverse, as if executed
+categories: Zulfiqar|PD Old|PD Old auto: no death date|Hasan Zarrin Qalam|PD-Art (PD-old-auto)|Artworks with Wikidata item|Featured pictures on Wikipedia, Persian|Library of Congress Arabic, Persian, and Ottoman calligraphy collection|CC-PD-Mark|Animals forming letters or numerals|Persian-language manuscripts|Artworks with SDC link missing|Files with Assessments template missing SDC Commons no value quality a
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

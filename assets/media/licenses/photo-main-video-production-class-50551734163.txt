@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-main-video-production-class-50551734163
+commons_title: File:Video production class (50551734163).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Video_production_class_(50551734163).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Video_production_class_%2850551734163%29.jpg/1920px-Video_production_class_%2850551734163%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/48/Video_production_class_%2850551734163%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Jorge Franganillo
+credit: Video production class
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4351x2901
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Facultat d'Informació i Mitjans Audiovisuals (Universitat de Barcelona)
+categories: Barcelona|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Photographs by Jorge Franganillo|Images uploaded by User:Thibaultmol
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

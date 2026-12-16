@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-nitrate-film-restoration-18000576702
+commons_title: File:Nitrate film restoration (18000576702).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Nitrate_film_restoration_(18000576702).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Nitrate_film_restoration_%2818000576702%29.jpg/1920px-Nitrate_film_restoration_%2818000576702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/6c/Nitrate_film_restoration_%2818000576702%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Erwin Verbruggen from Amsterdam, The Netherlands
+credit: Nitrate film restoration
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4096x2731
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Nitrate film restoration
+categories: Cineteca Nacional|Film preservation|Flickr images reviewed by FlickreviewR|Photographs by Erwin Verbruggen|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

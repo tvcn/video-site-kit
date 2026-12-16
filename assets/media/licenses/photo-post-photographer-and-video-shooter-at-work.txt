@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-photographer-and-video-shooter-at-work
+commons_title: File:Photographer and video shooter at work.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Photographer_and_video_shooter_at_work.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Photographer_and_video_shooter_at_work.jpg/1920px-Photographer_and_video_shooter_at_work.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/49/Photographer_and_video_shooter_at_work.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: KelvinJM
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 5184x3456
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: This is an image of "African people at work" from
+categories: Photographers from Tanzania|Camera operators|Self-published work|Images from Wiki Loves Africa 2017|Men at work in Tanzania|Women at work in Tanzania|Images from Wiki Loves Africa 2017 to check|Uploaded via Campaign:wlafrica|Images from Wiki Loves Africa 2017 in Tanzania|Tanzania photographs taken on 2017-08-16|Unidentified women of Tanzania
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-redonecamera
+commons_title: File:Redonecamera.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:Redonecamera.JPG
+download_url: https://upload.wikimedia.org/wikipedia/commons/0/07/Redonecamera.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/07/Redonecamera.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Non-dropframe (talk) / Non-dropframe at en.wikipedia
+credit: Own work
+license_short: CC-BY-3.0
+license_raw: cc-by-3.0
+usage_terms: Creative Commons Attribution 3.0
+license_url: https://creativecommons.org/licenses/by/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 1296x972
+saved_dimensions: 1296x972
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: SXSW. Picture of Red One.
+categories: Red Digital Cinema Camera Company|Digital cinema cameras|Self-published work|4K UHD cameras|Box-style cameras|SmallRig
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

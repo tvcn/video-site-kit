@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-interior-of-the-national-museum-of-indian-cinema-bom
+commons_title: File:Interior of the National Museum of Indian Cinema, Bombay.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Museum_of_Indian_Cinema,_Bombay.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Interior_of_the_National_Museum_of_Indian_Cinema%2C_Bombay.jpg/1920px-Interior_of_the_National_Museum_of_Indian_Cinema%2C_Bombay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/1d/Interior_of_the_National_Museum_of_Indian_Cinema%2C_Bombay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Khushi Vaishya
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4000x3000
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The National Museum of Indian Cinema was inaugurated by Hon’ble Prime Minister of India on 19th January, 2019 at the Films Division Complex, Pedder Road, Mumbai. The Museum is open to the public from Tuesday to Sunday (11 AM to 6 PM) and will remain closed on Mondays and Public Holidays. At India’s first cinema museum, a journey from silent films to special effects The National Museum of Indian Cinema in Mumbai is as expansive as the country’s film industries. A boy spins a charkha while intently peering at a screen before him. He stays rooted to the spot for a few minutes, turning the wheel backward and forward. A few moments later, it becomes clear that he is trying to operate an interactive exhibit. On the screen appears to be a timeline with key dates and information. Turning the chark
+categories: National Museum of Indian Cinema|Self-published work|Taken with Oppo F19
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

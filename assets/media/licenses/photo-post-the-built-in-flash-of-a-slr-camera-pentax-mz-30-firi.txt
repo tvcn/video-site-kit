@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-the-built-in-flash-of-a-slr-camera-pentax-mz-30-firi
+commons_title: File:The built in flash of a SLR camera, Pentax MZ-30, firing 1.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:The_built_in_flash_of_a_SLR_camera,_Pentax_MZ-30,_firing_1.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/The_built_in_flash_of_a_SLR_camera%2C_Pentax_MZ-30%2C_firing_1.jpg/1920px-The_built_in_flash_of_a_SLR_camera%2C_Pentax_MZ-30%2C_firing_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/3d/The_built_in_flash_of_a_SLR_camera%2C_Pentax_MZ-30%2C_firing_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: W.carter
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 5286x3524
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The built in flash of a SLR camera, Pentax MZ-30, firing. A reflector was set up in front of the Pentax camera in a dark room. The camera taking the photo was set up much the same way you do when photographing lightning at night: on a tripod, manual focus and long shutter time. The Pentax was activated using its timer function, and the camera making the photo was triggered just before the flash would fire from the Pentax. This way, the flash bounced off the reflector and illuminated the camera enough to be exposed by its own flash, and the other camera was able to register both the flash firing and the Pentax in one long-exposure photo. Studio photography in Tuntorp, Brastad, Lysekil Municipality, Sweden.
+categories: Taken with Panasonic Lumix DMC-FZ1000|Pentax MZ-30|Photographic flash|Self-published work|Black and white photographs of Sweden in the 2020s|Images by W.carter|Long exposure photographs of Sweden|Files with coordinates missing SDC location of creation|Featured black and white photographs|Featured pictures of Lysekil Municipality|Featured pictures of optical devices|Studio photography by W.carter i
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-students-from-christ-university-acting-for-a-short-t
+commons_title: File:Students from Christ University acting for a short tutorial video shoot on Kannada Wikipedia editing 01.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:Students_from_Christ_University_acting_for_a_short_tutorial_video_shoot_on_Kannada_Wikipedia_editing_01.JPG
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Students_from_Christ_University_acting_for_a_short_tutorial_video_shoot_on_Kannada_Wikipedia_editing_01.JPG/1920px-Students_from_Christ_University_acting_for_a_short_tutorial_video_shoot_on_Kannada_Wikipedia_editing_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/db/Students_from_Christ_University_acting_for_a_short_tutorial_video_shoot_on_Kannada_Wikipedia_editing_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Subhashish Panigrahi
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4928x3264
+saved_dimensions: 1600x1060
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Students from Christ University acting for a short tutorial video shoot on Kannada Wikipedia editing.
+categories: Taken with Nikon D5100|Self-published work|Behind the Scenes at Wikipedia tutorial shoot, Christ University
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

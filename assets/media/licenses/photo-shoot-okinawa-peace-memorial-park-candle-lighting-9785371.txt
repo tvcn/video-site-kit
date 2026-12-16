@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371
+commons_title: File:Okinawa Peace Memorial Park Candle Lighting (9785371).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Okinawa_Peace_Memorial_Park_Candle_Lighting_(9785371).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Okinawa_Peace_Memorial_Park_Candle_Lighting_%289785371%29.jpg/1920px-Okinawa_Peace_Memorial_Park_Candle_Lighting_%289785371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d4/Okinawa_Peace_Memorial_Park_Candle_Lighting_%289785371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: U.S. Navy CFA-O by Petty Officer 2nd Class JEROME FJELD
+credit: This image was released by the United States Navy with the ID 260622-N-PK288-1016 (next). This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing. العربية ∙ বাংলা ∙ Bahasa Indonesia ∙ Bahaso Jambi ∙ Deutsch ∙ Deutsch (Sie-Form) ∙ English ∙ español ∙ euskara ∙ فارسی ∙ français ∙ italiano ∙ 日本語 ∙ 한국어 ∙ македонски ∙ മലയാളം ∙ Plattdüütsch ∙ Nederlands ∙ polski ∙ پښتو ∙ português ∙ русский ∙ slovenščina ∙ svenska ∙ Türkçe ∙ українська ∙ 简体中文 ∙ 繁體中文 ∙ +/−
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 5451x3634
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: ITOMAN, Japan (JUNE 22, 2026) - Information Systems Technician 1st Class John Avestruz, from Fairfield, California, assigned to Tactical Operation Center Kadena, lights a candle during a community relations event at Peace Memorial Park in Itoman, Okinawa, Japan, June 22, 2026. Held on the eve of Okinawa Memorial Day, the event marked the 81st anniversary of the 1945 Battle of Okinawa, honoring more than 200,000 lives lost. Commander, Fleet Activities Okinawa, maintains and operates facilities supporting United Nations Command-Rear missions, coalition and allied partners, U.S. Navy ships, submarines, aircraft and joint force assets throughout the Indo-Pacific region. (U.S. Navy Photo by Mass Communication Specialist 2nd Class Jerome Fjeld)
+categories: PD US Navy|Files created by the United States Navy with known IDs|CC-PD-Mark|DVIDS files uploaded by OptimusPrimeBot|Milimedia files, Japan (review needed)|Japan photographs taken on 2026-06-21
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

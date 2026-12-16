@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-bbc-radio-outside-broadcasts-4979728292
+commons_title: File:BBC Radio Outside Broadcasts. (4979728292).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:BBC_Radio_Outside_Broadcasts._(4979728292).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/BBC_Radio_Outside_Broadcasts._%284979728292%29.jpg/1920px-BBC_Radio_Outside_Broadcasts._%284979728292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/af/BBC_Radio_Outside_Broadcasts._%284979728292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Amanda Slater from Coventry, West Midlands, UK
+credit: BBC Radio Outside Broadcasts.
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 2048x1536
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Outside Broadcast Van.
+categories: Flickr images reviewed by FlickreviewR 2|Photographs by Amanda Slater|Files with coordinates missing SDC location of creation (51° N, 1° W)|BBC Radio Outside Broadcasts
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="纪录片作者路径">
+<rect width="1280" height="720" fill="#f5f7fa"/>
+<rect x="40" y="36" width="1200" height="648" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<rect x="40" y="36" width="14" height="648" rx="7" fill="#4b5d2f"/>
+<text x="88" y="100" font-family="sans-serif" font-size="31" font-weight="700" fill="#12263a">纪录片作者路径</text>
+<text x="88" y="132" font-family="sans-serif" font-size="17" fill="#5b6b7b">TVCN · 学习路径七步流程图</text>
+<line x1="88" y1="152" x2="1192" y2="152" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="88" y="170" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="217" r="22" fill="#4b5d2f"/>
+<text x="132" y="225" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">1</text>
+<text x="174" y="208" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">开放问题与调研</text>
+<text x="174" y="236" font-family="sans-serif" font-size="15" fill="#4f6070">把主题改写成一条可以回答“是、否或取决于什么”的开放问题，例如“外卖骑手在雨天如何决定接</text>
+<text x="174" y="258" font-family="sans-serif" font-size="14" fill="#6b7c8c">一页调研表；开放问题；5 条待验证假设。</text>
+<rect x="88" y="278" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="325" r="22" fill="#4b5d2f"/>
+<text x="132" y="333" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">2</text>
+<text x="174" y="316" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">知情同意与伦理</text>
+<text x="174" y="344" font-family="sans-serif" font-size="15" fill="#4f6070">第一位拍摄对象出现前，先用对方能听懂的话说明：拍什么、会给谁看、可能停留多久、对方可以随</text>
+<text x="174" y="366" font-family="sans-serif" font-size="14" fill="#6b7c8c">同意书模板；每场拍摄的同意记录；退出机制。</text>
+<rect x="88" y="386" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="433" r="22" fill="#4b5d2f"/>
+<text x="132" y="441" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">3</text>
+<text x="174" y="424" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">现场观察与拍摄</text>
+<text x="174" y="452" font-family="sans-serif" font-size="15" fill="#4f6070">前两天少提问，先拍环境声、手部动作、工作节奏和人与空间的互动。每条素材拍够 5 秒起幅和</text>
+<text x="174" y="474" font-family="sans-serif" font-size="14" fill="#6b7c8c">每天 5 行观察日记；至少 3 段无摆拍的连续动作。</text>
+<rect x="88" y="494" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="541" r="22" fill="#4b5d2f"/>
+<text x="132" y="549" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">4</text>
+<text x="174" y="532" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">采访设计</text>
+<text x="174" y="560" font-family="sans-serif" font-size="15" fill="#4f6070">采访问题分三层：事实（昨天发生了什么、花了多久）、动作（当时你先看哪、怎么选）、反例（有</text>
+<text x="174" y="582" font-family="sans-serif" font-size="14" fill="#6b7c8c">8–12 个问题清单；每位对象一段可用采访；追问笔记。</text>
+<rect x="88" y="602" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="649" r="22" fill="#4b5d2f"/>
+<text x="132" y="657" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">5</text>
+<text x="174" y="640" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">结构与场景卡</text>
+<text x="174" y="668" font-family="sans-serif" font-size="15" fill="#4f6070">把素材按“谁想要什么—遇到什么阻碍—做了什么—结果如何”写成 6–10 张场景卡，每张标</text>
+<text x="174" y="690" font-family="sans-serif" font-size="14" fill="#6b7c8c">6–10 张场景卡；3 分钟测试场粗剪；总时长预算。</text>
+<rect x="88" y="710" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="757" r="22" fill="#4b5d2f"/>
+<text x="132" y="765" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">6</text>
+<text x="174" y="748" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">声音、字幕与事实核对</text>
+<text x="174" y="776" font-family="sans-serif" font-size="15" fill="#4f6070">现场声、采访声和旁白分轨处理；关键环境声单独录 30 秒。字幕只保留必要信息，不把旁白写</text>
+<text x="174" y="798" font-family="sans-serif" font-size="14" fill="#6b7c8c">分轨声音工程；字幕文件；事实核对表。</text>
+<rect x="88" y="818" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="865" r="22" fill="#4b5d2f"/>
+<text x="132" y="873" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">7</text>
+<text x="174" y="856" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">试映与交付复盘</text>
+<text x="174" y="884" font-family="sans-serif" font-size="15" fill="#4f6070">找 3–5 位不是剧组的人看 3 分钟测试场和完整粗剪，只问三个问题：哪一段走神、哪个人</text>
+<text x="174" y="906" font-family="sans-serif" font-size="14" fill="#6b7c8c">试映记录；最终成片；授权、事实表与版本说明。</text>
+</svg>

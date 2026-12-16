@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu
+commons_title: File:Lone Pine Film History Museum Plymouth Coupe 1937 Humphrey Bogart High Sierra 8-10-2012 13-39-00.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:Lone_Pine_Film_History_Museum_Plymouth_Coupe_1937_Humphrey_Bogart_High_Sierra_8-10-2012_13-39-00.JPG
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Lone_Pine_Film_History_Museum_Plymouth_Coupe_1937_Humphrey_Bogart_High_Sierra_8-10-2012_13-39-00.JPG/1920px-Lone_Pine_Film_History_Museum_Plymouth_Coupe_1937_Humphrey_Bogart_High_Sierra_8-10-2012_13-39-00.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Lone_Pine_Film_History_Museum_Plymouth_Coupe_1937_Humphrey_Bogart_High_Sierra_8-10-2012_13-39-00.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Paul Hermans
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 4288x2848
+saved_dimensions: 1600x1062
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Plymouth Coupe 1937 gebruikt door Humphrey Bogart in de film High Sierra, in het Lone Pine Film History Museum te Lone Pine, CA, USA
+categories: GFDL|Taken with Nikon D90|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|Lone Pine Film History Museum|Self-published work|1937 Plymouth automobiles|Automobiles in museums in the United States|Files by User Paul Hermans - West America 2012|High Sierra (film)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

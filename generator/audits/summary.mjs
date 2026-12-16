@@ -12,8 +12,8 @@ const load = (name, fallback = null) => {
   if (!fs.existsSync(p)) return fallback;
   try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return fallback; }
 };
-const data = JSON.parse(fs.readFileSync(path.join(root, 'generator/data/static-articles-data.json'), 'utf8'));
-const meta = data.meta || {};
+const contentIndexForSummary = JSON.parse(fs.readFileSync(path.join(root, 'content/index.json'), 'utf8'));
+const meta = { articles: contentIndexForSummary.counts?.pairs || 0, documents: contentIndexForSummary.counts?.documents || 0, deep_pairs: contentIndexForSummary.counts?.deep_pairs || 0 };
 const registry = JSON.parse(fs.readFileSync(path.join(root, 'assets/media/registry.json'), 'utf8'));
 const schema = load('content-schema-audit.json', {});
 const media = load('media-audit-20261128.json', {});

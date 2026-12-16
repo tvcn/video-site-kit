@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134
+commons_title: File:Yamaha NS-10 monitor at Audio Mix House, Studio C (13430679745).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Yamaha_NS-10_monitor_at_Audio_Mix_House,_Studio_C_(13430679745).jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Yamaha_NS-10_monitor_at_Audio_Mix_House%2C_Studio_C_%2813430679745%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Yamaha_NS-10_monitor_at_Audio_Mix_House%2C_Studio_C_%2813430679745%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Audio Mix House from United States
+credit: Yamaha NS-10 monitor at Audio Mix House, Studio C
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 1351x900
+saved_dimensions: 1351x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Las Vegas, NV
+categories: Taken with Canon EOS 6D|Solid State Logic|Tannoy|Studio monitors|Yamaha NS-10M Studio|Coaxial loudspeakers|Flickr images reviewed by FlickreviewR|Files with coordinates missing SDC location of creation|Audio Mix House|Files from Audio Mix House Flickr stream
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

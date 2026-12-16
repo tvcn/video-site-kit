@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-history-of-photography
+commons_title: File:History of photography.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:History_of_photography.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/History_of_photography.jpg/1920px-History_of_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/13/History_of_photography.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Petar Milošević
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 4125x2621
+saved_dimensions: 1600x1017
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Old Soviet film camera Smena 6 sitting on book "Photography of 19th century" with standard 35 mm photographic films beside.
+categories: Taken with Sony NEX-3|Smena 6|ISO speed rating 200|Self-published work|F-number f/9|Books with objects|Lens focal length 28 mm|Exposure time 3/5 sec|135 film cartridges
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

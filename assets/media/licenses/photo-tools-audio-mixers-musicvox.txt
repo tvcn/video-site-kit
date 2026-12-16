@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-audio-mixers-musicvox
+commons_title: File:Audio mixers @ MUSICVOX.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Audio_mixers_@_MUSICVOX.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Audio_mixers_%40_MUSICVOX.jpg/1920px-Audio_mixers_%40_MUSICVOX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/42/Audio_mixers_%40_MUSICVOX.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: AKX_ from Finland
+credit: Flickr
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 3072x1854
+saved_dimensions: 1600x966
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Musical electronics Allen & Heath ZED R16 16ch FireWire Recording Mixer Yamaha n12 Digital Mixing Studio w/FireWire rear Yamaha MG Mixers (MG12/4cx, MG16/6c, MG16/6cx-USB, etc) back Behringer XENYX series
+categories: Allen & Heath|Audio consoles|Flickr images reviewed by File Upload Bot (Magnus Manske)|Flickr images missing SDC creator|Flickr images missing SDC inception|Flickr images missing SDC source of file|Digital audio consoles|2010 in Akihabara|USB Audio I/F|Yamaha MG series mixers|Behringer mixers|Yamaha mic/line mixers|LaOX MUSICVOX Akihabara|FireWire Audio I/F
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-post-production-equipments-1-due-process-production
+commons_title: File:Post production equipments 1, Due Process production, Rutgers University.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Post_production_equipments_1,_Due_Process_production,_Rutgers_University.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Post_production_equipments_1%2C_Due_Process_production%2C_Rutgers_University.jpg/1920px-Post_production_equipments_1%2C_Due_Process_production%2C_Rutgers_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/02/Post_production_equipments_1%2C_Due_Process_production%2C_Rutgers_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Michelle Fequiere-Weston
+credit: Flickr: DSC_0886
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 3008x2000
+saved_dimensions: 1600x1064
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Post production equipments 1, Due Process production, Rutgers University
+categories: Taken with Nikon D40|Video consoles|Waveform monitors|Flickr images uploaded by Flickr upload bot|Uploaded by user Clusternote|Sony broadcasting equipment|Yamaha MG series mixers|Post production studios|Post production mixers|Due Process production, Rutgers University|Tektronix products
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

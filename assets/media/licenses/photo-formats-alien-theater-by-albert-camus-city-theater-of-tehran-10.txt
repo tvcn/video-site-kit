@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-10
+commons_title: File:Alien Theater, by Albert Camus-City Theater of Tehran-Canon Photography-2016-Photo By Mostafa Meraji 17.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Alien_Theater,_by_Albert_Camus-City_Theater_of_Tehran-Canon_Photography-2016-Photo_By_Mostafa_Meraji_17.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Alien_Theater%2C_by_Albert_Camus-City_Theater_of_Tehran-Canon_Photography-2016-Photo_By_Mostafa_Meraji_17.jpg/1920px-Alien_Theater%2C_by_Albert_Camus-City_Theater_of_Tehran-Canon_Photography-2016-Photo_By_Mostafa_Meraji_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/5c/Alien_Theater%2C_by_Albert_Camus-City_Theater_of_Tehran-Canon_Photography-2016-Photo_By_Mostafa_Meraji_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Mostafameraji
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 3500x2333
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Stage lighting is the craft of lighting as it applies to the production of theater, dance, opera, and other performance arts.
+categories: Taken with Canon EOS 6D|CC-Zero|Stage lighting|Self-published work|Theatre photography of Iran|Photographs by Mostafa Meraji|The Stranger (Camus) in the City Theater of Tehran, 2016-05-18
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

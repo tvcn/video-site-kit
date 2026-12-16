@@ -3,6 +3,7 @@
 // finishes with build-manifest → dashboard → docs-consistency → run-gates → dashboard.
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -33,7 +34,10 @@ const pyStep = (name, rel, args = []) => record(name, () => runPy(rel, args));
 // Markdown 是唯一内容源：每次构建先校验 frontmatter Schema，再重建索引并把正文渲染进页面片段缓存。
 pyStep('validate-content-schema', 'generator/audits/validate-content-schema.py');
 pyStep('make-content-index', 'generator/make-content-index.py');
-pyStep('sync-static-bodies', 'generator/sync-static-bodies.py');
+// Single source of truth: generate the render payload from content/*.md into an OS temp file.
+const articlesDataPath = path.join(os.tmpdir(), `tvcn-articles-data-${process.pid}.json`);
+process.env.TVCN_ARTICLES_DATA = articlesDataPath;
+record('build-content-data', () => execFileSync('python', [path.join(root, 'generator/build-content-data.py'), '--out', articlesDataPath], { cwd: root, stdio: 'inherit' }));
 pyStep('register-original-media', 'generator/audits/register-original-media.py');
 pyStep('image-pipeline', 'generator/image-pipeline.py', ['--quiet']);
 pyStep('media-audit', 'generator/audits/media-audit.py');
@@ -100,6 +104,7 @@ nodeStep('summary-final', 'generator/audits/summary.mjs');
 record('build-manifest-final', () => run('generator/audits/build-manifest.mjs', [`--duration=${duration.toFixed(1)}`]));
 writeSteps();
 
+try { fs.rmSync(articlesDataPath, { force: true }); } catch {}
 const files = [];
 (function walk(dir) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {

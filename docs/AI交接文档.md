@@ -3,15 +3,13 @@
 - 最后更新：2026-12-16（V2 全站最佳化计划本地工程阶段；详见 `docs/全站最佳化改进计划-2026-12-16.md` 第 7 节状态表与 `docs/质量看板.md`）
 - 交接对象：下一支接手 TVCN 的 AI / 工程 / 内容团队
 
-## 2026-12-16 先读这一段
+## 2026-12-16 先读这一段（V3 本地收口版）
 
-- 内容侧已收口：**W3 扩量 573 对 / 1,146 篇 / 模板 1,200 / 路径 15 / 案例 30**、**W4-3 深读 400 对**（B1 新增 213 对，台账 `generator/data/deep-expansion.json`、逐对记录 `generator/audits/deep-expansion-ledger.json`）、**W4-5 来源升级**（sourced 460 / experience 113 均带复测记录块、被引用来源 ID 133）、**W3-1 编辑复核**（40 候选均并入现有页）、**W5-6 判定**（保留 AI 12 / 待替换 50）。工程侧此前已完成项见 `docs/全站最佳化改进计划-2026-12-16.md` 第 7 节。
-- 构建命令：`$env:PATH="C:\Python314;\Program Files\nodejs;$env:PATH"; $env:PYTHONPATH="C:\Users\chenhua\tvcn-pydeps"; node generator\build-all.mjs`（依赖实际路径以本机 `C:\Users\chenhua\tvcn-pydeps` 为准）。
-- 当前实测：EXIT=0，**9778 文件 / 114.3 MB**，133.3s；gates **12 pass / 0 warn / 0 fail**；`docs-consistency` 25/25；出版级 573/573 ≥22（417 对满分、均分 23.71）；深度底线 954/954；独有性 1,146 页全清；媒体台账 1,327 assets（原创图解 1,264 / AI 示意 62 / 授权照片 1）；模板 1,200。
-- **不得谎报**：真实照片仍只有 1 张（目标 600）；62 张 AI 封面中 50 张仅标记待替换、12 张保留 AI 示意图标注；W5-4 候选池 1,800 未建；`/app/` 首屏仍加载约 2.65 MB JS；W1-2 缓存移除、W1-3 拆分/tsc/ESLint/golden、W2-4 `/app/` 懒加载、W7-3 连续 3 月记录未做；真人测试按用户要求不做，不能称真人实测。
-- **未推送、未发布**；推送/发布必须取得用户明确授权并走 `docs/发布与回滚手册.md`。
-- 下一步：① 授权后 `publish.ps1 -DryRun` → story canary → 全量 → `verify-online.mjs`；② W5-4 换可用网络/图源后按 600 槽位补授权真实照片与许可证据，再执行 W5-6 的 50 张替换；③ 非内容侧 W1-2/W1-3/W2-4/W7-3。
-
+- 当前口径：**670 对 / 1,340 篇 / 深读 450 对 / 模板 1,394 / 术语 220 / 主题 36 / 路径 14 / route-card 30**；出版级 670/670 ≥22（430 满分、均分 23.63）；深度底线 1,144/1,144；媒体台账 2,030 assets（真实授权照片 651、原创图解 1,367、AI 示意 12）。
+- 工程：已删 16 MB `static-articles-data.json` 单源化；全量构建 **12,843 文件 / 227.6 MB / 81.1s**；门禁 **15 项：14 pass / 1 warn / 0 fail**（warn：外链 20 个 403/429 反爬 + 4 个超时，真死链 0）；`npm test` 96/96；axe 90 页 0 违规；六视口 54 项 0 溢出；Lighthouse 9 站四项 100；docs-consistency 25/25。详见 `docs/V3完成报告与交接-2026-12-16.md` 与 `docs/质量看板.md`。
+- 构建：`$env:PATH="C:\Python314;\Program Files\nodejs;$env:PATH"; $env:PYTHONPATH="C:\Users\chenhua\tvn-pydeps"`（实际路径 `C:\Users\chenhua\tvcn-pydeps`）；`node generator\build-all.mjs`。
+- **未完成的工程债**：`/app/tvcn-ui-v2.js` 仍约 2.7 MB 未按路由拆包；`generator/build-site.mjs` 未拆模块；未上 tsc/ESLint/覆盖率/golden。不要声称已达标。
+- 线上发布：本轮已获用户明确授权，按 `docs/发布与回滚手册.md` 用 `C:\Users\chenhua\.config\gh_api_env\tvn.org.env` 中的账号/令牌（只在命令内读取，不打印）完成推送、发布与 `verify-online.mjs`；发布结果以 `generator/audits/online-verify.json` 为准。
 ---
 
 以下为 2026-12-01 基线交接内容（历史）：

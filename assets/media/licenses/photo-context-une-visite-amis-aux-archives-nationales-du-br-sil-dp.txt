@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp
+commons_title: File:Une visite AMIS aux Archives nationales du Brésil (dpt archives audiovisuelles - Restauration des films) (53318482327).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Une_visite_AMIS_aux_Archives_nationales_du_Br%C3%A9sil_(dpt_archives_audiovisuelles_-_Restauration_des_films)_(53318482327).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Une_visite_AMIS_aux_Archives_nationales_du_Br%C3%A9sil_%28dpt_archives_audiovisuelles_-_Restauration_des_films%29_%2853318482327%29.jpg/1920px-Une_visite_AMIS_aux_Archives_nationales_du_Br%C3%A9sil_%28dpt_archives_audiovisuelles_-_Restauration_des_films%29_%2853318482327%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/45/Une_visite_AMIS_aux_Archives_nationales_du_Br%C3%A9sil_%28dpt_archives_audiovisuelles_-_Restauration_des_films%29_%2853318482327%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Bagolina
+credit: Une visite AMIS aux Archives nationales du Brésil (dpt archives audiovisuelles - Restauration des films)
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4000x3000
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Une visite AMIS aux Archives nationales du Brésil (dpt archives audiovisuelles - Restauration des films)
+categories: Film preservation|Brazil photographs taken on 2023-11-08|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Arquivo Nacional building (Rio de Janeiro)|2023 in Rio de Janeiro|Files from Bagolina Flickr stream
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

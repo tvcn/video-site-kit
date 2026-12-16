@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-t-te-t-te-production
+commons_title: File:Tête à Tête production.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:T%C3%AAte_%C3%A0_T%C3%AAte_production.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/T%C3%AAte_%C3%A0_T%C3%AAte_production.jpg/1920px-T%C3%AAte_%C3%A0_T%C3%AAte_production.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e8/T%C3%AAte_%C3%A0_T%C3%AAte_production.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Tête à Tête
+credit: https://www.flickr.com/photos/teteateteopera/52359753831/
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 2730x1536
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Tête à Tête: The Opera Festival 2022 Front of House, Back of House, in the House... at the Cockpit Theatre London FOR THE FESTIVAL: Artistic Director: Bill Bankes-Jones Producer: Anna Gregg Marketing: Leo Doulton Production Manager: David Salter Stage Manager: Steve Watling Lighting: Dan Shelley Photographer: Claire Shovelton Videographer: Simone Citeroni photo credit: Bill Bankes-Jones
+categories: Opera productions|Flickr images reviewed by FlickreviewR 2
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

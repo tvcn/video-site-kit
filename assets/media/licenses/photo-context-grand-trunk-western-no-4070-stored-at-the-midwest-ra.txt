@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra
+commons_title: File:Grand Trunk Western No. 4070 stored at the Midwest Railway Preservation Society - June 2016.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Grand_Trunk_Western_No._4070_stored_at_the_Midwest_Railway_Preservation_Society_-_June_2016.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Grand_Trunk_Western_No._4070_stored_at_the_Midwest_Railway_Preservation_Society_-_June_2016.jpg/1920px-Grand_Trunk_Western_No._4070_stored_at_the_Midwest_Railway_Preservation_Society_-_June_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/51/Grand_Trunk_Western_No._4070_stored_at_the_Midwest_Railway_Preservation_Society_-_June_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: E Photos
+credit: https://www.flickr.com/photos/ephoto/27841853931/
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4288x2759
+saved_dimensions: 1600x1029
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Grand Trunk Western 4070 Light Mikado locomotive undergoing restoration at the former B&O Railroad roundhouse in Cleveland, Ohio, in the United States. The roundhouse has been owned by the Midwest Railway Preservation Society since 1954. This is an M-3 model Light Mikado locomotive designed and built under the auspices of the United States Railroad Administration, the nationalized railroad administration in the United States during World War I. A total of 625 locomotives were built, 25 for the Grand Trunk Western Railroad. This locomotive was built by the American Locomotive Company (ALCO) in 1918. It bears the name "Mikado" because that is the name given to locomotives with a 2-8-2 wheel arrangement. Mikados had a single truck in the for (with two unpowered wheels on one axle), eight powe
+categories: Grand Trunk Western 4070|Flickr images reviewed by FlickreviewR 2|June 2016 in Cleveland|Midwest Railway Preservation Society
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

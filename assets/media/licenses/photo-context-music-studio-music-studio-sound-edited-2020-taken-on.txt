@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-music-studio-music-studio-sound-edited-2020-taken-on
+commons_title: File:Music Studio Music Studio Sound Edited 2020 (taken on 2016-03-23 15.01.29, edited on 2019-12-25 18.04.44 by Mic JohnsonLP).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Music_Studio_Music_Studio_Sound_Edited_2020_(taken_on_2016-03-23_15.01.29,_edited_on_2019-12-25_18.04.44_by_Mic_JohnsonLP).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Music_Studio_Music_Studio_Sound_Edited_2020_%28taken_on_2016-03-23_15.01.29%2C_edited_on_2019-12-25_18.04.44_by_Mic_JohnsonLP%29.jpg/1920px-Music_Studio_Music_Studio_Sound_Edited_2020_%28taken_on_2016-03-23_15.01.29%2C_edited_on_2019-12-25_18.04.44_by_Mic_JohnsonLP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/ea/Music_Studio_Music_Studio_Sound_Edited_2020_%28taken_on_2016-03-23_15.01.29%2C_edited_on_2019-12-25_18.04.44_by_Mic_JohnsonLP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Mic JohnsonLP
+credit: Music Studio Music Studio Sound Edited 2020
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 5920x3584
+saved_dimensions: 1600x968
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Music Studio Music Studio Sound Edited 2020 Feel free to use this image but please give credit with a link to www.songsimian.com (NOT Flickr)
+categories: Recording studios|Recording studio racks|Flickr images reviewed by FlickreviewR 2|Near field monitors|Synthesizer stack|Music production studios|Music studios|Files from Mic JohnsonLP Flickr stream
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

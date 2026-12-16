@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-lily-cao-s-flute-bag-and-wireless-microphone-2022102
+commons_title: File:Lily Cao's flute bag and wireless microphone 20221022.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Lily_Cao%27s_flute_bag_and_wireless_microphone_20221022.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Lily_Cao%27s_flute_bag_and_wireless_microphone_20221022.jpg/1920px-Lily_Cao%27s_flute_bag_and_wireless_microphone_20221022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/99/Lily_Cao%27s_flute_bag_and_wireless_microphone_20221022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Solomon203
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 2048x1152
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: ​曹力文的長笛袋與無線麥克風，靜置於誠品信義店1樓五米大道。
+categories: Self-published work|White bags|Wireless microphones|Photographs by Solomon203 taken in 2022|Photographs of bags by Solomon203|Lily Cao at Eslite Xin Yi Store 1F 2022-10-22
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

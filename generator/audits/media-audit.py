@@ -47,6 +47,67 @@ UI_ICON_ALLOWLIST = {
     "assets/favicon.ico",
 }
 
+# Worker globals for the parallel --rendered scan (Windows spawn-safe).
+_W = {}
+
+
+def _init_worker(entry_ids, derived_map, registered_map, icon_list):
+    _W["entry_ids"] = set(entry_ids)
+    _W["derived"] = derived_map
+    _W["registered"] = registered_map
+    _W["icons"] = set(icon_list)
+
+
+def _scan_html(job):
+    path_str, rel_page = job
+    path = Path(path_str)
+    entry_ids = _W["entry_ids"]; derived = _W["derived"]; registered = _W["registered"]; icons = _W["icons"]
+    errors = []; unregistered = []; usage_add = defaultdict(set)
+    rendered_figures = 0; rendered_image_refs = 0; jsonld_images = 0
+    text = path.read_text(encoding="utf-8")
+    rel_file = path.relative_to(ROOT).as_posix()
+    for attrs, inner in FIGURE.findall(text):
+        id_match = re.search(r'data-media-id="([^"]+)"', attrs)
+        if not id_match:
+            continue
+        rendered_figures += 1
+        media_id = id_match.group(1)
+        usage_add[media_id].add(f"rendered:{rel_page}")
+        if media_id not in entry_ids:
+            errors.append(f"{rel_file}: unregistered rendered media id {media_id}")
+        if "media-credit" not in inner:
+            errors.append(f"{rel_file}: {media_id} missing visible credit")
+        if not re.search(r'data-image-nature="(?:editorial-illustration|licensed-photo|ai-illustration)"', attrs):
+            errors.append(f"{rel_file}: {media_id} missing image nature")
+        if not re.search(r"<img\b[^>]*alt=\"[^\"]+\"", inner, re.I):
+            errors.append(f"{rel_file}: {media_id} missing rendered alt")
+    refs = []
+    for m in IMG_SRC.finditer(text):
+        refs.append((m.group(1), "img"))
+    for m in META_IMAGE.finditer(text):
+        refs.append((m.group(1), "meta"))
+    for m in JSONLD_IMAGE.finditer(text):
+        raw = m.group(1) or m.group(2) or ""
+        for u in JSONLD_URL.findall(raw) if m.group(2) else [raw]:
+            refs.append((u, "jsonld"))
+    for url, source in refs:
+        asset = normalize_asset_path(url)
+        if not asset:
+            continue
+        rendered_image_refs += 1
+        if source == "jsonld":
+            jsonld_images += 1
+        if asset in icons:
+            continue
+        if asset in derived:
+            usage_add[derived[asset]].add(f"rendered:{rel_page}")
+            continue
+        if asset in registered:
+            usage_add[registered[asset]].add(f"rendered:{rel_page}")
+        if asset not in registered and asset not in derived:
+            unregistered.append(f"{rel_page}: unregistered rendered image {asset} ({source})")
+    return (rendered_figures, rendered_image_refs, jsonld_images, errors, unregistered, usage_add)
+
 
 def sha(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -195,50 +256,24 @@ def main() -> int:
     jsonld_images = 0
     out_dir = Path(args.out_dir)
     if args.rendered:
+        jobs = []
         for path in sorted(out_dir.rglob("*.html")):
             rel_page = path.relative_to(out_dir).as_posix()
             if rel_page.startswith("ai/"):
                 continue  # separate ai6 pipeline has its own QA
-            text = path.read_text(encoding="utf-8")
-            for attrs, inner in FIGURE.findall(text):
-                id_match = re.search(r'data-media-id="([^"]+)"', attrs)
-                if not id_match:
-                    continue
-                rendered_figures += 1
-                media_id = id_match.group(1)
-                if media_id not in entries:
-                    errors.append(f"{path.relative_to(ROOT)}: unregistered rendered media id {media_id}")
-                if "media-credit" not in inner:
-                    errors.append(f"{path.relative_to(ROOT)}: {media_id} missing visible credit")
-                if not re.search(r'data-image-nature="(?:editorial-illustration|licensed-photo|ai-illustration)"', attrs):
-                    errors.append(f"{path.relative_to(ROOT)}: {media_id} missing image nature")
-                if not re.search(r"<img\b[^>]*alt=\"[^\"]+\"", inner, re.I):
-                    errors.append(f"{path.relative_to(ROOT)}: {media_id} missing rendered alt")
-            refs: list[tuple[str, str]] = []
-            for m in IMG_SRC.finditer(text):
-                refs.append((m.group(1), "img"))
-            for m in META_IMAGE.finditer(text):
-                refs.append((m.group(1), "meta"))
-            for m in JSONLD_IMAGE.finditer(text):
-                raw = m.group(1) or m.group(2) or ""
-                for u in JSONLD_URL.findall(raw) if m.group(2) else [raw]:
-                    refs.append((u, "jsonld"))
-            for url, source in refs:
-                asset = normalize_asset_path(url)
-                if not asset:
-                    continue
-                rendered_image_refs += 1
-                if source == "jsonld":
-                    jsonld_images += 1
-                if asset in UI_ICON_ALLOWLIST:
-                    continue
-                if asset in derived_files:
-                    usage[derived_files[asset]].add(f"rendered:{rel_page}")
-                    continue
-                if asset in registered_files:
-                    usage[registered_files[asset]].add(f"rendered:{rel_page}")
-                if asset not in registered_files and asset not in derived_files:
-                    unregistered_rendered_images.append(f"{rel_page}: unregistered rendered image {asset} ({source})")
+            jobs.append((str(path), rel_page))
+        from concurrent.futures import ProcessPoolExecutor
+        workers = min(4, os.cpu_count() or 2)
+        with ProcessPoolExecutor(max_workers=workers, initializer=_init_worker,
+                                 initargs=(list(entries.keys()), dict(derived_files), dict(registered_files), list(UI_ICON_ALLOWLIST))) as ex:
+            for rf, rr, ji, errs, unreg, usage_add in ex.map(_scan_html, jobs, chunksize=8):
+                rendered_figures += rf
+                rendered_image_refs += rr
+                jsonld_images += ji
+                errors.extend(errs)
+                unregistered_rendered_images.extend(unreg)
+                for mid, pages in usage_add.items():
+                    usage[mid].update(pages)
         errors.extend(unregistered_rendered_images[:200])
         if len(unregistered_rendered_images) > 200:
             errors.append(f"... and {len(unregistered_rendered_images) - 200} more unregistered rendered images")

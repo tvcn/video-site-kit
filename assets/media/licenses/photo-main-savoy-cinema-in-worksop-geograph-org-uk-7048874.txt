@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874
+commons_title: File:Savoy Cinema in Worksop - geograph.org.uk - 7048874.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Savoy_Cinema_in_Worksop_-_geograph.org.uk_-_7048874.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Savoy_Cinema_in_Worksop_-_geograph.org.uk_-_7048874.jpg/1920px-Savoy_Cinema_in_Worksop_-_geograph.org.uk_-_7048874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/da/Savoy_Cinema_in_Worksop_-_geograph.org.uk_-_7048874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Tom Page
+credit: Geograph Britain and Ireland
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4080x3072
+saved_dimensions: 1600x1205
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Savoy Cinema in Worksop
+categories: Worksop|Images from Geograph Britain and Ireland|Cinemas in the United Kingdom photographed in 2021
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

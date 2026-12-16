@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-compulite-animator
+commons_title: File:Compulite Animator.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Compulite_Animator.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/3/3a/Compulite_Animator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/3a/Compulite_Animator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Stage Lighting Museum/Dan Redler
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 1600x1200
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The Compulite Animator on display at the Compulite-Danor Stage Lighting Museum, the curator of the museum Dan Redler gave me permission to take pictures on condition that the museum and his name be credited. The Compulite Animator was released in 1990, it was (one of?) the first lighting control console to combine generic automated light and dimmer control in one package, it was also one of the earliest consoles to use DMX512 to control automated lights.
+categories: Self-published work|Compulite lighting consoles|Stage Lighting Museum
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

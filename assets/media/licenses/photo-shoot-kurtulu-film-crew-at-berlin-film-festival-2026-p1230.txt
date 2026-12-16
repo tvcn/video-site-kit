@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-kurtulu-film-crew-at-berlin-film-festival-2026-p1230
+commons_title: File:Kurtuluş film crew at Berlin Film Festival 2026, (P1230941).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Kurtulu%C5%9F_film_crew_at_Berlin_Film_Festival_2026,_(P1230941).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Kurtulu%C5%9F_film_crew_at_Berlin_Film_Festival_2026%2C_%28P1230941%29.jpg/1920px-Kurtulu%C5%9F_film_crew_at_Berlin_Film_Festival_2026%2C_%28P1230941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/46/Kurtulu%C5%9F_film_crew_at_Berlin_Film_Festival_2026%2C_%28P1230941%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: User:Celestinesucess
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4608x2547
+saved_dimensions: 1600x884
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Kurtuluş film crew at Berlin Film Festival 2026
+categories: GFDL|License migration redundant|Self-published work|CC-BY-SA-2.0+|Uploaded with LrMediaWiki|Emin Alper|Celestinesucess|Naz Göktan|Berkay Ateş|Caner Cindoruk|Supported by Wikimedia Deutschland 2026|2026 Berlin Film Festival/Photo Project|Red carpet of the 2026 Berlin Film Festival|WikiPortraits at 2026 Berlin Film Festival|Kurtuluş|Feyyaz Duman|Özlem Taş
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

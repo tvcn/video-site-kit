@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-oemf-lightboard
+commons_title: File:OEMF lightboard.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:OEMF_lightboard.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/OEMF_lightboard.jpg/1920px-OEMF_lightboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/89/OEMF_lightboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Joe Mabel
+credit: Photo by Joe Mabel
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 3264x2448
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Lightboard, the 14th Olympia Experimental Music Festival, Olympia, Washington.
+categories: GFDL|Taken with Nikon Coolpix P50|License migration completed|Lighting consoles|June 2008 in Washington (state)|Self-published work|United States photographs taken on 2008-06-28|14th Olympia Experimental Music Festival
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

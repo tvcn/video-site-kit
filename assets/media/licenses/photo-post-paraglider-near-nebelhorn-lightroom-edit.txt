@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-paraglider-near-nebelhorn-lightroom-edit
+commons_title: File:Paraglider near Nebelhorn (Lightroom edit).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Paraglider_near_Nebelhorn_(Lightroom_edit).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Paraglider_near_Nebelhorn_%28Lightroom_edit%29.jpg/1920px-Paraglider_near_Nebelhorn_%28Lightroom_edit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/20/Paraglider_near_Nebelhorn_%28Lightroom_edit%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Photo by Smihael, Lightroom edit by Colin
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 4288x2412
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Paragliding during sunset. Taken from Nebelhorn, Germany.
+categories: Mountains with snow in Germany|2016 in paragliding in Germany|December 2016 in sports in Germany|Germany photographs taken on 2016-12-23|Self-published work|Mountains at sunset|Mihael Simonic's pictures|Dusk in Bavaria|December 2016 Bavaria photographs|Golden hour landscapes|Crepuscular rays in Bavaria|Crepuscular rays at sunset|Paragliding in Landkreis Oberallgäu|Nebelhorn (Allgäuer Alpen)|Featur
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

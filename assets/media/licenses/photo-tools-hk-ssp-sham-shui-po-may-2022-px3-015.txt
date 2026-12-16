@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015
+commons_title: File:HK SSP 深水埗 Sham Shui Po May 2022 Px3 015.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:HK_SSP_%E6%B7%B1%E6%B0%B4%E5%9F%97_Sham_Shui_Po_May_2022_Px3_015.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/HK_SSP_%E6%B7%B1%E6%B0%B4%E5%9F%97_Sham_Shui_Po_May_2022_Px3_015.jpg/1920px-HK_SSP_%E6%B7%B1%E6%B0%B4%E5%9F%97_Sham_Shui_Po_May_2022_Px3_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/5a/HK_SSP_%E6%B7%B1%E6%B0%B4%E5%9F%97_Sham_Shui_Po_May_2022_Px3_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: YATBAOINGAI Menrem
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4000x3000
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: HK SSP zh:深水埗 Sham Shui Po in May 2022 Camera rigs, cage, Bracket Ying Kee, 深水埗鴨寮街154號
+categories: Self-published work|Files with coordinates missing SDC location of creation|May 2022 in Sham Shui Po|Hong Kong photographs taken on 2022-05-09
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

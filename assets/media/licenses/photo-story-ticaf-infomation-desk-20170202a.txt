@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-ticaf-infomation-desk-20170202a
+commons_title: File:TICAF infomation desk 20170202a.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:TICAF_infomation_desk_20170202a.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/TICAF_infomation_desk_20170202a.jpg/1920px-TICAF_infomation_desk_20170202a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/94/TICAF_infomation_desk_20170202a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: 玄史生
+credit: https://www.flickr.com/photos/137596559@N07/40935120820/
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 4896x3264
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: ​2017台北國際動漫節，大會服務台。
+categories: CC-Zero|Information desks in Taiwan|2017 Taipei International Comics & Animation Festival|Flickr images reviewed by FlickreviewR 2|Flickr files uploaded by Solomon203 in 2021|玄史生写真文庫
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-2025-03-30-old-cameras-at-the-dry-bridge-market-tbil
+commons_title: File:2025-03-30 Old cameras at the Dry Bridge Market, Tbilisi 2.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:2025-03-30_Old_cameras_at_the_Dry_Bridge_Market,_Tbilisi_2.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/2025-03-30_Old_cameras_at_the_Dry_Bridge_Market%2C_Tbilisi_2.jpg/1920px-2025-03-30_Old_cameras_at_the_Dry_Bridge_Market%2C_Tbilisi_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a9/2025-03-30_Old_cameras_at_the_Dry_Bridge_Market%2C_Tbilisi_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Alexkom000
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 5000x3333
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Old cameras at the Dry Bridge Market, Tbilisi
+categories: Self-published work|Photographic film cameras|Files with coordinates missing SDC location of creation|2025 in Tbilisi|March 2025 by user:Alexkom000|Taken with Sony ILCE-7M3 and Sony FE 24-105mm F4 G OSS by user:Alexkom000|Georgia (country) photographs taken on 2025-03-30|Dry Bridge Market, Tbilisi|Dry Bridge Market by user:Alexkom000
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

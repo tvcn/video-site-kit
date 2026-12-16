@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-archives-library-information-center-alic-at-archives
+commons_title: File:Archives Library Information Center (ALIC) at Archives II Library - DPLA - 939d31b1597d1414230a9aadb93cc128.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Archives_Library_Information_Center_(ALIC)_at_Archives_II_Library_-_DPLA_-_939d31b1597d1414230a9aadb93cc128.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Archives_Library_Information_Center_%28ALIC%29_at_Archives_II_Library_-_DPLA_-_939d31b1597d1414230a9aadb93cc128.jpg/1920px-Archives_Library_Information_Center_%28ALIC%29_at_Archives_II_Library_-_DPLA_-_939d31b1597d1414230a9aadb93cc128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/af/Archives_Library_Information_Center_%28ALIC%29_at_Archives_II_Library_-_DPLA_-_939d31b1597d1414230a9aadb93cc128.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: National Archives and Records Administration. 4/1/1985
+credit: This file was contributed to Wikimedia Commons by National Archives at College Park - Still Pictures as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America. Record in source catalog DPLA identifier: 939d31b1597d1414230a9aadb93cc128 National Archives Identifier: 66779676
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 2304x1536
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: 
+categories: PD US|Media contributed by the National Archives and Records Administration|Media contributed by the Digital Public Library of America|Artworks without Wikidata item|Media contributed by National Archives at College Park - Still Pictures|Interior of the National Archives at College Park|US National Archives series: Digital Photographs Related to Events, Facilities, and Personnel, 1985 - 2005|Libra
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

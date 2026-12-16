@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li
+commons_title: File:SRF Studio Zurich Leutschenbach Ank Kumar Infosys Limited 04.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:SRF_Studio_Zurich_Leutschenbach_Ank_Kumar_Infosys_Limited_04.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/SRF_Studio_Zurich_Leutschenbach_Ank_Kumar_Infosys_Limited_04.jpg/1920px-SRF_Studio_Zurich_Leutschenbach_Ank_Kumar_Infosys_Limited_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/88/SRF_Studio_Zurich_Leutschenbach_Ank_Kumar_Infosys_Limited_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Ank Kumar
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 3794x2529
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: SRF (Schweizer Radio und Fernsehen/ Swiss Radio and Television) headquarters at Studio Zurich Leutschenbach in Zürich, Switzerland. SRF (Schweizer Radio und Fernsehen/ Swiss Radio and Television) is a Swiss broadcasting company producing and broadcasting television, radio and internet media content. It broadcasts in the German speaking area of Switzerland. All SRF television programs are produced in this Zurich Leutschenbach studio.
+categories: Schweizer Radio und Fernsehen|Radio broadcasting|Television broadcasting|Self-published work|Radio broadcasters|Leutschenbach|Files with coordinates missing SDC location of creation|Logos of Schweizer Radio und Fernsehen|Television broadcasters
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

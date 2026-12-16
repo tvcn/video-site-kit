@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-film-production-in-paris-place-concorde
+commons_title: File:Film production in Paris, place Concorde.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:Film_production_in_Paris,_place_Concorde.JPG
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Film_production_in_Paris%2C_place_Concorde.JPG/1920px-Film_production_in_Paris%2C_place_Concorde.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/12/Film_production_in_Paris%2C_place_Concorde.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Marimarina
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 4928x3264
+saved_dimensions: 1600x1060
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Une scène d'un film tourné à Paris par des réalisateurs étrangers, août 2012.
+categories: Fontaine des Fleuves|Film production|Self-published work|August 2012 in Paris|Images uploaded as part of matanya's graduation project|2012 photographs of Paris|Events on Place de la Concorde
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

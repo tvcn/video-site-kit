@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz
+commons_title: File:1676 Dell UltraScan P1110 CRT monitor 1800x1440 75Hz.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:1676_Dell_UltraScan_P1110_CRT_monitor_1800x1440_75Hz.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/1676_Dell_UltraScan_P1110_CRT_monitor_1800x1440_75Hz.jpg/1920px-1676_Dell_UltraScan_P1110_CRT_monitor_1800x1440_75Hz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d2/1676_Dell_UltraScan_P1110_CRT_monitor_1800x1440_75Hz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: This image is a work by Wikipedia and Wikimedia Commons user C.Suthorn. When reusing, credit me as described in the Licensing information below. I would appr...
+credit: Own work (IPTC Unique Object Name: CS-jmrbtjufhyc)
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4096x3072
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: CRT monitor Dell UltraScan P1110, resolution 1800x1440, 75 Hz, VGA, Bj. 2000, fotot aken in Berlin
+categories: Files by C.Suthorn|Information field template with formatting|Dell UltraScan P1110 CRT monitor
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

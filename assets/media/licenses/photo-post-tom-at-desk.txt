@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-tom-at-desk
+commons_title: File:Tom-at-Desk.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Tom-at-Desk.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tom-at-Desk.jpg/1920px-Tom-at-Desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/b8/Tom-at-Desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Tom Harpel from Seattle, Washington, United States
+credit: Flickr.com - image description page
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 2197x1402
+saved_dimensions: 1600x1021
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: An audio engineer in the control room of a professional sound recording studio. In front of him is the mixing console with a plurality of linear potentiometers for regulating the recording level of the different instruments/voices playing in the live room behind the glass window. In front of the engineer are two large 30 cm bass driver monitor loudspeaker boxes (outwards, details see further below) and two smaller loudspeaker boxes, so that persons in the control room can listen to the sound recording or to different channels (instruments/voices), which is called monitoring.
+categories: Audio consoles|VU meters|Studio monitors|Music recording|Flickr images reviewed by trusted users|FlickrLickr images|Flickr images missing SDC creator|Flickr images missing SDC source of file|Event Electronics|Control rooms of recording studios|Tannoy Little Gold Monitor|Tannoy loudspeakers
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

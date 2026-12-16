@@ -1,0 +1,24 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri
+commons_title: File:Studio 2 Piano Rockfield - used by Chris Martin to write "Yellow" (53720747909).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Studio_2_Piano_Rockfield_-_used_by_Chris_Martin_to_write_%22Yellow%22_(53720747909).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Studio_2_Piano_Rockfield_-_used_by_Chris_Martin_to_write_%22Yellow%22_%2853720747909%29.jpg/1920px-Studio_2_Piano_Rockfield_-_used_by_Chris_Martin_to_write_%22Yellow%22_%2853720747909%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Studio_2_Piano_Rockfield_-_used_by_Chris_Martin_to_write_%22Yellow%22_%2853720747909%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Steve Knight from Halstead, United Kingdom
+credit: Studio 2 Piano Rockfield - used by Chris Martin to write "Yellow"
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 5701x4000
+saved_dimensions: 1600x1122
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is difficult to know where to start - beginning with Dave Edmunds "Can you hear me knocking?" and "How Long" by Ace (featuring Paul Carrack on vocals, through Silver Machine by Hawkwind, two Rush albums (A Farewell to Kings and Hemispheres) right up to today with Royal Blood and Paulo Nutini. But perhaps the most famous artists and certainly the most iconic instruments in the studios are the pianos used by Chris Martin (Coldplay) to write "Yellow", Freddie Mercury to practice "Bohemian Rhapsody" (he did not like the action of the keyboard and hired in a Beckstein instead) and Oasis to record Wonderwall. Guided by Lisa & Amanda, two members of the KIngsley-Ward family who grew up 
+categories: Flickr images reviewed by FlickreviewR 2|Files with coordinates missing SDC location of creation (51° N, 3° W)|Grand pianos in Wales|Files from Steve Knight Flickr stream|Grand pianos by Bösendorfer|Piano recording microphone setting|Tracking rooms of recording studios|Rockfield Studios (all files)|Musical instruments in Monmouthshire|Rockfield Studios - Studio 2 Quadrangle|Rockfield Studios - mus
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)
+
+replacement_use: replaces AI cover assets/vfx-composite.jpg with the same licensed real photo photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri.
+cover_transform: center-cropped to 16:9, resized to 1200x675 JPEG q86.

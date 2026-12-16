@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-john-schneider-mirande-country-music-festival-midi-p
+commons_title: File:John Schneider Mirande Country Music Festival Midi-Pyrenees FRANCE July 2008.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:John_Schneider_Mirande_Country_Music_Festival_Midi-Pyrenees_FRANCE_July_2008.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/John_Schneider_Mirande_Country_Music_Festival_Midi-Pyrenees_FRANCE_July_2008.jpg/1920px-John_Schneider_Mirande_Country_Music_Festival_Midi-Pyrenees_FRANCE_July_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/08/John_Schneider_Mirande_Country_Music_Festival_Midi-Pyrenees_FRANCE_July_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Jamie
+credit: https://www.flickr.com/photos/jamiecat/2721617713/
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 2592x1944
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: John Schneider Live on stage at Country Music Festival de Mirande, Midi-Pyrenees, France on 14/07/2008.
+categories: 2008 events in Gers|John Schneider|Taken with Nikon Coolpix L12|Stage lighting|Flickr images reviewed by FlickreviewR|Men at work in France|July 2008 in Midi-Pyrénées|Men wearing blue jeans in France|2008 music festivals in Europe|2008 concerts in France|France photographs taken on 2008-07-15|Musicians from the United States in 2008|Musicians on stage in France|People with microphones in France|Si
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

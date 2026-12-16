@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de
+commons_title: File:Front side and rear side of Hi-Fi audio amplifier Denon PMA-980R.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Front_side_and_rear_side_of_Hi-Fi_audio_amplifier_Denon_PMA-980R.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Front_side_and_rear_side_of_Hi-Fi_audio_amplifier_Denon_PMA-980R.jpg/1920px-Front_side_and_rear_side_of_Hi-Fi_audio_amplifier_Denon_PMA-980R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/76/Front_side_and_rear_side_of_Hi-Fi_audio_amplifier_Denon_PMA-980R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Pittigrilli
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4060x2961
+saved_dimensions: 1600x1167
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Front and rear views of Hi-Fi audio amplifier Denon PMA-980R
+categories: Audio amplifiers|Images with annotations|1992 introductions|Electrical binding posts|Self-published work|Images with extracted images|Images with 10+ annotations|Photomontages of objects|Images edited with GIMP and IrfanView|RCA connectors (jacks) for analog stereo audio on Hi-Fi audio amplifiers|Loudspeaker connectors on stereo audio amplifiers|Serial numbers of audio devices|Audio amplifiers and
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

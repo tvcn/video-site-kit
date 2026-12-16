@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-surveyor-television-camera
+commons_title: File:Surveyor Television Camera .jpeg
+source_page_url: https://commons.wikimedia.org/wiki/File:Surveyor_Television_Camera_.jpeg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Surveyor_Television_Camera_.jpeg/1920px-Surveyor_Television_Camera_.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/6e/Surveyor_Television_Camera_.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Sanjay_ach
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4032x2688
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: In 1966-68, the Surveyors became the first U.S. spacecraft to land safely on the Moon. Each had a television camera identical to the test article displayed here. The camera consisted of a vidicon tube, 25 and 100 mm focal length lenses, shutters, and color filters. Transferred from NASA Jet Propulsion Laboratory. Picture taken at Steven F. Udvar-Hazy Center, Chantilly, United States of America.
+categories: Television cameras|Self-published work|Files with coordinates missing SDC location of creation|Spacecraft at the Steven F. Udvar-Hazy Center
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-maine-state-library-museum-and-archives-in-augusta-i
+commons_title: File:Maine State Library, Museum and Archives in Augusta, IMG 2039.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Maine_State_Library,_Museum_and_Archives_in_Augusta,_IMG_2039.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Maine_State_Library%2C_Museum_and_Archives_in_Augusta%2C_IMG_2039.jpg/1920px-Maine_State_Library%2C_Museum_and_Archives_in_Augusta%2C_IMG_2039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e7/Maine_State_Library%2C_Museum_and_Archives_in_Augusta%2C_IMG_2039.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Billy Hathorn
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 4272x2848
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: I took photo with Canon camera of Maine State Library, Museum, and Archives in Augusta.
+categories: GFDL|Taken with Canon EOS 1100D|Maine State Library|Maine State Museum|License migration redundant|Self-published work|Archives in Maine
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

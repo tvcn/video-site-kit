@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-main-summer-film-school-2025-01
+commons_title: File:Summer Film School 2025 01.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Summer_Film_School_2025_01.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/e/e0/Summer_Film_School_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e0/Summer_Film_School_2025_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Pavel Bednařík (WMCZ)
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 1920x1280
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Summer Film School 2025, Ulrich Seidl
+categories: Summer Film School in Uherské Hradiště|Self-published work|Uploaded via Campaign:wmcz-wlf2025|Wiki Loves Film 2025
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

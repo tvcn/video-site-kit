@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-early-shang-bronze-tripod-ding
+commons_title: File:Early Shang Bronze Tripod Ding.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Early_Shang_Bronze_Tripod_Ding.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Early_Shang_Bronze_Tripod_Ding.jpg/1920px-Early_Shang_Bronze_Tripod_Ding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f4/Early_Shang_Bronze_Tripod_Ding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Gary Todd
+credit: https://www.flickr.com/photos/101561334@N08/9927933546/
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 4752x3168
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Shaanxi Provincial Museum, Xi'an, Western Zhou Gallery. Complete indexed photo collection at www.WorldHistoryPics.com.
+categories: CC-Zero|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Shang Dynasty - Ding (vessels)|Bronze ritual vessels in the Shaanxi History Museum
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

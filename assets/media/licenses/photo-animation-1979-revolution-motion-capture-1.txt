@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-animation-1979-revolution-motion-capture-1
+commons_title: File:1979 Revolution motion capture 1.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:1979_Revolution_motion_capture_1.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/1979_Revolution_motion_capture_1.jpg/1920px-1979_Revolution_motion_capture_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f4/1979_Revolution_motion_capture_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: iNK Stories
+credit: 1979 Revolution: Black Friday press kit (Sam Butin, via email)
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 3264x1832
+saved_dimensions: 1600x898
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Motion capture being performed for the video game 1979 Revolution: Black Friday.
+categories: 1979 Revolution: Black Friday|Items with VRTS permission confirmed
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

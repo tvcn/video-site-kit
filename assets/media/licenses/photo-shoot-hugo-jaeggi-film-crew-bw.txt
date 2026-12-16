@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-hugo-jaeggi-film-crew-bw
+commons_title: File:Hugo Jaeggi film crew BW.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Hugo_Jaeggi_film_crew_BW.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Hugo_Jaeggi_film_crew_BW.jpg/1920px-Hugo_Jaeggi_film_crew_BW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/02/Hugo_Jaeggi_film_crew_BW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Jérôme Depierre
+credit: https://www.jerome-depierre.com/hugo-jaeggi
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 3000x2000
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Zudem ist der Traum oft Realität genug film crew, from left to right: Matthias Leupold, Jérôme Depierre, Stella Tenger, Hugo Jaeggi, Omid Taslimi.
+categories: Matthias Leupold|Jérôme Depierre|Omid Taslimi|2017 photographs of Switzerland|Film crews|Hugo Jaeggi|Items with VRTS permission confirmed|Images with extracted images|Black and white photographs of people|Stella Tenger
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

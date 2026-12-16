@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey
+commons_title: File:Driving plates 360 camera rig at the 2025 New Jersey Film Expo.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Driving_plates_360_camera_rig_at_the_2025_New_Jersey_Film_Expo.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Driving_plates_360_camera_rig_at_the_2025_New_Jersey_Film_Expo.jpg/1920px-Driving_plates_360_camera_rig_at_the_2025_New_Jersey_Film_Expo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/35/Driving_plates_360_camera_rig_at_the_2025_New_Jersey_Film_Expo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Tzim78
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4032x3024
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Driving plates 360 camera rig at the 2025 New Jersey Film Expo
+categories: Self-published work|Files with coordinates missing SDC location of creation|Photographs by Demetri Andriani|2025 New Jersey Film Expo|Photos of the 2025 New Jersey Film Expo by Demetri Andriani
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

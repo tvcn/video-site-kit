@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-sts-41-pilot-cabana-holds-16mm-camera-on-ov-103-s-mi
+commons_title: File:STS-41 Pilot Cabana holds 16mm camera on OV-103's middeck.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:STS-41_Pilot_Cabana_holds_16mm_camera_on_OV-103%27s_middeck.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/STS-41_Pilot_Cabana_holds_16mm_camera_on_OV-103%27s_middeck.jpg/1920px-STS-41_Pilot_Cabana_holds_16mm_camera_on_OV-103%27s_middeck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/45/STS-41_Pilot_Cabana_holds_16mm_camera_on_OV-103%27s_middeck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: NASA
+credit: NASA Image and Video Library
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 4027x2634
+saved_dimensions: 1600x1047
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: STS041-05-011 --- Astronaut Robert D. Cabana, STS-41 pilot, exhibits the weightlessness of space travel as he appears to "float" about on the middeck of Discovery. Careful inspection of the photo proves that, actually, his floating is limited, as he has anchored his left foot with a special restraint device. He apparently has chosen this vantage point to use the Arriflex motion picture camera in his right hand.
+categories: Arriflex|PD NASA|Robert D. Cabana in 1990|Files from NASA with known IDs|People floating in outer space|Crew of STS-41|Astronaut photography during STS-41
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

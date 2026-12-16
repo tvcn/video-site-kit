@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-view-from-the-video-camera-13219569093-2
+commons_title: File:View from the Video Camera (13219569093) (2).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:View_from_the_Video_Camera_(13219569093)_(2).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/View_from_the_Video_Camera_%2813219569093%29_%282%29.jpg/1920px-View_from_the_Video_Camera_%2813219569093%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/bd/View_from_the_Video_Camera_%2813219569093%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Irish Defence Forces from Ireland
+credit: View from the Video Camera
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4272x2848
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: View from the Video Camera
+categories: Taken with Canon EOS 1100D|Video cameras|Flickr images reviewed by FlickreviewR|Photographs by the Irish Defence Forces
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-35mm-blank-film-6498625859
+commons_title: File:35mm blank film (6498625859).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:35mm_blank_film_(6498625859).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/35mm_blank_film_%286498625859%29.jpg/1920px-35mm_blank_film_%286498625859%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f2/35mm_blank_film_%286498625859%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: DRs Kulturarvsprojekt from Copenhagen, Danmark Danmarks Radios arkiv af DRs Kulturarvsprojekt / The archive of the Danish Broadcasting Corporation
+credit: 35mm blank film
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4173x2721
+saved_dimensions: 1600x1043
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: 35mm film on spool
+categories: Film reels|Taken with Canon EOS-1D Mark IV|Flickr images reviewed by File Upload Bot (Magnus Manske)|Files with derivative versions|DRs Kulturarvsprojekt|Files with coordinates missing SDC location of creation
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

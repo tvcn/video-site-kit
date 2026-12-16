@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-the-tonight-show-with-conan-o-brien-24-061109
+commons_title: File:The Tonight Show with Conan O'Brien 24 061109.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:The_Tonight_Show_with_Conan_O%27Brien_24_061109.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_Tonight_Show_with_Conan_O%27Brien_24_061109.jpg/1920px-The_Tonight_Show_with_Conan_O%27Brien_24_061109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/0e/The_Tonight_Show_with_Conan_O%27Brien_24_061109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: rds323
+credit: https://www.flickr.com/photos/rudis323/11530552383/
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 2200x1467
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The Tonight Show with Conan O'Brien. Eos Console / lighting console
+categories: The Tonight Show|Lighting consoles|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Eos lighting consoles
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

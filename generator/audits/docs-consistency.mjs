@@ -15,11 +15,12 @@ const read = (rel, fallback = '') => {
   const p = path.join(root, rel);
   return fs.existsSync(p) ? fs.readFileSync(p, 'utf8') : fallback;
 };
-const data = JSON.parse(read('generator/data/static-articles-data.json', '{}'));
-const meta = data.meta || {};
-const pairs = meta.articles || (data.zh || []).length;
-const documents = meta.documents || ((data.zh || []).length + (data.en || []).length);
-const deepPairs = meta.deep_pairs || meta.deep || 0;
+const contentIndex0 = JSON.parse(read('content/index.json', '{"items":[],"counts":{}}'));
+const counts0 = contentIndex0.counts || {};
+const items0 = contentIndex0.items || [];
+const pairs = counts0.pairs || items0.filter((x) => x.lang === 'zh').length;
+const documents = counts0.documents || items0.length;
+const deepPairs = counts0.deep_pairs || 0;
 const errors = [];
 const warnings = [];
 const checks = [];
@@ -29,7 +30,7 @@ const check = (name, ok, detail) => {
 };
 
 // 1. Static data meta vs content index counts.
-const contentIndex = JSON.parse(read('content/index.json', '{"items":[],"counts":{}}'));
+const contentIndex = contentIndex0;
 const items = contentIndex.items || [];
 check('index-documents', items.length === documents, `content/index.json items=${items.length}, data.meta.documents=${documents}`);
 const zhCount = items.filter((x) => x.lang === 'zh').length;

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-aline-juliet-camera-assistant-26351220135
+commons_title: File:Aline Juliet - camera assistant (26351220135).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Aline_Juliet_-_camera_assistant_(26351220135).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Aline_Juliet_-_camera_assistant_%2826351220135%29.jpg/1920px-Aline_Juliet_-_camera_assistant_%2826351220135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/df/Aline_Juliet_-_camera_assistant_%2826351220135%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Carlos Ebert from São Paulo, BrazilGRU
+credit: Aline Juliet - camera assistant
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 3684x2760
+saved_dimensions: 1600x1198
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: São Paulo, Brazil. March 2016
+categories: Unidentified subjects in Brazil|Flickr images reviewed by FlickreviewR 2|Photographs by Carlos Ebert
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

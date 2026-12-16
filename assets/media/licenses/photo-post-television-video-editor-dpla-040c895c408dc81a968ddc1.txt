@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1
+commons_title: File:Television Video Editor - DPLA - 040c895c408dc81a968ddc1c27aefb86.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Television_Video_Editor_-_DPLA_-_040c895c408dc81a968ddc1c27aefb86.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Television_Video_Editor_-_DPLA_-_040c895c408dc81a968ddc1c27aefb86.jpg/1920px-Television_Video_Editor_-_DPLA_-_040c895c408dc81a968ddc1c27aefb86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/5f/Television_Video_Editor_-_DPLA_-_040c895c408dc81a968ddc1c27aefb86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Department of Labor. 1913
+credit: This file was contributed to Wikimedia Commons by National Archives at College Park - Still Pictures as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Digital Public Library of America. Record in source catalog DPLA identifier: 040c895c408dc81a968ddc1c27aefb86 National Archives Identifier: 81238677
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 3872x2592
+saved_dimensions: 1600x1071
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: 
+categories: Editors|PD US DOL|Media contributed by the National Archives and Records Administration|Media contributed by the Digital Public Library of America|Artworks without Wikidata item|Media contributed by National Archives at College Park - Still Pictures|United States photographs taken on 2007-03-19|Video editing rooms|NARA images of television|US National Archives series: Stock Photos Depicting Variou
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

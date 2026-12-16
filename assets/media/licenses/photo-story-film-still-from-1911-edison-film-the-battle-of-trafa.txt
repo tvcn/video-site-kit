@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-film-still-from-1911-edison-film-the-battle-of-trafa
+commons_title: File:Film still from 1911 Edison film The Battle of Trafalgar.jpeg
+source_page_url: https://commons.wikimedia.org/wiki/File:Film_still_from_1911_Edison_film_The_Battle_of_Trafalgar.jpeg
+download_url: https://upload.wikimedia.org/wikipedia/commons/c/ce/Film_still_from_1911_Edison_film_The_Battle_of_Trafalgar.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/ce/Film_still_from_1911_Edison_film_The_Battle_of_Trafalgar.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Thomas A. Edison, Inc., West Orange, New Jersey (Life time: pre-1925 image by now-defunct corporation published in defunct publication )
+credit: Original publication: The Motion Picture Story Magazine (New York, N.Y) Immediate source: Internet Archive: https://archive.org/stream/motionpicturesto02moti#page/n263/mode/2up
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 1571x1179
+saved_dimensions: 1571x1179
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Film still used as illustration in article by Edwin M. La Roche providing historical context to Edison Studios' one-reel production The Battle of Trafalgar, a lost film that was released in September 1911 and starred Sydney Booth (arm raised) as British Admiral Horatio Nelson; published in The Motion Picture Story Magazine (New York, N.Y), September 1911, p. 89; original caption to image reads "Planning The Battle"; scene depicts Nelson discussing his plan of attack in a meeting with the Naval and Civil Lords of the Board of Admiralty in London prior to the Battle of Trafalgar.
+categories: September 1911|PD US expired|Uploaded with en.wp upload wizard
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

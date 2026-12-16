@@ -46,6 +46,12 @@ def render(md_text: str) -> str:
     html = html.replace("</table>", "</table></div>")
     # Column headers must expose their scope to assistive technology.
     html = re.sub(r"<th>", '<th scope="col">', html)
+    # Turn editorial checklist items ("- [ ] ...") into real, persistent checkboxes.
+    def _check_item(m):
+        body = m.group(1)
+        return (f'<li class="check-item"><label><input type="checkbox" class="check-input" data-check> '
+                f'<span>{body}</span></label></li>')
+    html = re.sub(r"<li>\[ \]\s*(.*?)</li>", _check_item, html, flags=re.S)
     return html
 
 

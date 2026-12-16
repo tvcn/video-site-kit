@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888
+commons_title: File:3rd MLG, 1st MAW Conduct Exercise Lighting Dragon (8881840).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:3rd_MLG,_1st_MAW_Conduct_Exercise_Lighting_Dragon_(8881840).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/3rd_MLG%2C_1st_MAW_Conduct_Exercise_Lighting_Dragon_%288881840%29.jpg/1920px-3rd_MLG%2C_1st_MAW_Conduct_Exercise_Lighting_Dragon_%288881840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e3/3rd_MLG%2C_1st_MAW_Conduct_Exercise_Lighting_Dragon_%288881840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: U.S. Marine Corps photo by Lance Cpl. Eric Reyes
+credit: This image was released by the United States Marine Corps with the ID 250220-M-OO238-1901 (next). This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing. العربية ∙ বাংলা ∙ Bahasa Indonesia ∙ Bahaso Jambi ∙ Deutsch ∙ Deutsch (Sie-Form) ∙ English ∙ español ∙ euskara ∙ فارسی ∙ français ∙ italiano ∙ 日本語 ∙ 한국어 ∙ македонски ∙ മലയാളം ∙ Plattdüütsch ∙ Nederlands ∙ polski ∙ پښتو ∙ português ∙ русский ∙ slovenščina ∙ svenska ∙ Türkçe ∙ українська ∙ 简体中文 ∙ 繁體中文 ∙ +/−
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 5397x3598
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: U.S. Marine Corps Cpl. Elizabeth Desiderio, an ammunition technician with 3rd Sustainment Group (Experimental), 3rd Marine Logistics Group, inspects switchblade pods during exercise Lighting Dragon on Camp Schwab, Okinawa, Japan, Feb. 20, 2025. Lighting Dragon is a training evolution between Marine Medium Tiltrotor Squadron 265, 1st Marine Aircraft Wing, and 3rd MLG where MV-22 Ospreys load empty HIMAR munition pods at Henoko Ammunition Supply Point, testing the units' resupply abilities using air assets for operational or exercise transfer of logistical assets. (U.S. Marine Corps photo by Lance Cpl. Eric Reyes)
+categories: PD US Marines|Files created by the United States Marine Corps with known IDs|Japan photographs taken on 2025-02-20|DVIDS files uploaded by OptimusPrimeBot|Milimedia files, Japan (review needed)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

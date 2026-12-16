@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-grading-and-packing-onions-rice-county1a34435v
+commons_title: File:Grading and packing onions, Rice County1a34435v.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Grading_and_packing_onions,_Rice_County1a34435v.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Grading_and_packing_onions%2C_Rice_County1a34435v.jpg/1920px-Grading_and_packing_onions%2C_Rice_County1a34435v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/1f/Grading_and_packing_onions%2C_Rice_County1a34435v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Arthur Rothstein
+credit: This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID fsac.1a34435.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 5130x3489
+saved_dimensions: 1600x1088
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Title: [Grading and packing onions, Rice County, Minnesota]
+categories: Images from the Library of Congress|Rice County, Minnesota|Files uploaded by Yann Forget|PD US FSA/OWI|September 1939 in Minnesota|Agriculture in the 1930s|Harvest in the United States|Farm Security Administration in Minnesota|September 1939 United States photographs|Onion fields in the United States|Color photographs from the Farm Security Administration|Farm Security Administration photographs b
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

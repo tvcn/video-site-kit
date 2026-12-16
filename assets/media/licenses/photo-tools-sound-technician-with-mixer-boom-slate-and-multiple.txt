@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-sound-technician-with-mixer-boom-slate-and-multiple
+commons_title: File:Sound technician with mixer, boom, slate and multiple wireless mic transmitters and receivers.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sound_technician_with_mixer,_boom,_slate_and_multiple_wireless_mic_transmitters_and_receivers.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sound_technician_with_mixer%2C_boom%2C_slate_and_multiple_wireless_mic_transmitters_and_receivers.jpg/1920px-Sound_technician_with_mixer%2C_boom%2C_slate_and_multiple_wireless_mic_transmitters_and_receivers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/0b/Sound_technician_with_mixer%2C_boom%2C_slate_and_multiple_wireless_mic_transmitters_and_receivers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Pattymooney
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 3072x2304
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Sound technician with mixer, boom, slate and multiple wireless mic transmitters and receivers at San Diego Comic Con 2011
+categories: Video productions|Self-published work|2011 Comic-Con International|Technology in the 2000s
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

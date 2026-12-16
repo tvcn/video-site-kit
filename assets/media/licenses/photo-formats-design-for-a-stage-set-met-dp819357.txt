@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-design-for-a-stage-set-met-dp819357
+commons_title: File:Design for a Stage Set MET DP819357.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Design_for_a_Stage_Set_MET_DP819357.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Design_for_a_Stage_Set_MET_DP819357.jpg/1920px-Design_for_a_Stage_Set_MET_DP819357.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/6a/Design_for_a_Stage_Set_MET_DP819357.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Eugène Ciceri
+credit: This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 3780x2324
+saved_dimensions: 1600x983
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Drawing; Drawings
+categories: CC-Zero|Artworks without Wikidata item|Artworks with known accession number|Images from Metropolitan Museum of Art|Drawings in the Metropolitan Museum of Art|GWToolset Batch Upload|Stage sets (theatre) in art|Stage set designs by Eugène Cicéri
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

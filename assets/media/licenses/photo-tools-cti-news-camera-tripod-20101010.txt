@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-cti-news-camera-tripod-20101010
+commons_title: File:CTI News camera & tripod 20101010.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:CTI_News_camera_%26_tripod_20101010.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/d/da/CTI_News_camera_%26_tripod_20101010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/da/CTI_News_camera_%26_tripod_20101010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Solomon203
+credit: Own work
+license_short: CC-BY-3.0
+license_raw: cc-by-3.0
+usage_terms: Creative Commons Attribution 3.0
+license_url: https://creativecommons.org/licenses/by/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 1920x1440
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: ​中華民國99年國慶，中華民國總統府大門對面，中天新聞攝影機與腳架。
+categories: Taken with Panasonic Lumix DMC-F1|Tripods (photography)|Television cameras|CTi Television|Self-published work|2010 photographs of Taipei|Photographs by Solomon203 taken in 2010|Photographs of cameras by Solomon203|99th anniversary of the Republic of China
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

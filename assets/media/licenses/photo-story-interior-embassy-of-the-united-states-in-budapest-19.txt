@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-interior-embassy-of-the-united-states-in-budapest-19
+commons_title: File:Interior, Embassy of the United States in Budapest 1943 Fortepan 105668.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Interior,_Embassy_of_the_United_States_in_Budapest_1943_Fortepan_105668.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Interior%2C_Embassy_of_the_United_States_in_Budapest_1943_Fortepan_105668.jpg/1920px-Interior%2C_Embassy_of_the_United_States_in_Budapest_1943_Fortepan_105668.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/40/Interior%2C_Embassy_of_the_United_States_in_Budapest_1943_Fortepan_105668.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: FOTO:Fortepan — ID 105668: Adományozó/Donor: Archiv für Zeitgeschichte ETH Zürich / Agnes Hirschi. archive copy at the Wayback Machine
+credit: http://www.fortepan.hu/_photo/download/fortepan_105668.jpg archive copy at the Wayback Machine
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 5455x3272
+saved_dimensions: 1600x960
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Magyarország, Budapest V., Szabadság tér, az amerikai követség épülete, ekkor itt müködőtt a Svájci Követség, Idegen Érdekek Képviselete. (gallery.hungaricana.hu) Tags: interior, bankers desk lamp, typewriter, radio
+categories: Images from Fortepan|Embassy of the United States in Budapest|Images uploaded by Fæ|Historical images of building interiors|1943 photographs of Budapest|Typewriter desks|Historical images of buildings in Budapest
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

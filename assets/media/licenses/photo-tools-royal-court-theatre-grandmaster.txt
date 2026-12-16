@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-royal-court-theatre-grandmaster
+commons_title: File:Royal Court Theatre Grandmaster.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Royal_Court_Theatre_Grandmaster.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/5/5b/Royal_Court_Theatre_Grandmaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/5b/Royal_Court_Theatre_Grandmaster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: AndyP543
+credit: Own work (AndyP543)
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 1632x1224
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The 'Grandmaster' on a perch Stage Right at the Royal Court This was used to control the lighting up until the 1980's!
+categories: Taken with Sony Ericsson K750|PD-user|Interior of Royal Court Theatre, Liverpool|Lighting consoles|November 2005 in Liverpool
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

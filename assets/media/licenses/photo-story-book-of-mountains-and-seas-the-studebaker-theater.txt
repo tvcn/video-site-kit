@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-book-of-mountains-and-seas-the-studebaker-theater
+commons_title: File:Book of Mountains and Seas (山海經) @ The Studebaker Theater.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Book_of_Mountains_and_Seas_(%E5%B1%B1%E6%B5%B7%E7%B6%93)_@_The_Studebaker_Theater.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Book_of_Mountains_and_Seas_%28%E5%B1%B1%E6%B5%B7%E7%B6%93%29_%40_The_Studebaker_Theater.jpg/1920px-Book_of_Mountains_and_Seas_%28%E5%B1%B1%E6%B5%B7%E7%B6%93%29_%40_The_Studebaker_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/b8/Book_of_Mountains_and_Seas_%28%E5%B1%B1%E6%B5%B7%E7%B6%93%29_%40_The_Studebaker_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Yinweiaiqing
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4032x3024
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: "Behind the Spotlight" talk with Huang Ruo (composer and librettist), Lawrence Edelson (Chicago Opera Theater Edlis Neeson General Director), and Basil Twist (director and production designer) before the performance of "Book of Mountains and Seas" in Chicago, IL, United States
+categories: Shan Hai Jing|Self-published work|Files with coordinates missing SDC location of creation|Basil Twist|Huang Ruo|Lawrence Edelson
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

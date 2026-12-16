@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-the-bill-douglas-cinema-museum-exeter-uk-03
+commons_title: File:The Bill Douglas Cinema Museum, Exeter, UK 03.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:The_Bill_Douglas_Cinema_Museum,_Exeter,_UK_03.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Bill_Douglas_Cinema_Museum%2C_Exeter%2C_UK_03.jpg/1920px-The_Bill_Douglas_Cinema_Museum%2C_Exeter%2C_UK_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/b1/The_Bill_Douglas_Cinema_Museum%2C_Exeter%2C_UK_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Ridiculopathy
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 4160x3120
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The Bill Douglas Cinema Museum, Exeter, UK.
+categories: CC-Zero|Self-published work|Files with coordinates missing SDC location of creation (50° N, 4° W)|Bill Douglas Cinema Museum
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

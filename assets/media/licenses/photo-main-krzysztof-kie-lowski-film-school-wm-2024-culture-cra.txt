@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra
+commons_title: File:Krzysztof Kieślowski Film School WM 2024 culture crawl jeh.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Krzysztof_Kie%C5%9Blowski_Film_School_WM_2024_culture_crawl_jeh.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Krzysztof_Kie%C5%9Blowski_Film_School_WM_2024_culture_crawl_jeh.jpg/1920px-Krzysztof_Kie%C5%9Blowski_Film_School_WM_2024_culture_crawl_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/09/Krzysztof_Kie%C5%9Blowski_Film_School_WM_2024_culture_crawl_jeh.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Jim.henderson
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4000x3000
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Krzysztof Kieślowski Film School (Public film school)
+categories: Krzysztof Kieślowski Film School|Self-published work|Uploaded with Mobile/Android|Files with coordinates missing SDC location of creation|Photographs taken on 2024-08-06|Wikimania 2024 pre-conference days|August 2024 photos by Jim.henderson
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co
+commons_title: File:80-channel Solid State Logic (SSL) XL 9000 K Series Console at Audio Mix House, Studio B (13430489824).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:80-channel_Solid_State_Logic_(SSL)_XL_9000_K_Series_Console_at_Audio_Mix_House,_Studio_B_(13430489824).jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/9/9a/80-channel_Solid_State_Logic_%28SSL%29_XL_9000_K_Series_Console_at_Audio_Mix_House%2C_Studio_B_%2813430489824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/9a/80-channel_Solid_State_Logic_%28SSL%29_XL_9000_K_Series_Console_at_Audio_Mix_House%2C_Studio_B_%2813430489824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Audio Mix House from United States
+credit: 80-channel Solid State Logic (SSL) XL 9000 K Series Console at Audio Mix House, Studio B
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 1351x900
+saved_dimensions: 1351x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Studio B, our large mixing room at Audio Mix House, Las Vegas, NV
+categories: Taken with Canon EOS 6D|Solid State Logic|Flickr images reviewed by FlickreviewR|Recording studio racks|Files with coordinates missing SDC location of creation|Control rooms of recording studios|Studer A820|Audio Mix House|Files from Audio Mix House Flickr stream
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

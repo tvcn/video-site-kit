@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-barrandov-studios-2019
+commons_title: File:Barrandov Studios 2019.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Barrandov_Studios_2019.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Barrandov_Studios_2019.jpg/1920px-Barrandov_Studios_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Barrandov_Studios_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: 1: myself, Robinlight, user of Wikimedia Commons 1 2: Institut plánování a rozvoje hl. m. Prahy Hříbal Vojtěch Vyšehradská 57/2077 Praha 12800 2
+credit: 1: Plotted area of interest to orthophoto. 1 2: Datová sada pořízená Institutem plánování a rozvoje hl. m. Prahy. F7FDCA64-ABCF-4252-85B6-0EF42A027AD3 https://www.geoportalpraha.cz/ 2
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 11890x9364
+saved_dimensions: 1600x1260
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Area of Barrandov Studios plotted in aerial map captured in August 2019
+categories: Barrandov Studios|Large images|Files with coordinates missing SDC location of creation|Aerial photographs of Prague
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

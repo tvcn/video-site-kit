@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-seihav-arriving-storeb-03-color-grade
+commons_title: File:Seihav arriving Storebø 03 color grade.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Seihav_arriving_Storeb%C3%B8_03_color_grade.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Seihav_arriving_Storeb%C3%B8_03_color_grade.jpg/1920px-Seihav_arriving_Storeb%C3%B8_03_color_grade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Seihav_arriving_Storeb%C3%B8_03_color_grade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Marius Vassnes
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4959x3306
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Live fish carrier Seihav in Storebø.
+categories: Seihav (ship, 2016)|Self-published work|Files with coordinates missing SDC location of creation|Norway photographs taken on 2023-07-07|Photographs by Marius Vassnes|Photographs by user:Vasmar1/stipend|Taken with Canon EOS 250D|Ships in Storebø, Norway|User:Vasmar1|Photographs by User:Vasmar1/Fish carriers
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

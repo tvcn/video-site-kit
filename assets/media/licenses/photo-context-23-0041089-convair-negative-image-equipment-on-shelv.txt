@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-23-0041089-convair-negative-image-equipment-on-shelv
+commons_title: File:23 0041089 Convair Negative Image - Equipment on shelves (53718645368).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:23_0041089_Convair_Negative_Image_-_Equipment_on_shelves_(53718645368).jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/b/bf/23_0041089_Convair_Negative_Image_-_Equipment_on_shelves_%2853718645368%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/bf/23_0041089_Convair_Negative_Image_-_Equipment_on_shelves_%2853718645368%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: San Diego Air & Space Museum Archives
+credit: 23_0041089 Convair Negative Image
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 1600x1233
+saved_dimensions: 1600x1233
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: 87509175 : Equipment on shelves
+categories: Files from Flickr's 'The Commons'|Flickr images reviewed by FlickreviewR 2|PD-SDASM|Files from the SDASM Archives Flickr stream|Photographs by SDASM Archives (check needed)|Convair Negatives|SDASM Archives Flickr files uploaded by OptimusPrimeBot|Flickr images missing SDC published in
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

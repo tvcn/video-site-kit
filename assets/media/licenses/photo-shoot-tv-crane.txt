@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-tv-crane
+commons_title: File:TV crane.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:TV_crane.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/TV_crane.jpg/1920px-TV_crane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f9/TV_crane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Runner1616
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 3414x2279
+saved_dimensions: 1600x1068
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Camera crane-boom with remote control of pan & tilt head at football filming.
+categories: GFDL|Taken with Canon EOS-1D Mark II|Camera cranes|License migration redundant|Grip (film equipment)|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

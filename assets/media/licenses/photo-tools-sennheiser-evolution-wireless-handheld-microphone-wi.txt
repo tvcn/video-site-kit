@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-sennheiser-evolution-wireless-handheld-microphone-wi
+commons_title: File:Sennheiser evolution wireless handheld microphone with orange anti-roll ring on a stand 02.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sennheiser_evolution_wireless_handheld_microphone_with_orange_anti-roll_ring_on_a_stand_02.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sennheiser_evolution_wireless_handheld_microphone_with_orange_anti-roll_ring_on_a_stand_02.jpg/1920px-Sennheiser_evolution_wireless_handheld_microphone_with_orange_anti-roll_ring_on_a_stand_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/8f/Sennheiser_evolution_wireless_handheld_microphone_with_orange_anti-roll_ring_on_a_stand_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: A S M Jobaer
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 6000x4000
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Close-up of a black Sennheiser evolution wireless handheld microphone fitted with an e 835 capsule and an orange anti-roll ring mounted on a microphone stand indoors.
+categories: Project Korikath|Creative Commons Attribution-Share Alike missing SDC copyright status|Self-published work|Creative Commons Attribution-Share Alike 4.0 missing SDC copyright license|Self-published work missing SDC copyright license|Wireless microphones|Project Korikath-Unreviewed|Project Korikath-All images|Uploaded via Campaign:Project Korikath|Sennheiser microphones
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

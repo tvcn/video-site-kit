@@ -1,0 +1,24 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-before-and-after-image-of-photo-editing-on-three-per
+commons_title: File:Before-and-after image of photo editing on three personal computers which were a bit bent before.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Before-and-after_image_of_photo_editing_on_three_personal_computers_which_were_a_bit_bent_before.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Before-and-after_image_of_photo_editing_on_three_personal_computers_which_were_a_bit_bent_before.jpg/1920px-Before-and-after_image_of_photo_editing_on_three_personal_computers_which_were_a_bit_bent_before.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/07/Before-and-after_image_of_photo_editing_on_three_personal_computers_which_were_a_bit_bent_before.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Trinity77.jpg: Tim Colegrove derivative works: Pittigrilli
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 3973x3153
+saved_dimensions: 1600x1270
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The three computers referred to by Byte Magazine as the "1977 Trinity": The Commodore PET 2001, the Apple II, and the TRS-80 Model I. (Image courtesy of Boston-based collector Timothy Colegrove. For more information about this image send an email to timothy.colegrove@gmail.com) Note from the person who made the retouching leading to the lower image: I have a lot of experience with such work, but this was among the most difficult I have done. A small how-to for such image reworkings is linked on top of my Commons user page.
+categories: Apple II|Retouched pictures|Millipede (video game)|Commodore PET 2001|TRS-80 Model I|Barrel distortion|Self-published work|Extracted images|Computers in the United States|2x3 arrays|Files with coordinates missing SDC location of creation|3 objects aside|Hello World!|Images which were perspective- or ton/pilllow-corrected with IrfanView Plugins|Before-and-after images of photo retouchings of techni
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)
+
+replacement_use: replaces AI cover assets/edit-suite.jpg with the same licensed real photo photo-post-before-and-after-image-of-photo-editing-on-three-per.
+cover_transform: center-cropped to 16:9, resized to 1200x675 JPEG q86.

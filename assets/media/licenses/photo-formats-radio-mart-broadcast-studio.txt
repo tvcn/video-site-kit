@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-radio-mart-broadcast-studio
+commons_title: File:Radio Martí broadcast studio.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Radio_Mart%C3%AD_broadcast_studio.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Radio_Mart%C3%AD_broadcast_studio.jpg/1920px-Radio_Mart%C3%AD_broadcast_studio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/dc/Radio_Mart%C3%AD_broadcast_studio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Broadcasting Board of Governors
+credit: bbg.gov
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 2277x1481
+saved_dimensions: 1600x1041
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Radio Martí broadcast studio.
+categories: Radio y Televisión Martí|PD-USGov-BBG
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

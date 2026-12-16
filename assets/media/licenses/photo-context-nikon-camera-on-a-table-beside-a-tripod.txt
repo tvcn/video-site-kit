@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-nikon-camera-on-a-table-beside-a-tripod
+commons_title: File:Nikon camera on a table beside a tripod.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Nikon_camera_on_a_table_beside_a_tripod.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Nikon_camera_on_a_table_beside_a_tripod.jpg/1920px-Nikon_camera_on_a_table_beside_a_tripod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/4b/Nikon_camera_on_a_table_beside_a_tripod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Lilly Rum rumandraisin
+credit: https://unsplash.com/photos/PSPKUUZJHAg archive copy at the Wayback Machine
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 5472x3648
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Lilly Rum 2017
+categories: CC-Zero|Nikon 135 film SLR cameras|Images uploaded by Fæ|Images from Unsplash|Images from Unsplash (review needed)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="短视频运营">
+<rect width="1280" height="720" fill="#f5f7fa"/>
+<rect x="40" y="36" width="1200" height="648" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<rect x="40" y="36" width="14" height="648" rx="7" fill="#16626f"/>
+<text x="88" y="100" font-family="sans-serif" font-size="31" font-weight="700" fill="#12263a">短视频运营</text>
+<text x="88" y="132" font-family="sans-serif" font-size="17" fill="#5b6b7b">TVCN · 学习路径七步流程图</text>
+<line x1="88" y1="152" x2="1192" y2="152" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="88" y="170" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="217" r="22" fill="#16626f"/>
+<text x="132" y="225" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">1</text>
+<text x="174" y="208" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">账号定位一句话</text>
+<text x="174" y="236" font-family="sans-serif" font-size="15" fill="#4f6070">把定位写成“我帮【谁】在【什么场景】用【什么方法】解决【哪个问题】”。例如“帮社区咖啡店</text>
+<text x="174" y="258" font-family="sans-serif" font-size="14" fill="#6b7c8c">一句定位陈述；三个目标账号样本。</text>
+<rect x="88" y="278" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="325" r="22" fill="#16626f"/>
+<text x="132" y="333" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">2</text>
+<text x="174" y="316" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">30 天选题库</text>
+<text x="174" y="344" font-family="sans-serif" font-size="15" fill="#4f6070">用表格建 30 个选题，每条写目标人群的问题、可展示的证据、观众看完能做的动作和开头 3</text>
+<text x="174" y="366" font-family="sans-serif" font-size="14" fill="#6b7c8c">30 行选题表；每条含 3 秒开头画面。</text>
+<rect x="88" y="386" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="433" r="22" fill="#16626f"/>
+<text x="132" y="441" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">3</text>
+<text x="174" y="424" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">批量拍摄日</text>
+<text x="174" y="452" font-family="sans-serif" font-size="15" fill="#4f6070">把 4 条同场景视频集中在半天拍完。到场先布好窗光或补光灯，统一色温与麦克风位置；每条只</text>
+<text x="174" y="474" font-family="sans-serif" font-size="14" fill="#6b7c8c">4 条视频的素材清单；统一灯光与声音测试。</text>
+<rect x="88" y="494" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="541" r="22" fill="#16626f"/>
+<text x="132" y="549" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">4</text>
+<text x="174" y="532" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">剪辑模板与节奏</text>
+<text x="174" y="560" font-family="sans-serif" font-size="15" fill="#4f6070">固定 5 个轨道：口播、证据画面、字幕、轻音乐、环境声。开头 3 秒必须出现人物或结果画</text>
+<text x="174" y="582" font-family="sans-serif" font-size="14" fill="#6b7c8c">一个可复用的剪辑工程模板；单条时长 45–75 秒。</text>
+<rect x="88" y="602" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="649" r="22" fill="#16626f"/>
+<text x="132" y="657" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">5</text>
+<text x="174" y="640" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">封面、标题与首句</text>
+<text x="174" y="668" font-family="sans-serif" font-size="15" fill="#4f6070">封面只放一个主体和 6 个字以内的短句，手机缩略图里能读懂。标题写具体结果或冲突，不写夸</text>
+<text x="174" y="690" font-family="sans-serif" font-size="14" fill="#6b7c8c">封面文件；标题备选 2 个；首句口播稿。</text>
+<rect x="88" y="710" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="757" r="22" fill="#16626f"/>
+<text x="132" y="765" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">6</text>
+<text x="174" y="748" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">发布节奏与分发</text>
+<text x="174" y="776" font-family="sans-serif" font-size="15" fill="#4f6070">30 天发 12 条，固定每周 3 条，发布时间按目标人群作息选两个时段测试，例如 12</text>
+<text x="174" y="798" font-family="sans-serif" font-size="14" fill="#6b7c8c">12 条发布排期；两个测试时段；评论问题清单。</text>
+<rect x="88" y="818" width="1104" height="94" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="865" r="22" fill="#16626f"/>
+<text x="132" y="873" text-anchor="middle" font-family="sans-serif" font-size="21" font-weight="700" fill="#ffffff">7</text>
+<text x="174" y="856" font-family="sans-serif" font-size="21" font-weight="700" fill="#17324a">48 小时复盘</text>
+<text x="174" y="884" font-family="sans-serif" font-size="15" fill="#4f6070">每条发布 48 小时后记录四项：3 秒留存、完播率、互动率和有效咨询，再写一句结论“下一</text>
+<text x="174" y="906" font-family="sans-serif" font-size="14" fill="#6b7c8c">12 行复盘表；每条一个下一步动作；月度结论。</text>
+</svg>

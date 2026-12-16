@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="品牌片证据链：把 1 句主张配齐 3 层可见证据 — 品牌片证据链：把 1 句主张配齐 3 层可见证据">
+<rect width="1280" height="720" fill="#f5f7fa"/>
+<rect x="40" y="36" width="1200" height="648" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<rect x="40" y="36" width="14" height="648" rx="7" fill="#1f4e79"/>
+<text x="88" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">品牌片证据链：把 1 句主张配齐 3 层可见证据</text>
+<text x="88" y="136" font-family="sans-serif" font-size="17" fill="#5b6b7b">TVCN · 制作检查图</text>
+<line x1="88" y1="154" x2="1192" y2="154" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="88" y="176" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="224" r="22" fill="#1f4e79"/>
+<text x="132" y="232" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">1</text>
+<text x="176" y="220" font-family="sans-serif" font-size="21" fill="#1c3247">写 1 句主张：把品牌优势写成可被镜头验证的一句话，例如“同一块电池连续记录 4 小时”，删掉“领先”“高端”等形容词。</text>
+<rect x="88" y="294" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="342" r="22" fill="#1f4e79"/>
+<text x="132" y="350" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">2</text>
+<text x="176" y="338" font-family="sans-serif" font-size="21" fill="#1c3247">拍使用动作：用 30 秒记录真实操作的全过程，保留 1 个可见计时器或读数，让观众看到 claim 如何发生。</text>
+<rect x="88" y="412" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="460" r="22" fill="#1f4e79"/>
+<text x="132" y="468" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">3</text>
+<text x="176" y="456" font-family="sans-serif" font-size="21" fill="#1c3247">拍可比细节：用 20 秒把关键部件与对照物放同一画面，给尺寸、刻度或前后状态，避免只拍氛围空镜。</text>
+<rect x="88" y="530" width="1104" height="96" rx="12" fill="#f4f7fa" stroke="#e1e8f0" stroke-width="1.5"/>
+<circle cx="132" cy="578" r="22" fill="#1f4e79"/>
+<text x="132" y="586" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#ffffff">4</text>
+<text x="176" y="574" font-family="sans-serif" font-size="21" fill="#1c3247">补核对结果：最后 10 秒给可核对的数字或机构来源，屏幕同步显示 1 行小字条件，导出 60 秒版。</text>
+<text x="88" y="660" font-family="sans-serif" font-size="15" fill="#6b7a89">按本页四步顺序检查；图为制作示意，不是实拍。</text>
+</svg>

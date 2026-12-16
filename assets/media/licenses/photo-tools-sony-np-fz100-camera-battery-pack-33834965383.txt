@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-sony-np-fz100-camera-battery-pack-33834965383
+commons_title: File:Sony NP-FZ100 camera battery pack (33834965383).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sony_NP-FZ100_camera_battery_pack_(33834965383).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Sony_NP-FZ100_camera_battery_pack_%2833834965383%29.jpg/1920px-Sony_NP-FZ100_camera_battery_pack_%2833834965383%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/10/Sony_NP-FZ100_camera_battery_pack_%2833834965383%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Tinh tế Photo
+credit: DSCF0234
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 4318x2879
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Sony NP-FZ100 camera battery pack.
+categories: Taken with Fujifilm X-A3|CC-Zero|Sony ILCE-9|Flickr images reviewed by FlickreviewR|Sony batteries|Camera batteries
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

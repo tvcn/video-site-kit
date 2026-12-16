@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-vintage-little-wonder-radio-microphone-attach-it-to
+commons_title: File:Vintage Little Wonder Radio Microphone, Attach It To Your Radio, Latest Radio Sensation, Broadcast Over Your Own Radio, Impersonate Your Radio Favorites, By Wonder Specialities Inc. Of Cleveland Ohio, Circa 1932 (45474332042).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Vintage_Little_Wonder_Radio_Microphone,_Attach_It_To_Your_Radio,_Latest_Radio_Sensation,_Broadcast_Over_Your_Own_Radio,_Impersonate_Your_Radio_Favorites,_By_Wonder_Specialities_Inc._Of_Cleveland_Ohio,_Circa_1932_(45474332042).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Vintage_Little_Wonder_Radio_Microphone%2C_Attach_It_To_Your_Radio%2C_Latest_Radio_Sensation%2C_Broadcast_Over_Your_Own_Radio%2C_Impersonate_Your_Radio_Favorites%2C_By_Wonder_Specialities_Inc._Of_Cleveland_Ohio%2C_Circa_1932_%2845474332042%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/96/Vintage_Little_Wonder_Radio_Microphone%2C_Attach_It_To_Your_Radio%2C_Latest_Radio_Sensation%2C_Broadcast_Over_Your_Own_Radio%2C_Impersonate_Your_Radio_Favorites%2C_By_Wonder_Specialities_Inc._Of_Cleveland_Ohio%2C_Circa_1932_%2845474332042%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Joe Haupt from USA
+credit: Vintage Little Wonder Radio Microphone, Attach It To Your Radio, Latest Radio Sensation, Broadcast Over Your Own Radio, Impersonate Your Radio Favorites, By Wonder Specialities Inc. Of Cleveland Ohio, Circa 1932
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 3453x2765
+saved_dimensions: 1600x1281
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The Little Wonder Microphone sold for $1.00 or less in newspaper advertisements dating to 1932 -1933.
+categories: Flickr images reviewed by FlickreviewR 2|Collections by Joe Haupt (flat list)|Microphones in the 1930s|Radio receiver collection by Joe Haupt (from Flickr stream)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

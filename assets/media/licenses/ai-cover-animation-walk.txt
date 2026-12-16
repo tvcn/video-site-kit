@@ -1,0 +1,24 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-animation-the-storyboard-tool-in-celtx
+commons_title: File:The Storyboard tool in Celtx.png
+source_page_url: https://commons.wikimedia.org/wiki/File:The_Storyboard_tool_in_Celtx.png
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/The_Storyboard_tool_in_Celtx.png/1920px-The_Storyboard_tool_in_Celtx.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/28/The_Storyboard_tool_in_Celtx.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Drivethru70
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 3840x2160
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: A screenshot of the Celtx Studio's Storyboard tool.
+categories: Software|Storyboards|Screenwriting|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)
+
+replacement_use: replaces AI cover assets/animation-walk.jpg with the same licensed real photo photo-animation-the-storyboard-tool-in-celtx.
+cover_transform: center-cropped to 16:9, resized to 1200x675 JPEG q86.

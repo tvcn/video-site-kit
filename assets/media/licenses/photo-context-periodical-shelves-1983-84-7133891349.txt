@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-periodical-shelves-1983-84-7133891349
+commons_title: File:Periodical Shelves 1983-84 (7133891349).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Periodical_Shelves_1983-84_(7133891349).jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/8/82/Periodical_Shelves_1983-84_%287133891349%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/82/Periodical_Shelves_1983-84_%287133891349%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Mennonite Church USA Archives
+credit: https://www.flickr.com/photos/mennonitechurchusa-archives/7133891349/
+license_short: Public-Domain
+license_raw: 
+usage_terms: No known copyright restrictions
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 1430x1145
+saved_dimensions: 1430x1145
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Citation: Goshen College. Photographs. Library, 1983-84. V-4-11 Box 20 Folder 23. Mennonite Church USA Archives - Goshen. Goshen, Indiana.
+categories: Indiana in the 1980s|Photos uploaded from Flickr by Fæ using a script|Flickr images reviewed by FlickreviewR|Files from Flickr's 'The Commons'|Photographs by Mennonite Church USA Archives|Shelves in the United States|Furniture in Indiana|Black and white photographs of Goshen, Indiana|Harold & Wilma Good Library
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

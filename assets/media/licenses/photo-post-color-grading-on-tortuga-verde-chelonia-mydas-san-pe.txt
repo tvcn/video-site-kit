@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-color-grading-on-tortuga-verde-chelonia-mydas-san-pe
+commons_title: File:Color grading on Tortuga verde (Chelonia mydas), San Pedro, Belice, 2025-12-17, DD 195.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Color_grading_on_Tortuga_verde_(Chelonia_mydas),_San_Pedro,_Belice,_2025-12-17,_DD_195.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/d/dd/Color_grading_on_Tortuga_verde_%28Chelonia_mydas%29%2C_San_Pedro%2C_Belice%2C_2025-12-17%2C_DD_195.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/dd/Color_grading_on_Tortuga_verde_%28Chelonia_mydas%29%2C_San_Pedro%2C_Belice%2C_2025-12-17%2C_DD_195.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Diego Delso
+credit: This file was derived from: Tortuga verde (Chelonia mydas), San Pedro, Belice, 2025-12-17, DD 195.jpg by E bailey
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 1600x1067
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Suggesting some color grading on Tortuga verde (Chelonia mydas)
+categories: Chelonia mydas|Reptiles of Belize|Taken with Canon EOS 5DS R|Creative Commons Attribution-Share Alike missing SDC copyright status|Self-published work|Creative Commons Attribution-Share Alike 4.0 missing SDC copyright license|Self-published work missing SDC copyright license|Derivative versions|Derivative works from images by User:Poco a poco|Belize photographs taken on 2025-12-17|Underwater photo
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

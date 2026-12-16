@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-adapted-lens-on-mirrorless-camera-side-view
+commons_title: File:Adapted Lens on Mirrorless Camera (side view).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Adapted_Lens_on_Mirrorless_Camera_(side_view).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Adapted_Lens_on_Mirrorless_Camera_%28side_view%29.jpg/1920px-Adapted_Lens_on_Mirrorless_Camera_%28side_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e7/Adapted_Lens_on_Mirrorless_Camera_%28side_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Hallo3800
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 5048x3736
+saved_dimensions: 1600x1184
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: An Olympus OM-D E-M1 using an SMC Pentax-FA 100mm f/2.8 Macro lens via a lens mount adapter.
+categories: Taken with Canon EOS 80D|CC-Zero|Pentax lenses|Taken with Canon EF 85mm F1.8 USM|Olympus E-M1|SMC Pentax-D FA 100mm F2.8 Macro|Self-published work|Exposure time 1/100 sec|ISO speed rating 640|F-number f/1.8|Micro Four Thirds lens adapters
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

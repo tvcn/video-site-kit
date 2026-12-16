@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-will-thomas-photographer-on-location-in-western-nort
+commons_title: File:Will Thomas photographer on location in Western North Carolina.jpg (1 of 1).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Will_Thomas_photographer_on_location_in_Western_North_Carolina.jpg_(1_of_1).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Will_Thomas_photographer_on_location_in_Western_North_Carolina.jpg_%281_of_1%29.jpg/1920px-Will_Thomas_photographer_on_location_in_Western_North_Carolina.jpg_%281_of_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/98/Will_Thomas_photographer_on_location_in_Western_North_Carolina.jpg_%281_of_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: WillThomas
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4032x3024
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Self-portrait of professional photographer Will Thomas on location in Western North Carolina with a camera mounted on a tripod for landscape photography. The viewfinder is taped to prevent light leaks during long-exposure panoramic captures, a standard technique when not using the eyecup.
+categories: Pisgah National Forest|Canon SLR cameras|Photographers from North Carolina|Self-published work|Files with coordinates missing SDC location of creation|People with cameras on tripods|Wikimedian photographers in action|Really Right Stuff|Self-portrait photographs by photographer
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-bletchley-park-desk-and-typewriter-21598716801
+commons_title: File:Bletchley Park Desk and Typewriter (21598716801).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Bletchley_Park_Desk_and_Typewriter_(21598716801).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Bletchley_Park_Desk_and_Typewriter_%2821598716801%29.jpg/1920px-Bletchley_Park_Desk_and_Typewriter_%2821598716801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/82/Bletchley_Park_Desk_and_Typewriter_%2821598716801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: William Warby from London, England
+credit: Desk and Typewriter
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4608x3456
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Desk with a typewriter in the mansion at Bletchley Park
+categories: Bletchley Park mansion|Flickr images reviewed by FlickreviewR|Files with coordinates missing SDC location of creation (51° N, 1° W)|Typewriters in museums in the United Kingdom|Photographs by William Warby|Imperial typewriters|Office desks in the United Kingdom
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

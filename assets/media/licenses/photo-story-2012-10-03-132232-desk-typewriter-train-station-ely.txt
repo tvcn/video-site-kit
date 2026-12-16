@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-2012-10-03-132232-desk-typewriter-train-station-ely
+commons_title: File:2012.10.03.132232 Desk typewriter train station Ely Nevada.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:2012.10.03.132232_Desk_typewriter_train_station_Ely_Nevada.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/3/3c/2012.10.03.132232_Desk_typewriter_train_station_Ely_Nevada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/3c/2012.10.03.132232_Desk_typewriter_train_station_Ely_Nevada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Hermann Luyken
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 1920x1280
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Desk and typewriter at the former train station (Nevada Northern Railway Museum) in East Ely, Nevada
+categories: Taken with Sony DSLR-A100|CC-Zero|Nevada Northern Railway Museum|Self-published work|Files with coordinates missing SDC location of creation|Typewriter desks
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

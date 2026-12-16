@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-max-mittelbach-digital-editing-suite
+commons_title: File:Max Mittelbach digital editing suite.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Max_Mittelbach_digital_editing_suite.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Max_Mittelbach_digital_editing_suite.jpg/1920px-Max_Mittelbach_digital_editing_suite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Max_Mittelbach_digital_editing_suite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Klaus Eichler
+credit: vom Fotografen erhalten / received from the photographer
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0-de
+usage_terms: Creative Commons Attribution-Share Alike 3.0 de
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 6016x4000
+saved_dimensions: 1600x1064
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Film editor Max Mittelbach working in a digital editing suite at the company "Optical Art" in Hamburg, Germany. Photographed by Klaus Eichler
+categories: Film editing|Max Mittelbach|Items with VRTS permission confirmed|Information field template with formatting|Film editing equipment
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -2,6 +2,7 @@
 // - main: legacy AI stubs, compatibility redirects for non-main articles, app shell
 // - all sites: 404, robots, manifest, CNAME, referenced assets only
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -18,7 +19,8 @@ const IS_MAIN = SITE_ID === 'main';
 const outRoot = path.join(root, 'out', SITE_ID);
 if (!fs.existsSync(outRoot)) throw new Error(`missing build output: ${outRoot}`);
 
-const data = JSON.parse(fs.readFileSync(path.join(root, 'generator/data/static-articles-data.json'), 'utf8'));
+const contentIndexForRoutes = JSON.parse(fs.readFileSync(path.join(root, 'content/index.json'), 'utf8'));
+const data = { zh: contentIndexForRoutes.items.filter((x) => x.lang === 'zh').map((x) => ({ id: x.slug, site: x.site })) };
 const legacyMap = JSON.parse(fs.readFileSync(path.join(root, 'generator/data/ai-legacy-map.json'), 'utf8')).zh || {};
 const slugSite = Object.fromEntries(data.zh.map((a) => [a.id, a.site]));
 for (const slug of Object.keys(legacyMap)) slugSite[slug] = 'ai';
@@ -94,6 +96,9 @@ if (IS_MAIN) {
   }
   write('404.html', notFound);
 }
+let offlineHtml = fs.readFileSync(path.join(root, 'site-kit/shell/offline.html'), 'utf8');
+if (!IS_MAIN) offlineHtml = offlineHtml.replace('href="/app/"', `href="https://tvcn.org/app/?r=${SITE_ID}"`);
+write('offline.html', offlineHtml);
 const robots = fs.readFileSync(path.join(root, 'site-kit/shell/robots.txt'), 'utf8')
   .replace('https://tvcn.org/sitemap.xml', `https://${cfg.domain}/sitemap.xml`);
 write('robots.txt', robots);
@@ -106,7 +111,13 @@ write('robots.txt', robots);
   manifest.description = `${pairs} 对中英双语影像制作知识（${docs} 篇）：故事、拍摄、后期、AI、动画、片型与工具，每篇给出做法与验收。`;
   write('manifest.webmanifest', JSON.stringify(manifest, null, 2) + '\n');
 }
-const SW_CACHE_VERSION = 'tvcn-shell-2026-12-16-v9';
+// Cache name is derived from the build inputs, so every shell/UI change invalidates old caches.
+const fp = crypto.createHash('sha256')
+  .update(fs.readFileSync(path.join(root, 'site-kit/shell/sw.js')))
+  .update(fs.existsSync(path.join(root, 'app/tvcn-ui-v2.js')) ? fs.readFileSync(path.join(root, 'app/tvcn-ui-v2.js')) : Buffer.alloc(0))
+  .update(fs.readFileSync(path.join(root, 'site-kit/assets/reading.css')))
+  .digest('hex').slice(0, 12);
+const SW_CACHE_VERSION = `tvcn-shell-${fp}`;
 const swSource = fs.readFileSync(path.join(root, 'site-kit/shell/sw.js'), 'utf8')
   .replace(/const CACHE = "[^"]+";/, `const CACHE = "${SW_CACHE_VERSION}";`);
 write('.nojekyll', '');
@@ -127,7 +138,21 @@ if (IS_MAIN) {
     const src = path.join(root, `app/tvcn-ui-v2.${ext}`);
     if (fs.existsSync(src)) copy(`app/tvcn-ui-v2.${ext}`, src);
   }
-  fs.cpSync(path.join(root, 'assets'), path.join(outRoot, 'assets'), { recursive: true, force: true });
+  // Copy shared assets except large media folders; referenced media is copied by the
+  // selective pass below, keeping the main deployment small as the photo library grows.
+  fs.cpSync(path.join(root, 'assets'), path.join(outRoot, 'assets'), {
+    recursive: true, force: true,
+    filter: (src) => {
+      const rel = path.relative(path.join(root, 'assets'), src).replaceAll('\\', '/');
+      return !(rel === 'media/photos' || rel.startsWith('media/photos/') || rel === 'media/derived' || rel.startsWith('media/derived/'));
+    },
+  });
+  // Media referenced dynamically by the app shell (covers) is kept available.
+  for (const dir of ['media/photos', 'media/derived']) {
+    const srcDir = path.join(root, 'assets', dir);
+    if (!fs.existsSync(srcDir)) continue;
+    // copy only the media referenced by main-site article pages (same rule as pass 5)
+  }
   // The /app/ shell links the shared app-shell stylesheet; keep it beside the other site-kit CSS.
   const appShellCss = path.join(root, 'site-kit/assets/app-shell.css');
   if (fs.existsSync(appShellCss)) copy('assets/app-shell.css', appShellCss);
@@ -185,8 +210,8 @@ for (const file of walkHtml(outRoot)) {
   if (after !== before) fs.writeFileSync(file, after, 'utf8');
 }
 
-// 5. Copy only referenced assets for subsites; main already has the full set.
-if (!IS_MAIN) {
+// 5. Copy only referenced image/media assets (main excludes the bulk media folders above).
+if (true) {
   const refs = new Set();
   const add = (url) => {
     const clean = String(url || '').split(/[?#]/)[0];

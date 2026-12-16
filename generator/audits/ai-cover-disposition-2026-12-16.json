@@ -8,435 +8,585 @@
       "id": "ai-cover-2d-lightbox",
       "file": "assets/2d-lightbox.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-animation-ever-glory-publishing-booth-information-desk-and-exi",
+      "replacement_file": "assets/2d-lightbox.jpg"
     },
     {
       "id": "ai-cover-3d-desk",
       "file": "assets/3d-desk.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-animation-animation-filming-machine-desk-top-2023-09-14",
+      "replacement_file": "assets/3d-desk.jpg"
     },
     {
       "id": "ai-cover-ai-look",
       "file": "assets/ai-look.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-scaring-crows-studios-in-2010-daw-eurodesk-audio-con",
+      "replacement_file": "assets/ai-look.jpg"
     },
     {
       "id": "ai-cover-ai-room-consistency",
       "file": "assets/ai-room-consistency.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-post-video-production-workers-in-studio-studying-bank-of",
+      "replacement_file": "assets/ai-room-consistency.jpg"
     },
     {
       "id": "ai-cover-animation-keyframes",
       "file": "assets/animation-keyframes.jpg",
       "decision": "retain-ai-diagram",
-      "status": "retained-must-keep-ai-label",
+      "status": "retained-ai-illustration-editorial-label",
       "reason": "抽象结构/参数表类示意，AI 示意承担图解功能"
     },
     {
       "id": "ai-cover-animation-lip-sync",
       "file": "assets/animation-lip-sync.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-animation-kyoto-animation-studio-1a",
+      "replacement_file": "assets/animation-lip-sync.jpg"
     },
     {
       "id": "ai-cover-animation-walk",
       "file": "assets/animation-walk.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-animation-the-storyboard-tool-in-celtx",
+      "replacement_file": "assets/animation-walk.jpg"
     },
     {
       "id": "ai-cover-audio-boom",
       "file": "assets/audio-boom.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-audio-mixer-close-up",
+      "replacement_file": "assets/audio-boom.jpg"
     },
     {
       "id": "ai-cover-axis-table",
       "file": "assets/axis-table.jpg",
       "decision": "retain-ai-diagram",
-      "status": "retained-must-keep-ai-label",
+      "status": "retained-ai-illustration-editorial-label",
       "reason": "抽象结构/参数表类示意，AI 示意承担图解功能"
     },
     {
       "id": "ai-cover-b-roll-street",
       "file": "assets/b-roll-street.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-shoot-on-location-spring-street-1",
+      "replacement_file": "assets/b-roll-street.jpg"
     },
     {
       "id": "ai-cover-brand-set",
       "file": "assets/brand-set.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-orthikon-television-camera-1957-29408138332",
+      "replacement_file": "assets/brand-set.jpg"
     },
     {
       "id": "ai-cover-budget-desk",
       "file": "assets/budget-desk.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m",
+      "replacement_file": "assets/budget-desk.jpg"
     },
     {
       "id": "ai-cover-budget-map",
       "file": "assets/budget-map.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998",
+      "replacement_file": "assets/budget-map.jpg"
     },
     {
       "id": "ai-cover-call-sheet",
       "file": "assets/call-sheet.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-zeiss-batis-sonnar-f1-8-85",
+      "replacement_file": "assets/call-sheet.jpg"
     },
     {
       "id": "ai-cover-camera-height",
       "file": "assets/camera-height.jpg",
       "decision": "retain-ai-diagram",
-      "status": "retained-must-keep-ai-label",
+      "status": "retained-ai-illustration-editorial-label",
       "reason": "抽象结构/参数表类示意，AI 示意承担图解功能"
     },
     {
       "id": "ai-cover-camera-move",
       "file": "assets/camera-move.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j",
+      "replacement_file": "assets/camera-move.jpg"
     },
     {
       "id": "ai-cover-camera-table",
       "file": "assets/camera-table.jpg",
       "decision": "retain-ai-diagram",
-      "status": "retained-must-keep-ai-label",
+      "status": "retained-ai-illustration-editorial-label",
       "reason": "抽象结构/参数表类示意，AI 示意承担图解功能"
     },
     {
       "id": "ai-cover-casting",
       "file": "assets/casting.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-drawing-of-the-monitor-nara-100306989",
+      "replacement_file": "assets/casting.jpg"
     },
     {
       "id": "ai-cover-character-arc",
       "file": "assets/character-arc.jpg",
       "decision": "retain-ai-diagram",
-      "status": "retained-must-keep-ai-label",
+      "status": "retained-ai-illustration-editorial-label",
       "reason": "抽象结构/参数表类示意，AI 示意承担图解功能"
     },
     {
       "id": "ai-cover-color-suite",
       "file": "assets/color-suite.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134",
+      "replacement_file": "assets/color-suite.jpg"
     },
     {
       "id": "ai-cover-composition-frame",
       "file": "assets/composition-frame.jpg",
       "decision": "retain-ai-diagram",
-      "status": "retained-must-keep-ai-label",
+      "status": "retained-ai-illustration-editorial-label",
       "reason": "抽象结构/参数表类示意，AI 示意承担图解功能"
     },
     {
       "id": "ai-cover-conflict-kitchen",
       "file": "assets/conflict-kitchen.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-a-new-day-in-samoa-film-reel-8972699595",
+      "replacement_file": "assets/conflict-kitchen.jpg"
     },
     {
       "id": "ai-cover-cutting-points",
       "file": "assets/cutting-points.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-video-editor",
+      "replacement_file": "assets/cutting-points.jpg"
     },
     {
       "id": "ai-cover-delivery-specs",
       "file": "assets/delivery-specs.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-control-desk-with-monitor",
+      "replacement_file": "assets/delivery-specs.jpg"
     },
     {
       "id": "ai-cover-dialogue-table",
       "file": "assets/dialogue-table.jpg",
       "decision": "retain-ai-diagram",
-      "status": "retained-must-keep-ai-label",
+      "status": "retained-ai-illustration-editorial-label",
       "reason": "抽象结构/参数表类示意，AI 示意承担图解功能"
     },
     {
       "id": "ai-cover-digital-human",
       "file": "assets/digital-human.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-pioneer-digital-audio-tape-deck-d-07",
+      "replacement_file": "assets/digital-human.jpg"
     },
     {
       "id": "ai-cover-documentary-field",
       "file": "assets/documentary-field.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-television-camera-fortepan-60728",
+      "replacement_file": "assets/documentary-field.jpg"
     },
     {
       "id": "ai-cover-early-cinema",
       "file": "assets/early-cinema.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-context-onomichi-cinema-museum-film-projector-ac-7",
+      "replacement_file": "assets/early-cinema.jpg"
     },
     {
       "id": "ai-cover-edit-suite",
       "file": "assets/edit-suite.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-post-before-and-after-image-of-photo-editing-on-three-per",
+      "replacement_file": "assets/edit-suite.jpg"
     },
     {
       "id": "ai-cover-exposure-dial",
       "file": "assets/exposure-dial.jpg",
       "decision": "retain-ai-diagram",
-      "status": "retained-must-keep-ai-label",
+      "status": "retained-ai-illustration-editorial-label",
       "reason": "抽象结构/参数表类示意，AI 示意承担图解功能"
     },
     {
       "id": "ai-cover-interview-light",
       "file": "assets/interview-light.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-field-production-lighting-and-camera-rig-2",
+      "replacement_file": "assets/interview-light.jpg"
     },
     {
       "id": "ai-cover-interview-two-person",
       "file": "assets/interview-two-person.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int",
+      "replacement_file": "assets/interview-two-person.jpg"
     },
     {
       "id": "ai-cover-lens-distance",
       "file": "assets/lens-distance.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-holo-camera-rig-nara-17475297",
+      "replacement_file": "assets/lens-distance.jpg"
     },
     {
       "id": "ai-cover-location-scout",
       "file": "assets/location-scout.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-will-thomas-photographer-on-location-in-western-nort",
+      "replacement_file": "assets/location-scout.jpg"
     },
     {
       "id": "ai-cover-logline-desk",
       "file": "assets/logline-desk.jpg",
       "decision": "retain-ai-diagram",
-      "status": "retained-must-keep-ai-label",
+      "status": "retained-ai-illustration-editorial-label",
       "reason": "抽象结构/参数表类示意，AI 示意承担图解功能"
     },
     {
       "id": "ai-cover-mix-dialogue",
       "file": "assets/mix-dialogue.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p",
+      "replacement_file": "assets/mix-dialogue.jpg"
     },
     {
       "id": "ai-cover-phone-screen",
       "file": "assets/phone-screen.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup",
+      "replacement_file": "assets/phone-screen.jpg"
     },
     {
       "id": "ai-cover-photo-studio",
       "file": "assets/photo-studio.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-context-camera-on-old-orange-book-unsplash",
+      "replacement_file": "assets/photo-studio.jpg"
     },
     {
       "id": "ai-cover-product-table",
       "file": "assets/product-table.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-studio-tv-interni",
+      "replacement_file": "assets/product-table.jpg"
     },
     {
       "id": "ai-cover-rights-desk",
       "file": "assets/rights-desk.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-context-nmp-central-library-archives-manila-aug-2024",
+      "replacement_file": "assets/rights-desk.jpg"
     },
     {
       "id": "ai-cover-room-tone",
       "file": "assets/room-tone.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950",
+      "replacement_file": "assets/room-tone.jpg"
     },
     {
       "id": "ai-cover-scene-room",
       "file": "assets/scene-room.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-barrandov-studios-2019",
+      "replacement_file": "assets/scene-room.jpg"
     },
     {
       "id": "ai-cover-screen-face",
       "file": "assets/screen-face.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-formats-the-museum-of-moving-image-49399929613",
+      "replacement_file": "assets/screen-face.jpg"
     },
     {
       "id": "ai-cover-shot-list-clipboard",
       "file": "assets/shot-list-clipboard.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey",
+      "replacement_file": "assets/shot-list-clipboard.jpg"
     },
     {
       "id": "ai-cover-shot-size",
       "file": "assets/shot-size.jpg",
       "decision": "retain-ai-diagram",
-      "status": "retained-must-keep-ai-label",
+      "status": "retained-ai-illustration-editorial-label",
       "reason": "抽象结构/参数表类示意，AI 示意承担图解功能"
     },
     {
       "id": "ai-cover-slate-continuity",
       "file": "assets/slate-continuity.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90",
+      "replacement_file": "assets/slate-continuity.jpg"
     },
     {
       "id": "ai-cover-sound-bridge",
       "file": "assets/sound-bridge.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-context-diversity-sounds-recording-studio-in-ratingen-german",
+      "replacement_file": "assets/sound-bridge.jpg"
     },
     {
       "id": "ai-cover-sound-post-desk",
       "file": "assets/sound-post-desk.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0",
+      "replacement_file": "assets/sound-post-desk.jpg"
     },
     {
       "id": "ai-cover-sound-room",
       "file": "assets/sound-room.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-post-me-in-the-coach-house-studio-control-room-5371950661",
+      "replacement_file": "assets/sound-room.jpg"
     },
     {
       "id": "ai-cover-stop-motion",
       "file": "assets/stop-motion.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-animation-taller-de-stop-motion",
+      "replacement_file": "assets/stop-motion.jpg"
     },
     {
       "id": "ai-cover-storage-desk",
       "file": "assets/storage-desk.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio",
+      "replacement_file": "assets/storage-desk.jpg"
     },
     {
       "id": "ai-cover-storyboard-desk",
       "file": "assets/storyboard-desk.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-microphone-in-spnn-podcast-studio",
+      "replacement_file": "assets/storyboard-desk.jpg"
     },
     {
       "id": "ai-cover-stripboard",
       "file": "assets/stripboard.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall",
+      "replacement_file": "assets/stripboard.jpg"
     },
     {
       "id": "ai-cover-subtitles-desk",
       "file": "assets/subtitles-desk.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-post-kexp-studio-03-video-editing-room",
+      "replacement_file": "assets/subtitles-desk.jpg"
     },
     {
       "id": "ai-cover-talking-head",
       "file": "assets/talking-head.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-formats-dock10-studios-mediacityuk-television-facility",
+      "replacement_file": "assets/talking-head.jpg"
     },
     {
       "id": "ai-cover-three-act-board",
       "file": "assets/three-act-board.jpg",
       "decision": "retain-ai-diagram",
-      "status": "retained-must-keep-ai-label",
+      "status": "retained-ai-illustration-editorial-label",
       "reason": "抽象结构/参数表类示意，AI 示意承担图解功能"
     },
     {
       "id": "ai-cover-thumbnail-phone",
       "file": "assets/thumbnail-phone.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-formats-nbc-color-camera-at-the-early-television-museum-june",
+      "replacement_file": "assets/thumbnail-phone.jpg"
     },
     {
       "id": "ai-cover-transitions",
       "file": "assets/transitions.jpg",
       "decision": "retain-ai-diagram",
-      "status": "retained-must-keep-ai-label",
+      "status": "retained-ai-illustration-editorial-label",
       "reason": "抽象结构/参数表类示意，AI 示意承担图解功能"
     },
     {
       "id": "ai-cover-vertical-drama",
       "file": "assets/vertical-drama.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-aphrodisias-theatre-stage-edge-057",
+      "replacement_file": "assets/vertical-drama.jpg"
     },
     {
       "id": "ai-cover-vfx-composite",
       "file": "assets/vfx-composite.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri",
+      "replacement_file": "assets/vfx-composite.jpg"
     },
     {
       "id": "ai-cover-voice-over",
       "file": "assets/voice-over.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-post-brian-tetsuro-ivie-and-christian-schultz",
+      "replacement_file": "assets/voice-over.jpg"
     },
     {
       "id": "ai-cover-window-light-person",
       "file": "assets/window-light-person.jpg",
       "decision": "replace-with-real-photo",
-      "status": "pending-real-photo-licensing",
-      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片"
+      "status": "replaced-with-real-photo",
+      "reason": "承担器材、现场、人物或软件界面识别功能，应换成可商用真实照片",
+      "replaced_at": "2026-12-16",
+      "replacement_photo_asset": "photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-2",
+      "replacement_file": "assets/window-light-person.jpg"
     }
   ]
 }

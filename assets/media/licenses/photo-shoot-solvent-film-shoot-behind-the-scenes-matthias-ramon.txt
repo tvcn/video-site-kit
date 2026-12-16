@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-solvent-film-shoot-behind-the-scenes-matthias-ramon
+commons_title: File:Solvent (Film Shoot, Behind the Scenes) - Matthias Ramon Jaklitsch in Unterzögersdorf, Lower Austria.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Solvent_(Film_Shoot,_Behind_the_Scenes)_-_Matthias_Ramon_Jaklitsch_in_Unterz%C3%B6gersdorf,_Lower_Austria.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Solvent_%28Film_Shoot%2C_Behind_the_Scenes%29_-_Matthias_Ramon_Jaklitsch_in_Unterz%C3%B6gersdorf%2C_Lower_Austria.jpg/1920px-Solvent_%28Film_Shoot%2C_Behind_the_Scenes%29_-_Matthias_Ramon_Jaklitsch_in_Unterz%C3%B6gersdorf%2C_Lower_Austria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/b5/Solvent_%28Film_Shoot%2C_Behind_the_Scenes%29_-_Matthias_Ramon_Jaklitsch_in_Unterz%C3%B6gersdorf%2C_Lower_Austria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Jasmin Hagendorfer
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4624x3468
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Solvent (Film Shoot, Behind the Scenes) - Matthias Ramon Jaklitsch in Unterzögersdorf
+categories: Film production|Unterzögersdorf|Monochrom|Self-published work|Files with coordinates missing SDC location of creation|Solvent (film)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

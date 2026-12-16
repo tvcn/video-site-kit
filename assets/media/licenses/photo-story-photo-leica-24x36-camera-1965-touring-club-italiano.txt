@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-photo-leica-24x36-camera-1965-touring-club-italiano
+commons_title: File:Photo Leica 24x36 camera 1965 - Touring Club Italiano 7 995.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Photo_Leica_24x36_camera_1965_-_Touring_Club_Italiano_7_995.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Photo_Leica_24x36_camera_1965_-_Touring_Club_Italiano_7_995.jpg/1920px-Photo_Leica_24x36_camera_1965_-_Touring_Club_Italiano_7_995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a5/Photo_Leica_24x36_camera_1965_-_Touring_Club_Italiano_7_995.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Unknown authorUnknown author
+credit: Touring Club Italiano
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4490x3741
+saved_dimensions: 1600x1333
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Leica 24x36 camera.
+categories: Cameras|135 film cameras|Leica M3|Leica rangefinder cameras|Uploaded with OpenRefine|Items with VRTS permission confirmed|Template Unknown (author)|1965 photographs|Media from Archivio Storico Touring Club Italiano|Leica 135 film cameras|1965 Touring Club Italiano photos|Media provided by Touring Club Italiano in 2024|Touring Club Italiano photos of instruments
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

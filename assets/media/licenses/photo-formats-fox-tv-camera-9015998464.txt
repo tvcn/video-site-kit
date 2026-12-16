@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-fox-tv-camera-9015998464
+commons_title: File:FOX TV Camera (9015998464).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:FOX_TV_Camera_(9015998464).jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/b/bb/FOX_TV_Camera_%289015998464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/bb/FOX_TV_Camera_%289015998464%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Michael Coghlan from Adelaide, Australia
+credit: FOX TV Camera
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 1428x1102
+saved_dimensions: 1428x1102
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: FOX TV Camera
+categories: 2013 in Australian rules football|Television cameras|Photographs by Michael Coghlan|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

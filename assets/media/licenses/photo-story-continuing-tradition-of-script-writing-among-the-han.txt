@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-continuing-tradition-of-script-writing-among-the-han
+commons_title: File:Continuing Tradition of Script Writing Among the Hanunoo, Buhid, Tagbanua, & Pala'wan (24817340549).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Continuing_Tradition_of_Script_Writing_Among_the_Hanunoo,_Buhid,_Tagbanua,_%26_Pala%27wan_(24817340549).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Continuing_Tradition_of_Script_Writing_Among_the_Hanunoo%2C_Buhid%2C_Tagbanua%2C_%26_Pala%27wan_%2824817340549%29.jpg/1920px-Continuing_Tradition_of_Script_Writing_Among_the_Hanunoo%2C_Buhid%2C_Tagbanua%2C_%26_Pala%27wan_%2824817340549%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e4/Continuing_Tradition_of_Script_Writing_Among_the_Hanunoo%2C_Buhid%2C_Tagbanua%2C_%26_Pala%27wan_%2824817340549%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Gary Todd from Xinzheng, China
+credit: Continuing Tradition of Script Writing Among the Hanunoo, Buhid, Tagbanua, & Pala'wan
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 4752x3168
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Syllabic Script Gallery, Museum of the Filipino People, Rizal Park, Manila, Philippines. Complete indexed photo collection at WorldHistoryPics.com.
+categories: CC-Zero|National Museum of Anthropology (Manila)|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Files uploaded by Howhontanozaz
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

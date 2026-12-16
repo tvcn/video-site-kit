@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-easyhdr-preset-selective-color-blue
+commons_title: File:EasyHDR preset Selective Color Blue.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:EasyHDR_preset_Selective_Color_Blue.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/EasyHDR_preset_Selective_Color_Blue.jpg/1920px-EasyHDR_preset_Selective_Color_Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/6b/EasyHDR_preset_Selective_Color_Blue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Acabashi
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4591x3443
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: One of 34 different renders of the same otherwise unprocessed RAW image from a Canon EOS 6D Mark II with Canon EF 24-105mm F4L IS USM lens, showing the usable presets within EasyHDR mage processing software, the name of the preset shown in the file name.This is a plan view of a plate with ham, salad, bread and butter, and coffee, with knife & fork, paper napkin and butter portions on an outdoor table during a house and gardens open day at Copped Hall, aka Copt Hall or Copthall, a Grade II listed country house, 1.5 miles (2 km) west from the town of Epping, Essex, England. The house and its ancillary buildings are within the civil parish of Epping Upland, with the larger part of the gardens to the west, in Waltham Abbey.The present mid-18th-century Georgian hall replaced an earlier Elizabet
+categories: Brunch|Breads of the United Kingdom|Paper plates|Wheat bread|Coffee in the United Kingdom|Self-published work|Salads of the United Kingdom|Trays with food in the United Kingdom|Files with coordinates missing SDC location of creation (51° N, 0° E)|Paper napkins with food|Sliced meat|Butter pats|Salads with Ham|EasyHDR presets|EasyHDR images of food taken in Essex|Paper cups of coffee|Lunch in the U
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

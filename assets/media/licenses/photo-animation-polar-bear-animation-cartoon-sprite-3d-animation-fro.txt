@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro
+commons_title: File:Polar Bear Animation Cartoon Sprite 3D Animation Front.png
+source_page_url: https://commons.wikimedia.org/wiki/File:Polar_Bear_Animation_Cartoon_Sprite_3D_Animation_Front.png
+download_url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Polar_Bear_Animation_Cartoon_Sprite_3D_Animation_Front.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/c0/Polar_Bear_Animation_Cartoon_Sprite_3D_Animation_Front.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Kurt Kaiser
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 1920x1080
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Polar Bear Animation Cartoon Sprite 3D Animation
+categories: CC-Zero|Polar bears in art|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

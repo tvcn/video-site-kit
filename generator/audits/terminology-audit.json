@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T12:45:22.415173+00:00",
+  "checked_at": "2026-12-16T15:55:24.386056+00:00",
   "ok": true,
-  "terms": 160,
+  "terms": 220,
   "term_fields_residue": [],
-  "en_pages_checked": 573,
+  "en_pages_checked": 670,
   "en_pages_with_cjk": [],
   "en_pages_with_fullwidth": [],
-  "guide_links_valid": 143,
+  "guide_links_valid": 203,
   "guide_missing": [
     "AI disclosure",
     "Call to action",
@@ -27,8 +27,8 @@
     "Text-to-video",
     "Vlog"
   ],
-  "editorial_pairs": 573,
-  "editorial_pass_ge_22": 573,
+  "editorial_pairs": 670,
+  "editorial_pass_ge_22": 670,
   "sample_pairs": 60,
   "sample_sites": [
     "animation",

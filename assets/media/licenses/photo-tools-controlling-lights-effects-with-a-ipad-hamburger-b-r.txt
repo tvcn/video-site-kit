@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-controlling-lights-effects-with-a-ipad-hamburger-b-r
+commons_title: File:Controlling lights & effects with a ipad - Hamburger Börs, 2015-03-14 (by Hannu Makarainen).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Controlling_lights_%26_effects_with_a_ipad_-_Hamburger_B%C3%B6rs,_2015-03-14_(by_Hannu_Makarainen).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Controlling_lights_%26_effects_with_a_ipad_-_Hamburger_B%C3%B6rs%2C_2015-03-14_%28by_Hannu_Makarainen%29.jpg/1920px-Controlling_lights_%26_effects_with_a_ipad_-_Hamburger_B%C3%B6rs%2C_2015-03-14_%28by_Hannu_Makarainen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/c1/Controlling_lights_%26_effects_with_a_ipad_-_Hamburger_B%C3%B6rs%2C_2015-03-14_%28by_Hannu_Makarainen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Hannu Makarainen
+credit: controlling lights&effects with a ipad
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 3264x2448
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Hamburger börs 14.03.2015
+categories: Sokos Hotel Hamburger Börs|Lighting consoles|Flickr images reviewed by FlickreviewR|DJ setups|2015 in Turku|Finland photographs taken on 2015-03-14|People using iPads|Files from Hannu Makarainen Flickr stream
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

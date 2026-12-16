@@ -2,7 +2,7 @@
   "schema_version": 1,
   "generated_at": "2026-12-16",
   "source": "app/tvcn-ui-v2.js GLOSSARY",
-  "term_count": 160,
+  "term_count": 220,
   "terms": [
     {
       "zh": "一句话梗概",
@@ -1443,6 +1443,546 @@
       "definition_en": "The noise level of a room or device with no target sound; measure it before recording to judge headroom.",
       "action_en": "30 sec: Record 10 seconds of a quiet room, read the noise floor and note whether to move.",
       "guide": "audio-noise-fix"
+    },
+    {
+      "zh": "开场五页",
+      "en": "First Five Pages",
+      "site": "story",
+      "slug_en": "First Five Pages",
+      "definition_en": "The first five pages of a short must establish the lead through action, reveal an obstacle within two pages and make the first choice.",
+      "action_en": "30 sec: Check that each of the first five pages contains one visible change; cut or merge any page without one.",
+      "guide": "story-opening-5pages"
+    },
+    {
+      "zh": "十分钟节拍表",
+      "en": "Ten-Minute Beat Sheet",
+      "site": "story",
+      "slug_en": "Ten-Minute Beat Sheet",
+      "definition_en": "A list of story events with target durations; test structure before drafting the full script.",
+      "action_en": "30 sec: Write eight beats for a ten-minute short and make their durations total 600 seconds.",
+      "guide": "story-beat-sheet-10min"
+    },
+    {
+      "zh": "场景目标卡",
+      "en": "Scene Objective Card",
+      "site": "story",
+      "slug_en": "Scene Objective Card",
+      "definition_en": "Two lines per scene: the visible result a character wants and who or what blocks it; cut the scene if neither can be filmed.",
+      "action_en": "30 sec: Write one objective and one obstacle for the scene, then delete any line that states the objective outright.",
+      "guide": "story-scene-objective-obstacle"
+    },
+    {
+      "zh": "潜台词改写",
+      "en": "Subtext Rewrite",
+      "site": "story",
+      "slug_en": "Subtext Rewrite",
+      "definition_en": "Rewriting what a character wants but never says into action, pause or evasion.",
+      "action_en": "30 sec: Pick ten direct lines and turn five of them into filmable action.",
+      "guide": "story-dialogue-subtext-pass"
+    },
+    {
+      "zh": "围读定三问",
+      "en": "Table Read Three",
+      "site": "story",
+      "slug_en": "Table Read Three",
+      "definition_en": "A table read ends with at most three top-priority fixes, each with an owner and deadline.",
+      "action_en": "30 sec: Merge the read-through notes into three items and add an owner and date to each.",
+      "guide": "story-table-read-30min"
+    },
+    {
+      "zh": "排练三段法",
+      "en": "Three-Block Rehearsal",
+      "site": "story",
+      "slug_en": "Three-Block Rehearsal",
+      "definition_en": "A 90-minute rehearsal splits into 20 minutes reading, 40 blocking and 30 running through without pre-directing emotion.",
+      "action_en": "30 sec: Put the next rehearsal on the calendar as 20/40/30 minutes and name three fixes.",
+      "guide": "story-rehearsal-blocking-90"
+    },
+    {
+      "zh": "播客视频切片",
+      "en": "Podcast Video Clip",
+      "site": "formats",
+      "slug_en": "Podcast Video Clip",
+      "definition_en": "A 90-second vertical highlight from a long recorded podcast, serving one claim with four passages and at most nine cuts.",
+      "action_en": "30 sec: Write one claim from the recording and circle four passages of 10-30 seconds each.",
+      "guide": "format-podcast-video-clip"
+    },
+    {
+      "zh": "白板四笔法",
+      "en": "Four-Stroke Whiteboard",
+      "site": "formats",
+      "slug_en": "Four-Stroke Whiteboard",
+      "definition_en": "Four strokes, subject, arrow, counterexample and conclusion, explain one idea in 40 seconds.",
+      "action_en": "30 sec: Confirm the frame uses four strokes and three shapes with narration under 120 characters.",
+      "guide": "format-explainer-whiteboard"
+    },
+    {
+      "zh": "微纪录三时点",
+      "en": "Mini-Doc Three Beats",
+      "site": "formats",
+      "slug_en": "Mini-Doc Three Beats",
+      "definition_en": "A five-minute mini documentary follows one person across two locations and three time points.",
+      "action_en": "30 sec: List one sync bite and one object for each of past, turn and present.",
+      "guide": "format-mini-doc-5min"
+    },
+    {
+      "zh": "竖屏卡点",
+      "en": "Vertical Cliffhanger",
+      "site": "formats",
+      "slug_en": "Vertical Cliffhanger",
+      "definition_en": "Three hooks per vertical episode, at the open, middle and end, with the ending frozen mid-action.",
+      "action_en": "30 sec: Check that every episode has a hook at 0-5, 40-45 and 85-90 seconds.",
+      "guide": "format-vertical-cliffhanger"
+    },
+    {
+      "zh": "品牌证据链",
+      "en": "Brand Proof Chain",
+      "site": "formats",
+      "slug_en": "Brand Proof Chain",
+      "definition_en": "One claim backed by three visible layers: use in action, comparable detail and a checkable result.",
+      "action_en": "30 sec: Delete adjectives and add one checkable number to the claim.",
+      "guide": "format-brand-film-proof"
+    },
+    {
+      "zh": "双交付活动片",
+      "en": "Dual-Delivery Event",
+      "site": "formats",
+      "slug_en": "Dual-Delivery Event",
+      "definition_en": "One event yields both a locked live mix and a recap cut from timecoded footage.",
+      "action_en": "30 sec: Confirm a locked live camera and timecodes for five recap moments.",
+      "guide": "format-hybrid-event-2cam"
+    },
+    {
+      "zh": "同侧双机访谈",
+      "en": "Same-Side Two-Camera",
+      "site": "formats",
+      "slug_en": "Same-Side Two-Camera",
+      "definition_en": "Both cameras stay on one side of the eyeline, main at 30 degrees and second at 60, so cuts never cross the axis.",
+      "action_en": "30 sec: Draw one eyeline and confirm both cameras sit on the same side about 30 degrees apart.",
+      "guide": "format-interview-2cam-rule"
+    },
+    {
+      "zh": "BPM 对齐",
+      "en": "BPM Alignment",
+      "site": "formats",
+      "slug_en": "BPM Alignment",
+      "definition_en": "Matching picture cuts to musical beats by BPM; at 120BPM a beat is 0.5 seconds.",
+      "action_en": "30 sec: Compute total beats as BPM x duration / 60 and place the reveal on beat one.",
+      "guide": "format-brand-film-music-mix"
+    },
+    {
+      "zh": "四段课程片",
+      "en": "Four-Part Course Lesson",
+      "site": "formats",
+      "slug_en": "Four-Part Course Lesson",
+      "definition_en": "A six-minute lesson splits into problem, concept, demo and practice at 30/90/180/60 seconds.",
+      "action_en": "30 sec: Check the four parts total 360 seconds and each carries one idea.",
+      "guide": "format-course-lesson-6min"
+    },
+    {
+      "zh": "事实链新闻片",
+      "en": "Fact-Chain News Video",
+      "site": "formats",
+      "slug_en": "Fact-Chain News Video",
+      "definition_en": "A 90-second news video gives finding, scene, second source and known versus unknown with every fact sourced.",
+      "action_en": "30 sec: Attach one source and date to each of the four facts in the video.",
+      "guide": "format-news-video-90"
+    },
+    {
+      "zh": "HDR/SDR 双交付",
+      "en": "HDR/SDR Dual Delivery",
+      "site": "post",
+      "slug_en": "HDR/SDR Dual Delivery",
+      "definition_en": "Lock an HDR master, convert to SDR through colour management and check highlights and skin in both.",
+      "action_en": "30 sec: Log HDR and SDR peak nits and compare two frames across the ratio.",
+      "guide": "post-hdr-deliver-simul"
+    },
+    {
+      "zh": "下混",
+      "en": "Downmix",
+      "site": "post",
+      "slug_en": "Downmix",
+      "definition_en": "Folding 5.1 or immersive audio into stereo, keeping dialogue centred, surrounds down 3dB and low end folded into left and right.",
+      "action_en": "30 sec: Monitor 30 seconds of the downmix and confirm dialogue sits 4-6dB over music.",
+      "guide": "post-dolby-atmos-stereo"
+    },
+    {
+      "zh": "崩溃恢复三层",
+      "en": "Crash Recovery Layers",
+      "site": "post",
+      "slug_en": "Crash Recovery Layers",
+      "definition_en": "Three edit-safety layers: autosave, proxies on a separate drive and independent incremental backups.",
+      "action_en": "30 sec: Confirm ten-minute autosave keeping 20 versions and a connected backup drive.",
+      "guide": "post-proxy-crash-recovery"
+    },
+    {
+      "zh": "侧链压低",
+      "en": "Sidechain Ducking",
+      "site": "post",
+      "slug_en": "Sidechain Ducking",
+      "definition_en": "Compressor control triggered by dialogue to lower music, typically 6dB with 50ms attack and 300ms release.",
+      "action_en": "30 sec: Solo the music and check it drops 6dB under speech without pumping.",
+      "guide": "post-loudness-dialogue-first"
+    },
+    {
+      "zh": "硬字幕与外挂字幕",
+      "en": "Burn-In vs Sidecar",
+      "site": "post",
+      "slug_en": "Burn-In vs Sidecar",
+      "definition_en": "Captions burned into picture versus a separate SRT file, both exported from one master subtitle.",
+      "action_en": "30 sec: Compare 30 seconds of burn-in and sidecar and confirm matching text.",
+      "guide": "post-subtitle-burn-vs-srt"
+    },
+    {
+      "zh": "工作色彩空间",
+      "en": "Working Colour Space",
+      "site": "post",
+      "slug_en": "Working Colour Space",
+      "definition_en": "The shared intermediate colour space such as DaVinci Wide Gamut or ACES; convert sources into it before grading.",
+      "action_en": "30 sec: Confirm all three cameras enter one timeline colour space through matching input transforms.",
+      "guide": "post-color-management-aces"
+    },
+    {
+      "zh": "反馈转决策",
+      "en": "Notes to Decisions",
+      "site": "post",
+      "slug_en": "Notes to Decisions",
+      "definition_en": "Deduplicate rough-cut notes by category and merge them into executable decisions tagged with runtime impact and cost.",
+      "action_en": "30 sec: Compress current notes into ten or fewer, each marked change or decline with a reason.",
+      "guide": "post-roughcut-notes-batch"
+    },
+    {
+      "zh": "码率阶梯",
+      "en": "Bitrate Ladder",
+      "site": "post",
+      "slug_en": "Bitrate Ladder",
+      "definition_en": "Export bitrates set near 80% of platform ceilings per resolution, with a separate master.",
+      "action_en": "30 sec: From a 15Mbps ceiling set 1080p at 12Mbps and check a 60-second file is about 90MB.",
+      "guide": "post-export-bitrate-ladder"
+    },
+    {
+      "zh": "降噪上限",
+      "en": "Denoise Ceiling",
+      "site": "post",
+      "slug_en": "Denoise Ceiling",
+      "definition_en": "Keep dialogue reduction under 6dB, high-end repair under 3dB and gating below -45dB to avoid watery, dull voices.",
+      "action_en": "30 sec: A/B ten seconds against original and confirm the voice stays open while noise falls.",
+      "guide": "post-audio-repair-denoise"
+    },
+    {
+      "zh": "多机位拍手同步",
+      "en": "Clap Multicam Sync",
+      "site": "post",
+      "slug_en": "Clap Multicam Sync",
+      "definition_en": "Align several camera feeds at one clap's audio peak and picture frame, correcting with frame offsets.",
+      "action_en": "30 sec: Spot-check 30 seconds at minute 15 and confirm all four feeds within one frame.",
+      "guide": "post-multicam-sync-sample"
+    },
+    {
+      "zh": "关键帧间距",
+      "en": "Keyframe Spacing",
+      "site": "animation",
+      "slug_en": "Keyframe Spacing",
+      "definition_en": "The distance between keyframes sets speed: even is linear, tight-middle eases and open-middle accelerates.",
+      "action_en": "30 sec: Draw an eight-frame action twice, even spacing and tight-middle, and compare side by side.",
+      "guide": "animation-keyframe-spacing"
+    },
+    {
+      "zh": "预备动作",
+      "en": "Anticipation",
+      "site": "animation",
+      "slug_en": "Anticipation",
+      "definition_en": "A two-to-four-frame counter-move before the main action at about 10-20% of its range, giving it force.",
+      "action_en": "30 sec: Add a three-frame dip before a jump and compare with and without.",
+      "guide": "animation-anticipation-3f"
+    },
+    {
+      "zh": "挤压拉伸",
+      "en": "Squash and Stretch",
+      "site": "animation",
+      "slug_en": "Squash and Stretch",
+      "definition_en": "Deformation that stretches vertically and squashes on contact while keeping area near 96-100% of the original.",
+      "action_en": "30 sec: Check the contact frame at 60% height and 160% width, area still near the original circle.",
+      "guide": "animation-squash-stretch"
+    },
+    {
+      "zh": "走路循环",
+      "en": "Walk Cycle",
+      "site": "animation",
+      "slug_en": "Walk Cycle",
+      "definition_en": "A loop of contact, down, passing and up poses at three frames each, mirrored into 24 frames.",
+      "action_en": "30 sec: Play three loops and confirm planted feet do not slide and weight does not hop.",
+      "guide": "animation-walk-cycle-12"
+    },
+    {
+      "zh": "口型八类",
+      "en": "Eight Mouth Shapes",
+      "site": "animation",
+      "slug_en": "Eight Mouth Shapes",
+      "definition_en": "Lip sync that groups phonemes into eight shapes: A, E, I, O, U, M, F and closed.",
+      "action_en": "30 sec: Mark phonemes for ten seconds of dialogue and check M and F closures sync.",
+      "guide": "animation-lip-sync-vowels"
+    },
+    {
+      "zh": "循环接缝",
+      "en": "Loop Seam",
+      "site": "animation",
+      "slug_en": "Loop Seam",
+      "definition_en": "The joining point of a loop where first and last pose, velocity tangent and element cycles must match.",
+      "action_en": "30 sec: Pause at the seam and compare two frames for identical position, rotation and scale.",
+      "guide": "animation-loop-seam-fix"
+    },
+    {
+      "zh": "3D 布局",
+      "en": "3D Blockout",
+      "site": "animation",
+      "slug_en": "3D Blockout",
+      "definition_en": "A pre-detail stage locking focal length, camera height, character frame share and paths with simple blocks.",
+      "action_en": "30 sec: Lock one focal length and camera height, then export a dimensioned top view to check paths.",
+      "guide": "animation-3d-blockout-cam"
+    },
+    {
+      "zh": "双画幅安全区",
+      "en": "Dual-Format Safe Area",
+      "site": "animation",
+      "slug_en": "Dual-Format Safe Area",
+      "definition_en": "A central 9:16 crop zone inside a 16:9 frame, keeping subject and captions inside for the vertical version.",
+      "action_en": "30 sec: Mark a 607-pixel-wide central vertical frame inside 1920 and confirm the subject stays inside.",
+      "guide": "animation-storyboard-ratio"
+    },
+    {
+      "zh": "平方反比定律",
+      "en": "Inverse Square Law",
+      "site": "tools",
+      "slug_en": "Inverse Square Law",
+      "definition_en": "Doubling lamp distance quarters brightness; compensate with two stops of aperture or four times the power.",
+      "action_en": "30 sec: Move a lamp from one to two meters, re-shoot at f/2 and compare brightness.",
+      "guide": "tool-lighting-distance-squares"
+    },
+    {
+      "zh": "增益分级",
+      "en": "Gain Staging",
+      "site": "tools",
+      "slug_en": "Gain Staging",
+      "definition_en": "Setting pad and input gain step by step so speech peaks land at -12dBFS and noise stays below -60dBFS.",
+      "action_en": "30 sec: Have the speaker talk normally for ten seconds and check peaks near -12dBFS with no red.",
+      "guide": "tool-audio-gain-staging"
+    },
+    {
+      "zh": "承重余量",
+      "en": "Load Margin",
+      "site": "tools",
+      "slug_en": "Load Margin",
+      "definition_en": "Headroom between a head's rated load and actual rig weight, with rig times cable factor staying under 80% of rating.",
+      "action_en": "30 sec: Weigh camera plus lens, multiply by 1.1 and divide by head rating; confirm below 80%.",
+      "guide": "tool-tripod-load-calc"
+    },
+    {
+      "zh": "电池续航",
+      "en": "Battery Runtime",
+      "site": "tools",
+      "slug_en": "Battery Runtime",
+      "definition_en": "Usable watt-hours divided by total load gives hours; apply a 0.8 cold factor and keep a 20% reserve.",
+      "action_en": "30 sec: Recompute four 50Wh packs at 80% usable and 28W load, about 5.7 hours.",
+      "guide": "tool-battery-runtime-calc"
+    },
+    {
+      "zh": "ND 档位",
+      "en": "ND Stops",
+      "site": "tools",
+      "slug_en": "ND Stops",
+      "definition_en": "Find stops as log2 of target shutter time divided by current shutter time, round to a whole stop and trim with ISO.",
+      "action_en": "30 sec: For 1/1000 to 1/50 the ratio is 20, log2 about 4.32 stops; pick five stops and recheck exposure.",
+      "guide": "tool-nd-stops-calc"
+    },
+    {
+      "zh": "电路电流余量",
+      "en": "Circuit Current Margin",
+      "site": "tools",
+      "slug_en": "Circuit Current Margin",
+      "definition_en": "Total watts divided by volts gives current; multiply by 1.2 and keep it under 80% of the outlet or breaker rating.",
+      "action_en": "30 sec: Three 300W lamps at 220V draw about 4.09A; check the margin on a 10A outlet.",
+      "guide": "tool-light-power-calc"
+    },
+    {
+      "zh": "平衡音频线",
+      "en": "Balanced XLR",
+      "site": "tools",
+      "slug_en": "Balanced XLR",
+      "definition_en": "Two balanced conductors plus shield carry low-level mic signals beyond ten meters; keep unbalanced 3.5mm under three meters.",
+      "action_en": "30 sec: Use XLR for the long run and a 0.3-meter adapter, record 30 seconds of silence and listen for hum.",
+      "guide": "tool-audio-cable-xlr"
+    },
+    {
+      "zh": "景深估算",
+      "en": "Depth-of-Field Estimate",
+      "site": "tools",
+      "slug_en": "Depth-of-Field Estimate",
+      "definition_en": "Estimate acceptable near and far limits from focal length, aperture, distance and circle of confusion, then mark the floor and verify.",
+      "action_en": "30 sec: At 85mm f/2 and three meters estimate about 0.15 meters total and mark tape to check.",
+      "guide": "tool-focus-distance-calc"
+    },
+    {
+      "zh": "监护人同意书",
+      "en": "Guardian Consent",
+      "site": "context",
+      "slug_en": "Guardian Consent",
+      "definition_en": "A guardian's written consent for a minor covering content, use, territory, term and withdrawal method.",
+      "action_en": "30 sec: Check all five text fields plus guardian signature and date.",
+      "guide": "context-model-release-minor"
+    },
+    {
+      "zh": "拍摄场地许可",
+      "en": "Shooting Location Release",
+      "site": "context",
+      "slug_en": "Shooting Location Release",
+      "definition_en": "Written permission from an owner or manager for commercial, private or special-location shooting.",
+      "action_en": "30 sec: List consent status for each site across public street, commercial site and private home.",
+      "guide": "context-location-permit-guerilla"
+    },
+    {
+      "zh": "事实四锚点",
+      "en": "Four Fact Anchors",
+      "site": "context",
+      "slug_en": "Four Fact Anchors",
+      "definition_en": "Four pre-publication checks for news video: time, place, person and original source, each with at least one direct evidence item.",
+      "action_en": "30 sec: Attach one link or original file to each of four anchors and mark missing ones unverified.",
+      "guide": "context-fact-check-video"
+    },
+    {
+      "zh": "去标识化",
+      "en": "De-identification",
+      "site": "context",
+      "slug_en": "De-identification",
+      "definition_en": "Cropping or tracking-blurring plates, door numbers, screens and bystander faces while keeping originals restricted.",
+      "action_en": "30 sec: Mark timecodes for four kinds of personal data and review the export frame by frame.",
+      "guide": "context-data-privacy-footage"
+    },
+    {
+      "zh": "改片轮次条款",
+      "en": "Revision Clause",
+      "site": "context",
+      "slug_en": "Revision Clause",
+      "definition_en": "Contract terms naming included revision rounds, one consolidated note sheet per round, extra-round pricing and default approval after a deadline.",
+      "action_en": "30 sec: Check the contract for two rounds, a third-round rate and a three-working-day approval window.",
+      "guide": "context-contract-revisions"
+    },
+    {
+      "zh": "归档期限",
+      "en": "Retention Schedule",
+      "site": "context",
+      "slug_en": "Retention Schedule",
+      "definition_en": "Masters follow the contract, projects three years and raw footage one year or as agreed, reviewed 30 days before expiry.",
+      "action_en": "30 sec: Write both expiry dates and the 30-day reminders into the archive sheet.",
+      "guide": "context-archive-retention"
+    },
+    {
+      "zh": "商业合作披露",
+      "en": "Partnership Disclosure",
+      "site": "context",
+      "slug_en": "Partnership Disclosure",
+      "definition_en": "At least two of spoken notice, on-screen label and platform ad tag, visible at the start or throughout.",
+      "action_en": "30 sec: Check a spoken or on-screen disclosure appears in the first five seconds and lasts at least five.",
+      "guide": "context-influencer-disclosure"
+    },
+    {
+      "zh": "配乐同步权",
+      "en": "Sync Licence",
+      "site": "context",
+      "slug_en": "Sync Licence",
+      "definition_en": "The licence to sync music to picture, a separate layer from the recording and composition rights.",
+      "action_en": "30 sec: Check the contract names media, territory, term and edit count.",
+      "guide": "context-music-sync-buyout"
+    },
+    {
+      "zh": "AI 生成标识",
+      "en": "AI-Generated Label",
+      "site": "context",
+      "slug_en": "AI-Generated Label",
+      "definition_en": "A visible notice for AI-generated or edited ad shots, backed by model terms, prompt logs and human edit records.",
+      "action_en": "30 sec: Confirm the AI shot shows a readable label for at least two seconds and prompts are archived.",
+      "guide": "context-ai-label-workflow"
+    },
+    {
+      "zh": "字体商用授权",
+      "en": "Commercial Font Licence",
+      "site": "context",
+      "slug_en": "Commercial Font Licence",
+      "definition_en": "A commercial font licence checked on licensee, platforms, term and embedding; personal free versions do not cover commercial video.",
+      "action_en": "30 sec: List two fonts and check four terms each; replace with an open font if unsure.",
+      "guide": "context-font-license-video"
+    },
+    {
+      "zh": "保险除外责任",
+      "en": "Policy Exclusions",
+      "site": "context",
+      "slug_en": "Policy Exclusions",
+      "definition_en": "Gear policies often exclude unattended theft, misuse water damage and losses outside territory; document the scene when claiming.",
+      "action_en": "30 sec: Before leaving, confirm insured serials, deductible and three common exclusions.",
+      "guide": "context-insurance-coverage"
+    },
+    {
+      "zh": "背景商标",
+      "en": "Incidental Trademark",
+      "site": "context",
+      "slug_en": "Incidental Trademark",
+      "definition_en": "A brand mark appearing in frame; avoid unrelated ones by reframing, keep necessary ones unaltered and license implied endorsements.",
+      "action_en": "30 sec: List five visible marks and tag each avoid, keep or cover.",
+      "guide": "context-trademark-background"
+    },
+    {
+      "zh": "众筹回报版权",
+      "en": "Crowdfunding Rights",
+      "site": "context",
+      "slug_en": "Crowdfunding Rights",
+      "definition_en": "Backers receive viewing, credit or merchandise without automatically gaining copyright, commercial licence or revenue share.",
+      "action_en": "30 sec: Check the no-transfer copyright clause once on the page and in the thank-you email.",
+      "guide": "context-crowdfunding-rights"
+    },
+    {
+      "zh": "需求单四指标",
+      "en": "Four-Metric Brief",
+      "site": "main",
+      "slug_en": "Four-Metric Brief",
+      "definition_en": "Turning adjectives into four testable criteria: average shot length, shot-size mix, colour direction and music BPM.",
+      "action_en": "30 sec: For a 60-second film write four-second average shot length, 20/50/30% sizes and a BPM range.",
+      "guide": "main-kpi-video-brief"
+    },
+    {
+      "zh": "节点付款",
+      "en": "Milestone Payment",
+      "site": "main",
+      "slug_en": "Milestone Payment",
+      "definition_en": "Staged payment at start, draft acceptance and final delivery, each tied to countable deliverables and acceptance criteria.",
+      "action_en": "30 sec: Check 30/40/30 amounts against deliverables and a five-working-day payment window.",
+      "guide": "main-subcontract-crew-pay"
+    },
+    {
+      "zh": "交付包六件",
+      "en": "Six-Piece Handover Pack",
+      "site": "main",
+      "slug_en": "Six-Piece Handover Pack",
+      "definition_en": "Alongside the film deliver captions, three cover sizes, rights list, project note and archive index.",
+      "action_en": "30 sec: Tick the six-category, ten-item checklist and confirm every file opens.",
+      "guide": "main-deliver-handover-pack"
+    },
+    {
+      "zh": "拍摄缓冲区",
+      "en": "Shoot Contingency Buffer",
+      "site": "main",
+      "slug_en": "Shoot Contingency Buffer",
+      "definition_en": "Two hours of schedule reserve plus backup body and cutaway plan for weather, gear failure and late talent.",
+      "action_en": "30 sec: Confirm three contacts, two indoor backups and one backup body on the call sheet.",
+      "guide": "main-shoot-day-contingency"
+    },
+    {
+      "zh": "九十天内容排期",
+      "en": "90-Day Content Calendar",
+      "site": "main",
+      "slug_en": "90-Day Content Calendar",
+      "definition_en": "A publishing cadence with batch shooting at month start and mid-month plus reserve inventory to avoid gaps.",
+      "action_en": "30 sec: Write published, queued and reserve counts; add a shoot when reserve falls under three.",
+      "guide": "main-content-calendar-90d"
     }
   ]
 }

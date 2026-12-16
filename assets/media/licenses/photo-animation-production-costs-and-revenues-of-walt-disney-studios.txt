@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-animation-production-costs-and-revenues-of-walt-disney-studios
+commons_title: File:Production Costs and Revenues of Walt Disney Studios' Animated Films (1937-1942).png
+source_page_url: https://commons.wikimedia.org/wiki/File:Production_Costs_and_Revenues_of_Walt_Disney_Studios%27_Animated_Films_(1937-1942).png
+download_url: https://upload.wikimedia.org/wikipedia/commons/7/70/Production_Costs_and_Revenues_of_Walt_Disney_Studios%27_Animated_Films_%281937-1942%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/70/Production_Costs_and_Revenues_of_Walt_Disney_Studios%27_Animated_Films_%281937-1942%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Myzers00
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 1558x1259
+saved_dimensions: 1558x1259
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Walt Disney Studios' made a lot of revenue from its initial release of Bambi in 1937. However, with the release of Pinocchio in 1940, the margin between the film's production costs and its revenue lessened. The studio made no profit on Fantasia in 1940 with the film's production costs outweighing its revenue. In 1942, after Walt Disney Studios became involved in wartime propaganda, it released Bambi which marked the studio's re-entrance into profit-making films. Data Derived From: Snow White: Block (2010). George Lucas's Blockbusting: A Decade-by-Decade Survey of Timeless Movies Including Untold Secrets of their Financial and Cultural Success Pinocchio: Block (2010). George Lucas's Blockbusting: A Decade-by-Decade Survey of Timeless Movies Including Untold Secrets of their Financial and Cu
+categories: Walt Disney|Walt Disney Animation Studios|Animated films|The Walt Disney Studios|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

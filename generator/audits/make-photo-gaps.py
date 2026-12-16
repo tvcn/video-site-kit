@@ -11,7 +11,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-DATA = ROOT / "generator/data/static-articles-data.json"
+DATA = ROOT / "content/index.json"
 OUT_MD = ROOT / "generator/data/photo-gaps.md"
 TRACKER = ROOT / "assets/media/acquisition-tracker.json"
 
@@ -28,8 +28,8 @@ def level_for(site: str, text: str) -> tuple[str, str]:
 
 
 def main() -> None:
-    data = json.loads(DATA.read_text(encoding="utf-8"))
-    zh = data["zh"]
+    idx = json.loads(DATA.read_text(encoding="utf-8"))
+    zh = [x for x in idx.get("items", []) if x.get("lang") == "zh"]
     by_site: dict[str, list[dict]] = {k: [] for k in QUOTA}
     for item in zh:
         site = item.get("site")

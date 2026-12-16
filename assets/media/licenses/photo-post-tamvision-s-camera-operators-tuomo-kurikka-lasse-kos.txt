@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos
+commons_title: File:Tamvision’s camera operators Tuomo Kurikka, Lasse Koskinen and Kauno Peltola pose next to television cameras at Frenckell’s studio in Tampere, 1.2.1965 (20181333428).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Tamvision%E2%80%99s_camera_operators_Tuomo_Kurikka,_Lasse_Koskinen_and_Kauno_Peltola_pose_next_to_television_cameras_at_Frenckell%E2%80%99s_studio_in_Tampere,_1.2.1965_(20181333428).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tamvision%E2%80%99s_camera_operators_Tuomo_Kurikka%2C_Lasse_Koskinen_and_Kauno_Peltola_pose_next_to_television_cameras_at_Frenckell%E2%80%99s_studio_in_Tampere%2C_1.2.1965_%2820181333428%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Tamvision%E2%80%99s_camera_operators_Tuomo_Kurikka%2C_Lasse_Koskinen_and_Kauno_Peltola_pose_next_to_television_cameras_at_Frenckell%E2%80%99s_studio_in_Tampere%2C_1.2.1965_%2820181333428%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Archives of the Finnish Broadcasting Company Yleisradio
+credit: https://www.flickr.com/photos/ylearkisto/20181333428/
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 5713x3499
+saved_dimensions: 1600x980
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Photographers Tuomo Kurikka, Lasse Koskinen and Kauno Peltola pose next to television cameras at Frenckell's studio in Tampere.
+categories: Frenckell paper mill|Photos uploaded from Flickr by Fæ using a script|PD Finland (simple photos)|Flickr images reviewed by FlickreviewR|People with television cameras in Finland|Files from Flickr's 'The Commons'|February 1965 photographs|Finland photographs taken on 1965-02-01|1965 in Tampere|Black and white photographs of Tampere|Finnish Broadcasting Company Yle Archives in 1965|Historical images
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

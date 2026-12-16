@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T12:45:29.821Z",
+  "checked_at": "2026-12-16T15:55:32.934Z",
   "out_dir": "out",
   "budget": {
     "schema_version": 1,
@@ -13,9 +13,15 @@
     "app_shell_max_bytes": 204800
   },
   "html": {
-    "count": 2486,
-    "max_bytes": 48566,
+    "count": 2880,
+    "max_bytes": 50646,
     "top": [
+      {
+        "rel": "main/en/glossary/post/index.html",
+        "ext": ".html",
+        "bytes": 50646,
+        "gzip": 9417
+      },
       {
         "rel": "ai/drama/storyboard/index.html",
         "ext": ".html",
@@ -23,28 +29,22 @@
         "gzip": 13680
       },
       {
-        "rel": "main/en/glossary/shoot/index.html",
+        "rel": "tools/index.html",
         "ext": ".html",
-        "bytes": 47913,
-        "gzip": 9565
+        "bytes": 47618,
+        "gzip": 17428
+      },
+      {
+        "rel": "tools/articles/index.html",
+        "ext": ".html",
+        "bytes": 47191,
+        "gzip": 17139
       },
       {
         "rel": "ai/en/drama/storyboard/index.html",
         "ext": ".html",
         "bytes": 46891,
         "gzip": 11929
-      },
-      {
-        "rel": "tools/index.html",
-        "ext": ".html",
-        "bytes": 46573,
-        "gzip": 17079
-      },
-      {
-        "rel": "main/en/glossary/post/index.html",
-        "ext": ".html",
-        "bytes": 46347,
-        "gzip": 9375
       }
     ]
   },
@@ -58,8 +58,8 @@
       ]
     },
     "animation": {
-      "bytes": 49297,
-      "gzip": 10261,
+      "bytes": 50422,
+      "gzip": 10586,
       "files": [
         "animation/assets/article.css",
         "animation/assets/reading.css",
@@ -67,8 +67,8 @@
       ]
     },
     "context": {
-      "bytes": 49482,
-      "gzip": 10281,
+      "bytes": 50422,
+      "gzip": 10586,
       "files": [
         "context/assets/article.css",
         "context/assets/reading.css",
@@ -76,8 +76,8 @@
       ]
     },
     "formats": {
-      "bytes": 49520,
-      "gzip": 10295,
+      "bytes": 50460,
+      "gzip": 10601,
       "files": [
         "formats/assets/article.css",
         "formats/assets/reading.css",
@@ -85,8 +85,8 @@
       ]
     },
     "main": {
-      "bytes": 57123,
-      "gzip": 12340,
+      "bytes": 59511,
+      "gzip": 12871,
       "files": [
         "main/assets/app-shell.css",
         "main/assets/article.css",
@@ -95,8 +95,8 @@
       ]
     },
     "post": {
-      "bytes": 49056,
-      "gzip": 10181,
+      "bytes": 50181,
+      "gzip": 10518,
       "files": [
         "post/assets/article.css",
         "post/assets/reading.css",
@@ -104,8 +104,8 @@
       ]
     },
     "shoot": {
-      "bytes": 49494,
-      "gzip": 10293,
+      "bytes": 50434,
+      "gzip": 10599,
       "files": [
         "shoot/assets/article.css",
         "shoot/assets/reading.css",
@@ -113,8 +113,8 @@
       ]
     },
     "story": {
-      "bytes": 48673,
-      "gzip": 10160,
+      "bytes": 50757,
+      "gzip": 10622,
       "files": [
         "story/assets/article.css",
         "story/assets/reading.css",
@@ -122,8 +122,8 @@
       ]
     },
     "tools": {
-      "bytes": 49845,
-      "gzip": 10332,
+      "bytes": 50785,
+      "gzip": 10665,
       "files": [
         "tools/assets/article.css",
         "tools/assets/reading.css",
@@ -132,12 +132,18 @@
     }
   },
   "js": {
-    "count": 9,
+    "count": 25,
     "max_bytes": 8257
   },
   "images": {
-    "count": 694,
+    "count": 1973,
     "largest": [
+      {
+        "rel": "shoot/assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-1280.webp",
+        "ext": ".webp",
+        "bytes": 500072,
+        "gzip": 500245
+      },
       {
         "rel": "animation/assets/og-cover.png",
         "ext": ".png",
@@ -161,15 +167,9 @@
         "ext": ".png",
         "bytes": 430120,
         "gzip": 429289
-      },
-      {
-        "rel": "post/assets/og-cover.png",
-        "ext": ".png",
-        "bytes": 430120,
-        "gzip": 429289
       }
     ],
-    "over_budget_count": 18
+    "over_budget_count": 204
   },
   "app_shell": {
     "bytes": 9420

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-topo
+commons_title: File:Sony Playstation 2 SCPH-5001 V9 - Caixa Original (topo) Original box (top side) (18857510893).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sony_Playstation_2_SCPH-5001_V9_-_Caixa_Original_(topo)_Original_box_(top_side)_(18857510893).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Sony_Playstation_2_SCPH-5001_V9_-_Caixa_Original_%28topo%29_Original_box_%28top_side%29_%2818857510893%29.jpg/1920px-Sony_Playstation_2_SCPH-5001_V9_-_Caixa_Original_%28topo%29_Original_box_%28top_side%29_%2818857510893%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/cf/Sony_Playstation_2_SCPH-5001_V9_-_Caixa_Original_%28topo%29_Original_box_%28top_side%29_%2818857510893%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Deni Williams from São Paulo, Brasil / Brazil
+credit: Sony Playstation 2 SCPH-5001 V9 - Caixa Original (topo) / Original box (top side)
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4617x3068
+saved_dimensions: 1600x1063
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Português O PlayStation 2 (oficialmente abreviado como PS2) foi o segundo console produzido pela empresa Sony, após o PlayStation original. Foi lançado no dia 4 de março de 2000 no Japão, no dia 26 de outubro na América do Norte, e posteriormente, no dia 24 de novembro na Europa. Após um lento primeiro ano, o PlayStation 2 cresceu a ponto de tornar-se o console mais vendido da história dos videogames. Devido à imensa popularidade em todo o mundo, o console, assim como seus jogos, continuaram a ser fabricados mesmo após o lançamento do seu sucessor, o PlayStation 3. Somente depois de 13 anos do seu lançamento, às vias do anúncio do PlayStation 4, que o jornal japonês Asahi Shinbum anunciou o encerramento da fabricação do console no Japão no dia 30 de dezembro de 2012. E no dia 4 de janeiro 
+categories: PlayStation 2 accessories|Flickr images missing SDC creator|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Brazil photographs taken on 2015-04-26|Sony Playstation 2 (Deni Williams)|Flickr images missing SDC published in
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

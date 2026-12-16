@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp
+commons_title: File:Fabian Hambüchen stiftet Objekte für das Deutsche Sport & Olympia Museum-4982.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Fabian_Hamb%C3%BCchen_stiftet_Objekte_f%C3%BCr_das_Deutsche_Sport_%26_Olympia_Museum-4982.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fabian_Hamb%C3%BCchen_stiftet_Objekte_f%C3%BCr_das_Deutsche_Sport_%26_Olympia_Museum-4982.jpg/1920px-Fabian_Hamb%C3%BCchen_stiftet_Objekte_f%C3%BCr_das_Deutsche_Sport_%26_Olympia_Museum-4982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/13/Fabian_Hamb%C3%BCchen_stiftet_Objekte_f%C3%BCr_das_Deutsche_Sport_%26_Olympia_Museum-4982.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Raimond Spekking
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4523x3075
+saved_dimensions: 1600x1088
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Fabian Hambüchen im Deutschen Sport & Olympia Museum in Köln Ein Kamerateam des Sport Informations-Dienstes nimmt die Überreichung der Objekte auf.
+categories: Men wearing glasses in Germany|Taken with Canon EOS 60D|Personality rights warning|Self-published work|Information field template with formatting|People with video cameras|Files by User:Raymond from de.wikipedia/People|Fabian Hambüchen im Deutschen Sport & Olympia Museum|SID microphones
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

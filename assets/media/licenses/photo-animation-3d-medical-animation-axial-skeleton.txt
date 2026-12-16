@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-animation-3d-medical-animation-axial-skeleton
+commons_title: File:3D Medical Animation Axial Skeleton.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:3D_Medical_Animation_Axial_Skeleton.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/2/2d/3D_Medical_Animation_Axial_Skeleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/2d/3D_Medical_Animation_Axial_Skeleton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: https://www.scientificanimations.com
+credit: https://www.scientificanimations.com/wiki-images/
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 1920x1080
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: 3D Medical still shot of Human skull with all the 22 bones
+categories: Axial skeleton|Files from external sources with reviewed licenses|Human skull with bony landmarks labeled|Images from Scientific Animations|2020 illustrations|Human skulls in lateral aspect - bones highlighted|Human facial skeleton
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

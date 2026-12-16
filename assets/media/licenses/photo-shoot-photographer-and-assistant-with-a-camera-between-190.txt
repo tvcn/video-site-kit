@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-photographer-and-assistant-with-a-camera-between-190
+commons_title: File:Photographer and assistant, with a camera, between 1902-1922 (3730746423).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Photographer_and_assistant,_with_a_camera,_between_1902-1922_(3730746423).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Photographer_and_assistant%2C_with_a_camera%2C_between_1902-1922_%283730746423%29.jpg/1920px-Photographer_and_assistant%2C_with_a_camera%2C_between_1902-1922_%283730746423%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/cd/Photographer_and_assistant%2C_with_a_camera%2C_between_1902-1922_%283730746423%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: National Library NZ on The Commons
+credit: https://www.flickr.com/photos/nationallibrarynz_commons/3730746423/
+license_short: Public-Domain
+license_raw: 
+usage_terms: No known copyright restrictions
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 4278x1876
+saved_dimensions: 1600x702
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Photographer and assistant, with a camera, between 1902-1922 Photographer: Isaac Henry Bowen Jeffares Reference number: 1/2-076364-G Original negative Photographic Archive, Alexander Turnbull Library Find out more about this image from the Alexander Turnbull Library.
+categories: Photos uploaded from Flickr by Fæ using a script|Isaac Henry Bowen Jeffares|Flickr images reviewed by FlickreviewR|Files from Flickr's 'The Commons'|Photographs by National Library NZ on The Commons|Media needing category review as of 26 November 2015|Photographs in the National Library of New Zealand
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

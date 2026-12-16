@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-five-d-mount-cinema-camera-lenses-02
+commons_title: File:Five D-mount Cinema Camera Lenses 02.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Five_D-mount_Cinema_Camera_Lenses_02.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Five_D-mount_Cinema_Camera_Lenses_02.jpg/1920px-Five_D-mount_Cinema_Camera_Lenses_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e9/Five_D-mount_Cinema_Camera_Lenses_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: JosephCoston
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 6000x4000
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: 4 D-mount cinema camera lenses and an 8mm-format movie camera from Revere Camera Company.
+categories: Yashinon lenses|Antiques|Wollensak|Self-published work|Uploaded via Campaign:wsc-us|General category images from Wiki Science Competition 2025|Revere 8 mm movie cameras|Images from Wiki Science Competition 2025 in the United States|General category images from Wiki Science Competition 2025 in the United States
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

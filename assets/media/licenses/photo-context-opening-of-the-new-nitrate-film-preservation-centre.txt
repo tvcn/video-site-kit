@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-opening-of-the-new-nitrate-film-preservation-centre
+commons_title: File:Opening of the New Nitrate Film Preservation Centre.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Opening_of_the_New_Nitrate_Film_Preservation_Centre.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/f/fb/Opening_of_the_New_Nitrate_Film_Preservation_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/fb/Opening_of_the_New_Nitrate_Film_Preservation_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Library and Archives/Bibliothèque et Archives Canada from Canada
+credit: Library and Archives Canada does not allow free use of its copyrighted works. See Category:Images from Library and Archives Canada.
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 1200x818
+saved_dimensions: 1200x818
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Opening of the New Nitrate Film Preservation Centre, Ottawa, Ontario, Canada. June 21, 2011. The new building safely stores deteriorating and highly combustible cellulose nitrate, namely 600,000 nitrate photograph negatives and 5,575 reels of nitrate film dating back to 1912 (including Back to God’s Country (1919), the oldest existing Canadian feature film, and Churchill’s Island, the first Canadian film to win an Oscar (in 1941)).
+categories: Taken with Canon EOS 7D|Library and Archives Canada|Images from Library and Archives Canada|Flickr images reviewed by File Upload Bot (Magnus Manske)|Flickr images missing SDC creator|Flickr images missing SDC source of file|Canada photographs taken on 2011-06-21|June 2011 in Ontario|June 2011 in Ottawa|Preservation of nitrate negatives|Fire suppression manual release stations
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo
+commons_title: File:Cheap Ebay Lithium Ion Camera Battery Charger Teardown (8042008433).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Cheap_Ebay_Lithium_Ion_Camera_Battery_Charger_Teardown_(8042008433).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Cheap_Ebay_Lithium_Ion_Camera_Battery_Charger_Teardown_%288042008433%29.jpg/1920px-Cheap_Ebay_Lithium_Ion_Camera_Battery_Charger_Teardown_%288042008433%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/56/Cheap_Ebay_Lithium_Ion_Camera_Battery_Charger_Teardown_%288042008433%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Teardown Central
+credit: Cheap Ebay Lithium Ion Camera Battery Charger Teardown
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 2048x1365
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Teardown of a very cheap and common lithium ion charger that can be purchased on ebay from many different sellers. You can get them with different "cradles" which suits different camera batteries. This one is for NP-95 Fuji battery. Charges a single cell 3.7V battery. Voltage and current regulation is done by a Artschip MC34063 based switching regulator chip in buck step-down configuration. Constant current set by the 0.27R current sense resistor, and output is set to 4.2V. It also has a 12V input for car charging. Single sided PCB. The one i purchased had a pad cracked off a through hole capacitor, and I had to fix it before using.
+categories: Lithium-ion batteries|Flickr images reviewed by FlickreviewR 2
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

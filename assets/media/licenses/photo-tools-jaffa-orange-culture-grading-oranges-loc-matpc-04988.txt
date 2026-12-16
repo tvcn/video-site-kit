@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988
+commons_title: File:Jaffa orange culture. Grading oranges LOC matpc.04988.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Jaffa_orange_culture._Grading_oranges_LOC_matpc.04988.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Jaffa_orange_culture._Grading_oranges_LOC_matpc.04988.jpg/1920px-Jaffa_orange_culture._Grading_oranges_LOC_matpc.04988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/55/Jaffa_orange_culture._Grading_oranges_LOC_matpc.04988.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Matson Collection
+credit: Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2004002368/PP Original url: http://hdl.loc.gov/loc.pnp/matpc.04988
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 5810x4229
+saved_dimensions: 1600x1165
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Title: Jaffa orange culture. Grading oranges Abstract/medium: G. Eric and Edith Matson Photograph Collection Physical description: 1 negative :
+categories: Jaffa oranges|Images from the Library of Congress|PD-old-70-expired|PD-Matson|Images uploaded by Fæ|CC-PD-Mark|Library of Congress-no known copyright restrictions|PD-old missing SDC copyright status|Photographs of Palestine in the Matson Collection
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

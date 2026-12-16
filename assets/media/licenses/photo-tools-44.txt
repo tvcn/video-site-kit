@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-44
+commons_title: File:Гелиос-44М.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D0%BB%D0%B8%D0%BE%D1%81-44%D0%9C.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/%D0%93%D0%B5%D0%BB%D0%B8%D0%BE%D1%81-44%D0%9C.jpg/1920px-%D0%93%D0%B5%D0%BB%D0%B8%D0%BE%D1%81-44%D0%9C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/68/%D0%93%D0%B5%D0%BB%D0%B8%D0%BE%D1%81-44%D0%9C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Dmitry Makeev
+credit: Own work (Private collection)
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4292x3076
+saved_dimensions: 1600x1147
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Camera lens "Helios 44 M"
+categories: Self-published work|Photographs by Dmitry Makeev/Photographic equipment|Helios-44M|Images of Russia by Dmitry Makeev|Photographs by Dmitry Makeev taken in 2019
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

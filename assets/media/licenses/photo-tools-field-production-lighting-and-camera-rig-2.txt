@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-field-production-lighting-and-camera-rig-2
+commons_title: File:Field Production Lighting and Camera Rig 2.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Field_Production_Lighting_and_Camera_Rig_2.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Field_Production_Lighting_and_Camera_Rig_2.jpg/1920px-Field_Production_Lighting_and_Camera_Rig_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/27/Field_Production_Lighting_and_Camera_Rig_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Tessa Bury
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 6027x4822
+saved_dimensions: 1600x1280
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Temporary field production lighting and camera rig under a canopy, with umbrella cover and cabling on slush-wet sidewalk during the February 2026 North American blizzard
+categories: Daily News Building|Self-published work|Film sets in New York City|Umbrellas in New York City|New York City photographs taken on 2026-02-23|February 2026 North American blizzard in Manhattan, New York City
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

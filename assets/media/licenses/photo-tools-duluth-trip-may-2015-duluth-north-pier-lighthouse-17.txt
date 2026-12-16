@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-duluth-trip-may-2015-duluth-north-pier-lighthouse-17
+commons_title: File:Duluth Trip - May 2015 - Duluth North Pier Lighthouse (17426624031).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Duluth_Trip_-_May_2015_-_Duluth_North_Pier_Lighthouse_(17426624031).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Duluth_Trip_-_May_2015_-_Duluth_North_Pier_Lighthouse_%2817426624031%29.jpg/1920px-Duluth_Trip_-_May_2015_-_Duluth_North_Pier_Lighthouse_%2817426624031%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e9/Duluth_Trip_-_May_2015_-_Duluth_North_Pier_Lighthouse_%2817426624031%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Pete Markham from Loretto, USA
+credit: Duluth Trip - May 2015 - Duluth North Pier Lighthouse
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4928x3264
+saved_dimensions: 1600x1060
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The North Pier Lighthouse is the newest of the three lighthouses at the Duluth Ship Canal. It was completed and went into service in 1910. It is constructed of steel and cast iron. The lens in the tower is a 5th order fresnel lens and is the original lens. It is currently surrounded by panels that change the color of the light to red. It was originally a white light. The US Coast Guard has proposed removing the original lens and replacing it with a modern LED optic. The lens would likely be given or loaned to the Lake Superior Maritime Visitor Center for restoration and display. That museum currently displays the original lens from the South Pier Inner Range Light.
+categories: Duluth North Pier Light|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

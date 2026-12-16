@@ -18,8 +18,8 @@
       }
     },
     "animation": {
-      "html_pages": 117,
-      "article_pages": 110,
+      "html_pages": 134,
+      "article_pages": 126,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -28,14 +28,14 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 8,
-        "e4to9": 102,
+        "e2to3": 86,
+        "e4to9": 40,
         "e10plus": 0
       }
     },
     "context": {
-      "html_pages": 123,
-      "article_pages": 116,
+      "html_pages": 150,
+      "article_pages": 142,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -44,14 +44,14 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 6,
-        "e4to9": 110,
+        "e2to3": 98,
+        "e4to9": 44,
         "e10plus": 0
       }
     },
     "formats": {
-      "html_pages": 151,
-      "article_pages": 144,
+      "html_pages": 180,
+      "article_pages": 172,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -60,15 +60,15 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 6,
-        "e4to9": 138,
+        "e2to3": 130,
+        "e4to9": 42,
         "e10plus": 0
       }
     },
     "main": {
-      "html_pages": 1410,
-      "article_pages": 176,
-      "compat_pages": 1138,
+      "html_pages": 1635,
+      "article_pages": 208,
+      "compat_pages": 1300,
       "orphan_pages": 0,
       "orphan_list": [],
       "editorial_lt2": 0,
@@ -76,11 +76,11 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 18,
-        "e4to9": 158,
-        "e10plus": 0
+        "e2to3": 36,
+        "e4to9": 166,
+        "e10plus": 6
       },
-      "topic_hubs": 62,
+      "topic_hubs": 74,
       "topic_hubs_min_children": 13,
       "topic_hubs_under8": [],
       "topic_hub_broken": 0,
@@ -92,11 +92,19 @@
         },
         {
           "page": "en/topics/animation-3d/index.html",
-          "child_links": 25
+          "child_links": 23
         },
         {
           "page": "en/topics/animation-motion/index.html",
-          "child_links": 22
+          "child_links": 25
+        },
+        {
+          "page": "en/topics/animation-principles/index.html",
+          "child_links": 25
+        },
+        {
+          "page": "en/topics/context-ai/index.html",
+          "child_links": 19
         },
         {
           "page": "en/topics/context-history/index.html",
@@ -104,7 +112,7 @@
         },
         {
           "page": "en/topics/context-law/index.html",
-          "child_links": 20
+          "child_links": 25
         },
         {
           "page": "en/topics/context-literacy/index.html",
@@ -112,7 +120,7 @@
         },
         {
           "page": "en/topics/formats-brand/index.html",
-          "child_links": 15
+          "child_links": 17
         },
         {
           "page": "en/topics/formats-doc/index.html",
@@ -124,15 +132,19 @@
         },
         {
           "page": "en/topics/formats-social/index.html",
-          "child_links": 23
+          "child_links": 25
         },
         {
           "page": "en/topics/index.html",
-          "child_links": 30
+          "child_links": 36
         },
         {
           "page": "en/topics/main-business/index.html",
-          "child_links": 19
+          "child_links": 23
+        },
+        {
+          "page": "en/topics/main-client/index.html",
+          "child_links": 25
         },
         {
           "page": "en/topics/main-craft/index.html",
@@ -148,18 +160,26 @@
         },
         {
           "page": "en/topics/post-color/index.html",
-          "child_links": 19
+          "child_links": 16
         },
         {
           "page": "en/topics/post-delivery/index.html",
-          "child_links": 23
+          "child_links": 25
         },
         {
           "page": "en/topics/post-edit/index.html",
           "child_links": 22
         },
         {
+          "page": "en/topics/post-workflow/index.html",
+          "child_links": 25
+        },
+        {
           "page": "en/topics/shoot-exposure/index.html",
+          "child_links": 25
+        },
+        {
+          "page": "en/topics/shoot-field/index.html",
           "child_links": 25
         },
         {
@@ -168,15 +188,15 @@
         },
         {
           "page": "en/topics/shoot-light/index.html",
-          "child_links": 15
+          "child_links": 13
         },
         {
           "page": "en/topics/shoot-sound/index.html",
-          "child_links": 16
+          "child_links": 17
         },
         {
           "page": "en/topics/story-dialogue/index.html",
-          "child_links": 17
+          "child_links": 20
         },
         {
           "page": "en/topics/story-structure/index.html",
@@ -188,6 +208,10 @@
         },
         {
           "page": "en/topics/tools-buy/index.html",
+          "child_links": 25
+        },
+        {
+          "page": "en/topics/tools-calc/index.html",
           "child_links": 25
         },
         {
@@ -208,7 +232,7 @@
         },
         {
           "page": "en/topics/tools-support/index.html",
-          "child_links": 16
+          "child_links": 17
         },
         {
           "page": "topics/animation-2d/index.html",
@@ -216,11 +240,19 @@
         },
         {
           "page": "topics/animation-3d/index.html",
-          "child_links": 25
+          "child_links": 23
         },
         {
           "page": "topics/animation-motion/index.html",
-          "child_links": 22
+          "child_links": 25
+        },
+        {
+          "page": "topics/animation-principles/index.html",
+          "child_links": 25
+        },
+        {
+          "page": "topics/context-ai/index.html",
+          "child_links": 19
         },
         {
           "page": "topics/context-history/index.html",
@@ -228,7 +260,7 @@
         },
         {
           "page": "topics/context-law/index.html",
-          "child_links": 20
+          "child_links": 25
         },
         {
           "page": "topics/context-literacy/index.html",
@@ -236,7 +268,7 @@
         },
         {
           "page": "topics/formats-brand/index.html",
-          "child_links": 15
+          "child_links": 17
         },
         {
           "page": "topics/formats-doc/index.html",
@@ -248,15 +280,19 @@
         },
         {
           "page": "topics/formats-social/index.html",
-          "child_links": 23
+          "child_links": 25
         },
         {
           "page": "topics/index.html",
-          "child_links": 30
+          "child_links": 36
         },
         {
           "page": "topics/main-business/index.html",
-          "child_links": 19
+          "child_links": 23
+        },
+        {
+          "page": "topics/main-client/index.html",
+          "child_links": 25
         },
         {
           "page": "topics/main-craft/index.html",
@@ -272,18 +308,26 @@
         },
         {
           "page": "topics/post-color/index.html",
-          "child_links": 19
+          "child_links": 16
         },
         {
           "page": "topics/post-delivery/index.html",
-          "child_links": 23
+          "child_links": 25
         },
         {
           "page": "topics/post-edit/index.html",
           "child_links": 22
         },
         {
+          "page": "topics/post-workflow/index.html",
+          "child_links": 25
+        },
+        {
           "page": "topics/shoot-exposure/index.html",
+          "child_links": 25
+        },
+        {
+          "page": "topics/shoot-field/index.html",
           "child_links": 25
         },
         {
@@ -292,15 +336,15 @@
         },
         {
           "page": "topics/shoot-light/index.html",
-          "child_links": 15
+          "child_links": 13
         },
         {
           "page": "topics/shoot-sound/index.html",
-          "child_links": 16
+          "child_links": 17
         },
         {
           "page": "topics/story-dialogue/index.html",
-          "child_links": 17
+          "child_links": 20
         },
         {
           "page": "topics/story-structure/index.html",
@@ -312,6 +356,10 @@
         },
         {
           "page": "topics/tools-buy/index.html",
+          "child_links": 25
+        },
+        {
+          "page": "topics/tools-calc/index.html",
           "child_links": 25
         },
         {
@@ -332,13 +380,13 @@
         },
         {
           "page": "topics/tools-support/index.html",
-          "child_links": 16
+          "child_links": 17
         }
       ]
     },
     "post": {
-      "html_pages": 125,
-      "article_pages": 118,
+      "html_pages": 152,
+      "article_pages": 144,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -347,14 +395,14 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 6,
-        "e4to9": 112,
+        "e2to3": 110,
+        "e4to9": 34,
         "e10plus": 0
       }
     },
     "shoot": {
-      "html_pages": 117,
-      "article_pages": 110,
+      "html_pages": 134,
+      "article_pages": 126,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -363,14 +411,14 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 8,
-        "e4to9": 102,
+        "e2to3": 104,
+        "e4to9": 22,
         "e10plus": 0
       }
     },
     "story": {
-      "html_pages": 119,
-      "article_pages": 112,
+      "html_pages": 138,
+      "article_pages": 130,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -379,14 +427,14 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 6,
-        "e4to9": 106,
+        "e2to3": 98,
+        "e4to9": 32,
         "e10plus": 0
       }
     },
     "tools": {
-      "html_pages": 267,
-      "article_pages": 260,
+      "html_pages": 300,
+      "article_pages": 292,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -395,20 +443,20 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 8,
-        "e4to9": 250,
+        "e2to3": 172,
+        "e4to9": 118,
         "e10plus": 2
       }
     }
   },
   "totals": {
-    "article_pages": 1146,
-    "compat_pages": 1138,
+    "article_pages": 1340,
+    "compat_pages": 1300,
     "orphan_pages": 0,
     "orphan_list": [],
     "editorial_lt2": 0,
     "editorial_lt2_list": [],
-    "topic_hubs": 62,
+    "topic_hubs": 74,
     "topic_hubs_min_children": 13,
     "topic_hubs_under8": 0,
     "topic_hub_broken": 0

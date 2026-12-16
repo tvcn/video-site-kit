@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-shamshad-tv-studio-in-2010
+commons_title: File:Shamshad TV studio in 2010.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Shamshad_TV_studio_in_2010.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Shamshad_TV_studio_in_2010.jpg/1920px-Shamshad_TV_studio_in_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/59/Shamshad_TV_studio_in_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Daniel Wilkinson
+credit: U.S Embassy Kabul Afghanistan's photostream - New T.V Studio
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 4256x2832
+saved_dimensions: 1600x1065
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Shamshad TV studio in Afghanistan.
+categories: Taken with Nikon D3s|PD US DOS|Karl Eikenberry|Television studios|Shamshad TV|Amirzai Sangin|Fazal Karim Fazal
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "story",
+    "num": "01",
+    "domain": "story.tvcn.org",
+    "nameZh": "故事与编剧",
+    "nameEn": "Story & Screenwriting",
+    "descZh": "故事、编剧、分镜、导演与表演：把想法变成能拍的字和镜头。",
+    "descEn": "Story, screenwriting, storyboards, directing and performance: turn an idea into shootable words and shots."
+  },
+  {
+    "id": "shoot",
+    "num": "02",
+    "domain": "shoot.tvcn.org",
+    "nameZh": "拍摄",
+    "nameEn": "Shooting",
+    "descZh": "相机、镜头、曝光、灯光、录音、调度、布景、多机位、虚拟制作。",
+    "descEn": "Camera, lenses, exposure, lighting, sound, blocking, art, multicam, virtual production."
+  },
+  {
+    "id": "post",
+    "num": "03",
+    "domain": "post.tvcn.org",
+    "nameZh": "后期",
+    "nameEn": "Post",
+    "descZh": "剪辑、调色、声音设计、VFX、字幕、交付、资产管理。",
+    "descEn": "Editing, color, sound design, VFX, subtitles, delivery, asset management."
+  },
+  {
+    "id": "ai",
+    "num": "04",
+    "domain": "ai.tvcn.org",
+    "nameZh": "AI 影像",
+    "nameEn": "AI Video",
+    "descZh": "生成、角色一致性、数字人、AI 音频/后期、混合工作流、模型对比。",
+    "descEn": "Generation, consistency, digital humans, AI audio/post, hybrid workflows, model comparison."
+  },
+  {
+    "id": "animation",
+    "num": "05",
+    "domain": "animation.tvcn.org",
+    "nameZh": "动画",
+    "nameEn": "Animation",
+    "descZh": "2D、3D、定格、动效、AI 动画、管线与案例。",
+    "descEn": "2D, 3D, stop motion, motion graphics, AI animation, pipeline and cases."
+  },
+  {
+    "id": "formats",
+    "num": "06",
+    "domain": "formats.tvcn.org",
+    "nameZh": "片型",
+    "nameEn": "Formats",
+    "descZh": "19 种片型的结构、拉片、模板与练习。",
+    "descEn": "Nineteen formats: structure, case breakdown, templates and exercises."
+  },
+  {
+    "id": "tools",
+    "num": "07",
+    "domain": "tools.tvcn.org",
+    "nameZh": "工具",
+    "nameEn": "Tools",
+    "descZh": "工具/设备卡、教程、价格/版本、替代方案、排障、计算器。",
+    "descEn": "Tool and gear cards, tutorials, price/version, alternatives, troubleshooting, calculators."
+  },
+  {
+    "id": "context",
+    "num": "08",
+    "domain": "context.tvcn.org",
+    "nameZh": "影像史与素养",
+    "nameEn": "History & Literacy",
+    "descZh": "电影史、摄影史、动画史、技术史、版权、平台规则、伦理、无障碍。",
+    "descEn": "Film, photography, animation, video-tech history, law, platform rules, ethics, accessibility."
+  }
+]

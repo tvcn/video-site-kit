@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-orthikon-television-camera-1957-29408138332
+commons_title: File:Orthikon television camera, 1957 (29408138332).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Orthikon_television_camera,_1957_(29408138332).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Orthikon_television_camera%2C_1957_%2829408138332%29.jpg/1920px-Orthikon_television_camera%2C_1957_%2829408138332%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d7/Orthikon_television_camera%2C_1957_%2829408138332%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Archives of the Finnish Broadcasting Company Yle
+credit: https://www.flickr.com/photos/ylearkisto/29408138332/
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 6701x4595
+saved_dimensions: 1600x1098
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The early stages of Yleisradio's television operations. Yleisradio's first television camera, a Fernseh GmbH-manufactured Fernseh type KIO, Orthicon camera (orthicon camera tubes), with lens focal lengths of 50 mm, 75 mm, 100 mm, and 150 mm. Television camera (TV camera).
+categories: Television cameras|Photos uploaded from Flickr by Fæ using a script|PD Finland (simple photos)|Flickr images reviewed by FlickreviewR|Files from Flickr's 'The Commons'|Finnish Broadcasting Company Yle Archives in 1957|Photographs by Ruth Träskman
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-sony-pcm-7030-of-dr-20111102a
+commons_title: File:Sony PCM-7030 of DR 20111102a.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sony_PCM-7030_of_DR_20111102a.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Sony_PCM-7030_of_DR_20111102a.jpg/1920px-Sony_PCM-7030_of_DR_20111102a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/0b/Sony_PCM-7030_of_DR_20111102a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: DRs Kulturarvsprojekt from Copenhagen, Danmark
+credit: Sony digital audio recorder PCM-7030 Uploaded by palnatoke
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4188x2603
+saved_dimensions: 1600x994
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Sony digital audio recorder PCM-7030 Danmarks Radios arkiv af DRs Kulturarvsprojekt / The archive of the Danish Broadcasting Corporation Photos must be credited "DRs Kulturarvsprojekt"
+categories: Taken with Canon EOS-1D Mark IV|Digital audio|Images with extracted images|Flickr images reviewed by File Upload Bot (Magnus Manske)|DRs Kulturarvsprojekt|Files with coordinates missing SDC location of creation|Sony broadcasting equipment|Sony audio equipment|DAT recorders on white background|Sony PCM-7030 professional DAT recorder
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

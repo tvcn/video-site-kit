@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-cog-wheel-on-a-huge-crane-claw-1
+commons_title: File:Cog wheel on a huge crane claw - 1.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Cog_wheel_on_a_huge_crane_claw_-_1.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cog_wheel_on_a_huge_crane_claw_-_1.jpg/1920px-Cog_wheel_on_a_huge_crane_claw_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/6a/Cog_wheel_on_a_huge_crane_claw_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: W.carter
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 4942x3162
+saved_dimensions: 1600x1023
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Detail of the huge grabs/claw part of one of the old stone cranes that used to be in operation in Rixö granite quarry, Lysekil Municipality, Sweden. The claw is on display close to the entrance of the quarry. The image is focus stacked from 13 photos.
+categories: Taken with Panasonic Lumix DMC-FZ1000|CC-Zero|Cog wheels|Self-published work|Grabs (tools)|Images by W.carter|Files with coordinates missing SDC location of creation|Rusty machines|June 2018 in Västra Götaland County|Sweden photographs taken on 2018-06-06|Featured pictures of Lysekil Municipality|Featured pictures of machines|Featured pictures of objects in Sweden|Featured photographs in the publi
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

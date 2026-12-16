@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-16T11:11:42.204Z",
+  "audited_at": "2026-12-16T15:59:28.769Z",
   "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
   "axe_version": "4.14.1",
   "pages_checked": 90,
@@ -23,42 +23,42 @@
     },
     {
       "site": "main",
-      "path": "/article/ai-shoot-decision/",
+      "path": "/article/path-career/",
       "violations": [],
       "passes": 26,
       "incomplete": 1
     },
     {
       "site": "main",
-      "path": "/article/case-brand-product-composite/",
+      "path": "/article/path-distribution/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "main",
+      "path": "/article/path-documentary/",
       "violations": [],
       "passes": 26,
       "incomplete": 0
     },
     {
       "site": "main",
-      "path": "/article/case-corporate-composite/",
+      "path": "/article/path-ecommerce-ads/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "main",
+      "path": "/en/article/path-career/",
       "violations": [],
       "passes": 26,
       "incomplete": 1
     },
     {
       "site": "main",
-      "path": "/article/case-documentary-composite/",
-      "violations": [],
-      "passes": 26,
-      "incomplete": 1
-    },
-    {
-      "site": "main",
-      "path": "/en/article/ai-shoot-decision/",
-      "violations": [],
-      "passes": 26,
-      "incomplete": 1
-    },
-    {
-      "site": "main",
-      "path": "/en/article/case-brand-product-composite/",
+      "path": "/en/article/path-distribution/",
       "violations": [],
       "passes": 26,
       "incomplete": 1
@@ -93,44 +93,44 @@
     },
     {
       "site": "story",
-      "path": "/article/actor-adjustment/",
+      "path": "/article/path-scene-rewrite/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 0
     },
     {
       "site": "story",
-      "path": "/article/adaptation/",
+      "path": "/article/article-scene-economy/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 0
     },
     {
       "site": "story",
-      "path": "/article/animatic-boarding/",
+      "path": "/article/article-subtext-action/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 0
     },
     {
       "site": "story",
-      "path": "/article/board-review/",
+      "path": "/article/story-actor-adjust-verbs/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 0
     },
     {
       "site": "story",
-      "path": "/en/article/actor-adjustment/",
+      "path": "/en/article/path-scene-rewrite/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 1
     },
     {
       "site": "story",
-      "path": "/en/article/adaptation/",
+      "path": "/en/article/article-scene-economy/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 1
     },
     {
@@ -163,42 +163,42 @@
     },
     {
       "site": "shoot",
-      "path": "/article/axis-line/",
-      "violations": [],
-      "passes": 26,
-      "incomplete": 0
-    },
-    {
-      "site": "shoot",
-      "path": "/article/b-roll/",
+      "path": "/article/prop-continuity/",
       "violations": [],
       "passes": 26,
       "incomplete": 1
     },
     {
       "site": "shoot",
-      "path": "/article/blocking/",
-      "violations": [],
-      "passes": 26,
-      "incomplete": 0
-    },
-    {
-      "site": "shoot",
-      "path": "/article/boom-operator/",
-      "violations": [],
-      "passes": 26,
-      "incomplete": 0
-    },
-    {
-      "site": "shoot",
-      "path": "/en/article/axis-line/",
+      "path": "/article/set-dressing/",
       "violations": [],
       "passes": 26,
       "incomplete": 1
     },
     {
       "site": "shoot",
-      "path": "/en/article/b-roll/",
+      "path": "/article/article-exposure-swap/",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 0
+    },
+    {
+      "site": "shoot",
+      "path": "/article/article-wind-sound/",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 0
+    },
+    {
+      "site": "shoot",
+      "path": "/en/article/prop-continuity/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "shoot",
+      "path": "/en/article/set-dressing/",
       "violations": [],
       "passes": 26,
       "incomplete": 1
@@ -229,20 +229,6 @@
       "path": "/search/",
       "violations": [],
       "passes": 23,
-      "incomplete": 0
-    },
-    {
-      "site": "post",
-      "path": "/article/archive/",
-      "violations": [],
-      "passes": 26,
-      "incomplete": 0
-    },
-    {
-      "site": "post",
-      "path": "/article/archive-reuse/",
-      "violations": [],
-      "passes": 26,
       "incomplete": 0
     },
     {
@@ -250,25 +236,39 @@
       "path": "/article/audio-description/",
       "violations": [],
       "passes": 26,
-      "incomplete": 0
+      "incomplete": 1
     },
     {
       "site": "post",
-      "path": "/article/backup-recovery/",
-      "violations": [],
-      "passes": 26,
-      "incomplete": 0
-    },
-    {
-      "site": "post",
-      "path": "/en/article/archive/",
+      "path": "/article/multilingual-subtitles/",
       "violations": [],
       "passes": 26,
       "incomplete": 1
     },
     {
       "site": "post",
-      "path": "/en/article/archive-reuse/",
+      "path": "/article/sdh/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "post",
+      "path": "/article/article-edit-rhythm-beat/",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 0
+    },
+    {
+      "site": "post",
+      "path": "/en/article/audio-description/",
+      "violations": [],
+      "passes": 26,
+      "incomplete": 1
+    },
+    {
+      "site": "post",
+      "path": "/en/article/multilingual-subtitles/",
       "violations": [],
       "passes": 26,
       "incomplete": 1
@@ -303,9 +303,23 @@
     },
     {
       "site": "animation",
+      "path": "/article/path-2d-short/",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 0
+    },
+    {
+      "site": "animation",
+      "path": "/article/path-3d-shot/",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 0
+    },
+    {
+      "site": "animation",
       "path": "/article/2d-animation/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 1
     },
     {
@@ -313,34 +327,20 @@
       "path": "/article/2d-camera/",
       "violations": [],
       "passes": 26,
-      "incomplete": 0
-    },
-    {
-      "site": "animation",
-      "path": "/article/2d-compositing/",
-      "violations": [],
-      "passes": 26,
-      "incomplete": 0
-    },
-    {
-      "site": "animation",
-      "path": "/article/3d-pipeline/",
-      "violations": [],
-      "passes": 26,
       "incomplete": 1
     },
     {
       "site": "animation",
-      "path": "/en/article/2d-animation/",
+      "path": "/en/article/path-2d-short/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 1
     },
     {
       "site": "animation",
-      "path": "/en/article/2d-camera/",
+      "path": "/en/article/path-3d-shot/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 1
     },
     {
@@ -373,44 +373,44 @@
     },
     {
       "site": "formats",
-      "path": "/article/brand-film/",
+      "path": "/article/path-first-format/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
+      "incomplete": 0
+    },
+    {
+      "site": "formats",
+      "path": "/article/product-ad/",
+      "violations": [],
+      "passes": 28,
       "incomplete": 1
     },
     {
       "site": "formats",
-      "path": "/article/brand-film-breakdown/",
+      "path": "/article/article-hybrid-format/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 0
     },
     {
       "site": "formats",
-      "path": "/article/brand-film-template/",
+      "path": "/article/format-brand-film-music-mix/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 0
     },
     {
       "site": "formats",
-      "path": "/article/corporate-video-breakdown/",
+      "path": "/en/article/path-first-format/",
       "violations": [],
-      "passes": 26,
-      "incomplete": 0
-    },
-    {
-      "site": "formats",
-      "path": "/en/article/brand-film/",
-      "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 1
     },
     {
       "site": "formats",
-      "path": "/en/article/brand-film-breakdown/",
+      "path": "/en/article/product-ad/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 1
     },
     {
@@ -443,44 +443,44 @@
     },
     {
       "site": "tools",
-      "path": "/article/ai-audio-tool/",
+      "path": "/article/article-gear-rental-math/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
+      "incomplete": 0
+    },
+    {
+      "site": "tools",
+      "path": "/article/audio-position/",
+      "violations": [],
+      "passes": 28,
       "incomplete": 1
     },
     {
       "site": "tools",
-      "path": "/article/ai-video-tool/",
+      "path": "/article/camera-choice/",
       "violations": [],
-      "passes": 26,
+      "passes": 29,
       "incomplete": 1
     },
     {
       "site": "tools",
-      "path": "/article/anamorphic/",
+      "path": "/article/deep-camera-maintenance/",
       "violations": [],
       "passes": 26,
+      "incomplete": 0
+    },
+    {
+      "site": "tools",
+      "path": "/en/article/article-gear-rental-math/",
+      "violations": [],
+      "passes": 28,
       "incomplete": 1
     },
     {
       "site": "tools",
-      "path": "/article/animation-software/",
+      "path": "/en/article/audio-position/",
       "violations": [],
-      "passes": 26,
-      "incomplete": 1
-    },
-    {
-      "site": "tools",
-      "path": "/en/article/ai-audio-tool/",
-      "violations": [],
-      "passes": 26,
-      "incomplete": 1
-    },
-    {
-      "site": "tools",
-      "path": "/en/article/ai-video-tool/",
-      "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 1
     },
     {
@@ -513,44 +513,44 @@
     },
     {
       "site": "context",
-      "path": "/article/16mm/",
+      "path": "/article/path-archive-doc/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 0
     },
     {
       "site": "context",
-      "path": "/article/1839/",
+      "path": "/article/path-media-project/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 0
     },
     {
       "site": "context",
-      "path": "/article/1895/",
+      "path": "/article/context-ai-label-workflow/",
       "violations": [],
-      "passes": 26,
+      "passes": 28,
+      "incomplete": 0
+    },
+    {
+      "site": "context",
+      "path": "/article/context-archive-retention/",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 0
+    },
+    {
+      "site": "context",
+      "path": "/en/article/path-archive-doc/",
+      "violations": [],
+      "passes": 28,
       "incomplete": 1
     },
     {
       "site": "context",
-      "path": "/article/accessibility-caption/",
+      "path": "/en/article/path-media-project/",
       "violations": [],
-      "passes": 26,
-      "incomplete": 0
-    },
-    {
-      "site": "context",
-      "path": "/en/article/16mm/",
-      "violations": [],
-      "passes": 26,
-      "incomplete": 1
-    },
-    {
-      "site": "context",
-      "path": "/en/article/1839/",
-      "violations": [],
-      "passes": 26,
+      "passes": 28,
       "incomplete": 1
     },
     {

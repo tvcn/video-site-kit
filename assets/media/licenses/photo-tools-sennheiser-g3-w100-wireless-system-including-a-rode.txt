@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode
+commons_title: File:Sennheiser G3 W100 Wireless System including a Rode Reporter microphone (9676892219) (rotated).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sennheiser_G3_W100_Wireless_System_including_a_Rode_Reporter_microphone_(9676892219)_(rotated).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Sennheiser_G3_W100_Wireless_System_including_a_Rode_Reporter_microphone_%289676892219%29_%28rotated%29.jpg/1920px-Sennheiser_G3_W100_Wireless_System_including_a_Rode_Reporter_microphone_%289676892219%29_%28rotated%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Sennheiser_G3_W100_Wireless_System_including_a_Rode_Reporter_microphone_%289676892219%29_%28rotated%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Stephan Ridgway from Sydney, Australia
+credit: 
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 2048x1536
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: New Sennheiser G3 W100 Wireless System including a Rode Reporter microphone http://en-au.sennheiser.com/ew-100-eng-g3 www.rodemic.com/mics/reporter SK 100 G3 transmitter EK 100 G3 receiver SKP100 G3 plug-on transmitter Rode Reporter microphone
+categories: Rode Microphones|Wireless audio system|Uploaded by user Clusternote|Wireless microphones|Wireless audio receivers|Files with coordinates missing SDC location of creation (34° S, 151° E)|Sennheiser wireless transmission
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

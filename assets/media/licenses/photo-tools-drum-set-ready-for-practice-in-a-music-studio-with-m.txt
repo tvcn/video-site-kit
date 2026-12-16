@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m
+commons_title: File:Drum set ready for practice in a music studio with microphone and cymbals.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Drum_set_ready_for_practice_in_a_music_studio_with_microphone_and_cymbals.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Drum_set_ready_for_practice_in_a_music_studio_with_microphone_and_cymbals.jpg/1920px-Drum_set_ready_for_practice_in_a_music_studio_with_microphone_and_cymbals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/be/Drum_set_ready_for_practice_in_a_music_studio_with_microphone_and_cymbals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Shixart1985
+credit: https://nenadstojkovicart.com/image?id=141189429369b80c4490b3e7.12080376
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 6048x4032
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: A drum set is positioned in a music studio. There are cymbals and a microphone near the drums. The space is well lit, suggesting late afternoon. This setup is for music practice or recording.
+categories: Self-published work|Microphones in 2026|Recording studio equipment|2020s drum-kits
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

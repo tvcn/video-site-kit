@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-madame-nobel-film-set-vienna-may-2014-birgit-minichm
+commons_title: File:Madame Nobel - film set Vienna May 2014 Birgit Minichmayr Sebastian Koch 3.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Madame_Nobel_-_film_set_Vienna_May_2014_Birgit_Minichmayr_Sebastian_Koch_3.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Madame_Nobel_-_film_set_Vienna_May_2014_Birgit_Minichmayr_Sebastian_Koch_3.jpg/1920px-Madame_Nobel_-_film_set_Vienna_May_2014_Birgit_Minichmayr_Sebastian_Koch_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/c5/Madame_Nobel_-_film_set_Vienna_May_2014_Birgit_Minichmayr_Sebastian_Koch_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Manfred Werner - Tsui
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 3000x2100
+saved_dimensions: 1600x1120
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Birgit Minichmayr as Bertha von Suttner and Sebastian Koch as Alfred Nobel on the filming location of the movie Madame Nobel in and around the Embassy of France in Vienna (Vienna, Austria).
+categories: Birgit Minichmayr|Taken with Canon EOS 5D Mark III|Personality rights warning|Film sets of Madame Nobel|Supported by Wikimedia Österreich|Files with coordinates missing SDC location of creation|Fiakers in Vienna|Sebastian Koch in 2014
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

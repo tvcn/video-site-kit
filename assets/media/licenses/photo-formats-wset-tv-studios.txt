@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-wset-tv-studios
+commons_title: File:WSET-TV studios.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:WSET-TV_studios.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/WSET-TV_studios.jpg/1920px-WSET-TV_studios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/0e/WSET-TV_studios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Nyttend
+credit: Own work
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 6016x4000
+saved_dimensions: 1600x1064
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Studios of WSET-TV, located at 2320 Langhorne Road in Lynchburg, Virginia, United States. It was built in 1957.
+categories: Sinclair Broadcast Group|Television studios in the United States|Media of Virginia|Self-published work|PD-self|Built in Virginia in 1957|Building-centered pictures by User:Nyttend|Files with coordinates missing SDC location of creation|Brick buildings in Lynchburg, Virginia|Photographs taken on 2020-11-14|ABC News local affiliates
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

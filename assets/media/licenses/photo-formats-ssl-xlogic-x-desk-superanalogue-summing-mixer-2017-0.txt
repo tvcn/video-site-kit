@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0
+commons_title: File:SSL XLogic X-Desk SuperAnalogue summing mixer (2017-03-18 @pxhere 1193187).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:SSL_XLogic_X-Desk_SuperAnalogue_summing_mixer_(2017-03-18_@pxhere_1193187).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/SSL_XLogic_X-Desk_SuperAnalogue_summing_mixer_%282017-03-18_%40pxhere_1193187%29.jpg/1920px-SSL_XLogic_X-Desk_SuperAnalogue_summing_mixer_%282017-03-18_%40pxhere_1193187%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/7f/SSL_XLogic_X-Desk_SuperAnalogue_summing_mixer_%282017-03-18_%40pxhere_1193187%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: g_sakketos
+credit: https://pxhere.com/en/photo/1193187
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 6000x4000
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Free Images : technology, studio, electronics, screenshot, sound recording, audio equipment, sound mixer, musical keyboard, personal computer hardware, electronic instrument, audio engineer, mixing console, sound design 6000x4000 - - 1193187 - Free stock photos - PxHerePxhere Tags: technology studio electronics audio mixer console screenshot sound recording audio equipment sound mixer musical keyboard personal computer hardware electronic instrument audio engineer mixing console sound design Free Images.
+categories: CC-Zero|Solid State Logic|Files from external sources with reviewed licenses|Images from Pxhere|Solid State Logic XLogic|Summing mixers
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -5,11 +5,11 @@
     960,
     1280
   ],
-  "assets_processed": 63,
+  "assets_processed": 663,
   "assets_skipped": 0,
-  "source_jpg_bytes": 6448377,
-  "derived_webp_total_bytes": 5017878,
-  "og_variants_total_bytes": 4808118,
+  "source_jpg_bytes": 201356497,
+  "derived_webp_total_bytes": 131641034,
+  "og_variants_total_bytes": 69844495,
   "default_og": {
     "source": "assets/og-cover.png",
     "source_bytes": 430120,
@@ -23,34 +23,34 @@
     {
       "id": "ai-cover-2d-lightbox",
       "source": "assets/2d-lightbox.jpg",
-      "source_bytes": 86940,
-      "webp": 81316,
-      "webp_count": 3,
-      "og_bytes": 76262
+      "source_bytes": 198172,
+      "webp": 107472,
+      "webp_count": 2,
+      "og_bytes": 111397
     },
     {
       "id": "ai-cover-3d-desk",
       "source": "assets/3d-desk.jpg",
-      "source_bytes": 95361,
-      "webp": 97034,
-      "webp_count": 3,
-      "og_bytes": 85092
+      "source_bytes": 144935,
+      "webp": 76912,
+      "webp_count": 2,
+      "og_bytes": 120096
     },
     {
       "id": "ai-cover-ai-look",
       "source": "assets/ai-look.jpg",
-      "source_bytes": 99533,
-      "webp": 32006,
-      "webp_count": 3,
-      "og_bytes": 48392
+      "source_bytes": 140905,
+      "webp": 63402,
+      "webp_count": 2,
+      "og_bytes": 115995
     },
     {
       "id": "ai-cover-ai-room-consistency",
       "source": "assets/ai-room-consistency.jpg",
-      "source_bytes": 108011,
-      "webp": 83292,
-      "webp_count": 3,
-      "og_bytes": 83857
+      "source_bytes": 184806,
+      "webp": 89170,
+      "webp_count": 2,
+      "og_bytes": 122525
     },
     {
       "id": "ai-cover-animation-keyframes",
@@ -63,26 +63,26 @@
     {
       "id": "ai-cover-animation-lip-sync",
       "source": "assets/animation-lip-sync.jpg",
-      "source_bytes": 114267,
-      "webp": 101210,
-      "webp_count": 3,
-      "og_bytes": 90892
+      "source_bytes": 237289,
+      "webp": 142444,
+      "webp_count": 2,
+      "og_bytes": 124523
     },
     {
       "id": "ai-cover-animation-walk",
       "source": "assets/animation-walk.jpg",
-      "source_bytes": 161181,
-      "webp": 108116,
-      "webp_count": 3,
-      "og_bytes": 96131
+      "source_bytes": 94527,
+      "webp": 47202,
+      "webp_count": 2,
+      "og_bytes": 84751
     },
     {
       "id": "ai-cover-audio-boom",
       "source": "assets/audio-boom.jpg",
-      "source_bytes": 75482,
-      "webp": 62344,
-      "webp_count": 3,
-      "og_bytes": 64509
+      "source_bytes": 187087,
+      "webp": 101732,
+      "webp_count": 2,
+      "og_bytes": 109818
     },
     {
       "id": "ai-cover-axis-table",
@@ -95,42 +95,42 @@
     {
       "id": "ai-cover-b-roll-street",
       "source": "assets/b-roll-street.jpg",
-      "source_bytes": 180078,
-      "webp": 137418,
-      "webp_count": 3,
-      "og_bytes": 105660
+      "source_bytes": 207193,
+      "webp": 116008,
+      "webp_count": 2,
+      "og_bytes": 109515
     },
     {
       "id": "ai-cover-brand-set",
       "source": "assets/brand-set.jpg",
-      "source_bytes": 114305,
-      "webp": 120928,
-      "webp_count": 3,
-      "og_bytes": 95349
+      "source_bytes": 146006,
+      "webp": 60924,
+      "webp_count": 2,
+      "og_bytes": 118521
     },
     {
       "id": "ai-cover-budget-desk",
       "source": "assets/budget-desk.jpg",
-      "source_bytes": 81510,
-      "webp": 71370,
-      "webp_count": 3,
-      "og_bytes": 72285
+      "source_bytes": 129552,
+      "webp": 61860,
+      "webp_count": 2,
+      "og_bytes": 105179
     },
     {
       "id": "ai-cover-budget-map",
       "source": "assets/budget-map.jpg",
-      "source_bytes": 146213,
-      "webp": 122454,
-      "webp_count": 3,
-      "og_bytes": 104747
+      "source_bytes": 215547,
+      "webp": 133636,
+      "webp_count": 2,
+      "og_bytes": 120862
     },
     {
       "id": "ai-cover-call-sheet",
       "source": "assets/call-sheet.jpg",
-      "source_bytes": 118645,
-      "webp": 93206,
-      "webp_count": 3,
-      "og_bytes": 83697
+      "source_bytes": 89424,
+      "webp": 36666,
+      "webp_count": 2,
+      "og_bytes": 74693
     },
     {
       "id": "ai-cover-camera-height",
@@ -143,10 +143,10 @@
     {
       "id": "ai-cover-camera-move",
       "source": "assets/camera-move.jpg",
-      "source_bytes": 85031,
-      "webp": 59224,
-      "webp_count": 3,
-      "og_bytes": 65690
+      "source_bytes": 252454,
+      "webp": 195132,
+      "webp_count": 2,
+      "og_bytes": 135143
     },
     {
       "id": "ai-cover-camera-table",
@@ -159,10 +159,10 @@
     {
       "id": "ai-cover-casting",
       "source": "assets/casting.jpg",
-      "source_bytes": 99164,
-      "webp": 60872,
-      "webp_count": 3,
-      "og_bytes": 67064
+      "source_bytes": 171256,
+      "webp": 94428,
+      "webp_count": 2,
+      "og_bytes": 108307
     },
     {
       "id": "ai-cover-character-arc",
@@ -175,10 +175,10 @@
     {
       "id": "ai-cover-color-suite",
       "source": "assets/color-suite.jpg",
-      "source_bytes": 74044,
-      "webp": 67186,
-      "webp_count": 3,
-      "og_bytes": 66039
+      "source_bytes": 157872,
+      "webp": 78638,
+      "webp_count": 2,
+      "og_bytes": 108229
     },
     {
       "id": "ai-cover-composition-frame",
@@ -191,26 +191,26 @@
     {
       "id": "ai-cover-conflict-kitchen",
       "source": "assets/conflict-kitchen.jpg",
-      "source_bytes": 94717,
-      "webp": 69568,
-      "webp_count": 3,
-      "og_bytes": 72847
+      "source_bytes": 103905,
+      "webp": 43478,
+      "webp_count": 2,
+      "og_bytes": 86863
     },
     {
       "id": "ai-cover-cutting-points",
       "source": "assets/cutting-points.jpg",
-      "source_bytes": 104587,
-      "webp": 73678,
-      "webp_count": 3,
-      "og_bytes": 72827
+      "source_bytes": 123107,
+      "webp": 65324,
+      "webp_count": 2,
+      "og_bytes": 102172
     },
     {
       "id": "ai-cover-delivery-specs",
       "source": "assets/delivery-specs.jpg",
-      "source_bytes": 101846,
-      "webp": 72460,
-      "webp_count": 3,
-      "og_bytes": 71531
+      "source_bytes": 141143,
+      "webp": 63514,
+      "webp_count": 2,
+      "og_bytes": 113538
     },
     {
       "id": "ai-cover-dialogue-table",
@@ -223,34 +223,34 @@
     {
       "id": "ai-cover-digital-human",
       "source": "assets/digital-human.jpg",
-      "source_bytes": 79552,
-      "webp": 69540,
-      "webp_count": 3,
-      "og_bytes": 67639
+      "source_bytes": 114913,
+      "webp": 49954,
+      "webp_count": 2,
+      "og_bytes": 94079
     },
     {
       "id": "ai-cover-documentary-field",
       "source": "assets/documentary-field.jpg",
-      "source_bytes": 87990,
-      "webp": 78804,
-      "webp_count": 3,
-      "og_bytes": 74795
+      "source_bytes": 126115,
+      "webp": 52572,
+      "webp_count": 2,
+      "og_bytes": 102827
     },
     {
       "id": "ai-cover-early-cinema",
       "source": "assets/early-cinema.jpg",
-      "source_bytes": 76226,
-      "webp": 51072,
-      "webp_count": 3,
-      "og_bytes": 62188
+      "source_bytes": 274889,
+      "webp": 176800,
+      "webp_count": 2,
+      "og_bytes": 135248
     },
     {
       "id": "ai-cover-edit-suite",
       "source": "assets/edit-suite.jpg",
-      "source_bytes": 73673,
-      "webp": 50156,
-      "webp_count": 3,
-      "og_bytes": 61769
+      "source_bytes": 183203,
+      "webp": 92090,
+      "webp_count": 2,
+      "og_bytes": 121950
     },
     {
       "id": "ai-cover-exposure-dial",
@@ -263,34 +263,34 @@
     {
       "id": "ai-cover-interview-light",
       "source": "assets/interview-light.jpg",
-      "source_bytes": 75176,
-      "webp": 60510,
-      "webp_count": 3,
-      "og_bytes": 64324
+      "source_bytes": 184695,
+      "webp": 95888,
+      "webp_count": 2,
+      "og_bytes": 109017
     },
     {
       "id": "ai-cover-interview-two-person",
       "source": "assets/interview-two-person.jpg",
-      "source_bytes": 90584,
-      "webp": 82270,
-      "webp_count": 3,
-      "og_bytes": 78780
+      "source_bytes": 182887,
+      "webp": 84884,
+      "webp_count": 2,
+      "og_bytes": 119844
     },
     {
       "id": "ai-cover-lens-distance",
       "source": "assets/lens-distance.jpg",
-      "source_bytes": 135283,
-      "webp": 93018,
-      "webp_count": 3,
-      "og_bytes": 90381
+      "source_bytes": 206192,
+      "webp": 126566,
+      "webp_count": 2,
+      "og_bytes": 114935
     },
     {
       "id": "ai-cover-location-scout",
       "source": "assets/location-scout.jpg",
-      "source_bytes": 114563,
-      "webp": 93334,
-      "webp_count": 3,
-      "og_bytes": 88983
+      "source_bytes": 340479,
+      "webp": 251828,
+      "webp_count": 2,
+      "og_bytes": 180649
     },
     {
       "id": "ai-cover-logline-desk",
@@ -303,74 +303,74 @@
     {
       "id": "ai-cover-mix-dialogue",
       "source": "assets/mix-dialogue.jpg",
-      "source_bytes": 93891,
-      "webp": 65956,
-      "webp_count": 3,
-      "og_bytes": 65973
+      "source_bytes": 122136,
+      "webp": 61194,
+      "webp_count": 2,
+      "og_bytes": 102686
     },
     {
       "id": "ai-cover-phone-screen",
       "source": "assets/phone-screen.jpg",
-      "source_bytes": 70491,
-      "webp": 53268,
-      "webp_count": 3,
-      "og_bytes": 59591
+      "source_bytes": 66506,
+      "webp": 23978,
+      "webp_count": 2,
+      "og_bytes": 55883
     },
     {
       "id": "ai-cover-photo-studio",
       "source": "assets/photo-studio.jpg",
-      "source_bytes": 92759,
-      "webp": 89016,
-      "webp_count": 3,
-      "og_bytes": 80541
+      "source_bytes": 163245,
+      "webp": 47382,
+      "webp_count": 2,
+      "og_bytes": 98717
     },
     {
       "id": "ai-cover-product-table",
       "source": "assets/product-table.jpg",
-      "source_bytes": 49916,
-      "webp": 30724,
-      "webp_count": 3,
-      "og_bytes": 41395
+      "source_bytes": 147441,
+      "webp": 80394,
+      "webp_count": 2,
+      "og_bytes": 122451
     },
     {
       "id": "ai-cover-rights-desk",
       "source": "assets/rights-desk.jpg",
-      "source_bytes": 102886,
-      "webp": 94046,
-      "webp_count": 3,
-      "og_bytes": 89565
+      "source_bytes": 101842,
+      "webp": 29216,
+      "webp_count": 2,
+      "og_bytes": 83109
     },
     {
       "id": "ai-cover-room-tone",
       "source": "assets/room-tone.jpg",
-      "source_bytes": 103006,
-      "webp": 66432,
-      "webp_count": 3,
-      "og_bytes": 70208
+      "source_bytes": 206452,
+      "webp": 118108,
+      "webp_count": 2,
+      "og_bytes": 112230
     },
     {
       "id": "ai-cover-scene-room",
       "source": "assets/scene-room.jpg",
-      "source_bytes": 93562,
-      "webp": 65962,
-      "webp_count": 3,
-      "og_bytes": 71571
+      "source_bytes": 320326,
+      "webp": 226174,
+      "webp_count": 2,
+      "og_bytes": 162775
     },
     {
       "id": "ai-cover-screen-face",
       "source": "assets/screen-face.jpg",
-      "source_bytes": 67767,
-      "webp": 41176,
-      "webp_count": 3,
-      "og_bytes": 50384
+      "source_bytes": 124719,
+      "webp": 45412,
+      "webp_count": 2,
+      "og_bytes": 103008
     },
     {
       "id": "ai-cover-shot-list-clipboard",
       "source": "assets/shot-list-clipboard.jpg",
-      "source_bytes": 139659,
-      "webp": 72760,
-      "webp_count": 3,
-      "og_bytes": 76827
+      "source_bytes": 235891,
+      "webp": 145486,
+      "webp_count": 2,
+      "og_bytes": 119299
     },
     {
       "id": "ai-cover-shot-size",
@@ -383,82 +383,82 @@
     {
       "id": "ai-cover-slate-continuity",
       "source": "assets/slate-continuity.jpg",
-      "source_bytes": 132188,
-      "webp": 94974,
-      "webp_count": 3,
-      "og_bytes": 90044
+      "source_bytes": 95754,
+      "webp": 28146,
+      "webp_count": 2,
+      "og_bytes": 75305
     },
     {
       "id": "ai-cover-sound-bridge",
       "source": "assets/sound-bridge.jpg",
-      "source_bytes": 92520,
-      "webp": 71280,
-      "webp_count": 3,
-      "og_bytes": 71257
+      "source_bytes": 116170,
+      "webp": 56918,
+      "webp_count": 2,
+      "og_bytes": 98488
     },
     {
       "id": "ai-cover-sound-post-desk",
       "source": "assets/sound-post-desk.jpg",
-      "source_bytes": 118134,
-      "webp": 63796,
-      "webp_count": 3,
-      "og_bytes": 66351
+      "source_bytes": 128237,
+      "webp": 64108,
+      "webp_count": 2,
+      "og_bytes": 107224
     },
     {
       "id": "ai-cover-sound-room",
       "source": "assets/sound-room.jpg",
-      "source_bytes": 101490,
-      "webp": 92978,
-      "webp_count": 3,
-      "og_bytes": 86978
+      "source_bytes": 199070,
+      "webp": 115390,
+      "webp_count": 2,
+      "og_bytes": 115334
     },
     {
       "id": "ai-cover-stop-motion",
       "source": "assets/stop-motion.jpg",
-      "source_bytes": 102342,
-      "webp": 93254,
-      "webp_count": 3,
-      "og_bytes": 87450
+      "source_bytes": 150637,
+      "webp": 73378,
+      "webp_count": 2,
+      "og_bytes": 122101
     },
     {
       "id": "ai-cover-storage-desk",
       "source": "assets/storage-desk.jpg",
-      "source_bytes": 134142,
-      "webp": 152472,
-      "webp_count": 3,
-      "og_bytes": 117009
+      "source_bytes": 131005,
+      "webp": 59698,
+      "webp_count": 2,
+      "og_bytes": 108530
     },
     {
       "id": "ai-cover-storyboard-desk",
       "source": "assets/storyboard-desk.jpg",
-      "source_bytes": 106863,
-      "webp": 112360,
-      "webp_count": 3,
-      "og_bytes": 94153
+      "source_bytes": 131508,
+      "webp": 66816,
+      "webp_count": 2,
+      "og_bytes": 109758
     },
     {
       "id": "ai-cover-stripboard",
       "source": "assets/stripboard.jpg",
-      "source_bytes": 147293,
-      "webp": 120768,
-      "webp_count": 3,
-      "og_bytes": 104148
+      "source_bytes": 206545,
+      "webp": 113570,
+      "webp_count": 2,
+      "og_bytes": 120043
     },
     {
       "id": "ai-cover-subtitles-desk",
       "source": "assets/subtitles-desk.jpg",
-      "source_bytes": 106411,
-      "webp": 95584,
-      "webp_count": 3,
-      "og_bytes": 83294
+      "source_bytes": 98951,
+      "webp": 30898,
+      "webp_count": 2,
+      "og_bytes": 79839
     },
     {
       "id": "ai-cover-talking-head",
       "source": "assets/talking-head.jpg",
-      "source_bytes": 92780,
-      "webp": 55108,
-      "webp_count": 3,
-      "og_bytes": 63486
+      "source_bytes": 232380,
+      "webp": 139010,
+      "webp_count": 2,
+      "og_bytes": 127538
     },
     {
       "id": "ai-cover-three-act-board",
@@ -471,10 +471,10 @@
     {
       "id": "ai-cover-thumbnail-phone",
       "source": "assets/thumbnail-phone.jpg",
-      "source_bytes": 94629,
-      "webp": 42318,
-      "webp_count": 3,
-      "og_bytes": 51033
+      "source_bytes": 141978,
+      "webp": 63596,
+      "webp_count": 2,
+      "og_bytes": 115368
     },
     {
       "id": "ai-cover-transitions",
@@ -487,34 +487,4834 @@
     {
       "id": "ai-cover-vertical-drama",
       "source": "assets/vertical-drama.jpg",
-      "source_bytes": 95388,
-      "webp": 73846,
-      "webp_count": 3,
-      "og_bytes": 72982
+      "source_bytes": 184991,
+      "webp": 106042,
+      "webp_count": 2,
+      "og_bytes": 114766
     },
     {
       "id": "ai-cover-vfx-composite",
       "source": "assets/vfx-composite.jpg",
-      "source_bytes": 126668,
-      "webp": 79470,
-      "webp_count": 3,
-      "og_bytes": 74580
+      "source_bytes": 176637,
+      "webp": 95384,
+      "webp_count": 2,
+      "og_bytes": 120040
     },
     {
       "id": "ai-cover-voice-over",
       "source": "assets/voice-over.jpg",
-      "source_bytes": 116651,
-      "webp": 87528,
-      "webp_count": 3,
-      "og_bytes": 81931
+      "source_bytes": 144746,
+      "webp": 58258,
+      "webp_count": 2,
+      "og_bytes": 116401
     },
     {
       "id": "ai-cover-window-light-person",
       "source": "assets/window-light-person.jpg",
-      "source_bytes": 66159,
-      "webp": 47662,
+      "source_bytes": 73597,
+      "webp": 26444,
+      "webp_count": 2,
+      "og_bytes": 60650
+    },
+    {
+      "id": "photo-animation-1979-revolution-motion-capture-1",
+      "source": "assets/media/photos/photo-animation-1979-revolution-motion-capture-1.jpg",
+      "source_bytes": 290881,
+      "webp": 186828,
       "webp_count": 3,
-      "og_bytes": 56299
+      "og_bytes": 117670
+    },
+    {
+      "id": "photo-animation-3d-medical-animation-axial-skeleton",
+      "source": "assets/media/photos/photo-animation-3d-medical-animation-axial-skeleton.jpg",
+      "source_bytes": 158130,
+      "webp": 92552,
+      "webp_count": 3,
+      "og_bytes": 85926
+    },
+    {
+      "id": "photo-animation-3d-medical-animation-corona-virus",
+      "source": "assets/media/photos/photo-animation-3d-medical-animation-corona-virus.jpg",
+      "source_bytes": 180002,
+      "webp": 145574,
+      "webp_count": 3,
+      "og_bytes": 102948
+    },
+    {
+      "id": "photo-animation-3d-medical-animation-corona-virus-fa",
+      "source": "assets/media/photos/photo-animation-3d-medical-animation-corona-virus-fa.jpg",
+      "source_bytes": 180311,
+      "webp": 145722,
+      "webp_count": 3,
+      "og_bytes": 103157
+    },
+    {
+      "id": "photo-animation-3d-medical-animation-fibula-structure",
+      "source": "assets/media/photos/photo-animation-3d-medical-animation-fibula-structure.jpg",
+      "source_bytes": 62184,
+      "webp": 29370,
+      "webp_count": 3,
+      "og_bytes": 35318
+    },
+    {
+      "id": "photo-animation-3d-medical-animation-liver-parts",
+      "source": "assets/media/photos/photo-animation-3d-medical-animation-liver-parts.jpg",
+      "source_bytes": 127746,
+      "webp": 74554,
+      "webp_count": 3,
+      "og_bytes": 70363
+    },
+    {
+      "id": "photo-animation-3d-medical-animation-nose-top-section",
+      "source": "assets/media/photos/photo-animation-3d-medical-animation-nose-top-section.jpg",
+      "source_bytes": 108634,
+      "webp": 52284,
+      "webp_count": 3,
+      "og_bytes": 55447
+    },
+    {
+      "id": "photo-animation-3d-medical-animation-of-lumbosacral-plaxus",
+      "source": "assets/media/photos/photo-animation-3d-medical-animation-of-lumbosacral-plaxus.jpg",
+      "source_bytes": 176037,
+      "webp": 109480,
+      "webp_count": 3,
+      "og_bytes": 88340
+    },
+    {
+      "id": "photo-animation-3d-medical-animation-staphylococcus-aureus",
+      "source": "assets/media/photos/photo-animation-3d-medical-animation-staphylococcus-aureus.jpg",
+      "source_bytes": 190787,
+      "webp": 125846,
+      "webp_count": 3,
+      "og_bytes": 103174
+    },
+    {
+      "id": "photo-animation-3d-medical-animation-still-shot-cystic-artery",
+      "source": "assets/media/photos/photo-animation-3d-medical-animation-still-shot-cystic-artery.jpg",
+      "source_bytes": 141330,
+      "webp": 88948,
+      "webp_count": 3,
+      "og_bytes": 77772
+    },
+    {
+      "id": "photo-animation-3d-medical-animation-urethral-stunt",
+      "source": "assets/media/photos/photo-animation-3d-medical-animation-urethral-stunt.jpg",
+      "source_bytes": 221479,
+      "webp": 151998,
+      "webp_count": 3,
+      "og_bytes": 116954
+    },
+    {
+      "id": "photo-animation-animafilm-studio-2020-2022",
+      "source": "assets/media/photos/photo-animation-animafilm-studio-2020-2022.jpg",
+      "source_bytes": 7576,
+      "webp": 2642,
+      "webp_count": 3,
+      "og_bytes": 5025
+    },
+    {
+      "id": "photo-animation-animation-filming-machine-desk-top-2023-09-14",
+      "source": "assets/media/photos/photo-animation-animation-filming-machine-desk-top-2023-09-14.jpg",
+      "source_bytes": 298172,
+      "webp": 195034,
+      "webp_count": 3,
+      "og_bytes": 117619
+    },
+    {
+      "id": "photo-animation-brandon-kutcha-creating-origami-animation-2",
+      "source": "assets/media/photos/photo-animation-brandon-kutcha-creating-origami-animation-2.jpg",
+      "source_bytes": 390622,
+      "webp": 270762,
+      "webp_count": 3,
+      "og_bytes": 114312
+    },
+    {
+      "id": "photo-animation-ever-glory-publishing-booth-information-desk-and-exi",
+      "source": "assets/media/photos/photo-animation-ever-glory-publishing-booth-information-desk-and-exi.jpg",
+      "source_bytes": 379756,
+      "webp": 247804,
+      "webp_count": 3,
+      "og_bytes": 122842
+    },
+    {
+      "id": "photo-animation-fuji-television-wangan-studio-telecom-center-2022121",
+      "source": "assets/media/photos/photo-animation-fuji-television-wangan-studio-telecom-center-2022121.jpg",
+      "source_bytes": 274338,
+      "webp": 182606,
+      "webp_count": 3,
+      "og_bytes": 113927
+    },
+    {
+      "id": "photo-animation-gait-laboratory",
+      "source": "assets/media/photos/photo-animation-gait-laboratory.jpg",
+      "source_bytes": 196780,
+      "webp": 152666,
+      "webp_count": 3,
+      "og_bytes": 96123
+    },
+    {
+      "id": "photo-animation-information-desk-and-ticket-booth-2-taipei-internati",
+      "source": "assets/media/photos/photo-animation-information-desk-and-ticket-booth-2-taipei-internati.jpg",
+      "source_bytes": 289925,
+      "webp": 143148,
+      "webp_count": 3,
+      "og_bytes": 111839
+    },
+    {
+      "id": "photo-animation-khq-tvbroadcaststudio",
+      "source": "assets/media/photos/photo-animation-khq-tvbroadcaststudio.jpg",
+      "source_bytes": 332324,
+      "webp": 225670,
+      "webp_count": 3,
+      "og_bytes": 108502
+    },
+    {
+      "id": "photo-animation-kmos-tv-studio-sedalia-missouri",
+      "source": "assets/media/photos/photo-animation-kmos-tv-studio-sedalia-missouri.jpg",
+      "source_bytes": 380732,
+      "webp": 237114,
+      "webp_count": 3,
+      "og_bytes": 110207
+    },
+    {
+      "id": "photo-animation-kyoto-animation-studio-1a",
+      "source": "assets/media/photos/photo-animation-kyoto-animation-studio-1a.jpg",
+      "source_bytes": 548636,
+      "webp": 401334,
+      "webp_count": 3,
+      "og_bytes": 123794
+    },
+    {
+      "id": "photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute",
+      "source": "assets/media/photos/photo-animation-marko-vuokola-blue-movie-ii-2007-two-channel-compute.jpg",
+      "source_bytes": 131770,
+      "webp": 23176,
+      "webp_count": 3,
+      "og_bytes": 43617
+    },
+    {
+      "id": "photo-animation-nickelodeon-animation-studio-olive-burbank",
+      "source": "assets/media/photos/photo-animation-nickelodeon-animation-studio-olive-burbank.jpg",
+      "source_bytes": 342453,
+      "webp": 261048,
+      "webp_count": 3,
+      "og_bytes": 109627
+    },
+    {
+      "id": "photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5",
+      "source": "assets/media/photos/photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5.jpg",
+      "source_bytes": 200473,
+      "webp": 121258,
+      "webp_count": 3,
+      "og_bytes": 102236
+    },
+    {
+      "id": "photo-animation-origami-animation-designed-on-apple-mac-pro-rendered",
+      "source": "assets/media/photos/photo-animation-origami-animation-designed-on-apple-mac-pro-rendered.jpg",
+      "source_bytes": 388549,
+      "webp": 260332,
+      "webp_count": 3,
+      "og_bytes": 118553
+    },
+    {
+      "id": "photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro",
+      "source": "assets/media/photos/photo-animation-polar-bear-animation-cartoon-sprite-3d-animation-fro.jpg",
+      "source_bytes": 34737,
+      "webp": 18418,
+      "webp_count": 3,
+      "og_bytes": 20532
+    },
+    {
+      "id": "photo-animation-production-costs-and-revenues-of-walt-disney-studios",
+      "source": "assets/media/photos/photo-animation-production-costs-and-revenues-of-walt-disney-studios.jpg",
+      "source_bytes": 89482,
+      "webp": 63410,
+      "webp_count": 3,
+      "og_bytes": 35054
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-10",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-10.jpg",
+      "source_bytes": 223691,
+      "webp": 109982,
+      "webp_count": 3,
+      "og_bytes": 88952
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-13",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-13.jpg",
+      "source_bytes": 279507,
+      "webp": 155308,
+      "webp_count": 3,
+      "og_bytes": 122595
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-16",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-16.jpg",
+      "source_bytes": 287152,
+      "webp": 161200,
+      "webp_count": 3,
+      "og_bytes": 116595
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-2",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-2.jpg",
+      "source_bytes": 245305,
+      "webp": 113330,
+      "webp_count": 3,
+      "og_bytes": 84958
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-22",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-22.jpg",
+      "source_bytes": 244652,
+      "webp": 101458,
+      "webp_count": 3,
+      "og_bytes": 85758
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-25",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-25.jpg",
+      "source_bytes": 291894,
+      "webp": 142058,
+      "webp_count": 3,
+      "og_bytes": 107873
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-28",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-28.jpg",
+      "source_bytes": 339845,
+      "webp": 177882,
+      "webp_count": 3,
+      "og_bytes": 101980
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-30",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-30.jpg",
+      "source_bytes": 314049,
+      "webp": 154572,
+      "webp_count": 3,
+      "og_bytes": 121707
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-33",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-33.jpg",
+      "source_bytes": 276051,
+      "webp": 126470,
+      "webp_count": 3,
+      "og_bytes": 100444
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-36",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-36.jpg",
+      "source_bytes": 271351,
+      "webp": 113456,
+      "webp_count": 3,
+      "og_bytes": 91562
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-4",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-4.jpg",
+      "source_bytes": 200748,
+      "webp": 87642,
+      "webp_count": 3,
+      "og_bytes": 72919
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-5",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-5.jpg",
+      "source_bytes": 164600,
+      "webp": 63114,
+      "webp_count": 3,
+      "og_bytes": 63136
+    },
+    {
+      "id": "photo-animation-stop-motion-val-ncia-8",
+      "source": "assets/media/photos/photo-animation-stop-motion-val-ncia-8.jpg",
+      "source_bytes": 277008,
+      "webp": 135652,
+      "webp_count": 3,
+      "og_bytes": 105032
+    },
+    {
+      "id": "photo-animation-storyboard-iv-n-l-pez-fuente",
+      "source": "assets/media/photos/photo-animation-storyboard-iv-n-l-pez-fuente.jpg",
+      "source_bytes": 179692,
+      "webp": 68324,
+      "webp_count": 3,
+      "og_bytes": 72332
+    },
+    {
+      "id": "photo-animation-storyboarding-template-02",
+      "source": "assets/media/photos/photo-animation-storyboarding-template-02.jpg",
+      "source_bytes": 167232,
+      "webp": 105500,
+      "webp_count": 3,
+      "og_bytes": 84735
+    },
+    {
+      "id": "photo-animation-taller-de-stop-motion",
+      "source": "assets/media/photos/photo-animation-taller-de-stop-motion.jpg",
+      "source_bytes": 248408,
+      "webp": 146528,
+      "webp_count": 3,
+      "og_bytes": 118913
+    },
+    {
+      "id": "photo-animation-the-last-of-us-part-ii-motion-capture-1",
+      "source": "assets/media/photos/photo-animation-the-last-of-us-part-ii-motion-capture-1.jpg",
+      "source_bytes": 252362,
+      "webp": 220440,
+      "webp_count": 3,
+      "og_bytes": 120412
+    },
+    {
+      "id": "photo-animation-the-storyboard-tool-in-celtx",
+      "source": "assets/media/photos/photo-animation-the-storyboard-tool-in-celtx.jpg",
+      "source_bytes": 146332,
+      "webp": 95922,
+      "webp_count": 3,
+      "og_bytes": 82046
+    },
+    {
+      "id": "photo-context-1-tokyo-shaking-filmmaking-2020",
+      "source": "assets/media/photos/photo-context-1-tokyo-shaking-filmmaking-2020.jpg",
+      "source_bytes": 137515,
+      "webp": 57680,
+      "webp_count": 3,
+      "og_bytes": 52881
+    },
+    {
+      "id": "photo-context-2025-03-30-old-cameras-at-the-dry-bridge-market-tbil",
+      "source": "assets/media/photos/photo-context-2025-03-30-old-cameras-at-the-dry-bridge-market-tbil.jpg",
+      "source_bytes": 393277,
+      "webp": 309450,
+      "webp_count": 3,
+      "og_bytes": 113989
+    },
+    {
+      "id": "photo-context-23-0041089-convair-negative-image-equipment-on-shelv",
+      "source": "assets/media/photos/photo-context-23-0041089-convair-negative-image-equipment-on-shelv.jpg",
+      "source_bytes": 340617,
+      "webp": 173722,
+      "webp_count": 3,
+      "og_bytes": 111324
+    },
+    {
+      "id": "photo-context-35mm-blank-film-6498625859",
+      "source": "assets/media/photos/photo-context-35mm-blank-film-6498625859.jpg",
+      "source_bytes": 91276,
+      "webp": 45428,
+      "webp_count": 3,
+      "og_bytes": 40860
+    },
+    {
+      "id": "photo-context-5-tokyo-shaking-filmmaking-2020",
+      "source": "assets/media/photos/photo-context-5-tokyo-shaking-filmmaking-2020.jpg",
+      "source_bytes": 373900,
+      "webp": 285740,
+      "webp_count": 3,
+      "og_bytes": 115096
+    },
+    {
+      "id": "photo-context-8-mm-kodak-safety-film-reel-01",
+      "source": "assets/media/photos/photo-context-8-mm-kodak-safety-film-reel-01.jpg",
+      "source_bytes": 142880,
+      "webp": 72432,
+      "webp_count": 3,
+      "og_bytes": 69663
+    },
+    {
+      "id": "photo-context-8-mm-kodak-safety-film-reel-03",
+      "source": "assets/media/photos/photo-context-8-mm-kodak-safety-film-reel-03.jpg",
+      "source_bytes": 150363,
+      "webp": 111874,
+      "webp_count": 3,
+      "og_bytes": 88304
+    },
+    {
+      "id": "photo-context-archives-and-the-port",
+      "source": "assets/media/photos/photo-context-archives-and-the-port.jpg",
+      "source_bytes": 486921,
+      "webp": 344964,
+      "webp_count": 3,
+      "og_bytes": 114775
+    },
+    {
+      "id": "photo-context-archives-library-information-center-alic-at-archives",
+      "source": "assets/media/photos/photo-context-archives-library-information-center-alic-at-archives.jpg",
+      "source_bytes": 272717,
+      "webp": 163474,
+      "webp_count": 3,
+      "og_bytes": 117793
+    },
+    {
+      "id": "photo-context-avenue-of-stars-film-reel-plaque",
+      "source": "assets/media/photos/photo-context-avenue-of-stars-film-reel-plaque.jpg",
+      "source_bytes": 265275,
+      "webp": 109580,
+      "webp_count": 3,
+      "og_bytes": 89000
+    },
+    {
+      "id": "photo-context-backside-of-national-film-archive-of-india-building",
+      "source": "assets/media/photos/photo-context-backside-of-national-film-archive-of-india-building.jpg",
+      "source_bytes": 470473,
+      "webp": 318014,
+      "webp_count": 3,
+      "og_bytes": 121771
+    },
+    {
+      "id": "photo-context-bangladesh-film-archive-theatre-lobby-2",
+      "source": "assets/media/photos/photo-context-bangladesh-film-archive-theatre-lobby-2.jpg",
+      "source_bytes": 363404,
+      "webp": 173728,
+      "webp_count": 3,
+      "og_bytes": 102441
+    },
+    {
+      "id": "photo-context-behind-the-scenes-of-the-soteu-broadcast-in-the-audi",
+      "source": "assets/media/photos/photo-context-behind-the-scenes-of-the-soteu-broadcast-in-the-audi.jpg",
+      "source_bytes": 438732,
+      "webp": 324842,
+      "webp_count": 3,
+      "og_bytes": 120713
+    },
+    {
+      "id": "photo-context-boite-film-8-mm-kodak-verso",
+      "source": "assets/media/photos/photo-context-boite-film-8-mm-kodak-verso.jpg",
+      "source_bytes": 163756,
+      "webp": 65832,
+      "webp_count": 3,
+      "og_bytes": 72379
+    },
+    {
+      "id": "photo-context-camera-and-film",
+      "source": "assets/media/photos/photo-context-camera-and-film.jpg",
+      "source_bytes": 275056,
+      "webp": 157386,
+      "webp_count": 3,
+      "og_bytes": 121422
+    },
+    {
+      "id": "photo-context-camera-equipment-film-lens-unsplash",
+      "source": "assets/media/photos/photo-context-camera-equipment-film-lens-unsplash.jpg",
+      "source_bytes": 312244,
+      "webp": 218858,
+      "webp_count": 3,
+      "og_bytes": 111298
+    },
+    {
+      "id": "photo-context-camera-on-old-orange-book-unsplash",
+      "source": "assets/media/photos/photo-context-camera-on-old-orange-book-unsplash.jpg",
+      "source_bytes": 404286,
+      "webp": 179510,
+      "webp_count": 3,
+      "og_bytes": 121434
+    },
+    {
+      "id": "photo-context-cast-and-crew-at-the-2026-sundance-film-festival-09",
+      "source": "assets/media/photos/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-09.jpg",
+      "source_bytes": 360969,
+      "webp": 245364,
+      "webp_count": 3,
+      "og_bytes": 111912
+    },
+    {
+      "id": "photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12",
+      "source": "assets/media/photos/photo-context-cast-and-crew-at-the-2026-sundance-film-festival-12.jpg",
+      "source_bytes": 399926,
+      "webp": 256474,
+      "webp_count": 3,
+      "og_bytes": 114953
+    },
+    {
+      "id": "photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026",
+      "source": "assets/media/photos/photo-context-cast-and-crew-of-furies-at-venice-film-festival-2026.jpg",
+      "source_bytes": 305315,
+      "webp": 160420,
+      "webp_count": 3,
+      "og_bytes": 101021
+    },
+    {
+      "id": "photo-context-central-library-archives-halifax-geograph-org-uk-604",
+      "source": "assets/media/photos/photo-context-central-library-archives-halifax-geograph-org-uk-604.jpg",
+      "source_bytes": 223595,
+      "webp": 130036,
+      "webp_count": 3,
+      "og_bytes": 106784
+    },
+    {
+      "id": "photo-context-cinema-museum-london-object-102",
+      "source": "assets/media/photos/photo-context-cinema-museum-london-object-102.jpg",
+      "source_bytes": 333229,
+      "webp": 174846,
+      "webp_count": 3,
+      "og_bytes": 117386
+    },
+    {
+      "id": "photo-context-cinema-museum-london-object-114",
+      "source": "assets/media/photos/photo-context-cinema-museum-london-object-114.jpg",
+      "source_bytes": 436831,
+      "webp": 289774,
+      "webp_count": 3,
+      "og_bytes": 121737
+    },
+    {
+      "id": "photo-context-cinema-museum-london-object-119",
+      "source": "assets/media/photos/photo-context-cinema-museum-london-object-119.jpg",
+      "source_bytes": 355378,
+      "webp": 190224,
+      "webp_count": 3,
+      "og_bytes": 117724
+    },
+    {
+      "id": "photo-context-copyright-loupe",
+      "source": "assets/media/photos/photo-context-copyright-loupe.jpg",
+      "source_bytes": 255077,
+      "webp": 149154,
+      "webp_count": 3,
+      "og_bytes": 101049
+    },
+    {
+      "id": "photo-context-diversity-sounds-recording-studio-in-ratingen-german",
+      "source": "assets/media/photos/photo-context-diversity-sounds-recording-studio-in-ratingen-german.jpg",
+      "source_bytes": 203395,
+      "webp": 119890,
+      "webp_count": 3,
+      "og_bytes": 95953
+    },
+    {
+      "id": "photo-context-editing-department-of-faculty-of-dramatic-arts-in-be",
+      "source": "assets/media/photos/photo-context-editing-department-of-faculty-of-dramatic-arts-in-be.jpg",
+      "source_bytes": 228801,
+      "webp": 135842,
+      "webp_count": 3,
+      "og_bytes": 103671
+    },
+    {
+      "id": "photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-2",
+      "source": "assets/media/photos/photo-context-editing-department-of-faculty-of-dramatic-arts-in-be-2.jpg",
+      "source_bytes": 217557,
+      "webp": 132934,
+      "webp_count": 3,
+      "og_bytes": 97384
+    },
+    {
+      "id": "photo-context-eye-film-institute-netherlands-nitrate-film-decay-1",
+      "source": "assets/media/photos/photo-context-eye-film-institute-netherlands-nitrate-film-decay-1.jpg",
+      "source_bytes": 178000,
+      "webp": 57220,
+      "webp_count": 2,
+      "og_bytes": 99088
+    },
+    {
+      "id": "photo-context-film-reel",
+      "source": "assets/media/photos/photo-context-film-reel.jpg",
+      "source_bytes": 457019,
+      "webp": 273052,
+      "webp_count": 3,
+      "og_bytes": 121744
+    },
+    {
+      "id": "photo-context-film-reel-le-gendarme-et-les-gendarmettes",
+      "source": "assets/media/photos/photo-context-film-reel-le-gendarme-et-les-gendarmettes.jpg",
+      "source_bytes": 267593,
+      "webp": 120920,
+      "webp_count": 3,
+      "og_bytes": 104966
+    },
+    {
+      "id": "photo-context-film-set-of-old-village-street-langley-park-geograph",
+      "source": "assets/media/photos/photo-context-film-set-of-old-village-street-langley-park-geograph.jpg",
+      "source_bytes": 461654,
+      "webp": 381022,
+      "webp_count": 3,
+      "og_bytes": 114521
+    },
+    {
+      "id": "photo-context-film-shipping-and-receiving-department-at-lubinville",
+      "source": "assets/media/photos/photo-context-film-shipping-and-receiving-department-at-lubinville.jpg",
+      "source_bytes": 455546,
+      "webp": 445822,
+      "webp_count": 3,
+      "og_bytes": 132254
+    },
+    {
+      "id": "photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg",
+      "source": "assets/media/photos/photo-context-filmmuseum-berlin-frame-by-frame-metropolis-lost-neg.jpg",
+      "source_bytes": 327339,
+      "webp": 172096,
+      "webp_count": 3,
+      "og_bytes": 121097
+    },
+    {
+      "id": "photo-context-graetz-dg-5-microphone-case-opened-0030",
+      "source": "assets/media/photos/photo-context-graetz-dg-5-microphone-case-opened-0030.jpg",
+      "source_bytes": 151787,
+      "webp": 93510,
+      "webp_count": 3,
+      "og_bytes": 77954
+    },
+    {
+      "id": "photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra",
+      "source": "assets/media/photos/photo-context-grand-trunk-western-no-4070-stored-at-the-midwest-ra.jpg",
+      "source_bytes": 313813,
+      "webp": 194690,
+      "webp_count": 3,
+      "og_bytes": 105219
+    },
+    {
+      "id": "photo-context-hashima-movie-museum-2019-11-ac-3",
+      "source": "assets/media/photos/photo-context-hashima-movie-museum-2019-11-ac-3.jpg",
+      "source_bytes": 297978,
+      "webp": 159584,
+      "webp_count": 3,
+      "og_bytes": 101815
+    },
+    {
+      "id": "photo-context-history-of-photography",
+      "source": "assets/media/photos/photo-context-history-of-photography.jpg",
+      "source_bytes": 354450,
+      "webp": 255728,
+      "webp_count": 3,
+      "og_bytes": 110592
+    },
+    {
+      "id": "photo-context-huntley-film-archive-at-old-king-street-farm-geograp",
+      "source": "assets/media/photos/photo-context-huntley-film-archive-at-old-king-street-farm-geograp.jpg",
+      "source_bytes": 448268,
+      "webp": 352442,
+      "webp_count": 3,
+      "og_bytes": 116336
+    },
+    {
+      "id": "photo-context-interior-of-the-national-museum-of-indian-cinema-bom",
+      "source": "assets/media/photos/photo-context-interior-of-the-national-museum-of-indian-cinema-bom.jpg",
+      "source_bytes": 478971,
+      "webp": 365672,
+      "webp_count": 3,
+      "og_bytes": 117619
+    },
+    {
+      "id": "photo-context-israel-film-archive-03",
+      "source": "assets/media/photos/photo-context-israel-film-archive-03.jpg",
+      "source_bytes": 277885,
+      "webp": 138642,
+      "webp_count": 3,
+      "og_bytes": 92651
+    },
+    {
+      "id": "photo-context-israel-film-archive-12",
+      "source": "assets/media/photos/photo-context-israel-film-archive-12.jpg",
+      "source_bytes": 402454,
+      "webp": 370898,
+      "webp_count": 3,
+      "og_bytes": 126690
+    },
+    {
+      "id": "photo-context-israel-film-archive-15",
+      "source": "assets/media/photos/photo-context-israel-film-archive-15.jpg",
+      "source_bytes": 396487,
+      "webp": 365262,
+      "webp_count": 3,
+      "og_bytes": 124654
+    },
+    {
+      "id": "photo-context-israel-film-archive-7",
+      "source": "assets/media/photos/photo-context-israel-film-archive-7.jpg",
+      "source_bytes": 237237,
+      "webp": 204150,
+      "webp_count": 3,
+      "og_bytes": 110816
+    },
+    {
+      "id": "photo-context-kaohsiung-film-archive-interior-2015",
+      "source": "assets/media/photos/photo-context-kaohsiung-film-archive-interior-2015.jpg",
+      "source_bytes": 300986,
+      "webp": 191582,
+      "webp_count": 3,
+      "og_bytes": 116434
+    },
+    {
+      "id": "photo-context-katsumi-nishikawa-film-museum-film-projector-ac-2",
+      "source": "assets/media/photos/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-2.jpg",
+      "source_bytes": 229242,
+      "webp": 118858,
+      "webp_count": 3,
+      "og_bytes": 89021
+    },
+    {
+      "id": "photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3",
+      "source": "assets/media/photos/photo-context-katsumi-nishikawa-film-museum-film-projector-ac-3.jpg",
+      "source_bytes": 248010,
+      "webp": 123678,
+      "webp_count": 3,
+      "og_bytes": 111284
+    },
+    {
+      "id": "photo-context-library-and-archives-canada-building-in-october-2026",
+      "source": "assets/media/photos/photo-context-library-and-archives-canada-building-in-october-2026.jpg",
+      "source_bytes": 520586,
+      "webp": 423540,
+      "webp_count": 3,
+      "og_bytes": 150423
+    },
+    {
+      "id": "photo-context-library-of-tibetan-works-and-archives",
+      "source": "assets/media/photos/photo-context-library-of-tibetan-works-and-archives.jpg",
+      "source_bytes": 527175,
+      "webp": 429476,
+      "webp_count": 3,
+      "og_bytes": 150185
+    },
+    {
+      "id": "photo-context-lone-pine-film-history-museum-8-10-2012-13-14-51",
+      "source": "assets/media/photos/photo-context-lone-pine-film-history-museum-8-10-2012-13-14-51.jpg",
+      "source_bytes": 260189,
+      "webp": 125008,
+      "webp_count": 3,
+      "og_bytes": 102508
+    },
+    {
+      "id": "photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu",
+      "source": "assets/media/photos/photo-context-lone-pine-film-history-museum-plymouth-coupe-1937-hu.jpg",
+      "source_bytes": 327197,
+      "webp": 231126,
+      "webp_count": 3,
+      "og_bytes": 111061
+    },
+    {
+      "id": "photo-context-lrt-tv-studios",
+      "source": "assets/media/photos/photo-context-lrt-tv-studios.jpg",
+      "source_bytes": 211023,
+      "webp": 118112,
+      "webp_count": 3,
+      "og_bytes": 91288
+    },
+    {
+      "id": "photo-context-maine-state-library-museum-and-archives-in-augusta-i",
+      "source": "assets/media/photos/photo-context-maine-state-library-museum-and-archives-in-augusta-i.jpg",
+      "source_bytes": 243791,
+      "webp": 136932,
+      "webp_count": 3,
+      "og_bytes": 103159
+    },
+    {
+      "id": "photo-context-music-studio-music-studio-sound-edited-2020-taken-on",
+      "source": "assets/media/photos/photo-context-music-studio-music-studio-sound-edited-2020-taken-on.jpg",
+      "source_bytes": 395315,
+      "webp": 237882,
+      "webp_count": 3,
+      "og_bytes": 108884
+    },
+    {
+      "id": "photo-context-national-film-archive-audiovisual-institute-warsaw-1",
+      "source": "assets/media/photos/photo-context-national-film-archive-audiovisual-institute-warsaw-1.jpg",
+      "source_bytes": 623176,
+      "webp": 499360,
+      "webp_count": 3,
+      "og_bytes": 127236
+    },
+    {
+      "id": "photo-context-national-film-archive-audiovisual-institute-warsaw-5",
+      "source": "assets/media/photos/photo-context-national-film-archive-audiovisual-institute-warsaw-5.jpg",
+      "source_bytes": 627200,
+      "webp": 501838,
+      "webp_count": 3,
+      "og_bytes": 125790
+    },
+    {
+      "id": "photo-context-national-film-archive-of-india-building-in-pune",
+      "source": "assets/media/photos/photo-context-national-film-archive-of-india-building-in-pune.jpg",
+      "source_bytes": 412724,
+      "webp": 308706,
+      "webp_count": 3,
+      "og_bytes": 118969
+    },
+    {
+      "id": "photo-context-naxian-dream-of-my-old-camera-naxo99x",
+      "source": "assets/media/photos/photo-context-naxian-dream-of-my-old-camera-naxo99x.jpg",
+      "source_bytes": 335843,
+      "webp": 238950,
+      "webp_count": 3,
+      "og_bytes": 120488
+    },
+    {
+      "id": "photo-context-nemzeti-filmt-rt-neti-lm-nypark-zd",
+      "source": "assets/media/photos/photo-context-nemzeti-filmt-rt-neti-lm-nypark-zd.jpg",
+      "source_bytes": 376318,
+      "webp": 258578,
+      "webp_count": 3,
+      "og_bytes": 121190
+    },
+    {
+      "id": "photo-context-new-york-transit-museum-archives-shelves-of-videos",
+      "source": "assets/media/photos/photo-context-new-york-transit-museum-archives-shelves-of-videos.jpg",
+      "source_bytes": 280373,
+      "webp": 132528,
+      "webp_count": 3,
+      "og_bytes": 103456
+    },
+    {
+      "id": "photo-context-nikon-camera-on-a-table-beside-a-tripod",
+      "source": "assets/media/photos/photo-context-nikon-camera-on-a-table-beside-a-tripod.jpg",
+      "source_bytes": 186214,
+      "webp": 61288,
+      "webp_count": 3,
+      "og_bytes": 61069
+    },
+    {
+      "id": "photo-context-nitrate-film-restoration-18000576702",
+      "source": "assets/media/photos/photo-context-nitrate-film-restoration-18000576702.jpg",
+      "source_bytes": 345480,
+      "webp": 180818,
+      "webp_count": 3,
+      "og_bytes": 108757
+    },
+    {
+      "id": "photo-context-nmp-central-library-archives-manila-aug-2024",
+      "source": "assets/media/photos/photo-context-nmp-central-library-archives-manila-aug-2024.jpg",
+      "source_bytes": 228753,
+      "webp": 67664,
+      "webp_count": 3,
+      "og_bytes": 79044
+    },
+    {
+      "id": "photo-context-noel-butlin-archives-centre-and-university-archives",
+      "source": "assets/media/photos/photo-context-noel-butlin-archives-centre-and-university-archives.jpg",
+      "source_bytes": 510783,
+      "webp": 323940,
+      "webp_count": 3,
+      "og_bytes": 118998
+    },
+    {
+      "id": "photo-context-old-cameras-from-berlin-museum-6082060868",
+      "source": "assets/media/photos/photo-context-old-cameras-from-berlin-museum-6082060868.jpg",
+      "source_bytes": 288606,
+      "webp": 181390,
+      "webp_count": 3,
+      "og_bytes": 106988
+    },
+    {
+      "id": "photo-context-old-style-161867745",
+      "source": "assets/media/photos/photo-context-old-style-161867745.jpg",
+      "source_bytes": 240777,
+      "webp": 128716,
+      "webp_count": 3,
+      "og_bytes": 98560
+    },
+    {
+      "id": "photo-context-onomichi-cinema-museum-film-projector-ac-7",
+      "source": "assets/media/photos/photo-context-onomichi-cinema-museum-film-projector-ac-7.jpg",
+      "source_bytes": 640785,
+      "webp": 535020,
+      "webp_count": 3,
+      "og_bytes": 132643
+    },
+    {
+      "id": "photo-context-opening-of-the-new-nitrate-film-preservation-centre",
+      "source": "assets/media/photos/photo-context-opening-of-the-new-nitrate-film-preservation-centre.jpg",
+      "source_bytes": 212233,
+      "webp": 118418,
+      "webp_count": 2,
+      "og_bytes": 108347
+    },
+    {
+      "id": "photo-context-perfix-system-for-film-restoration",
+      "source": "assets/media/photos/photo-context-perfix-system-for-film-restoration.jpg",
+      "source_bytes": 214367,
+      "webp": 131992,
+      "webp_count": 3,
+      "og_bytes": 96019
+    },
+    {
+      "id": "photo-context-periodical-shelves-1983-84-7133891349",
+      "source": "assets/media/photos/photo-context-periodical-shelves-1983-84-7133891349.jpg",
+      "source_bytes": 295553,
+      "webp": 217038,
+      "webp_count": 3,
+      "og_bytes": 115229
+    },
+    {
+      "id": "photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv",
+      "source": "assets/media/photos/photo-context-pithead-cast-and-crew-at-the-2026-cannes-film-festiv.jpg",
+      "source_bytes": 423698,
+      "webp": 321862,
+      "webp_count": 3,
+      "og_bytes": 121274
+    },
+    {
+      "id": "photo-context-souleymane-ciss-with-film-reel",
+      "source": "assets/media/photos/photo-context-souleymane-ciss-with-film-reel.jpg",
+      "source_bytes": 150787,
+      "webp": 130020,
+      "webp_count": 3,
+      "og_bytes": 93444
+    },
+    {
+      "id": "photo-context-student-with-film-camera",
+      "source": "assets/media/photos/photo-context-student-with-film-camera.jpg",
+      "source_bytes": 231098,
+      "webp": 147106,
+      "webp_count": 3,
+      "og_bytes": 100216
+    },
+    {
+      "id": "photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri",
+      "source": "assets/media/photos/photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri.jpg",
+      "source_bytes": 371235,
+      "webp": 258742,
+      "webp_count": 3,
+      "og_bytes": 118576
+    },
+    {
+      "id": "photo-context-studio-lighting-equipment-wmde-img-3234-edit",
+      "source": "assets/media/photos/photo-context-studio-lighting-equipment-wmde-img-3234-edit.jpg",
+      "source_bytes": 560920,
+      "webp": 540868,
+      "webp_count": 3,
+      "og_bytes": 143030
+    },
+    {
+      "id": "photo-context-studio-lighting-equipment-wmde-img-3259-edit",
+      "source": "assets/media/photos/photo-context-studio-lighting-equipment-wmde-img-3259-edit.jpg",
+      "source_bytes": 776709,
+      "webp": 688574,
+      "webp_count": 3,
+      "og_bytes": 190768
+    },
+    {
+      "id": "photo-context-the-bill-douglas-cinema-museum-exeter-uk-03",
+      "source": "assets/media/photos/photo-context-the-bill-douglas-cinema-museum-exeter-uk-03.jpg",
+      "source_bytes": 410134,
+      "webp": 255018,
+      "webp_count": 3,
+      "og_bytes": 113167
+    },
+    {
+      "id": "photo-context-the-film-museum-4",
+      "source": "assets/media/photos/photo-context-the-film-museum-4.jpg",
+      "source_bytes": 221186,
+      "webp": 95678,
+      "webp_count": 3,
+      "og_bytes": 85808
+    },
+    {
+      "id": "photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp",
+      "source": "assets/media/photos/photo-context-une-visite-amis-aux-archives-nationales-du-br-sil-dp.jpg",
+      "source_bytes": 364657,
+      "webp": 246416,
+      "webp_count": 3,
+      "og_bytes": 114283
+    },
+    {
+      "id": "photo-context-upplandsmuseet-september-2012",
+      "source": "assets/media/photos/photo-context-upplandsmuseet-september-2012.jpg",
+      "source_bytes": 423945,
+      "webp": 314256,
+      "webp_count": 3,
+      "og_bytes": 118607
+    },
+    {
+      "id": "photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de",
+      "source": "assets/media/photos/photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de.jpg",
+      "source_bytes": 124375,
+      "webp": 65402,
+      "webp_count": 3,
+      "og_bytes": 54314
+    },
+    {
+      "id": "photo-formats-2026-world-club-challenge-sky-sports-broadcasting",
+      "source": "assets/media/photos/photo-formats-2026-world-club-challenge-sky-sports-broadcasting.jpg",
+      "source_bytes": 440414,
+      "webp": 318398,
+      "webp_count": 3,
+      "og_bytes": 111758
+    },
+    {
+      "id": "photo-formats-21st-theater-sustainment-command-tree-lighting-cerem",
+      "source": "assets/media/photos/photo-formats-21st-theater-sustainment-command-tree-lighting-cerem.jpg",
+      "source_bytes": 359123,
+      "webp": 231302,
+      "webp_count": 3,
+      "og_bytes": 114098
+    },
+    {
+      "id": "photo-formats-93-5-eagle-fm-goulburn-broadcasters-studio-c",
+      "source": "assets/media/photos/photo-formats-93-5-eagle-fm-goulburn-broadcasters-studio-c.jpg",
+      "source_bytes": 391106,
+      "webp": 234256,
+      "webp_count": 3,
+      "og_bytes": 109387
+    },
+    {
+      "id": "photo-formats-ah-lights-laser-lighting-expomusic-2014",
+      "source": "assets/media/photos/photo-formats-ah-lights-laser-lighting-expomusic-2014.jpg",
+      "source_bytes": 162201,
+      "webp": 74278,
+      "webp_count": 2,
+      "og_bytes": 111346
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran.jpg",
+      "source_bytes": 233018,
+      "webp": 105010,
+      "webp_count": 3,
+      "og_bytes": 88717
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-10",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-10.jpg",
+      "source_bytes": 286491,
+      "webp": 127032,
+      "webp_count": 3,
+      "og_bytes": 102954
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-11.jpg",
+      "source_bytes": 229693,
+      "webp": 90558,
+      "webp_count": 3,
+      "og_bytes": 97857
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-12",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-12.jpg",
+      "source_bytes": 243800,
+      "webp": 94166,
+      "webp_count": 3,
+      "og_bytes": 89356
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-13.jpg",
+      "source_bytes": 209036,
+      "webp": 78916,
+      "webp_count": 3,
+      "og_bytes": 77546
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-2.jpg",
+      "source_bytes": 269602,
+      "webp": 124772,
+      "webp_count": 3,
+      "og_bytes": 107813
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-3",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-3.jpg",
+      "source_bytes": 323100,
+      "webp": 150618,
+      "webp_count": 3,
+      "og_bytes": 108285
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-4",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-4.jpg",
+      "source_bytes": 325174,
+      "webp": 160358,
+      "webp_count": 3,
+      "og_bytes": 120478
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-5",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-5.jpg",
+      "source_bytes": 259693,
+      "webp": 101272,
+      "webp_count": 3,
+      "og_bytes": 97731
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-6",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-6.jpg",
+      "source_bytes": 205289,
+      "webp": 78278,
+      "webp_count": 3,
+      "og_bytes": 74931
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-7.jpg",
+      "source_bytes": 348531,
+      "webp": 182462,
+      "webp_count": 3,
+      "og_bytes": 113293
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-8",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-8.jpg",
+      "source_bytes": 293260,
+      "webp": 135262,
+      "webp_count": 3,
+      "og_bytes": 105587
+    },
+    {
+      "id": "photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9",
+      "source": "assets/media/photos/photo-formats-alien-theater-by-albert-camus-city-theater-of-tehran-9.jpg",
+      "source_bytes": 294100,
+      "webp": 134372,
+      "webp_count": 3,
+      "og_bytes": 119531
+    },
+    {
+      "id": "photo-formats-aphrodisias-theatre-from-stage-4436",
+      "source": "assets/media/photos/photo-formats-aphrodisias-theatre-from-stage-4436.jpg",
+      "source_bytes": 502519,
+      "webp": 397650,
+      "webp_count": 3,
+      "og_bytes": 128906
+    },
+    {
+      "id": "photo-formats-aphrodisias-theatre-stage-front-4440",
+      "source": "assets/media/photos/photo-formats-aphrodisias-theatre-stage-front-4440.jpg",
+      "source_bytes": 540982,
+      "webp": 441156,
+      "webp_count": 3,
+      "og_bytes": 125621
+    },
+    {
+      "id": "photo-formats-armin-on-air-2",
+      "source": "assets/media/photos/photo-formats-armin-on-air-2.jpg",
+      "source_bytes": 189725,
+      "webp": 84772,
+      "webp_count": 2,
+      "og_bytes": 106733
+    },
+    {
+      "id": "photo-formats-audio-mixer-tesla",
+      "source": "assets/media/photos/photo-formats-audio-mixer-tesla.jpg",
+      "source_bytes": 268577,
+      "webp": 120440,
+      "webp_count": 3,
+      "og_bytes": 104579
+    },
+    {
+      "id": "photo-formats-bbc-radio-outside-broadcasts-4979728292",
+      "source": "assets/media/photos/photo-formats-bbc-radio-outside-broadcasts-4979728292.jpg",
+      "source_bytes": 199624,
+      "webp": 90282,
+      "webp_count": 3,
+      "og_bytes": 72435
+    },
+    {
+      "id": "photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713",
+      "source": "assets/media/photos/photo-formats-biggest-christmas-tree-in-the-world-372m-49274090713.jpg",
+      "source_bytes": 160819,
+      "webp": 96960,
+      "webp_count": 3,
+      "og_bytes": 77341
+    },
+    {
+      "id": "photo-formats-cam-ra-de-t-l-vision-couleur-munich-1972-2026-10-11",
+      "source": "assets/media/photos/photo-formats-cam-ra-de-t-l-vision-couleur-munich-1972-2026-10-11.jpg",
+      "source_bytes": 298066,
+      "webp": 196602,
+      "webp_count": 3,
+      "og_bytes": 111504
+    },
+    {
+      "id": "photo-formats-cast-and-crew-of-jaripeo-at-sundance-film-festival-2",
+      "source": "assets/media/photos/photo-formats-cast-and-crew-of-jaripeo-at-sundance-film-festival-2.jpg",
+      "source_bytes": 374055,
+      "webp": 252366,
+      "webp_count": 3,
+      "og_bytes": 110210
+    },
+    {
+      "id": "photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival",
+      "source": "assets/media/photos/photo-formats-cast-and-crew-of-undertone-at-sundance-film-festival.jpg",
+      "source_bytes": 320315,
+      "webp": 214150,
+      "webp_count": 3,
+      "og_bytes": 110167
+    },
+    {
+      "id": "photo-formats-cz-stochowa-film-projector-01",
+      "source": "assets/media/photos/photo-formats-cz-stochowa-film-projector-01.jpg",
+      "source_bytes": 320765,
+      "webp": 156818,
+      "webp_count": 3,
+      "og_bytes": 110179
+    },
+    {
+      "id": "photo-formats-design-for-a-stage-set-met-dp819357",
+      "source": "assets/media/photos/photo-formats-design-for-a-stage-set-met-dp819357.jpg",
+      "source_bytes": 289368,
+      "webp": 138180,
+      "webp_count": 3,
+      "og_bytes": 111493
+    },
+    {
+      "id": "photo-formats-design-for-a-stage-set-met-dp819365",
+      "source": "assets/media/photos/photo-formats-design-for-a-stage-set-met-dp819365.jpg",
+      "source_bytes": 263516,
+      "webp": 101998,
+      "webp_count": 3,
+      "og_bytes": 94216
+    },
+    {
+      "id": "photo-formats-disney-animation-building-entrance-51010919125",
+      "source": "assets/media/photos/photo-formats-disney-animation-building-entrance-51010919125.jpg",
+      "source_bytes": 568914,
+      "webp": 465478,
+      "webp_count": 3,
+      "og_bytes": 147085
+    },
+    {
+      "id": "photo-formats-dock10-studios-mediacityuk-television-facility",
+      "source": "assets/media/photos/photo-formats-dock10-studios-mediacityuk-television-facility.jpg",
+      "source_bytes": 480993,
+      "webp": 353778,
+      "webp_count": 3,
+      "og_bytes": 126836
+    },
+    {
+      "id": "photo-formats-dominion-theatre-stage-the-devil-wears-prada",
+      "source": "assets/media/photos/photo-formats-dominion-theatre-stage-the-devil-wears-prada.jpg",
+      "source_bytes": 328611,
+      "webp": 238852,
+      "webp_count": 3,
+      "og_bytes": 121226
+    },
+    {
+      "id": "photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h",
+      "source": "assets/media/photos/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h.jpg",
+      "source_bytes": 373837,
+      "webp": 223358,
+      "webp_count": 3,
+      "og_bytes": 109390
+    },
+    {
+      "id": "photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2",
+      "source": "assets/media/photos/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-2.jpg",
+      "source_bytes": 281409,
+      "webp": 109992,
+      "webp_count": 3,
+      "og_bytes": 94588
+    },
+    {
+      "id": "photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-3",
+      "source": "assets/media/photos/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-3.jpg",
+      "source_bytes": 234385,
+      "webp": 93284,
+      "webp_count": 3,
+      "og_bytes": 84752
+    },
+    {
+      "id": "photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4",
+      "source": "assets/media/photos/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-4.jpg",
+      "source_bytes": 252979,
+      "webp": 119574,
+      "webp_count": 3,
+      "og_bytes": 98001
+    },
+    {
+      "id": "photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5",
+      "source": "assets/media/photos/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-5.jpg",
+      "source_bytes": 430259,
+      "webp": 262024,
+      "webp_count": 3,
+      "og_bytes": 113153
+    },
+    {
+      "id": "photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6",
+      "source": "assets/media/photos/photo-formats-edit-a-thon-on-writing-past-indonesian-documentary-h-6.jpg",
+      "source_bytes": 317158,
+      "webp": 182188,
+      "webp_count": 3,
+      "og_bytes": 107785
+    },
+    {
+      "id": "photo-formats-entrance-to-lime-pictures",
+      "source": "assets/media/photos/photo-formats-entrance-to-lime-pictures.jpg",
+      "source_bytes": 617574,
+      "webp": 532058,
+      "webp_count": 3,
+      "og_bytes": 156507
+    },
+    {
+      "id": "photo-formats-exterior-lighting-tuschinski-theater",
+      "source": "assets/media/photos/photo-formats-exterior-lighting-tuschinski-theater.jpg",
+      "source_bytes": 379882,
+      "webp": 238104,
+      "webp_count": 3,
+      "og_bytes": 116215
+    },
+    {
+      "id": "photo-formats-film-projector-at-plaza-theatre-1",
+      "source": "assets/media/photos/photo-formats-film-projector-at-plaza-theatre-1.jpg",
+      "source_bytes": 581102,
+      "webp": 420202,
+      "webp_count": 3,
+      "og_bytes": 120213
+    },
+    {
+      "id": "photo-formats-film-projector-at-plaza-theatre-2",
+      "source": "assets/media/photos/photo-formats-film-projector-at-plaza-theatre-2.jpg",
+      "source_bytes": 449522,
+      "webp": 283116,
+      "webp_count": 3,
+      "og_bytes": 107070
+    },
+    {
+      "id": "photo-formats-film-screen-in-the-jeu-de-paume",
+      "source": "assets/media/photos/photo-formats-film-screen-in-the-jeu-de-paume.jpg",
+      "source_bytes": 350036,
+      "webp": 141398,
+      "webp_count": 3,
+      "og_bytes": 94600
+    },
+    {
+      "id": "photo-formats-filmprojector-westrand-dilbeek",
+      "source": "assets/media/photos/photo-formats-filmprojector-westrand-dilbeek.jpg",
+      "source_bytes": 404616,
+      "webp": 246132,
+      "webp_count": 3,
+      "og_bytes": 122384
+    },
+    {
+      "id": "photo-formats-fox-tv-camera-9015998464",
+      "source": "assets/media/photos/photo-formats-fox-tv-camera-9015998464.jpg",
+      "source_bytes": 306828,
+      "webp": 253058,
+      "webp_count": 3,
+      "og_bytes": 105900
+    },
+    {
+      "id": "photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic",
+      "source": "assets/media/photos/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic.jpg",
+      "source_bytes": 535434,
+      "webp": 456306,
+      "webp_count": 3,
+      "og_bytes": 149132
+    },
+    {
+      "id": "photo-formats-home-theater-projection-and-film-editing-room-los-an",
+      "source": "assets/media/photos/photo-formats-home-theater-projection-and-film-editing-room-los-an.jpg",
+      "source_bytes": 511936,
+      "webp": 396638,
+      "webp_count": 3,
+      "og_bytes": 119094
+    },
+    {
+      "id": "photo-formats-hyland-cinema-s-projection-booth",
+      "source": "assets/media/photos/photo-formats-hyland-cinema-s-projection-booth.jpg",
+      "source_bytes": 276220,
+      "webp": 161138,
+      "webp_count": 3,
+      "og_bytes": 106005
+    },
+    {
+      "id": "photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv",
+      "source": "assets/media/photos/photo-formats-it-eureka-team-during-the-final-broadcast-in-kharkiv.jpg",
+      "source_bytes": 326339,
+      "webp": 276336,
+      "webp_count": 3,
+      "og_bytes": 111667
+    },
+    {
+      "id": "photo-formats-john-schneider-mirande-country-music-festival-midi-p",
+      "source": "assets/media/photos/photo-formats-john-schneider-mirande-country-music-festival-midi-p.jpg",
+      "source_bytes": 337507,
+      "webp": 144642,
+      "webp_count": 3,
+      "og_bytes": 103847
+    },
+    {
+      "id": "photo-formats-ksps-tv-studio-spokane-cropped",
+      "source": "assets/media/photos/photo-formats-ksps-tv-studio-spokane-cropped.jpg",
+      "source_bytes": 270252,
+      "webp": 199722,
+      "webp_count": 3,
+      "og_bytes": 118111
+    },
+    {
+      "id": "photo-formats-lighting-designer-6",
+      "source": "assets/media/photos/photo-formats-lighting-designer-6.jpg",
+      "source_bytes": 265898,
+      "webp": 174296,
+      "webp_count": 3,
+      "og_bytes": 114128
+    },
+    {
+      "id": "photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046",
+      "source": "assets/media/photos/photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046.jpg",
+      "source_bytes": 373082,
+      "webp": 268058,
+      "webp_count": 3,
+      "og_bytes": 111622
+    },
+    {
+      "id": "photo-formats-max-mittelbach-digital-editing-suite",
+      "source": "assets/media/photos/photo-formats-max-mittelbach-digital-editing-suite.jpg",
+      "source_bytes": 194630,
+      "webp": 96882,
+      "webp_count": 3,
+      "og_bytes": 87923
+    },
+    {
+      "id": "photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu",
+      "source": "assets/media/photos/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu.jpg",
+      "source_bytes": 165514,
+      "webp": 107780,
+      "webp_count": 3,
+      "og_bytes": 82266
+    },
+    {
+      "id": "photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-2",
+      "source": "assets/media/photos/photo-formats-meshuggah-stage-design-2022-ancienne-belgique-belgiu-2.jpg",
+      "source_bytes": 190864,
+      "webp": 121130,
+      "webp_count": 3,
+      "og_bytes": 96335
+    },
+    {
+      "id": "photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p",
+      "source": "assets/media/photos/photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p.jpg",
+      "source_bytes": 215951,
+      "webp": 126666,
+      "webp_count": 3,
+      "og_bytes": 100128
+    },
+    {
+      "id": "photo-formats-nbc-color-camera-at-the-early-television-museum-june",
+      "source": "assets/media/photos/photo-formats-nbc-color-camera-at-the-early-television-museum-june.jpg",
+      "source_bytes": 279113,
+      "webp": 142992,
+      "webp_count": 3,
+      "og_bytes": 112719
+    },
+    {
+      "id": "photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup",
+      "source": "assets/media/photos/photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup.jpg",
+      "source_bytes": 117391,
+      "webp": 51416,
+      "webp_count": 3,
+      "og_bytes": 53466
+    },
+    {
+      "id": "photo-formats-opening-ceremony-wikimania-katowice-2024-03",
+      "source": "assets/media/photos/photo-formats-opening-ceremony-wikimania-katowice-2024-03.jpg",
+      "source_bytes": 467277,
+      "webp": 307456,
+      "webp_count": 3,
+      "og_bytes": 117008
+    },
+    {
+      "id": "photo-formats-panorama-of-an-imax-15-70-mm-film-projector",
+      "source": "assets/media/photos/photo-formats-panorama-of-an-imax-15-70-mm-film-projector.jpg",
+      "source_bytes": 78467,
+      "webp": 22458,
+      "webp_count": 3,
+      "og_bytes": 35131
+    },
+    {
+      "id": "photo-formats-panorama-of-an-imax-15-70-mm-film-projector-2",
+      "source": "assets/media/photos/photo-formats-panorama-of-an-imax-15-70-mm-film-projector-2.jpg",
+      "source_bytes": 53104,
+      "webp": 17678,
+      "webp_count": 3,
+      "og_bytes": 32078
+    },
+    {
+      "id": "photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della",
+      "source": "assets/media/photos/photo-formats-pietro-piller-cottrer-al-glass-studio-rai-arco-della.jpg",
+      "source_bytes": 211724,
+      "webp": 120356,
+      "webp_count": 3,
+      "og_bytes": 96019
+    },
+    {
+      "id": "photo-formats-pietro-piller-cottrer-glass-studio-rai-arco-della-pa",
+      "source": "assets/media/photos/photo-formats-pietro-piller-cottrer-glass-studio-rai-arco-della-pa.jpg",
+      "source_bytes": 211994,
+      "webp": 124116,
+      "webp_count": 3,
+      "og_bytes": 91242
+    },
+    {
+      "id": "photo-formats-playhousetheatreinterior",
+      "source": "assets/media/photos/photo-formats-playhousetheatreinterior.jpg",
+      "source_bytes": 346969,
+      "webp": 235996,
+      "webp_count": 3,
+      "og_bytes": 121963
+    },
+    {
+      "id": "photo-formats-radio-mart-broadcast-studio",
+      "source": "assets/media/photos/photo-formats-radio-mart-broadcast-studio.jpg",
+      "source_bytes": 414472,
+      "webp": 270364,
+      "webp_count": 3,
+      "og_bytes": 120626
+    },
+    {
+      "id": "photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01",
+      "source": "assets/media/photos/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-01.jpg",
+      "source_bytes": 241759,
+      "webp": 121000,
+      "webp_count": 3,
+      "og_bytes": 102030
+    },
+    {
+      "id": "photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07",
+      "source": "assets/media/photos/photo-formats-russia-elektrotal-2007-year-moscow-tv-company-07.jpg",
+      "source_bytes": 458380,
+      "webp": 308486,
+      "webp_count": 3,
+      "og_bytes": 122766
+    },
+    {
+      "id": "photo-formats-serbian-television-usa-studio",
+      "source": "assets/media/photos/photo-formats-serbian-television-usa-studio.jpg",
+      "source_bytes": 287586,
+      "webp": 213750,
+      "webp_count": 3,
+      "og_bytes": 120321
+    },
+    {
+      "id": "photo-formats-shamshad-tv-studio-in-2010",
+      "source": "assets/media/photos/photo-formats-shamshad-tv-studio-in-2010.jpg",
+      "source_bytes": 346063,
+      "webp": 210224,
+      "webp_count": 3,
+      "og_bytes": 109712
+    },
+    {
+      "id": "photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120",
+      "source": "assets/media/photos/photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120.jpg",
+      "source_bytes": 209292,
+      "webp": 120372,
+      "webp_count": 3,
+      "og_bytes": 92569
+    },
+    {
+      "id": "photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li",
+      "source": "assets/media/photos/photo-formats-srf-studio-zurich-leutschenbach-ank-kumar-infosys-li.jpg",
+      "source_bytes": 321763,
+      "webp": 150114,
+      "webp_count": 3,
+      "og_bytes": 113952
+    },
+    {
+      "id": "photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0",
+      "source": "assets/media/photos/photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0.jpg",
+      "source_bytes": 234492,
+      "webp": 128894,
+      "webp_count": 3,
+      "og_bytes": 104289
+    },
+    {
+      "id": "photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950",
+      "source": "assets/media/photos/photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950.jpg",
+      "source_bytes": 404554,
+      "webp": 283892,
+      "webp_count": 3,
+      "og_bytes": 110922
+    },
+    {
+      "id": "photo-formats-studio-fonologia-musicale-rai",
+      "source": "assets/media/photos/photo-formats-studio-fonologia-musicale-rai.jpg",
+      "source_bytes": 345143,
+      "webp": 179236,
+      "webp_count": 3,
+      "og_bytes": 107705
+    },
+    {
+      "id": "photo-formats-studio-wien-schautv-schau-aktuell",
+      "source": "assets/media/photos/photo-formats-studio-wien-schautv-schau-aktuell.jpg",
+      "source_bytes": 337761,
+      "webp": 249212,
+      "webp_count": 3,
+      "og_bytes": 115624
+    },
+    {
+      "id": "photo-formats-surveyor-television-camera",
+      "source": "assets/media/photos/photo-formats-surveyor-television-camera.jpg",
+      "source_bytes": 337601,
+      "webp": 210864,
+      "webp_count": 3,
+      "og_bytes": 107687
+    },
+    {
+      "id": "photo-formats-television-outside-broadcast-unit-8724322710",
+      "source": "assets/media/photos/photo-formats-television-outside-broadcast-unit-8724322710.jpg",
+      "source_bytes": 468957,
+      "webp": 341166,
+      "webp_count": 3,
+      "og_bytes": 118585
+    },
+    {
+      "id": "photo-formats-the-museum-of-moving-image-49399929613",
+      "source": "assets/media/photos/photo-formats-the-museum-of-moving-image-49399929613.jpg",
+      "source_bytes": 255773,
+      "webp": 98180,
+      "webp_count": 3,
+      "og_bytes": 99626
+    },
+    {
+      "id": "photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-perf",
+      "source": "assets/media/photos/photo-formats-the-theatre-stage-and-auditorium-of-the-peacock-perf.jpg",
+      "source_bytes": 371639,
+      "webp": 257318,
+      "webp_count": 3,
+      "og_bytes": 114673
+    },
+    {
+      "id": "photo-formats-theatre-stage-albert-hall-looking-stage-left-showing",
+      "source": "assets/media/photos/photo-formats-theatre-stage-albert-hall-looking-stage-left-showing.jpg",
+      "source_bytes": 376188,
+      "webp": 198756,
+      "webp_count": 3,
+      "og_bytes": 121971
+    },
+    {
+      "id": "photo-formats-tlos-theatre-stage-building-4275",
+      "source": "assets/media/photos/photo-formats-tlos-theatre-stage-building-4275.jpg",
+      "source_bytes": 489795,
+      "webp": 390628,
+      "webp_count": 3,
+      "og_bytes": 120950
+    },
+    {
+      "id": "photo-formats-tv-camera-at-oslo-2011",
+      "source": "assets/media/photos/photo-formats-tv-camera-at-oslo-2011.jpg",
+      "source_bytes": 311677,
+      "webp": 80258,
+      "webp_count": 3,
+      "og_bytes": 83326
+    },
+    {
+      "id": "photo-formats-tv-compound-2472287409",
+      "source": "assets/media/photos/photo-formats-tv-compound-2472287409.jpg",
+      "source_bytes": 510370,
+      "webp": 442390,
+      "webp_count": 3,
+      "og_bytes": 142220
+    },
+    {
+      "id": "photo-formats-uefa-euro-2020-television-studio-02",
+      "source": "assets/media/photos/photo-formats-uefa-euro-2020-television-studio-02.jpg",
+      "source_bytes": 589645,
+      "webp": 464644,
+      "webp_count": 3,
+      "og_bytes": 132397
+    },
+    {
+      "id": "photo-formats-view-of-a-performance-on-stage-from-the-wings",
+      "source": "assets/media/photos/photo-formats-view-of-a-performance-on-stage-from-the-wings.jpg",
+      "source_bytes": 288255,
+      "webp": 147418,
+      "webp_count": 3,
+      "og_bytes": 118980
+    },
+    {
+      "id": "photo-formats-wikinews-broadcast-studio",
+      "source": "assets/media/photos/photo-formats-wikinews-broadcast-studio.jpg",
+      "source_bytes": 275077,
+      "webp": 135692,
+      "webp_count": 3,
+      "og_bytes": 107175
+    },
+    {
+      "id": "photo-formats-wset-tv-studios",
+      "source": "assets/media/photos/photo-formats-wset-tv-studios.jpg",
+      "source_bytes": 324921,
+      "webp": 225112,
+      "webp_count": 3,
+      "og_bytes": 119689
+    },
+    {
+      "id": "photo-formats-yakima-capitol-theatre-stage-11-2018",
+      "source": "assets/media/photos/photo-formats-yakima-capitol-theatre-stage-11-2018.jpg",
+      "source_bytes": 305471,
+      "webp": 192108,
+      "webp_count": 3,
+      "og_bytes": 120169
+    },
+    {
+      "id": "photo-main-2026-08-22-letfest-cctv-operators-14",
+      "source": "assets/media/photos/photo-main-2026-08-22-letfest-cctv-operators-14.jpg",
+      "source_bytes": 408378,
+      "webp": 233146,
+      "webp_count": 3,
+      "og_bytes": 107026
+    },
+    {
+      "id": "photo-main-4rk-studio-rocky",
+      "source": "assets/media/photos/photo-main-4rk-studio-rocky.jpg",
+      "source_bytes": 415847,
+      "webp": 269500,
+      "webp_count": 3,
+      "og_bytes": 116461
+    },
+    {
+      "id": "photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-03",
+      "source": "assets/media/photos/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-03.jpg",
+      "source_bytes": 178420,
+      "webp": 99004,
+      "webp_count": 3,
+      "og_bytes": 82497
+    },
+    {
+      "id": "photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-05",
+      "source": "assets/media/photos/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-05.jpg",
+      "source_bytes": 199111,
+      "webp": 93492,
+      "webp_count": 3,
+      "og_bytes": 87521
+    },
+    {
+      "id": "photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10",
+      "source": "assets/media/photos/photo-main-50th-summer-film-school-uhersk-hradi-t-in-2024-10.jpg",
+      "source_bytes": 264919,
+      "webp": 195854,
+      "webp_count": 3,
+      "og_bytes": 120270
+    },
+    {
+      "id": "photo-main-a-behind-the-scene-of-ek-kaktarua-film",
+      "source": "assets/media/photos/photo-main-a-behind-the-scene-of-ek-kaktarua-film.jpg",
+      "source_bytes": 131187,
+      "webp": 120300,
+      "webp_count": 3,
+      "og_bytes": 76670
+    },
+    {
+      "id": "photo-main-aerial-view-of-ramanaidu-studios",
+      "source": "assets/media/photos/photo-main-aerial-view-of-ramanaidu-studios.jpg",
+      "source_bytes": 582904,
+      "webp": 517784,
+      "webp_count": 3,
+      "og_bytes": 160987
+    },
+    {
+      "id": "photo-main-camera-large-studio-camera",
+      "source": "assets/media/photos/photo-main-camera-large-studio-camera.jpg",
+      "source_bytes": 216295,
+      "webp": 96192,
+      "webp_count": 3,
+      "og_bytes": 80482
+    },
+    {
+      "id": "photo-main-chronicles-from-the-siege-film-crew-at-algiers-film",
+      "source": "assets/media/photos/photo-main-chronicles-from-the-siege-film-crew-at-algiers-film.jpg",
+      "source_bytes": 210195,
+      "webp": 127042,
+      "webp_count": 3,
+      "og_bytes": 118057
+    },
+    {
+      "id": "photo-main-chronicles-from-the-siege-film-crew-at-berlin-film-f",
+      "source": "assets/media/photos/photo-main-chronicles-from-the-siege-film-crew-at-berlin-film-f.jpg",
+      "source_bytes": 278419,
+      "webp": 194798,
+      "webp_count": 3,
+      "og_bytes": 110761
+    },
+    {
+      "id": "photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp",
+      "source": "assets/media/photos/photo-main-fabian-hamb-chen-stiftet-objekte-f-r-das-deutsche-sp.jpg",
+      "source_bytes": 255633,
+      "webp": 130738,
+      "webp_count": 3,
+      "og_bytes": 104205
+    },
+    {
+      "id": "photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t",
+      "source": "assets/media/photos/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t.jpg",
+      "source_bytes": 614431,
+      "webp": 499720,
+      "webp_count": 3,
+      "og_bytes": 141293
+    },
+    {
+      "id": "photo-main-filmmaking-kit",
+      "source": "assets/media/photos/photo-main-filmmaking-kit.jpg",
+      "source_bytes": 408085,
+      "webp": 279888,
+      "webp_count": 3,
+      "og_bytes": 112241
+    },
+    {
+      "id": "photo-main-francetv-stade-de-france-xl-sport",
+      "source": "assets/media/photos/photo-main-francetv-stade-de-france-xl-sport.jpg",
+      "source_bytes": 280715,
+      "webp": 193172,
+      "webp_count": 3,
+      "og_bytes": 117361
+    },
+    {
+      "id": "photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic",
+      "source": "assets/media/photos/photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic.jpg",
+      "source_bytes": 496838,
+      "webp": 411508,
+      "webp_count": 3,
+      "og_bytes": 127507
+    },
+    {
+      "id": "photo-main-israeli-educational-television-a-studio",
+      "source": "assets/media/photos/photo-main-israeli-educational-television-a-studio.jpg",
+      "source_bytes": 431064,
+      "webp": 302578,
+      "webp_count": 3,
+      "og_bytes": 119376
+    },
+    {
+      "id": "photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an",
+      "source": "assets/media/photos/photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an.jpg",
+      "source_bytes": 48535,
+      "webp": 31418,
+      "webp_count": 3,
+      "og_bytes": 29557
+    },
+    {
+      "id": "photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra",
+      "source": "assets/media/photos/photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra.jpg",
+      "source_bytes": 736361,
+      "webp": 645232,
+      "webp_count": 3,
+      "og_bytes": 164055
+    },
+    {
+      "id": "photo-main-madion-video-production-company-sun-prairie-wisconsi",
+      "source": "assets/media/photos/photo-main-madion-video-production-company-sun-prairie-wisconsi.jpg",
+      "source_bytes": 323905,
+      "webp": 249560,
+      "webp_count": 3,
+      "og_bytes": 121297
+    },
+    {
+      "id": "photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom",
+      "source": "assets/media/photos/photo-main-making-off-d-un-court-m-trage-des-studios-mk-kingdom.jpg",
+      "source_bytes": 350417,
+      "webp": 267632,
+      "webp_count": 3,
+      "og_bytes": 110480
+    },
+    {
+      "id": "photo-main-movie-making-on-the-way-to-fort-resolution-183407724",
+      "source": "assets/media/photos/photo-main-movie-making-on-the-way-to-fort-resolution-183407724.jpg",
+      "source_bytes": 381899,
+      "webp": 349376,
+      "webp_count": 3,
+      "og_bytes": 120163
+    },
+    {
+      "id": "photo-main-prawo-agaty-filmmaking-in-gda-sk-2",
+      "source": "assets/media/photos/photo-main-prawo-agaty-filmmaking-in-gda-sk-2.jpg",
+      "source_bytes": 533339,
+      "webp": 446338,
+      "webp_count": 3,
+      "og_bytes": 138133
+    },
+    {
+      "id": "photo-main-reality-fairytale-of-the-horse-and-the-deer-camera-o",
+      "source": "assets/media/photos/photo-main-reality-fairytale-of-the-horse-and-the-deer-camera-o.jpg",
+      "source_bytes": 174304,
+      "webp": 105712,
+      "webp_count": 3,
+      "og_bytes": 90081
+    },
+    {
+      "id": "photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874",
+      "source": "assets/media/photos/photo-main-savoy-cinema-in-worksop-geograph-org-uk-7048874.jpg",
+      "source_bytes": 472761,
+      "webp": 335854,
+      "webp_count": 3,
+      "og_bytes": 115114
+    },
+    {
+      "id": "photo-main-sony-bve-600-umatic-edit-controller-45807889494",
+      "source": "assets/media/photos/photo-main-sony-bve-600-umatic-edit-controller-45807889494.jpg",
+      "source_bytes": 214498,
+      "webp": 106048,
+      "webp_count": 3,
+      "og_bytes": 95482
+    },
+    {
+      "id": "photo-main-studio-c-ardent-studios-cropped",
+      "source": "assets/media/photos/photo-main-studio-c-ardent-studios-cropped.jpg",
+      "source_bytes": 326055,
+      "webp": 205686,
+      "webp_count": 3,
+      "og_bytes": 118503
+    },
+    {
+      "id": "photo-main-summer-film-school-2025-01",
+      "source": "assets/media/photos/photo-main-summer-film-school-2025-01.jpg",
+      "source_bytes": 222379,
+      "webp": 68222,
+      "webp_count": 3,
+      "og_bytes": 79440
+    },
+    {
+      "id": "photo-main-summer-film-school-2025-04",
+      "source": "assets/media/photos/photo-main-summer-film-school-2025-04.jpg",
+      "source_bytes": 277760,
+      "webp": 102226,
+      "webp_count": 3,
+      "og_bytes": 102868
+    },
+    {
+      "id": "photo-main-summer-film-school-2025-07",
+      "source": "assets/media/photos/photo-main-summer-film-school-2025-07.jpg",
+      "source_bytes": 211057,
+      "webp": 116348,
+      "webp_count": 3,
+      "og_bytes": 93562
+    },
+    {
+      "id": "photo-main-summer-film-school-2025-13",
+      "source": "assets/media/photos/photo-main-summer-film-school-2025-13.jpg",
+      "source_bytes": 180909,
+      "webp": 116224,
+      "webp_count": 3,
+      "og_bytes": 81134
+    },
+    {
+      "id": "photo-main-summer-film-school-2025-17",
+      "source": "assets/media/photos/photo-main-summer-film-school-2025-17.jpg",
+      "source_bytes": 172391,
+      "webp": 87624,
+      "webp_count": 3,
+      "og_bytes": 77968
+    },
+    {
+      "id": "photo-main-summer-film-school-2025-23",
+      "source": "assets/media/photos/photo-main-summer-film-school-2025-23.jpg",
+      "source_bytes": 235625,
+      "webp": 127738,
+      "webp_count": 3,
+      "og_bytes": 91281
+    },
+    {
+      "id": "photo-main-summer-film-school-2025-29",
+      "source": "assets/media/photos/photo-main-summer-film-school-2025-29.jpg",
+      "source_bytes": 474058,
+      "webp": 331748,
+      "webp_count": 3,
+      "og_bytes": 117652
+    },
+    {
+      "id": "photo-main-summer-film-school-2025-30",
+      "source": "assets/media/photos/photo-main-summer-film-school-2025-30.jpg",
+      "source_bytes": 200503,
+      "webp": 97590,
+      "webp_count": 3,
+      "og_bytes": 86403
+    },
+    {
+      "id": "photo-main-video-camera-microphone",
+      "source": "assets/media/photos/photo-main-video-camera-microphone.jpg",
+      "source_bytes": 262765,
+      "webp": 105282,
+      "webp_count": 3,
+      "og_bytes": 98942
+    },
+    {
+      "id": "photo-main-video-production-class-50549399873",
+      "source": "assets/media/photos/photo-main-video-production-class-50549399873.jpg",
+      "source_bytes": 285761,
+      "webp": 180070,
+      "webp_count": 3,
+      "og_bytes": 115035
+    },
+    {
+      "id": "photo-main-video-production-class-50551734163",
+      "source": "assets/media/photos/photo-main-video-production-class-50551734163.jpg",
+      "source_bytes": 239739,
+      "webp": 134044,
+      "webp_count": 3,
+      "og_bytes": 106693
+    },
+    {
+      "id": "photo-main-vienna-2013-11-21-porgy-bess-rau-sound-recording-002",
+      "source": "assets/media/photos/photo-main-vienna-2013-11-21-porgy-bess-rau-sound-recording-002.jpg",
+      "source_bytes": 481420,
+      "webp": 307398,
+      "webp_count": 3,
+      "og_bytes": 115376
+    },
+    {
+      "id": "photo-main-warner-bros-television-studios-headquarters",
+      "source": "assets/media/photos/photo-main-warner-bros-television-studios-headquarters.jpg",
+      "source_bytes": 619374,
+      "webp": 514982,
+      "webp_count": 3,
+      "og_bytes": 151548
+    },
+    {
+      "id": "photo-main-wow-video-production-work-experience-student-london",
+      "source": "assets/media/photos/photo-main-wow-video-production-work-experience-student-london.jpg",
+      "source_bytes": 226449,
+      "webp": 158238,
+      "webp_count": 3,
+      "og_bytes": 113720
+    },
+    {
+      "id": "photo-post-02-sylejmani-jetullah-socexpressionism-1",
+      "source": "assets/media/photos/photo-post-02-sylejmani-jetullah-socexpressionism-1.jpg",
+      "source_bytes": 304660,
+      "webp": 211782,
+      "webp_count": 3,
+      "og_bytes": 121551
+    },
+    {
+      "id": "photo-post-35mm-film-on-edit",
+      "source": "assets/media/photos/photo-post-35mm-film-on-edit.jpg",
+      "source_bytes": 262522,
+      "webp": 161130,
+      "webp_count": 3,
+      "og_bytes": 105522
+    },
+    {
+      "id": "photo-post-a-cinematic-rose-in-two-strip-technicolor-letterboxi",
+      "source": "assets/media/photos/photo-post-a-cinematic-rose-in-two-strip-technicolor-letterboxi.jpg",
+      "source_bytes": 359428,
+      "webp": 221224,
+      "webp_count": 3,
+      "og_bytes": 115884
+    },
+    {
+      "id": "photo-post-a-fabulous-birthday-23491654620",
+      "source": "assets/media/photos/photo-post-a-fabulous-birthday-23491654620.jpg",
+      "source_bytes": 465512,
+      "webp": 325236,
+      "webp_count": 3,
+      "og_bytes": 111368
+    },
+    {
+      "id": "photo-post-a-studio-camera-g-rlitz-germany-1930-s-02",
+      "source": "assets/media/photos/photo-post-a-studio-camera-g-rlitz-germany-1930-s-02.jpg",
+      "source_bytes": 329677,
+      "webp": 154586,
+      "webp_count": 3,
+      "og_bytes": 109748
+    },
+    {
+      "id": "photo-post-a-time-for-experimentation-38896311835",
+      "source": "assets/media/photos/photo-post-a-time-for-experimentation-38896311835.jpg",
+      "source_bytes": 206486,
+      "webp": 134140,
+      "webp_count": 3,
+      "og_bytes": 96970
+    },
+    {
+      "id": "photo-post-audiovisualstudio",
+      "source": "assets/media/photos/photo-post-audiovisualstudio.jpg",
+      "source_bytes": 255792,
+      "webp": 138538,
+      "webp_count": 3,
+      "og_bytes": 99467
+    },
+    {
+      "id": "photo-post-before-and-after-image-of-photo-editing-on-three-per",
+      "source": "assets/media/photos/photo-post-before-and-after-image-of-photo-editing-on-three-per.jpg",
+      "source_bytes": 470163,
+      "webp": 306042,
+      "webp_count": 3,
+      "og_bytes": 118872
+    },
+    {
+      "id": "photo-post-bikram-sikhar-roy-during-obhyesh-dubbing",
+      "source": "assets/media/photos/photo-post-bikram-sikhar-roy-during-obhyesh-dubbing.jpg",
+      "source_bytes": 138932,
+      "webp": 76008,
+      "webp_count": 3,
+      "og_bytes": 71012
+    },
+    {
+      "id": "photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem",
+      "source": "assets/media/photos/photo-post-bitwig3-2-1-arranger-devices-screen-sample-magic-dem.jpg",
+      "source_bytes": 256814,
+      "webp": 167348,
+      "webp_count": 3,
+      "og_bytes": 122654
+    },
+    {
+      "id": "photo-post-blue-yeti-nano-microphone-2",
+      "source": "assets/media/photos/photo-post-blue-yeti-nano-microphone-2.jpg",
+      "source_bytes": 115120,
+      "webp": 52366,
+      "webp_count": 3,
+      "og_bytes": 59872
+    },
+    {
+      "id": "photo-post-blue-yeti-nano-microphone-5",
+      "source": "assets/media/photos/photo-post-blue-yeti-nano-microphone-5.jpg",
+      "source_bytes": 125159,
+      "webp": 51246,
+      "webp_count": 3,
+      "og_bytes": 65500
+    },
+    {
+      "id": "photo-post-body-camera-police-body-camera-bodyworn-794101",
+      "source": "assets/media/photos/photo-post-body-camera-police-body-camera-bodyworn-794101.jpg",
+      "source_bytes": 170803,
+      "webp": 68634,
+      "webp_count": 3,
+      "og_bytes": 69949
+    },
+    {
+      "id": "photo-post-brian-tetsuro-ivie-and-christian-schultz",
+      "source": "assets/media/photos/photo-post-brian-tetsuro-ivie-and-christian-schultz.jpg",
+      "source_bytes": 320492,
+      "webp": 152194,
+      "webp_count": 3,
+      "og_bytes": 113188
+    },
+    {
+      "id": "photo-post-byu-football-camera-operators-32878966678",
+      "source": "assets/media/photos/photo-post-byu-football-camera-operators-32878966678.jpg",
+      "source_bytes": 494772,
+      "webp": 378716,
+      "webp_count": 3,
+      "og_bytes": 127817
+    },
+    {
+      "id": "photo-post-cast-and-crew-of-undertone-at-sundance-film-festival",
+      "source": "assets/media/photos/photo-post-cast-and-crew-of-undertone-at-sundance-film-festival.jpg",
+      "source_bytes": 331804,
+      "webp": 221544,
+      "webp_count": 3,
+      "og_bytes": 116062
+    },
+    {
+      "id": "photo-post-ce18-awards-ceremony-alexander-fischbacher-managing",
+      "source": "assets/media/photos/photo-post-ce18-awards-ceremony-alexander-fischbacher-managing.jpg",
+      "source_bytes": 264057,
+      "webp": 113812,
+      "webp_count": 3,
+      "og_bytes": 102649
+    },
+    {
+      "id": "photo-post-chronicles-from-the-siege-film-crew-at-algiers-film",
+      "source": "assets/media/photos/photo-post-chronicles-from-the-siege-film-crew-at-algiers-film.jpg",
+      "source_bytes": 163490,
+      "webp": 72796,
+      "webp_count": 3,
+      "og_bytes": 77271
+    },
+    {
+      "id": "photo-post-cinelab-mixing-theater",
+      "source": "assets/media/photos/photo-post-cinelab-mixing-theater.jpg",
+      "source_bytes": 138934,
+      "webp": 81566,
+      "webp_count": 3,
+      "og_bytes": 92077
+    },
+    {
+      "id": "photo-post-cmx-img-9561",
+      "source": "assets/media/photos/photo-post-cmx-img-9561.jpg",
+      "source_bytes": 275980,
+      "webp": 141118,
+      "webp_count": 3,
+      "og_bytes": 76103
+    },
+    {
+      "id": "photo-post-color-grading-on-tortuga-verde-chelonia-mydas-san-pe",
+      "source": "assets/media/photos/photo-post-color-grading-on-tortuga-verde-chelonia-mydas-san-pe.jpg",
+      "source_bytes": 228725,
+      "webp": 144936,
+      "webp_count": 3,
+      "og_bytes": 105031
+    },
+    {
+      "id": "photo-post-david-de-mata-en-el-estudio",
+      "source": "assets/media/photos/photo-post-david-de-mata-en-el-estudio.jpg",
+      "source_bytes": 277052,
+      "webp": 171646,
+      "webp_count": 3,
+      "og_bytes": 110446
+    },
+    {
+      "id": "photo-post-editing-skyphone-retreat-hotell-hildur-ever-d-sweden",
+      "source": "assets/media/photos/photo-post-editing-skyphone-retreat-hotell-hildur-ever-d-sweden.jpg",
+      "source_bytes": 259923,
+      "webp": 175726,
+      "webp_count": 3,
+      "og_bytes": 105261
+    },
+    {
+      "id": "photo-post-elephants-dream-s7-both",
+      "source": "assets/media/photos/photo-post-elephants-dream-s7-both.jpg",
+      "source_bytes": 231515,
+      "webp": 127094,
+      "webp_count": 3,
+      "og_bytes": 109971
+    },
+    {
+      "id": "photo-post-erupcja-cast-and-crew-at-the-2025-toronto-internatio",
+      "source": "assets/media/photos/photo-post-erupcja-cast-and-crew-at-the-2025-toronto-internatio.jpg",
+      "source_bytes": 369127,
+      "webp": 229902,
+      "webp_count": 3,
+      "og_bytes": 113351
+    },
+    {
+      "id": "photo-post-film-editing-table-5201101743",
+      "source": "assets/media/photos/photo-post-film-editing-table-5201101743.jpg",
+      "source_bytes": 322673,
+      "webp": 150240,
+      "webp_count": 3,
+      "og_bytes": 120809
+    },
+    {
+      "id": "photo-post-film-editing-workstation",
+      "source": "assets/media/photos/photo-post-film-editing-workstation.jpg",
+      "source_bytes": 235383,
+      "webp": 97190,
+      "webp_count": 3,
+      "og_bytes": 79767
+    },
+    {
+      "id": "photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb",
+      "source": "assets/media/photos/photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb.jpg",
+      "source_bytes": 157926,
+      "webp": 102508,
+      "webp_count": 3,
+      "og_bytes": 83652
+    },
+    {
+      "id": "photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de",
+      "source": "assets/media/photos/photo-post-front-side-and-rear-side-of-hi-fi-audio-amplifier-de.jpg",
+      "source_bytes": 300454,
+      "webp": 160700,
+      "webp_count": 3,
+      "og_bytes": 117836
+    },
+    {
+      "id": "photo-post-fukushima-central-television-studio-201504",
+      "source": "assets/media/photos/photo-post-fukushima-central-television-studio-201504.jpg",
+      "source_bytes": 420386,
+      "webp": 313574,
+      "webp_count": 3,
+      "og_bytes": 122073
+    },
+    {
+      "id": "photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6",
+      "source": "assets/media/photos/photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6.jpg",
+      "source_bytes": 401024,
+      "webp": 215976,
+      "webp_count": 3,
+      "og_bytes": 119234
+    },
+    {
+      "id": "photo-post-grading-and-packing-onions-rice-county1a34435v",
+      "source": "assets/media/photos/photo-post-grading-and-packing-onions-rice-county1a34435v.jpg",
+      "source_bytes": 324715,
+      "webp": 198500,
+      "webp_count": 3,
+      "og_bytes": 119285
+    },
+    {
+      "id": "photo-post-indomix-sound-engineer",
+      "source": "assets/media/photos/photo-post-indomix-sound-engineer.jpg",
+      "source_bytes": 283547,
+      "webp": 182944,
+      "webp_count": 3,
+      "og_bytes": 117013
+    },
+    {
+      "id": "photo-post-kaliprasad-raji",
+      "source": "assets/media/photos/photo-post-kaliprasad-raji.jpg",
+      "source_bytes": 221075,
+      "webp": 117606,
+      "webp_count": 3,
+      "og_bytes": 109248
+    },
+    {
+      "id": "photo-post-kexp-studio-03-video-editing-room",
+      "source": "assets/media/photos/photo-post-kexp-studio-03-video-editing-room.jpg",
+      "source_bytes": 201542,
+      "webp": 67496,
+      "webp_count": 3,
+      "og_bytes": 76973
+    },
+    {
+      "id": "photo-post-linear-video-editing-console",
+      "source": "assets/media/photos/photo-post-linear-video-editing-console.jpg",
+      "source_bytes": 140414,
+      "webp": 89840,
+      "webp_count": 3,
+      "og_bytes": 91805
+    },
+    {
+      "id": "photo-post-lrt-broadcast-museum",
+      "source": "assets/media/photos/photo-post-lrt-broadcast-museum.jpg",
+      "source_bytes": 203727,
+      "webp": 93294,
+      "webp_count": 3,
+      "og_bytes": 85078
+    },
+    {
+      "id": "photo-post-me-in-the-coach-house-studio-control-room-5371950661",
+      "source": "assets/media/photos/photo-post-me-in-the-coach-house-studio-control-room-5371950661.jpg",
+      "source_bytes": 388189,
+      "webp": 252210,
+      "webp_count": 3,
+      "og_bytes": 114046
+    },
+    {
+      "id": "photo-post-meeting-of-the-mind-script-open",
+      "source": "assets/media/photos/photo-post-meeting-of-the-mind-script-open.jpg",
+      "source_bytes": 169995,
+      "webp": 70946,
+      "webp_count": 3,
+      "og_bytes": 70040
+    },
+    {
+      "id": "photo-post-oldanimationbuilding",
+      "source": "assets/media/photos/photo-post-oldanimationbuilding.jpg",
+      "source_bytes": 550278,
+      "webp": 444378,
+      "webp_count": 3,
+      "og_bytes": 143170
+    },
+    {
+      "id": "photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited",
+      "source": "assets/media/photos/photo-post-panasonic-hdd-and-dvd-video-recorder-dmr-eh56-edited.jpg",
+      "source_bytes": 176544,
+      "webp": 73760,
+      "webp_count": 3,
+      "og_bytes": 98547
+    },
+    {
+      "id": "photo-post-paraglider-near-nebelhorn-lightroom-edit",
+      "source": "assets/media/photos/photo-post-paraglider-near-nebelhorn-lightroom-edit.jpg",
+      "source_bytes": 283629,
+      "webp": 201026,
+      "webp_count": 3,
+      "og_bytes": 110761
+    },
+    {
+      "id": "photo-post-photo-three-female-technicians-at-editing-tables-wor",
+      "source": "assets/media/photos/photo-post-photo-three-female-technicians-at-editing-tables-wor.jpg",
+      "source_bytes": 208556,
+      "webp": 74702,
+      "webp_count": 3,
+      "og_bytes": 76580
+    },
+    {
+      "id": "photo-post-photographer-and-video-shooter-at-work",
+      "source": "assets/media/photos/photo-post-photographer-and-video-shooter-at-work.jpg",
+      "source_bytes": 311255,
+      "webp": 213574,
+      "webp_count": 3,
+      "og_bytes": 111819
+    },
+    {
+      "id": "photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2",
+      "source": "assets/media/photos/photo-post-photosel-ls21e52-softbox-studio-lighting-kit-2.jpg",
+      "source_bytes": 240605,
+      "webp": 129512,
+      "webp_count": 3,
+      "og_bytes": 100428
+    },
+    {
+      "id": "photo-post-production-studio-4038854593",
+      "source": "assets/media/photos/photo-post-production-studio-4038854593.jpg",
+      "source_bytes": 189663,
+      "webp": 83110,
+      "webp_count": 3,
+      "og_bytes": 67905
+    },
+    {
+      "id": "photo-post-recording-sound-am-1965-78-20-3",
+      "source": "assets/media/photos/photo-post-recording-sound-am-1965-78-20-3.jpg",
+      "source_bytes": 93203,
+      "webp": 39156,
+      "webp_count": 3,
+      "og_bytes": 41423
+    },
+    {
+      "id": "photo-post-recording-sound-am-1965-78-20-6",
+      "source": "assets/media/photos/photo-post-recording-sound-am-1965-78-20-6.jpg",
+      "source_bytes": 114418,
+      "webp": 46810,
+      "webp_count": 3,
+      "og_bytes": 49070
+    },
+    {
+      "id": "photo-post-resolution-hire-production-equipment-rental-agency-q",
+      "source": "assets/media/photos/photo-post-resolution-hire-production-equipment-rental-agency-q.jpg",
+      "source_bytes": 151819,
+      "webp": 101608,
+      "webp_count": 3,
+      "og_bytes": 81725
+    },
+    {
+      "id": "photo-post-resolution-hire-production-equipment-rental-agency-q-2",
+      "source": "assets/media/photos/photo-post-resolution-hire-production-equipment-rental-agency-q-2.jpg",
+      "source_bytes": 197314,
+      "webp": 196374,
+      "webp_count": 3,
+      "og_bytes": 107374
+    },
+    {
+      "id": "photo-post-sdi-in",
+      "source": "assets/media/photos/photo-post-sdi-in.jpg",
+      "source_bytes": 235495,
+      "webp": 143430,
+      "webp_count": 3,
+      "og_bytes": 101042
+    },
+    {
+      "id": "photo-post-seihav-arriving-storeb-03-color-grade",
+      "source": "assets/media/photos/photo-post-seihav-arriving-storeb-03-color-grade.jpg",
+      "source_bytes": 595192,
+      "webp": 517144,
+      "webp_count": 3,
+      "og_bytes": 150493
+    },
+    {
+      "id": "photo-post-sound-engineer-41645836885",
+      "source": "assets/media/photos/photo-post-sound-engineer-41645836885.jpg",
+      "source_bytes": 310818,
+      "webp": 222528,
+      "webp_count": 3,
+      "og_bytes": 119611
+    },
+    {
+      "id": "photo-post-sound-studio-n-march-2004",
+      "source": "assets/media/photos/photo-post-sound-studio-n-march-2004.jpg",
+      "source_bytes": 259294,
+      "webp": 153214,
+      "webp_count": 3,
+      "og_bytes": 110265
+    },
+    {
+      "id": "photo-post-splice-vision-3",
+      "source": "assets/media/photos/photo-post-splice-vision-3.jpg",
+      "source_bytes": 263486,
+      "webp": 111720,
+      "webp_count": 3,
+      "og_bytes": 87345
+    },
+    {
+      "id": "photo-post-splice-vision-6",
+      "source": "assets/media/photos/photo-post-splice-vision-6.jpg",
+      "source_bytes": 319403,
+      "webp": 148042,
+      "webp_count": 3,
+      "og_bytes": 109384
+    },
+    {
+      "id": "photo-post-spring-autumn-bronze-lidded-tripod-ding",
+      "source": "assets/media/photos/photo-post-spring-autumn-bronze-lidded-tripod-ding.jpg",
+      "source_bytes": 215562,
+      "webp": 88256,
+      "webp_count": 3,
+      "og_bytes": 88023
+    },
+    {
+      "id": "photo-post-syrup-grades-large",
+      "source": "assets/media/photos/photo-post-syrup-grades-large.jpg",
+      "source_bytes": 261253,
+      "webp": 133908,
+      "webp_count": 3,
+      "og_bytes": 105647
+    },
+    {
+      "id": "photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos",
+      "source": "assets/media/photos/photo-post-tamvision-s-camera-operators-tuomo-kurikka-lasse-kos.jpg",
+      "source_bytes": 350119,
+      "webp": 238286,
+      "webp_count": 3,
+      "og_bytes": 111653
+    },
+    {
+      "id": "photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1",
+      "source": "assets/media/photos/photo-post-television-video-editor-dpla-040c895c408dc81a968ddc1.jpg",
+      "source_bytes": 402780,
+      "webp": 300168,
+      "webp_count": 3,
+      "og_bytes": 118258
+    },
+    {
+      "id": "photo-post-the-built-in-flash-of-a-slr-camera-pentax-mz-30-firi",
+      "source": "assets/media/photos/photo-post-the-built-in-flash-of-a-slr-camera-pentax-mz-30-firi.jpg",
+      "source_bytes": 91724,
+      "webp": 37490,
+      "webp_count": 3,
+      "og_bytes": 39488
+    },
+    {
+      "id": "photo-post-tom-at-desk",
+      "source": "assets/media/photos/photo-post-tom-at-desk.jpg",
+      "source_bytes": 202003,
+      "webp": 110306,
+      "webp_count": 3,
+      "og_bytes": 90793
+    },
+    {
+      "id": "photo-post-video-editing-machine-of-padmashree-dr-robin-banerje",
+      "source": "assets/media/photos/photo-post-video-editing-machine-of-padmashree-dr-robin-banerje.jpg",
+      "source_bytes": 184450,
+      "webp": 93906,
+      "webp_count": 3,
+      "og_bytes": 77276
+    },
+    {
+      "id": "photo-post-video-editor-workshop-c-base-berlin",
+      "source": "assets/media/photos/photo-post-video-editor-workshop-c-base-berlin.jpg",
+      "source_bytes": 431921,
+      "webp": 250918,
+      "webp_count": 3,
+      "og_bytes": 121019
+    },
+    {
+      "id": "photo-post-video-production-workers-in-studio-studying-bank-of",
+      "source": "assets/media/photos/photo-post-video-production-workers-in-studio-studying-bank-of.jpg",
+      "source_bytes": 394207,
+      "webp": 226394,
+      "webp_count": 3,
+      "og_bytes": 119359
+    },
+    {
+      "id": "photo-post-video-shooter-at-work",
+      "source": "assets/media/photos/photo-post-video-shooter-at-work.jpg",
+      "source_bytes": 318239,
+      "webp": 227602,
+      "webp_count": 3,
+      "og_bytes": 122477
+    },
+    {
+      "id": "photo-post-vsdc-video-cropping",
+      "source": "assets/media/photos/photo-post-vsdc-video-cropping.jpg",
+      "source_bytes": 252118,
+      "webp": 171074,
+      "webp_count": 3,
+      "og_bytes": 115363
+    },
+    {
+      "id": "photo-post-wwoz-broadcast-board-21-oct-2019",
+      "source": "assets/media/photos/photo-post-wwoz-broadcast-board-21-oct-2019.jpg",
+      "source_bytes": 326845,
+      "webp": 163886,
+      "webp_count": 3,
+      "og_bytes": 113686
+    },
+    {
+      "id": "photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134",
+      "source": "assets/media/photos/photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134.jpg",
+      "source_bytes": 231458,
+      "webp": 191342,
+      "webp_count": 3,
+      "og_bytes": 105648
+    },
+    {
+      "id": "photo-post-youth-conservation-corps-editing-videos-35797798654",
+      "source": "assets/media/photos/photo-post-youth-conservation-corps-editing-videos-35797798654.jpg",
+      "source_bytes": 258114,
+      "webp": 149728,
+      "webp_count": 3,
+      "og_bytes": 110188
+    },
+    {
+      "id": "photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2",
+      "source": "assets/media/photos/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2.jpg",
+      "source_bytes": 490790,
+      "webp": 457008,
+      "webp_count": 3,
+      "og_bytes": 142477
+    },
+    {
+      "id": "photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h",
+      "source": "assets/media/photos/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-dieter-h.jpg",
+      "source_bytes": 487366,
+      "webp": 328402,
+      "webp_count": 3,
+      "og_bytes": 107595
+    },
+    {
+      "id": "photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888",
+      "source": "assets/media/photos/photo-shoot-3rd-mlg-1st-maw-conduct-exercise-lighting-dragon-888.jpg",
+      "source_bytes": 279491,
+      "webp": 142528,
+      "webp_count": 3,
+      "og_bytes": 109949
+    },
+    {
+      "id": "photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor",
+      "source": "assets/media/photos/photo-shoot-52nd-ces-conducts-large-scale-runway-lighting-restor.jpg",
+      "source_bytes": 221211,
+      "webp": 143154,
+      "webp_count": 3,
+      "og_bytes": 107051
+    },
+    {
+      "id": "photo-shoot-a-modern-control-booth-or-tech-booth-for-lighting-an",
+      "source": "assets/media/photos/photo-shoot-a-modern-control-booth-or-tech-booth-for-lighting-an.jpg",
+      "source_bytes": 294877,
+      "webp": 205206,
+      "webp_count": 3,
+      "og_bytes": 116902
+    },
+    {
+      "id": "photo-shoot-abc-crane-paleo02",
+      "source": "assets/media/photos/photo-shoot-abc-crane-paleo02.jpg",
+      "source_bytes": 322552,
+      "webp": 240392,
+      "webp_count": 3,
+      "og_bytes": 117887
+    },
+    {
+      "id": "photo-shoot-aline-juliet-camera-assistant-26351220135",
+      "source": "assets/media/photos/photo-shoot-aline-juliet-camera-assistant-26351220135.jpg",
+      "source_bytes": 481826,
+      "webp": 240568,
+      "webp_count": 3,
+      "og_bytes": 102418
+    },
+    {
+      "id": "photo-shoot-ariyippu-film-crew-at-iffk",
+      "source": "assets/media/photos/photo-shoot-ariyippu-film-crew-at-iffk.jpg",
+      "source_bytes": 150629,
+      "webp": 99996,
+      "webp_count": 3,
+      "og_bytes": 69303
+    },
+    {
+      "id": "photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick",
+      "source": "assets/media/photos/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick.jpg",
+      "source_bytes": 516929,
+      "webp": 402582,
+      "webp_count": 3,
+      "og_bytes": 117882
+    },
+    {
+      "id": "photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01",
+      "source": "assets/media/photos/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01.jpg",
+      "source_bytes": 495858,
+      "webp": 368340,
+      "webp_count": 3,
+      "og_bytes": 129234
+    },
+    {
+      "id": "photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02",
+      "source": "assets/media/photos/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-02.jpg",
+      "source_bytes": 478151,
+      "webp": 341888,
+      "webp_count": 3,
+      "og_bytes": 115382
+    },
+    {
+      "id": "photo-shoot-barrandov-studio-atelier-2",
+      "source": "assets/media/photos/photo-shoot-barrandov-studio-atelier-2.jpg",
+      "source_bytes": 525545,
+      "webp": 404842,
+      "webp_count": 3,
+      "og_bytes": 134763
+    },
+    {
+      "id": "photo-shoot-barrandov-studio-cargo-entrance",
+      "source": "assets/media/photos/photo-shoot-barrandov-studio-cargo-entrance.jpg",
+      "source_bytes": 451811,
+      "webp": 333022,
+      "webp_count": 3,
+      "og_bytes": 121803
+    },
+    {
+      "id": "photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a",
+      "source": "assets/media/photos/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-a.jpg",
+      "source_bytes": 343224,
+      "webp": 242740,
+      "webp_count": 3,
+      "og_bytes": 121357
+    },
+    {
+      "id": "photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-b",
+      "source": "assets/media/photos/photo-shoot-barrandov-studios-prag-haupteinfahrt-m-rz-2022-b.jpg",
+      "source_bytes": 404536,
+      "webp": 275922,
+      "webp_count": 3,
+      "og_bytes": 118350
+    },
+    {
+      "id": "photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2",
+      "source": "assets/media/photos/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2.jpg",
+      "source_bytes": 948269,
+      "webp": 866756,
+      "webp_count": 3,
+      "og_bytes": 211427
+    },
+    {
+      "id": "photo-shoot-barrandov-studios-prag-mittelalterau-enkulisse-m-rz",
+      "source": "assets/media/photos/photo-shoot-barrandov-studios-prag-mittelalterau-enkulisse-m-rz.jpg",
+      "source_bytes": 525437,
+      "webp": 428740,
+      "webp_count": 3,
+      "og_bytes": 149073
+    },
+    {
+      "id": "photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten",
+      "source": "assets/media/photos/photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten.jpg",
+      "source_bytes": 616419,
+      "webp": 504788,
+      "webp_count": 3,
+      "og_bytes": 128506
+    },
+    {
+      "id": "photo-shoot-barrandovstudio-medieval-town1",
+      "source": "assets/media/photos/photo-shoot-barrandovstudio-medieval-town1.jpg",
+      "source_bytes": 405751,
+      "webp": 273378,
+      "webp_count": 3,
+      "og_bytes": 111896
+    },
+    {
+      "id": "photo-shoot-barrandovstudio-medieval-town4",
+      "source": "assets/media/photos/photo-shoot-barrandovstudio-medieval-town4.jpg",
+      "source_bytes": 599682,
+      "webp": 493620,
+      "webp_count": 3,
+      "og_bytes": 141141
+    },
+    {
+      "id": "photo-shoot-bts-studio",
+      "source": "assets/media/photos/photo-shoot-bts-studio.jpg",
+      "source_bytes": 422016,
+      "webp": 300138,
+      "webp_count": 3,
+      "og_bytes": 119071
+    },
+    {
+      "id": "photo-shoot-camera-at-iris-2-filming",
+      "source": "assets/media/photos/photo-shoot-camera-at-iris-2-filming.jpg",
+      "source_bytes": 172300,
+      "webp": 72294,
+      "webp_count": 3,
+      "og_bytes": 68886
+    },
+    {
+      "id": "photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt",
+      "source": "assets/media/photos/photo-shoot-chronicles-from-the-siege-film-crew-with-tricia-tutt.jpg",
+      "source_bytes": 340805,
+      "webp": 238072,
+      "webp_count": 3,
+      "og_bytes": 116915
+    },
+    {
+      "id": "photo-shoot-cinematography-quarter-2023-07-1689970222",
+      "source": "assets/media/photos/photo-shoot-cinematography-quarter-2023-07-1689970222.jpg",
+      "source_bytes": 727794,
+      "webp": 704336,
+      "webp_count": 3,
+      "og_bytes": 176044
+    },
+    {
+      "id": "photo-shoot-cinematography-quarter-2023-07-1689970685",
+      "source": "assets/media/photos/photo-shoot-cinematography-quarter-2023-07-1689970685.jpg",
+      "source_bytes": 369019,
+      "webp": 297780,
+      "webp_count": 3,
+      "og_bytes": 118351
+    },
+    {
+      "id": "photo-shoot-clapper-bridge-02",
+      "source": "assets/media/photos/photo-shoot-clapper-bridge-02.jpg",
+      "source_bytes": 331432,
+      "webp": 200096,
+      "webp_count": 3,
+      "og_bytes": 120369
+    },
+    {
+      "id": "photo-shoot-clapper-bridge-110",
+      "source": "assets/media/photos/photo-shoot-clapper-bridge-110.jpg",
+      "source_bytes": 416062,
+      "webp": 355636,
+      "webp_count": 3,
+      "og_bytes": 116408
+    },
+    {
+      "id": "photo-shoot-clapper-bridge-graiguenamanagh-january-2024",
+      "source": "assets/media/photos/photo-shoot-clapper-bridge-graiguenamanagh-january-2024.jpg",
+      "source_bytes": 598654,
+      "webp": 567026,
+      "webp_count": 3,
+      "og_bytes": 206961
+    },
+    {
+      "id": "photo-shoot-clapperboard-o2-film-september-2008",
+      "source": "assets/media/photos/photo-shoot-clapperboard-o2-film-september-2008.jpg",
+      "source_bytes": 299574,
+      "webp": 144370,
+      "webp_count": 3,
+      "og_bytes": 119215
+    },
+    {
+      "id": "photo-shoot-cog-wheel-on-a-huge-crane-claw-1",
+      "source": "assets/media/photos/photo-shoot-cog-wheel-on-a-huge-crane-claw-1.jpg",
+      "source_bytes": 552422,
+      "webp": 436588,
+      "webp_count": 3,
+      "og_bytes": 118680
+    },
+    {
+      "id": "photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203",
+      "source": "assets/media/photos/photo-shoot-dao-film-crew-at-berlin-film-festival-2026-p1230203.jpg",
+      "source_bytes": 358429,
+      "webp": 275766,
+      "webp_count": 3,
+      "og_bytes": 120975
+    },
+    {
+      "id": "photo-shoot-deadpool-vancouver-film-set-1",
+      "source": "assets/media/photos/photo-shoot-deadpool-vancouver-film-set-1.jpg",
+      "source_bytes": 220079,
+      "webp": 133472,
+      "webp_count": 3,
+      "og_bytes": 95467
+    },
+    {
+      "id": "photo-shoot-deadpool-vancouver-film-set-12",
+      "source": "assets/media/photos/photo-shoot-deadpool-vancouver-film-set-12.jpg",
+      "source_bytes": 267290,
+      "webp": 178500,
+      "webp_count": 3,
+      "og_bytes": 115142
+    },
+    {
+      "id": "photo-shoot-deadpool-vancouver-film-set-15",
+      "source": "assets/media/photos/photo-shoot-deadpool-vancouver-film-set-15.jpg",
+      "source_bytes": 235496,
+      "webp": 149130,
+      "webp_count": 3,
+      "og_bytes": 96015
+    },
+    {
+      "id": "photo-shoot-deadpool-vancouver-film-set-18",
+      "source": "assets/media/photos/photo-shoot-deadpool-vancouver-film-set-18.jpg",
+      "source_bytes": 199145,
+      "webp": 120372,
+      "webp_count": 3,
+      "og_bytes": 85289
+    },
+    {
+      "id": "photo-shoot-deadpool-vancouver-film-set-4",
+      "source": "assets/media/photos/photo-shoot-deadpool-vancouver-film-set-4.jpg",
+      "source_bytes": 199888,
+      "webp": 117274,
+      "webp_count": 3,
+      "og_bytes": 77598
+    },
+    {
+      "id": "photo-shoot-deadpool-vancouver-film-set-7",
+      "source": "assets/media/photos/photo-shoot-deadpool-vancouver-film-set-7.jpg",
+      "source_bytes": 227972,
+      "webp": 142970,
+      "webp_count": 3,
+      "og_bytes": 98005
+    },
+    {
+      "id": "photo-shoot-dolly-1953-track",
+      "source": "assets/media/photos/photo-shoot-dolly-1953-track.jpg",
+      "source_bytes": 48818,
+      "webp": 32816,
+      "webp_count": 3,
+      "og_bytes": 23026
+    },
+    {
+      "id": "photo-shoot-dolly-1954-path",
+      "source": "assets/media/photos/photo-shoot-dolly-1954-path.jpg",
+      "source_bytes": 59745,
+      "webp": 35636,
+      "webp_count": 3,
+      "og_bytes": 23510
+    },
+    {
+      "id": "photo-shoot-dolly-1996-path",
+      "source": "assets/media/photos/photo-shoot-dolly-1996-path.jpg",
+      "source_bytes": 181149,
+      "webp": 123730,
+      "webp_count": 3,
+      "og_bytes": 80534
+    },
+    {
+      "id": "photo-shoot-dolly-2002-path",
+      "source": "assets/media/photos/photo-shoot-dolly-2002-path.jpg",
+      "source_bytes": 44067,
+      "webp": 27680,
+      "webp_count": 3,
+      "og_bytes": 21012
+    },
+    {
+      "id": "photo-shoot-dolly-2008-path",
+      "source": "assets/media/photos/photo-shoot-dolly-2008-path.jpg",
+      "source_bytes": 232655,
+      "webp": 162110,
+      "webp_count": 3,
+      "og_bytes": 105370
+    },
+    {
+      "id": "photo-shoot-dolly-2020-track",
+      "source": "assets/media/photos/photo-shoot-dolly-2020-track.jpg",
+      "source_bytes": 120836,
+      "webp": 67722,
+      "webp_count": 3,
+      "og_bytes": 52030
+    },
+    {
+      "id": "photo-shoot-dolly-2026-path-full",
+      "source": "assets/media/photos/photo-shoot-dolly-2026-path-full.jpg",
+      "source_bytes": 105168,
+      "webp": 66030,
+      "webp_count": 3,
+      "og_bytes": 46977
+    },
+    {
+      "id": "photo-shoot-dolly-fcm",
+      "source": "assets/media/photos/photo-shoot-dolly-fcm.jpg",
+      "source_bytes": 618011,
+      "webp": 566006,
+      "webp_count": 3,
+      "og_bytes": 133168
+    },
+    {
+      "id": "photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey",
+      "source": "assets/media/photos/photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey.jpg",
+      "source_bytes": 558105,
+      "webp": 448102,
+      "webp_count": 3,
+      "og_bytes": 117820
+    },
+    {
+      "id": "photo-shoot-dust-film-crew-at-berlin-film-festival-2026-p1240299",
+      "source": "assets/media/photos/photo-shoot-dust-film-crew-at-berlin-film-festival-2026-p1240299.jpg",
+      "source_bytes": 375016,
+      "webp": 254012,
+      "webp_count": 3,
+      "og_bytes": 117500
+    },
+    {
+      "id": "photo-shoot-film-director-and-crew",
+      "source": "assets/media/photos/photo-shoot-film-director-and-crew.jpg",
+      "source_bytes": 262610,
+      "webp": 184198,
+      "webp_count": 3,
+      "og_bytes": 114912
+    },
+    {
+      "id": "photo-shoot-film-set-in-moscow-20240618-152950",
+      "source": "assets/media/photos/photo-shoot-film-set-in-moscow-20240618-152950.jpg",
+      "source_bytes": 432594,
+      "webp": 316140,
+      "webp_count": 3,
+      "og_bytes": 115932
+    },
+    {
+      "id": "photo-shoot-film-set-ruins-san-francisco-dr-06-2019-6174",
+      "source": "assets/media/photos/photo-shoot-film-set-ruins-san-francisco-dr-06-2019-6174.jpg",
+      "source_bytes": 364077,
+      "webp": 264396,
+      "webp_count": 3,
+      "og_bytes": 119695
+    },
+    {
+      "id": "photo-shoot-filming-at-round-table-club-building-again-new-orlea",
+      "source": "assets/media/photos/photo-shoot-filming-at-round-table-club-building-again-new-orlea.jpg",
+      "source_bytes": 576027,
+      "webp": 447032,
+      "webp_count": 3,
+      "og_bytes": 125139
+    },
+    {
+      "id": "photo-shoot-filming-at-round-table-club-building-again-new-orlea-2",
+      "source": "assets/media/photos/photo-shoot-filming-at-round-table-club-building-again-new-orlea-2.jpg",
+      "source_bytes": 505586,
+      "webp": 415336,
+      "webp_count": 3,
+      "og_bytes": 138295
+    },
+    {
+      "id": "photo-shoot-gaffer-project-177369245",
+      "source": "assets/media/photos/photo-shoot-gaffer-project-177369245.jpg",
+      "source_bytes": 185981,
+      "webp": 59730,
+      "webp_count": 3,
+      "og_bytes": 62598
+    },
+    {
+      "id": "photo-shoot-green-screen-studio-25113564876",
+      "source": "assets/media/photos/photo-shoot-green-screen-studio-25113564876.jpg",
+      "source_bytes": 268366,
+      "webp": 133724,
+      "webp_count": 3,
+      "og_bytes": 105403
+    },
+    {
+      "id": "photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br",
+      "source": "assets/media/photos/photo-shoot-hogwarts-school-the-making-of-harry-potter-warner-br.jpg",
+      "source_bytes": 350687,
+      "webp": 144542,
+      "webp_count": 3,
+      "og_bytes": 112299
+    },
+    {
+      "id": "photo-shoot-hugo-jaeggi-film-crew-bw",
+      "source": "assets/media/photos/photo-shoot-hugo-jaeggi-film-crew-bw.jpg",
+      "source_bytes": 349855,
+      "webp": 233592,
+      "webp_count": 3,
+      "og_bytes": 108173
+    },
+    {
+      "id": "photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th",
+      "source": "assets/media/photos/photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th.jpg",
+      "source_bytes": 152759,
+      "webp": 83906,
+      "webp_count": 3,
+      "og_bytes": 72197
+    },
+    {
+      "id": "photo-shoot-jan-parti",
+      "source": "assets/media/photos/photo-shoot-jan-parti.jpg",
+      "source_bytes": 381764,
+      "webp": 266926,
+      "webp_count": 3,
+      "og_bytes": 115420
+    },
+    {
+      "id": "photo-shoot-kurtulu-film-crew-at-berlin-film-festival-2026-p1230",
+      "source": "assets/media/photos/photo-shoot-kurtulu-film-crew-at-berlin-film-festival-2026-p1230.jpg",
+      "source_bytes": 249231,
+      "webp": 164090,
+      "webp_count": 3,
+      "og_bytes": 106414
+    },
+    {
+      "id": "photo-shoot-macro-home-studio-img-4432",
+      "source": "assets/media/photos/photo-shoot-macro-home-studio-img-4432.jpg",
+      "source_bytes": 266244,
+      "webp": 138322,
+      "webp_count": 3,
+      "og_bytes": 98702
+    },
+    {
+      "id": "photo-shoot-madame-nobel-film-set-vienna-may-2014-birgit-minichm",
+      "source": "assets/media/photos/photo-shoot-madame-nobel-film-set-vienna-may-2014-birgit-minichm.jpg",
+      "source_bytes": 366313,
+      "webp": 236364,
+      "webp_count": 3,
+      "og_bytes": 119377
+    },
+    {
+      "id": "photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank",
+      "source": "assets/media/photos/photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank.jpg",
+      "source_bytes": 429828,
+      "webp": 224946,
+      "webp_count": 3,
+      "og_bytes": 104657
+    },
+    {
+      "id": "photo-shoot-moscow-film-crew-in-kadashi-08",
+      "source": "assets/media/photos/photo-shoot-moscow-film-crew-in-kadashi-08.jpg",
+      "source_bytes": 487155,
+      "webp": 353460,
+      "webp_count": 3,
+      "og_bytes": 126196
+    },
+    {
+      "id": "photo-shoot-newton-stabilized-camera-head-on-a-technocrane",
+      "source": "assets/media/photos/photo-shoot-newton-stabilized-camera-head-on-a-technocrane.jpg",
+      "source_bytes": 232661,
+      "webp": 107614,
+      "webp_count": 3,
+      "og_bytes": 93712
+    },
+    {
+      "id": "photo-shoot-night-shooting",
+      "source": "assets/media/photos/photo-shoot-night-shooting.jpg",
+      "source_bytes": 143800,
+      "webp": 58410,
+      "webp_count": 3,
+      "og_bytes": 54983
+    },
+    {
+      "id": "photo-shoot-nina-roza-film-crew-at-berlin-film-festival-2026-p12",
+      "source": "assets/media/photos/photo-shoot-nina-roza-film-crew-at-berlin-film-festival-2026-p12.jpg",
+      "source_bytes": 257716,
+      "webp": 195748,
+      "webp_count": 3,
+      "og_bytes": 116189
+    },
+    {
+      "id": "photo-shoot-nrk-camera-rig-2",
+      "source": "assets/media/photos/photo-shoot-nrk-camera-rig-2.jpg",
+      "source_bytes": 382381,
+      "webp": 215484,
+      "webp_count": 3,
+      "og_bytes": 118447
+    },
+    {
+      "id": "photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371",
+      "source": "assets/media/photos/photo-shoot-okinawa-peace-memorial-park-candle-lighting-9785371.jpg",
+      "source_bytes": 285970,
+      "webp": 173596,
+      "webp_count": 3,
+      "og_bytes": 101996
+    },
+    {
+      "id": "photo-shoot-on-location-spring-street-1",
+      "source": "assets/media/photos/photo-shoot-on-location-spring-street-1.jpg",
+      "source_bytes": 393595,
+      "webp": 273562,
+      "webp_count": 3,
+      "og_bytes": 121924
+    },
+    {
+      "id": "photo-shoot-philipp-humm-on-the-last-faust-set",
+      "source": "assets/media/photos/photo-shoot-philipp-humm-on-the-last-faust-set.jpg",
+      "source_bytes": 344757,
+      "webp": 178138,
+      "webp_count": 3,
+      "og_bytes": 119668
+    },
+    {
+      "id": "photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de",
+      "source": "assets/media/photos/photo-shoot-photo-construction-of-wooden-houses-for-la-figlia-de.jpg",
+      "source_bytes": 464507,
+      "webp": 416292,
+      "webp_count": 3,
+      "og_bytes": 113206
+    },
+    {
+      "id": "photo-shoot-photographer-and-assistant-with-a-camera-between-190",
+      "source": "assets/media/photos/photo-shoot-photographer-and-assistant-with-a-camera-between-190.jpg",
+      "source_bytes": 209055,
+      "webp": 146836,
+      "webp_count": 3,
+      "og_bytes": 106515
+    },
+    {
+      "id": "photo-shoot-photographic-studio-unsplash",
+      "source": "assets/media/photos/photo-shoot-photographic-studio-unsplash.jpg",
+      "source_bytes": 158419,
+      "webp": 92054,
+      "webp_count": 3,
+      "og_bytes": 80958
+    },
+    {
+      "id": "photo-shoot-postbridge-clapper-crop",
+      "source": "assets/media/photos/photo-shoot-postbridge-clapper-crop.jpg",
+      "source_bytes": 558280,
+      "webp": 520108,
+      "webp_count": 3,
+      "og_bytes": 181900
+    },
+    {
+      "id": "photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891",
+      "source": "assets/media/photos/photo-shoot-rose-film-crew-at-berlin-film-festival-2026-p1230891.jpg",
+      "source_bytes": 345489,
+      "webp": 259512,
+      "webp_count": 3,
+      "og_bytes": 117893
+    },
+    {
+      "id": "photo-shoot-s-ance-de-projection-cin-ucad-01",
+      "source": "assets/media/photos/photo-shoot-s-ance-de-projection-cin-ucad-01.jpg",
+      "source_bytes": 257488,
+      "webp": 171554,
+      "webp_count": 3,
+      "og_bytes": 113185
+    },
+    {
+      "id": "photo-shoot-salve-studio-1",
+      "source": "assets/media/photos/photo-shoot-salve-studio-1.jpg",
+      "source_bytes": 318305,
+      "webp": 212956,
+      "webp_count": 3,
+      "og_bytes": 116192
+    },
+    {
+      "id": "photo-shoot-shooting-autumn",
+      "source": "assets/media/photos/photo-shoot-shooting-autumn.jpg",
+      "source_bytes": 532754,
+      "webp": 485562,
+      "webp_count": 3,
+      "og_bytes": 125054
+    },
+    {
+      "id": "photo-shoot-solvent-film-shoot-behind-the-scenes-johannes-grenzf",
+      "source": "assets/media/photos/photo-shoot-solvent-film-shoot-behind-the-scenes-johannes-grenzf.jpg",
+      "source_bytes": 371237,
+      "webp": 280062,
+      "webp_count": 3,
+      "og_bytes": 122466
+    },
+    {
+      "id": "photo-shoot-solvent-film-shoot-behind-the-scenes-matthias-ramon",
+      "source": "assets/media/photos/photo-shoot-solvent-film-shoot-behind-the-scenes-matthias-ramon.jpg",
+      "source_bytes": 665063,
+      "webp": 567218,
+      "webp_count": 3,
+      "og_bytes": 145387
+    },
+    {
+      "id": "photo-shoot-studio-lighting-equipment-wmde-img-3220-edit",
+      "source": "assets/media/photos/photo-shoot-studio-lighting-equipment-wmde-img-3220-edit.jpg",
+      "source_bytes": 340675,
+      "webp": 142714,
+      "webp_count": 3,
+      "og_bytes": 108076
+    },
+    {
+      "id": "photo-shoot-studio-lighting-equipment-wmde-img-3262-edit",
+      "source": "assets/media/photos/photo-shoot-studio-lighting-equipment-wmde-img-3262-edit.jpg",
+      "source_bytes": 612696,
+      "webp": 440358,
+      "webp_count": 3,
+      "og_bytes": 120583
+    },
+    {
+      "id": "photo-shoot-the-sting-film-on-location-in-pasadena",
+      "source": "assets/media/photos/photo-shoot-the-sting-film-on-location-in-pasadena.jpg",
+      "source_bytes": 270998,
+      "webp": 140924,
+      "webp_count": 3,
+      "og_bytes": 110703
+    },
+    {
+      "id": "photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643",
+      "source": "assets/media/photos/photo-shoot-track-up-to-dolly-lane-geograph-org-uk-7325643.jpg",
+      "source_bytes": 636954,
+      "webp": 595272,
+      "webp_count": 3,
+      "og_bytes": 169150
+    },
+    {
+      "id": "photo-shoot-tv-crane",
+      "source": "assets/media/photos/photo-shoot-tv-crane.jpg",
+      "source_bytes": 429749,
+      "webp": 335352,
+      "webp_count": 3,
+      "og_bytes": 114978
+    },
+    {
+      "id": "photo-shoot-universal-studios-hollywood-2012-52",
+      "source": "assets/media/photos/photo-shoot-universal-studios-hollywood-2012-52.jpg",
+      "source_bytes": 308014,
+      "webp": 193122,
+      "webp_count": 3,
+      "og_bytes": 119477
+    },
+    {
+      "id": "photo-shoot-vancouver-film-school-production-site-2011-02-24",
+      "source": "assets/media/photos/photo-shoot-vancouver-film-school-production-site-2011-02-24.jpg",
+      "source_bytes": 277345,
+      "webp": 156880,
+      "webp_count": 3,
+      "og_bytes": 116267
+    },
+    {
+      "id": "photo-shoot-video-assistant-referee-en-el-estadio-azteca-1",
+      "source": "assets/media/photos/photo-shoot-video-assistant-referee-en-el-estadio-azteca-1.jpg",
+      "source_bytes": 170683,
+      "webp": 99584,
+      "webp_count": 3,
+      "og_bytes": 75858
+    },
+    {
+      "id": "photo-shoot-video-recording-behind-shibuya-stream",
+      "source": "assets/media/photos/photo-shoot-video-recording-behind-shibuya-stream.jpg",
+      "source_bytes": 571592,
+      "webp": 487714,
+      "webp_count": 3,
+      "og_bytes": 144051
+    },
+    {
+      "id": "photo-shoot-wilfredlucasonset",
+      "source": "assets/media/photos/photo-shoot-wilfredlucasonset.jpg",
+      "source_bytes": 297617,
+      "webp": 121428,
+      "webp_count": 3,
+      "og_bytes": 94129
+    },
+    {
+      "id": "photo-story-2012-10-03-132232-desk-typewriter-train-station-ely",
+      "source": "assets/media/photos/photo-story-2012-10-03-132232-desk-typewriter-train-station-ely.jpg",
+      "source_bytes": 281751,
+      "webp": 144138,
+      "webp_count": 3,
+      "og_bytes": 116806
+    },
+    {
+      "id": "photo-story-a-dynamic-xlr-microphone-weisre-dm-701",
+      "source": "assets/media/photos/photo-story-a-dynamic-xlr-microphone-weisre-dm-701.jpg",
+      "source_bytes": 369900,
+      "webp": 242350,
+      "webp_count": 3,
+      "og_bytes": 117105
+    },
+    {
+      "id": "photo-story-bletchley-park-desk-and-typewriter-21598716801",
+      "source": "assets/media/photos/photo-story-bletchley-park-desk-and-typewriter-21598716801.jpg",
+      "source_bytes": 416564,
+      "webp": 245418,
+      "webp_count": 3,
+      "og_bytes": 108052
+    },
+    {
+      "id": "photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin",
+      "source": "assets/media/photos/photo-story-bob-odenkirk-lavell-crawford-during-shooting-breakin.jpg",
+      "source_bytes": 383311,
+      "webp": 318794,
+      "webp_count": 3,
+      "og_bytes": 115923
+    },
+    {
+      "id": "photo-story-book-of-mountains-and-seas-the-studebaker-theater",
+      "source": "assets/media/photos/photo-story-book-of-mountains-and-seas-the-studebaker-theater.jpg",
+      "source_bytes": 286144,
+      "webp": 146508,
+      "webp_count": 3,
+      "og_bytes": 90649
+    },
+    {
+      "id": "photo-story-bronze-tripod-ding",
+      "source": "assets/media/photos/photo-story-bronze-tripod-ding.jpg",
+      "source_bytes": 275834,
+      "webp": 128832,
+      "webp_count": 3,
+      "og_bytes": 109079
+    },
+    {
+      "id": "photo-story-charmian-london-s-typewriter-desk",
+      "source": "assets/media/photos/photo-story-charmian-london-s-typewriter-desk.jpg",
+      "source_bytes": 238689,
+      "webp": 211378,
+      "webp_count": 3,
+      "og_bytes": 107772
+    },
+    {
+      "id": "photo-story-color-video-camera-jvc-ky2000-used-by-tvn",
+      "source": "assets/media/photos/photo-story-color-video-camera-jvc-ky2000-used-by-tvn.jpg",
+      "source_bytes": 268112,
+      "webp": 142350,
+      "webp_count": 3,
+      "og_bytes": 99098
+    },
+    {
+      "id": "photo-story-continuing-tradition-of-script-writing-among-the-han",
+      "source": "assets/media/photos/photo-story-continuing-tradition-of-script-writing-among-the-han.jpg",
+      "source_bytes": 360128,
+      "webp": 262558,
+      "webp_count": 3,
+      "og_bytes": 120100
+    },
+    {
+      "id": "photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan",
+      "source": "assets/media/photos/photo-story-dev-agarwal-planning-a-shot-in-the-film-ghamasaan.jpg",
+      "source_bytes": 371250,
+      "webp": 316952,
+      "webp_count": 3,
+      "og_bytes": 135846
+    },
+    {
+      "id": "photo-story-early-shang-bronze-tripod-ding",
+      "source": "assets/media/photos/photo-story-early-shang-bronze-tripod-ding.jpg",
+      "source_bytes": 195178,
+      "webp": 67246,
+      "webp_count": 3,
+      "og_bytes": 70587
+    },
+    {
+      "id": "photo-story-easyhdr-preset-selective-color-blue",
+      "source": "assets/media/photos/photo-story-easyhdr-preset-selective-color-blue.jpg",
+      "source_bytes": 464229,
+      "webp": 313310,
+      "webp_count": 3,
+      "og_bytes": 116680
+    },
+    {
+      "id": "photo-story-entrance-to-original-animation-building",
+      "source": "assets/media/photos/photo-story-entrance-to-original-animation-building.jpg",
+      "source_bytes": 300362,
+      "webp": 167986,
+      "webp_count": 3,
+      "og_bytes": 119161
+    },
+    {
+      "id": "photo-story-femp-31-6235-30885657272",
+      "source": "assets/media/photos/photo-story-femp-31-6235-30885657272.jpg",
+      "source_bytes": 310090,
+      "webp": 154654,
+      "webp_count": 3,
+      "og_bytes": 115200
+    },
+    {
+      "id": "photo-story-film-production-in-paris-place-concorde",
+      "source": "assets/media/photos/photo-story-film-production-in-paris-place-concorde.jpg",
+      "source_bytes": 381285,
+      "webp": 285228,
+      "webp_count": 3,
+      "og_bytes": 121257
+    },
+    {
+      "id": "photo-story-film-still-from-1911-edison-film-the-battle-of-trafa",
+      "source": "assets/media/photos/photo-story-film-still-from-1911-edison-film-the-battle-of-trafa.jpg",
+      "source_bytes": 330296,
+      "webp": 284288,
+      "webp_count": 3,
+      "og_bytes": 112970
+    },
+    {
+      "id": "photo-story-gulzar-calligraphic-panel-gulzar-script",
+      "source": "assets/media/photos/photo-story-gulzar-calligraphic-panel-gulzar-script.jpg",
+      "source_bytes": 672706,
+      "webp": 604492,
+      "webp_count": 3,
+      "og_bytes": 191355
+    },
+    {
+      "id": "photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design",
+      "source": "assets/media/photos/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design.jpg",
+      "source_bytes": 260579,
+      "webp": 119870,
+      "webp_count": 3,
+      "og_bytes": 106633
+    },
+    {
+      "id": "photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-2",
+      "source": "assets/media/photos/photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design-2.jpg",
+      "source_bytes": 287895,
+      "webp": 131810,
+      "webp_count": 3,
+      "og_bytes": 117924
+    },
+    {
+      "id": "photo-story-ingersoll-screenplay-xk6008",
+      "source": "assets/media/photos/photo-story-ingersoll-screenplay-xk6008.jpg",
+      "source_bytes": 318308,
+      "webp": 138530,
+      "webp_count": 3,
+      "og_bytes": 99380
+    },
+    {
+      "id": "photo-story-interior-embassy-of-the-united-states-in-budapest-19",
+      "source": "assets/media/photos/photo-story-interior-embassy-of-the-united-states-in-budapest-19.jpg",
+      "source_bytes": 315053,
+      "webp": 226688,
+      "webp_count": 3,
+      "og_bytes": 112134
+    },
+    {
+      "id": "photo-story-joseph-r-slevin-galapagos-expedition-journal-and-col",
+      "source": "assets/media/photos/photo-story-joseph-r-slevin-galapagos-expedition-journal-and-col.jpg",
+      "source_bytes": 276565,
+      "webp": 123604,
+      "webp_count": 3,
+      "og_bytes": 98811
+    },
+    {
+      "id": "photo-story-kolyada-theatre-rehearsal-march-2014-02",
+      "source": "assets/media/photos/photo-story-kolyada-theatre-rehearsal-march-2014-02.jpg",
+      "source_bytes": 171551,
+      "webp": 76446,
+      "webp_count": 3,
+      "og_bytes": 70381
+    },
+    {
+      "id": "photo-story-looxcie-2-video-camera",
+      "source": "assets/media/photos/photo-story-looxcie-2-video-camera.jpg",
+      "source_bytes": 44288,
+      "webp": 20586,
+      "webp_count": 3,
+      "og_bytes": 23769
+    },
+    {
+      "id": "photo-story-middle-shang-bronze-tripod-ding",
+      "source": "assets/media/photos/photo-story-middle-shang-bronze-tripod-ding.jpg",
+      "source_bytes": 240749,
+      "webp": 97820,
+      "webp_count": 3,
+      "og_bytes": 94261
+    },
+    {
+      "id": "photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921",
+      "source": "assets/media/photos/photo-story-nbc-news-nbc-studio-1a-the-today-show-48155562921.jpg",
+      "source_bytes": 674128,
+      "webp": 539962,
+      "webp_count": 3,
+      "og_bytes": 159238
+    },
+    {
+      "id": "photo-story-nightschool-films-production-still",
+      "source": "assets/media/photos/photo-story-nightschool-films-production-still.jpg",
+      "source_bytes": 444520,
+      "webp": 354412,
+      "webp_count": 3,
+      "og_bytes": 128828
+    },
+    {
+      "id": "photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5",
+      "source": "assets/media/photos/photo-story-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5.jpg",
+      "source_bytes": 239150,
+      "webp": 149816,
+      "webp_count": 3,
+      "og_bytes": 110823
+    },
+    {
+      "id": "photo-story-photo-leica-24x36-camera-1965-touring-club-italiano",
+      "source": "assets/media/photos/photo-story-photo-leica-24x36-camera-1965-touring-club-italiano.jpg",
+      "source_bytes": 284869,
+      "webp": 87026,
+      "webp_count": 3,
+      "og_bytes": 79902
+    },
+    {
+      "id": "photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania",
+      "source": "assets/media/photos/photo-story-po-egnanie-film-2000-plan-filmowy-przygotowania.jpg",
+      "source_bytes": 349857,
+      "webp": 229584,
+      "webp_count": 3,
+      "og_bytes": 121643
+    },
+    {
+      "id": "photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov",
+      "source": "assets/media/photos/photo-story-reality-fairytale-of-the-horse-and-the-deer-host-lov.jpg",
+      "source_bytes": 284655,
+      "webp": 236986,
+      "webp_count": 3,
+      "og_bytes": 115467
+    },
+    {
+      "id": "photo-story-recording-studio-sundarrajaa-5",
+      "source": "assets/media/photos/photo-story-recording-studio-sundarrajaa-5.jpg",
+      "source_bytes": 409887,
+      "webp": 287750,
+      "webp_count": 3,
+      "og_bytes": 111550
+    },
+    {
+      "id": "photo-story-screenplay-manuscripts-of-in-time-with-you-20150912",
+      "source": "assets/media/photos/photo-story-screenplay-manuscripts-of-in-time-with-you-20150912.jpg",
+      "source_bytes": 459567,
+      "webp": 276754,
+      "webp_count": 3,
+      "og_bytes": 119915
+    },
+    {
+      "id": "photo-story-screenwriting",
+      "source": "assets/media/photos/photo-story-screenwriting.jpg",
+      "source_bytes": 273059,
+      "webp": 183992,
+      "webp_count": 3,
+      "og_bytes": 106602
+    },
+    {
+      "id": "photo-story-script-writing-camp",
+      "source": "assets/media/photos/photo-story-script-writing-camp.jpg",
+      "source_bytes": 321202,
+      "webp": 172600,
+      "webp_count": 3,
+      "og_bytes": 102035
+    },
+    {
+      "id": "photo-story-skeleton-twins-wins-screenwriting-award-12186664476",
+      "source": "assets/media/photos/photo-story-skeleton-twins-wins-screenwriting-award-12186664476.jpg",
+      "source_bytes": 304427,
+      "webp": 139416,
+      "webp_count": 3,
+      "og_bytes": 108459
+    },
+    {
+      "id": "photo-story-sony-video-camera-hvc-3000p-51881163519",
+      "source": "assets/media/photos/photo-story-sony-video-camera-hvc-3000p-51881163519.jpg",
+      "source_bytes": 410786,
+      "webp": 299212,
+      "webp_count": 3,
+      "og_bytes": 117940
+    },
+    {
+      "id": "photo-story-students-from-christ-university-acting-for-a-short-t",
+      "source": "assets/media/photos/photo-story-students-from-christ-university-acting-for-a-short-t.jpg",
+      "source_bytes": 323707,
+      "webp": 194210,
+      "webp_count": 3,
+      "og_bytes": 103461
+    },
+    {
+      "id": "photo-story-t-te-t-te-production",
+      "source": "assets/media/photos/photo-story-t-te-t-te-production.jpg",
+      "source_bytes": 291007,
+      "webp": 174906,
+      "webp_count": 3,
+      "og_bytes": 112035
+    },
+    {
+      "id": "photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43",
+      "source": "assets/media/photos/photo-story-the-cornerhouse-cinema-manchester-geograph-org-uk-43.jpg",
+      "source_bytes": 298187,
+      "webp": 188042,
+      "webp_count": 3,
+      "og_bytes": 116581
+    },
+    {
+      "id": "photo-story-the-film-maker-geograph-org-uk-7157695",
+      "source": "assets/media/photos/photo-story-the-film-maker-geograph-org-uk-7157695.jpg",
+      "source_bytes": 390493,
+      "webp": 281388,
+      "webp_count": 3,
+      "og_bytes": 122797
+    },
+    {
+      "id": "photo-story-ticaf-infomation-desk-20170202a",
+      "source": "assets/media/photos/photo-story-ticaf-infomation-desk-20170202a.jpg",
+      "source_bytes": 442485,
+      "webp": 319900,
+      "webp_count": 3,
+      "og_bytes": 118883
+    },
+    {
+      "id": "photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo",
+      "source": "assets/media/photos/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo.jpg",
+      "source_bytes": 573452,
+      "webp": 485856,
+      "webp_count": 3,
+      "og_bytes": 122932
+    },
+    {
+      "id": "photo-story-yashica-j-film-camera-1961",
+      "source": "assets/media/photos/photo-story-yashica-j-film-camera-1961.jpg",
+      "source_bytes": 284490,
+      "webp": 189670,
+      "webp_count": 3,
+      "og_bytes": 111938
+    },
+    {
+      "id": "photo-story-yuva-the-writer",
+      "source": "assets/media/photos/photo-story-yuva-the-writer.jpg",
+      "source_bytes": 97553,
+      "webp": 65748,
+      "webp_count": 3,
+      "og_bytes": 54345
+    },
+    {
+      "id": "photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz",
+      "source": "assets/media/photos/photo-tools-1676-dell-ultrascan-p1110-crt-monitor-1800x1440-75hz.jpg",
+      "source_bytes": 403143,
+      "webp": 288450,
+      "webp_count": 3,
+      "og_bytes": 108398
+    },
+    {
+      "id": "photo-tools-2012-blackmagic-cinema-camera-back-2013-cp",
+      "source": "assets/media/photos/photo-tools-2012-blackmagic-cinema-camera-back-2013-cp.jpg",
+      "source_bytes": 214900,
+      "webp": 107822,
+      "webp_count": 3,
+      "og_bytes": 88490
+    },
+    {
+      "id": "photo-tools-2025-tour-of-japan-p5250119",
+      "source": "assets/media/photos/photo-tools-2025-tour-of-japan-p5250119.jpg",
+      "source_bytes": 493385,
+      "webp": 409098,
+      "webp_count": 3,
+      "og_bytes": 120333
+    },
+    {
+      "id": "photo-tools-44",
+      "source": "assets/media/photos/photo-tools-44.jpg",
+      "source_bytes": 245127,
+      "webp": 130356,
+      "webp_count": 3,
+      "og_bytes": 100034
+    },
+    {
+      "id": "photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co",
+      "source": "assets/media/photos/photo-tools-80-channel-solid-state-logic-ssl-xl-9000-k-series-co.jpg",
+      "source_bytes": 235357,
+      "webp": 210420,
+      "webp_count": 3,
+      "og_bytes": 118199
+    },
+    {
+      "id": "photo-tools-a-new-day-in-samoa-film-reel-8972699595",
+      "source": "assets/media/photos/photo-tools-a-new-day-in-samoa-film-reel-8972699595.jpg",
+      "source_bytes": 189722,
+      "webp": 94714,
+      "webp_count": 3,
+      "og_bytes": 83832
+    },
+    {
+      "id": "photo-tools-adapted-lens-on-mirrorless-camera-side-view",
+      "source": "assets/media/photos/photo-tools-adapted-lens-on-mirrorless-camera-side-view.jpg",
+      "source_bytes": 196357,
+      "webp": 76130,
+      "webp_count": 3,
+      "og_bytes": 68079
+    },
+    {
+      "id": "photo-tools-advance-mixer-l-l-redi-mix-southhampton-new-jersey",
+      "source": "assets/media/photos/photo-tools-advance-mixer-l-l-redi-mix-southhampton-new-jersey.jpg",
+      "source_bytes": 325904,
+      "webp": 226676,
+      "webp_count": 3,
+      "og_bytes": 116380
+    },
+    {
+      "id": "photo-tools-agfa-color-multi-coated-28-mm-fs02",
+      "source": "assets/media/photos/photo-tools-agfa-color-multi-coated-28-mm-fs02.jpg",
+      "source_bytes": 350091,
+      "webp": 200664,
+      "webp_count": 3,
+      "og_bytes": 105716
+    },
+    {
+      "id": "photo-tools-andrew-editing-headwaters-50676089973",
+      "source": "assets/media/photos/photo-tools-andrew-editing-headwaters-50676089973.jpg",
+      "source_bytes": 369010,
+      "webp": 216230,
+      "webp_count": 3,
+      "og_bytes": 121735
+    },
+    {
+      "id": "photo-tools-aphrodisias-theatre-stage-edge-057",
+      "source": "assets/media/photos/photo-tools-aphrodisias-theatre-stage-edge-057.jpg",
+      "source_bytes": 348078,
+      "webp": 245744,
+      "webp_count": 3,
+      "og_bytes": 113277
+    },
+    {
+      "id": "photo-tools-arturia-beatstep-pro-along-with-jbl-monitor-2015-nam",
+      "source": "assets/media/photos/photo-tools-arturia-beatstep-pro-along-with-jbl-monitor-2015-nam.jpg",
+      "source_bytes": 179461,
+      "webp": 87152,
+      "webp_count": 3,
+      "og_bytes": 78583
+    },
+    {
+      "id": "photo-tools-audio-mixer-close-up",
+      "source": "assets/media/photos/photo-tools-audio-mixer-close-up.jpg",
+      "source_bytes": 402472,
+      "webp": 248352,
+      "webp_count": 3,
+      "og_bytes": 108168
+    },
+    {
+      "id": "photo-tools-audio-mixers-musicvox",
+      "source": "assets/media/photos/photo-tools-audio-mixers-musicvox.jpg",
+      "source_bytes": 515647,
+      "webp": 447806,
+      "webp_count": 3,
+      "og_bytes": 149274
+    },
+    {
+      "id": "photo-tools-barrandov-studios-2019",
+      "source": "assets/media/photos/photo-tools-barrandov-studios-2019.jpg",
+      "source_bytes": 752803,
+      "webp": 664466,
+      "webp_count": 3,
+      "og_bytes": 160611
+    },
+    {
+      "id": "photo-tools-battery-point-lighthouse-september-2013",
+      "source": "assets/media/photos/photo-tools-battery-point-lighthouse-september-2013.jpg",
+      "source_bytes": 454432,
+      "webp": 357136,
+      "webp_count": 3,
+      "og_bytes": 113720
+    },
+    {
+      "id": "photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa",
+      "source": "assets/media/photos/photo-tools-behringer-c-2-condenser-microphone-matched-stereo-pa.jpg",
+      "source_bytes": 481527,
+      "webp": 316768,
+      "webp_count": 3,
+      "og_bytes": 120911
+    },
+    {
+      "id": "photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk",
+      "source": "assets/media/photos/photo-tools-bielsko-bia-a-studio-film-w-rysunkowych-centrum-bajk.jpg",
+      "source_bytes": 423353,
+      "webp": 270982,
+      "webp_count": 3,
+      "og_bytes": 114542
+    },
+    {
+      "id": "photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107",
+      "source": "assets/media/photos/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028107.jpg",
+      "source_bytes": 233141,
+      "webp": 74124,
+      "webp_count": 3,
+      "og_bytes": 73356
+    },
+    {
+      "id": "photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326",
+      "source": "assets/media/photos/photo-tools-blackmagic-design-pocket-cinema-camera-4k-4914028326.jpg",
+      "source_bytes": 233479,
+      "webp": 75248,
+      "webp_count": 3,
+      "og_bytes": 73173
+    },
+    {
+      "id": "photo-tools-blackmagic-pocket-cinema-camera-4k-3",
+      "source": "assets/media/photos/photo-tools-blackmagic-pocket-cinema-camera-4k-3.jpg",
+      "source_bytes": 340896,
+      "webp": 201006,
+      "webp_count": 3,
+      "og_bytes": 110049
+    },
+    {
+      "id": "photo-tools-boat-crane-near-savudrija",
+      "source": "assets/media/photos/photo-tools-boat-crane-near-savudrija.jpg",
+      "source_bytes": 400935,
+      "webp": 307302,
+      "webp_count": 3,
+      "og_bytes": 110181
+    },
+    {
+      "id": "photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j",
+      "source": "assets/media/photos/photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j.jpg",
+      "source_bytes": 474585,
+      "webp": 453522,
+      "webp_count": 3,
+      "og_bytes": 135008
+    },
+    {
+      "id": "photo-tools-camera-lens-industar-26-m-img-01",
+      "source": "assets/media/photos/photo-tools-camera-lens-industar-26-m-img-01.jpg",
+      "source_bytes": 258610,
+      "webp": 172952,
+      "webp_count": 3,
+      "og_bytes": 119088
+    },
+    {
+      "id": "photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for",
+      "source": "assets/media/photos/photo-tools-cast-and-crew-at-the-2026-sundance-film-festival-for.jpg",
+      "source_bytes": 405982,
+      "webp": 272676,
+      "webp_count": 3,
+      "og_bytes": 121429
+    },
+    {
+      "id": "photo-tools-cement-mixer-trucks-in-bulgaria",
+      "source": "assets/media/photos/photo-tools-cement-mixer-trucks-in-bulgaria.jpg",
+      "source_bytes": 390597,
+      "webp": 276602,
+      "webp_count": 3,
+      "og_bytes": 118784
+    },
+    {
+      "id": "photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo",
+      "source": "assets/media/photos/photo-tools-cheap-ebay-lithium-ion-camera-battery-charger-teardo.jpg",
+      "source_bytes": 216390,
+      "webp": 128570,
+      "webp_count": 3,
+      "og_bytes": 102226
+    },
+    {
+      "id": "photo-tools-circa-lighting-console-imgp9066",
+      "source": "assets/media/photos/photo-tools-circa-lighting-console-imgp9066.jpg",
+      "source_bytes": 499428,
+      "webp": 345684,
+      "webp_count": 3,
+      "og_bytes": 116791
+    },
+    {
+      "id": "photo-tools-compulite-animator",
+      "source": "assets/media/photos/photo-tools-compulite-animator.jpg",
+      "source_bytes": 456515,
+      "webp": 402184,
+      "webp_count": 3,
+      "og_bytes": 117705
+    },
+    {
+      "id": "photo-tools-control-desk-with-monitor",
+      "source": "assets/media/photos/photo-tools-control-desk-with-monitor.jpg",
+      "source_bytes": 306031,
+      "webp": 157032,
+      "webp_count": 3,
+      "og_bytes": 111274
+    },
+    {
+      "id": "photo-tools-controlling-lights-effects-with-a-ipad-hamburger-b-r",
+      "source": "assets/media/photos/photo-tools-controlling-lights-effects-with-a-ipad-hamburger-b-r.jpg",
+      "source_bytes": 273255,
+      "webp": 146448,
+      "webp_count": 3,
+      "og_bytes": 97061
+    },
+    {
+      "id": "photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake",
+      "source": "assets/media/photos/photo-tools-crew-at-the-2026-sundance-film-festival-for-the-lake.jpg",
+      "source_bytes": 318777,
+      "webp": 202694,
+      "webp_count": 3,
+      "og_bytes": 109773
+    },
+    {
+      "id": "photo-tools-cti-news-camera-tripod-20101010",
+      "source": "assets/media/photos/photo-tools-cti-news-camera-tripod-20101010.jpg",
+      "source_bytes": 549291,
+      "webp": 539972,
+      "webp_count": 3,
+      "og_bytes": 134723
+    },
+    {
+      "id": "photo-tools-data-transfer-switch-video-and-keyboard-8613",
+      "source": "assets/media/photos/photo-tools-data-transfer-switch-video-and-keyboard-8613.jpg",
+      "source_bytes": 326843,
+      "webp": 188802,
+      "webp_count": 3,
+      "og_bytes": 102744
+    },
+    {
+      "id": "photo-tools-data-transfer-switch-video-and-keyboard-8614",
+      "source": "assets/media/photos/photo-tools-data-transfer-switch-video-and-keyboard-8614.jpg",
+      "source_bytes": 384153,
+      "webp": 239516,
+      "webp_count": 3,
+      "og_bytes": 120805
+    },
+    {
+      "id": "photo-tools-data-transfer-switch-video-and-keyboard-8615",
+      "source": "assets/media/photos/photo-tools-data-transfer-switch-video-and-keyboard-8615.jpg",
+      "source_bytes": 232325,
+      "webp": 128812,
+      "webp_count": 3,
+      "og_bytes": 105529
+    },
+    {
+      "id": "photo-tools-data-transfer-switch-video-and-keyboard-8618",
+      "source": "assets/media/photos/photo-tools-data-transfer-switch-video-and-keyboard-8618.jpg",
+      "source_bytes": 520731,
+      "webp": 394142,
+      "webp_count": 3,
+      "og_bytes": 118694
+    },
+    {
+      "id": "photo-tools-datavideo-hs-4000-portable-video-switcher-2025072611",
+      "source": "assets/media/photos/photo-tools-datavideo-hs-4000-portable-video-switcher-2025072611.jpg",
+      "source_bytes": 353895,
+      "webp": 233862,
+      "webp_count": 3,
+      "og_bytes": 115238
+    },
+    {
+      "id": "photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi",
+      "source": "assets/media/photos/photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi.jpg",
+      "source_bytes": 344025,
+      "webp": 237420,
+      "webp_count": 3,
+      "og_bytes": 112334
+    },
+    {
+      "id": "photo-tools-dj-rupture-lecture-demo-in-chattanooga",
+      "source": "assets/media/photos/photo-tools-dj-rupture-lecture-demo-in-chattanooga.jpg",
+      "source_bytes": 311448,
+      "webp": 150604,
+      "webp_count": 3,
+      "og_bytes": 103825
+    },
+    {
+      "id": "photo-tools-dolly-2008-07-20-1605z",
+      "source": "assets/media/photos/photo-tools-dolly-2008-07-20-1605z.jpg",
+      "source_bytes": 660167,
+      "webp": 560614,
+      "webp_count": 3,
+      "og_bytes": 128153
+    },
+    {
+      "id": "photo-tools-drawing-of-the-monitor-nara-100306989",
+      "source": "assets/media/photos/photo-tools-drawing-of-the-monitor-nara-100306989.jpg",
+      "source_bytes": 348226,
+      "webp": 218016,
+      "webp_count": 3,
+      "og_bytes": 119519
+    },
+    {
+      "id": "photo-tools-drum-microphone-setting-studio-d-bu-cdia",
+      "source": "assets/media/photos/photo-tools-drum-microphone-setting-studio-d-bu-cdia.jpg",
+      "source_bytes": 158982,
+      "webp": 136746,
+      "webp_count": 3,
+      "og_bytes": 96453
+    },
+    {
+      "id": "photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m",
+      "source": "assets/media/photos/photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m.jpg",
+      "source_bytes": 268334,
+      "webp": 144478,
+      "webp_count": 3,
+      "og_bytes": 101985
+    },
+    {
+      "id": "photo-tools-duluth-trip-may-2015-duluth-north-pier-lighthouse-17",
+      "source": "assets/media/photos/photo-tools-duluth-trip-may-2015-duluth-north-pier-lighthouse-17.jpg",
+      "source_bytes": 306825,
+      "webp": 202074,
+      "webp_count": 3,
+      "og_bytes": 104256
+    },
+    {
+      "id": "photo-tools-editathon-at-bmcc-02",
+      "source": "assets/media/photos/photo-tools-editathon-at-bmcc-02.jpg",
+      "source_bytes": 232817,
+      "webp": 68620,
+      "webp_count": 3,
+      "og_bytes": 65927
+    },
+    {
+      "id": "photo-tools-elevated-video-camera-above-first-avenue-sit-in",
+      "source": "assets/media/photos/photo-tools-elevated-video-camera-above-first-avenue-sit-in.jpg",
+      "source_bytes": 204728,
+      "webp": 98302,
+      "webp_count": 3,
+      "og_bytes": 72500
+    },
+    {
+      "id": "photo-tools-emi-rm-1b-microphone-1930s-abbey-road-studios",
+      "source": "assets/media/photos/photo-tools-emi-rm-1b-microphone-1930s-abbey-road-studios.jpg",
+      "source_bytes": 230400,
+      "webp": 90336,
+      "webp_count": 3,
+      "og_bytes": 83364
+    },
+    {
+      "id": "photo-tools-evolutionsideview",
+      "source": "assets/media/photos/photo-tools-evolutionsideview.jpg",
+      "source_bytes": 179968,
+      "webp": 77654,
+      "webp_count": 3,
+      "og_bytes": 89652
+    },
+    {
+      "id": "photo-tools-faders-of-a-mixing-console-46771748902",
+      "source": "assets/media/photos/photo-tools-faders-of-a-mixing-console-46771748902.jpg",
+      "source_bytes": 367142,
+      "webp": 253406,
+      "webp_count": 3,
+      "og_bytes": 111722
+    },
+    {
+      "id": "photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01",
+      "source": "assets/media/photos/photo-tools-feinmess-dresden-bonotar-105-mm-v-side-view-ver-01.jpg",
+      "source_bytes": 255117,
+      "webp": 150504,
+      "webp_count": 3,
+      "og_bytes": 118322
+    },
+    {
+      "id": "photo-tools-field-production-lighting-and-camera-rig-2",
+      "source": "assets/media/photos/photo-tools-field-production-lighting-and-camera-rig-2.jpg",
+      "source_bytes": 486285,
+      "webp": 346228,
+      "webp_count": 3,
+      "og_bytes": 120981
+    },
+    {
+      "id": "photo-tools-filming-at-the-caff-florian-venice-231397094",
+      "source": "assets/media/photos/photo-tools-filming-at-the-caff-florian-venice-231397094.jpg",
+      "source_bytes": 377211,
+      "webp": 226716,
+      "webp_count": 3,
+      "og_bytes": 102735
+    },
+    {
+      "id": "photo-tools-five-d-mount-cinema-camera-lenses-02",
+      "source": "assets/media/photos/photo-tools-five-d-mount-cinema-camera-lenses-02.jpg",
+      "source_bytes": 177043,
+      "webp": 107510,
+      "webp_count": 3,
+      "og_bytes": 84265
+    },
+    {
+      "id": "photo-tools-fluorescence-in-calcite",
+      "source": "assets/media/photos/photo-tools-fluorescence-in-calcite.jpg",
+      "source_bytes": 207866,
+      "webp": 122728,
+      "webp_count": 3,
+      "og_bytes": 97420
+    },
+    {
+      "id": "photo-tools-gedenkfeier-zum-4-jahrestag-des-einsturzes-des-histo",
+      "source": "assets/media/photos/photo-tools-gedenkfeier-zum-4-jahrestag-des-einsturzes-des-histo.jpg",
+      "source_bytes": 301035,
+      "webp": 197556,
+      "webp_count": 3,
+      "og_bytes": 107680
+    },
+    {
+      "id": "photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015",
+      "source": "assets/media/photos/photo-tools-hk-ssp-sham-shui-po-may-2022-px3-015.jpg",
+      "source_bytes": 365504,
+      "webp": 240972,
+      "webp_count": 3,
+      "og_bytes": 119283
+    },
+    {
+      "id": "photo-tools-holo-camera-rig-nara-17475297",
+      "source": "assets/media/photos/photo-tools-holo-camera-rig-nara-17475297.jpg",
+      "source_bytes": 453866,
+      "webp": 333438,
+      "webp_count": 3,
+      "og_bytes": 114039
+    },
+    {
+      "id": "photo-tools-holo-camera-rig-nara-17475300",
+      "source": "assets/media/photos/photo-tools-holo-camera-rig-nara-17475300.jpg",
+      "source_bytes": 479058,
+      "webp": 353140,
+      "webp_count": 3,
+      "og_bytes": 119458
+    },
+    {
+      "id": "photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988",
+      "source": "assets/media/photos/photo-tools-jaffa-orange-culture-grading-oranges-loc-matpc-04988.jpg",
+      "source_bytes": 386012,
+      "webp": 288964,
+      "webp_count": 3,
+      "og_bytes": 110788
+    },
+    {
+      "id": "photo-tools-keyboards-rhodes-piano-leslie-speaker-with-microphon",
+      "source": "assets/media/photos/photo-tools-keyboards-rhodes-piano-leslie-speaker-with-microphon.jpg",
+      "source_bytes": 365037,
+      "webp": 243164,
+      "webp_count": 3,
+      "og_bytes": 118925
+    },
+    {
+      "id": "photo-tools-lens-camera-industar-26-m",
+      "source": "assets/media/photos/photo-tools-lens-camera-industar-26-m.jpg",
+      "source_bytes": 324901,
+      "webp": 224232,
+      "webp_count": 3,
+      "og_bytes": 105186
+    },
+    {
+      "id": "photo-tools-lens-helios-44-m-extension-tubes-and-hood",
+      "source": "assets/media/photos/photo-tools-lens-helios-44-m-extension-tubes-and-hood.jpg",
+      "source_bytes": 163298,
+      "webp": 80086,
+      "webp_count": 3,
+      "og_bytes": 78140
+    },
+    {
+      "id": "photo-tools-lens-ring-gaskets-01",
+      "source": "assets/media/photos/photo-tools-lens-ring-gaskets-01.jpg",
+      "source_bytes": 175464,
+      "webp": 76738,
+      "webp_count": 3,
+      "og_bytes": 74430
+    },
+    {
+      "id": "photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90",
+      "source": "assets/media/photos/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90.jpg",
+      "source_bytes": 209562,
+      "webp": 67228,
+      "webp_count": 3,
+      "og_bytes": 71958
+    },
+    {
+      "id": "photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-2",
+      "source": "assets/media/photos/photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-2.jpg",
+      "source_bytes": 142636,
+      "webp": 55142,
+      "webp_count": 3,
+      "og_bytes": 57636
+    },
+    {
+      "id": "photo-tools-lightingconsole-innovator600",
+      "source": "assets/media/photos/photo-tools-lightingconsole-innovator600.jpg",
+      "source_bytes": 232606,
+      "webp": 109446,
+      "webp_count": 3,
+      "og_bytes": 96772
+    },
+    {
+      "id": "photo-tools-lily-cao-s-flute-bag-and-wireless-microphone-2022102",
+      "source": "assets/media/photos/photo-tools-lily-cao-s-flute-bag-and-wireless-microphone-2022102.jpg",
+      "source_bytes": 235167,
+      "webp": 136494,
+      "webp_count": 3,
+      "og_bytes": 115301
+    },
+    {
+      "id": "photo-tools-live-room-and-microphone-at-audio-mix-house-studio-c",
+      "source": "assets/media/photos/photo-tools-live-room-and-microphone-at-audio-mix-house-studio-c.jpg",
+      "source_bytes": 178150,
+      "webp": 123466,
+      "webp_count": 3,
+      "og_bytes": 102227
+    },
+    {
+      "id": "photo-tools-masa-mixer-empty",
+      "source": "assets/media/photos/photo-tools-masa-mixer-empty.jpg",
+      "source_bytes": 378141,
+      "webp": 252446,
+      "webp_count": 3,
+      "og_bytes": 120369
+    },
+    {
+      "id": "photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy",
+      "source": "assets/media/photos/photo-tools-match-analysis-portable-k2-panoramic-video-camera-sy.jpg",
+      "source_bytes": 541013,
+      "webp": 420592,
+      "webp_count": 3,
+      "og_bytes": 115912
+    },
+    {
+      "id": "photo-tools-mercedes-benz-axor-based-cement-mixer-truck",
+      "source": "assets/media/photos/photo-tools-mercedes-benz-axor-based-cement-mixer-truck.jpg",
+      "source_bytes": 390302,
+      "webp": 306392,
+      "webp_count": 3,
+      "og_bytes": 117321
+    },
+    {
+      "id": "photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall",
+      "source": "assets/media/photos/photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall.jpg",
+      "source_bytes": 451819,
+      "webp": 325274,
+      "webp_count": 3,
+      "og_bytes": 117286
+    },
+    {
+      "id": "photo-tools-microphone-in-spnn-podcast-studio",
+      "source": "assets/media/photos/photo-tools-microphone-in-spnn-podcast-studio.jpg",
+      "source_bytes": 270416,
+      "webp": 162212,
+      "webp_count": 3,
+      "og_bytes": 107079
+    },
+    {
+      "id": "photo-tools-microphone-studio",
+      "source": "assets/media/photos/photo-tools-microphone-studio.jpg",
+      "source_bytes": 145970,
+      "webp": 80664,
+      "webp_count": 3,
+      "og_bytes": 57088
+    },
+    {
+      "id": "photo-tools-mixer-booth-44416536171",
+      "source": "assets/media/photos/photo-tools-mixer-booth-44416536171.jpg",
+      "source_bytes": 266792,
+      "webp": 184124,
+      "webp_count": 3,
+      "og_bytes": 119720
+    },
+    {
+      "id": "photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998",
+      "source": "assets/media/photos/photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998.jpg",
+      "source_bytes": 418593,
+      "webp": 331070,
+      "webp_count": 3,
+      "og_bytes": 119453
+    },
+    {
+      "id": "photo-tools-modern-mixing-console-32961446438",
+      "source": "assets/media/photos/photo-tools-modern-mixing-console-32961446438.jpg",
+      "source_bytes": 422290,
+      "webp": 319516,
+      "webp_count": 3,
+      "og_bytes": 122640
+    },
+    {
+      "id": "photo-tools-monitor-eizo-cg277-bk-27inches-01",
+      "source": "assets/media/photos/photo-tools-monitor-eizo-cg277-bk-27inches-01.jpg",
+      "source_bytes": 148899,
+      "webp": 56932,
+      "webp_count": 3,
+      "og_bytes": 47419
+    },
+    {
+      "id": "photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio",
+      "source": "assets/media/photos/photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio.jpg",
+      "source_bytes": 262087,
+      "webp": 138782,
+      "webp_count": 3,
+      "og_bytes": 105207
+    },
+    {
+      "id": "photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008",
+      "source": "assets/media/photos/photo-tools-nikon-s9900-on-timelapse-mount-on-tripod-17081435008.jpg",
+      "source_bytes": 185815,
+      "webp": 101740,
+      "webp_count": 3,
+      "og_bytes": 82014
+    },
+    {
+      "id": "photo-tools-nintendo-switch-konsole-mit-gedockten-joy-cons-hof08",
+      "source": "assets/media/photos/photo-tools-nintendo-switch-konsole-mit-gedockten-joy-cons-hof08.jpg",
+      "source_bytes": 102001,
+      "webp": 57848,
+      "webp_count": 3,
+      "og_bytes": 47191
+    },
+    {
+      "id": "photo-tools-oemf-lightboard",
+      "source": "assets/media/photos/photo-tools-oemf-lightboard.jpg",
+      "source_bytes": 206204,
+      "webp": 69234,
+      "webp_count": 3,
+      "og_bytes": 72262
+    },
+    {
+      "id": "photo-tools-open-range-cows-grazing-in-the-ralston-valley-along",
+      "source": "assets/media/photos/photo-tools-open-range-cows-grazing-in-the-ralston-valley-along.jpg",
+      "source_bytes": 476497,
+      "webp": 365360,
+      "webp_count": 3,
+      "og_bytes": 122060
+    },
+    {
+      "id": "photo-tools-orthikon-television-camera-1957-29408138332",
+      "source": "assets/media/photos/photo-tools-orthikon-television-camera-1957-29408138332.jpg",
+      "source_bytes": 320798,
+      "webp": 158208,
+      "webp_count": 3,
+      "og_bytes": 115031
+    },
+    {
+      "id": "photo-tools-panorama-stab-head",
+      "source": "assets/media/photos/photo-tools-panorama-stab-head.jpg",
+      "source_bytes": 447547,
+      "webp": 324380,
+      "webp_count": 3,
+      "og_bytes": 119039
+    },
+    {
+      "id": "photo-tools-patten-news-office-lccn2016824479",
+      "source": "assets/media/photos/photo-tools-patten-news-office-lccn2016824479.jpg",
+      "source_bytes": 366604,
+      "webp": 243516,
+      "webp_count": 3,
+      "og_bytes": 116001
+    },
+    {
+      "id": "photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int",
+      "source": "assets/media/photos/photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int.jpg",
+      "source_bytes": 481366,
+      "webp": 292982,
+      "webp_count": 3,
+      "og_bytes": 113876
+    },
+    {
+      "id": "photo-tools-photo-studio-set-up-at-museum-to-photograph-objects",
+      "source": "assets/media/photos/photo-tools-photo-studio-set-up-at-museum-to-photograph-objects.jpg",
+      "source_bytes": 236189,
+      "webp": 120776,
+      "webp_count": 3,
+      "og_bytes": 81683
+    },
+    {
+      "id": "photo-tools-photographer-set-camera-with-tripod-on-apron-before",
+      "source": "assets/media/photos/photo-tools-photographer-set-camera-with-tripod-on-apron-before.jpg",
+      "source_bytes": 527763,
+      "webp": 441302,
+      "webp_count": 3,
+      "og_bytes": 136408
+    },
+    {
+      "id": "photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621",
+      "source": "assets/media/photos/photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621.jpg",
+      "source_bytes": 296687,
+      "webp": 127788,
+      "webp_count": 3,
+      "og_bytes": 99981
+    },
+    {
+      "id": "photo-tools-pioneer-digital-audio-tape-deck-d-07",
+      "source": "assets/media/photos/photo-tools-pioneer-digital-audio-tape-deck-d-07.jpg",
+      "source_bytes": 240615,
+      "webp": 124292,
+      "webp_count": 3,
+      "og_bytes": 90915
+    },
+    {
+      "id": "photo-tools-pixelmusica-video-production-behind-the-scenes-corri",
+      "source": "assets/media/photos/photo-tools-pixelmusica-video-production-behind-the-scenes-corri.jpg",
+      "source_bytes": 273872,
+      "webp": 77744,
+      "webp_count": 3,
+      "og_bytes": 78614
+    },
+    {
+      "id": "photo-tools-portes-affiches-lumineux-leds-lille-03",
+      "source": "assets/media/photos/photo-tools-portes-affiches-lumineux-leds-lille-03.jpg",
+      "source_bytes": 314598,
+      "webp": 178408,
+      "webp_count": 3,
+      "og_bytes": 108100
+    },
+    {
+      "id": "photo-tools-post-production-equipments-1-due-process-production",
+      "source": "assets/media/photos/photo-tools-post-production-equipments-1-due-process-production.jpg",
+      "source_bytes": 368759,
+      "webp": 257310,
+      "webp_count": 3,
+      "og_bytes": 119189
+    },
+    {
+      "id": "photo-tools-red-nintendo-switch",
+      "source": "assets/media/photos/photo-tools-red-nintendo-switch.jpg",
+      "source_bytes": 174153,
+      "webp": 60326,
+      "webp_count": 3,
+      "og_bytes": 58680
+    },
+    {
+      "id": "photo-tools-redonecamera",
+      "source": "assets/media/photos/photo-tools-redonecamera.jpg",
+      "source_bytes": 236563,
+      "webp": 175822,
+      "webp_count": 3,
+      "og_bytes": 118570
+    },
+    {
+      "id": "photo-tools-rode-wireless-go-ii-microphones",
+      "source": "assets/media/photos/photo-tools-rode-wireless-go-ii-microphones.jpg",
+      "source_bytes": 127934,
+      "webp": 65994,
+      "webp_count": 3,
+      "og_bytes": 61602
+    },
+    {
+      "id": "photo-tools-royal-court-theatre-grandmaster",
+      "source": "assets/media/photos/photo-tools-royal-court-theatre-grandmaster.jpg",
+      "source_bytes": 397546,
+      "webp": 251268,
+      "webp_count": 3,
+      "og_bytes": 118775
+    },
+    {
+      "id": "photo-tools-scaring-crows-studios-in-2010-daw-eurodesk-audio-con",
+      "source": "assets/media/photos/photo-tools-scaring-crows-studios-in-2010-daw-eurodesk-audio-con.jpg",
+      "source_bytes": 282129,
+      "webp": 144932,
+      "webp_count": 3,
+      "og_bytes": 112680
+    },
+    {
+      "id": "photo-tools-sennheiser-evolution-wireless-handheld-microphone-wi",
+      "source": "assets/media/photos/photo-tools-sennheiser-evolution-wireless-handheld-microphone-wi.jpg",
+      "source_bytes": 148060,
+      "webp": 53000,
+      "webp_count": 3,
+      "og_bytes": 56699
+    },
+    {
+      "id": "photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode",
+      "source": "assets/media/photos/photo-tools-sennheiser-g3-w100-wireless-system-including-a-rode.jpg",
+      "source_bytes": 222060,
+      "webp": 70218,
+      "webp_count": 3,
+      "og_bytes": 77970
+    },
+    {
+      "id": "photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09",
+      "source": "assets/media/photos/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09.jpg",
+      "source_bytes": 435040,
+      "webp": 355088,
+      "webp_count": 3,
+      "og_bytes": 118697
+    },
+    {
+      "id": "photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe",
+      "source": "assets/media/photos/photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe.jpg",
+      "source_bytes": 236435,
+      "webp": 319496,
+      "webp_count": 3,
+      "og_bytes": 115031
+    },
+    {
+      "id": "photo-tools-sony-camera-long-life-battery-52276161454",
+      "source": "assets/media/photos/photo-tools-sony-camera-long-life-battery-52276161454.jpg",
+      "source_bytes": 429184,
+      "webp": 268950,
+      "webp_count": 3,
+      "og_bytes": 117502
+    },
+    {
+      "id": "photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801",
+      "source": "assets/media/photos/photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-33801.jpg",
+      "source_bytes": 542520,
+      "webp": 455726,
+      "webp_count": 3,
+      "og_bytes": 116879
+    },
+    {
+      "id": "photo-tools-sony-np-fz100-camera-battery-pack-33834965383",
+      "source": "assets/media/photos/photo-tools-sony-np-fz100-camera-battery-pack-33834965383.jpg",
+      "source_bytes": 290500,
+      "webp": 82732,
+      "webp_count": 3,
+      "og_bytes": 81438
+    },
+    {
+      "id": "photo-tools-sony-pcm-7030-of-dr-20111102a",
+      "source": "assets/media/photos/photo-tools-sony-pcm-7030-of-dr-20111102a.jpg",
+      "source_bytes": 107627,
+      "webp": 49936,
+      "webp_count": 3,
+      "og_bytes": 51203
+    },
+    {
+      "id": "photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-topo",
+      "source": "assets/media/photos/photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-topo.jpg",
+      "source_bytes": 292042,
+      "webp": 178028,
+      "webp_count": 3,
+      "og_bytes": 108683
+    },
+    {
+      "id": "photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-trase",
+      "source": "assets/media/photos/photo-tools-sony-playstation-2-scph-5001-v9-caixa-original-trase.jpg",
+      "source_bytes": 435865,
+      "webp": 321754,
+      "webp_count": 3,
+      "og_bytes": 124576
+    },
+    {
+      "id": "photo-tools-sound-technician-with-mixer-boom-slate-and-multiple",
+      "source": "assets/media/photos/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple.jpg",
+      "source_bytes": 522383,
+      "webp": 395178,
+      "webp_count": 3,
+      "og_bytes": 125382
+    },
+    {
+      "id": "photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256",
+      "source": "assets/media/photos/photo-tools-sports-broadcasting-camp-aug-2018-482a7109-293874256.jpg",
+      "source_bytes": 218797,
+      "webp": 96586,
+      "webp_count": 3,
+      "og_bytes": 77405
+    },
+    {
+      "id": "photo-tools-sports-broadcasting-camp-aug-2018-482a7120-442753536",
+      "source": "assets/media/photos/photo-tools-sports-broadcasting-camp-aug-2018-482a7120-442753536.jpg",
+      "source_bytes": 249604,
+      "webp": 109036,
+      "webp_count": 3,
+      "og_bytes": 89499
+    },
+    {
+      "id": "photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653",
+      "source": "assets/media/photos/photo-tools-sports-broadcasting-camp-aug-2018-482a7129-436062653.jpg",
+      "source_bytes": 267679,
+      "webp": 152956,
+      "webp_count": 3,
+      "og_bytes": 113663
+    },
+    {
+      "id": "photo-tools-sports-broadcasting-camp-aug-2018-482a7136-425157492",
+      "source": "assets/media/photos/photo-tools-sports-broadcasting-camp-aug-2018-482a7136-425157492.jpg",
+      "source_bytes": 314814,
+      "webp": 192058,
+      "webp_count": 3,
+      "og_bytes": 103050
+    },
+    {
+      "id": "photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226",
+      "source": "assets/media/photos/photo-tools-sports-broadcasting-camp-aug-2018-482a7150-434408226.jpg",
+      "source_bytes": 302444,
+      "webp": 138866,
+      "webp_count": 3,
+      "og_bytes": 104677
+    },
+    {
+      "id": "photo-tools-sports-broadcasting-camp-aug-2018-482a7163-294104296",
+      "source": "assets/media/photos/photo-tools-sports-broadcasting-camp-aug-2018-482a7163-294104296.jpg",
+      "source_bytes": 406453,
+      "webp": 262362,
+      "webp_count": 3,
+      "og_bytes": 121603
+    },
+    {
+      "id": "photo-tools-sts-41-pilot-cabana-holds-16mm-camera-on-ov-103-s-mi",
+      "source": "assets/media/photos/photo-tools-sts-41-pilot-cabana-holds-16mm-camera-on-ov-103-s-mi.jpg",
+      "source_bytes": 380821,
+      "webp": 262424,
+      "webp_count": 3,
+      "og_bytes": 120879
+    },
+    {
+      "id": "photo-tools-studio-tv-interni",
+      "source": "assets/media/photos/photo-tools-studio-tv-interni.jpg",
+      "source_bytes": 274467,
+      "webp": 187696,
+      "webp_count": 3,
+      "og_bytes": 120058
+    },
+    {
+      "id": "photo-tools-susana-crew-at-the-2025-sundance-film-festival",
+      "source": "assets/media/photos/photo-tools-susana-crew-at-the-2025-sundance-film-festival.jpg",
+      "source_bytes": 313901,
+      "webp": 209538,
+      "webp_count": 3,
+      "og_bytes": 108007
+    },
+    {
+      "id": "photo-tools-telegiornale-lac-tv",
+      "source": "assets/media/photos/photo-tools-telegiornale-lac-tv.jpg",
+      "source_bytes": 140851,
+      "webp": 68674,
+      "webp_count": 3,
+      "og_bytes": 65866
+    },
+    {
+      "id": "photo-tools-television-camera-fortepan-60728",
+      "source": "assets/media/photos/photo-tools-television-camera-fortepan-60728.jpg",
+      "source_bytes": 287882,
+      "webp": 141312,
+      "webp_count": 3,
+      "og_bytes": 100367
+    },
+    {
+      "id": "photo-tools-the-cast-and-crew-of-the-film-mother-mother-at-the-2",
+      "source": "assets/media/photos/photo-tools-the-cast-and-crew-of-the-film-mother-mother-at-the-2.jpg",
+      "source_bytes": 426646,
+      "webp": 294500,
+      "webp_count": 3,
+      "og_bytes": 113560
+    },
+    {
+      "id": "photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024",
+      "source": "assets/media/photos/photo-tools-the-cast-and-crew-of-the-film-the-return-at-the-2024.jpg",
+      "source_bytes": 297214,
+      "webp": 186522,
+      "webp_count": 3,
+      "og_bytes": 105203
+    },
+    {
+      "id": "photo-tools-the-tonight-show-with-conan-o-brien-24-061109",
+      "source": "assets/media/photos/photo-tools-the-tonight-show-with-conan-o-brien-24-061109.jpg",
+      "source_bytes": 327394,
+      "webp": 259258,
+      "webp_count": 3,
+      "og_bytes": 114251
+    },
+    {
+      "id": "photo-tools-tournage-de-film",
+      "source": "assets/media/photos/photo-tools-tournage-de-film.jpg",
+      "source_bytes": 458310,
+      "webp": 350918,
+      "webp_count": 3,
+      "og_bytes": 120486
+    },
+    {
+      "id": "photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle",
+      "source": "assets/media/photos/photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle.jpg",
+      "source_bytes": 318525,
+      "webp": 193256,
+      "webp_count": 3,
+      "og_bytes": 113338
+    },
+    {
+      "id": "photo-tools-video-editor",
+      "source": "assets/media/photos/photo-tools-video-editor.jpg",
+      "source_bytes": 225029,
+      "webp": 145106,
+      "webp_count": 3,
+      "og_bytes": 100063
+    },
+    {
+      "id": "photo-tools-video-switcher",
+      "source": "assets/media/photos/photo-tools-video-switcher.jpg",
+      "source_bytes": 294974,
+      "webp": 144346,
+      "webp_count": 3,
+      "og_bytes": 108178
+    },
+    {
+      "id": "photo-tools-video-switcher-rear",
+      "source": "assets/media/photos/photo-tools-video-switcher-rear.jpg",
+      "source_bytes": 592000,
+      "webp": 465504,
+      "webp_count": 3,
+      "og_bytes": 117021
+    },
+    {
+      "id": "photo-tools-video-tech-vec1013-video-processor-audio-mixer",
+      "source": "assets/media/photos/photo-tools-video-tech-vec1013-video-processor-audio-mixer.jpg",
+      "source_bytes": 334690,
+      "webp": 184320,
+      "webp_count": 3,
+      "og_bytes": 112195
+    },
+    {
+      "id": "photo-tools-video-tech-vec1070-high-resolution-video-processor-f",
+      "source": "assets/media/photos/photo-tools-video-tech-vec1070-high-resolution-video-processor-f.jpg",
+      "source_bytes": 345992,
+      "webp": 194918,
+      "webp_count": 3,
+      "og_bytes": 116171
+    },
+    {
+      "id": "photo-tools-view-from-the-video-camera-13219569093-2",
+      "source": "assets/media/photos/photo-tools-view-from-the-video-camera-13219569093-2.jpg",
+      "source_bytes": 124858,
+      "webp": 44844,
+      "webp_count": 3,
+      "og_bytes": 55464
+    },
+    {
+      "id": "photo-tools-vintage-little-wonder-radio-microphone-attach-it-to",
+      "source": "assets/media/photos/photo-tools-vintage-little-wonder-radio-microphone-attach-it-to.jpg",
+      "source_bytes": 323219,
+      "webp": 196392,
+      "webp_count": 3,
+      "og_bytes": 113944
+    },
+    {
+      "id": "photo-tools-vision-mixer-22114818135",
+      "source": "assets/media/photos/photo-tools-vision-mixer-22114818135.jpg",
+      "source_bytes": 425390,
+      "webp": 279426,
+      "webp_count": 3,
+      "og_bytes": 121661
+    },
+    {
+      "id": "photo-tools-wikimedia-sverige-camera-battery-charger",
+      "source": "assets/media/photos/photo-tools-wikimedia-sverige-camera-battery-charger.jpg",
+      "source_bytes": 212008,
+      "webp": 115842,
+      "webp_count": 3,
+      "og_bytes": 87088
+    },
+    {
+      "id": "photo-tools-will-thomas-photographer-on-location-in-western-nort",
+      "source": "assets/media/photos/photo-tools-will-thomas-photographer-on-location-in-western-nort.jpg",
+      "source_bytes": 780501,
+      "webp": 744202,
+      "webp_count": 3,
+      "og_bytes": 178879
+    },
+    {
+      "id": "photo-tools-xlr-microphone",
+      "source": "assets/media/photos/photo-tools-xlr-microphone.jpg",
+      "source_bytes": 272012,
+      "webp": 121334,
+      "webp_count": 3,
+      "og_bytes": 93196
+    },
+    {
+      "id": "photo-tools-zeiss-batis-distagon-f2-8-18mm",
+      "source": "assets/media/photos/photo-tools-zeiss-batis-distagon-f2-8-18mm.jpg",
+      "source_bytes": 123597,
+      "webp": 64546,
+      "webp_count": 3,
+      "og_bytes": 59527
+    },
+    {
+      "id": "photo-tools-zeiss-batis-sonnar-f1-8-85",
+      "source": "assets/media/photos/photo-tools-zeiss-batis-sonnar-f1-8-85.jpg",
+      "source_bytes": 160386,
+      "webp": 81766,
+      "webp_count": 3,
+      "og_bytes": 71709
     },
     {
       "id": "red-carpet-photographer",

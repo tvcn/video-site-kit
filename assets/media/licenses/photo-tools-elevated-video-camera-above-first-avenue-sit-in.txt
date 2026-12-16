@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-elevated-video-camera-above-first-avenue-sit-in
+commons_title: File:Elevated video camera above First Avenue sit-in.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Elevated_video_camera_above_First_Avenue_sit-in.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Elevated_video_camera_above_First_Avenue_sit-in.jpg/1920px-Elevated_video_camera_above_First_Avenue_sit-in.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/43/Elevated_video_camera_above_First_Avenue_sit-in.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Tessa Bury
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4096x3277
+saved_dimensions: 1600x1280
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: A video camera is mounted on a raised handheld support above the crowd during the Jewish Voice for Peace-led sit-in near First Avenue and East 39th Street in Manhattan on September 24, 2026.
+categories: Video cameras|Anti-war activists from the United States|Self-published work|New York City photographs taken on 2026-09-24|First Avenue sit-in protest against Benjamin Netanyahu (2026-09-24)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

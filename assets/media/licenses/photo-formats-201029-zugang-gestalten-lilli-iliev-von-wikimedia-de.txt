@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-201029-zugang-gestalten-lilli-iliev-von-wikimedia-de
+commons_title: File:201029 "Zugang gestalten!" - Lilli Iliev von Wikimedia Deutschland e. V. während der Moderation.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:201029_%22Zugang_gestalten!%22_-_Lilli_Iliev_von_Wikimedia_Deutschland_e._V._w%C3%A4hrend_der_Moderation.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/7/7d/201029_%22Zugang_gestalten%21%22_-_Lilli_Iliev_von_Wikimedia_Deutschland_e._V._w%C3%A4hrend_der_Moderation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/7d/201029_%22Zugang_gestalten%21%22_-_Lilli_Iliev_von_Wikimedia_Deutschland_e._V._w%C3%A4hrend_der_Moderation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Hansgeorg Schöner im Auftrag von "Zugang gestalten!"
+credit: Konferenz "Zugang gestalten!" im Oktober 2020
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 1772x1181
+saved_dimensions: 1600x1066
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Lilli Iliev from Wikimedia Deutschland e. V. hosts the live transmission of the discussion round during the online conference "Zugang gestalten!" in October 2020. On the screen in the background you can see the guests.
+categories: Zugang gestalten 2020
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

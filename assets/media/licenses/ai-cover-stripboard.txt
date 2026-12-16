@@ -1,0 +1,24 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall
+commons_title: File:Mexican Butte, the Monitor Range, and the Ralston Valley.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Mexican_Butte,_the_Monitor_Range,_and_the_Ralston_Valley.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Mexican_Butte%2C_the_Monitor_Range%2C_and_the_Ralston_Valley.jpg/1920px-Mexican_Butte%2C_the_Monitor_Range%2C_and_the_Ralston_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/89/Mexican_Butte%2C_the_Monitor_Range%2C_and_the_Ralston_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Amelia Hollis
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 6240x4160
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Mexican Butte and part of the southern Monitor Range and the Ralston Valley
+categories: Monitor Range|Self-published work|Information field template with formatting|Files with coordinates missing SDC location of creation|Ralston Valley
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)
+
+replacement_use: replaces AI cover assets/stripboard.jpg with the same licensed real photo photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall.
+cover_transform: center-cropped to 16:9, resized to 1200x675 JPEG q86.

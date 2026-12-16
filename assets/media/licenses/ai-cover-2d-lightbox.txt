@@ -1,0 +1,24 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-animation-ever-glory-publishing-booth-information-desk-and-exi
+commons_title: File:Ever Glory Publishing booth information desk and exit 20190122.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Ever_Glory_Publishing_booth_information_desk_and_exit_20190122.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Ever_Glory_Publishing_booth_information_desk_and_exit_20190122.jpg/1920px-Ever_Glory_Publishing_booth_information_desk_and_exit_20190122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/ab/Ever_Glory_Publishing_booth_information_desk_and_exit_20190122.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: 玄史生
+credit: https://www.flickr.com/photos/137596559@N07/46928430061/
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 4709x3119
+saved_dimensions: 1600x1060
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: ​2019年台北國際動漫節，長鴻出版社攤位服務台與出口。
+categories: CC-Zero|Ever Glory Publishing|Information desks in Taiwan|Flickr images reviewed by FlickreviewR 2|Flickr files uploaded by Solomon203 in 2019|玄史生写真文庫|2019 Taipei International Comics & Animation Festival
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)
+
+replacement_use: replaces AI cover assets/2d-lightbox.jpg with the same licensed real photo photo-animation-ever-glory-publishing-booth-information-desk-and-exi.
+cover_transform: center-cropped to 16:9, resized to 1200x675 JPEG q86.

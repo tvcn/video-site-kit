@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-byu-football-camera-operators-32878966678
+commons_title: File:BYU football camera operators (32878966678).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:BYU_football_camera_operators_(32878966678).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/BYU_football_camera_operators_%2832878966678%29.jpg/1920px-BYU_football_camera_operators_%2832878966678%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d5/BYU_football_camera_operators_%2832878966678%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Ben P L from Provo, USA
+credit: BYU football camera operators
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 5152x3491
+saved_dimensions: 1600x1084
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Camera operators at the Hawaii Rainbow Warriors vs. BYU Cougars football game.
+categories: Camera operators|Photographs by Ben P L|Flickr images reviewed by FlickreviewR 2|Hawaii Rainbow Warriors at BYU Cougars (October 13, 2018)|Telex headsets
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

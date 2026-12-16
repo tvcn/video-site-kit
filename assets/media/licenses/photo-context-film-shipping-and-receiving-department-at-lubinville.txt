@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-film-shipping-and-receiving-department-at-lubinville
+commons_title: File:Film shipping and receiving department at "Lubinville", 1911.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Film_shipping_and_receiving_department_at_%22Lubinville%22,_1911.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/d/d0/Film_shipping_and_receiving_department_at_%22Lubinville%22%2C_1911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d0/Film_shipping_and_receiving_department_at_%22Lubinville%22%2C_1911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Unidentified photographer for either Motography or employee of the Lubin Manufacturing Company, 1911
+credit: Internet Archive: https://archive.org/details/motography56elec/page/166/mode/2up
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 1783x1357
+saved_dimensions: 1600x1218
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Published photograph of the film shipping and receiving department at "Lubinville", the studio and processing plant of the Lubin Manufacturing Company located at 20th Street and Indiana Avenue in North Philadelphia, Pennsylvania; image shows Lubin employees preparing film cans for shipment and/or checking arrivals of film cans; illustration in article "Some Features of the Lubin Plant" written by Eugene Dengler for the October 1911 issue of Chicago-based trade journal Motography, volume 6, number 4, p. 166; screenshot captured and cropped for page formatting by Wikipedia contributor Strudjum on 19 September 2021.
+categories: Silent films|Film reels|Lubin Manufacturing Company|PD US expired|PD-US missing SDC copyright status|Lubin Manufacturing Company films
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

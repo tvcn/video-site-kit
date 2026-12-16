@@ -1,0 +1,24 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-on-location-spring-street-1
+commons_title: File:On location Spring Street 1.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:On_location_Spring_Street_1.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/On_location_Spring_Street_1.jpg/1920px-On_location_Spring_Street_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/5a/On_location_Spring_Street_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Downtowngal
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 4002x2451
+saved_dimensions: 1600x980
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: A film crew prepares to film a car in motion. The car is loaded on the flatbed behind the white screen. See annotations. The crew is on Spring Street just north of 4th Street in Downtown Los Angeles.
+categories: Taken with Canon PowerShot G10|Images with annotations|Downtown Los Angeles|Self-published work|Files with coordinates missing SDC location of creation|Location shooting in Los Angeles|Views of Spring Street (Los Angeles)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)
+
+replacement_use: replaces AI cover assets/b-roll-street.jpg with the same licensed real photo photo-shoot-on-location-spring-street-1.
+cover_transform: center-cropped to 16:9, resized to 1200x675 JPEG q86.

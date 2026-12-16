@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-cast-and-crew-of-undertone-at-sundance-film-festival
+commons_title: File:Cast and crew of Undertone at Sundance Film Festival 2026-2.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Cast_and_crew_of_Undertone_at_Sundance_Film_Festival_2026-2.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cast_and_crew_of_Undertone_at_Sundance_Film_Festival_2026-2.jpg/1920px-Cast_and_crew_of_Undertone_at_Sundance_Film_Festival_2026-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Cast_and_crew_of_Undertone_at_Sundance_Film_Festival_2026-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: CaseyJNewell
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 5423x3615
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Cast and crew of Undertone at Sundance Film Festival 2026.
+categories: Nina Kiri|Roy Lee|Personality rights warning|Self-published work|Information field template with formatting|Adam DiMarco|Steven Schneider|Ben Ross|WikiPortraits at 2026 Sundance Film Festival|People at the 2026 Sundance Film Festival|Photos by Casey Newell 2026|Michèle Duquet|Chad Archibald
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

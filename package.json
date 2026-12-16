@@ -15,7 +15,9 @@
     "audit:overflow": "node generator/audits/visual-overflow-audit.mjs",
     "validate:content": "python generator/audits/validate-content-schema.py --self-test",
     "audit:media": "python generator/audits/media-audit.py --rendered",
-    "audit:editorial": "python generator/audits/editorial-grade-audit.py --self-test"
+    "audit:editorial": "python generator/audits/editorial-grade-audit.py --self-test",
+    "check": "node --test generator/tests/ && node generator/audits/run-gates.mjs",
+    "audit:links": "python generator/audits/external-link-audit.py"
   },
   "devDependencies": {
     "axe-core": "^4.14.1",

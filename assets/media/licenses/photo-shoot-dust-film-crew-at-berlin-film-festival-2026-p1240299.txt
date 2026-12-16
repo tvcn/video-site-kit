@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-dust-film-crew-at-berlin-film-festival-2026-p1240299
+commons_title: File:Dust film crew at Berlin Film Festival 2026, (P1240299).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Dust_film_crew_at_Berlin_Film_Festival_2026,_(P1240299).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Dust_film_crew_at_Berlin_Film_Festival_2026%2C_%28P1240299%29.jpg/1920px-Dust_film_crew_at_Berlin_Film_Festival_2026%2C_%28P1240299%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d9/Dust_film_crew_at_Berlin_Film_Festival_2026%2C_%28P1240299%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: User:Celestinesucess
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4608x3171
+saved_dimensions: 1600x1101
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Dust film crew at Berlin Film Festival 2026
+categories: GFDL|License migration redundant|Self-published work|CC-BY-SA-2.0+|Uploaded with LrMediaWiki|Celestinesucess|2026 Berlin Film Festival/Photo Project
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

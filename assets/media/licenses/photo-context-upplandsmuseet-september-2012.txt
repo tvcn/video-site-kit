@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-upplandsmuseet-september-2012
+commons_title: File:Upplandsmuseet September 2012.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Upplandsmuseet_September_2012.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Upplandsmuseet_September_2012.jpg/1920px-Upplandsmuseet_September_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/ba/Upplandsmuseet_September_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Arild Vågen
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 3162x2530
+saved_dimensions: 1600x1280
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The old University mill on the Fyris River in central Uppsala. Now housing the county museum (Upplandsmuseet) of Uppsala County. The exterior of the building was used by Ingmar Bergman for the bishop's house in the film Fanny and Alexander (1982).
+categories: Akademikvarnen|Taken with Nikon D7000|Self-published work|Featured pictures by Arild Vågen|Images by Arild Vågen|Water reflections of buildings in Sweden|Featured pictures of Uppsala County|Water reflections of trees in Sweden|Media created by technology pool of Wikimedia Sverige|Featured pictures created by technology pool of Wikimedia Sverige|Sweden photographs taken on 2012-10-06|Files with coo
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-16T11:01:05.979Z",
+  "audited_at": "2026-12-16T16:00:23.572Z",
   "mode": "mobile-local-static",
   "ok": true,
   "summary": {
@@ -12,7 +12,7 @@
   "rows": [
     {
       "site": "main",
-      "url": "http://127.0.0.1:51342/",
+      "url": "http://127.0.0.1:63264/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
@@ -24,7 +24,7 @@
     },
     {
       "site": "story",
-      "url": "http://127.0.0.1:57706/",
+      "url": "http://127.0.0.1:56710/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
@@ -36,31 +36,31 @@
     },
     {
       "site": "shoot",
-      "url": "http://127.0.0.1:58556/",
+      "url": "http://127.0.0.1:55970/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1352,
+      "lcp_ms": 1353,
       "cls": 0,
-      "tbt_ms": 0,
-      "speed_index_ms": 1352
+      "tbt_ms": 18,
+      "speed_index_ms": 1353
     },
     {
       "site": "post",
-      "url": "http://127.0.0.1:57773/",
+      "url": "http://127.0.0.1:62537/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1352,
+      "lcp_ms": 1353,
       "cls": 0,
-      "tbt_ms": 0,
-      "speed_index_ms": 1352
+      "tbt_ms": 11,
+      "speed_index_ms": 1353
     },
     {
       "site": "animation",
-      "url": "http://127.0.0.1:58645/",
+      "url": "http://127.0.0.1:54623/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
@@ -72,19 +72,19 @@
     },
     {
       "site": "formats",
-      "url": "http://127.0.0.1:65388/",
+      "url": "http://127.0.0.1:64014/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1353,
+      "lcp_ms": 1502,
       "cls": 0,
       "tbt_ms": 0,
-      "speed_index_ms": 1353
+      "speed_index_ms": 1502
     },
     {
       "site": "tools",
-      "url": "http://127.0.0.1:53525/",
+      "url": "http://127.0.0.1:61333/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
@@ -96,19 +96,19 @@
     },
     {
       "site": "context",
-      "url": "http://127.0.0.1:55077/",
+      "url": "http://127.0.0.1:63503/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1353,
+      "lcp_ms": 1352,
       "cls": 0,
-      "tbt_ms": 0,
-      "speed_index_ms": 1353
+      "tbt_ms": 20,
+      "speed_index_ms": 1352
     },
     {
       "site": "ai",
-      "url": "http://127.0.0.1:62287/",
+      "url": "http://127.0.0.1:60608/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,

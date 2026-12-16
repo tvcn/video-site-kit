@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-2025-tour-of-japan-p5250119
+commons_title: File:2025 Tour of Japan P5250119.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:2025_Tour_of_Japan_P5250119.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/2025_Tour_of_Japan_P5250119.jpg/1920px-2025_Tour_of_Japan_P5250119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/11/2025_Tour_of_Japan_P5250119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Fukumoto
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 3968x2976
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Official streaming video crew at the stage 8 of 2025 Tour of Japan, in Tokyo, Japan.
+categories: Self-published work|BMW motorcycles in Japan|People with video cameras in Japan|Unidentified BMW motorcycles|2025 Tour of Japan
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

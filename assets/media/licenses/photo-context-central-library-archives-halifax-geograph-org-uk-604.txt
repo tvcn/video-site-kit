@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-central-library-archives-halifax-geograph-org-uk-604
+commons_title: File:Central Library ^ Archives, Halifax - geograph.org.uk - 6046770.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Central_Library_%5E_Archives,_Halifax_-_geograph.org.uk_-_6046770.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/3/39/Central_Library_%5E_Archives%2C_Halifax_-_geograph.org.uk_-_6046770.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/39/Central_Library_%5E_Archives%2C_Halifax_-_geograph.org.uk_-_6046770.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Phil Champion
+credit: Geograph Britain and Ireland
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 1600x900
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Central Library & Archives, Halifax
+categories: Images from Geograph Britain and Ireland|Halifax Library (Square Road)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

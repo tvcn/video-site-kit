@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-context-hashima-movie-museum-2019-11-ac-3
+commons_title: File:Hashima Movie Museum 2019-11 ac (3).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Hashima_Movie_Museum_2019-11_ac_(3).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Hashima_Movie_Museum_2019-11_ac_%283%29.jpg/1920px-Hashima_Movie_Museum_2019-11_ac_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/96/Hashima_Movie_Museum_2019-11_ac_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Asturio Cantabrio
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 5839x3883
+saved_dimensions: 1600x1064
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: 岐阜県羽島市竹鼻町2624-1にある羽島市歴史民俗資料館・羽島市映画資料館。長野県下伊那郡根羽村の映画館「森盛会館」で使用されていた映写機。
+categories: Hashima Folk History Museum, Hashima Movie Museum|Self-published work|Film projectors in Japan
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

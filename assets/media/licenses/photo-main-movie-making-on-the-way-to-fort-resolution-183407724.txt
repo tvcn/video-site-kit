@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-main-movie-making-on-the-way-to-fort-resolution-183407724
+commons_title: File:Movie making on the way to Fort Resolution. (18340772493).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Movie_making_on_the_way_to_Fort_Resolution._(18340772493).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Movie_making_on_the_way_to_Fort_Resolution._%2818340772493%29.jpg/1920px-Movie_making_on_the_way_to_Fort_Resolution._%2818340772493%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f3/Movie_making_on_the_way_to_Fort_Resolution._%2818340772493%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Provincial Archives of Alberta
+credit: Movie making on the way to Fort Resolution.
+license_short: Public-Domain
+license_raw: 
+usage_terms: No known copyright restrictions
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 2982x1517
+saved_dimensions: 1600x814
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Cast and crew for an unknown film production. A11531
+categories: Films of Canada|Alberta in the 20th century|Westerns|Filmmaking|Culture of Alberta|Files from Provincial Archives of Alberta|Flickr images reviewed by FlickreviewR|Files from Flickr's 'The Commons'|Unidentified locations in Alberta
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-newton-stabilized-camera-head-on-a-technocrane
+commons_title: File:NEWTON stabilized camera head on a technocrane.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:NEWTON_stabilized_camera_head_on_a_technocrane.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/NEWTON_stabilized_camera_head_on_a_technocrane.jpg/1920px-NEWTON_stabilized_camera_head_on_a_technocrane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e6/NEWTON_stabilized_camera_head_on_a_technocrane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Testosterossa
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 2000x1500
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Empire Media using a Moviebird 52 foot telescopic camera crane with a Newton stabilized head to control a broadcast camera at a live TV show in Norway.
+categories: Television of Norway|Television studios|Technocrane|Camera cranes|Camera stabilizers|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

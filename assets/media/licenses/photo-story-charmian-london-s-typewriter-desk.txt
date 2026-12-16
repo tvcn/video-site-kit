@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-charmian-london-s-typewriter-desk
+commons_title: File:Charmian London's typewriter desk.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Charmian_London%27s_typewriter_desk.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/6/6f/Charmian_London%27s_typewriter_desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/6f/Charmian_London%27s_typewriter_desk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Marina Christensen
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 1280x960
+saved_dimensions: 1280x960
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Charmian London's typewriter desk. Jack London State Historic Park, Glen Ellen, CA.
+categories: Charmian London|Building interiors in California|February 2012 in California|Self-published work|Typewriter desks|Remington typewriters|2012 in Glen Ellen, California|Interior of Jack London's Cottage
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

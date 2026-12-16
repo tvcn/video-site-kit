@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-making-of-harry-potter-warner-bros-london-studio-ank
+commons_title: File:Making of Harry Potter, Warner Bros London Studio (Ank Kumar, Infosys) 06.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Making_of_Harry_Potter,_Warner_Bros_London_Studio_(Ank_Kumar,_Infosys)_06.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Making_of_Harry_Potter%2C_Warner_Bros_London_Studio_%28Ank_Kumar%2C_Infosys%29_06.jpg/1920px-Making_of_Harry_Potter%2C_Warner_Bros_London_Studio_%28Ank_Kumar%2C_Infosys%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/51/Making_of_Harry_Potter%2C_Warner_Bros_London_Studio_%28Ank_Kumar%2C_Infosys%29_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Ank Kumar
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4608x3456
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Making of Harry Potter, Warner Bros London Studio (Ank Kumar, Infosys)
+categories: Warner Bros. Studio Tour London (The Making of Harry Potter)|Harry Potter (character)|Warner Bros. Studios, Leavesden|Self-published work|Warner Bros. Studio Tour London (green screen)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

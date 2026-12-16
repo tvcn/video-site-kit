@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-camera-at-iris-2-filming
+commons_title: File:Camera at Iris 2 filming.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:Camera_at_Iris_2_filming.JPG
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Camera_at_Iris_2_filming.JPG/1920px-Camera_at_Iris_2_filming.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/88/Camera_at_Iris_2_filming.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Teemeah
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 2592x1944
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Camera at Iris 2 filming
+categories: Taken with Sony DSC-S3000|Video cameras|Camera cranes|Digital cinema cameras|Self-published work|Film locations of Iris II
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

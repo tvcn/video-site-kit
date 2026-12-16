@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-flickr-proteusbcn-eurovision-song-contes-2004-istamb
+commons_title: File:Flickr - proteusbcn - Eurovision Song Contes 2004 - Istambul (40).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Flickr_-_proteusbcn_-_Eurovision_Song_Contes_2004_-_Istambul_(40).jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/6/68/Flickr_-_proteusbcn_-_Eurovision_Song_Contes_2004_-_Istambul_%2840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/68/Flickr_-_proteusbcn_-_Eurovision_Song_Contes_2004_-_Istambul_%2840%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Daniel Aragay from Vacarisses, Catalunya
+credit: Eurovision Song Contes 2004 - Istambul
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 1600x1200
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Dos botonets de rès Innovason Sensory digital mixer
+categories: Digital audio workstations|Taken with Fujifilm FinePix S5000|Eurovision Song Contest 2004|Audio engineering|Flickr images reviewed by trusted users|Broadcasting audio consoles|Flickr images missing SDC creator|Digital audio consoles|FOH (sound reinforcement)|Sound reinforcement mixers|Innovason
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

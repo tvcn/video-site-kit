@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-fluorescence-in-calcite
+commons_title: File:Fluorescence in calcite.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Fluorescence_in_calcite.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Fluorescence_in_calcite.jpg/1920px-Fluorescence_in_calcite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/39/Fluorescence_in_calcite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Jan Pavelka
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 3456x2304
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Fluorescence and birefringence of 445 nm laser in calcite crystal. The blue laser beam is only visible when the blue light is scattered, for example, by dust particles. Due to the 1.3s exposure time, no individual dust particles can be seen. Dust particles are present in the air, but not in the crystal. In the crystal, some part of the blue light is absorbed and re-emitted as orange light, which is called fluorescence. Most of the blue light just continues to the other end of the crystal. On the lower left you can see the laser beam going in. Part of the light is reflected on the front surface of the crystal; this is the beam you see on the upper left. In the crystal, the two polarisations are refracted by different angles, forming two beams in the crystal. At the end surface, the two beam
+categories: Images from European Science Photo Competition 2015 in the Czech Republic|Birefringence|Self-published work|Featured pictures on Wikipedia, English|Featured pictures on Wikipedia, Persian|Featured pictures of minerals|Fluorescent calcite|General category images from European Science Photo Competition 2015|Featured pictures from Wiki Science Competition|Laser beams|Pictures of the Year/2016 (finali
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-body-camera-police-body-camera-bodyworn-794101
+commons_title: File:Body-Camera-Police-Body-Camera-Bodyworn-794101.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Body-Camera-Police-Body-Camera-Bodyworn-794101.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Body-Camera-Police-Body-Camera-Bodyworn-794101.jpg/1920px-Body-Camera-Police-Body-Camera-Bodyworn-794101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/2d/Body-Camera-Police-Body-Camera-Bodyworn-794101.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Utility Inc from Pixabay
+credit: https://pixabay.com/photos/bodyworn-body-camera-794101/
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 5616x3416
+saved_dimensions: 1600x973
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Body Camera Police Body Camera Bodyworn
+categories: CC-Zero|Body worn video (police equipment)|Images from Pixabay|Photos transferred by User:Jeff G. from Pixabay
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

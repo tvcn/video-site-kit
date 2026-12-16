@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-animation-brandon-kutcha-creating-origami-animation-2
+commons_title: File:Brandon Kutcha Creating Origami Animation (2).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Brandon_Kutcha_Creating_Origami_Animation_(2).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Brandon_Kutcha_Creating_Origami_Animation_%282%29.jpg/1920px-Brandon_Kutcha_Creating_Origami_Animation_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/97/Brandon_Kutcha_Creating_Origami_Animation_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Intel Free Press
+credit: https://www.flickr.com/photos/intelfreepress/6523895613/sizes/o/in/photostream/
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 3456x2304
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: John McNeil Studio co-director Brandon Kuchta helped turn the origami designs into moving imagery using Amazon’s EC2, or Elastic Compute Cloud. The McNeil team needed to render 9,000 hours of digital artwork. If they had to use only one in-house computer, it would've taken a year and yet they had a week to do the rendering phase of this particular project. Using their internal render farm, it would've taken more like six weeks to render everything. Intel Free Press story: Cloud Computing Democratizes Digital Animation. Pay-as-you-go datacenter processing power creates opportunity for smaller business.
+categories: Taken with Canon EOS 350D|Origami|Amazon Elastic Compute Cloud|Render farm|Flickr images reviewed by FlickreviewR|Flickr images missing SDC source of file|3D computer animations|Files from Intel Free Press Flickr stream|Animation production|Brandon Kuchta|John McNeil Studio - creating Origami animation using Amazon ec2 as render farm|Flickr images missing SDC Flickr photo ID|Flickr images missing 
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

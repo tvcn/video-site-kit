@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-kaliprasad-raji
+commons_title: File:Kaliprasad Raji.png
+source_page_url: https://commons.wikimedia.org/wiki/File:Kaliprasad_Raji.png
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Kaliprasad_Raji.png/1920px-Kaliprasad_Raji.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/b6/Kaliprasad_Raji.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Subhashish Panigrahi
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 3840x2160
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Kaliprasad Raji during the documentation of the Raji language in the Bardiya district of Nepal. This commissioned photograph was taken during a video interview in which Raji, a fluent, native Raji speaker from Bardiya district, Nepal, introduces himself and discusses how his language is used every day. Raji was interviewed on the 25th February, 2026, by Uday Raj Aaley in the former's home in Nepal. The interview was subtitled in Nepali at the location by Aaley, based on a verbatim Nepali translation by Raji. Footage and subtitles were edited by Subhashish Panigrahi and were published under the OpenSpeaks Archives project in 2026. Metadata Project/work name: OpenSpeaks Archives Country: Nepal Language: Raji Format: Photograph, screen grab Color: Color Creator: Dirgha Bahadur Chaudhary Role:
+categories: Personality rights warning|Self-published work|Images with extracted images|Images from Wiki Loves Folklore 2026|Images from Wiki Loves Folklore 2026 in India|Files uploaded from OpenSpeaks Archives in 2026|Raji language|Raji people|Media related to WMF grant ID G-GS-2502-18088|Kaliprasad Raji
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

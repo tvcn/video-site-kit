@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-femp-31-6235-30885657272
+commons_title: File:FEMP 31 6235 (30885657272).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:FEMP_31_6235_(30885657272).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/FEMP_31_6235_%2830885657272%29.jpg/1920px-FEMP_31_6235_%2830885657272%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a3/FEMP_31_6235_%2830885657272%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: U.S. Department of Energy from United States
+credit: FEMP 31 6235
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 2881x1979
+saved_dimensions: 1600x1099
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: PRODUCTION SUPERVISOR AT CRUCIBLE BURNOUT AND CLEANING AREA IN PLANT 5, THE METALS PRODUCTION PLANT For more information or additional images, please contact 202-586-5251.
+categories: Fernald Feed Materials Production Center|PD US DOE|Flickr images reviewed by FlickreviewR 2|USGov files uploaded by OceanAtoll|Office of Environmental Management
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

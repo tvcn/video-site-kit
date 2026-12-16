@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-story-ikorodu-lagos-lisabi-film-centre-nigeria-1978-design
+commons_title: File:Ikorodu Lagos Lisabi Film Centre Nigeria 1978 Designed by Michael Olutusen Onafowokan Sections Plan At Roof Gutter Lev Plan At Window Cill Level Drwg 017 012.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Ikorodu_Lagos_Lisabi_Film_Centre_Nigeria_1978_Designed_by_Michael_Olutusen_Onafowokan_Sections_Plan_At_Roof_Gutter_Lev_Plan_At_Window_Cill_Level_Drwg_017_012.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ikorodu_Lagos_Lisabi_Film_Centre_Nigeria_1978_Designed_by_Michael_Olutusen_Onafowokan_Sections_Plan_At_Roof_Gutter_Lev_Plan_At_Window_Cill_Level_Drwg_017_012.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/07/Ikorodu_Lagos_Lisabi_Film_Centre_Nigeria_1978_Designed_by_Michael_Olutusen_Onafowokan_Sections_Plan_At_Roof_Gutter_Lev_Plan_At_Window_Cill_Level_Drwg_017_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Onafowokan Michael Olutusen
+credit: Find & Tell Elsewhere is an initiative of the Canadian Centre for Architecture (CCA) in Montreal that uses a post-custodial approach to make visible and available for research previously inaccessible architectural archives and to support local historians and researchers in sharing their work globally. The Nigeria project is a collaboration with Heritage Conservation Integration (Prof. Warebi Gabriel Brisibe, Dr EO Ola-Adisa, Arc. Yinka Williams, Abigail S. Duke, Asuru Lutherking Petercan) to curate and digitize the architectural drawings of first-generation Nigerian architects, celebrating their foundational contributions to the architectural landscape.Access to drawings of Chief Arc. Michael Olutusen Onafowokan was provided by Onafowokan Cityscape Limited, who are the custodians of his work.For more information: CCA Find and Tell Elsewhere
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 3937x2580
+saved_dimensions: 1600x1048
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Sections Plan At Roof Gutter Lev Plan At Window Cill Level Drwg 017 for Ikorodu Lagos Lisabi Film Centre
+categories: Architectural drawings|Uploaded with pattypan|Items with VRTS permission confirmed|Buildings by Michael Olutusen Onafowokan|Film centers in Nigeria
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

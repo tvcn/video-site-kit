@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-control-desk-with-monitor
+commons_title: File:Control desk with monitor.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Control_desk_with_monitor.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Control_desk_with_monitor.jpg/1920px-Control_desk_with_monitor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/74/Control_desk_with_monitor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Leon Brooks
+credit: http://www.public-domain-image.com/public-domain-images-pictures-free-stock-photos/objects-public-domain-images-pictures/electronics-devices-public-domain-images-pictures/control-desk-with-monitor.jpg
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 2560x1920
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Image title: Control desk with monitor Image from Public domain images website, http://www.public-domain-image.com/full-image/objects-public-domain-images-pictures/electronics-devices-public-domain-images-pictures/control-desk-with-monitor.jpg.html
+categories: Electronic devices|PD-author|Lighting consoles|Images uploaded by Fæ|Public-domain-image.com|Public-domain-image.com (check needed)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

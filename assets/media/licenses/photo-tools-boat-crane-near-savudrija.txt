@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-boat-crane-near-savudrija
+commons_title: File:Boat crane near Savudrija.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Boat_crane_near_Savudrija.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Boat_crane_near_Savudrija.jpg/1920px-Boat_crane_near_Savudrija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/72/Boat_crane_near_Savudrija.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: This Photo was taken by Miha Peče. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email pc.osx.li...
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 8244x5454
+saved_dimensions: 1600x1058
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Boat crane near Savudrija with small fishing vessel. Two transoceanic cargo ships in the background.
+categories: Savudrija|Grua (Savudrija)|Self-published work|Seascapes of Croatia|Fishing ships of Croatia|Files with coordinates missing SDC location of creation|Container ships in Croatia|Images by User:Miha Peče|Boat cranes in Croatia
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-gooi-vecht-studio-audio-1-control-room-with-nuendo-6
+commons_title: File:Gooi & Vecht Studio, Audio 1 control room with Nuendo 6.5.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Gooi_%26_Vecht_Studio,_Audio_1_control_room_with_Nuendo_6.5.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Gooi_%26_Vecht_Studio%2C_Audio_1_control_room_with_Nuendo_6.5.jpg/1920px-Gooi_%26_Vecht_Studio%2C_Audio_1_control_room_with_Nuendo_6.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/c6/Gooi_%26_Vecht_Studio%2C_Audio_1_control_room_with_Nuendo_6.5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Marco Raaphorst from The Hague, The Netherlands
+credit: Gooi & Vecht Studio
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 2977x1987
+saved_dimensions: 1600x1068
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: After years of using hardware Neve stuff, the studio is now software based using Macs and PCs. Their main app is Nuendo running on PC. www.gvstudio.nl/ Audio 1: 5.1 & Audio 2: 2.1 recording & mixing DAW: Steinberg Nuendo 6 Plugins among others Waves & Universal Audio Custom made mic pre-amp. Neumann mic’s Recorded caller message space (Inspreek ruimte) for several people. Genelec 5.1/2.1 monitoring 50″ LCD monitor Pinguin Spectrum Analizer MIDI Keyboard for ‘inlachen’ and applaus MPEG 1 Layer 2/3 ISDN CODEC Source Connect & Skype Music & SFX Libraries on local server and the Internet. Tags: Holland The Netherlands Nederland Hilversum Gooi & Vecht Studio studio Nuendo marcoraaphorst Raapie Raaphorst marcoraaphorst.com Melodiefabriek
+categories: Digital audio workstations|Taken with Sony DSC-P200|Steinberg Nuendo|Audio engineers|Media Park, Hilversum|Genelec|Flickr images reviewed by FlickreviewR|Netherlands photographs taken on 2007-02-07|2007 in Hilversum|Photographs by Marco Raaphorst|Control rooms of recording studios|Audio control surfaces|Music editing|Gooi & Vecht Studio
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

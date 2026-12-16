@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-the-sting-film-on-location-in-pasadena
+commons_title: File:The Sting (film) on location in Pasadena.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:The_Sting_(film)_on_location_in_Pasadena.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/The_Sting_%28film%29_on_location_in_Pasadena.jpg/1920px-The_Sting_%28film%29_on_location_in_Pasadena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/08/The_Sting_%28film%29_on_location_in_Pasadena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: A. T. Service
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 3640x2365
+saved_dimensions: 1600x1039
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The Sting being filmed on location in 35 W Union St., Pasadena, CA. Note use of stand-ins for the actors as the shot is set up. In the movie the location is the Wabash Club street in Joliet, Illinois, in September 1936 [1].
+categories: The Sting|Culture of Pasadena, California|Film locations in California|Self-published work|Making of films
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

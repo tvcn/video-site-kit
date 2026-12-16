@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-editathon-at-bmcc-02
+commons_title: File:Editathon at BMCC 02.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Editathon_at_BMCC_02.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Editathon_at_BMCC_02.jpg/1920px-Editathon_at_BMCC_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/9f/Editathon_at_BMCC_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Heathart
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4032x3024
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Editathon with Black Lunch Table and Wikimedia NYC at Borough Manhattan Community College
+categories: Self-published work|Black Lunch Table at BMCC
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

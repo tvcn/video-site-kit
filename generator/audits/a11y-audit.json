@@ -1,14 +1,14 @@
 {
-  "audited_at": "2026-12-16T12:45:25.288Z",
+  "audited_at": "2026-12-16T15:55:26.950Z",
   "out_dir": "out",
   "mode": "static-wcag22-aa",
   "stats": {
-    "pages_checked": 1458,
-    "images": 2384,
-    "links": 96968,
-    "buttons": 8632,
-    "inputs": 86,
-    "skipped_compat": 970,
+    "pages_checked": 1690,
+    "images": 3662,
+    "links": 118763,
+    "buttons": 10086,
+    "inputs": 4791,
+    "skipped_compat": 1132,
     "skipped_ai": 58,
     "skipped_app": 1
   },

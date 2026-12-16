@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-main-kanutfilmskanutfilms-is-an-indian-film-production-an
+commons_title: File:KanutfilmsKanutfilms is an Indian film production and distribution.png
+source_page_url: https://commons.wikimedia.org/wiki/File:KanutfilmsKanutfilms_is_an_Indian_film_production_and_distribution.png
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/KanutfilmsKanutfilms_is_an_Indian_film_production_and_distribution.png/1920px-KanutfilmsKanutfilms_is_an_Indian_film_production_and_distribution.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/63/KanutfilmsKanutfilms_is_an_Indian_film_production_and_distribution.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Ddcvrrrr
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 3264x1836
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Kanutfilms is an Indian film production and distribution company based in Odisha, India. Founded in 2025, it focuses on producing films across multiple languages,
+categories: CC-Zero|Film production companies|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

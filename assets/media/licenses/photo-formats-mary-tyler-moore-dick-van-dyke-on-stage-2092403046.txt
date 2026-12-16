@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-mary-tyler-moore-dick-van-dyke-on-stage-2092403046
+commons_title: File:Mary Tyler Moore, Dick Van Dyke on stage (2092403046).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Mary_Tyler_Moore,_Dick_Van_Dyke_on_stage_(2092403046).jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/7/79/Mary_Tyler_Moore%2C_Dick_Van_Dyke_on_stage_%282092403046%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/79/Mary_Tyler_Moore%2C_Dick_Van_Dyke_on_stage_%282092403046%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Alan Light
+credit: Mary Tyler Moore, Dick Van Dyke on stage Uploaded by MaybeMaybeMaybe
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 1565x1037
+saved_dimensions: 1565x1037
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: 1988 Emmy Awards NOTE: Permission granted to copy, publish, broadcast or post any of my photos, but please credit "photo by Alan Light" if you can. Thanks. Scanned from the original 35MM film negative.
+categories: 1988 Primetime Emmy Awards|Flickr images reviewed by File Upload Bot (Magnus Manske)|Photographs by Alan Light|Mary Tyler Moore in 1988|Dick Van Dyke in 1988
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

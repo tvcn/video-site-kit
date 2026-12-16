@@ -117,6 +117,31 @@ if (contrast) {
   add('contrast', 'a11y-contrast.json', failed === 0, null, contrast);
 }
 
+const sourcesArchive = load('sources-archive-audit.json');
+if (sourcesArchive) {
+  add('sources-archive', 'sources-archive-audit.json', Boolean(sourcesArchive.ok), sourcesArchive.ok ? 'pass' : 'fail', {
+    rows: sourcesArchive.rows, archived: sourcesArchive.archived, no_snapshot: sourcesArchive.no_snapshot,
+    cited_sources: sourcesArchive.cited_sources, pages_with_visible_archive_note: sourcesArchive.pages_with_visible_archive_note,
+    missing: sourcesArchive.missing,
+  }, Number(sourcesArchive.missing || 0) ? '部分来源缺少存档说明' : '');
+} else add('sources-archive', 'sources-archive-audit.json', false, 'missing', {}, 'report missing');
+
+const photoCoverage = load('photo-coverage-audit.json');
+if (photoCoverage) {
+  add('photo-coverage', 'photo-coverage-audit.json', Boolean(photoCoverage.ok), photoCoverage.ok ? 'pass' : 'fail', {
+    stock_photo_assets: photoCoverage.stock_photo_assets, rendered_stock_photo_figures: photoCoverage.rendered_stock_photo_figures,
+    issues: (photoCoverage.issues || []).length,
+  });
+} else add('photo-coverage', 'photo-coverage-audit.json', false, 'missing', {}, 'report missing');
+
+const externalLinks = load('external-link-audit.json');
+if (externalLinks) {
+  const failed = Number(externalLinks.failed || 0);
+  add('external-link-health', 'external-link-audit.json', failed === 0, failed === 0 ? 'pass' : 'warn', {
+    total: externalLinks.total, reachable: externalLinks.reachable, failed, generated_at: externalLinks.generated_at,
+  }, failed ? '外链健康受 403/429/超时/失效影响，明细见 external-link-audit.json' : '');
+} else add('external-link-health', 'external-link-audit.json', false, 'warn', {}, '未运行（需代理环境）');
+
 const out = {
   schema_version: 1,
   generated_at: new Date().toISOString(),

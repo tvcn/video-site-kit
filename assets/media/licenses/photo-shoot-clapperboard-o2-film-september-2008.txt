@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-clapperboard-o2-film-september-2008
+commons_title: File:Clapperboard, O2 film, September 2008.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Clapperboard,_O2_film,_September_2008.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Clapperboard%2C_O2_film%2C_September_2008.jpg/1920px-Clapperboard%2C_O2_film%2C_September_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/33/Clapperboard%2C_O2_film%2C_September_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Mattbr
+credit: Clapperboard on Flickr
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 2812x1926
+saved_dimensions: 1600x1096
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: A Denecke TS-3 clapperboard in use during the shooting of a film for O2.
+categories: Images with annotations|Clapperboards|2008-09-26|Flickr images reviewed by FlickreviewR|Files with derivative versions|Black, blue, green, red, yellow|SMPTE timecode|Telefónica O2
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

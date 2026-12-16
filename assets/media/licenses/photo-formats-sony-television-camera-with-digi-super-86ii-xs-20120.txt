@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-sony-television-camera-with-digi-super-86ii-xs-20120
+commons_title: File:Sony television camera with DIGI SUPER 86II xs 20120211a.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sony_television_camera_with_DIGI_SUPER_86II_xs_20120211a.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Sony_television_camera_with_DIGI_SUPER_86II_xs_20120211a.jpg/1920px-Sony_television_camera_with_DIGI_SUPER_86II_xs_20120211a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/c8/Sony_television_camera_with_DIGI_SUPER_86II_xs_20120211a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: ArildV
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 3872x2592
+saved_dimensions: 1600x1071
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Sony digital television camera with a DIGI SUPER 86II xs lens from Canon. The camera was used during a bandy match between Hammarby and GAIS in Elitserien, Zinkendamms IP (Stockholm) 2012-02-11.
+categories: Taken with Nikon D80|Self-published work|Images by Arild Vågen|Media created by technology pool of Wikimedia Sverige|Sweden photographs taken on 2012-02-11|Hammarby vs GAIS 2012-02-11|Sony television cameras|Canon DIGISUPER lenses|Canon studio/field lenses|EFP cameras
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-lens-helios-44-m-extension-tubes-and-hood
+commons_title: File:Lens Helios 44 M, extension tubes and hood.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Lens_Helios_44_M,_extension_tubes_and_hood.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Lens_Helios_44_M%2C_extension_tubes_and_hood.jpg/1920px-Lens_Helios_44_M%2C_extension_tubes_and_hood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/0d/Lens_Helios_44_M%2C_extension_tubes_and_hood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Dmitry Makeev
+credit: Own work (Private collection)
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 7000x4259
+saved_dimensions: 1600x973
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Lens "Helios 44 M", extension tubes and hood.
+categories: Extension tubes|Self-published work|Photographs by Dmitry Makeev/Photographic equipment|Photographic lenses on white background|Helios-44M|Images of Russia by Dmitry Makeev|Photographs by Dmitry Makeev taken in 2019
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-animation-nikon-f65-slr-film-camera-with-nikkor-28-100mm-1-3-5
+commons_title: File:Nikon F65 SLR Film Camera With Nikkor 28-100mm 1-3.5-5.6 G (front with removed lens horizontal) - 50985924907.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Nikon_F65_SLR_Film_Camera_With_Nikkor_28-100mm_1-3.5-5.6_G_(front_with_removed_lens_horizontal)_-_50985924907.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Nikon_F65_SLR_Film_Camera_With_Nikkor_28-100mm_1-3.5-5.6_G_%28front_with_removed_lens_horizontal%29_-_50985924907.jpg/1920px-Nikon_F65_SLR_Film_Camera_With_Nikkor_28-100mm_1-3.5-5.6_G_%28front_with_removed_lens_horizontal%29_-_50985924907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Nikon_F65_SLR_Film_Camera_With_Nikkor_28-100mm_1-3.5-5.6_G_%28front_with_removed_lens_horizontal%29_-_50985924907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Martin Pettitt
+credit: https://www.flickr.com/photos/95012874@N00/50985924907/
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 5334x2761
+saved_dimensions: 1600x828
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Nikon F65 SLR Film Camera With Nikkor 28-100mm 1-3.5-5.6 G (front with removed lens horizontal)
+categories: Nikon F65|Flickr images reviewed by FlickreviewR 2
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

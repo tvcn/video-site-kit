@@ -1,0 +1,457 @@
+{
+  "generated_at": "2026-12-16",
+  "replaced": 50,
+  "retained_ai_covers": 12,
+  "items": [
+    {
+      "id": "ai-cover-2d-lightbox",
+      "file": "assets/2d-lightbox.jpg",
+      "photo_asset": "photo-animation-ever-glory-publishing-booth-information-desk-and-exi",
+      "commons_title": "File:Ever Glory Publishing booth information desk and exit 20190122.jpg",
+      "license": "CC0-1.0",
+      "creator": "玄史生",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-3d-desk",
+      "file": "assets/3d-desk.jpg",
+      "photo_asset": "photo-animation-animation-filming-machine-desk-top-2023-09-14",
+      "commons_title": "File:Animation filming machine desk top 2023-09-14.jpg",
+      "license": "CC0-1.0",
+      "creator": "Asanagi",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-ai-look",
+      "file": "assets/ai-look.jpg",
+      "photo_asset": "photo-tools-scaring-crows-studios-in-2010-daw-eurodesk-audio-con",
+      "commons_title": "File:Scaring Crows Studios in 2010 - DAW, Eurodesk audio console, near field monitor, and additional tape recorders (2010-03-14 00.31.33 by John Clift).jpg",
+      "license": "CC-BY-2.0",
+      "creator": "John Clift",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-ai-room-consistency",
+      "file": "assets/ai-room-consistency.jpg",
+      "photo_asset": "photo-post-video-production-workers-in-studio-studying-bank-of",
+      "commons_title": "File:Video production workers in studio studying bank of monitors showing camera views.jpg",
+      "license": "Public-Domain",
+      "creator": "Ryan Hagerty",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-animation-lip-sync",
+      "file": "assets/animation-lip-sync.jpg",
+      "photo_asset": "photo-animation-kyoto-animation-studio-1a",
+      "commons_title": "File:Kyoto Animation Studio 1a.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Mike Hattsu",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-animation-walk",
+      "file": "assets/animation-walk.jpg",
+      "photo_asset": "photo-animation-the-storyboard-tool-in-celtx",
+      "commons_title": "File:The Storyboard tool in Celtx.png",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Drivethru70",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-audio-boom",
+      "file": "assets/audio-boom.jpg",
+      "photo_asset": "photo-tools-audio-mixer-close-up",
+      "commons_title": "File:Audio mixer close up.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Lchader",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-b-roll-street",
+      "file": "assets/b-roll-street.jpg",
+      "photo_asset": "photo-shoot-on-location-spring-street-1",
+      "commons_title": "File:On location Spring Street 1.jpg",
+      "license": "CC-BY-SA-3.0",
+      "creator": "Downtowngal",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-brand-set",
+      "file": "assets/brand-set.jpg",
+      "photo_asset": "photo-tools-orthikon-television-camera-1957-29408138332",
+      "commons_title": "File:Orthikon television camera, 1957 (29408138332).jpg",
+      "license": "Public-Domain",
+      "creator": "Archives of the Finnish Broadcasting Company Yle",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-budget-desk",
+      "file": "assets/budget-desk.jpg",
+      "photo_asset": "photo-tools-drum-set-ready-for-practice-in-a-music-studio-with-m",
+      "commons_title": "File:Drum set ready for practice in a music studio with microphone and cymbals.jpg",
+      "license": "CC-BY-2.0",
+      "creator": "Shixart1985",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-budget-map",
+      "file": "assets/budget-map.jpg",
+      "photo_asset": "photo-tools-mixing-desk-and-stage-geograph-org-uk-4160998",
+      "commons_title": "File:Mixing desk and stage - geograph.org.uk - 4160998.jpg",
+      "license": "CC-BY-SA-2.0",
+      "creator": "John Winder",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-call-sheet",
+      "file": "assets/call-sheet.jpg",
+      "photo_asset": "photo-tools-zeiss-batis-sonnar-f1-8-85",
+      "commons_title": "File:Zeiss Batis Sonnar F1.8 85.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Franz van Duns",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-camera-move",
+      "file": "assets/camera-move.jpg",
+      "photo_asset": "photo-tools-camera-and-telescopic-lens-on-a-tripod-onithology-7j",
+      "commons_title": "File:Camera and telescopic lens on a tripod -onithology-7July2007.jpg",
+      "license": "CC-BY-2.0",
+      "creator": "Roland Tanglao",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-casting",
+      "file": "assets/casting.jpg",
+      "photo_asset": "photo-tools-drawing-of-the-monitor-nara-100306989",
+      "commons_title": "File:Drawing of the Monitor - NARA - 100306989.jpg",
+      "license": "Public-Domain",
+      "creator": "Unknown authorUnknown author or not provided",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-color-suite",
+      "file": "assets/color-suite.jpg",
+      "photo_asset": "photo-post-yamaha-ns-10-monitor-at-audio-mix-house-studio-c-134",
+      "commons_title": "File:Yamaha NS-10 monitor at Audio Mix House, Studio C (13430679745).jpg",
+      "license": "CC-BY-2.0",
+      "creator": "Audio Mix House from United States",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-conflict-kitchen",
+      "file": "assets/conflict-kitchen.jpg",
+      "photo_asset": "photo-tools-a-new-day-in-samoa-film-reel-8972699595",
+      "commons_title": "File:A New Day in Samoa Film Reel (8972699595).jpg",
+      "license": "CC-BY-2.0",
+      "creator": "Archives New Zealand from New Zealand",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-cutting-points",
+      "file": "assets/cutting-points.jpg",
+      "photo_asset": "photo-tools-video-editor",
+      "commons_title": "File:VIDEO EDITOR.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Maurice TUYISHIME",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-delivery-specs",
+      "file": "assets/delivery-specs.jpg",
+      "photo_asset": "photo-tools-control-desk-with-monitor",
+      "commons_title": "File:Control desk with monitor.jpg",
+      "license": "Public-Domain",
+      "creator": "Leon Brooks",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-digital-human",
+      "file": "assets/digital-human.jpg",
+      "photo_asset": "photo-tools-pioneer-digital-audio-tape-deck-d-07",
+      "commons_title": "File:PIONEER DIGITAL AUDIO TAPE DECK D-07.jpg",
+      "license": "CC-BY-4.0",
+      "creator": "軍事用懐中電灯",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-documentary-field",
+      "file": "assets/documentary-field.jpg",
+      "photo_asset": "photo-tools-television-camera-fortepan-60728",
+      "commons_title": "File:Television camera Fortepan 60728.jpg",
+      "license": "CC-BY-SA-3.0",
+      "creator": "FOTO:Fortepan — ID 60728: Adományozó/Donor: Krantz Károly. archive copy at the Wayback Machine",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-early-cinema",
+      "file": "assets/early-cinema.jpg",
+      "photo_asset": "photo-context-onomichi-cinema-museum-film-projector-ac-7",
+      "commons_title": "File:Onomichi Cinema Museum film projector ac (7).jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Asturio Cantabrio",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-edit-suite",
+      "file": "assets/edit-suite.jpg",
+      "photo_asset": "photo-post-before-and-after-image-of-photo-editing-on-three-per",
+      "commons_title": "File:Before-and-after image of photo editing on three personal computers which were a bit bent before.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Trinity77.jpg: Tim Colegrove derivative works: Pittigrilli",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-interview-light",
+      "file": "assets/interview-light.jpg",
+      "photo_asset": "photo-tools-field-production-lighting-and-camera-rig-2",
+      "commons_title": "File:Field Production Lighting and Camera Rig 2.jpg",
+      "license": "CC-BY-4.0",
+      "creator": "Tessa Bury",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-interview-two-person",
+      "file": "assets/interview-two-person.jpg",
+      "photo_asset": "photo-tools-petrol-lamp-typewriter-office-light-soldier-desk-int",
+      "commons_title": "File:Petrol lamp, typewriter, office, light, soldier, desk, interior Fortepan 71318.jpg",
+      "license": "CC-BY-SA-3.0",
+      "creator": "FOTO:Fortepan — ID 71318: Adományozó/Donor: Lissák Tivadar.",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-lens-distance",
+      "file": "assets/lens-distance.jpg",
+      "photo_asset": "photo-tools-holo-camera-rig-nara-17475297",
+      "commons_title": "File:HOLO CAMERA RIG - NARA - 17475297.jpg",
+      "license": "Public-Domain",
+      "creator": "Hank Seidel",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-location-scout",
+      "file": "assets/location-scout.jpg",
+      "photo_asset": "photo-tools-will-thomas-photographer-on-location-in-western-nort",
+      "commons_title": "File:Will Thomas photographer on location in Western North Carolina.jpg (1 of 1).jpg",
+      "license": "CC-BY-4.0",
+      "creator": "WillThomas",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-mix-dialogue",
+      "file": "assets/mix-dialogue.jpg",
+      "photo_asset": "photo-formats-mixing-console-setup-in-a-modern-studio-showcasing-p",
+      "commons_title": "File:Mixing console setup in a modern studio showcasing professional sound equipment and controls undefined.jpg",
+      "license": "CC-BY-2.0",
+      "creator": "Shixart1985",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-phone-screen",
+      "file": "assets/phone-screen.jpg",
+      "photo_asset": "photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup",
+      "commons_title": "File:Old-fashioned analog camera on an old book closeup.jpg",
+      "license": "CC-BY-2.0",
+      "creator": "Shixart1985",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-photo-studio",
+      "file": "assets/photo-studio.jpg",
+      "photo_asset": "photo-context-camera-on-old-orange-book-unsplash",
+      "commons_title": "File:Camera on old orange book (Unsplash).jpg",
+      "license": "CC0-1.0",
+      "creator": "Michael Mroczek mroczekm",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-product-table",
+      "file": "assets/product-table.jpg",
+      "photo_asset": "photo-tools-studio-tv-interni",
+      "commons_title": "File:Studio TV Interni.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Saverio Caracciolo",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-rights-desk",
+      "file": "assets/rights-desk.jpg",
+      "photo_asset": "photo-context-nmp-central-library-archives-manila-aug-2024",
+      "commons_title": "File:NMP Central Library & Archives, Manila, Aug 2024.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Ralff Nestor Nacor",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-room-tone",
+      "file": "assets/room-tone.jpg",
+      "photo_asset": "photo-formats-studio-2-drum-room-a-favorite-of-cozy-powell-5371950",
+      "commons_title": "File:Studio 2 drum room - a favorite of Cozy Powell (53719506547).jpg",
+      "license": "CC-BY-2.0",
+      "creator": "Steve Knight from Halstead, United Kingdom",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-scene-room",
+      "file": "assets/scene-room.jpg",
+      "photo_asset": "photo-tools-barrandov-studios-2019",
+      "commons_title": "File:Barrandov Studios 2019.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "1: myself, Robinlight, user of Wikimedia Commons 1 2: Institut plánování a rozvoje hl. m. Prahy Hříbal Vojtěch Vyšehradská 57/2077 Praha 12800 2",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-screen-face",
+      "file": "assets/screen-face.jpg",
+      "photo_asset": "photo-formats-the-museum-of-moving-image-49399929613",
+      "commons_title": "File:The Museum of Moving Image (49399929613).jpg",
+      "license": "CC-BY-SA-2.0",
+      "creator": "Mig Gilbert from Brighton",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-shot-list-clipboard",
+      "file": "assets/shot-list-clipboard.jpg",
+      "photo_asset": "photo-shoot-driving-plates-360-camera-rig-at-the-2025-new-jersey",
+      "commons_title": "File:Driving plates 360 camera rig at the 2025 New Jersey Film Expo.jpg",
+      "license": "CC-BY-4.0",
+      "creator": "Tzim78",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-slate-continuity",
+      "file": "assets/slate-continuity.jpg",
+      "photo_asset": "photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90",
+      "commons_title": "File:Lighting the way- 379th ECES upgrade hangar lights (9028940).jpg",
+      "license": "Public-Domain",
+      "creator": "U.S. Air Force photo by Senior Airman Amanda Jett",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-sound-bridge",
+      "file": "assets/sound-bridge.jpg",
+      "photo_asset": "photo-context-diversity-sounds-recording-studio-in-ratingen-german",
+      "commons_title": "File:Diversity Sounds recording studio in Ratingen, Germany.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Xalo Mustafa",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-sound-post-desk",
+      "file": "assets/sound-post-desk.jpg",
+      "photo_asset": "photo-formats-ssl-xlogic-x-desk-superanalogue-summing-mixer-2017-0",
+      "commons_title": "File:SSL XLogic X-Desk SuperAnalogue summing mixer (2017-03-18 @pxhere 1193187).jpg",
+      "license": "CC0-1.0",
+      "creator": "g_sakketos",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-sound-room",
+      "file": "assets/sound-room.jpg",
+      "photo_asset": "photo-post-me-in-the-coach-house-studio-control-room-5371950661",
+      "commons_title": "File:Me in the Coach House Studio control room (53719506612).jpg",
+      "license": "CC-BY-2.0",
+      "creator": "Steve Knight from Halstead, United Kingdom",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-stop-motion",
+      "file": "assets/stop-motion.jpg",
+      "photo_asset": "photo-animation-taller-de-stop-motion",
+      "commons_title": "File:Taller de Stop Motion.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Consultorlab",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-storage-desk",
+      "file": "assets/storage-desk.jpg",
+      "photo_asset": "photo-tools-neumann-u87-condenser-microphone-on-the-piano-studio",
+      "commons_title": "File:Neumann U87 Condenser Microphone on the piano - Studio A, In Your Ear Studios.jpg",
+      "license": "CC-BY-SA-2.0",
+      "creator": "Will Fisher from Richmond, VA, United States",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-storyboard-desk",
+      "file": "assets/storyboard-desk.jpg",
+      "photo_asset": "photo-tools-microphone-in-spnn-podcast-studio",
+      "commons_title": "File:Microphone in SPNN Podcast studio.jpg",
+      "license": "CC-BY-4.0",
+      "creator": "Myotus",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-stripboard",
+      "file": "assets/stripboard.jpg",
+      "photo_asset": "photo-tools-mexican-butte-the-monitor-range-and-the-ralston-vall",
+      "commons_title": "File:Mexican Butte, the Monitor Range, and the Ralston Valley.jpg",
+      "license": "CC-BY-4.0",
+      "creator": "Amelia Hollis",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-subtitles-desk",
+      "file": "assets/subtitles-desk.jpg",
+      "photo_asset": "photo-post-kexp-studio-03-video-editing-room",
+      "commons_title": "File:KEXP studio 03 - video editing room.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Joe Mabel",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-talking-head",
+      "file": "assets/talking-head.jpg",
+      "photo_asset": "photo-formats-dock10-studios-mediacityuk-television-facility",
+      "commons_title": "File:Dock10 Studios MediaCityUK Television Facility.jpg",
+      "license": "CC0-1.0",
+      "creator": "Valienne",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-thumbnail-phone",
+      "file": "assets/thumbnail-phone.jpg",
+      "photo_asset": "photo-formats-nbc-color-camera-at-the-early-television-museum-june",
+      "commons_title": "File:NBC color camera at the Early Television Museum June 2022.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "DogsRNice",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-vertical-drama",
+      "file": "assets/vertical-drama.jpg",
+      "photo_asset": "photo-tools-aphrodisias-theatre-stage-edge-057",
+      "commons_title": "File:Aphrodisias Theatre Stage edge 057.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Dosseman",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-vfx-composite",
+      "file": "assets/vfx-composite.jpg",
+      "photo_asset": "photo-context-studio-2-piano-rockfield-used-by-chris-martin-to-wri",
+      "commons_title": "File:Studio 2 Piano Rockfield - used by Chris Martin to write \"Yellow\" (53720747909).jpg",
+      "license": "CC-BY-2.0",
+      "creator": "Steve Knight from Halstead, United Kingdom",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-voice-over",
+      "file": "assets/voice-over.jpg",
+      "photo_asset": "photo-post-brian-tetsuro-ivie-and-christian-schultz",
+      "commons_title": "File:Brian Tetsuro Ivie and Christian Schultz.jpg",
+      "license": "CC-BY-SA-4.0",
+      "creator": "Moments in Between",
+      "app_js_updated": 1
+    },
+    {
+      "id": "ai-cover-window-light-person",
+      "file": "assets/window-light-person.jpg",
+      "photo_asset": "photo-tools-lighting-the-way-379th-eces-upgrade-hangar-lights-90-2",
+      "commons_title": "File:Lighting the way- 379th ECES upgrade hangar lights (9028933).jpg",
+      "license": "Public-Domain",
+      "creator": "U.S. Air Force photo by Senior Airman Amanda Jett",
+      "app_js_updated": 1
+    }
+  ]
+}

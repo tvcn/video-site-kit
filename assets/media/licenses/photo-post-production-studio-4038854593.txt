@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-production-studio-4038854593
+commons_title: File:Production studio (4038854593).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Production_studio_(4038854593).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Production_studio_%284038854593%29.jpg/1920px-Production_studio_%284038854593%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/32/Production_studio_%284038854593%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Atomic Taco from Seattle, WA, USA
+credit: Production studio
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4272x2848
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: C-Trends, Underwriting credits, Club & Concert connection, and various other pre-recorded spots will be created here. Check out all of the photos!
+categories: KNHC-FM|2009 in Seattle|Dell monitors|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|October 2009 in Seattle|Post production studios
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

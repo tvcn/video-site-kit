@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-in-the-green-screen-studio-shooting-an-episode-of-th
+commons_title: File:In the Green-Screen Studio shooting an episode of the TV Show 'Evidence' in March 2021. Photo Credit - Abdullah Wahbe.png
+source_page_url: https://commons.wikimedia.org/wiki/File:In_the_Green-Screen_Studio_shooting_an_episode_of_the_TV_Show_%27Evidence%27_in_March_2021._Photo_Credit_-_Abdullah_Wahbe.png
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/In_the_Green-Screen_Studio_shooting_an_episode_of_the_TV_Show_%27Evidence%27_in_March_2021._Photo_Credit_-_Abdullah_Wahbe.png/1920px-In_the_Green-Screen_Studio_shooting_an_episode_of_the_TV_Show_%27Evidence%27_in_March_2021._Photo_Credit_-_Abdullah_Wahbe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/5b/In_the_Green-Screen_Studio_shooting_an_episode_of_the_TV_Show_%27Evidence%27_in_March_2021._Photo_Credit_-_Abdullah_Wahbe.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Mblegacy
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 3096x1848
+saved_dimensions: 1600x955
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: In the Green-Screen Studio shooting an episode of the TV Show 'Evidence' in March 2021. Photo Credit - Abdullah Wahbe.
+categories: CC-Zero|Self-published work|Farouk Abdul-Aziz
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

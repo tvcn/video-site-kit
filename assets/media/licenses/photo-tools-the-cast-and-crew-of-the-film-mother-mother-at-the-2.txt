@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-the-cast-and-crew-of-the-film-mother-mother-at-the-2
+commons_title: File:The cast and crew of the film, 'Mother Mother' at the 2024 Toronto International Film Festival.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:The_cast_and_crew_of_the_film,_%27Mother_Mother%27_at_the_2024_Toronto_International_Film_Festival.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/The_cast_and_crew_of_the_film%2C_%27Mother_Mother%27_at_the_2024_Toronto_International_Film_Festival.jpg/1920px-The_cast_and_crew_of_the_film%2C_%27Mother_Mother%27_at_the_2024_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/bd/The_cast_and_crew_of_the_film%2C_%27Mother_Mother%27_at_the_2024_Toronto_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: John Sears
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 6493x4633
+saved_dimensions: 1600x1142
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: The cast and crew of the film, 'Mother Mother' at the 2024 Toronto International Film Festival
+categories: K'naan|Personality rights warning|Self-published work|Information field template with formatting|Clothing in 2024|WikiPortraits at 2024 Toronto International Film Festival|WikiPortraits photos of BIPOC individuals|2024 TIFF Premiere of Mother Mother (2024 film)|Elmi Rashid Elmi|Hassan Najib|Maan Youssouf Ahmed|Ubah Egal|Dan Cohen (president)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

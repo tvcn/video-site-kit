@@ -1,0 +1,24 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup
+commons_title: File:Old-fashioned analog camera on an old book closeup.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Old-fashioned_analog_camera_on_an_old_book_closeup.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Old-fashioned_analog_camera_on_an_old_book_closeup.jpg/1920px-Old-fashioned_analog_camera_on_an_old_book_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/19/Old-fashioned_analog_camera_on_an_old_book_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Shixart1985
+credit: Own work
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 6016x4016
+saved_dimensions: 1600x1068
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Old-fashioned analog camera on an old book closeup
+categories: Cameras|Self-published work|Film cameras
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)
+
+replacement_use: replaces AI cover assets/phone-screen.jpg with the same licensed real photo photo-formats-old-fashioned-analog-camera-on-an-old-book-closeup.
+cover_transform: center-cropped to 16:9, resized to 1200x675 JPEG q86.

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-shoot-barrandov-studio-atelier-2
+commons_title: File:Barrandov studio atelier 2.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Barrandov_studio_atelier_2.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Barrandov_studio_atelier_2.jpg/1920px-Barrandov_studio_atelier_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Barrandov_studio_atelier_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Halfirien
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4018x3014
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Setkání k příležitosti 90 let od první klapky na Barrandově dne 25. ledna 2023
+categories: Barrandov Studios|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

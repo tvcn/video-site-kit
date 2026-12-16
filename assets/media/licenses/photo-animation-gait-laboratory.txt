@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-animation-gait-laboratory
+commons_title: File:Gait laboratory.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Gait_laboratory.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/2/22/Gait_laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/22/Gait_laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: D. Gordon E. Robertson
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-16
+source_dimensions: 1280x960
+saved_dimensions: 1280x960
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Gait laboratory equiped with mutltiple force platforms and ten infra-red motion capture cameras.
+categories: GFDL|Taken with Konica Minolta Dimage Z10|Motion capture|Laboratories|Gait|License migration redundant|Gait analysis|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

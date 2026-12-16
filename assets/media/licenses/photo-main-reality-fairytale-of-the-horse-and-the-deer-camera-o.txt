@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-main-reality-fairytale-of-the-horse-and-the-deer-camera-o
+commons_title: File:Reality Fairytale of the Horse and the Deer camera operator with stabilizer in Berendeyevo 2013.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Reality_Fairytale_of_the_Horse_and_the_Deer_camera_operator_with_stabilizer_in_Berendeyevo_2013.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/9/93/Reality_Fairytale_of_the_Horse_and_the_Deer_camera_operator_with_stabilizer_in_Berendeyevo_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/93/Reality_Fairytale_of_the_Horse_and_the_Deer_camera_operator_with_stabilizer_in_Berendeyevo_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Max Kuznetsov (photographer), Inna Ismailova (producer)
+credit: Own work, photography from the "Reality Fairytale" project
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 1920x1080
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: A camera operator films on site during the 2013 episode “ChudoGeroi.rf in Berendeyevo Tsarstvo” of the project “Reality Fairytale of the Horse and the Deer” in Russia. The image clearly documents the production process inside the festival space and supports the interpretation of the project as a reality-based fairytale media format. Photograph by Maksim Kuznetsov. Project author and producer: Inna Ismailova. 2013.
+categories: Items with VRTS permission confirmed|Files with PermissionTicket template but without P6305 SDC statement|Images from Wiki Loves Folklore 2026|Images from Wiki Loves Folklore 2026 in Russia|Reality Fairytale of the Horse and the Deer|Reality Fairytale
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

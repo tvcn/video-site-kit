@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-datavideo-technologies-se-3000-hd-sd-16-channel-digi
+commons_title: File:Datavideo Technologies SE-3000 HD-SD 16-channel Digital Video Switcher (2013-09-26 12.14.23 @pxhere 1085560).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Datavideo_Technologies_SE-3000_HD-SD_16-channel_Digital_Video_Switcher_(2013-09-26_12.14.23_@pxhere_1085560).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Datavideo_Technologies_SE-3000_HD-SD_16-channel_Digital_Video_Switcher_%282013-09-26_12.14.23_%40pxhere_1085560%29.jpg/1920px-Datavideo_Technologies_SE-3000_HD-SD_16-channel_Digital_Video_Switcher_%282013-09-26_12.14.23_%40pxhere_1085560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/ae/Datavideo_Technologies_SE-3000_HD-SD_16-channel_Digital_Video_Switcher_%282013-09-26_12.14.23_%40pxhere_1085560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: AnonymousUnknown author
+credit: https://pxhere.com/en/photo/1085560
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-16
+source_dimensions: 3400x1824
+saved_dimensions: 1600x858
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Datavideo Technologies SE-3000 HD/SD 16-channel digital video switcher.
+categories: CC-Zero|Files from external sources with reviewed licenses|Photographs taken on 2013-09-26|Images from Pxhere|Video switchers|Datavideo Technologies
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

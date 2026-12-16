@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-photojournalist-sony-video-camera-rnc-2008-290359621
+commons_title: File:Photojournalist Sony Video Camera RNC 2008 2903596214.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Photojournalist_Sony_Video_Camera_RNC_2008_2903596214.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Photojournalist_Sony_Video_Camera_RNC_2008_2903596214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a3/Photojournalist_Sony_Video_Camera_RNC_2008_2903596214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Tony Webster
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 1800x1200
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: A photojournalist points a Sony video camera at a crowd of protesters during the 2008 Republican National Convention in Saint Paul, Minnesota.
+categories: Taken with Canon EOS 40D|Self-published work|Sony video cameras|Media coverage of 2008 RNC day 2
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

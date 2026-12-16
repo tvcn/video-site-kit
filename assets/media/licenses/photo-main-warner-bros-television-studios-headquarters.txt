@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-main-warner-bros-television-studios-headquarters
+commons_title: File:Warner Bros Television Studios Headquarters.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Warner_Bros_Television_Studios_Headquarters.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Warner_Bros_Television_Studios_Headquarters.jpg/1920px-Warner_Bros_Television_Studios_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/ec/Warner_Bros_Television_Studios_Headquarters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Coolcaesar
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 4296x2960
+saved_dimensions: 1600x1102
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Warner Bros. Television Studios headquarters in Burbank, California. Photographed by user Coolcaesar on April 18, 2015.
+categories: Warner Bros. Television|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

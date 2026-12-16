@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-post-ce18-awards-ceremony-alexander-fischbacher-managing
+commons_title: File:CE18 – awards ceremony Alexander Fischbacher (Managing Partner of THE GRAND POST – Audio Post Production), Marco Zinz (Managing Director of THE GRAND POST – Audio Post Production) photo © a kep subtext.at (39981840540).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:CE18_%E2%80%93_awards_ceremony_Alexander_Fischbacher_(Managing_Partner_of_THE_GRAND_POST_%E2%80%93_Audio_Post_Production),_Marco_Zinz_(Managing_Director_of_THE_GRAND_POST_%E2%80%93_Audio_Post_Production)_photo_%C2%A9_a_kep_subtext.at_(39981840540).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/CE18_%E2%80%93_awards_ceremony_Alexander_Fischbacher_%28Managing_Partner_of_THE_GRAND_POST_%E2%80%93_Audio_Post_Production%29%2C_Marco_Zinz_%28Managing_Director_of_THE_GRAND_POST_%E2%80%93_Audio_Post_Production%29_photo_%C2%A9_a_kep_subtext.at_%2839981840540%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/63/CE18_%E2%80%93_awards_ceremony_Alexander_Fischbacher_%28Managing_Partner_of_THE_GRAND_POST_%E2%80%93_Audio_Post_Production%29%2C_Marco_Zinz_%28Managing_Director_of_THE_GRAND_POST_%E2%80%93_Audio_Post_Production%29_photo_%C2%A9_a_kep_subtext.at_%2839981840540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Crossing Europe Film Festival Linz from Linz, Österreich
+credit: CE18 – awards ceremony: Alexander Fischbacher (Managing Partner of THE GRAND POST – Audio Post Production), Marco Zinz (Managing Director of THE GRAND POST – Audio Post Production) // photo © a_kep / subtext.at
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 4843x3229
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: CE18 – awards ceremony: Alexander Fischbacher (Managing Partner of THE GRAND POST – Audio Post Production), Marco Zinz (Managing Director of THE GRAND POST – Audio Post Production) // photo © a_kep / subtext.at
+categories: Crossing Europe 2018|Flickr images reviewed by FlickreviewR 2|Flickr images missing SDC published in|Files from Crossing Europe Flickr stream
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

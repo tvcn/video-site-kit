@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-us-navy-050921-n-7923c-040-commander-u-s-seventh-fle
+commons_title: File:US Navy 050921-N-7923C-040 Commander, U.S. Seventh Fleet, Vice Adm. Jonathan Greenert, speaks with TV Tokyo news reporter Yoshiki Hidaka aboard Greenert's flagship USS Blue Ridge (LCC 19).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:US_Navy_050921-N-7923C-040_Commander,_U.S._Seventh_Fleet,_Vice_Adm._Jonathan_Greenert,_speaks_with_TV_Tokyo_news_reporter_Yoshiki_Hidaka_aboard_Greenert%27s_flagship_USS_Blue_Ridge_(LCC_19).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/US_Navy_050921-N-7923C-040_Commander%2C_U.S._Seventh_Fleet%2C_Vice_Adm._Jonathan_Greenert%2C_speaks_with_TV_Tokyo_news_reporter_Yoshiki_Hidaka_aboard_Greenert%27s_flagship_USS_Blue_Ridge_%28LCC_19%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/20/US_Navy_050921-N-7923C-040_Commander%2C_U.S._Seventh_Fleet%2C_Vice_Adm._Jonathan_Greenert%2C_speaks_with_TV_Tokyo_news_reporter_Yoshiki_Hidaka_aboard_Greenert%27s_flagship_USS_Blue_Ridge_%28LCC_19%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: U.S. Navy photo by Chief Journalist Rick Chernitzer
+credit: This image was released by the United States Navy with the ID 050921-N-7923C-040 (next). This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing. العربية ∙ বাংলা ∙ Bahasa Indonesia ∙ Bahaso Jambi ∙ Deutsch ∙ Deutsch (Sie-Form) ∙ English ∙ español ∙ euskara ∙ فارسی ∙ français ∙ italiano ∙ 日本語 ∙ 한국어 ∙ македонски ∙ മലയാളം ∙ Plattdüütsch ∙ Nederlands ∙ polski ∙ پښتو ∙ português ∙ русский ∙ slovenščina ∙ svenska ∙ Türkçe ∙ українська ∙ 简体中文 ∙ 繁體中文 ∙ +/−
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-16
+source_dimensions: 2010x1290
+saved_dimensions: 1600x1027
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Yokosuka, Japan (Sept. 21, 2005) - Commander, U.S. Seventh Fleet, Vice Adm. Jonathan Greenert, speaks with TV Tokyo news reporter Yoshiki Hidaka aboard Greenert's flagship USS Blue Ridge (LCC 19) during the taping of an interview for Hidaka's monthly news program, "The Hidaka Report." U.S. Navy photo by Chief Journalist Rick Chernitzer (RELEASED)
+categories: Taken with Nikon D100|Journalists from Japan|Boom microphones|Boom operators (media)|PD US Navy|Files created by the United States Navy with known IDs|Interviews in Japan|CC-PD-Mark|Japan photographs taken on 2005-09-21|Aboard USS Blue Ridge (LCC-19)|Yokosuka Naval Base in the 2000s|Jonathan W. Greenert in 2005
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

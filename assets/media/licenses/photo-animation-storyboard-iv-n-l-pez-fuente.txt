@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-animation-storyboard-iv-n-l-pez-fuente
+commons_title: File:Storyboard - Iván López Fuente.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/a/a6/Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a6/Storyboard_-_Iv%C3%A1n_L%C3%B3pez_Fuente.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Iván López Fuente
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-16
+source_dimensions: 1752x1229
+saved_dimensions: 1600x1122
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Se trata de la elaboración a mano de un storyboard con el fin educativo de mostrar como se realizaría uno.
+categories: Storyboards|Self-published work|Sketches of art works|Storyboard templates
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

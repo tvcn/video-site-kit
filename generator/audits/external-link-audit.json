@@ -1,0 +1,1209 @@
+{
+  "generated_at": "2026-12-16T15:50:01+00:00",
+  "proxy": "http://127.0.0.1:7890",
+  "total": 133,
+  "reachable": 109,
+  "failed": 24,
+  "blocked": 20,
+  "dead": 0,
+  "network": 4,
+  "rows": [
+    {
+      "id": "S01",
+      "url": "https://www.unesco.org/mil4teachers/en/module1",
+      "status": null,
+      "ok": false,
+      "final_url": "https://www.unesco.org/mil4teachers/en/module1",
+      "error": "HTTPSConnectionPool(host='www.unesco.org', port=443): Max retries exceeded with url: /mil4teachers/en/module1 (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected",
+      "classification": "network"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.wipo.int/en/web/copyright/faq-copyright",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.wipo.int/en/web/copyright/faq-copyright",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S03",
+      "url": "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
+      "status": 200,
+      "ok": true,
+      "final_url": "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S05",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.w3.org/WAI/media/av/captions/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.w3.org/WAI/media/av/captions/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.loc.gov/pictures/collection/dag/background.html",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.loc.gov/pictures/collection/dag/background.html",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S08",
+      "url": "https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm",
+      "status": 429,
+      "ok": false,
+      "final_url": "https://www.metmuseum.org/TOAH/hd/dagu/hd_dagu.htm",
+      "error": "HTTP 429",
+      "classification": "blocked"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.institut-lumiere.org/en/lumiere-museum",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.institut-lumiere.org/en/lumiere-museum",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S10",
+      "url": "https://www.bfi.org.uk/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.bfi.org.uk/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S11",
+      "url": "https://www.britannica.com/technology/photography",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.britannica.com/technology/photography",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S12",
+      "url": "https://www.britannica.com/art/animation",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.britannica.com/art/animation",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S13",
+      "url": "https://www.dcimovies.com/dci-specification/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.dcimovies.com/dci-specification/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S14",
+      "url": "https://support.google.com/youtube/answer/2801973?hl=en",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://support.google.com/youtube/answer/2801973?hl=en",
+      "error": "HTTP 404",
+      "classification": "reachable"
+    },
+    {
+      "id": "S15",
+      "url": "https://www.tiktok.com/safety/en/policies-and-engagement/overview",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.tiktok.com/safety/en/policies-and-engagement/overview",
+      "error": "HTTP 404",
+      "classification": "reachable"
+    },
+    {
+      "id": "S16",
+      "url": "https://www.bbc.co.uk/editorialguidelines/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.bbc.co.uk/editorialguidelines/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S17",
+      "url": "https://reutersagency.com/about/our-trust-principles/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://reutersagency.com/about/our-trust-principles/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S18",
+      "url": "https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://cmsimpact.org/wp-content/uploads/2015/12/dangerousdocs-feb2015.pdf",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S19",
+      "url": "https://arxiv.org/abs/1406.2661",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://arxiv.org/abs/1406.2661",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S20",
+      "url": "https://arxiv.org/abs/2006.11239",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://arxiv.org/abs/2006.11239",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S22",
+      "url": "http://www.npc.gov.cn/npc/c2/c30834/202006/t20200602_306457.html",
+      "status": 200,
+      "ok": true,
+      "final_url": "http://www.npc.gov.cn/npc/index.html",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S23",
+      "url": "https://www.smpte.org/standards",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.smpte.org/standards/overview",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S24",
+      "url": "https://acescentral.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://acescentral.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S25",
+      "url": "https://www.itu.int/rec/R-REC-BT.709/en",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.itu.int/rec/R-REC-BT.709/en",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S26",
+      "url": "https://www.itu.int/rec/R-REC-BT.2020/en",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.itu.int/rec/R-REC-BT.2020/en",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S27",
+      "url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.itu.int/rec/R-REC-BS.1770/en",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S28",
+      "url": "https://partnerhelp.netflixstudios.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://partnerhelp.netflixstudios.com/hc/en-us",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S29",
+      "url": "https://support.google.com/youtube/answer/1722171?hl=en",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://support.google.com/youtube/answer/1722171?hl=en",
+      "error": "HTTP 404",
+      "classification": "reachable"
+    },
+    {
+      "id": "S30",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S31",
+      "url": "https://www.arri.com/en/cine-systems",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.arri.com/en/cine-systems",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S32",
+      "url": "https://pro.sony/ue_US/support",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://pro.sony/ue_US/support",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S33",
+      "url": "https://www.usa.canon.com/support",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.usa.canon.com/support",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S34",
+      "url": "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S35",
+      "url": "https://www.avid.com/resource-center",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.avid.com/resource-center",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S36",
+      "url": "https://www.nrta.gov.cn/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.nrta.gov.cn/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S38",
+      "url": "https://www.chinatax.gov.cn/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.chinatax.gov.cn/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S39",
+      "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S41",
+      "url": "https://www.wga.org/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.wga.org/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S42",
+      "url": "https://www.khanacademy.org/partner-content/pixar",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.khanacademy.org/partner-content/pixar",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S43",
+      "url": "https://www.bfi.org.uk/bfi-national-archive",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.bfi.org.uk/bfi-national-archive",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S44",
+      "url": "https://www.oscars.org/film-archive",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.oscars.org/film-archive",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S49",
+      "url": "https://www.moma.org/visit/film",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.moma.org/visit/film",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S50",
+      "url": "https://www.kodak.com/en/motion/home",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.kodak.com/en/motion/home/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S52",
+      "url": "https://www.arri.com/en/camera-systems/cameras/legacy-camera-systems/alexa-35",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.arri.com/en/cine-systems/cine-cameras/legacy-cine-cameras/alexa-35",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S53",
+      "url": "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S57",
+      "url": "https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.blackmagicdesign.com/products/blackmagicursaminipro/techspecs",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S58",
+      "url": "https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/techspecs",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S59",
+      "url": "https://helpx.adobe.com/after-effects/user-guide.html",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://helpx.adobe.com/after-effects/user-guide.html",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S60",
+      "url": "https://support.apple.com/guide/final-cut-pro/welcome/mac",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://support.apple.com/guide/final-cut-pro/welcome/mac",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S61",
+      "url": "https://support.apple.com/guide/compressor/welcome/mac",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://support.apple.com/guide/compressor/welcome/mac",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S62",
+      "url": "https://docs.blender.org/manual/en/latest/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://docs.blender.org/manual/en/latest/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S63",
+      "url": "https://docs.toonboom.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://docs.toonboom.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S65",
+      "url": "https://www.itu.int/rec/T-REC-H.264/en",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.itu.int/rec/T-REC-H.264/en",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S67",
+      "url": "https://datatracker.ietf.org/doc/html/rfc8216",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://datatracker.ietf.org/doc/html/rfc8216",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S68",
+      "url": "https://www.w3.org/TR/webvtt1/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.w3.org/TR/webvtt1/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S70",
+      "url": "https://ffmpeg.org/documentation.html",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://ffmpeg.org/documentation.html",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S81",
+      "url": "https://www.rtdna.org/ethics",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.rtdna.org/ethics",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S83",
+      "url": "https://www.ap.org/about/news-values-and-principles/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.ap.org/about/news-values-and-principles/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S84",
+      "url": "https://www.manhattantheatreclub.com/learning/theatrelink-2025/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.manhattantheatreclub.com/learning/theatrelink-2025/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S85",
+      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S73",
+      "url": "https://docs.blender.org/manual/en/latest/compositing/index.html",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://docs.blender.org/manual/en/latest/compositing/index.html",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S74",
+      "url": "https://www.wipo.int/treaties/en/ip/berne/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.wipo.int/en/web/treaties/ip/berne/index",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S75",
+      "url": "https://creativecommons.org/licenses/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://creativecommons.org/licenses/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S76",
+      "url": "https://creativecommons.org/faq/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://creativecommons.org/faq/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S78",
+      "url": "https://www.eff.org/issues/dmca",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.eff.org/issues/dmca",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S79",
+      "url": "https://www.unesco.org/en/media-information-literacy",
+      "status": null,
+      "ok": false,
+      "final_url": "https://www.unesco.org/en/media-information-literacy",
+      "error": "HTTPSConnectionPool(host='www.unesco.org', port=443): Max retries exceeded with url: /en/media-information-literacy (Caused by ProxyError('Unable to connect to proxy', RemoteDiscon",
+      "classification": "network"
+    },
+    {
+      "id": "S87",
+      "url": "https://www.criterion.com/",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.criterion.com/",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S88",
+      "url": "https://creatoracademy.youtube.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://m.youtube.com/channel/UCkRfArvrzheW2E7b6SVT7vQ",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S89",
+      "url": "https://www.facebook.com/business/help",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.facebook.com/business/help",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S90",
+      "url": "https://support.google.com/google-ads/answer/6167118?hl=en",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://support.google.com/google-ads/answer/6167118?hl=en",
+      "error": "HTTP 404",
+      "classification": "reachable"
+    },
+    {
+      "id": "S91",
+      "url": "https://www.tiktok.com/business/en/creative-codes",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://ads.tiktok.com/business/en/creative-codes",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S92",
+      "url": "https://vimeo.com/handbook",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://vimeo.com/handbook",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S93",
+      "url": "https://business.google.com/en-all/think/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://business.google.com/en-all/think/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S94",
+      "url": "https://training.npr.org/",
+      "status": null,
+      "ok": false,
+      "final_url": "https://training.npr.org/",
+      "error": "HTTPSConnectionPool(host='www.npr.org', port=443): Read timed out. (read timeout=12)",
+      "classification": "network"
+    },
+    {
+      "id": "S95",
+      "url": "https://storycorps.org/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://storycorps.org/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S96",
+      "url": "https://www.sundance.org/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.sundance.org/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S97",
+      "url": "https://nofilmschool.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://nofilmschool.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S98",
+      "url": "https://www.studiobinder.com/blog/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.studiobinder.com/blog/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S99",
+      "url": "https://www.premiumbeat.com/blog/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.premiumbeat.com/blog/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S100",
+      "url": "https://www.afi.com/",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.afi.com/",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S101",
+      "url": "https://www.bfi.org.uk/bfi-film-academy",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.bfi.org.uk/bfi-film-academy",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S102",
+      "url": "https://filmmakermagazine.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://filmmakermagazine.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S103",
+      "url": "https://www.indiewire.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.indiewire.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S104",
+      "url": "https://www.oscars.org/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.oscars.org/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S105",
+      "url": "https://www.bafta.org/",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.bafta.org/",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S106",
+      "url": "https://blog.frame.io/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://blog.frame.io/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S107",
+      "url": "https://ffmpeg.org/documentation.html",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://ffmpeg.org/documentation.html",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S108",
+      "url": "https://support.apple.com/en-us/101963",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://support.apple.com/en-us/101963",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S109",
+      "url": "https://tech.ebu.ch/publications/r128",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://tech.ebu.ch/publications/r128",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S110",
+      "url": "https://docs.acescentral.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://docs.acescentral.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S111",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/training",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.blackmagicdesign.com/products/davinciresolve/training",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S112",
+      "url": "https://www.osha.gov/electrical",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.osha.gov/electrical",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S113",
+      "url": "https://www.osha.gov/fall-protection",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.osha.gov/fall-protection",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S114",
+      "url": "https://www.hse.gov.uk/work-at-height/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.hse.gov.uk/work-at-height/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S115",
+      "url": "https://www.faa.gov/uas/",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.faa.gov/uas/",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S116",
+      "url": "https://www.easa.europa.eu/en/domains/civil-drones",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.easa.europa.eu/en/domains/civil-drones",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S117",
+      "url": "https://www.caa.co.uk/drones/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.caa.co.uk/drones/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S118",
+      "url": "https://www.fcc.gov/wireless-microphones",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.fcc.gov/wireless-microphones",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S119",
+      "url": "https://pubs.shure.com/guide/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.shure.com/en-US/docs/guide",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S120",
+      "url": "https://www.sennheiser.com/en-us/support",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.sennheiser.com/en-us/support",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S121",
+      "url": "https://rode.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://rode.com/en-int",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S122",
+      "url": "https://zoomcorp.com/en/us/support/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://zoomcorp.com/en/us/support/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S123",
+      "url": "https://www.dji.com/support",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.dji.com/cn/support",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S124",
+      "url": "https://aputure.com/en-US/pages/downloads",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://aputure.com/en-US/pages/downloads",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S125",
+      "url": "https://godox.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://godox.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S126",
+      "url": "https://www.rosco.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://cn.rosco.com/zh",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S127",
+      "url": "https://www.tiffen.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://tiffen.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S128",
+      "url": "https://www.leefilters.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.leefilters.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S129",
+      "url": "https://www.manfrotto.com/global-en/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.manfrotto.com/global-en/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S130",
+      "url": "https://www.smallrig.com/support",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.smallrig.com/support",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S131",
+      "url": "https://www.bhphotovideo.com/explora",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.bhphotovideo.com/explora/",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S132",
+      "url": "https://www.adorama.com/alc/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.adorama.com/alc/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S133",
+      "url": "https://www.kodak.com/en/motion/products/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.kodak.com/en/motion/products/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S134",
+      "url": "https://fujifilm-x.com/en-us/support/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.fujifilm-x.com/en-us/support-3/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S135",
+      "url": "https://www.panasonic.com/global/consumer/lumix/support.html",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.panasonic.com/global/consumer/lumix/support.html",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S136",
+      "url": "https://www.atomos.com/support/",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://www.atomos.com/support/",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S137",
+      "url": "https://smallhd.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://smallhd.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S138",
+      "url": "https://teradek.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://teradek.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S139",
+      "url": "https://www.sounddevices.com/support/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.sounddevices.com/support/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S140",
+      "url": "https://tentaclesync.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://tentaclesync.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S141",
+      "url": "https://cookeoptics.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://cookeoptics.com/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S142",
+      "url": "https://www.zeiss.com/corporate/en/home.html",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.zeiss.com/corporate/en/home.html",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S143",
+      "url": "https://www.sigma-global.com/en/cine-lenses/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.sigma-global.com/en/cine-lenses/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S144",
+      "url": "https://tilta.com/support/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://tilta.com/support/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S145",
+      "url": "https://accsoon.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://accsoon.com/",
+      "error": "HTTP 502",
+      "classification": "reachable"
+    },
+    {
+      "id": "S146",
+      "url": "https://classics.mit.edu/Aristotle/poetics.html",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://classics.mit.edu/Aristotle/poetics.html",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S147",
+      "url": "https://www.wgfoundation.org/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.wgfoundation.org/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S148",
+      "url": "https://www.filmindependent.org/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.filmindependent.org/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S149",
+      "url": "https://austinfilmfestival.com/",
+      "status": null,
+      "ok": false,
+      "final_url": "https://austinfilmfestival.com/",
+      "error": "HTTPSConnectionPool(host='austinfilmfestival.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred ",
+      "classification": "network"
+    },
+    {
+      "id": "S150",
+      "url": "https://blcklst.com/",
+      "status": 403,
+      "ok": false,
+      "final_url": "https://blcklst.com/",
+      "error": "HTTP 403",
+      "classification": "blocked"
+    },
+    {
+      "id": "S151",
+      "url": "https://www.bbc.co.uk/academy/en",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.bbc.co.uk/academy/en",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S152",
+      "url": "https://www.documentary.org/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.documentary.org/",
+      "error": "",
+      "classification": "reachable"
+    },
+    {
+      "id": "S154",
+      "url": "https://www.videomaker.com/",
+      "status": 200,
+      "ok": true,
+      "final_url": "https://www.videomaker.com/",
+      "error": "",
+      "classification": "reachable"
+    }
+  ]
+}

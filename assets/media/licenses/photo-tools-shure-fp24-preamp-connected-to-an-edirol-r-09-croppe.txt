@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V3 acquisition 2026-12-16)
+asset_id: photo-tools-shure-fp24-preamp-connected-to-an-edirol-r-09-croppe
+commons_title: File:Shure FP24 preamp connected to an Edirol R-09 cropped curves.png
+source_page_url: https://commons.wikimedia.org/wiki/File:Shure_FP24_preamp_connected_to_an_Edirol_R-09_cropped_curves.png
+download_url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Shure_FP24_preamp_connected_to_an_Edirol_R-09_cropped_curves.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/0f/Shure_FP24_preamp_connected_to_an_Edirol_R-09_cropped_curves.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: dobroide
+credit: originally posted to Flickr as DSC03323
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-16
+source_dimensions: 1280x850
+saved_dimensions: 1280x850
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q86
+description: Shure FP24 preamp connected to an Edirol R-09 recorder through the XLR-out using a Y-cable
+categories: Audio mixers|Shure|Microphone preamps|Digital sound recorders|Extracted images|Edirol|Y-cable
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)
