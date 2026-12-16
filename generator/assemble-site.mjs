@@ -107,7 +107,7 @@ write('robots.txt', robots);
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'site-kit/shell/manifest.webmanifest'), 'utf8'));
   const meta = data.meta || {};
   const pairs = meta.articles || data.zh.length;
-  const docs = meta.documents || (data.zh.length + (data.en || []).length);
+  const docs = contentIndexForRoutes.counts?.documents || (data.zh.length * 2);
   manifest.description = `${pairs} 对中英双语影像制作知识（${docs} 篇）：故事、拍摄、后期、AI、动画、片型与工具，每篇给出做法与验收。`;
   write('manifest.webmanifest', JSON.stringify(manifest, null, 2) + '\n');
 }
