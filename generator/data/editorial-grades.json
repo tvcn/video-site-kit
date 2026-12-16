@@ -464,6 +464,37 @@
       "tables": 3
     }
   },
+  "animation.article.article-animation-sound-sync": {
+    "site": "animation",
+    "type": "article",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2069,
+      "en_body_chars": 4289,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
   "animation.case.animation-case": {
     "site": "animation",
     "type": "article",
@@ -493,6 +524,161 @@
       "source_kind": "sourced",
       "deep": false,
       "tables": 3
+    }
+  },
+  "animation.case.case-2d-explainer-60s": {
+    "site": "animation",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2000,
+      "en_body_chars": 4211,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "animation.case.case-3d-arch-walkthrough": {
+    "site": "animation",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2095,
+      "en_body_chars": 4379,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "animation.case.case-loop-game-asset": {
+    "site": "animation",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2002,
+      "en_body_chars": 3961,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "animation.case.case-mg-product-launch": {
+    "site": "animation",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2105,
+      "en_body_chars": 4314,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "animation.case.case-stop-motion-ad": {
+    "site": "animation",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2087,
+      "en_body_chars": 4533,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "animation.deep-animation-acting": {
@@ -805,6 +991,130 @@
       "tables": 4
     }
   },
+  "animation.history.history-cel-to-digital": {
+    "site": "animation",
+    "type": "history",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2011,
+      "en_body_chars": 4231,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "animation.history.history-stop-motion-evolution": {
+    "site": "animation",
+    "type": "history",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2053,
+      "en_body_chars": 4346,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "animation.literacy.literacy-ai-animation-rights": {
+    "site": "animation",
+    "type": "literacy",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2045,
+      "en_body_chars": 4438,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "animation.literacy.literacy-animation-claim": {
+    "site": "animation",
+    "type": "literacy",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2022,
+      "en_body_chars": 4278,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
   "animation.motion-graphics.mg-infographic": {
     "site": "animation",
     "type": "article",
@@ -927,6 +1237,68 @@
       "source_kind": "sourced",
       "deep": false,
       "tables": 4
+    }
+  },
+  "animation.path.path-2d-short": {
+    "site": "animation",
+    "type": "path",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2006,
+      "en_body_chars": 3975,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "animation.path.path-3d-shot": {
+    "site": "animation",
+    "type": "path",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1967,
+      "en_body_chars": 3978,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "animation.pipeline.animatic-pipeline": {
@@ -1208,6 +1580,99 @@
       "tables": 4
     }
   },
+  "animation.template.template-animatic-sheet": {
+    "site": "animation",
+    "type": "template",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1945,
+      "en_body_chars": 3927,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "animation.template.template-mg-storyboard": {
+    "site": "animation",
+    "type": "template",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1968,
+      "en_body_chars": 4008,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "animation.template.template-rig-checklist": {
+    "site": "animation",
+    "type": "template",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1912,
+      "en_body_chars": 3916,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
   "animation.timing.animation-timing": {
     "site": "animation",
     "type": "article",
@@ -1237,6 +1702,99 @@
       "source_kind": "sourced",
       "deep": true,
       "tables": 4
+    }
+  },
+  "context.case.case-community-oral-history": {
+    "site": "context",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2053,
+      "en_body_chars": 4265,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "context.case.case-crowdfunded-doc": {
+    "site": "context",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2014,
+      "en_body_chars": 4202,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "context.case.case-news-verify-video": {
+    "site": "context",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1994,
+      "en_body_chars": 4202,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "context.deep-archive-ethics": {
@@ -1671,6 +2229,68 @@
       "source_kind": "sourced",
       "deep": true,
       "tables": 7
+    }
+  },
+  "context.history.history-newsreel": {
+    "site": "context",
+    "type": "history",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2002,
+      "en_body_chars": 4168,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "context.history.history-subtitle-culture": {
+    "site": "context",
+    "type": "history",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1953,
+      "en_body_chars": 4166,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "context.history.lumiere": {
@@ -2479,6 +3099,68 @@
       "tables": 4
     }
   },
+  "context.literacy.literacy-headline-test": {
+    "site": "context",
+    "type": "literacy",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1989,
+      "en_body_chars": 4377,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "context.literacy.literacy-synthetic-voice": {
+    "site": "context",
+    "type": "literacy",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1930,
+      "en_body_chars": 4189,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
   "context.literacy.media-literacy": {
     "site": "context",
     "type": "article",
@@ -2665,6 +3347,68 @@
       "tables": 4
     }
   },
+  "context.path.path-archive-doc": {
+    "site": "context",
+    "type": "path",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2028,
+      "en_body_chars": 4176,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "context.path.path-media-project": {
+    "site": "context",
+    "type": "path",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1922,
+      "en_body_chars": 3987,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
   "context.rights.copyright": {
     "site": "context",
     "type": "article",
@@ -2694,6 +3438,37 @@
       "source_kind": "sourced",
       "deep": false,
       "tables": 8
+    }
+  },
+  "context.tool.tool-release-check": {
+    "site": "context",
+    "type": "tool",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1963,
+      "en_body_chars": 4181,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "context.viewing.screen-size": {
@@ -2756,6 +3531,37 @@
       "source_kind": "sourced",
       "deep": true,
       "tables": 6
+    }
+  },
+  "formats.article.article-hybrid-format": {
+    "site": "formats",
+    "type": "article",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2035,
+      "en_body_chars": 4227,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "formats.brand-film.brand-film-breakdown": {
@@ -2849,6 +3655,99 @@
       "source_kind": "sourced",
       "deep": true,
       "tables": 5
+    }
+  },
+  "formats.case.case-live-podcast-video": {
+    "site": "formats",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2065,
+      "en_body_chars": 4222,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "formats.case.case-sports-highlight": {
+    "site": "formats",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2016,
+      "en_body_chars": 4023,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "formats.case.case-tutorial-series": {
+    "site": "formats",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2034,
+      "en_body_chars": 4060,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "formats.corporate.corporate-video-breakdown": {
@@ -3998,6 +4897,37 @@
       "tables": 4
     }
   },
+  "formats.path.path-first-format": {
+    "site": "formats",
+    "type": "path",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1997,
+      "en_body_chars": 4025,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
   "formats.product-ad.product-ad-breakdown": {
     "site": "formats",
     "type": "article",
@@ -4430,6 +5360,99 @@
       "source_kind": "sourced",
       "deep": false,
       "tables": 4
+    }
+  },
+  "formats.template.template-live-run-sheet": {
+    "site": "formats",
+    "type": "template",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1963,
+      "en_body_chars": 3997,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "formats.template.template-series-bible": {
+    "site": "formats",
+    "type": "template",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1971,
+      "en_body_chars": 4067,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "formats.template.template-vlog-shot-list": {
+    "site": "formats",
+    "type": "template",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1954,
+      "en_body_chars": 3937,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "formats.tutorial.tutorial-breakdown": {
@@ -7532,6 +8555,37 @@
       "tables": 3
     }
   },
+  "post.article.article-edit-rhythm-beat": {
+    "site": "post",
+    "type": "article",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2004,
+      "en_body_chars": 3945,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
   "post.assets.archive-reuse": {
     "site": "post",
     "type": "article",
@@ -7685,6 +8739,68 @@
       "source_kind": "sourced",
       "deep": false,
       "tables": 3
+    }
+  },
+  "post.case.case-doc-roughcut": {
+    "site": "post",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1940,
+      "en_body_chars": 4036,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "post.case.case-vertical-drama-post": {
+    "site": "post",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2063,
+      "en_body_chars": 4042,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "post.color.color": {
@@ -8927,6 +10043,68 @@
       "tables": 3
     }
   },
+  "post.tool.tool-proxy-workflow-check": {
+    "site": "post",
+    "type": "tool",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1934,
+      "en_body_chars": 3916,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "post.tool.tool-sound-deliver-check": {
+    "site": "post",
+    "type": "tool",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1940,
+      "en_body_chars": 3883,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
   "post.vfx.cg-integration": {
     "site": "post",
     "type": "article",
@@ -9173,6 +10351,68 @@
       "source_kind": "sourced",
       "deep": false,
       "tables": 3
+    }
+  },
+  "shoot.article.article-exposure-swap": {
+    "site": "shoot",
+    "type": "article",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2031,
+      "en_body_chars": 3779,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "shoot.article.article-wind-sound": {
+    "site": "shoot",
+    "type": "article",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1938,
+      "en_body_chars": 4224,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "shoot.blocking.blocking": {
@@ -9919,6 +11159,37 @@
       "tables": 3
     }
   },
+  "shoot.history.history-weather-window": {
+    "site": "shoot",
+    "type": "history",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2040,
+      "en_body_chars": 4241,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
   "shoot.lighting.hard-light": {
     "site": "shoot",
     "type": "article",
@@ -10134,6 +11405,37 @@
       "source_kind": "sourced",
       "deep": true,
       "tables": 4
+    }
+  },
+  "shoot.literacy.literacy-lens-focal": {
+    "site": "shoot",
+    "type": "literacy",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2013,
+      "en_body_chars": 4168,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "shoot.live.live-encoding": {
@@ -10694,6 +11996,130 @@
       "tables": 3
     }
   },
+  "story.article.article-scene-economy": {
+    "site": "story",
+    "type": "article",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1942,
+      "en_body_chars": 3857,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "story.article.article-subtext-action": {
+    "site": "story",
+    "type": "article",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1911,
+      "en_body_chars": 4128,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "story.case.case-documentary-interview": {
+    "site": "story",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2002,
+      "en_body_chars": 4287,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "story.case.case-short-drama-pilot": {
+    "site": "story",
+    "type": "case",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2043,
+      "en_body_chars": 4121,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
   "story.deep-scene-object": {
     "site": "story",
     "type": "article",
@@ -11250,6 +12676,37 @@
       "source_kind": "sourced",
       "deep": false,
       "tables": 5
+    }
+  },
+  "story.path.path-scene-rewrite": {
+    "site": "story",
+    "type": "path",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1969,
+      "en_body_chars": 4084,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "story.screenplay.adaptation": {
@@ -12180,6 +13637,130 @@
       "source_kind": "sourced",
       "deep": false,
       "tables": 5
+    }
+  },
+  "story.template.template-dialogue-pass": {
+    "site": "story",
+    "type": "template",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1958,
+      "en_body_chars": 3858,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "story.template.template-scene-breakdown": {
+    "site": "story",
+    "type": "template",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1896,
+      "en_body_chars": 3840,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "story.tool.tool-read-through-check": {
+    "site": "story",
+    "type": "tool",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2001,
+      "en_body_chars": 4065,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "tools.article.article-gear-rental-math": {
+    "site": "tools",
+    "type": "article",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2067,
+      "en_body_chars": 4168,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "tools.audio.audio-position": {
@@ -15249,6 +16830,130 @@
       "source_kind": "sourced",
       "deep": false,
       "tables": 12
+    }
+  },
+  "tools.tool.tool-budget-trim": {
+    "site": "tools",
+    "type": "tool",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 2023,
+      "en_body_chars": 3875,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "tools.tool.tool-crew-role-check": {
+    "site": "tools",
+    "type": "tool",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1983,
+      "en_body_chars": 3944,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "tools.tool.tool-location-scout-sheet": {
+    "site": "tools",
+    "type": "tool",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1941,
+      "en_body_chars": 3906,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
+    }
+  },
+  "tools.tool.tool-shoot-day-timer": {
+    "site": "tools",
+    "type": "tool",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 1947,
+      "en_body_chars": 3844,
+      "figures": 1,
+      "figures_with_alt": 1,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 2
     }
   },
   "tools.tutorial.backup-3-2-1": {

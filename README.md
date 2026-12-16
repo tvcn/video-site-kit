@@ -5,7 +5,7 @@ TVCN 是面向中文影像创作者的双语知识库，主站 `https://tvcn.org
 ## 架构
 
 ```text
-content/                 唯一内容源：518 对中英 Markdown、图解与来源
+content/                 唯一内容源：573 对中英 Markdown、图解与来源
         +
 site-kit/                共享核心：article.css、UI 契约、站点清单
         +
@@ -66,17 +66,17 @@ docs/                    计划、标准、看板、手册与交接文档（见�
 
 | 站 | 域名 | 仓库 | 本站内容对 | 文章目录/语言 | sitemap |
 |---|---|---|---:|---:|---:|
-| main | `tvcn.org` | `video-production-hub` | 77 | 590（77 正文 + 84 旧 AI + 429 兼容） | 210 |
-| story | `story.tvcn.org` | `video-storytelling` | 48 | 48 | 100 |
-| shoot | `shoot.tvcn.org` | `video-shooting` | 50 | 50 | 104 |
-| post | `post.tvcn.org` | `video-editing` | 54 | 54 | 112 |
-| animation | `animation.tvcn.org` | `video-animation` | 40 | 40 | 84 |
-| formats | `formats.tvcn.org` | `video-formats` | 64 | 64 | 132 |
-| tools | `tools.tvcn.org` | `video-tools` | 125 | 125 | 254 |
-| context | `context.tvcn.org` | `media-literacy` | 48 | 48 | 100 |
+| main | `tvcn.org` | `video-production-hub` | 88 | 657（176 正文 + 84 旧 AI + 397 兼容） | 224 |
+| story | `story.tvcn.org` | `video-storytelling` | 56 | 56 | 116 |
+| shoot | `shoot.tvcn.org` | `video-shooting` | 55 | 55 | 114 |
+| post | `post.tvcn.org` | `video-editing` | 59 | 59 | 122 |
+| animation | `animation.tvcn.org` | `video-animation` | 55 | 55 | 114 |
+| formats | `formats.tvcn.org` | `video-formats` | 72 | 72 | 148 |
+| tools | `tools.tvcn.org` | `video-tools` | 130 | 130 | 264 |
+| context | `context.tvcn.org` | `media-literacy` | 58 | 58 | 120 |
 | ai | `ai.tvcn.org` | `ai-video` | 8 个已升级任务页 | 58 HTML | 55 |
 
-内容合计 518 对 / 1,036 篇 Markdown；2026-12-16 本地 V2 构建 `out/` 为 **8,368 文件 / 107.1 MB**，9 站 sitemap 合计 1,217+ 条。V2 当前口径（以 `docs/质量看板.md` 为准）：出版级 518/518 ≥22 分（327 对满分、均分 23.57），深度底线六要素 880/880（100%），媒体台账 1,080 assets；主题 30 个、术语 160 条（18 个术语页）、项目主干 8 条（新增口播、访谈、活动、旅行 Vlog、直播带货 5 条双语主干与 100 张工作流图），门禁 **12 pass / 0 warn / 0 fail**（含 perf-budget 通过）。W3 剩余扩量（573 对、路径 15、案例 30、模板 1,200+）与深读 400 对、600 张授权实拍、W1-2/W1-3/W2-4 等仍未完成，**改动已在本地提交，未推送、未发布**。
+内容合计 573 对 / 1,146 篇 Markdown；2026-12-16 本地 V2 构建 `out/` 为 **9,080 文件 / 111.3 MB**，9 站 sitemap 合计 1,337 条。V2 当前口径（以 `docs/质量看板.md` 为准）：出版级 573/573 ≥22 分（327 对满分、均分 23.52），深度底线六要素 954/954（100%），媒体台账 1,135 assets；主题 30 个、术语 160 条（18 个术语页）、项目主干 8 条、路径 15 条、案例 30 篇、记录模板 1,200 个，门禁 **12 pass / 0 warn / 0 fail**（含 perf-budget 通过）。深读 400 对、600 张授权实拍、W4-5 来源升级、W1-2/W1-3/W2-4 等仍未完成，**改动仅本地，未推送、未发布**。
 
 实用性提升进度：全部 513 对 Markdown 内容和 8 个 AI 任务页已完成双语实用性升级（累计验收 1,034 个语言页面）；P0/P1 清零，全部 P2。全站内容与体验改善计划已完成阶段 A–F 的本地改造与门禁：
 

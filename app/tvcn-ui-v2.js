@@ -7262,7 +7262,7 @@ const ABOUT = {
     {
       title: { zh: "现在到哪一步", en: "Where this stands" },
       body: {
-        zh: `<p>当前是已上线版本：513 对双语稿、1,026 个中英页面；覆盖 30 个主题集群、160 条术语、9 条学习路径和 49 个 AI 站页面。每页标注来源、经验边界或案例披露。主站与 8 个分站部署在 GitHub Pages（主站 tvcn.org，www 也可访问）；不设统计、线上表单或 Newsletter。</p><p>静态文章 URL 与 sitemap 已完成；Search Console 与真实联系邮箱尚待补齐。</p>`,
+        zh: `<p>当前是已上线版本：573 对双语稿、1,146 个中英页面；覆盖 30 个主题集群、160 条术语、9 条学习路径和 49 个 AI 站页面。每页标注来源、经验边界或案例披露。主站与 8 个分站部署在 GitHub Pages（主站 tvcn.org，www 也可访问）；不设统计、线上表单或 Newsletter。</p><p>静态文章 URL 与 sitemap 已完成；Search Console 与真实联系邮箱尚待补齐。</p>`,
         en: `<p>This is the live version: 513 bilingual pairs and 1,026 zh/en pages, covering 30 topic clusters, 160 glossary terms, 9 learning paths, and 49 AI-site pages. Every page states its sources, field limits, or case disclosure. The main site and eight subsites are live on GitHub Pages (tvcn.org, also reachable at www); there is no analytics, live form, or newsletter.</p><p>Static article URLs and sitemaps are done, while Search Console and a real contact mailbox remain open.</p>`
       }
     }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T12:01:27.188Z",
+  "checked_at": "2026-12-16T12:26:37.231Z",
   "out_dir": "out",
   "budget": {
     "schema_version": 1,
@@ -13,7 +13,7 @@
     "app_shell_max_bytes": 204800
   },
   "html": {
-    "count": 2266,
+    "count": 2486,
     "max_bytes": 48566,
     "top": [
       {
@@ -35,16 +35,16 @@
         "gzip": 11929
       },
       {
+        "rel": "tools/index.html",
+        "ext": ".html",
+        "bytes": 46573,
+        "gzip": 17079
+      },
+      {
         "rel": "main/en/glossary/post/index.html",
         "ext": ".html",
         "bytes": 46347,
         "gzip": 9375
-      },
-      {
-        "rel": "tools/index.html",
-        "ext": ".html",
-        "bytes": 45105,
-        "gzip": 16542
       }
     ]
   },
@@ -58,8 +58,8 @@
       ]
     },
     "animation": {
-      "bytes": 49056,
-      "gzip": 10181,
+      "bytes": 49297,
+      "gzip": 10261,
       "files": [
         "animation/assets/article.css",
         "animation/assets/reading.css",

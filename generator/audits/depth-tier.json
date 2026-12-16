@@ -1,35 +1,35 @@
 {
   "summary": {
-    "generated_at": "2026-12-16T19:59:50+08:00",
+    "generated_at": "2026-12-16T20:25:01+08:00",
     "mode": "fail",
-    "files": 1036,
-    "pairs": 518,
+    "files": 1146,
+    "pairs": 573,
     "template_deep_case": {
       "zh_files": 0,
       "en_files": 0,
       "pairs": 0
     },
     "numeric_chain": {
-      "zh_files": 94,
-      "en_files": 98,
-      "pairs": 131
+      "zh_files": 97,
+      "en_files": 102,
+      "pairs": 136
     },
     "figure_sequence": {
-      "scoped_files": 404,
-      "failing_files": 1
+      "scoped_files": 434,
+      "failing_files": 31
     },
     "link_paths": {
-      "files": 4,
-      "pairs": 2,
-      "body_links_total": 6230,
-      "template_download_links": 1032
+      "files": 114,
+      "pairs": 57,
+      "body_links_total": 6670,
+      "template_download_links": 1142
     },
     "generic_caption_tail": {
       "files": 0,
       "note": "Extra observation, not part of the four E0 checks. Reserved for E4."
     },
     "template_crosscheck": {
-      "pages_with_template": 1032,
+      "pages_with_template": 1142,
       "failing_files": 0,
       "note": "E6: linked work record must exist, be non-empty and carry page-specific fields traceable to the page body."
     },
@@ -473,6 +473,44 @@
       "pass": true
     },
     {
+      "file": "animation/en/article-animation-sound-sync.md",
+      "translation_key": "animation.article.article-animation-sound-sync",
+      "site": "animation",
+      "slug": "article-animation-sound-sync",
+      "lang": "en",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 15 seconds, 24fps, 3 tracks, 1 line per cue",
+        "Recalc: 15 seconds x 24fps = 360 frames; one frame is 1/24 second or about 41.7 milliseconds; the 3 tracks are dialogue, effects and music; 2 frame marks per line across 5 lines gives 10 marks"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-animation-sound-sync-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "animation/en/asset-handoff.md",
       "translation_key": "animation.pipeline.asset-handoff",
       "site": "animation",
@@ -551,6 +589,196 @@
       },
       "scoped_figure_check": true,
       "pass": true
+    },
+    {
+      "file": "animation/en/case-2d-explainer-60s.md",
+      "translation_key": "animation.case.case-2d-explainer-60s",
+      "site": "animation",
+      "slug": "case-2d-explainer-60s",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 60 seconds, 4 sections, 24fps, 8 layers max",
+        "Recalc: 4 sections x 15 seconds = 60 seconds and 4 x 24fps x 15 = 1440 frames; at 45 characters per subtitle the film carries at most 180 characters; exports are 2 videos plus 1 project"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-2d-explainer-60s-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "animation/en/case-3d-arch-walkthrough.md",
+      "translation_key": "animation.case.case-3d-arch-walkthrough",
+      "site": "animation",
+      "slug": "case-3d-arch-walkthrough",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 45 seconds, 24fps, 3 path segments, 3 materials",
+        "Recalc: 45 seconds x 24fps = 1080 frames; at 2 meters per second the route covers 90 meters: 20 at the entrance, 40 in the atrium, 30 on the roof; 128 samples per frame means 384 samples checked acros"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-3d-arch-walkthrough-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "animation/en/case-loop-game-asset.md",
+      "translation_key": "animation.case.case-loop-game-asset",
+      "site": "animation",
+      "slug": "case-loop-game-asset",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 8 frames, 128x128, 3fps, loop under 3 seconds",
+        "Recalc: 8 frames / 3fps is about 2.67 seconds; 8 columns x 128 pixels = 1024 pixels wide for a 1024x128 sheet; add one 64x64 size for 2 sizes and 4 files in the pack"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-loop-game-asset-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "animation/en/case-mg-product-launch.md",
+      "translation_key": "animation.case.case-mg-product-launch",
+      "site": "animation",
+      "slug": "case-mg-product-launch",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 30 seconds, 3 scenes, 4 layers, 25fps",
+        "Recalc: 10 seconds x 25fps = 250 frames per scene, 750 frames across 3 scenes; 4 layers share one naming set; export 1 master and 1 clean version for 2 files"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-mg-product-launch-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "animation/en/case-stop-motion-ad.md",
+      "translation_key": "animation.case.case-stop-motion-ad",
+      "site": "animation",
+      "slug": "case-stop-motion-ad",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 15-second film, 5 shots, 12fps capture",
+        "Recalc: 3 seconds x 12fps = 36 frames per shot, 180 frames across 5 shots; conforming at 2x to 24fps keeps the duration at 15 seconds; 2 takes per shot gives 10 takes, with 1 hero and 1 backup"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-stop-motion-ad-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
     },
     {
       "file": "animation/en/deep-2d-layer-depth.md",
@@ -968,6 +1196,82 @@
       "pass": true
     },
     {
+      "file": "animation/en/history-cel-to-digital.md",
+      "translation_key": "animation.history.history-cel-to-digital",
+      "site": "animation",
+      "slug": "history-cel-to-digital",
+      "lang": "en",
+      "depth": "",
+      "type": "history",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: one 3-layer character shot, 2.5 seconds, 24fps",
+        "Recalc: 2.5 seconds x 24fps = 60 frames; 3 layers x 60 frames = 180 layer drawings; the digital era keeps 3 layer files plus 1 comp project; each era keeps 3 checks for naming, wrap frames and deliver"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 3,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "history-cel-to-digital-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "animation/en/history-stop-motion-evolution.md",
+      "translation_key": "animation.history.history-stop-motion-evolution",
+      "site": "animation",
+      "slug": "history-stop-motion-evolution",
+      "lang": "en",
+      "depth": "",
+      "type": "history",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 3-second shot, 12fps capture, 24fps delivery, one exposure per pose",
+        "Recalc: 3 seconds x 12fps = 36 captured frames; delivery is 3 seconds x 24fps = 72 frames, so repeat each frame once for 2x; each stage notes one check priority for 3 total"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 3,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "history-stop-motion-evolution-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "animation/en/layout.md",
       "translation_key": "animation.3d.layout",
       "site": "animation",
@@ -1037,6 +1341,81 @@
         "numeric_chain": false,
         "figure_sequence": true,
         "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "animation/en/literacy-ai-animation-rights.md",
+      "translation_key": "animation.literacy.literacy-ai-animation-rights",
+      "site": "animation",
+      "slug": "literacy-ai-animation-rights",
+      "lang": "en",
+      "depth": "",
+      "type": "literacy",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 15 seconds, 24fps, 3 evidence layers, 1 reverse search",
+        "Recalc: 15 seconds x 24fps = 360 frames; search 3 sampled frames, 1, 180 and 360; each of 3 layers needs at least 1 file for 3 files"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "literacy-ai-animation-rights-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "animation/en/literacy-animation-claim.md",
+      "translation_key": "animation.literacy.literacy-animation-claim",
+      "site": "animation",
+      "slug": "literacy-animation-claim",
+      "lang": "en",
+      "depth": "",
+      "type": "literacy",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 30 seconds at 24fps is 720 frames; 3-second generation implies 240 frames per second; 3 questions require at least 1 piece of evidence each for 3 items"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "literacy-animation-claim-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
       },
       "scoped_figure_check": false,
       "pass": false
@@ -1310,6 +1689,82 @@
       "pass": true
     },
     {
+      "file": "animation/en/path-2d-short.md",
+      "translation_key": "animation.path.path-2d-short",
+      "site": "animation",
+      "slug": "path-2d-short",
+      "lang": "en",
+      "depth": "",
+      "type": "path",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "Conditions: 15 seconds, 12 shots, 24fps, 7 days",
+        "Recalc: 15 seconds x 24fps = 360 frames; 360 / 12 = 30 frames or 1.25 seconds per shot; four stages each deliver one file plus a master for 5 deliverables"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "path-2d-short-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "animation/en/path-3d-shot.md",
+      "translation_key": "animation.path.path-3d-shot",
+      "site": "animation",
+      "slug": "path-3d-shot",
+      "lang": "en",
+      "depth": "",
+      "type": "path",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 5 seconds, 24fps, 1 shot, 3 materials, 2 lights",
+        "Recalc: 5 seconds x 24fps = 120 frames; test 1 frame at 64 samples and 1 at 128, then render all 120 at 128; deliver 1 master, 1 project and 2 stills for 4 items"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 3,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "path-3d-shot-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "animation/en/render.md",
       "translation_key": "animation.3d.render",
       "site": "animation",
@@ -1540,6 +1995,120 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "animation/en/template-animatic-sheet.md",
+      "translation_key": "animation.template.template-animatic-sheet",
+      "site": "animation",
+      "slug": "template-animatic-sheet",
+      "lang": "en",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 15 seconds, 6 shots, 24fps",
+        "Recalc: 6 x 2.5 seconds = 15 seconds; 2.5 seconds x 24fps = 60 frames per shot, 360 total; one roughly 10-character line per shot at 4 characters per second fits 2.5 seconds"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-animatic-sheet-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "animation/en/template-mg-storyboard.md",
+      "translation_key": "animation.template.template-mg-storyboard",
+      "site": "animation",
+      "slug": "template-mg-storyboard",
+      "lang": "en",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 30 seconds, 3 scenes, 4 layers, 25fps",
+        "Recalc: 3 x 10 seconds = 30 seconds; 10 seconds x 25fps = 250 frames per scene; 3 scenes x 4 layers = 12 cells, each with one entry second and curve"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-mg-storyboard-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "animation/en/template-rig-checklist.md",
+      "translation_key": "animation.template.template-rig-checklist",
+      "site": "animation",
+      "slug": "template-rig-checklist",
+      "lang": "en",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: one character, 3 bone chains, 5 poses",
+        "Recalc: 3 chains x 1 reopen test = 3 rechecks; 5 poses x 2 check cells (motion and clipping) = 10 cells; handout is 1 sheet plus 1 contact sheet, 2 items"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 3,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-rig-checklist-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "animation/en/timing/animation-timing.md",
@@ -2063,6 +2632,44 @@
       "pass": true
     },
     {
+      "file": "animation/zh/article-animation-sound-sync.md",
+      "translation_key": "animation.article.article-animation-sound-sync",
+      "site": "animation",
+      "slug": "article-animation-sound-sync",
+      "lang": "zh",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：15 秒、24fps、3 条音轨、每句对白 1 句。",
+        "复算：15 秒 × 24fps = 360 帧，1 帧约 1/24 秒 ≈ 41.7 毫秒；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-animation-sound-sync-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "animation/zh/asset-handoff.md",
       "translation_key": "animation.pipeline.asset-handoff",
       "site": "animation",
@@ -2141,6 +2748,196 @@
       },
       "scoped_figure_check": true,
       "pass": true
+    },
+    {
+      "file": "animation/zh/case-2d-explainer-60s.md",
+      "translation_key": "animation.case.case-2d-explainer-60s",
+      "site": "animation",
+      "slug": "case-2d-explainer-60s",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：60 秒、4 段、24fps、最多 8 图层。",
+        "复算：4 段 × 15 秒 = 60 秒，4 段 × 24fps × 15 = 1440 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-2d-explainer-60s-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "animation/zh/case-3d-arch-walkthrough.md",
+      "translation_key": "animation.case.case-3d-arch-walkthrough",
+      "site": "animation",
+      "slug": "case-3d-arch-walkthrough",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：45 秒、24fps、3 段路径、材质 3 种。",
+        "复算：45 秒 × 24fps = 1080 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-3d-arch-walkthrough-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "animation/zh/case-loop-game-asset.md",
+      "translation_key": "animation.case.case-loop-game-asset",
+      "site": "animation",
+      "slug": "case-loop-game-asset",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：8 帧、128×128、3fps、循环 3 秒内。",
+        "复算：8 帧 ÷ 3fps ≈ 2.67 秒；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-loop-game-asset-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "animation/zh/case-mg-product-launch.md",
+      "translation_key": "animation.case.case-mg-product-launch",
+      "site": "animation",
+      "slug": "case-mg-product-launch",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：30 秒、3 场景、4 图层、25fps。",
+        "复算：每场景 10 秒 × 25fps = 250 帧，3 场景合计 750 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-mg-product-launch-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "animation/zh/case-stop-motion-ad.md",
+      "translation_key": "animation.case.case-stop-motion-ad",
+      "site": "animation",
+      "slug": "case-stop-motion-ad",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：15 秒成片、5 个镜头、12fps 实拍。",
+        "复算：每镜 3 秒 × 12fps = 36 帧，5 镜合计 180 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-stop-motion-ad-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
     },
     {
       "file": "animation/zh/deep-2d-layer-depth.md",
@@ -2558,6 +3355,82 @@
       "pass": true
     },
     {
+      "file": "animation/zh/history-cel-to-digital.md",
+      "translation_key": "animation.history.history-cel-to-digital",
+      "site": "animation",
+      "slug": "history-cel-to-digital",
+      "lang": "zh",
+      "depth": "",
+      "type": "history",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：1 个 3 层角色镜头、2.5 秒、24fps。",
+        "复算：2.5 秒 × 24fps = 60 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "history-cel-to-digital-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "animation/zh/history-stop-motion-evolution.md",
+      "translation_key": "animation.history.history-stop-motion-evolution",
+      "site": "animation",
+      "slug": "history-stop-motion-evolution",
+      "lang": "zh",
+      "depth": "",
+      "type": "history",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：3 秒镜头、12fps 实拍、24fps 交付、每帧只拍 1 张。",
+        "复算：3 秒 × 12fps = 36 帧实拍；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "history-stop-motion-evolution-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "animation/zh/layout.md",
       "translation_key": "animation.3d.layout",
       "site": "animation",
@@ -2630,6 +3503,82 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "animation/zh/literacy-ai-animation-rights.md",
+      "translation_key": "animation.literacy.literacy-ai-animation-rights",
+      "site": "animation",
+      "slug": "literacy-ai-animation-rights",
+      "lang": "zh",
+      "depth": "",
+      "type": "literacy",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：15 秒、24fps、3 层证据、1 次反向图搜。",
+        "复算：15 秒 × 24fps = 360 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "literacy-ai-animation-rights-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "animation/zh/literacy-animation-claim.md",
+      "translation_key": "animation.literacy.literacy-animation-claim",
+      "site": "animation",
+      "slug": "literacy-animation-claim",
+      "lang": "zh",
+      "depth": "",
+      "type": "literacy",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：一条 30 秒演示宣称 3 秒生成、1 次通过。",
+        "复算：30 秒成片若每秒 24fps 共 720 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "literacy-animation-claim-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "animation/zh/loop-cycle.md",
@@ -2901,6 +3850,82 @@
       "pass": true
     },
     {
+      "file": "animation/zh/path-2d-short.md",
+      "translation_key": "animation.path.path-2d-short",
+      "site": "animation",
+      "slug": "path-2d-short",
+      "lang": "zh",
+      "depth": "",
+      "type": "path",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：15 秒、12 镜、24fps、7 天。",
+        "复算：15 秒 × 24fps = 360 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "path-2d-short-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "animation/zh/path-3d-shot.md",
+      "translation_key": "animation.path.path-3d-shot",
+      "site": "animation",
+      "slug": "path-3d-shot",
+      "lang": "zh",
+      "depth": "",
+      "type": "path",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：5 秒、24fps、1 镜头、3 材质、2 盏灯。",
+        "复算：5 秒 × 24fps = 120 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "path-3d-shot-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "animation/zh/render.md",
       "translation_key": "animation.3d.render",
       "site": "animation",
@@ -3131,6 +4156,120 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "animation/zh/template-animatic-sheet.md",
+      "translation_key": "animation.template.template-animatic-sheet",
+      "site": "animation",
+      "slug": "template-animatic-sheet",
+      "lang": "zh",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：15 秒、6 镜、24fps。",
+        "复算：6 × 2.5 秒 = 15 秒；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-animatic-sheet-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "animation/zh/template-mg-storyboard.md",
+      "translation_key": "animation.template.template-mg-storyboard",
+      "site": "animation",
+      "slug": "template-mg-storyboard",
+      "lang": "zh",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：30 秒、3 场景、4 图层、25fps。",
+        "复算：3 × 10 秒 = 30 秒；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-mg-storyboard-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "animation/zh/template-rig-checklist.md",
+      "translation_key": "animation.template.template-rig-checklist",
+      "site": "animation",
+      "slug": "template-rig-checklist",
+      "lang": "zh",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：1 个角色、3 条骨骼链、5 个姿势。",
+        "复算：3 条链 × 1 次重启后驱动 = 3 次复查；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-rig-checklist-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "animation/zh/timing/animation-timing.md",
@@ -3441,6 +4580,118 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "context/en/case-community-oral-history.md",
+      "translation_key": "context.case.case-community-oral-history",
+      "site": "context",
+      "slug": "case-community-oral-history",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 3 x 20 minutes = 60 minutes of raw material; 5 minutes = 300 seconds; three segments of about 100 seconds fill 300 seconds; deliverables are 4 releases + 3 media files + 1 handoff sheet = 8 it"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-community-oral-history-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "context/en/case-crowdfunded-doc.md",
+      "translation_key": "context.case.case-crowdfunded-doc",
+      "site": "context",
+      "slug": "case-crowdfunded-doc",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 35,000 + 25,000 + 10,000 + 15,000 + 15,000 = 100,000; contingency 15,000 / 100,000 = 15%; 4 rights categories need at least 1 file each for 4 files"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 3,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-crowdfunded-doc-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "context/en/case-news-verify-video.md",
+      "translation_key": "context.case.case-news-verify-video",
+      "site": "context",
+      "slug": "case-news-verify-video",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 60 seconds, 90 minutes, 2 facts, 3 sources each",
+        "Recalc: 60 seconds / 5 blocks = 12 seconds per block; 2 facts x 3 sources = 6 source notes; of 90 minutes, reserve 30 to verify, 30 to edit and 30 to review"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-news-verify-video-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
     },
     {
       "file": "context/en/clickbait.md",
@@ -4170,6 +5421,81 @@
       "pass": false
     },
     {
+      "file": "context/en/history-newsreel.md",
+      "translation_key": "context.history.history-newsreel",
+      "site": "context",
+      "slug": "history-newsreel",
+      "lang": "en",
+      "depth": "",
+      "type": "history",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 60 seconds x 24fps = 1,440 frames; 90 seconds x 24fps = 2,160 frames; the 30-second gap is 720 frames and the vertical brief is 66.7% of the TV package"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "history-newsreel-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "context/en/history-subtitle-culture.md",
+      "translation_key": "context.history.history-subtitle-culture",
+      "site": "context",
+      "slug": "history-subtitle-culture",
+      "lang": "en",
+      "depth": "",
+      "type": "history",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "Conditions: 60-second clip, 4 characters per second, 24fps, 2 proofing passes",
+        "Recalc: 60 x 4 = 240 characters max; 60 x 24 = 1,440 frames; auto draft and human edit each get 1 proofing pass for 2 passes"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 3,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "history-subtitle-culture-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "context/en/insurance-equipment.md",
       "translation_key": "context.law.insurance-equipment",
       "site": "context",
@@ -4282,6 +5608,80 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "context/en/literacy-headline-test.md",
+      "translation_key": "context.literacy.literacy-headline-test",
+      "site": "context",
+      "slug": "literacy-headline-test",
+      "lang": "en",
+      "depth": "",
+      "type": "literacy",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: of 3 promised items only 2 appear in the body, a match rate of 2 / 3 = 66.7%; one reverse search and one in-page search verify 2 numbers for 2 checks"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 3,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "literacy-headline-test-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "context/en/literacy-synthetic-voice.md",
+      "translation_key": "context.literacy.literacy-synthetic-voice",
+      "site": "context",
+      "slug": "literacy-synthetic-voice",
+      "lang": "en",
+      "depth": "",
+      "type": "literacy",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 30 seconds / 5 seconds per sentence = 6 sentences to check for pauses; one 10-second run without breath scores once; 3 clues each score 0 or 1 for up to 3 points, plus 1 verification for 4 rec"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "literacy-synthetic-voice-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "context/en/location-release.md",
@@ -4501,6 +5901,80 @@
         "numeric_chain": false,
         "figure_sequence": true,
         "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "context/en/path-archive-doc.md",
+      "translation_key": "context.path.path-archive-doc",
+      "site": "context",
+      "slug": "path-archive-doc",
+      "lang": "en",
+      "depth": "",
+      "type": "path",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 3 minutes = 180 seconds x 24fps = 4,320 frames; 400 characters / 2.5 per second = 160 seconds, plus 20 seconds silent = 180; 10 assets x 3 fields = 30 cells"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "path-archive-doc-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "context/en/path-media-project.md",
+      "translation_key": "context.path.path-media-project",
+      "site": "context",
+      "slug": "path-media-project",
+      "lang": "en",
+      "depth": "",
+      "type": "path",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 3 minutes = 180 seconds; 7 days split 2+2+2+1 = 7; four gates produce 4 files plus 1 sign-off sheet for 5 items"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "path-media-project-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
       },
       "scoped_figure_check": false,
       "pass": false
@@ -4914,6 +6388,43 @@
       "pass": false
     },
     {
+      "file": "context/en/tool-release-check.md",
+      "translation_key": "context.tool.tool-release-check",
+      "site": "context",
+      "slug": "tool-release-check",
+      "lang": "en",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 12 items / 4 groups = 3 each; one evidence item per check means 12 records; if 2 items are missing, 3 minutes each adds 6 minutes and still fits the 10-minute limit"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 3,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-release-check-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "context/en/vfx-history.md",
       "translation_key": "context.history.vfx-history",
       "site": "context",
@@ -5251,6 +6762,120 @@
         "link_paths": true
       },
       "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "context/zh/case-community-oral-history.md",
+      "translation_key": "context.case.case-community-oral-history",
+      "site": "context",
+      "slug": "case-community-oral-history",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：3 位受访者、每人 20 分钟、成片 5 分钟。",
+        "复算：3 × 20 分钟 = 60 分钟原始素材；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-community-oral-history-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "context/zh/case-crowdfunded-doc.md",
+      "translation_key": "context.case.case-crowdfunded-doc",
+      "site": "context",
+      "slug": "case-crowdfunded-doc",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "条件：总预算 100,000 元、5 项支出、4 类授权、6 个月。",
+        "4 类授权每类至少 1 份文件共 4 份。"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-crowdfunded-doc-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "context/zh/case-news-verify-video.md",
+      "translation_key": "context.case.case-news-verify-video",
+      "site": "context",
+      "slug": "case-news-verify-video",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：60 秒、90 分钟、2 个事实、每事实 3 个信源。",
+        "复算：60 秒 ÷ 5 段 = 每段 12 秒；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-news-verify-video-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
       "pass": false
     },
     {
@@ -5987,6 +7612,82 @@
       "pass": false
     },
     {
+      "file": "context/zh/history-newsreel.md",
+      "translation_key": "context.history.history-newsreel",
+      "site": "context",
+      "slug": "history-newsreel",
+      "lang": "zh",
+      "depth": "",
+      "type": "history",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：竖屏快讯 60 秒、电视条 90 秒、24fps。",
+        "复算：60 秒 × 24fps = 1440 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "history-newsreel-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "context/zh/history-subtitle-culture.md",
+      "translation_key": "context.history.history-subtitle-culture",
+      "site": "context",
+      "slug": "history-subtitle-culture",
+      "lang": "zh",
+      "depth": "",
+      "type": "history",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：60 秒视频、每秒 4 字、24fps、2 轮校对。",
+        "60 秒 × 24fps = 1440 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "history-subtitle-culture-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "context/zh/insurance-equipment.md",
       "translation_key": "context.law.insurance-equipment",
       "site": "context",
@@ -6103,6 +7804,82 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "context/zh/literacy-headline-test.md",
+      "translation_key": "context.literacy.literacy-headline-test",
+      "site": "context",
+      "slug": "literacy-headline-test",
+      "lang": "zh",
+      "depth": "",
+      "type": "literacy",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：1 条标题含 2 个数字、1 个缩略图、正文 800 字。",
+        "复算：标题承诺 3 项中正文只对应 2 项，符合率为 2 ÷ 3 ≈ 66.7%；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "literacy-headline-test-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "context/zh/literacy-synthetic-voice.md",
+      "translation_key": "context.literacy.literacy-synthetic-voice",
+      "site": "context",
+      "slug": "literacy-synthetic-voice",
+      "lang": "zh",
+      "depth": "",
+      "type": "literacy",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：30 秒语音、3 个线索、1 次求证。",
+        "复算：30 秒 ÷ 每句 5 秒 = 6 句，检查 6 处停顿；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "literacy-synthetic-voice-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "context/zh/location-release.md",
@@ -6324,6 +8101,82 @@
         "numeric_chain": false,
         "figure_sequence": true,
         "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "context/zh/path-archive-doc.md",
+      "translation_key": "context.path.path-archive-doc",
+      "site": "context",
+      "slug": "path-archive-doc",
+      "lang": "zh",
+      "depth": "",
+      "type": "path",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：3 分钟成片、24fps、400 字解说、8–12 条素材。",
+        "复算：3 分钟 = 180 秒 × 24fps = 4320 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "path-archive-doc-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "context/zh/path-media-project.md",
+      "translation_key": "context.path.path-media-project",
+      "site": "context",
+      "slug": "path-media-project",
+      "lang": "zh",
+      "depth": "",
+      "type": "path",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：3 分钟视频、7 天、4 关、每关 1 份文件。",
+        "复算：3 分钟 = 180 秒；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "path-media-project-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
       },
       "scoped_figure_check": false,
       "pass": false
@@ -6742,6 +8595,44 @@
       "pass": false
     },
     {
+      "file": "context/zh/tool-release-check.md",
+      "translation_key": "context.tool.tool-release-check",
+      "site": "context",
+      "slug": "tool-release-check",
+      "lang": "zh",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：1 条 120 秒视频、12 项检查、10 分钟时限。",
+        "复算：12 项 ÷ 4 组 = 每组 3 项；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-release-check-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "context/zh/vfx-history.md",
       "translation_key": "context.history.vfx-history",
       "site": "context",
@@ -6896,6 +8787,44 @@
       "pass": true
     },
     {
+      "file": "formats/en/article-hybrid-format.md",
+      "translation_key": "formats.article.article-hybrid-format",
+      "site": "formats",
+      "slug": "article-hybrid-format",
+      "lang": "en",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 3 minutes or 180 seconds, four parts 30/120/20/10, 2 transitions",
+        "Recalc: 30 + 120 + 20 + 10 = 180 seconds; talk totals 50 seconds or 27.8%, documentary 120 seconds or 66.7%; two transitions average one every 90 seconds"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-hybrid-format-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "formats/en/brand/brand-film.md",
       "translation_key": "formats.brand.brand-film",
       "site": "formats",
@@ -7012,6 +8941,119 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "formats/en/case-live-podcast-video.md",
+      "translation_key": "formats.case.case-live-podcast-video",
+      "site": "formats",
+      "slug": "case-live-podcast-video",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "Conditions: 60 minutes, 3 cameras, 2 mics, one cut every 15 seconds",
+        "Recalc: 60 minutes x 60 seconds = 3,600 seconds; 3,600 / 15 = 240 cuts; 2 mic channels plus 1 backup gives 3 record tracks; the 1-minute test starts 15 minutes before air"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-live-podcast-video-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "formats/en/case-sports-highlight.md",
+      "translation_key": "formats.case.case-sports-highlight",
+      "site": "formats",
+      "slug": "case-sports-highlight",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 90 seconds, 6 parts, 15 seconds each, 12 timecodes",
+        "Recalc: 6 x 15 = 90 seconds; 90 x 24fps = 2,160 frames; 12 timecodes = 6 main plus 6 reverse; 2 hours = 120 minutes split into 40 selecting, 50 editing and 30 exporting"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-sports-highlight-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "formats/en/case-tutorial-series.md",
+      "translation_key": "formats.case.case-tutorial-series",
+      "site": "formats",
+      "slug": "case-tutorial-series",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Conditions: 5 episodes, 3 minutes or 180 seconds each, split 20/120/30/10. Recalc: 20 + 120 + 30 + 10 = 180 seconds; 5 episodes total 900 seconds or 15 minutes; one exercise file per episode gives 5 f"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-tutorial-series-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
     },
     {
       "file": "formats/en/corporate-video-breakdown.md",
@@ -8496,6 +10538,44 @@
       "pass": true
     },
     {
+      "file": "formats/en/path-first-format.md",
+      "translation_key": "formats.path.path-first-format",
+      "site": "formats",
+      "slug": "path-first-format",
+      "lang": "en",
+      "depth": "",
+      "type": "path",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 60 seconds, 7 days, 1 format, 2 takes per shot",
+        "Recalc: 7 days = 1 choosing + 2 structuring + 2 shooting + 2 post; talking head 6 shots x 2 = 12 takes and product 5 shots x 2 = 10 takes; 60 seconds at 24fps is 1,440 frames"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "path-first-format-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "formats/en/product-ad-breakdown.md",
       "translation_key": "formats.product-ad.product-ad-breakdown",
       "site": "formats",
@@ -9042,6 +11122,119 @@
       "pass": false
     },
     {
+      "file": "formats/en/template-live-run-sheet.md",
+      "translation_key": "formats.template.template-live-run-sheet",
+      "site": "formats",
+      "slug": "template-live-run-sheet",
+      "lang": "en",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 60 minutes, 12 segments, 5 minutes each",
+        "Recalc: 60 x 60 = 3,600 seconds; 3,600 / 12 = 300 seconds or 5 minutes; 12 rows x 4 fields = 48 cells; the pre-air test of 12 x 10 seconds is 120 seconds"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-live-run-sheet-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "formats/en/template-series-bible.md",
+      "translation_key": "formats.template.template-series-bible",
+      "site": "formats",
+      "slug": "template-series-bible",
+      "lang": "en",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 5 x 180 = 900 seconds or 15 minutes; 5 x 3 = 15 deliverables; a 3-second open is 1.7% of 180 seconds; the bible has 3 parts on one page"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-series-bible-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "formats/en/template-vlog-shot-list.md",
+      "translation_key": "formats.template.template-vlog-shot-list",
+      "site": "formats",
+      "slug": "template-vlog-shot-list",
+      "lang": "en",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: one day, 8 shots, 2 takes each",
+        "Recalc: 8 x 2 = 16 takes max; at an average 1 minute 30 seconds each, 16 takes run about 24 minutes, under the 30-minute cap; 8 rows x 6 fields = 48 cells"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-vlog-shot-list-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "formats/en/tutorial-breakdown.md",
       "translation_key": "formats.tutorial.tutorial-breakdown",
       "site": "formats",
@@ -9439,6 +11632,44 @@
       "pass": true
     },
     {
+      "file": "formats/zh/article-hybrid-format.md",
+      "translation_key": "formats.article.article-hybrid-format",
+      "site": "formats",
+      "slug": "article-hybrid-format",
+      "lang": "zh",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：3 分钟 = 180 秒、4 段 30/120/20/10、2 次转场。",
+        "口播共 30 + 20 = 50 秒占 27.8%，纪录 120 秒占 66.7%；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-hybrid-format-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "formats/zh/brand/brand-film.md",
       "translation_key": "formats.brand.brand-film",
       "site": "formats",
@@ -9556,6 +11787,120 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "formats/zh/case-live-podcast-video.md",
+      "translation_key": "formats.case.case-live-podcast-video",
+      "site": "formats",
+      "slug": "case-live-podcast-video",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 6,
+      "numeric_evidence": [
+        "条件：60 分钟、3 机位、2 路麦、每 15 秒切 1 次。",
+        "复算：60 分钟 × 60 秒 = 3600 秒；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-live-podcast-video-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "formats/zh/case-sports-highlight.md",
+      "translation_key": "formats.case.case-sports-highlight",
+      "site": "formats",
+      "slug": "case-sports-highlight",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：90 秒、6 段、每段 15 秒、12 个时间码。",
+        "复算：6 × 15 秒 = 90 秒；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-sports-highlight-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "formats/zh/case-tutorial-series.md",
+      "translation_key": "formats.case.case-tutorial-series",
+      "site": "formats",
+      "slug": "case-tutorial-series",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：5 集、每集 3 分钟=180 秒、20/120/30/10 分段。",
+        "5 集共 900 秒 = 15 分钟；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-tutorial-series-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
     },
     {
       "file": "formats/zh/corporate-video-breakdown.md",
@@ -11040,6 +13385,44 @@
       "pass": true
     },
     {
+      "file": "formats/zh/path-first-format.md",
+      "translation_key": "formats.path.path-first-format",
+      "site": "formats",
+      "slug": "path-first-format",
+      "lang": "zh",
+      "depth": "",
+      "type": "path",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：60 秒、7 天、1 个片型、每镜 2 条。",
+        "口播 6 镜 × 2 条 = 12 条素材，若产品 5 镜 × 2 条 = 10 条；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "path-first-format-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "formats/zh/product-ad-breakdown.md",
       "translation_key": "formats.product-ad.product-ad-breakdown",
       "site": "formats",
@@ -11585,6 +13968,120 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "formats/zh/template-live-run-sheet.md",
+      "translation_key": "formats.template.template-live-run-sheet",
+      "site": "formats",
+      "slug": "template-live-run-sheet",
+      "lang": "zh",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：60 分钟、12 段、每段 5 分钟。",
+        "复算：60 × 60 = 3600 秒；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-live-run-sheet-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "formats/zh/template-series-bible.md",
+      "translation_key": "formats.template.template-series-bible",
+      "site": "formats",
+      "slug": "template-series-bible",
+      "lang": "zh",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：5 × 180 秒 = 900 秒 = 15 分钟；",
+        "片头 3 秒占每集 180 秒的 1.7%；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-series-bible-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "formats/zh/template-vlog-shot-list.md",
+      "translation_key": "formats.template.template-vlog-shot-list",
+      "site": "formats",
+      "slug": "template-vlog-shot-list",
+      "lang": "zh",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：8 镜 × 2 条 = 最多 16 条素材；",
+        "每镜平均 1 分 30 秒，16 条约 24 分钟，低于 30 分钟上限；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-vlog-shot-list-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "formats/zh/tutorial-breakdown.md",
@@ -18838,6 +21335,43 @@
       "pass": true
     },
     {
+      "file": "post/en/article-edit-rhythm-beat.md",
+      "translation_key": "post.article.article-edit-rhythm-beat",
+      "site": "post",
+      "slug": "article-edit-rhythm-beat",
+      "lang": "en",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 60 / 6 = 10 units; splitting all into two 3-second shots gives 20 short cuts; if 6 units split and 4 hold, total shots are 6 x 2 + 4 = 16. Retest: all 16 sampled shots run at least 3 seconds."
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-edit-rhythm-beat-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "post/en/audio-description.md",
       "translation_key": "post.accessibility.audio-description",
       "site": "post",
@@ -18910,6 +21444,82 @@
         "link_paths": true
       },
       "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "post/en/case-doc-roughcut.md",
+      "translation_key": "post.case.case-doc-roughcut",
+      "site": "post",
+      "slug": "case-doc-roughcut",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 90 minutes of footage, 12 timecodes, five segments near 60 seconds",
+        "Recalc: 90 minutes / 12 = one log per 7.5 minutes; 5 x 60 seconds = 300 seconds or 5 minutes; rough cut takes one day with three pickup marks"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-doc-roughcut-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "post/en/case-vertical-drama-post.md",
+      "translation_key": "post.case.case-vertical-drama-post",
+      "site": "post",
+      "slug": "case-vertical-drama-post",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 2 minutes or 120 seconds, 25fps, five deliverables",
+        "Recalc: 120 x 25 = 3,000 frames; vertical is 1080 x 1920 pixels needing one vertical file; five items one copy each with v1 names"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-vertical-drama-post-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
       "pass": false
     },
     {
@@ -20767,6 +23377,81 @@
       "pass": true
     },
     {
+      "file": "post/en/tool-proxy-workflow-check.md",
+      "translation_key": "post.tool.tool-proxy-workflow-check",
+      "site": "post",
+      "slug": "tool-proxy-workflow-check",
+      "lang": "en",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: proxy size about 100 GB / 4 = 25 GB; five checks with one record each; three clips sampled at first and last frames for six frames"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 3,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-proxy-workflow-check-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "post/en/tool-sound-deliver-check.md",
+      "translation_key": "post.tool.tool-sound-deliver-check",
+      "site": "post",
+      "slug": "tool-sound-deliver-check",
+      "lang": "en",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 3 minutes or 180 seconds, 3 tracks, 3 devices",
+        "Recalc: 180 seconds x 2 listening passes (solo check plus full listen) = 360 seconds; one peak reading per track gives 3; one listen on each of 3 devices gives 3 rounds"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-sound-deliver-check-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "post/en/tracking.md",
       "translation_key": "post.vfx.tracking",
       "site": "post",
@@ -20962,6 +23647,44 @@
       "pass": false
     },
     {
+      "file": "post/zh/article-edit-rhythm-beat.md",
+      "translation_key": "post.article.article-edit-rhythm-beat",
+      "site": "post",
+      "slug": "article-edit-rhythm-beat",
+      "lang": "zh",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：60 秒、10 个 6 秒单元、短切不超过 20 个。",
+        "复算：60 秒 ÷ 6 秒 = 10 个单元；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-edit-rhythm-beat-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "post/zh/audio-description.md",
       "translation_key": "post.accessibility.audio-description",
       "site": "post",
@@ -21034,6 +23757,82 @@
         "link_paths": true
       },
       "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "post/zh/case-doc-roughcut.md",
+      "translation_key": "post.case.case-doc-roughcut",
+      "site": "post",
+      "slug": "case-doc-roughcut",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：90 分钟素材、12 个时间码、5 段各约 60 秒。",
+        "复算：90 分钟 ÷ 12 条 = 每 7.5 分钟记 1 条；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-doc-roughcut-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "post/zh/case-vertical-drama-post.md",
+      "translation_key": "post.case.case-vertical-drama-post",
+      "site": "post",
+      "slug": "case-vertical-drama-post",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：2 分钟 = 120 秒、25fps、5 件交付。",
+        "复算：120 秒 × 25fps = 3000 帧；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-vertical-drama-post-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
       "pass": false
     },
     {
@@ -22900,6 +25699,82 @@
       "pass": true
     },
     {
+      "file": "post/zh/tool-proxy-workflow-check.md",
+      "translation_key": "post.tool.tool-proxy-workflow-check",
+      "site": "post",
+      "slug": "tool-proxy-workflow-check",
+      "lang": "zh",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：4K 原素材 100 GB、代理约 1/4、5 项检查。",
+        "复算：代理体积约 100 GB ÷ 4 = 25 GB；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-proxy-workflow-check-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "post/zh/tool-sound-deliver-check.md",
+      "translation_key": "post.tool.tool-sound-deliver-check",
+      "site": "post",
+      "slug": "tool-sound-deliver-check",
+      "lang": "zh",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：3 分钟 = 180 秒、3 条音轨、3 个设备。",
+        "复算：180 秒 × 2 次回放（静音检查加整片监听）= 360 秒监听；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-sound-deliver-check-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "post/zh/tracking.md",
       "translation_key": "post.vfx.tracking",
       "site": "post",
@@ -23017,6 +25892,80 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "shoot/en/article-exposure-swap.md",
+      "translation_key": "shoot.article.article-exposure-swap",
+      "site": "shoot",
+      "slug": "article-exposure-swap",
+      "lang": "en",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: shutter 1/50 to 1/100 is 1 stop or half the light; ISO 100 to 200 is 1 stop or double gain; 1/2 x 2 = 1, brightness unchanged"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-exposure-swap-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "shoot/en/article-wind-sound.md",
+      "translation_key": "shoot.article.article-wind-sound",
+      "site": "shoot",
+      "slug": "article-wind-sound",
+      "lang": "en",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 3 sentences x 10 seconds = 30 seconds; moving the lav from 40 to 20 centimeters halves distance and adds roughly 6 dB of direct sound; all three fixes give 3 checks"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-wind-sound-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "shoot/en/blocking.md",
@@ -23905,6 +26854,44 @@
       "pass": true
     },
     {
+      "file": "shoot/en/history-weather-window.md",
+      "translation_key": "shoot.history.history-weather-window",
+      "site": "shoot",
+      "slug": "history-weather-window",
+      "lang": "en",
+      "depth": "",
+      "type": "history",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: sunrise 6:00, sunset 18:00, two 3-hour windows",
+        "Recalc: post-sunrise window 6:00-9:00 is 3 hours, pre-sunset window 15:00-18:00 is 3 hours, 6 total; golden windows take 6 / 12 = 50% of a 12-hour day"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "history-weather-window-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "shoot/en/interval-shooting.md",
       "translation_key": "shoot.camera.interval-shooting",
       "site": "shoot",
@@ -24144,6 +27131,44 @@
       },
       "scoped_figure_check": true,
       "pass": true
+    },
+    {
+      "file": "shoot/en/literacy-lens-focal.md",
+      "translation_key": "shoot.literacy.literacy-lens-focal",
+      "site": "shoot",
+      "slug": "literacy-lens-focal",
+      "lang": "en",
+      "depth": "",
+      "type": "literacy",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: one position, one take each at 24mm and 85mm, subject 3 meters away",
+        "Recalc: 85 / 24 is about 3.5 times the focal length; 85mm field of view is about 1 / 3.5 = 28.6% of 24mm; if the subject fills 20% at 24mm, at 85mm it fills roughly 20% x 3.5 = 70%. Retest: compare bo"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "literacy-lens-focal-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "shoot/en/live-encoding.md",
@@ -25058,6 +28083,81 @@
       "pass": true
     },
     {
+      "file": "shoot/zh/article-exposure-swap.md",
+      "translation_key": "shoot.article.article-exposure-swap",
+      "site": "shoot",
+      "slug": "article-exposure-swap",
+      "lang": "zh",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复测：对照 2 张平均亮度差不超过 5%，且 ISO 200 噪点略高。"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-exposure-swap-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "shoot/zh/article-wind-sound.md",
+      "translation_key": "shoot.article.article-wind-sound",
+      "site": "shoot",
+      "slug": "article-wind-sound",
+      "lang": "zh",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "条件：3 级风、领夹麦、测试 30 秒 3 句、麦克风距嘴 20 厘米。",
+        "复算：3 句 × 每句 10 秒 = 30 秒测试；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-wind-sound-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "shoot/zh/blocking.md",
       "translation_key": "shoot.blocking.blocking",
       "site": "shoot",
@@ -25941,6 +29041,44 @@
       "pass": true
     },
     {
+      "file": "shoot/zh/history-weather-window.md",
+      "translation_key": "shoot.history.history-weather-window",
+      "site": "shoot",
+      "slug": "history-weather-window",
+      "lang": "zh",
+      "depth": "",
+      "type": "history",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：日出 6:00、日落 18:00、窗口各 3 小时。",
+        "复算：日出后窗口 6:00–9:00 共 3 小时，日落前窗口 15:00–18:00 共 3 小时，合计 6 小时；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "history-weather-window-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "shoot/zh/interval-shooting.md",
       "translation_key": "shoot.camera.interval-shooting",
       "site": "shoot",
@@ -26181,6 +29319,44 @@
       },
       "scoped_figure_check": true,
       "pass": true
+    },
+    {
+      "file": "shoot/zh/literacy-lens-focal.md",
+      "translation_key": "shoot.literacy.literacy-lens-focal",
+      "site": "shoot",
+      "slug": "literacy-lens-focal",
+      "lang": "zh",
+      "depth": "",
+      "type": "literacy",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：同一机位、24mm 与 85mm 各 1 条、主体距离 3 米。",
+        "85mm 视角约为 24mm 的 1 ÷ 3.5 ≈ 28.6%；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "literacy-lens-focal-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "shoot/zh/live-encoding.md",
@@ -27202,6 +30378,80 @@
       "pass": true
     },
     {
+      "file": "story/en/article-scene-economy.md",
+      "translation_key": "story.article.article-scene-economy",
+      "site": "story",
+      "slug": "article-scene-economy",
+      "lang": "en",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 6 scenes / 3 zones = 2 per zone; day 1 has 4 scenes and day 2 has 2 for 6 total; one prop or light change per scene gives 6 changes"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-scene-economy-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "story/en/article-subtext-action.md",
+      "translation_key": "story.article.article-subtext-action",
+      "site": "story",
+      "slug": "article-subtext-action",
+      "lang": "en",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 3 lines x one opposing action = 3 filmable actions; each rewritten line reads in about 5 seconds, 15 seconds for all three; at least 2 of 3 must still make the goal audible"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-subtext-action-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "story/en/board-review.md",
       "translation_key": "story.storyboard.board-review",
       "site": "story",
@@ -27239,6 +30489,82 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "story/en/case-documentary-interview.md",
+      "translation_key": "story.case.case-documentary-interview",
+      "site": "story",
+      "slug": "case-documentary-interview",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 5 minutes or 300 seconds, three 90-second sections, two 15-second silent sequences",
+        "Recalc: 3 x 90 = 270 seconds; 2 x 15 = 30 seconds; that totals 300 with zero narration; a 90-second answer runs about 315 characters"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-documentary-interview-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "story/en/case-short-drama-pilot.md",
+      "translation_key": "story.case.case-short-drama-pilot",
+      "site": "story",
+      "slug": "case-short-drama-pilot",
+      "lang": "en",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 2 minutes or 120 seconds, four 30-second scenes, 3 hooks",
+        "Recalc: 4 x 30 = 120 seconds; at 3.5 characters per second a scene holds about 100 characters, roughly 400 total; hooks land at 3, 30 and 90 seconds, gaps of about 27 and 60 seconds"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-short-drama-pilot-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
     },
     {
       "file": "story/en/casting-callback.md",
@@ -28069,6 +31395,43 @@
       "pass": false
     },
     {
+      "file": "story/en/path-scene-rewrite.md",
+      "translation_key": "story.path.path-scene-rewrite",
+      "site": "story",
+      "slug": "path-scene-rewrite",
+      "lang": "en",
+      "depth": "",
+      "type": "path",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 5 days = 1 diagnosis + 1 defining the change + 2 reordering + 1 read-aloud; 400 characters / 6 beats is about 67 per beat; one layer per day yields drafts v1-v4. Retest: two read-alouds take a"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "path-scene-rewrite-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "story/en/performance-scale.md",
       "translation_key": "story.directing.performance-scale",
       "site": "story",
@@ -28887,6 +32250,76 @@
       "pass": true
     },
     {
+      "file": "story/en/template-dialogue-pass.md",
+      "translation_key": "story.template.template-dialogue-pass",
+      "site": "story",
+      "slug": "template-dialogue-pass",
+      "lang": "en",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 0,
+      "numeric_evidence": [],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-dialogue-pass-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": false,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "story/en/template-scene-breakdown.md",
+      "translation_key": "story.template.template-scene-breakdown",
+      "site": "story",
+      "slug": "template-scene-breakdown",
+      "lang": "en",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 0,
+      "numeric_evidence": [],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-scene-breakdown-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": false,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "story/en/theme-through-action.md",
       "translation_key": "story.story.theme-through-action",
       "site": "story",
@@ -28927,6 +32360,44 @@
       },
       "scoped_figure_check": true,
       "pass": true
+    },
+    {
+      "file": "story/en/tool-read-through-check.md",
+      "translation_key": "story.tool.tool-read-through-check",
+      "site": "story",
+      "slug": "tool-read-through-check",
+      "lang": "en",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "Conditions: 30 pages, 90 minutes, three blocks, three note categories",
+        "Recalc: each 10-page block takes 20 minutes reading plus 10 discussion for 30, and 3 x 30 = 90 minutes; at least one note per category gives at least 3; 100% assigned within 24 hours"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-read-through-check-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "story/en/want-stakes.md",
@@ -29086,6 +32557,79 @@
       "pass": true
     },
     {
+      "file": "story/zh/article-scene-economy.md",
+      "translation_key": "story.article.article-scene-economy",
+      "site": "story",
+      "slug": "article-scene-economy",
+      "lang": "zh",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 0,
+      "numeric_evidence": [],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-scene-economy-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": false,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "story/zh/article-subtext-action.md",
+      "translation_key": "story.article.article-subtext-action",
+      "site": "story",
+      "slug": "article-subtext-action",
+      "lang": "zh",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：3 句潜台词、每句 1 个动作、1 次试读。",
+        "复算：3 句 × 1 个反向动作 = 3 个可拍动作；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-subtext-action-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "story/zh/board-review.md",
       "translation_key": "story.storyboard.board-review",
       "site": "story",
@@ -29122,6 +32666,82 @@
       },
       "scoped_figure_check": false,
       "pass": true
+    },
+    {
+      "file": "story/zh/case-documentary-interview.md",
+      "translation_key": "story.case.case-documentary-interview",
+      "site": "story",
+      "slug": "case-documentary-interview",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 5,
+      "numeric_evidence": [
+        "条件：5 分钟 = 300 秒、3 段采访各 90 秒、2 段空镜各 15 秒。",
+        "复算：3 × 90 = 270 秒；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-documentary-interview-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
+    },
+    {
+      "file": "story/zh/case-short-drama-pilot.md",
+      "translation_key": "story.case.case-short-drama-pilot",
+      "site": "story",
+      "slug": "case-short-drama-pilot",
+      "lang": "zh",
+      "depth": "",
+      "type": "case",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：2 分钟 = 120 秒、4 场各 30 秒、3 个钩子。",
+        "复算：4 × 30 秒 = 120 秒；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "case-short-drama-pilot-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": false,
+        "link_paths": false
+      },
+      "scoped_figure_check": true,
+      "pass": false
     },
     {
       "file": "story/zh/casting-callback.md",
@@ -29945,6 +33565,43 @@
       "pass": false
     },
     {
+      "file": "story/zh/path-scene-rewrite.md",
+      "translation_key": "story.path.path-scene-rewrite",
+      "site": "story",
+      "slug": "path-scene-rewrite",
+      "lang": "zh",
+      "depth": "",
+      "type": "path",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "复测：朗读 2 遍总时长约 4 分钟，结尾变化能被听者复述。"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "path-scene-rewrite-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "story/zh/performance-scale.md",
       "translation_key": "story.directing.performance-scale",
       "site": "story",
@@ -30760,6 +34417,76 @@
       "pass": true
     },
     {
+      "file": "story/zh/template-dialogue-pass.md",
+      "translation_key": "story.template.template-dialogue-pass",
+      "site": "story",
+      "slug": "template-dialogue-pass",
+      "lang": "zh",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 0,
+      "numeric_evidence": [],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-dialogue-pass-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": false,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "story/zh/template-scene-breakdown.md",
+      "translation_key": "story.template.template-scene-breakdown",
+      "site": "story",
+      "slug": "template-scene-breakdown",
+      "lang": "zh",
+      "depth": "",
+      "type": "template",
+      "template_hits": [],
+      "numeric_chains": 0,
+      "numeric_evidence": [],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "template-scene-breakdown-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": false,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "story/zh/theme-through-action.md",
       "translation_key": "story.story.theme-through-action",
       "site": "story",
@@ -30800,6 +34527,44 @@
       },
       "scoped_figure_check": true,
       "pass": true
+    },
+    {
+      "file": "story/zh/tool-read-through-check.md",
+      "translation_key": "story.tool.tool-read-through-check",
+      "site": "story",
+      "slug": "tool-read-through-check",
+      "lang": "zh",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "复算：每段 10 页读 20 分钟加讨论 10 分钟共 30 分钟，3 段 × 30 分钟 = 90 分钟；",
+        "3 类问题每组至少 1 条共至少 3 条；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-read-through-check-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "story/zh/want-stakes.md",
@@ -31007,6 +34772,43 @@
       },
       "scoped_figure_check": true,
       "pass": true
+    },
+    {
+      "file": "tools/en/article-gear-rental-math.md",
+      "translation_key": "tools.article.article-gear-rental-math",
+      "site": "tools",
+      "slug": "article-gear-rental-math",
+      "lang": "en",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Conditions: camera price CNY 20,000, 3-day rental 1,200, 12 use days a year, annual upkeep about 800. Recalc: rental share 1,200 / 20,000 = 6%, under 10% so rent; 12 days a year is below 20 so keep re"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 3,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-gear-rental-math-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "tools/en/aspect-calculator.md",
@@ -35405,6 +39207,150 @@
       "pass": true
     },
     {
+      "file": "tools/en/tool-budget-trim.md",
+      "translation_key": "tools.tool.tool-budget-trim",
+      "site": "tools",
+      "slug": "tool-budget-trim",
+      "lang": "en",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 0,
+      "numeric_evidence": [],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-budget-trim-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": false,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "tools/en/tool-crew-role-check.md",
+      "translation_key": "tools.tool.tool-crew-role-check",
+      "site": "tools",
+      "slug": "tool-crew-role-check",
+      "lang": "en",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 0,
+      "numeric_evidence": [],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-crew-role-check-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": false,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "tools/en/tool-location-scout-sheet.md",
+      "translation_key": "tools.tool.tool-location-scout-sheet",
+      "site": "tools",
+      "slug": "tool-location-scout-sheet",
+      "lang": "en",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 6 x 5 minutes = 30 minutes; six values: noise 45 dB, two outlets, one window wall, 10-minute access, 30-minute wrap, hospital 3 km"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 3,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-location-scout-sheet-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "tools/en/tool-shoot-day-timer.md",
+      "translation_key": "tools.tool.tool-shoot-day-timer",
+      "site": "tools",
+      "slug": "tool-shoot-day-timer",
+      "lang": "en",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "Recalc: 8 x 60 / 30 = 16 blocks; 6 scenes x 2 = 12 blocks; plus move 1, meal 1 and buffer 2 gives 12 + 1 + 1 + 2 = 16. Retest: at wrap all six scenes are done with zero or more buffer left."
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-shoot-day-timer-record.en.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
       "file": "tools/en/treatment.md",
       "translation_key": "tools.proposal.treatment",
       "site": "tools",
@@ -35922,6 +39868,44 @@
       },
       "scoped_figure_check": true,
       "pass": true
+    },
+    {
+      "file": "tools/zh/article-gear-rental-math.md",
+      "translation_key": "tools.article.article-gear-rental-math",
+      "site": "tools",
+      "slug": "article-gear-rental-math",
+      "lang": "zh",
+      "depth": "",
+      "type": "article",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：相机售价 20,000 元、3 天租金 1,200 元、年使用 12 天、年维护约 800 元。",
+        "复算：租金占比 1,200 ÷ 20,000 = 6%，低于 10% 可租；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "article-gear-rental-math-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "tools/zh/aspect-calculator.md",
@@ -40326,6 +44310,157 @@
       },
       "scoped_figure_check": true,
       "pass": true
+    },
+    {
+      "file": "tools/zh/tool-budget-trim.md",
+      "translation_key": "tools.tool.tool-budget-trim",
+      "site": "tools",
+      "slug": "tool-budget-trim",
+      "lang": "zh",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "条件：原预算 100,000 元、目标 90,000 元、削减 10,000 元。",
+        "复测：逐项加总 3 个削减额等于 10,000 元且总额回到 90,000 元。"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-budget-trim-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "tools/zh/tool-crew-role-check.md",
+      "translation_key": "tools.tool.tool-crew-role-check",
+      "site": "tools",
+      "slug": "tool-crew-role-check",
+      "lang": "zh",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 1,
+      "numeric_evidence": [
+        "若交接分上午、中午、收工前 3 个节点，12 件事均落在其中 1 个节点。"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-crew-role-check-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "tools/zh/tool-location-scout-sheet.md",
+      "translation_key": "tools.tool.tool-location-scout-sheet",
+      "site": "tools",
+      "slug": "tool-location-scout-sheet",
+      "lang": "zh",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "条件：1 个场地、6 项、30 分钟。",
+        "复算：6 项 × 5 分钟 = 30 分钟；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-location-scout-sheet-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
+    },
+    {
+      "file": "tools/zh/tool-shoot-day-timer.md",
+      "translation_key": "tools.tool.tool-shoot-day-timer",
+      "site": "tools",
+      "slug": "tool-shoot-day-timer",
+      "lang": "zh",
+      "depth": "",
+      "type": "tool",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "条件：8 小时、6 场、30 分钟 1 块。",
+        "复算：8 × 60 ÷ 30 = 16 块；"
+      ],
+      "figures": 1,
+      "captions": 3,
+      "observable_captions": 0,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "tool-shoot-day-timer-record.zh.md"
+      },
+      "body_links": 4,
+      "path_layers": [
+        "lateral"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": false
+      },
+      "scoped_figure_check": false,
+      "pass": false
     },
     {
       "file": "tools/zh/treatment.md",

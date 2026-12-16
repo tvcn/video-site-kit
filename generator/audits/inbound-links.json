@@ -18,8 +18,8 @@
       }
     },
     "animation": {
-      "html_pages": 87,
-      "article_pages": 80,
+      "html_pages": 117,
+      "article_pages": 110,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -28,14 +28,14 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 4,
-        "e4to9": 76,
+        "e2to3": 8,
+        "e4to9": 102,
         "e10plus": 0
       }
     },
     "context": {
-      "html_pages": 103,
-      "article_pages": 96,
+      "html_pages": 123,
+      "article_pages": 116,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -44,14 +44,14 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 4,
-        "e4to9": 92,
+        "e2to3": 6,
+        "e4to9": 110,
         "e10plus": 0
       }
     },
     "formats": {
-      "html_pages": 135,
-      "article_pages": 128,
+      "html_pages": 151,
+      "article_pages": 144,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -60,15 +60,15 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 5,
-        "e4to9": 123,
+        "e2to3": 6,
+        "e4to9": 138,
         "e10plus": 0
       }
     },
     "main": {
-      "html_pages": 1300,
+      "html_pages": 1410,
       "article_pages": 176,
-      "compat_pages": 1028,
+      "compat_pages": 1138,
       "orphan_pages": 0,
       "orphan_list": [],
       "editorial_lt2": 0,
@@ -92,11 +92,11 @@
         },
         {
           "page": "en/topics/animation-3d/index.html",
-          "child_links": 22
+          "child_links": 25
         },
         {
           "page": "en/topics/animation-motion/index.html",
-          "child_links": 19
+          "child_links": 22
         },
         {
           "page": "en/topics/context-history/index.html",
@@ -104,7 +104,7 @@
         },
         {
           "page": "en/topics/context-law/index.html",
-          "child_links": 15
+          "child_links": 20
         },
         {
           "page": "en/topics/context-literacy/index.html",
@@ -124,7 +124,7 @@
         },
         {
           "page": "en/topics/formats-social/index.html",
-          "child_links": 19
+          "child_links": 23
         },
         {
           "page": "en/topics/index.html",
@@ -148,15 +148,15 @@
         },
         {
           "page": "en/topics/post-color/index.html",
-          "child_links": 18
+          "child_links": 19
         },
         {
           "page": "en/topics/post-delivery/index.html",
-          "child_links": 21
+          "child_links": 23
         },
         {
           "page": "en/topics/post-edit/index.html",
-          "child_links": 20
+          "child_links": 22
         },
         {
           "page": "en/topics/shoot-exposure/index.html",
@@ -176,7 +176,7 @@
         },
         {
           "page": "en/topics/story-dialogue/index.html",
-          "child_links": 14
+          "child_links": 17
         },
         {
           "page": "en/topics/story-structure/index.html",
@@ -216,11 +216,11 @@
         },
         {
           "page": "topics/animation-3d/index.html",
-          "child_links": 22
+          "child_links": 25
         },
         {
           "page": "topics/animation-motion/index.html",
-          "child_links": 19
+          "child_links": 22
         },
         {
           "page": "topics/context-history/index.html",
@@ -228,7 +228,7 @@
         },
         {
           "page": "topics/context-law/index.html",
-          "child_links": 15
+          "child_links": 20
         },
         {
           "page": "topics/context-literacy/index.html",
@@ -248,7 +248,7 @@
         },
         {
           "page": "topics/formats-social/index.html",
-          "child_links": 19
+          "child_links": 23
         },
         {
           "page": "topics/index.html",
@@ -272,15 +272,15 @@
         },
         {
           "page": "topics/post-color/index.html",
-          "child_links": 18
+          "child_links": 19
         },
         {
           "page": "topics/post-delivery/index.html",
-          "child_links": 21
+          "child_links": 23
         },
         {
           "page": "topics/post-edit/index.html",
-          "child_links": 20
+          "child_links": 22
         },
         {
           "page": "topics/shoot-exposure/index.html",
@@ -300,7 +300,7 @@
         },
         {
           "page": "topics/story-dialogue/index.html",
-          "child_links": 14
+          "child_links": 17
         },
         {
           "page": "topics/story-structure/index.html",
@@ -337,56 +337,8 @@
       ]
     },
     "post": {
-      "html_pages": 115,
-      "article_pages": 108,
-      "compat_pages": 0,
-      "orphan_pages": 0,
-      "orphan_list": [],
-      "editorial_lt2": 0,
-      "editorial_lt2_list": [],
-      "editorial_distribution": {
-        "e0": 0,
-        "e1": 0,
-        "e2to3": 5,
-        "e4to9": 103,
-        "e10plus": 0
-      }
-    },
-    "shoot": {
-      "html_pages": 109,
-      "article_pages": 102,
-      "compat_pages": 0,
-      "orphan_pages": 0,
-      "orphan_list": [],
-      "editorial_lt2": 0,
-      "editorial_lt2_list": [],
-      "editorial_distribution": {
-        "e0": 0,
-        "e1": 0,
-        "e2to3": 8,
-        "e4to9": 94,
-        "e10plus": 0
-      }
-    },
-    "story": {
-      "html_pages": 103,
-      "article_pages": 96,
-      "compat_pages": 0,
-      "orphan_pages": 0,
-      "orphan_list": [],
-      "editorial_lt2": 0,
-      "editorial_lt2_list": [],
-      "editorial_distribution": {
-        "e0": 0,
-        "e1": 0,
-        "e2to3": 5,
-        "e4to9": 91,
-        "e10plus": 0
-      }
-    },
-    "tools": {
-      "html_pages": 257,
-      "article_pages": 250,
+      "html_pages": 125,
+      "article_pages": 118,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -396,14 +348,62 @@
         "e0": 0,
         "e1": 0,
         "e2to3": 6,
-        "e4to9": 242,
+        "e4to9": 112,
+        "e10plus": 0
+      }
+    },
+    "shoot": {
+      "html_pages": 117,
+      "article_pages": 110,
+      "compat_pages": 0,
+      "orphan_pages": 0,
+      "orphan_list": [],
+      "editorial_lt2": 0,
+      "editorial_lt2_list": [],
+      "editorial_distribution": {
+        "e0": 0,
+        "e1": 0,
+        "e2to3": 8,
+        "e4to9": 102,
+        "e10plus": 0
+      }
+    },
+    "story": {
+      "html_pages": 119,
+      "article_pages": 112,
+      "compat_pages": 0,
+      "orphan_pages": 0,
+      "orphan_list": [],
+      "editorial_lt2": 0,
+      "editorial_lt2_list": [],
+      "editorial_distribution": {
+        "e0": 0,
+        "e1": 0,
+        "e2to3": 6,
+        "e4to9": 106,
+        "e10plus": 0
+      }
+    },
+    "tools": {
+      "html_pages": 267,
+      "article_pages": 260,
+      "compat_pages": 0,
+      "orphan_pages": 0,
+      "orphan_list": [],
+      "editorial_lt2": 0,
+      "editorial_lt2_list": [],
+      "editorial_distribution": {
+        "e0": 0,
+        "e1": 0,
+        "e2to3": 8,
+        "e4to9": 250,
         "e10plus": 2
       }
     }
   },
   "totals": {
-    "article_pages": 1036,
-    "compat_pages": 1028,
+    "article_pages": 1146,
+    "compat_pages": 1138,
     "orphan_pages": 0,
     "orphan_list": [],
     "editorial_lt2": 0,

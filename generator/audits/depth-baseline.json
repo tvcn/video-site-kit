@@ -1,15 +1,15 @@
 {
   "audited_at": "2026-12-16",
-  "files_checked": 880,
-  "passed_all_six": 880,
+  "files_checked": 954,
+  "passed_all_six": 954,
   "passed_all_pct": 100.0,
   "criteria_passed": {
-    "numeric_chain": 880,
-    "decision_table": 880,
-    "failure_fixes": 880,
-    "acceptance": 880,
-    "figure": 880,
-    "template": 880
+    "numeric_chain": 954,
+    "decision_table": 954,
+    "failure_fixes": 954,
+    "acceptance": 954,
+    "figure": 954,
+    "template": 954
   },
   "coverage_pct": {
     "numeric_chain": 100.0,
@@ -23,18 +23,30 @@
   "deep_with_two_figures": 350,
   "per_type": {
     "article": {
-      "files": 720,
-      "passed_all": 720,
+      "files": 736,
+      "passed_all": 736,
       "criteria": {
-        "numeric_chain": 720,
-        "decision_table": 720,
-        "failure_fixes": 720,
-        "acceptance": 720,
-        "figure": 720,
-        "template": 720
+        "numeric_chain": 736,
+        "decision_table": 736,
+        "failure_fixes": 736,
+        "acceptance": 736,
+        "figure": 736,
+        "template": 736
       }
     },
     "case": {
+      "files": 60,
+      "passed_all": 60,
+      "criteria": {
+        "numeric_chain": 60,
+        "decision_table": 60,
+        "failure_fixes": 60,
+        "acceptance": 60,
+        "figure": 60,
+        "template": 60
+      }
+    },
+    "path": {
       "files": 30,
       "passed_all": 30,
       "criteria": {
@@ -44,18 +56,6 @@
         "acceptance": 30,
         "figure": 30,
         "template": 30
-      }
-    },
-    "path": {
-      "files": 18,
-      "passed_all": 18,
-      "criteria": {
-        "numeric_chain": 18,
-        "decision_table": 18,
-        "failure_fixes": 18,
-        "acceptance": 18,
-        "figure": 18,
-        "template": 18
       }
     },
     "playbook": {
@@ -71,15 +71,15 @@
       }
     },
     "tool": {
-      "files": 96,
-      "passed_all": 96,
+      "files": 112,
+      "passed_all": 112,
       "criteria": {
-        "numeric_chain": 96,
-        "decision_table": 96,
-        "failure_fixes": 96,
-        "acceptance": 96,
-        "figure": 96,
-        "template": 96
+        "numeric_chain": 112,
+        "decision_table": 112,
+        "failure_fixes": 112,
+        "acceptance": 112,
+        "figure": 112,
+        "template": 112
       }
     }
   },

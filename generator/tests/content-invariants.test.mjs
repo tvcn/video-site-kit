@@ -21,21 +21,21 @@ test('sites.json: every site has a unique https domain', () => {
   assert.equal(new Set(domains).size, 9);
   assert.ok(sites.every((s) => typeof s.domain === 'string' && s.domain.includes('.')));
 });
-test('content index: 1036 bilingual documents are indexed', () => {
+test('content index: 1146 bilingual documents are indexed', () => {
   const idx = readJson('content/index.json');
-  assert.equal(idx.items.length, 1036);
+  assert.equal(idx.items.length, 1146);
 });
 test('content index: zh and en document counts are balanced', () => {
   const idx = readJson('content/index.json');
   const zh = idx.items.filter((x) => x.lang === 'zh').length;
   const en = idx.items.filter((x) => x.lang === 'en').length;
-  assert.equal(zh, 518);
-  assert.equal(en, 518);
+  assert.equal(zh, 573);
+  assert.equal(en, 573);
 });
-test('static cache: meta reports 518 pairs and 1036 documents', () => {
+test('static cache: meta reports 573 pairs and 1146 documents', () => {
   const data = readJson('generator/data/static-articles-data.json');
-  assert.equal(data.meta.articles, 518);
-  assert.equal(data.meta.documents, 1036);
+  assert.equal(data.meta.articles, 573);
+  assert.equal(data.meta.documents, 1146);
 });
 test('static cache: zh and en have equal article counts', () => {
   const data = readJson('generator/data/static-articles-data.json');
@@ -77,9 +77,9 @@ test('image pipeline: every generated WebP exists on disk', () => {
     }
   }
 });
-test('editorial grade: audit covers 518 pairs', () => {
+test('editorial grade: audit covers 573 pairs', () => {
   const report = readJson('generator/audits/editorial-grade.json');
-  assert.equal(report.pairs, 518);
+  assert.equal(report.pairs, 573);
 });
 test('editorial grade: average score stays above 21', () => {
   const report = readJson('generator/audits/editorial-grade.json');
@@ -87,18 +87,18 @@ test('editorial grade: average score stays above 21', () => {
 });
 test('editorial grade: pass_ge_22 count is consistent', () => {
   const report = readJson('generator/audits/editorial-grade.json');
-  assert.equal(report.pass_ge_22, 518);
+  assert.equal(report.pass_ge_22, 573);
   assert.equal(report.pass_rate, 1);
 });
 test('editorial grades ledger: has an entry per pair', () => {
   const ledger = readJson('generator/data/editorial-grades.json');
   const rows = ledger.pairs || ledger.grades || ledger;
   const n = Array.isArray(rows) ? rows.length : Object.keys(rows).length;
-  assert.equal(n, 518);
+  assert.equal(n, 573);
 });
-test('depth baseline: checks at least 880 teaching pages', () => {
+test('depth baseline: checks at least 954 teaching pages', () => {
   const report = readJson('generator/audits/depth-baseline.json');
-  assert.equal(report.files_checked, 880);
+  assert.equal(report.files_checked, 954);
   assert.ok(report.passed_all_six >= 530);
 });
 test('depth baseline: figure coverage is complete', () => {
@@ -202,7 +202,7 @@ test('app shell: references external cacheable css and deferred js', () => {
 test('app shell: metadata no longer mentions the stale 490 pair count', () => {
   const html = fs.readFileSync(path.join(root, 'out/main/app/index.html'), 'utf8');
   assert.doesNotMatch(html, /490 对/);
-  assert.match(html, /518 对中英双语影像制作知识/);
+  assert.match(html, /573 对中英双语影像制作知识/);
 });
 test('deep ledger: baseline records 187 existing deep pairs and 213 remaining', () => {
   const ledger = readJson('generator/data/deep-expansion.json');

@@ -212,8 +212,20 @@ def new_cache_entry(item: dict, meta: dict, index_by_key: dict, domain_by_site: 
     zh = lang == "zh"
     title = str(meta.get("title") or item.get("title") or "").strip()
     summary = str(meta.get("summary") or item.get("summary") or "").strip()
-    kicker = "主站 / 项目主干" if zh else "Main / Project spine"
-    meta_line = "6 阶段 · 演练主干 · 入门" if zh else "6 stages · practice spine · beginner"
+    site_names_zh = {"main": "主站", "story": "故事", "shoot": "拍摄", "post": "后期", "animation": "动画", "formats": "片型", "tools": "工具", "context": "语境"}
+    site_names_en = {"main": "Main", "story": "Story", "shoot": "Shooting", "post": "Post", "animation": "Animation", "formats": "Formats", "tools": "Tools", "context": "Context"}
+    type_names_zh = {"article": "指南", "tool": "工具", "template": "模板", "case": "案例", "path": "学习路径", "playbook": "演练", "history": "历史", "literacy": "素养"}
+    type_names_en = {"article": "Guide", "tool": "Tool", "template": "Template", "case": "Case", "path": "Learning path", "playbook": "Playbook", "history": "History", "literacy": "Literacy"}
+    site_id = item["site"]
+    typ = str(meta.get("type") or item.get("type") or "article")
+    site_label = site_names_zh.get(site_id, site_id) if zh else site_names_en.get(site_id, site_id)
+    type_label = type_names_zh.get(typ, typ) if zh else type_names_en.get(typ, typ)
+    kicker = f"{site_label} / {type_label}"
+    difficulty_zh = {"beginner": "入门", "intermediate": "进阶", "advanced": "高级"}
+    difficulty_en = {"beginner": "beginner", "intermediate": "intermediate", "advanced": "advanced"}
+    diff = str(meta.get("difficulty") or "beginner")
+    stage = str(meta.get("stage") or typ)
+    meta_line = f"{site_label} · {stage} · {difficulty_zh.get(diff, diff)}" if zh else f"{site_label} · {stage} · {difficulty_en.get(diff, diff)}"
     author = (meta.get("authors") or ["TVCN 编辑部" if zh else "TVCN editors"])[0]
     diagram = str(meta.get("diagram") or "").strip()
     image = ""
@@ -243,21 +255,21 @@ def new_cache_entry(item: dict, meta: dict, index_by_key: dict, domain_by_site: 
     related = ('<div class="related">' + ''.join(a + arrow for a in rel_links) + '</div>') if rel_links else ''
     verified = str(meta.get("last_verified") or "2026-12-16")
     if zh:
-        crumb, crumb_site = "首页", "主站"
-        nature = "贯穿演练主干，不是客户案例；主张、时长与文件名为练习设定。"
-        limits = "判据来自站内既有方法页；平台规则以原页登记为准。"
+        crumb, crumb_site = "首页", site_label
+        nature = "TVCN 编辑内容；经验说明只覆盖页内注明条件，不替代实测。"
+        limits = "方法与参数以页内来源块和原页为准。"
         alt = f"{title} 编辑封面"
         cap1, cap2 = "这是为这一页画的编辑封面，不是实拍。", "TVCN 图解"
         edited = "编辑 2026-12"
     else:
-        crumb, crumb_site = "Home", "Main"
-        nature = "Connected practice spine, not a client case; claims, durations and filenames are exercise settings."
-        limits = "Criteria come from existing TVCN method pages; platform rules follow the original pages."
+        crumb, crumb_site = "Home", site_label
+        nature = "TVCN editorial content; experience notes cover only the stated conditions and do not replace field testing."
+        limits = "Methods and values follow the page source block and original references."
         alt = f"{title} editorial cover"
         cap1, cap2 = "This editorial cover was drawn for this page; it is not a photograph.", "TVCN diagram"
         edited = "Edited 2026-12"
     html = (f'<div class="wrap" data-content-v2="1">\n'
-            f'<div class="breadcrumbs"><a href="#/">{crumb}</a><span>/</span><a href="#/site/main">{crumb_site}</a><span>/</span><span>{html_mod.escape(title)}</span></div>\n'
+            f'<div class="breadcrumbs"><a href="#/">{crumb}</a><span>/</span><a href="#/site/{site_id}">{crumb_site}</a><span>/</span><span>{html_mod.escape(title)}</span></div>\n'
             f'<header class="article-hero"><p class="eyebrow">{kicker}</p><h1>{html_mod.escape(title)}</h1><p>{html_mod.escape(summary)}</p>'
             f'<div class="article-meta"><span>{meta_line}</span><span>{html_mod.escape(str(author))}</span><span>{edited}</span></div></header>\n'
             f'<figure class="article-media"><img src="{image}" alt="{html_mod.escape(alt, quote=True)}" loading="lazy" decoding="async">'

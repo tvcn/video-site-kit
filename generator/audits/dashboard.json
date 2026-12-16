@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-16T12:01:29.625Z",
+  "generated_at": "2026-12-16T12:26:39.930Z",
   "content": {
-    "pairs": 518,
-    "documents": 1036,
+    "pairs": 573,
+    "documents": 1146,
     "deep_pairs": 187
   },
   "metrics": {
-    "content.pairs": 518,
-    "content.documents": 1036,
+    "content.pairs": 573,
+    "content.documents": 1146,
     "content.deep_pairs": 187,
-    "media.registry_assets": 1080,
-    "media.diagrams": 1017,
+    "media.registry_assets": 1135,
+    "media.diagrams": 1072,
     "media.ai_illustrations": 62,
     "media.real_photos": 1,
     "media.unregistered_rendered": 0,
     "media.errors": 0,
-    "editorial.pairs": 518,
-    "editorial.average_score": 23.57,
-    "editorial.pass_ge_22": 518,
+    "editorial.pairs": 573,
+    "editorial.average_score": 23.52,
+    "editorial.pass_ge_22": 573,
     "editorial.perfect_24": 327,
-    "depth.files_checked": 880,
-    "depth.passed_all_six": 880,
+    "depth.files_checked": 954,
+    "depth.passed_all_six": 954,
     "depth.coverage_numeric_chain": 100,
     "depth.coverage_decision_table": 100,
     "depth.coverage_failure_fixes": 100,
     "depth.coverage_acceptance": 100,
     "depth.coverage_figure": 100,
     "depth.coverage_template": 100,
-    "build.files": 8368,
-    "build.bytes": 112261599,
-    "build.duration_seconds": 108.4,
+    "build.files": 9080,
+    "build.bytes": 116695078,
+    "build.duration_seconds": 108.5,
     "perf.html_max_bytes": 48566,
     "perf.css_gzip_max_bytes": 12340,
     "a11y.error_count": 0,
@@ -76,7 +76,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "files": 1036,
+        "files": 1146,
         "errors": 0,
         "self_test": {
           "ran": false,
@@ -91,13 +91,13 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "registry_assets": 1080,
+        "registry_assets": 1135,
         "unregistered_rendered_images": 0,
         "errors": 0,
         "warnings": 397,
         "kind_counts": {
           "ai-illustration": 62,
-          "original-diagram": 1017,
+          "original-diagram": 1072,
           "stock-photo": 1
         }
       },
@@ -109,9 +109,9 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pairs": 518,
-        "average_score": 23.57,
-        "pass_ge_22": 518,
+        "pairs": 573,
+        "average_score": 23.52,
+        "pass_ge_22": 573,
         "pass_rate": 1,
         "perfect_24": 327,
         "below_target": 0
@@ -125,7 +125,7 @@
       "ok": true,
       "metrics": {
         "terms": 160,
-        "en_pages_checked": 518,
+        "en_pages_checked": 573,
         "en_pages_with_cjk": 0,
         "en_pages_with_fullwidth": 0,
         "guide_links_valid": 143,
@@ -140,8 +140,8 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "files_checked": 880,
-        "passed_all_six": 880,
+        "files_checked": 954,
+        "passed_all_six": 954,
         "passed_all_pct": 100,
         "coverage_pct": {
           "numeric_chain": 100,
@@ -171,8 +171,8 @@
             ]
           },
           "animation": {
-            "bytes": 49056,
-            "gzip": 10181,
+            "bytes": 49297,
+            "gzip": 10261,
             "files": [
               "animation/assets/article.css",
               "animation/assets/reading.css",
@@ -256,7 +256,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages_checked": 1348,
+        "pages_checked": 1458,
         "error_count": 0
       },
       "detail": ""
@@ -278,7 +278,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages": 1173,
+        "pages": 1283,
         "issues": 0
       },
       "detail": ""
@@ -289,9 +289,9 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages": 1340,
-        "blocks": 1340,
-        "image_objects": 1036,
+        "pages": 1450,
+        "blocks": 1450,
+        "image_objects": 1146,
         "errors": 0
       },
       "detail": ""
@@ -302,7 +302,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "redirect_pages": 860,
+        "redirect_pages": 970,
         "old_ai_pages": 168,
         "errors": 0
       },

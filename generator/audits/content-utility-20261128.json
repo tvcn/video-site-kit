@@ -1,12 +1,12 @@
 {
   "summary": {
     "audited_at": "2026-11-28",
-    "pairs": 518,
+    "pairs": 573,
     "priority_counts": {
-      "P2": 518
+      "P2": 573
     },
     "score_bands": {
-      "80-100": 518
+      "80-100": 573
     },
     "template_pairs": 0,
     "english_cjk_pairs": 0,
@@ -16,6 +16,534 @@
     "note": "Heuristic inventory for prioritisation only; it does not prove editorial usefulness or replace review."
   },
   "items": [
+    {
+      "translation_key": "animation.case.case-2d-explainer-60s",
+      "site": "animation",
+      "type": "case",
+      "slug": "case-2d-explainer-60s",
+      "title_zh": "案例拆解：60 秒 2D 科普动画的 8 图层拆解",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 766,
+      "words_en": 556,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-2d-explainer-60s-core"
+      ],
+      "media_ids_en": [
+        "case-2d-explainer-60s-core"
+      ],
+      "files": {
+        "zh": "animation/zh/case-2d-explainer-60s.md",
+        "en": "animation/en/case-2d-explainer-60s.md"
+      }
+    },
+    {
+      "translation_key": "animation.case.case-3d-arch-walkthrough",
+      "site": "animation",
+      "type": "case",
+      "slug": "case-3d-arch-walkthrough",
+      "title_zh": "案例拆解：45 秒 3D 建筑漫游的单镜头路径",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 785,
+      "words_en": 595,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-3d-arch-walkthrough-core"
+      ],
+      "media_ids_en": [
+        "case-3d-arch-walkthrough-core"
+      ],
+      "files": {
+        "zh": "animation/zh/case-3d-arch-walkthrough.md",
+        "en": "animation/en/case-3d-arch-walkthrough.md"
+      }
+    },
+    {
+      "translation_key": "animation.case.case-loop-game-asset",
+      "site": "animation",
+      "type": "case",
+      "slug": "case-loop-game-asset",
+      "title_zh": "案例拆解：8 帧循环游戏道具的 24fps 交付",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 726,
+      "words_en": 527,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-loop-game-asset-core"
+      ],
+      "media_ids_en": [
+        "case-loop-game-asset-core"
+      ],
+      "files": {
+        "zh": "animation/zh/case-loop-game-asset.md",
+        "en": "animation/en/case-loop-game-asset.md"
+      }
+    },
+    {
+      "translation_key": "animation.case.case-mg-product-launch",
+      "site": "animation",
+      "type": "case",
+      "slug": "case-mg-product-launch",
+      "title_zh": "案例拆解：30 秒 MG 产品发布短片的 4 图层节奏",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 813,
+      "words_en": 577,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-mg-product-launch-core"
+      ],
+      "media_ids_en": [
+        "case-mg-product-launch-core"
+      ],
+      "files": {
+        "zh": "animation/zh/case-mg-product-launch.md",
+        "en": "animation/en/case-mg-product-launch.md"
+      }
+    },
+    {
+      "translation_key": "animation.case.case-stop-motion-ad",
+      "site": "animation",
+      "type": "case",
+      "slug": "case-stop-motion-ad",
+      "title_zh": "案例拆解：15 秒黏土定格广告的 24fps 交接",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 822,
+      "words_en": 608,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-stop-motion-ad-core"
+      ],
+      "media_ids_en": [
+        "case-stop-motion-ad-core"
+      ],
+      "files": {
+        "zh": "animation/zh/case-stop-motion-ad.md",
+        "en": "animation/en/case-stop-motion-ad.md"
+      }
+    },
+    {
+      "translation_key": "animation.path.path-2d-short",
+      "site": "animation",
+      "type": "path",
+      "slug": "path-2d-short",
+      "title_zh": "7 天 2D 短片学习路径",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 734,
+      "words_en": 552,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "path-2d-short-core"
+      ],
+      "media_ids_en": [
+        "path-2d-short-core"
+      ],
+      "files": {
+        "zh": "animation/zh/path-2d-short.md",
+        "en": "animation/en/path-2d-short.md"
+      }
+    },
+    {
+      "translation_key": "animation.path.path-3d-shot",
+      "site": "animation",
+      "type": "path",
+      "slug": "path-3d-shot",
+      "title_zh": "5 天 3D 单镜头学习路径",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 747,
+      "words_en": 526,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "path-3d-shot-core"
+      ],
+      "media_ids_en": [
+        "path-3d-shot-core"
+      ],
+      "files": {
+        "zh": "animation/zh/path-3d-shot.md",
+        "en": "animation/en/path-3d-shot.md"
+      }
+    },
+    {
+      "translation_key": "context.case.case-community-oral-history",
+      "site": "context",
+      "type": "case",
+      "slug": "case-community-oral-history",
+      "title_zh": "案例拆解：社区口述史短片的 4 份授权与档案交接",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 818,
+      "words_en": 543,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-community-oral-history-core"
+      ],
+      "media_ids_en": [
+        "case-community-oral-history-core"
+      ],
+      "files": {
+        "zh": "context/zh/case-community-oral-history.md",
+        "en": "context/en/case-community-oral-history.md"
+      }
+    },
+    {
+      "translation_key": "context.case.case-crowdfunded-doc",
+      "site": "context",
+      "type": "case",
+      "slug": "case-crowdfunded-doc",
+      "title_zh": "案例拆解：众筹纪录短片的预算与授权账",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 804,
+      "words_en": 552,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-crowdfunded-doc-core"
+      ],
+      "media_ids_en": [
+        "case-crowdfunded-doc-core"
+      ],
+      "files": {
+        "zh": "context/zh/case-crowdfunded-doc.md",
+        "en": "context/en/case-crowdfunded-doc.md"
+      }
+    },
+    {
+      "translation_key": "context.case.case-news-verify-video",
+      "site": "context",
+      "type": "case",
+      "slug": "case-news-verify-video",
+      "title_zh": "案例拆解：60 秒新闻短片的 3 信源核实流程",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 853,
+      "words_en": 549,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-news-verify-video-core"
+      ],
+      "media_ids_en": [
+        "case-news-verify-video-core"
+      ],
+      "files": {
+        "zh": "context/zh/case-news-verify-video.md",
+        "en": "context/en/case-news-verify-video.md"
+      }
+    },
+    {
+      "translation_key": "context.path.path-archive-doc",
+      "site": "context",
+      "type": "path",
+      "slug": "path-archive-doc",
+      "title_zh": "10 天档案纪录片学习路径",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 747,
+      "words_en": 556,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "path-archive-doc-core"
+      ],
+      "media_ids_en": [
+        "path-archive-doc-core"
+      ],
+      "files": {
+        "zh": "context/zh/path-archive-doc.md",
+        "en": "context/en/path-archive-doc.md"
+      }
+    },
+    {
+      "translation_key": "context.path.path-media-project",
+      "site": "context",
+      "type": "path",
+      "slug": "path-media-project",
+      "title_zh": "7 天校园媒体项目合规路径",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 810,
+      "words_en": 503,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "path-media-project-core"
+      ],
+      "media_ids_en": [
+        "path-media-project-core"
+      ],
+      "files": {
+        "zh": "context/zh/path-media-project.md",
+        "en": "context/en/path-media-project.md"
+      }
+    },
+    {
+      "translation_key": "formats.case.case-live-podcast-video",
+      "site": "formats",
+      "type": "case",
+      "slug": "case-live-podcast-video",
+      "title_zh": "案例拆解：60 分钟直播播客视频化的 3 机位方案",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 812,
+      "words_en": 562,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-live-podcast-video-core"
+      ],
+      "media_ids_en": [
+        "case-live-podcast-video-core"
+      ],
+      "files": {
+        "zh": "formats/zh/case-live-podcast-video.md",
+        "en": "formats/en/case-live-podcast-video.md"
+      }
+    },
+    {
+      "translation_key": "formats.case.case-sports-highlight",
+      "site": "formats",
+      "type": "case",
+      "slug": "case-sports-highlight",
+      "title_zh": "案例拆解：90 秒体育集锦的 6 段节奏与素材管理",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 773,
+      "words_en": 534,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-sports-highlight-core"
+      ],
+      "media_ids_en": [
+        "case-sports-highlight-core"
+      ],
+      "files": {
+        "zh": "formats/zh/case-sports-highlight.md",
+        "en": "formats/en/case-sports-highlight.md"
+      }
+    },
+    {
+      "translation_key": "formats.case.case-tutorial-series",
+      "site": "formats",
+      "type": "case",
+      "slug": "case-tutorial-series",
+      "title_zh": "案例拆解：5 集×3 分钟教程系列的结构与交付",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 734,
+      "words_en": 526,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-tutorial-series-core"
+      ],
+      "media_ids_en": [
+        "case-tutorial-series-core"
+      ],
+      "files": {
+        "zh": "formats/zh/case-tutorial-series.md",
+        "en": "formats/en/case-tutorial-series.md"
+      }
+    },
+    {
+      "translation_key": "formats.path.path-first-format",
+      "site": "formats",
+      "type": "path",
+      "slug": "path-first-format",
+      "title_zh": "7 天选片型并拍第一条片学习路径",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 749,
+      "words_en": 552,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "path-first-format-core"
+      ],
+      "media_ids_en": [
+        "path-first-format-core"
+      ],
+      "files": {
+        "zh": "formats/zh/path-first-format.md",
+        "en": "formats/en/path-first-format.md"
+      }
+    },
     {
       "translation_key": "main.case.case-brand-product-composite",
       "site": "main",
@@ -838,6 +1366,171 @@
       "files": {
         "zh": "main/zh/path-story.md",
         "en": "main/en/path-story.md"
+      }
+    },
+    {
+      "translation_key": "post.case.case-doc-roughcut",
+      "site": "post",
+      "type": "case",
+      "slug": "case-doc-roughcut",
+      "title_zh": "案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 741,
+      "words_en": 539,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-doc-roughcut-core"
+      ],
+      "media_ids_en": [
+        "case-doc-roughcut-core"
+      ],
+      "files": {
+        "zh": "post/zh/case-doc-roughcut.md",
+        "en": "post/en/case-doc-roughcut.md"
+      }
+    },
+    {
+      "translation_key": "post.case.case-vertical-drama-post",
+      "site": "post",
+      "type": "case",
+      "slug": "case-vertical-drama-post",
+      "title_zh": "案例拆解：2 分钟竖屏短剧的后期交付包",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 726,
+      "words_en": 536,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-vertical-drama-post-core"
+      ],
+      "media_ids_en": [
+        "case-vertical-drama-post-core"
+      ],
+      "files": {
+        "zh": "post/zh/case-vertical-drama-post.md",
+        "en": "post/en/case-vertical-drama-post.md"
+      }
+    },
+    {
+      "translation_key": "story.case.case-documentary-interview",
+      "site": "story",
+      "type": "case",
+      "slug": "case-documentary-interview",
+      "title_zh": "案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 799,
+      "words_en": 548,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-documentary-interview-core"
+      ],
+      "media_ids_en": [
+        "case-documentary-interview-core"
+      ],
+      "files": {
+        "zh": "story/zh/case-documentary-interview.md",
+        "en": "story/en/case-documentary-interview.md"
+      }
+    },
+    {
+      "translation_key": "story.case.case-short-drama-pilot",
+      "site": "story",
+      "type": "case",
+      "slug": "case-short-drama-pilot",
+      "title_zh": "案例拆解：2 分钟竖屏短剧首集的 3 次钩子",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 784,
+      "words_en": 575,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "case-short-drama-pilot-core"
+      ],
+      "media_ids_en": [
+        "case-short-drama-pilot-core"
+      ],
+      "files": {
+        "zh": "story/zh/case-short-drama-pilot.md",
+        "en": "story/en/case-short-drama-pilot.md"
+      }
+    },
+    {
+      "translation_key": "story.path.path-scene-rewrite",
+      "site": "story",
+      "type": "path",
+      "slug": "path-scene-rewrite",
+      "title_zh": "5 天一场戏重写学习路径",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 35,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 774,
+      "words_en": 560,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "path-scene-rewrite-core"
+      ],
+      "media_ids_en": [
+        "path-scene-rewrite-core"
+      ],
+      "files": {
+        "zh": "story/zh/path-scene-rewrite.md",
+        "en": "story/en/path-scene-rewrite.md"
       }
     },
     {
@@ -9671,6 +10364,39 @@
       }
     },
     {
+      "translation_key": "animation.article.article-animation-sound-sync",
+      "site": "animation",
+      "type": "article",
+      "slug": "article-animation-sound-sync",
+      "title_zh": "动画口型与音效同步：把 24fps 误差压到 1 帧",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 810,
+      "words_en": 575,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "article-animation-sound-sync-core"
+      ],
+      "media_ids_en": [
+        "article-animation-sound-sync-core"
+      ],
+      "files": {
+        "zh": "animation/zh/article-animation-sound-sync.md",
+        "en": "animation/en/article-animation-sound-sync.md"
+      }
+    },
+    {
       "translation_key": "animation.pipeline.asset-handoff",
       "site": "animation",
       "type": "article",
@@ -9701,6 +10427,72 @@
       "files": {
         "zh": "animation/zh/asset-handoff.md",
         "en": "animation/en/asset-handoff.md"
+      }
+    },
+    {
+      "translation_key": "animation.history.history-cel-to-digital",
+      "site": "animation",
+      "type": "history",
+      "slug": "history-cel-to-digital",
+      "title_zh": "从赛璐珞到数码上色：动画制作流程的 3 次迁移",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 857,
+      "words_en": 541,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "history-cel-to-digital-core"
+      ],
+      "media_ids_en": [
+        "history-cel-to-digital-core"
+      ],
+      "files": {
+        "zh": "animation/zh/history-cel-to-digital.md",
+        "en": "animation/en/history-cel-to-digital.md"
+      }
+    },
+    {
+      "translation_key": "animation.history.history-stop-motion-evolution",
+      "site": "animation",
+      "type": "history",
+      "slug": "history-stop-motion-evolution",
+      "title_zh": "定格动画技术演进：从逐帧摆拍到数字合成",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 837,
+      "words_en": 531,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "history-stop-motion-evolution-core"
+      ],
+      "media_ids_en": [
+        "history-stop-motion-evolution-core"
+      ],
+      "files": {
+        "zh": "animation/zh/history-stop-motion-evolution.md",
+        "en": "animation/en/history-stop-motion-evolution.md"
       }
     },
     {
@@ -9767,6 +10559,72 @@
       "files": {
         "zh": "animation/zh/lighting-3d.md",
         "en": "animation/en/lighting-3d.md"
+      }
+    },
+    {
+      "translation_key": "animation.literacy.literacy-ai-animation-rights",
+      "site": "animation",
+      "type": "literacy",
+      "slug": "literacy-ai-animation-rights",
+      "title_zh": "AI 动画风格与授权边界：交付前要查的 3 层证据",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 901,
+      "words_en": 564,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "literacy-ai-animation-rights-core"
+      ],
+      "media_ids_en": [
+        "literacy-ai-animation-rights-core"
+      ],
+      "files": {
+        "zh": "animation/zh/literacy-ai-animation-rights.md",
+        "en": "animation/en/literacy-ai-animation-rights.md"
+      }
+    },
+    {
+      "translation_key": "animation.literacy.literacy-animation-claim",
+      "site": "animation",
+      "type": "literacy",
+      "slug": "literacy-animation-claim",
+      "title_zh": "动画演示里的夸大识别：3 个问题拆穿效果示意",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 881,
+      "words_en": 530,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "literacy-animation-claim-core"
+      ],
+      "media_ids_en": [
+        "literacy-animation-claim-core"
+      ],
+      "files": {
+        "zh": "animation/zh/literacy-animation-claim.md",
+        "en": "animation/en/literacy-animation-claim.md"
       }
     },
     {
@@ -10130,6 +10988,105 @@
       "files": {
         "zh": "animation/zh/stop-motion-set.md",
         "en": "animation/en/stop-motion-set.md"
+      }
+    },
+    {
+      "translation_key": "animation.template.template-animatic-sheet",
+      "site": "animation",
+      "type": "template",
+      "slug": "template-animatic-sheet",
+      "title_zh": "动画样片表：6 镜节奏检查模板",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 692,
+      "words_en": 533,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "template-animatic-sheet-core"
+      ],
+      "media_ids_en": [
+        "template-animatic-sheet-core"
+      ],
+      "files": {
+        "zh": "animation/zh/template-animatic-sheet.md",
+        "en": "animation/en/template-animatic-sheet.md"
+      }
+    },
+    {
+      "translation_key": "animation.template.template-mg-storyboard",
+      "site": "animation",
+      "type": "template",
+      "slug": "template-mg-storyboard",
+      "title_zh": "MG 动态分镜表：3 场景 4 图层模板",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 737,
+      "words_en": 533,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "template-mg-storyboard-core"
+      ],
+      "media_ids_en": [
+        "template-mg-storyboard-core"
+      ],
+      "files": {
+        "zh": "animation/zh/template-mg-storyboard.md",
+        "en": "animation/en/template-mg-storyboard.md"
+      }
+    },
+    {
+      "translation_key": "animation.template.template-rig-checklist",
+      "site": "animation",
+      "type": "template",
+      "slug": "template-rig-checklist",
+      "title_zh": "绑定交付检查表：3 条骨骼链测试模板",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 825,
+      "words_en": 506,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "template-rig-checklist-core"
+      ],
+      "media_ids_en": [
+        "template-rig-checklist-core"
+      ],
+      "files": {
+        "zh": "animation/zh/template-rig-checklist.md",
+        "en": "animation/en/template-rig-checklist.md"
       }
     },
     {
@@ -10628,6 +11585,72 @@
       }
     },
     {
+      "translation_key": "context.history.history-newsreel",
+      "site": "context",
+      "type": "history",
+      "slug": "history-newsreel",
+      "title_zh": "新闻短片形态演变：从影院新闻片到竖屏快讯",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 811,
+      "words_en": 516,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "history-newsreel-core"
+      ],
+      "media_ids_en": [
+        "history-newsreel-core"
+      ],
+      "files": {
+        "zh": "context/zh/history-newsreel.md",
+        "en": "context/en/history-newsreel.md"
+      }
+    },
+    {
+      "translation_key": "context.history.history-subtitle-culture",
+      "site": "context",
+      "type": "history",
+      "slug": "history-subtitle-culture",
+      "title_zh": "字幕技术演变：从影院字幕到自动字幕的 3 个阶段",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 810,
+      "words_en": 505,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "history-subtitle-culture-core"
+      ],
+      "media_ids_en": [
+        "history-subtitle-culture-core"
+      ],
+      "files": {
+        "zh": "context/zh/history-subtitle-culture.md",
+        "en": "context/en/history-subtitle-culture.md"
+      }
+    },
+    {
       "translation_key": "context.law.insurance-equipment",
       "site": "context",
       "type": "article",
@@ -10691,6 +11714,72 @@
       "files": {
         "zh": "context/zh/invoice-tax-cross-border.md",
         "en": "context/en/invoice-tax-cross-border.md"
+      }
+    },
+    {
+      "translation_key": "context.literacy.literacy-headline-test",
+      "site": "context",
+      "type": "literacy",
+      "slug": "literacy-headline-test",
+      "title_zh": "标题与缩略图证据核查：3 步判断有没有夸大",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 899,
+      "words_en": 555,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "literacy-headline-test-core"
+      ],
+      "media_ids_en": [
+        "literacy-headline-test-core"
+      ],
+      "files": {
+        "zh": "context/zh/literacy-headline-test.md",
+        "en": "context/en/literacy-headline-test.md"
+      }
+    },
+    {
+      "translation_key": "context.literacy.literacy-synthetic-voice",
+      "site": "context",
+      "type": "literacy",
+      "slug": "literacy-synthetic-voice",
+      "title_zh": "合成声音识别：3 个线索与 1 次求证",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 838,
+      "words_en": 527,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "literacy-synthetic-voice-core"
+      ],
+      "media_ids_en": [
+        "literacy-synthetic-voice-core"
+      ],
+      "files": {
+        "zh": "context/zh/literacy-synthetic-voice.md",
+        "en": "context/en/literacy-synthetic-voice.md"
       }
     },
     {
@@ -11288,6 +12377,39 @@
       }
     },
     {
+      "translation_key": "context.tool.tool-release-check",
+      "site": "context",
+      "type": "tool",
+      "slug": "tool-release-check",
+      "title_zh": "发布前版权与授权自检表：12 项逐条过",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 854,
+      "words_en": 545,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "tool-release-check-core"
+      ],
+      "media_ids_en": [
+        "tool-release-check-core"
+      ],
+      "files": {
+        "zh": "context/zh/tool-release-check.md",
+        "en": "context/en/tool-release-check.md"
+      }
+    },
+    {
       "translation_key": "context.history.vfx-history",
       "site": "context",
       "type": "history",
@@ -11351,6 +12473,39 @@
       "files": {
         "zh": "context/zh/video-tape.md",
         "en": "context/en/video-tape.md"
+      }
+    },
+    {
+      "translation_key": "formats.article.article-hybrid-format",
+      "site": "formats",
+      "type": "article",
+      "slug": "article-hybrid-format",
+      "title_zh": "混合片型边界：3 分钟口播加纪录段落怎么不散",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 797,
+      "words_en": 539,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "article-hybrid-format-core"
+      ],
+      "media_ids_en": [
+        "article-hybrid-format-core"
+      ],
+      "files": {
+        "zh": "formats/zh/article-hybrid-format.md",
+        "en": "formats/en/article-hybrid-format.md"
       }
     },
     {
@@ -12529,6 +13684,105 @@
       }
     },
     {
+      "translation_key": "formats.template.template-live-run-sheet",
+      "site": "formats",
+      "type": "template",
+      "slug": "template-live-run-sheet",
+      "title_zh": "直播流程单模板：60 分钟 12 段逐段检查",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 764,
+      "words_en": 531,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "template-live-run-sheet-core"
+      ],
+      "media_ids_en": [
+        "template-live-run-sheet-core"
+      ],
+      "files": {
+        "zh": "formats/zh/template-live-run-sheet.md",
+        "en": "formats/en/template-live-run-sheet.md"
+      }
+    },
+    {
+      "translation_key": "formats.template.template-series-bible",
+      "site": "formats",
+      "type": "template",
+      "slug": "template-series-bible",
+      "title_zh": "系列片圣经模板：5 集统一设定与交付表",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 777,
+      "words_en": 516,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "template-series-bible-core"
+      ],
+      "media_ids_en": [
+        "template-series-bible-core"
+      ],
+      "files": {
+        "zh": "formats/zh/template-series-bible.md",
+        "en": "formats/en/template-series-bible.md"
+      }
+    },
+    {
+      "translation_key": "formats.template.template-vlog-shot-list",
+      "site": "formats",
+      "type": "template",
+      "slug": "template-vlog-shot-list",
+      "title_zh": "Vlog 拍摄清单模板：1 天 8 镜随手拍",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 726,
+      "words_en": 536,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "template-vlog-shot-list-core"
+      ],
+      "media_ids_en": [
+        "template-vlog-shot-list-core"
+      ],
+      "files": {
+        "zh": "formats/zh/template-vlog-shot-list.md",
+        "en": "formats/en/template-vlog-shot-list.md"
+      }
+    },
+    {
       "translation_key": "formats.tutorial.tutorial-breakdown",
       "site": "formats",
       "type": "article",
@@ -12794,6 +14048,39 @@
       "files": {
         "zh": "post/zh/archive-reuse.md",
         "en": "post/en/archive-reuse.md"
+      }
+    },
+    {
+      "translation_key": "post.article.article-edit-rhythm-beat",
+      "site": "post",
+      "type": "article",
+      "slug": "article-edit-rhythm-beat",
+      "title_zh": "剪辑节奏：按 3 秒与 6 秒呼吸点排镜头",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 773,
+      "words_en": 535,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "article-edit-rhythm-beat-core"
+      ],
+      "media_ids_en": [
+        "article-edit-rhythm-beat-core"
+      ],
+      "files": {
+        "zh": "post/zh/article-edit-rhythm-beat.md",
+        "en": "post/en/article-edit-rhythm-beat.md"
       }
     },
     {
@@ -13820,6 +15107,72 @@
       }
     },
     {
+      "translation_key": "post.tool.tool-proxy-workflow-check",
+      "site": "post",
+      "type": "tool",
+      "slug": "tool-proxy-workflow-check",
+      "title_zh": "代理流程检查工具：5 项确认不掉素材",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 801,
+      "words_en": 476,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "tool-proxy-workflow-check-core"
+      ],
+      "media_ids_en": [
+        "tool-proxy-workflow-check-core"
+      ],
+      "files": {
+        "zh": "post/zh/tool-proxy-workflow-check.md",
+        "en": "post/en/tool-proxy-workflow-check.md"
+      }
+    },
+    {
+      "translation_key": "post.tool.tool-sound-deliver-check",
+      "site": "post",
+      "type": "tool",
+      "slug": "tool-sound-deliver-check",
+      "title_zh": "声音交付检查工具：3 条音轨与 3 个指标",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 751,
+      "words_en": 499,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "tool-sound-deliver-check-core"
+      ],
+      "media_ids_en": [
+        "tool-sound-deliver-check-core"
+      ],
+      "files": {
+        "zh": "post/zh/tool-sound-deliver-check.md",
+        "en": "post/en/tool-sound-deliver-check.md"
+      }
+    },
+    {
       "translation_key": "post.vfx.tracking",
       "site": "post",
       "type": "article",
@@ -13916,6 +15269,72 @@
       "files": {
         "zh": "post/zh/vfx/vfx-composite.md",
         "en": "post/en/vfx/vfx-composite.md"
+      }
+    },
+    {
+      "translation_key": "shoot.article.article-exposure-swap",
+      "site": "shoot",
+      "type": "article",
+      "slug": "article-exposure-swap",
+      "title_zh": "曝光换算：ISO 翻倍等于 1 档快门怎么换",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 656,
+      "words_en": 528,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "article-exposure-swap-core"
+      ],
+      "media_ids_en": [
+        "article-exposure-swap-core"
+      ],
+      "files": {
+        "zh": "shoot/zh/article-exposure-swap.md",
+        "en": "shoot/en/article-exposure-swap.md"
+      }
+    },
+    {
+      "translation_key": "shoot.article.article-wind-sound",
+      "site": "shoot",
+      "type": "article",
+      "slug": "article-wind-sound",
+      "title_zh": "外景抗风录声：3 招与 1 次 30 秒测试",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 824,
+      "words_en": 566,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "article-wind-sound-core"
+      ],
+      "media_ids_en": [
+        "article-wind-sound-core"
+      ],
+      "files": {
+        "zh": "shoot/zh/article-wind-sound.md",
+        "en": "shoot/en/article-wind-sound.md"
       }
     },
     {
@@ -14183,6 +15602,39 @@
       }
     },
     {
+      "translation_key": "shoot.history.history-weather-window",
+      "site": "shoot",
+      "type": "history",
+      "slug": "history-weather-window",
+      "title_zh": "外景拍摄与天气窗口：从看天出工到 3 小时窗口表",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 837,
+      "words_en": 555,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "history-weather-window-core"
+      ],
+      "media_ids_en": [
+        "history-weather-window-core"
+      ],
+      "files": {
+        "zh": "shoot/zh/history-weather-window.md",
+        "en": "shoot/en/history-weather-window.md"
+      }
+    },
+    {
       "translation_key": "shoot.virtual-production.led-virtual-production",
       "site": "shoot",
       "type": "article",
@@ -14279,6 +15731,39 @@
       "files": {
         "zh": "shoot/zh/camera/lens-distance.md",
         "en": "shoot/en/camera/lens-distance.md"
+      }
+    },
+    {
+      "translation_key": "shoot.literacy.literacy-lens-focal",
+      "site": "shoot",
+      "type": "literacy",
+      "slug": "literacy-lens-focal",
+      "title_zh": "焦段语言：广角、标准、长焦各给观众的 3 种信息",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 787,
+      "words_en": 553,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "literacy-lens-focal-core"
+      ],
+      "media_ids_en": [
+        "literacy-lens-focal-core"
+      ],
+      "files": {
+        "zh": "shoot/zh/literacy-lens-focal.md",
+        "en": "shoot/en/literacy-lens-focal.md"
       }
     },
     {
@@ -14873,6 +16358,72 @@
       "files": {
         "zh": "story/zh/animatic-boarding.md",
         "en": "story/en/animatic-boarding.md"
+      }
+    },
+    {
+      "translation_key": "story.article.article-scene-economy",
+      "site": "story",
+      "type": "article",
+      "slug": "article-scene-economy",
+      "title_zh": "小成本场景经济：1 个空间拍 6 场戏的 3 个条件",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 778,
+      "words_en": 527,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "article-scene-economy-core"
+      ],
+      "media_ids_en": [
+        "article-scene-economy-core"
+      ],
+      "files": {
+        "zh": "story/zh/article-scene-economy.md",
+        "en": "story/en/article-scene-economy.md"
+      }
+    },
+    {
+      "translation_key": "story.article.article-subtext-action",
+      "site": "story",
+      "type": "article",
+      "slug": "article-subtext-action",
+      "title_zh": "把潜台词落成动作：3 个改写步骤",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 847,
+      "words_en": 542,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "article-subtext-action-core"
+      ],
+      "media_ids_en": [
+        "article-subtext-action-core"
+      ],
+      "files": {
+        "zh": "story/zh/article-subtext-action.md",
+        "en": "story/en/article-subtext-action.md"
       }
     },
     {
@@ -15668,6 +17219,72 @@
       }
     },
     {
+      "translation_key": "story.template.template-dialogue-pass",
+      "site": "story",
+      "type": "template",
+      "slug": "template-dialogue-pass",
+      "title_zh": "对白精修记录表：3 轮删改把 400 字压到 280 字",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 716,
+      "words_en": 487,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "template-dialogue-pass-core"
+      ],
+      "media_ids_en": [
+        "template-dialogue-pass-core"
+      ],
+      "files": {
+        "zh": "story/zh/template-dialogue-pass.md",
+        "en": "story/en/template-dialogue-pass.md"
+      }
+    },
+    {
+      "translation_key": "story.template.template-scene-breakdown",
+      "site": "story",
+      "type": "template",
+      "slug": "template-scene-breakdown",
+      "title_zh": "一场戏节拍拆解表：6 拍与变化检查模板",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 725,
+      "words_en": 510,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "template-scene-breakdown-core"
+      ],
+      "media_ids_en": [
+        "template-scene-breakdown-core"
+      ],
+      "files": {
+        "zh": "story/zh/template-scene-breakdown.md",
+        "en": "story/en/template-scene-breakdown.md"
+      }
+    },
+    {
       "translation_key": "story.screenplay.three-act",
       "site": "story",
       "type": "article",
@@ -15701,6 +17318,39 @@
       }
     },
     {
+      "translation_key": "story.tool.tool-read-through-check",
+      "site": "story",
+      "type": "tool",
+      "slug": "tool-read-through-check",
+      "title_zh": "剧本围读检查工具：90 分钟读完并记 3 类问题",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 791,
+      "words_en": 530,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "tool-read-through-check-core"
+      ],
+      "media_ids_en": [
+        "tool-read-through-check-core"
+      ],
+      "files": {
+        "zh": "story/zh/tool-read-through-check.md",
+        "en": "story/en/tool-read-through-check.md"
+      }
+    },
+    {
       "translation_key": "story.screenplay.voice-over",
       "site": "story",
       "type": "article",
@@ -15731,6 +17381,39 @@
       "files": {
         "zh": "story/zh/screenplay/voice-over.md",
         "en": "story/en/screenplay/voice-over.md"
+      }
+    },
+    {
+      "translation_key": "tools.article.article-gear-rental-math",
+      "site": "tools",
+      "type": "article",
+      "slug": "article-gear-rental-math",
+      "title_zh": "器材租赁算账：3 天拍摄租还是买的 3 个临界点",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 832,
+      "words_en": 560,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "article-gear-rental-math-core"
+      ],
+      "media_ids_en": [
+        "article-gear-rental-math-core"
+      ],
+      "files": {
+        "zh": "tools/zh/article-gear-rental-math.md",
+        "en": "tools/en/article-gear-rental-math.md"
       }
     },
     {
@@ -17579,6 +19262,138 @@
       "files": {
         "zh": "tools/zh/test-protocols.md",
         "en": "tools/en/test-protocols.md"
+      }
+    },
+    {
+      "translation_key": "tools.tool.tool-budget-trim",
+      "site": "tools",
+      "type": "tool",
+      "slug": "tool-budget-trim",
+      "title_zh": "预算削减工具：砍 10% 时先动哪 3 项",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 751,
+      "words_en": 514,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "tool-budget-trim-core"
+      ],
+      "media_ids_en": [
+        "tool-budget-trim-core"
+      ],
+      "files": {
+        "zh": "tools/zh/tool-budget-trim.md",
+        "en": "tools/en/tool-budget-trim.md"
+      }
+    },
+    {
+      "translation_key": "tools.tool.tool-crew-role-check",
+      "site": "tools",
+      "type": "tool",
+      "slug": "tool-crew-role-check",
+      "title_zh": "小团队分工检查工具：4 人拍 1 天各担 3 件事",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 802,
+      "words_en": 537,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "tool-crew-role-check-core"
+      ],
+      "media_ids_en": [
+        "tool-crew-role-check-core"
+      ],
+      "files": {
+        "zh": "tools/zh/tool-crew-role-check.md",
+        "en": "tools/en/tool-crew-role-check.md"
+      }
+    },
+    {
+      "translation_key": "tools.tool.tool-location-scout-sheet",
+      "site": "tools",
+      "type": "tool",
+      "slug": "tool-location-scout-sheet",
+      "title_zh": "勘景记录工具：1 个场地 6 项 30 分钟查完",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 788,
+      "words_en": 514,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "tool-location-scout-sheet-core"
+      ],
+      "media_ids_en": [
+        "tool-location-scout-sheet-core"
+      ],
+      "files": {
+        "zh": "tools/zh/tool-location-scout-sheet.md",
+        "en": "tools/en/tool-location-scout-sheet.md"
+      }
+    },
+    {
+      "translation_key": "tools.tool.tool-shoot-day-timer",
+      "site": "tools",
+      "type": "tool",
+      "slug": "tool-shoot-day-timer",
+      "title_zh": "拍摄日时间块工具：8 小时拍 6 场的 30 分钟块",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 10,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 714,
+      "words_en": 527,
+      "tables_zh": 2,
+      "tables_en": 2,
+      "media_ids_zh": [
+        "tool-shoot-day-timer-core"
+      ],
+      "media_ids_en": [
+        "tool-shoot-day-timer-core"
+      ],
+      "files": {
+        "zh": "tools/zh/tool-shoot-day-timer.md",
+        "en": "tools/en/tool-shoot-day-timer.md"
       }
     },
     {

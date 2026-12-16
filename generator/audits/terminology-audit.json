@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T12:01:20.888897+00:00",
+  "checked_at": "2026-12-16T12:26:30.592039+00:00",
   "ok": true,
   "terms": 160,
   "term_fields_residue": [],
-  "en_pages_checked": 518,
+  "en_pages_checked": 573,
   "en_pages_with_cjk": [],
   "en_pages_with_fullwidth": [],
   "guide_links_valid": 143,
@@ -27,8 +27,8 @@
     "Text-to-video",
     "Vlog"
   ],
-  "editorial_pairs": 518,
-  "editorial_pass_ge_22": 518,
+  "editorial_pairs": 573,
+  "editorial_pass_ge_22": 573,
   "sample_pairs": 60,
   "sample_sites": [
     "animation",
