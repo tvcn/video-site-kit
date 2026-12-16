@@ -4480,6 +4480,138 @@
       }
     },
     {
+      "id": "animation-2d-camera-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-2d-camera-check-en-en.svg",
+        "zh": "assets/notes/animation-2d-camera-check-zh.svg"
+      },
+      "sha256": {
+        "en": "6301833b5dcc3d83c1342d382cfdd4cad341e47610caf2367b1ec7a5bd06be21",
+        "zh": "d20e9685516e874f741bf8177c762273f44a5875da4e73b75c1b515a28f768bd"
+      }
+    },
+    {
+      "id": "animation-2d-compositing-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-2d-compositing-check-en-en.svg",
+        "zh": "assets/notes/animation-2d-compositing-check-zh.svg"
+      },
+      "sha256": {
+        "en": "d7df6699419499e0954259dcd4689e8508c3d0a2dc18d28b5eaacb5b5f806a58",
+        "zh": "bb8ee3ff221c77822270ca2b51d0cf1a9372466bddd4f98b33c349449e6cb08e"
+      }
+    },
+    {
+      "id": "animation-animation-lip-sync-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-animation-lip-sync-check-en-en.svg",
+        "zh": "assets/notes/animation-animation-lip-sync-check-zh.svg"
+      },
+      "sha256": {
+        "en": "741a2d96e036c1f7f629f7b4cf7f652febc6a5ca154685457b44bd21da928c21",
+        "zh": "c9fe69bf39d153252cf9e00e7aedc3c725f8ed9f90253394691ecb863acaa840"
+      }
+    },
+    {
+      "id": "animation-anticipation-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-anticipation-check-en-en.svg",
+        "zh": "assets/notes/animation-anticipation-check-zh.svg"
+      },
+      "sha256": {
+        "en": "4892e0c793afc18ebbfe05de5ae1ae08592d5f9bbec49b6ff465ce9932f4f613",
+        "zh": "43a98781b1ec0ab08923c865964f6b9172f332aea6f329e4cb90b9d5543982a7"
+      }
+    },
+    {
+      "id": "animation-armature-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-armature-check-en-en.svg",
+        "zh": "assets/notes/animation-armature-check-zh.svg"
+      },
+      "sha256": {
+        "en": "707faa08a75beb0cc5db41270f885f342ec1e6f9a767cc99e96e2510cc254d20",
+        "zh": "9cc9caab84700fc87d6c8c351282f012080bebc982c3f12b06af8fe0f405f63a"
+      }
+    },
+    {
+      "id": "animation-asset-handoff-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-asset-handoff-check-en-en.svg",
+        "zh": "assets/notes/animation-asset-handoff-check-zh.svg"
+      },
+      "sha256": {
+        "en": "ab86ef2cb32f040a309dc48a6d03dbb26635618489c74543d4695ec3420a5af4",
+        "zh": "3f7897cb2ceabb72b444905a95ea9becdb1ded7b61f0e1d0d3893af37b139660"
+      }
+    },
+    {
       "id": "animation-case-core",
       "kind": "original-diagram",
       "creator": "TVCN",
@@ -4524,6 +4656,50 @@
       }
     },
     {
+      "id": "animation-layout-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-layout-check-en-en.svg",
+        "zh": "assets/notes/animation-layout-check-zh.svg"
+      },
+      "sha256": {
+        "en": "72afb2c9907c840d532c52bb4602f8396e3efe055a09ba78b9061f6f94983619",
+        "zh": "3fe3c2f40e147a3df8e4d44cabbe7970bf866c0ee9f42b47047c59edf0c810fe"
+      }
+    },
+    {
+      "id": "animation-lighting-3d-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-lighting-3d-check-en-en.svg",
+        "zh": "assets/notes/animation-lighting-3d-check-zh.svg"
+      },
+      "sha256": {
+        "en": "0ab7e62eaf91bb325392a75b8fd44e0fc3ce6088dad8a3487a2b6164294e3b1e",
+        "zh": "7c6df3798f7216e8ebe3b54bad89fff2c90ba3f8f8c4a246a1ac6c823249d31a"
+      }
+    },
+    {
       "id": "animation-lip-sync-core",
       "kind": "original-diagram",
       "creator": "TVCN",
@@ -4543,6 +4719,138 @@
       "sha256": {
         "en": "dfa8efbee8323e6eee62cc5b6e250ff7d3ae80dbc839336891ab11afa14b6da4",
         "zh": "1baecf129324bf2cf8686be6d06766f61d8939411689c0122aacc181364a1931"
+      }
+    },
+    {
+      "id": "animation-loop-cycle-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-loop-cycle-check-en-en.svg",
+        "zh": "assets/notes/animation-loop-cycle-check-zh.svg"
+      },
+      "sha256": {
+        "en": "444ba933104dcecadc371220034045874d20092755e49e917002554ab941df6a",
+        "zh": "ce2f0f33880f4af0887837d85dfc9074d9ddcc732dcbbd505d51cd0a1f4d630e"
+      }
+    },
+    {
+      "id": "animation-materials-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-materials-check-en-en.svg",
+        "zh": "assets/notes/animation-materials-check-zh.svg"
+      },
+      "sha256": {
+        "en": "c3c594cfba654cdaf6c0067b7a633ea89844520c504870c11257e32895c32cb2",
+        "zh": "41406bcc3bb148c6058667fd37480d26b54f2e080ec8982c6a880dc5782dab43"
+      }
+    },
+    {
+      "id": "animation-mg-rhythm-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-mg-rhythm-check-en-en.svg",
+        "zh": "assets/notes/animation-mg-rhythm-check-zh.svg"
+      },
+      "sha256": {
+        "en": "7baafe2b8cd65504c3aead77b2ec339eb6c87ad194bb8e8e6f074b3fb96a82d0",
+        "zh": "f22867b6cf97f65128b5f156289d7ce0cb278679afbc65568af74dd53c0e2cb6"
+      }
+    },
+    {
+      "id": "animation-mg-transition-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-mg-transition-check-en-en.svg",
+        "zh": "assets/notes/animation-mg-transition-check-zh.svg"
+      },
+      "sha256": {
+        "en": "4e797abc88d1ae5edbe2e9b1ec8db90d8d6d74a6a8d6daf77936408ca4dd0c10",
+        "zh": "1aef2db01e3e919332491b7e2df0e208c843f520da3e59d7040e812de7a273ee"
+      }
+    },
+    {
+      "id": "animation-mg-typography-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-mg-typography-check-en-en.svg",
+        "zh": "assets/notes/animation-mg-typography-check-zh.svg"
+      },
+      "sha256": {
+        "en": "98a7e7735eb37ad4644db44c7f34a6ab511ad1daf80ecd3601a2a18114fb1a87",
+        "zh": "55f6f411db72c614e9e8b46066f6f88bb4bc01f7e4b404e2e11b698406473ee8"
+      }
+    },
+    {
+      "id": "animation-modeling-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-modeling-check-en-en.svg",
+        "zh": "assets/notes/animation-modeling-check-zh.svg"
+      },
+      "sha256": {
+        "en": "5ed75e859c825e6aaa14a471f2858893d125c44c800b1493b2743ff10f9aae98",
+        "zh": "dec8ad009569d74beffc142a7256fd8d316852ee9390f00f30a1dd7e1947191c"
       }
     },
     {
@@ -4568,6 +4876,50 @@
       }
     },
     {
+      "id": "animation-render-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-render-check-en-en.svg",
+        "zh": "assets/notes/animation-render-check-zh.svg"
+      },
+      "sha256": {
+        "en": "c14bd39b0855b212f507b0738a782a11961d2faa94c6f4ea56e05e72688fc313",
+        "zh": "d1460801592f4710e07a47c2a526776ae9a1b2942505d3f7d84ac98f7ea874b0"
+      }
+    },
+    {
+      "id": "animation-run-cycle-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-run-cycle-check-en-en.svg",
+        "zh": "assets/notes/animation-run-cycle-check-zh.svg"
+      },
+      "sha256": {
+        "en": "68a7f62298113ed9f3736a69626284180ab5f820067960b95c8232422444fcc8",
+        "zh": "931b1328e5288c0552aa81b698c141815b53654eb5a150ef01ae068b466e108a"
+      }
+    },
+    {
       "id": "animation-software-core",
       "kind": "original-diagram",
       "creator": "TVCN",
@@ -4587,6 +4939,50 @@
       "sha256": {
         "en": "e41f5fa3c6e61720eb9b07f371261f26602144e1f2f7b98a0f8d59a21369709f",
         "zh": "f036e252eabbed2225e60d0e179447ad4e022de2ea93e6e4ff5924dbf5456338"
+      }
+    },
+    {
+      "id": "animation-stop-motion-motion-blur-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-stop-motion-motion-blur-check-en-en.svg",
+        "zh": "assets/notes/animation-stop-motion-motion-blur-check-zh.svg"
+      },
+      "sha256": {
+        "en": "61c0f1fc1c8f09dccf36c67c95a95420c97869a91a2ae67cd32b75cc2542a15a",
+        "zh": "b7ec184de61982343eedee3bd994d56d7238229277e96f261eeff75249a3126a"
+      }
+    },
+    {
+      "id": "animation-stop-motion-set-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/animation-stop-motion-set-check-en-en.svg",
+        "zh": "assets/notes/animation-stop-motion-set-check-zh.svg"
+      },
+      "sha256": {
+        "en": "a64da03173c9832f0093f216518b586ef0aac6d702de60c5ce68351be1df2833",
+        "zh": "11b0dbaa72a5741f151ea52bedc42ec016a3d9210a248c20fdaf396706322a2a"
       }
     },
     {
@@ -7249,6 +7645,688 @@
       "sha256": {
         "en": "4e12d27340d6e95c2eabb0ad79ecd013a58c79005609e263a56eb219c7df8c6e",
         "zh": "336cc18349d648237c1e89960594aed11fad09b01efbd85547d6dd656ab18899"
+      }
+    },
+    {
+      "id": "context-16mm-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-16mm-check-en-en.svg",
+        "zh": "assets/notes/context-16mm-check-zh.svg"
+      },
+      "sha256": {
+        "en": "a17e450b6c7f69220a70f73b97acad1a0b4f1c9c8c2a9b84c317e9022c7175ab",
+        "zh": "5e37e2aabe01e86d2ceff889508b5965629b4c71337132ef563b4e61d272a94a"
+      }
+    },
+    {
+      "id": "context-accessibility-caption-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-accessibility-caption-check-en-en.svg",
+        "zh": "assets/notes/context-accessibility-caption-check-zh.svg"
+      },
+      "sha256": {
+        "en": "442dfc9900057f2d74612941bc2e4700455ab08a30dde9962d99f17a64eb5bf7",
+        "zh": "c25d46c9d828a0ccf446cab1d54348ca7dea79e7824ad4f808728a3c2efd25d1"
+      }
+    },
+    {
+      "id": "context-ai-label-law-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-ai-label-law-check-en-en.svg",
+        "zh": "assets/notes/context-ai-label-law-check-zh.svg"
+      },
+      "sha256": {
+        "en": "98e19ee901a56164fc4c4eac3e00b06b4321acf7d08c4e2d15adc9f53a0e2000",
+        "zh": "4d3ec52f6490797c347b0a8007aa692f15d3b37a165b12dd1624b2c7300a0a19"
+      }
+    },
+    {
+      "id": "context-algorithm-feed-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-algorithm-feed-check-en-en.svg",
+        "zh": "assets/notes/context-algorithm-feed-check-zh.svg"
+      },
+      "sha256": {
+        "en": "6e6c6be6462f1e3f2eb3d66817eff22167412f0574721dcc91b41ed4c8919f36",
+        "zh": "ae5e8b6db7dfb71b52fed4ce1e53992b9e76dc41b99ab5d65395076994cb8e00"
+      }
+    },
+    {
+      "id": "context-camera-obscura-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-camera-obscura-check-en-en.svg",
+        "zh": "assets/notes/context-camera-obscura-check-zh.svg"
+      },
+      "sha256": {
+        "en": "95807edef6bc6e3bb78088990015342aa332e69b09c3186843a9dd96f30a249c",
+        "zh": "919f62a0f10b28f756efd10824fa833358f34193c62e4982fa06e5553a884fba"
+      }
+    },
+    {
+      "id": "context-clickbait-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-clickbait-check-en-en.svg",
+        "zh": "assets/notes/context-clickbait-check-zh.svg"
+      },
+      "sha256": {
+        "en": "a0e7aa4b85788a8823e772e680e3f798d466e2f65199fe3f24e960eef414aea8",
+        "zh": "12eb1fab149e694502cee9f091d570d031609a1767aaa1a7025b9fa297b5a452"
+      }
+    },
+    {
+      "id": "context-copyright-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-copyright-check-en-en.svg",
+        "zh": "assets/notes/context-copyright-check-zh.svg"
+      },
+      "sha256": {
+        "en": "d16e1f074db584c3b698560ca96ef07e9fcc7e0e8a571a92a9f68d21bd5327ed",
+        "zh": "eade11ec94086c4493bc363612e508036955ea3e8fd81ffc51dbb8378e28c964"
+      }
+    },
+    {
+      "id": "context-data-security-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-data-security-check-en-en.svg",
+        "zh": "assets/notes/context-data-security-check-zh.svg"
+      },
+      "sha256": {
+        "en": "bded3e905b5fa2c07e1a0d97295e32d1dade10728c51fac597ce6a5d12916963",
+        "zh": "c1ee8febbd45a3759f1ab446ddaedb9a9e4b0026fad1f00a59dab7980b877cd9"
+      }
+    },
+    {
+      "id": "context-digital-cinema-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-digital-cinema-check-en-en.svg",
+        "zh": "assets/notes/context-digital-cinema-check-zh.svg"
+      },
+      "sha256": {
+        "en": "f6d053b796971c66b30038bf39b14ff097b79915a890538de7aa10aaaf056e8a",
+        "zh": "be20b9faaf147f6cf9de68bcdaf062bee28a114ace720c23765c0e31712925a1"
+      }
+    },
+    {
+      "id": "context-documentary-ethics-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-documentary-ethics-check-en-en.svg",
+        "zh": "assets/notes/context-documentary-ethics-check-zh.svg"
+      },
+      "sha256": {
+        "en": "b705c6b895559667a7e2ca64fb7962b7763861e92af375198565d980304fb4e2",
+        "zh": "9e4a67f2acc1ebffade8be6e2ef04ee4bda5cc6e60e516b52659275805807d8b"
+      }
+    },
+    {
+      "id": "context-dslr-video-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-dslr-video-check-en-en.svg",
+        "zh": "assets/notes/context-dslr-video-check-zh.svg"
+      },
+      "sha256": {
+        "en": "081db6abfa6707136ceb47d38a7395427ca7b814323355dc4feee4fe9873a5cd",
+        "zh": "b495d09c92ed2e38e1497ac5e161423f90d3eeddba52673c4577e11c6361352a"
+      }
+    },
+    {
+      "id": "context-edison-kinetoscope-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-edison-kinetoscope-check-en-en.svg",
+        "zh": "assets/notes/context-edison-kinetoscope-check-zh.svg"
+      },
+      "sha256": {
+        "en": "ac4ece7f4e2db4aec94cd15b90cd3a7922dae417850daf98fb64d0dde3dbc92e",
+        "zh": "7328f3d78cf76bad1defce93f84a1f259bc6da9d97c6d1c200a29782f4bf6763"
+      }
+    },
+    {
+      "id": "context-edit-manipulation-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-edit-manipulation-check-en-en.svg",
+        "zh": "assets/notes/context-edit-manipulation-check-zh.svg"
+      },
+      "sha256": {
+        "en": "d64cd158f00c802bb5feb7becf9ef10e040cb05dda9fceef1fe2ada775bdc4d2",
+        "zh": "78ab8ac49d2fb2ff3b95b1aa954059eb32a5e7978555fc6ce4ba4362699e57f7"
+      }
+    },
+    {
+      "id": "context-insurance-equipment-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-insurance-equipment-check-en-en.svg",
+        "zh": "assets/notes/context-insurance-equipment-check-zh.svg"
+      },
+      "sha256": {
+        "en": "365c628340f310ab691d83089c739461dec88ad6082b8945db9614c42557d4ab",
+        "zh": "e753de52be7c2ac0be341968eccfd76b3292ae577786207fe484ab829c8e73a0"
+      }
+    },
+    {
+      "id": "context-location-release-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-location-release-check-en-en.svg",
+        "zh": "assets/notes/context-location-release-check-zh.svg"
+      },
+      "sha256": {
+        "en": "63558c0ed0e1daa03edfaf2ac87741d9b9e6d5886fdf4627f6743e84e220b4fe",
+        "zh": "33f5dd02caf3e92ed99e2fed9be667a75d1ebde31d6a3c429f2df6dcd4504bb0"
+      }
+    },
+    {
+      "id": "context-lumiere-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-lumiere-check-en-en.svg",
+        "zh": "assets/notes/context-lumiere-check-zh.svg"
+      },
+      "sha256": {
+        "en": "7bc9a48fdc57320393e95da6c7e70df2bbf56a8dab58a188dd61f0978c8ceb58",
+        "zh": "9bc504dca1f650b4b58756074ba1a209dcb6f1a3d7a151cb1c9dfe198e376c65"
+      }
+    },
+    {
+      "id": "context-media-literacy-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-media-literacy-check-en-en.svg",
+        "zh": "assets/notes/context-media-literacy-check-zh.svg"
+      },
+      "sha256": {
+        "en": "27709c6dccc58b6a40ab4e6cba53e374f94d38a4b98574ce2486b9eda5aa63a4",
+        "zh": "4adf639184dbc90b74ed3c3247042c87e57225e3e277470abb1234d7b523553f"
+      }
+    },
+    {
+      "id": "context-montage-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-montage-check-en-en.svg",
+        "zh": "assets/notes/context-montage-check-zh.svg"
+      },
+      "sha256": {
+        "en": "db98c8ae74c86ebaa45a6dfe7fb76673ce04245a06963831bf19a72199c0e111",
+        "zh": "47b236a4f632217054f04d661d352c6641143cf0a7116dc5388233219bc65fa7"
+      }
+    },
+    {
+      "id": "context-muybridge-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-muybridge-check-en-en.svg",
+        "zh": "assets/notes/context-muybridge-check-zh.svg"
+      },
+      "sha256": {
+        "en": "847e773d0dab079b54ecfd0c2b5edec81ff9f7acfdc8b3057e5ec7f81f641ea0",
+        "zh": "f93146bcfa950ac014217ed2346f2de2baade6df26c1d9274d6caaf68af732cb"
+      }
+    },
+    {
+      "id": "context-news-video-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-news-video-check-en-en.svg",
+        "zh": "assets/notes/context-news-video-check-zh.svg"
+      },
+      "sha256": {
+        "en": "5db4136dd36d2e4f0dc491b51111cd78cd7def156180bf56f4adadf78f329316",
+        "zh": "45b072cc26fdcf0f20572639b4fff12e850f56a3a06f23d5eb8afd493f7b53ff"
+      }
+    },
+    {
+      "id": "context-platform-rules-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-platform-rules-check-en-en.svg",
+        "zh": "assets/notes/context-platform-rules-check-zh.svg"
+      },
+      "sha256": {
+        "en": "e4dc83c8813b950a73f00de0bab7dac5823d1813f33bf464e31fed8727d40e2a",
+        "zh": "e55ceee157d7240c91f62a4ff0960c44d0101d71ca2f3fc0059c14ee859b24bb"
+      }
+    },
+    {
+      "id": "context-privacy-blur-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-privacy-blur-check-en-en.svg",
+        "zh": "assets/notes/context-privacy-blur-check-zh.svg"
+      },
+      "sha256": {
+        "en": "3ada3e8a679e43a2e98a16f2240c0c207e375d68d57d2f8d3848d49a9ddf3fb3",
+        "zh": "db5cde3679f9364bcf4a6b48477318dfe3fe2ba1e75f777b87bd1bdb20bb5435"
+      }
+    },
+    {
+      "id": "context-screen-size-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-screen-size-check-en-en.svg",
+        "zh": "assets/notes/context-screen-size-check-zh.svg"
+      },
+      "sha256": {
+        "en": "c1f7f2482aa52f30ce7522f78331f0811a54ad8dfb178ca5c9ad2353116f4fa5",
+        "zh": "7b7ebb7197d5d3b4626652ece1de4f5a140b75849e19079d68e1bed4e438dc9b"
+      }
+    },
+    {
+      "id": "context-smartphone-video-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-smartphone-video-check-en-en.svg",
+        "zh": "assets/notes/context-smartphone-video-check-zh.svg"
+      },
+      "sha256": {
+        "en": "77bbe62c19232ae13d74e77da31e83df14e54dc0551857c341f3541a98c5d77c",
+        "zh": "fad0105b370c70a927c8e036452dfa90c28e99f404fb2b0a1e9dd7275b3aff81"
+      }
+    },
+    {
+      "id": "context-source-check-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-source-check-check-en-en.svg",
+        "zh": "assets/notes/context-source-check-check-zh.svg"
+      },
+      "sha256": {
+        "en": "a4f5721003e21f5bd0f6b1f499bd8cac11d55c7362b651d723fa240cf9e955e5",
+        "zh": "a6867b9841c0e639d77764950a4d5ef0101346024b76503bf8c69f1cbfe2878e"
+      }
+    },
+    {
+      "id": "context-sponsorship-disclosure-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-sponsorship-disclosure-check-en-en.svg",
+        "zh": "assets/notes/context-sponsorship-disclosure-check-zh.svg"
+      },
+      "sha256": {
+        "en": "83053efbc1d2be16854a2cb2e1ff74ab0d2d3225a0ac7b6cc511b3d5ac531d2e",
+        "zh": "abcff79c10710de8b50326022040fd0cd40a6613a55c439cbcf56fb118f96fca"
+      }
+    },
+    {
+      "id": "context-statistics-video-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-statistics-video-check-en-en.svg",
+        "zh": "assets/notes/context-statistics-video-check-zh.svg"
+      },
+      "sha256": {
+        "en": "fcb1af69ac0f51de75abf6832a552c72a16ee4dc837a04e6f32c31ceb7a03a18",
+        "zh": "fe0d939d9c9273d525f9242292b114039423da6b9bc9d277a4962220648fb184"
+      }
+    },
+    {
+      "id": "context-streaming-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-streaming-check-en-en.svg",
+        "zh": "assets/notes/context-streaming-check-zh.svg"
+      },
+      "sha256": {
+        "en": "47baeaaa1883e034b1b7862006e2f051e469e9909c5e121bf26759e1978c66af",
+        "zh": "59ac2314891d94d1cd75bfeba92c97ff5f7e152db19576332c953d92de5b4278"
+      }
+    },
+    {
+      "id": "context-technicolor-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-technicolor-check-en-en.svg",
+        "zh": "assets/notes/context-technicolor-check-zh.svg"
+      },
+      "sha256": {
+        "en": "6d168c6c9d150be2f0c22ff1b095aa4688c0f2715a69d6fbb3a583a4c08b9dc5",
+        "zh": "43d33506cc32c8aa931cff80ea994959b9ac7e76b47ef00fd7351137463535cb"
+      }
+    },
+    {
+      "id": "context-vfx-history-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-vfx-history-check-en-en.svg",
+        "zh": "assets/notes/context-vfx-history-check-zh.svg"
+      },
+      "sha256": {
+        "en": "0de9ae15d55b97cc0c54900c1131129d42b1be919817a70cf2cacf3400d3528d",
+        "zh": "3af5a75f656e1b933673610816c079a7d392f9ed0e3dfe3d82207bedf05da066"
+      }
+    },
+    {
+      "id": "context-video-tape-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/context-video-tape-check-en-en.svg",
+        "zh": "assets/notes/context-video-tape-check-zh.svg"
+      },
+      "sha256": {
+        "en": "4707d626c65f5f9e2fb2ca01e03ffce797a6c2ec57ff000b674725ca5558774e",
+        "zh": "374bc859ea4709e40887c85dcc32f08c56e2c2680976d8bffbde8962e5ecea4c"
       }
     },
     {
@@ -9980,6 +11058,270 @@
       }
     },
     {
+      "id": "formats-brand-film-template-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/formats-brand-film-template-check-en-en.svg",
+        "zh": "assets/notes/formats-brand-film-template-check-zh.svg"
+      },
+      "sha256": {
+        "en": "03caf8f46ee50f30d8ae6dae5432a6eb69d438f4897f447463df489b1555d681",
+        "zh": "72d12990a24e628154018bc2aef109b7789fc961260020cce35834640b24daff"
+      }
+    },
+    {
+      "id": "formats-documentary-template-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/formats-documentary-template-check-en-en.svg",
+        "zh": "assets/notes/formats-documentary-template-check-zh.svg"
+      },
+      "sha256": {
+        "en": "99617cda35e504af909eaa530149f9875a2db961935ad4a6ceb272df960ccbbc",
+        "zh": "058e6caddd7fe36da027984f682c6caed29dad401eab4bc004372c5d9e984d27"
+      }
+    },
+    {
+      "id": "formats-event-template-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/formats-event-template-check-en-en.svg",
+        "zh": "assets/notes/formats-event-template-check-zh.svg"
+      },
+      "sha256": {
+        "en": "5a19ad71dd1f0ed0267890db27477325dce9484077d647ed2557f48f68e04c2b",
+        "zh": "5962d7883941b7fe2323698aade9bf36c13d04d14f17f6c72d2a11e765aaef1f"
+      }
+    },
+    {
+      "id": "formats-interview-template-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/formats-interview-template-check-en-en.svg",
+        "zh": "assets/notes/formats-interview-template-check-zh.svg"
+      },
+      "sha256": {
+        "en": "aa038f86419f10a294ddbb30f039e1686e7dc1194bffe3f00c8f611a44ff6d9b",
+        "zh": "954338749529aa80eead0faa1d89ba48c5d8caf538c5d75bd3c321e6ba6078eb"
+      }
+    },
+    {
+      "id": "formats-music-video-template-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/formats-music-video-template-check-en-en.svg",
+        "zh": "assets/notes/formats-music-video-template-check-zh.svg"
+      },
+      "sha256": {
+        "en": "8e8872128526e1c54dac7558fe651b527ebea20385a9ec67ed1b22ea1f966dc8",
+        "zh": "ac56ac121dcf7a0d96eb79ba8c637e5ca8a85e4162874eb075d7b7d04f17ed5e"
+      }
+    },
+    {
+      "id": "formats-news-template-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/formats-news-template-check-en-en.svg",
+        "zh": "assets/notes/formats-news-template-check-zh.svg"
+      },
+      "sha256": {
+        "en": "39e65dead809a8bda58dd23d680476a5082354df3d9f2596983916a5be73a142",
+        "zh": "e489b2c86e754c31ace6ac7681dcd5f68c3624ae41a40fc783ca6c18a6a67846"
+      }
+    },
+    {
+      "id": "formats-product-ad-template-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/formats-product-ad-template-check-en-en.svg",
+        "zh": "assets/notes/formats-product-ad-template-check-zh.svg"
+      },
+      "sha256": {
+        "en": "0754851a629842b78ec046399576e2a7aff9d445f79510c85fdb5c88baf681ed",
+        "zh": "5d7317ab2ec29fdcd9cc3c8bdc801ddb29614b4ecbe89447bd8d544b02a2a655"
+      }
+    },
+    {
+      "id": "formats-short-drama-template-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/formats-short-drama-template-check-en-en.svg",
+        "zh": "assets/notes/formats-short-drama-template-check-zh.svg"
+      },
+      "sha256": {
+        "en": "057712ad78c472e4e37ef2452f4cbf57334d65420064ee219f7676b26514b7de",
+        "zh": "d778d60e0fac25c27b888a03855d1628ee5247e891f6431332eda38f4b6b3faf"
+      }
+    },
+    {
+      "id": "formats-talking-head-template-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/formats-talking-head-template-check-en-en.svg",
+        "zh": "assets/notes/formats-talking-head-template-check-zh.svg"
+      },
+      "sha256": {
+        "en": "ce65f3c21bead1aa4c6c473b63193753620e47297d6424d158c71b87d6b919c7",
+        "zh": "924349a640ddeadbfbd8955333e4c1d2cee66e44ed8f09cf86fa847bc5fb30a9"
+      }
+    },
+    {
+      "id": "formats-tutorial-template-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/formats-tutorial-template-check-en-en.svg",
+        "zh": "assets/notes/formats-tutorial-template-check-zh.svg"
+      },
+      "sha256": {
+        "en": "23dd9a6a484c24c57936174c43ae9861d4e146bafc997f2ebc83a7bead16978c",
+        "zh": "96877af12584e807d07abe581d65ab39c5dc3e736e222921ef05008447da6b86"
+      }
+    },
+    {
+      "id": "formats-vlog-template-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/formats-vlog-template-check-en-en.svg",
+        "zh": "assets/notes/formats-vlog-template-check-zh.svg"
+      },
+      "sha256": {
+        "en": "08291f698bb311fb26f6c447ff7a8e99dbc57a989bbfda6c85a4a8c05badc843",
+        "zh": "610ffb38a08cbc86229a7132e4e989e040bff6b36a1011b7d764bd0561dbd011"
+      }
+    },
+    {
+      "id": "formats-wedding-template-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/formats-wedding-template-check-en-en.svg",
+        "zh": "assets/notes/formats-wedding-template-check-zh.svg"
+      },
+      "sha256": {
+        "en": "e514b7a93b393a99634737aab20ee741f8b1b4812e8336d8c80bd9378a5a25f5",
+        "zh": "bc3bd6543bb2d295fa79bfbdfbebca4da84a0d662b2c526b65279113a52b0842"
+      }
+    },
+    {
       "id": "fov-framing-plot",
       "kind": "original-diagram",
       "creator": "TVCN",
@@ -11209,6 +12551,776 @@
       "sha256": {
         "en": "2cb573ae05dafbc08893ebcac1b347a74160c3363eef653f960078537995bfb5",
         "zh": "e4889b1c95cb7cd14e776266f480d6f58cc976bff2e56fc151b3d1f8494186f8"
+      }
+    },
+    {
+      "id": "main-method-ai-consistency-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-ai-consistency-check-en-en.svg",
+        "zh": "assets/notes/main-method-ai-consistency-check-zh.svg"
+      },
+      "sha256": {
+        "en": "5bf293b9eed15face7f9dbef6bb70d937e5a976f13cd2e827b5e33a5197fd826",
+        "zh": "969437658d9f57051c00b3497c76c00c5d0c5a91469e66e3ba05efb8e98013bf"
+      }
+    },
+    {
+      "id": "main-method-ai-rights-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-ai-rights-check-en-en.svg",
+        "zh": "assets/notes/main-method-ai-rights-check-zh.svg"
+      },
+      "sha256": {
+        "en": "c5a44a7adc295b2bdb74c80bb3e94f3111abb123365fd2b8a401bd53a0874937",
+        "zh": "dd6072e0293d7ba75cd912b7600bf5577a3e31c39adad20345f38c6cdfe5d390"
+      }
+    },
+    {
+      "id": "main-method-ai-uncanny-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-ai-uncanny-check-en-en.svg",
+        "zh": "assets/notes/main-method-ai-uncanny-check-zh.svg"
+      },
+      "sha256": {
+        "en": "cbb497680c23b04b524d0df8fc60391d5f9a37a08c2c9845e7abda20ccb320ab",
+        "zh": "2a5c01aa9698b7dc8b8516f77fdc991e1b639a74227810f44c2c844b6a567503"
+      }
+    },
+    {
+      "id": "main-method-audio-hiss-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-audio-hiss-check-en-en.svg",
+        "zh": "assets/notes/main-method-audio-hiss-check-zh.svg"
+      },
+      "sha256": {
+        "en": "5db7f180ddacade05847244fd18d3aad099e69f0a40e9d9a858c97b32c2ecfc3",
+        "zh": "c7ff8e715418dbc6e0c680689e1b8c2f6b1d6e33acbd60fe4c8bee6c2e537c7c"
+      }
+    },
+    {
+      "id": "main-method-axis-jump-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-axis-jump-check-en-en.svg",
+        "zh": "assets/notes/main-method-axis-jump-check-zh.svg"
+      },
+      "sha256": {
+        "en": "fcd8879f47027a25279a30c944cb25252a26febad610caf69d9694d4689f9e3d",
+        "zh": "609736da0b1b5dd83ac17e26626d4faf52bb2e97ed55824b88a78b1fc88a4c9c"
+      }
+    },
+    {
+      "id": "main-method-budget-overrun-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-budget-overrun-check-en-en.svg",
+        "zh": "assets/notes/main-method-budget-overrun-check-zh.svg"
+      },
+      "sha256": {
+        "en": "37a7fde21cd458af62c99cbb794fa1f7174bde832c2b92207f2a9dfa87fecddf",
+        "zh": "9f809fb7b53aa4183bb3813bd6a28763aa2986973862a5218c5b16cb5340e614"
+      }
+    },
+    {
+      "id": "main-method-color-cast-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-color-cast-check-en-en.svg",
+        "zh": "assets/notes/main-method-color-cast-check-zh.svg"
+      },
+      "sha256": {
+        "en": "a7bd8a2357f459da64ec6ce712afa258b29bd8c8c276388d0a1496f2e5508c96",
+        "zh": "b19f600335ab853cb148035f57d29948bb44c2e14c4dd75a5c3f1982796fac10"
+      }
+    },
+    {
+      "id": "main-method-continuity-break-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-continuity-break-check-en-en.svg",
+        "zh": "assets/notes/main-method-continuity-break-check-zh.svg"
+      },
+      "sha256": {
+        "en": "090f47f93644c1e712f0f0e59a374d2f94acb6b582e171f7482272059cbd0ba0",
+        "zh": "6da6ba537535722eaf57cbb1ab8250628277545ff773af12ed06a51cde5d41f9"
+      }
+    },
+    {
+      "id": "main-method-crew-conflict-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-crew-conflict-check-en-en.svg",
+        "zh": "assets/notes/main-method-crew-conflict-check-zh.svg"
+      },
+      "sha256": {
+        "en": "e4feb752224c4cc6cac2139479585b18266ab594854cb2b0580c3bedceb766da",
+        "zh": "f657568f8c8873368f680a0f420ba20f2b0d46bd1d56a43cabf26fced6d93be5"
+      }
+    },
+    {
+      "id": "main-method-dark-footage-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-dark-footage-check-en-en.svg",
+        "zh": "assets/notes/main-method-dark-footage-check-zh.svg"
+      },
+      "sha256": {
+        "en": "2d0228f67b214cd9f7efb623ec97a37c3a0340571683ef29ccfe57d730f660b5",
+        "zh": "d28cabf1edfdf3f32fe7d216b6d62d0a16cae9e6dead04bd72580df95ec0499e"
+      }
+    },
+    {
+      "id": "main-method-ending-weak-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-ending-weak-check-en-en.svg",
+        "zh": "assets/notes/main-method-ending-weak-check-zh.svg"
+      },
+      "sha256": {
+        "en": "81a9f7fbe99cf0875393d057eda2e04163f676f84da20b28ae447c4f6a190d06",
+        "zh": "eb8e6de9ad82b31c18f51447ca9ccd1bce0c09362b79e7688af4e142d0b4a2b2"
+      }
+    },
+    {
+      "id": "main-method-first-idea-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-first-idea-check-en-en.svg",
+        "zh": "assets/notes/main-method-first-idea-check-zh.svg"
+      },
+      "sha256": {
+        "en": "adb4341909e61c34d617e91a820b836c172b0d646faed4080f271bc88575c4c9",
+        "zh": "f3eed5b79f569b34b2b339486a6fb34b17f9fdbdaaef1bb11bba141efd151874"
+      }
+    },
+    {
+      "id": "main-method-flat-image-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-flat-image-check-en-en.svg",
+        "zh": "assets/notes/main-method-flat-image-check-zh.svg"
+      },
+      "sha256": {
+        "en": "ad846f0c2f839688f42a56c595dbf94353524120ca9fbb67f592c6dd55402a95",
+        "zh": "89fa81f23140edef1ed7f54b60a0586ea6b319e1fb535780a94f7c5380045f3b"
+      }
+    },
+    {
+      "id": "main-method-no-actor-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-no-actor-check-en-en.svg",
+        "zh": "assets/notes/main-method-no-actor-check-zh.svg"
+      },
+      "sha256": {
+        "en": "128c059038a58dddc8f3cf1cd20e17ac5a451c1c4e8a94f968ea3192fc9e67e2",
+        "zh": "98b413ee1711351f0ba93c9b9f49ffebe4f260d99e64a6ebdc7c49a2ff74d339"
+      }
+    },
+    {
+      "id": "main-method-no-light-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-no-light-check-en-en.svg",
+        "zh": "assets/notes/main-method-no-light-check-zh.svg"
+      },
+      "sha256": {
+        "en": "b77cd65b0fe33bab732df334cdb791ba243dbb3f1ed72d4da6e956a42033f4a7",
+        "zh": "81115b67f1b9bcdcf3f46f44dbd9605e294fbd59022dda84e480565169ea962d"
+      }
+    },
+    {
+      "id": "main-method-no-script-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-no-script-check-en-en.svg",
+        "zh": "assets/notes/main-method-no-script-check-zh.svg"
+      },
+      "sha256": {
+        "en": "fcae6d4f3edc76c6666620d329f3a0f4415f2f3e82b058d5a6df6e7a61f13731",
+        "zh": "4631e9579cf834c3c0269b3322feb9751b9e3d9891e943681a0012ad651626ec"
+      }
+    },
+    {
+      "id": "main-method-one-location-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-one-location-check-en-en.svg",
+        "zh": "assets/notes/main-method-one-location-check-zh.svg"
+      },
+      "sha256": {
+        "en": "cec689546eaf4348f71fcb85be2ee4a23277fe88d526bdfd9c15fb904e3c3979",
+        "zh": "08cfe8a8c444130fea642d08412fecef92971d68c40128a6fc2f1a5c4d6880b2"
+      }
+    },
+    {
+      "id": "main-method-overexposed-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-overexposed-check-en-en.svg",
+        "zh": "assets/notes/main-method-overexposed-check-zh.svg"
+      },
+      "sha256": {
+        "en": "869ab279897c620d36cccc8d067541918a5c02ae8e7d11bc6cad4b8389b96380",
+        "zh": "7a102d03813e2ee1896a6a782bfe119ccbe47aa7006e579aaed7a91c640ca6be"
+      }
+    },
+    {
+      "id": "main-method-pacing-flat-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-pacing-flat-check-en-en.svg",
+        "zh": "assets/notes/main-method-pacing-flat-check-zh.svg"
+      },
+      "sha256": {
+        "en": "245b0e2bcf523cd1c7f18d1ce36047a9d0254213a970104d94f1b198a1100a5a",
+        "zh": "631a926e8f0241f9254711b1866c867e69d2d510eb37a1bc07527e33dee8b174"
+      }
+    },
+    {
+      "id": "main-method-phone-only-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-phone-only-check-en-en.svg",
+        "zh": "assets/notes/main-method-phone-only-check-zh.svg"
+      },
+      "sha256": {
+        "en": "21d96bbe38efa8025886fcbb437b426a73f315dbe3b86363e60642c3298316c3",
+        "zh": "3064ac2549b66f1196f7b17bc944040f18706ace706b808781aca34201bea85c"
+      }
+    },
+    {
+      "id": "main-method-platform-reject-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-platform-reject-check-en-en.svg",
+        "zh": "assets/notes/main-method-platform-reject-check-zh.svg"
+      },
+      "sha256": {
+        "en": "2c1542caaac23d78789842e380ac270a95aae79d28cace52ed0c71e8ca548413",
+        "zh": "d16b0f2b5a71291fec672a4239b38010c5257aad852b17e469b5684f14c6e723"
+      }
+    },
+    {
+      "id": "main-method-scene-boring-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-scene-boring-check-en-en.svg",
+        "zh": "assets/notes/main-method-scene-boring-check-zh.svg"
+      },
+      "sha256": {
+        "en": "6ea04b4ecf0a4115b667ceb50ee51a255f9059e2c7f555aed9bad383d7687da0",
+        "zh": "4f57a7ef09905847aec3e1c5754b0453d8bfcd612c66d5c1243d23b1ce93cd35"
+      }
+    },
+    {
+      "id": "main-method-story-slow-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-story-slow-check-en-en.svg",
+        "zh": "assets/notes/main-method-story-slow-check-zh.svg"
+      },
+      "sha256": {
+        "en": "20a6e5bfea4e7e7bb91ec26434c814a7361b651abdc4c6d90810217b26de9198",
+        "zh": "80b6457e59328eb29c56d056179911a199d3988b85e7f70ee02b2698378d0828"
+      }
+    },
+    {
+      "id": "main-method-subtitle-bad-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-subtitle-bad-check-en-en.svg",
+        "zh": "assets/notes/main-method-subtitle-bad-check-zh.svg"
+      },
+      "sha256": {
+        "en": "09a039c6ecf08ed128556d1d7c2213aedb75023babf547b13f5e7070fa7aef01",
+        "zh": "a084dd98bc297c23282a7e5055344a365e0a91488dbef5beff94ae787eee5080"
+      }
+    },
+    {
+      "id": "main-method-thumbnail-weak-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-thumbnail-weak-check-en-en.svg",
+        "zh": "assets/notes/main-method-thumbnail-weak-check-zh.svg"
+      },
+      "sha256": {
+        "en": "56063a39ed5f153ab2837d5c91ba4a501500e8126e6750663a27f432a154a1fe",
+        "zh": "32cadebe45af060b135936c4150fe58bfc1a04ad927131f3eb79771214c34ae8"
+      }
+    },
+    {
+      "id": "main-method-title-boring-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-title-boring-check-en-en.svg",
+        "zh": "assets/notes/main-method-title-boring-check-zh.svg"
+      },
+      "sha256": {
+        "en": "84c482fd85bee5da15bdf6030b4733d631825aa98c98273af6a7e57bbf0262f2",
+        "zh": "d17c4af028a4d6cb05275c472278d4601d4309adf103d645f696df77a1ac5a53"
+      }
+    },
+    {
+      "id": "main-method-transition-jarring-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-transition-jarring-check-en-en.svg",
+        "zh": "assets/notes/main-method-transition-jarring-check-zh.svg"
+      },
+      "sha256": {
+        "en": "6e3170b81c2d2ff8ec683f3b7e459e362c2da01f00d1a524e8867d215b9cec6d",
+        "zh": "7485242ccad80194642056311eaacc8be5c7e6b0c32497d321cdd346bd5de0ff"
+      }
+    },
+    {
+      "id": "main-method-wind-noise-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-method-wind-noise-check-en-en.svg",
+        "zh": "assets/notes/main-method-wind-noise-check-zh.svg"
+      },
+      "sha256": {
+        "en": "166e8d46fb296e3eaa550d7740d0609ebb0a571edbd5e9767e0e26864ba17e0e",
+        "zh": "550a24a99211bcd2f29215c87f15745d2d0fda79007712478609d0d8d5585541"
+      }
+    },
+    {
+      "id": "main-path-post-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-path-post-check-en-en.svg",
+        "zh": "assets/notes/main-path-post-check-zh.svg"
+      },
+      "sha256": {
+        "en": "592f7859ad978718c63e04d078da16ee7cd52d63b9c336772b5d1a8117a2341f",
+        "zh": "2802c0611e2ecd7f2fef71f3fecf85cfa5b7ce601d99d49e32ca15f371ab1412"
+      }
+    },
+    {
+      "id": "main-tool-card-accessibility-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-tool-card-accessibility-check-en-en.svg",
+        "zh": "assets/notes/main-tool-card-accessibility-check-zh.svg"
+      },
+      "sha256": {
+        "en": "7c70d2b686c136584e5f248eaa59b5eb6ab83db3368286c15dbf07e1fc8782fd",
+        "zh": "be974d0d7c6c02b3c9d54d717ec3bad7784fbd833149285b8a72809721491ae4"
+      }
+    },
+    {
+      "id": "main-tool-card-audio-kit-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-tool-card-audio-kit-check-en-en.svg",
+        "zh": "assets/notes/main-tool-card-audio-kit-check-zh.svg"
+      },
+      "sha256": {
+        "en": "8627f2aee332f9de041af4e0290b883060022bd914201a69dad2c1a50d0f8edc",
+        "zh": "fff85b0a9d5e170903487866b9329471cd75062e781675f4e3531090502762fe"
+      }
+    },
+    {
+      "id": "main-tool-card-interview-kit-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-tool-card-interview-kit-check-en-en.svg",
+        "zh": "assets/notes/main-tool-card-interview-kit-check-zh.svg"
+      },
+      "sha256": {
+        "en": "acb234e3da47cdbded7a09bfd965074d9e0a88a41329186a93a9c4edcc6a55b9",
+        "zh": "8e39e95f52dc8931ebab7d2222a9f79d4892ac1fd3046c5bff6b8d0d328e1644"
+      }
+    },
+    {
+      "id": "main-tool-card-lighting-kit-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-tool-card-lighting-kit-check-en-en.svg",
+        "zh": "assets/notes/main-tool-card-lighting-kit-check-zh.svg"
+      },
+      "sha256": {
+        "en": "65e8570cf0e8fbe9418e6b26a271b5a4bff248b9958f34afdec930a67114d9ea",
+        "zh": "0288911c847a4a117f5a0a4ff58aa87103fa5993f484928c0f1fdfe05dd72088"
+      }
+    },
+    {
+      "id": "main-tool-card-storage-kit-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-tool-card-storage-kit-check-en-en.svg",
+        "zh": "assets/notes/main-tool-card-storage-kit-check-zh.svg"
+      },
+      "sha256": {
+        "en": "52cfb599feda0a2ea1fc3c77cadd68d27c18c2d2960a4ac77453ef0378d0cccb",
+        "zh": "1c7e0b548b50b60d4dc4b53988d08d4b12af1c6cac536f72c03a98756f7f49d4"
+      }
+    },
+    {
+      "id": "main-tool-card-travel-kit-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/main-tool-card-travel-kit-check-en-en.svg",
+        "zh": "assets/notes/main-tool-card-travel-kit-check-zh.svg"
+      },
+      "sha256": {
+        "en": "87123f3420daf6b6543b904d867c5588d9c15ef29b1a0defa2352b43edd4173c",
+        "zh": "f0a9820e89767cf14c903169cdab3d2133aa3efdaf060f300fec50f9d8ca7852"
       }
     },
     {
@@ -22102,6 +24214,578 @@
       }
     },
     {
+      "id": "post-archive-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-archive-check-en-en.svg",
+        "zh": "assets/notes/post-archive-check-zh.svg"
+      },
+      "sha256": {
+        "en": "e732b544ba187eb1c4d026dd29695c8df40193285913a6ce30524039fba3c744",
+        "zh": "3114b856fcbb893dec58b334890bd463d8fd09ceedc25672eabf48a1ac60c61b"
+      }
+    },
+    {
+      "id": "post-audio-description-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-audio-description-check-en-en.svg",
+        "zh": "assets/notes/post-audio-description-check-zh.svg"
+      },
+      "sha256": {
+        "en": "5cf3674468110c480f7b90b89a4d014489b496da9b9c781c19c6e8bf53c8e6a7",
+        "zh": "66de43cc88550a0b3eb229f73aac20e4b5f4de68158efaf9f2121d40fc1ba436"
+      }
+    },
+    {
+      "id": "post-backup-recovery-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-backup-recovery-check-en-en.svg",
+        "zh": "assets/notes/post-backup-recovery-check-zh.svg"
+      },
+      "sha256": {
+        "en": "89ab2f7d6af78e667ec3d5e7b3d8972e39b5bf1f7bd52a48f24929cdcc1d88e7",
+        "zh": "3a53d38fbf739bdd72404b64f727d94f4bf2ddf13de24b658092d64fa93c96cd"
+      }
+    },
+    {
+      "id": "post-cg-integration-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-cg-integration-check-en-en.svg",
+        "zh": "assets/notes/post-cg-integration-check-zh.svg"
+      },
+      "sha256": {
+        "en": "cfba851bcd0dfc1aa86326a445ec3ec171c6a847b277043d96ecfa46b38d556e",
+        "zh": "edfab28aaf257cbcafad021f6dd14776047f852617d7f1d6f1db6231caf950fc"
+      }
+    },
+    {
+      "id": "post-color-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-color-check-en-en.svg",
+        "zh": "assets/notes/post-color-check-zh.svg"
+      },
+      "sha256": {
+        "en": "276ef7fa9f870d79363afb206af591deee2ca9129d4aafdbe600e69326407a07",
+        "zh": "c8dc44a6a728e1be1a8e166a2ac77f2f3ae3bceb1abead0621de96fe3f9edda5"
+      }
+    },
+    {
+      "id": "post-cutting-points-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-cutting-points-check-en-en.svg",
+        "zh": "assets/notes/post-cutting-points-check-zh.svg"
+      },
+      "sha256": {
+        "en": "83b944716d03de16ab683b104bca8891098609c57ca8f92c54593d4800031918",
+        "zh": "f4892b77a2336d4e778b645db5e2d950e084e312e77badef6104ea7f7169dfef"
+      }
+    },
+    {
+      "id": "post-hdr-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-hdr-check-en-en.svg",
+        "zh": "assets/notes/post-hdr-check-zh.svg"
+      },
+      "sha256": {
+        "en": "e582f9d6f6b2ec675d63ee0a4ca6b5ff0ef33ab9c418b101602b5857469668bd",
+        "zh": "9d26eda61034d9b38a833770309124ec1ff13e7bbec88b3ff280579f1eea71ca"
+      }
+    },
+    {
+      "id": "post-keying-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-keying-check-en-en.svg",
+        "zh": "assets/notes/post-keying-check-zh.svg"
+      },
+      "sha256": {
+        "en": "14744867d53980957c8aabfe60b6fb6ba94fc6a3b03a21a840bd93b6566c6c86",
+        "zh": "7ee4f8828fd4e8c9c008e44a24d6abff02a34c2292ad8fc4b4ac5a81f9b65fd7"
+      }
+    },
+    {
+      "id": "post-lut-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-lut-check-en-en.svg",
+        "zh": "assets/notes/post-lut-check-zh.svg"
+      },
+      "sha256": {
+        "en": "41ce1fade75336c1cf1fd838e903aef06f6e7996d9fd175ec6d86bcd427701cb",
+        "zh": "06a5286c7ee502ac3bbb586efc21bab7c0b3f54c8233ebdedd747877645c34fd"
+      }
+    },
+    {
+      "id": "post-mastering-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-mastering-check-en-en.svg",
+        "zh": "assets/notes/post-mastering-check-zh.svg"
+      },
+      "sha256": {
+        "en": "c2b075b6137650e79f5d9916ec310969abfacea6f87b7c1f3d96516cce951225",
+        "zh": "0572fce50cc34f7063a65dfe34f6d742acc48ec26c0f0c7a01b89b1a9f379b1f"
+      }
+    },
+    {
+      "id": "post-mix-dialogue-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-mix-dialogue-check-en-en.svg",
+        "zh": "assets/notes/post-mix-dialogue-check-zh.svg"
+      },
+      "sha256": {
+        "en": "2c2ab928a4c61ccd8b008ba0d7561fd7e2aacea3aca800001c4e68e4a1f32752",
+        "zh": "a5e5fe96d5291a9de41b113f4bbc25f57cfd5a5519b44be3094c4eb8ccfb91db"
+      }
+    },
+    {
+      "id": "post-multilingual-subtitles-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-multilingual-subtitles-check-en-en.svg",
+        "zh": "assets/notes/post-multilingual-subtitles-check-zh.svg"
+      },
+      "sha256": {
+        "en": "7126672b1cc56e10da8da96562f9631623fa395052a89b3a60f306fca773ccce",
+        "zh": "7b9143d33e183233432a20dd1e999a6fce66d26af09c2d8063121fb8c2deaadb"
+      }
+    },
+    {
+      "id": "post-parallel-editing-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-parallel-editing-check-en-en.svg",
+        "zh": "assets/notes/post-parallel-editing-check-zh.svg"
+      },
+      "sha256": {
+        "en": "0f2502d80df9c30e1d47b0192505de886a1bcc403fb3af578ba16ebec60020d8",
+        "zh": "2d77f68062ed5f2b772297ef19b383e704f6e87da27d44073bf9fa6cdf33bb2a"
+      }
+    },
+    {
+      "id": "post-proxy-cache-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-proxy-cache-check-en-en.svg",
+        "zh": "assets/notes/post-proxy-cache-check-zh.svg"
+      },
+      "sha256": {
+        "en": "6a9bcbc1609b39b0a1d9895da1c3413fb3d2c5ea4f8a35f88a671584b78cd9c0",
+        "zh": "031d85f7c56f2b95cdc47ec8fd2837aaa46ebe516bca809b2b65f17e18738ee3"
+      }
+    },
+    {
+      "id": "post-qc-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-qc-check-en-en.svg",
+        "zh": "assets/notes/post-qc-check-zh.svg"
+      },
+      "sha256": {
+        "en": "ae74d0570e29e68be089bbf3d490e9a97de636e8781d3b6be4e7d8a56a1657e4",
+        "zh": "fff004c246cc6d2106657cb52cd3ab9809d6aedc461d7a4d5f2e9a6f212090ef"
+      }
+    },
+    {
+      "id": "post-room-tone-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-room-tone-check-en-en.svg",
+        "zh": "assets/notes/post-room-tone-check-zh.svg"
+      },
+      "sha256": {
+        "en": "71a382d1bab9d43febf88d666a90258d5d5c21e65221ce1f0365541b1a351f73",
+        "zh": "8948108cb77f4da363808c35a973992b71411f6228b3b578e87b1bc129c71e84"
+      }
+    },
+    {
+      "id": "post-rotoscoping-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-rotoscoping-check-en-en.svg",
+        "zh": "assets/notes/post-rotoscoping-check-zh.svg"
+      },
+      "sha256": {
+        "en": "f6f64916d473f81ccff40b7ed8820979426f5f2b1886b5350a53e19891c3bbbb",
+        "zh": "758d3bde808bf816d4cf2da8bacd8fedc2ae1fe142612b4c6fad382085e185e4"
+      }
+    },
+    {
+      "id": "post-scopes-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-scopes-check-en-en.svg",
+        "zh": "assets/notes/post-scopes-check-zh.svg"
+      },
+      "sha256": {
+        "en": "b3adc9da56e7e99d475f8841666acc7ededf76a4a669398d44d60eee02179669",
+        "zh": "647057f90a28cd0071d13105ae79ec3bf6f9580d3b82fe428727f307e423dceb"
+      }
+    },
+    {
+      "id": "post-secondary-correction-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-secondary-correction-check-en-en.svg",
+        "zh": "assets/notes/post-secondary-correction-check-zh.svg"
+      },
+      "sha256": {
+        "en": "0b70d1de0d499df1b032f4ea508d714224187a1a223bba2340d1dc81080c556b",
+        "zh": "e31b7002fa6c7422ac9dc61a51f784f00dc389e6485abeec14333525eccabd97"
+      }
+    },
+    {
+      "id": "post-sound-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-sound-check-en-en.svg",
+        "zh": "assets/notes/post-sound-check-zh.svg"
+      },
+      "sha256": {
+        "en": "2ed030835713f3366cad5e8e0502d20719972e29183c330a493f99151a02bc51",
+        "zh": "fc8be5bd4e84d251de1c08d6471ac21a1ed2929a1078377a4efb513e6409caa9"
+      }
+    },
+    {
+      "id": "post-sound-post-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-sound-post-check-en-en.svg",
+        "zh": "assets/notes/post-sound-post-check-zh.svg"
+      },
+      "sha256": {
+        "en": "8e27c5f229bffa959b5a11da8246035583ef51333cbc649fe72a7d2ae461fb0a",
+        "zh": "7b4f001d095f47613e79637594c4fe8ddd867ded76f4eff1e0a28728f98ed33c"
+      }
+    },
+    {
+      "id": "post-subtitles-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-subtitles-check-en-en.svg",
+        "zh": "assets/notes/post-subtitles-check-zh.svg"
+      },
+      "sha256": {
+        "en": "be7fd64990b9833572a608c2da53ba760bb7834aa5299847e878f079df56f750",
+        "zh": "029ef50daf3ac39740a576cd5bfccbb150706d0732500a58f5b1d3f4833b03b5"
+      }
+    },
+    {
+      "id": "post-title-design-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-title-design-check-en-en.svg",
+        "zh": "assets/notes/post-title-design-check-zh.svg"
+      },
+      "sha256": {
+        "en": "ab656ca6d567f9826313f97014f6efadf2d06011afc7c61b628c2d02b671b3bd",
+        "zh": "c99658702515265914034883e7238b18d5ee29727a457f5c21bad8d365915166"
+      }
+    },
+    {
+      "id": "post-tracking-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-tracking-check-en-en.svg",
+        "zh": "assets/notes/post-tracking-check-zh.svg"
+      },
+      "sha256": {
+        "en": "6f9799299fd86760248573e375f7e2620e288c63d45cd6a1e6efd405547d8495",
+        "zh": "10314fdd66fcaf15bf40e8c57e2c687d290b93a15c725a146ef2a4f8b88983f5"
+      }
+    },
+    {
+      "id": "post-transitions-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-transitions-check-en-en.svg",
+        "zh": "assets/notes/post-transitions-check-zh.svg"
+      },
+      "sha256": {
+        "en": "35e77ff6c3a54bdf5b72aefb42ff4407064e0cdbc0353670ef8c5ba01398cd0f",
+        "zh": "c254e6727223e8f9a43d9670df6ad5c16148c64e64b40c3dcafcda2cdfc21161"
+      }
+    },
+    {
+      "id": "post-vfx-composite-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/post-vfx-composite-check-en-en.svg",
+        "zh": "assets/notes/post-vfx-composite-check-zh.svg"
+      },
+      "sha256": {
+        "en": "074481eaf8986a4a2cd1d9ec1c959cf2d9d4479eef9daa43f0a21a862f339805",
+        "zh": "2026d8371fb0f1039e78218d7ccb78487ed1eda3ef6fe8d8f684a0a78b230d78"
+      }
+    },
+    {
       "id": "practical-bulb-checks",
       "kind": "original-diagram",
       "creator": "TVCN",
@@ -23356,6 +26040,424 @@
       }
     },
     {
+      "id": "shoot-axis-line-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-axis-line-check-en-en.svg",
+        "zh": "assets/notes/shoot-axis-line-check-zh.svg"
+      },
+      "sha256": {
+        "en": "064f5af485314e871e35cb1fdcba72f227f43985ecb82eee6812af805ce09082",
+        "zh": "d5ebf46e02b27385f8140da0a9ab80d665489b5d485d8a3c0cea50cfea818fec"
+      }
+    },
+    {
+      "id": "shoot-camera-height-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-camera-height-check-en-en.svg",
+        "zh": "assets/notes/shoot-camera-height-check-zh.svg"
+      },
+      "sha256": {
+        "en": "ed5ac750bba20198dba4e6524f311915a63db5a7a5b8e4a98e76d737f104836e",
+        "zh": "e27849b440a4d0205a0610ad29d74f0864282bfb59d238c8a7d1827ff40882a7"
+      }
+    },
+    {
+      "id": "shoot-camera-move-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-camera-move-check-en-en.svg",
+        "zh": "assets/notes/shoot-camera-move-check-zh.svg"
+      },
+      "sha256": {
+        "en": "375ac6367f9d3cd76fe25ebbcdc7f868e4ec5edf8c0d4017e896f850f84beb66",
+        "zh": "33082f27867fb4371212e2c84d10c7506473b384ed8333ab3b3e64ceb59acc0c"
+      }
+    },
+    {
+      "id": "shoot-exposure-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-exposure-check-en-en.svg",
+        "zh": "assets/notes/shoot-exposure-check-zh.svg"
+      },
+      "sha256": {
+        "en": "38b6b8516f6224faf6c60a77a96033e9ae8adc08b2ae6b1f52ac93f9f665f30c",
+        "zh": "62504d2a4188f45935a906eb7ed34f414521518e8ccbf20734bbd969a00fab06"
+      }
+    },
+    {
+      "id": "shoot-false-color-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-false-color-check-en-en.svg",
+        "zh": "assets/notes/shoot-false-color-check-zh.svg"
+      },
+      "sha256": {
+        "en": "0b54217376279a456be8ccad745cc33fbb73680fded0efc94d08b0d92d0ee2bf",
+        "zh": "1393c3bf3b387360e74f34f2d7f0194be7f873ed240662d50c72864876437bcd"
+      }
+    },
+    {
+      "id": "shoot-handheld-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-handheld-check-en-en.svg",
+        "zh": "assets/notes/shoot-handheld-check-zh.svg"
+      },
+      "sha256": {
+        "en": "b6f0bde509b0ae32ae2cd2ac69aaed46b2e93145a831c3f04a07208e4f9f725f",
+        "zh": "fda83729482be3593f4491711d642a3ad66f179f3cf0533881e3440c5ebba77a"
+      }
+    },
+    {
+      "id": "shoot-interval-shooting-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-interval-shooting-check-en-en.svg",
+        "zh": "assets/notes/shoot-interval-shooting-check-zh.svg"
+      },
+      "sha256": {
+        "en": "ac035ee2e013557a2b3818a071c6a641afbc739c98d2dc498d727199c5842cdd",
+        "zh": "1edf7fa87fb1783a1cf0d8fe79ec6ce45125054238553dcc9cb3937eb139a816"
+      }
+    },
+    {
+      "id": "shoot-led-volume-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-led-volume-check-en-en.svg",
+        "zh": "assets/notes/shoot-led-volume-check-zh.svg"
+      },
+      "sha256": {
+        "en": "f26fdde72a08d363c01cb11abca14650fc256fa28ac254c3e304fc89c4f64e19",
+        "zh": "aa7cd4f07b7b68a888e0256dbc5c510b27ac54b8cc2d54585cd4d8f2858fe5cb"
+      }
+    },
+    {
+      "id": "shoot-lens-distance-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-lens-distance-check-en-en.svg",
+        "zh": "assets/notes/shoot-lens-distance-check-zh.svg"
+      },
+      "sha256": {
+        "en": "0f4421e8122996e7a45b960d68336f0ce6b997ce751c50161f69a1e8bb22f863",
+        "zh": "b7c71554bc73dbd62ac9b28a242dc0d801fdb3fce7cd2e203960b00e813c07c6"
+      }
+    },
+    {
+      "id": "shoot-live-encoding-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-live-encoding-check-en-en.svg",
+        "zh": "assets/notes/shoot-live-encoding-check-zh.svg"
+      },
+      "sha256": {
+        "en": "8df268ff3199a941c5ca179068b575adf48a09266b6bb702bed67e6dafcbf461",
+        "zh": "e6cfad2ea23b9d418364da70b6290df736bb55ff498fce55f281f4106f35c02d"
+      }
+    },
+    {
+      "id": "shoot-log-footage-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-log-footage-check-en-en.svg",
+        "zh": "assets/notes/shoot-log-footage-check-zh.svg"
+      },
+      "sha256": {
+        "en": "751989cb981caa30efd5c953a1a76d9abd8c751b4cb7a1571a5bdcc128ac4ff9",
+        "zh": "67caf40cdcaed696db1906167d8266cd429bd31680a405e06c3159d261f982a2"
+      }
+    },
+    {
+      "id": "shoot-multicam-sync-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-multicam-sync-check-en-en.svg",
+        "zh": "assets/notes/shoot-multicam-sync-check-zh.svg"
+      },
+      "sha256": {
+        "en": "89bd4bfaab58e96cb21d7f3fff77bc8e7e38fa1bcde1c2c1472fe4c348dfc8fe",
+        "zh": "6677aa5c575086e5d315ff48d3f3ea425f789b72842619d41e30a762a24ab93a"
+      }
+    },
+    {
+      "id": "shoot-permit-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-permit-check-en-en.svg",
+        "zh": "assets/notes/shoot-permit-check-zh.svg"
+      },
+      "sha256": {
+        "en": "b8a8a2d496b5f92dc1f7800e3de33872e879a2b46f629cb69e67b7df6ec94025",
+        "zh": "a8f6549e14223f1cffd0b2f1f867d659048774f2f2acfe92cb892e7856afcb9c"
+      }
+    },
+    {
+      "id": "shoot-ratio-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-ratio-check-en-en.svg",
+        "zh": "assets/notes/shoot-ratio-check-zh.svg"
+      },
+      "sha256": {
+        "en": "962d41258f497bd5c0ed6f190778aabb57c875d69439524bde7e6cb37f1b5f87",
+        "zh": "56214c5142dbe4baa47fb030a587cb11875164170bfa740601516d386a0fcfa6"
+      }
+    },
+    {
+      "id": "shoot-risk-assessment-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-risk-assessment-check-en-en.svg",
+        "zh": "assets/notes/shoot-risk-assessment-check-zh.svg"
+      },
+      "sha256": {
+        "en": "79d4d6c756d0ef7a5b2b7832b7e6a5344ee0f8495e6e08f9ba9e6e2eab06b044",
+        "zh": "aebe8a794f360da497bc304f87d5dea89d8ed9a873b6c2a596303d5fe13828cb"
+      }
+    },
+    {
+      "id": "shoot-scene-space-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-scene-space-check-en-en.svg",
+        "zh": "assets/notes/shoot-scene-space-check-zh.svg"
+      },
+      "sha256": {
+        "en": "97357b8748aed956c98d747425ecef8283f2bfda4921d4eb4ff094b4bf646931",
+        "zh": "be100676cce93cdc1c5ed0f35ac26b61e3e3a0918e198f55276b2b1f2d8d00ee"
+      }
+    },
+    {
+      "id": "shoot-set-dressing-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-set-dressing-check-en-en.svg",
+        "zh": "assets/notes/shoot-set-dressing-check-zh.svg"
+      },
+      "sha256": {
+        "en": "020c82077d3b927fc0abad771577152718ae97148517fd39cae66a4b589eeb1a",
+        "zh": "dd295827f45e77e1389b8942d62cd3f0fcbc479f2a90ad66f54da1980f737568"
+      }
+    },
+    {
+      "id": "shoot-shot-size-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-shot-size-check-en-en.svg",
+        "zh": "assets/notes/shoot-shot-size-check-zh.svg"
+      },
+      "sha256": {
+        "en": "b87312cca15aa84c81c3d4d5139caa1b4d1082213b23f5222bd9e55295c4e897",
+        "zh": "057627563f2a2bf93edcda0be639190e1a5641bd95c687064f4fd5f50e38d615"
+      }
+    },
+    {
+      "id": "shoot-slate-continuity-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/shoot-slate-continuity-check-en-en.svg",
+        "zh": "assets/notes/shoot-slate-continuity-check-zh.svg"
+      },
+      "sha256": {
+        "en": "322028c0c6821518b1891a6f2b2050ed88a74beb6875007b85b2c4bfcad8be0d",
+        "zh": "db61ed63f84b05237b386e10351b4b4b3ad222a3982760f9a6ceefc3353786e1"
+      }
+    },
+    {
       "id": "short-drama-breakdown-core",
       "kind": "original-diagram",
       "creator": "TVCN",
@@ -24145,6 +27247,424 @@
       "sha256": {
         "en": "6f4bbeb305b50e227dda6bdd864033009727b4ef9b260970f57bb6cd8fe8def3",
         "zh": "6bac5fc9e5bc1484789b5d081f0cc61bf713363b9adb3b2c9823105dcc0af045"
+      }
+    },
+    {
+      "id": "story-adaptation-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-adaptation-check-en-en.svg",
+        "zh": "assets/notes/story-adaptation-check-zh.svg"
+      },
+      "sha256": {
+        "en": "66459f6fed2a804103b97c1150530620bf6cf77625cdc0af7ae86c33bdf150f7",
+        "zh": "4cf041688ade38cedca5c3b868fb45bb2dff33ee403105d2f33f3e5572d9aa8e"
+      }
+    },
+    {
+      "id": "story-character-arc-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-character-arc-check-en-en.svg",
+        "zh": "assets/notes/story-character-arc-check-zh.svg"
+      },
+      "sha256": {
+        "en": "2bb566714de168a7befcf457f087fde9ce72d0617b5ac87161a80862f37810ba",
+        "zh": "e329ee74cc938a36d31456320102851c0034e76b1a587c8ef1084589f0e59251"
+      }
+    },
+    {
+      "id": "story-child-actors-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-child-actors-check-en-en.svg",
+        "zh": "assets/notes/story-child-actors-check-zh.svg"
+      },
+      "sha256": {
+        "en": "5b3a7cff9b0c1532a8cb72b7dc9cae692fa4b5f9c38cddef8b41a3f43f0210d4",
+        "zh": "368c6829ffc357d25a33efef013bf74f004cb23aab42b505f3a3b3f3e141ad50"
+      }
+    },
+    {
+      "id": "story-comedy-writing-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-comedy-writing-check-en-en.svg",
+        "zh": "assets/notes/story-comedy-writing-check-zh.svg"
+      },
+      "sha256": {
+        "en": "30f3857b4d73d7693eff13ec7c73c44012b423831035d70eb9c010120aa799b0",
+        "zh": "81c2c1707c3580a77d5331b3f99b122f65eee1630a4cd41448dd0088e5d3596b"
+      }
+    },
+    {
+      "id": "story-conflict-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-conflict-check-en-en.svg",
+        "zh": "assets/notes/story-conflict-check-zh.svg"
+      },
+      "sha256": {
+        "en": "d8217bc7afb91714dbb637e5c717618a9ab750ae0d60474a584a54fb1b9b9efc",
+        "zh": "09e43d2fdd2b2fd0d5400c41df14da734cf3cb8d3948e90b3324a134af9001bf"
+      }
+    },
+    {
+      "id": "story-directing-nonactors-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-directing-nonactors-check-en-en.svg",
+        "zh": "assets/notes/story-directing-nonactors-check-zh.svg"
+      },
+      "sha256": {
+        "en": "1e081c6a2bcbee269250c39c33bc94fbaf9129efd9f4d1426012bb1a9839a51c",
+        "zh": "e5b24a78428604b67bde6fe35daf16b45876a87cb21500afa3d40abb94d75a6a"
+      }
+    },
+    {
+      "id": "story-ensemble-scene-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-ensemble-scene-check-en-en.svg",
+        "zh": "assets/notes/story-ensemble-scene-check-zh.svg"
+      },
+      "sha256": {
+        "en": "dd0972e54f0e834011a8539bc88001d685efcff013b1dbc5545c190e64c0d61c",
+        "zh": "fd01023fd180d32994f4f94cae2b2ace9268245a60d1cadf2f2896f413ffa664"
+      }
+    },
+    {
+      "id": "story-interview-questions-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-interview-questions-check-en-en.svg",
+        "zh": "assets/notes/story-interview-questions-check-zh.svg"
+      },
+      "sha256": {
+        "en": "dc10eb9de18416d82c17916a29e568fa62d98cb842ab11151885252e11357f52",
+        "zh": "1cf44ddd828deb6c7d4c7842616c63f35ecc1befae7770f19c07011d2f3364d5"
+      }
+    },
+    {
+      "id": "story-monologue-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-monologue-check-en-en.svg",
+        "zh": "assets/notes/story-monologue-check-zh.svg"
+      },
+      "sha256": {
+        "en": "73eff9fc719ba6ade594a97cd88c2ee5c8a0e00bcc77ba036c6261fedf3ad29d",
+        "zh": "fd3b4111714e735dec0a96bc98da22c604d8a0593b123f05bbc6e811dfa8e517"
+      }
+    },
+    {
+      "id": "story-notes-to-actor-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-notes-to-actor-check-en-en.svg",
+        "zh": "assets/notes/story-notes-to-actor-check-zh.svg"
+      },
+      "sha256": {
+        "en": "552a9e8ef79f78c0f991fe640794eb1dd6c98b59a3801bcba6b1e3caa6cf8297",
+        "zh": "824cf12da42b7d9beae5eff3e2f50532555ab75b4da33eccc30bbb92744025ff"
+      }
+    },
+    {
+      "id": "story-obstacle-escalation-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-obstacle-escalation-check-en-en.svg",
+        "zh": "assets/notes/story-obstacle-escalation-check-zh.svg"
+      },
+      "sha256": {
+        "en": "301979f1c8de0e8098517d74f85c63ebfee9122210505ef3a87c750429e5f4a8",
+        "zh": "43ba92d3c33f89d756532884411a802a89e049e8227889a8b10a47461eccdd35"
+      }
+    },
+    {
+      "id": "story-rewrite-pass-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-rewrite-pass-check-en-en.svg",
+        "zh": "assets/notes/story-rewrite-pass-check-zh.svg"
+      },
+      "sha256": {
+        "en": "1da3b064d14b1352855e821e5a7ceb2ceb13b6a4bf2b01e6c52c3aede1708f29",
+        "zh": "529215870c8b15de644fa88e2e1289cceef4b3ec59ad1b4aa8520b1611c9c123"
+      }
+    },
+    {
+      "id": "story-short-drama-script-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-short-drama-script-check-en-en.svg",
+        "zh": "assets/notes/story-short-drama-script-check-zh.svg"
+      },
+      "sha256": {
+        "en": "a81540dd871515a10df4e6991bdf378334de8e58580c35a9cddbae2e4381a45b",
+        "zh": "409a0d95f34fc0c190f1dd8fd678a15087162ffef3f72a1121cfca0749a45493"
+      }
+    },
+    {
+      "id": "story-short-film-economy-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-short-film-economy-check-en-en.svg",
+        "zh": "assets/notes/story-short-film-economy-check-zh.svg"
+      },
+      "sha256": {
+        "en": "3ce6575f6313778403ea87d6f0bd55e104e651a5ca8c5ccd79f30872ac2f7e3b",
+        "zh": "b4945ce309afd4c5973bca0a04d1563f9f963f292cdb3047a8284df8d8b41127"
+      }
+    },
+    {
+      "id": "story-storyboard-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-storyboard-check-en-en.svg",
+        "zh": "assets/notes/story-storyboard-check-zh.svg"
+      },
+      "sha256": {
+        "en": "c91068d08ec60cf000b9d1431b8ac4138df542e351ce001e231d8ff85b9ac232",
+        "zh": "21d3c1b5c210a93176cf378e8ad83ad1a59d6cafd5cc5fe4f2dd3ede5ade6047"
+      }
+    },
+    {
+      "id": "story-subplot-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-subplot-check-en-en.svg",
+        "zh": "assets/notes/story-subplot-check-zh.svg"
+      },
+      "sha256": {
+        "en": "069c621df81ed9b21a30b05127d9d1aa27026a481319ba3fbae0339f991fb85b",
+        "zh": "022947f895a032cbd0834826d4e78115aae12e61e526db91d94ad98c0c5c9b70"
+      }
+    },
+    {
+      "id": "story-subtext-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-subtext-check-en-en.svg",
+        "zh": "assets/notes/story-subtext-check-zh.svg"
+      },
+      "sha256": {
+        "en": "e3073a6cd71b6d229cc17bedf1d7fe87a5880a836777560b4688ef75e802612e",
+        "zh": "7fbfaecb5600a7e135bb0062378626fff210b410ed5a8463b3a5ea4d7933c489"
+      }
+    },
+    {
+      "id": "story-three-act-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-three-act-check-en-en.svg",
+        "zh": "assets/notes/story-three-act-check-zh.svg"
+      },
+      "sha256": {
+        "en": "5e350a52d12a1ca2ed0ca70be5a59adc4d2b1e3ee67c8fe9925d19f06c015435",
+        "zh": "a8f29237cb4ef3d8bf49fa9060091d6b7d799eb1f5d91331a1c7cb7f5bf02062"
+      }
+    },
+    {
+      "id": "story-voice-over-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/story-voice-over-check-en-en.svg",
+        "zh": "assets/notes/story-voice-over-check-zh.svg"
+      },
+      "sha256": {
+        "en": "d2bfdb2bf9828850b30fb0200b3075f49aea53998ea8e2a1e015a64e4a612f42",
+        "zh": "f74b0ead0a99c54a360db8b96d6192a08e01c1f1d8cee83707834e62973562a5"
       }
     },
     {
@@ -25135,6 +28655,710 @@
       "sha256": {
         "en": "42a2537c9f98afe501ae58ed8ba038a7226c9801cbf051e7d643c8b86153380b",
         "zh": "9fc62fbe7fd0f642bddca92869f090f027b5f17396f4254cdab4cc31c3218708"
+      }
+    },
+    {
+      "id": "tools-aspect-calculator-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-aspect-calculator-check-en-en.svg",
+        "zh": "assets/notes/tools-aspect-calculator-check-zh.svg"
+      },
+      "sha256": {
+        "en": "cf9ae5ec3331a1c6673cd7f1e484778c84b7d132718f0411da5893633d754c21",
+        "zh": "70993607e9bfa8aa4910e1f5ce4259a20e0e96aa220f1701386a8a63525f2c96"
+      }
+    },
+    {
+      "id": "tools-audio-noise-fix-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-audio-noise-fix-check-en-en.svg",
+        "zh": "assets/notes/tools-audio-noise-fix-check-zh.svg"
+      },
+      "sha256": {
+        "en": "a6bc85b98ae3cbbcef7cd0d47eba211730891064771b26faf14d0bca1a45b511",
+        "zh": "c7ff8e715418dbc6e0c680689e1b8c2f6b1d6e33acbd60fe4c8bee6c2e537c7c"
+      }
+    },
+    {
+      "id": "tools-bitrate-calculator-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-bitrate-calculator-check-en-en.svg",
+        "zh": "assets/notes/tools-bitrate-calculator-check-zh.svg"
+      },
+      "sha256": {
+        "en": "8de646ca568ccbdb01aed64bc6fa60d5f20e7c9ee419c933a8003d2c23fd8df3",
+        "zh": "f3768eac47c2082f278d4d858751d736f5d8305ebdd2b8b145a8eeab7771ee6d"
+      }
+    },
+    {
+      "id": "tools-budget-calculator-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-budget-calculator-check-en-en.svg",
+        "zh": "assets/notes/tools-budget-calculator-check-zh.svg"
+      },
+      "sha256": {
+        "en": "734667e0794ccf1b2932d515e7449745a9f6b66d80aa4eb25f5e1647f8996c3d",
+        "zh": "699ae77b86d859c1668af1d24ff4743fc0a1f07aedf44d28cf69b360e28eec51"
+      }
+    },
+    {
+      "id": "tools-budget-contingency-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-budget-contingency-check-en-en.svg",
+        "zh": "assets/notes/tools-budget-contingency-check-zh.svg"
+      },
+      "sha256": {
+        "en": "23b8810d3ee4e2199a0f1f7befb85d177e5631edc338ea1d94c6d1e7bfcbc997",
+        "zh": "0c991d8993674c16e8066ba628815b3cdc8a02d3567cb6ed3c43af27c5a7ed8a"
+      }
+    },
+    {
+      "id": "tools-casting-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-casting-check-en-en.svg",
+        "zh": "assets/notes/tools-casting-check-zh.svg"
+      },
+      "sha256": {
+        "en": "c4190c8bffd4defcb551129c50d249927cd56b6e142b4979a8fb864fccf93bd2",
+        "zh": "63ff5163d231292c9f8cc4d537b709e53ba2a9e483d18b49d6fd72072d6c2049"
+      }
+    },
+    {
+      "id": "tools-color-checker-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-color-checker-check-en-en.svg",
+        "zh": "assets/notes/tools-color-checker-check-zh.svg"
+      },
+      "sha256": {
+        "en": "ddf73795a86b7f7a3f375994b989a6cce12e734f67aab68e2501318b97670e8f",
+        "zh": "17fb8f1115785f0bc7c4a2eac1b7730f1c5c2a6c34aa8c0c50330f1ae23d68b9"
+      }
+    },
+    {
+      "id": "tools-dof-calculator-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-dof-calculator-check-en-en.svg",
+        "zh": "assets/notes/tools-dof-calculator-check-zh.svg"
+      },
+      "sha256": {
+        "en": "98b5a168c54d1d6928cd3dfccc25f08e34da63be6d94951752852c34c3a697c8",
+        "zh": "1f550c282a67270288b3577639e4a482b4f8af57b61b88e2070c2446be8e7591"
+      }
+    },
+    {
+      "id": "tools-dual-system-sync-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-dual-system-sync-check-en-en.svg",
+        "zh": "assets/notes/tools-dual-system-sync-check-zh.svg"
+      },
+      "sha256": {
+        "en": "5ca7aa7b9156aee167b7cc571133c94b7fe25ca6de0434548b42906b59ff001f",
+        "zh": "7463e31df7f0582dc9e1210a248d0955e372f1b7834c9e92d7a780a651f7c931"
+      }
+    },
+    {
+      "id": "tools-export-prores-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-export-prores-check-en-en.svg",
+        "zh": "assets/notes/tools-export-prores-check-zh.svg"
+      },
+      "sha256": {
+        "en": "9d3ed91b4f0cd865a614a10047993fbdeb6dd4128c89316a7727ebc066ce475b",
+        "zh": "9d88a35289f76ecd002369102568b479313b38d8c3699af2e110ac30635b1c16"
+      }
+    },
+    {
+      "id": "tools-exposure-check-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-exposure-check-check-en-en.svg",
+        "zh": "assets/notes/tools-exposure-check-check-zh.svg"
+      },
+      "sha256": {
+        "en": "3041c66af92142ee83934be538d283e77436e197875ef6fe8d176f43b672d9dc",
+        "zh": "6bb2e29615ba9d88eafb2f6fcabacf95e03e699222f703c7af76b848f14d069e"
+      }
+    },
+    {
+      "id": "tools-follow-focus-practice-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-follow-focus-practice-check-en-en.svg",
+        "zh": "assets/notes/tools-follow-focus-practice-check-zh.svg"
+      },
+      "sha256": {
+        "en": "f1e3c20130576ba1dd26628f53280fd0716ea69f40ac7fe253a92213279e16f8",
+        "zh": "39b5d737c3e6c289fa1d0e24af997fcb9a45d6d5fa2f93ecb5865974fade73d3"
+      }
+    },
+    {
+      "id": "tools-handheld-brace-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-handheld-brace-check-en-en.svg",
+        "zh": "assets/notes/tools-handheld-brace-check-zh.svg"
+      },
+      "sha256": {
+        "en": "94f8d422998590bfd060bc8bdbade9e6a4fe9c0a993d27711dbd843a3d5b4e7d",
+        "zh": "d9d46d114a1c7555efa999d5c3d7f08531db62581844006e11b789a15b806b05"
+      }
+    },
+    {
+      "id": "tools-lav-hidden-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-lav-hidden-check-en-en.svg",
+        "zh": "assets/notes/tools-lav-hidden-check-zh.svg"
+      },
+      "sha256": {
+        "en": "2cc9a412708a0bd522f75558a482b2e99bc11f297cc009cae91c6868499ac192",
+        "zh": "9f5342706ad6237e5fa118525a6de67deb4c2cf09259e8ad971af266144ebbff"
+      }
+    },
+    {
+      "id": "tools-lighting-window-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-lighting-window-check-en-en.svg",
+        "zh": "assets/notes/tools-lighting-window-check-zh.svg"
+      },
+      "sha256": {
+        "en": "be3de0ee410ecff0c856453231070dd4a1567bb56c1f1fe10b69748b58091f75",
+        "zh": "f6f11ecc4e3cbd51d660c415cdce067bfbb1a23ad6205f7dc0fe8da2abd57718"
+      }
+    },
+    {
+      "id": "tools-location-scout-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-location-scout-check-en-en.svg",
+        "zh": "assets/notes/tools-location-scout-check-zh.svg"
+      },
+      "sha256": {
+        "en": "6f9581a8f718edbf399918cef1a688499549e2e1235f71dc831f4595e5f3083c",
+        "zh": "f1e622d3f127aa2967323f391542018253075d654c31ec24dceafc0837bd7224"
+      }
+    },
+    {
+      "id": "tools-nd-calculate-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-nd-calculate-check-en-en.svg",
+        "zh": "assets/notes/tools-nd-calculate-check-zh.svg"
+      },
+      "sha256": {
+        "en": "192c8de3c40f3939b41f045d99afc985c46a711e60562f3261bfab7e3bafd8aa",
+        "zh": "2a938d41561bf9be45089e46c1247eac471e4c730ed1409aacc77784d08c714b"
+      }
+    },
+    {
+      "id": "tools-nd-calculator-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-nd-calculator-check-en-en.svg",
+        "zh": "assets/notes/tools-nd-calculator-check-zh.svg"
+      },
+      "sha256": {
+        "en": "4d825b86ba40827e35150a389250c682c5c539cfc6609b5052329b51216faf8b",
+        "zh": "fd8eafa88153104dc3c5b14875a4787acb1cf7e68c713d166ffdb6b54ebd2c14"
+      }
+    },
+    {
+      "id": "tools-overheat-fix-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-overheat-fix-check-en-en.svg",
+        "zh": "assets/notes/tools-overheat-fix-check-zh.svg"
+      },
+      "sha256": {
+        "en": "0ea8763e7e1a60e2d84ead2806ae84509f90839398bf304e81854679deedccfa",
+        "zh": "ebfcca32a3a560b679207f792d696645041ea75969e1d802015b0924b5933ce9"
+      }
+    },
+    {
+      "id": "tools-proxy-create-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-proxy-create-check-en-en.svg",
+        "zh": "assets/notes/tools-proxy-create-check-zh.svg"
+      },
+      "sha256": {
+        "en": "f1697710e9763cf5d5424c372120425edc4f00f75002dd5a46c47ccc4640d8db",
+        "zh": "6dcdd4fc7eac063a5d3ed09f82aa449f8e6cd8a3e2801f3763aa4477ad7ffd8c"
+      }
+    },
+    {
+      "id": "tools-rent-camera-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-rent-camera-check-en-en.svg",
+        "zh": "assets/notes/tools-rent-camera-check-zh.svg"
+      },
+      "sha256": {
+        "en": "d9fbc9c844166ef27071d27d217c342ba8449f777439c5eaf01d9f914a6dbb03",
+        "zh": "d9f962697d291d373d0660342073913d0787288c0b5ec4e78e76643e397932ed"
+      }
+    },
+    {
+      "id": "tools-restore-test-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-restore-test-check-en-en.svg",
+        "zh": "assets/notes/tools-restore-test-check-zh.svg"
+      },
+      "sha256": {
+        "en": "1e68b2c777fd781493a406cb907759b8741e69bb57c8fbb9099e8a054972d7f0",
+        "zh": "cd7b46679502d629998d5b4950939e8e0dc2c1fa4651232cf7db1efacaa574fe"
+      }
+    },
+    {
+      "id": "tools-room-tone-record-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-room-tone-record-check-en-en.svg",
+        "zh": "assets/notes/tools-room-tone-record-check-zh.svg"
+      },
+      "sha256": {
+        "en": "d75ba4f68abd8ead4de90d6f96c48d24604e1ba43323dae1189103cec71f9375",
+        "zh": "4be8b28c61de92ef7db0f23c693db6880373cda9a34225c693366500ecf12c18"
+      }
+    },
+    {
+      "id": "tools-scope-monitor-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-scope-monitor-check-en-en.svg",
+        "zh": "assets/notes/tools-scope-monitor-check-zh.svg"
+      },
+      "sha256": {
+        "en": "7a0306dc1a4d737895ceec7d7560cd678ec67ef4c4c12d05be43cdc590a93c20",
+        "zh": "564ae7b8dd9e8c6c81a8d41b7b02d2b9af7dd0ee03de5247c30c0004f9324219"
+      }
+    },
+    {
+      "id": "tools-slider-shot-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-slider-shot-check-en-en.svg",
+        "zh": "assets/notes/tools-slider-shot-check-zh.svg"
+      },
+      "sha256": {
+        "en": "832f7e7b4e1b8f8f7239767050289638b6462a1f01091aaf34896ae9dac4562e",
+        "zh": "28acaa24121d791ec30e6a0c94e00d02c1489e273e12e64fdab87648c1d722c3"
+      }
+    },
+    {
+      "id": "tools-ssd-raid-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-ssd-raid-check-en-en.svg",
+        "zh": "assets/notes/tools-ssd-raid-check-zh.svg"
+      },
+      "sha256": {
+        "en": "f6749f057f65c0fe1569f961365cc0dac6251b4d8f64d51a19e94ba1ed28971b",
+        "zh": "5fed1612540a8ad4aeaa29065f60f8b118a30258a8974f42f5a156c84fcd6775"
+      }
+    },
+    {
+      "id": "tools-storage-calculator-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-storage-calculator-check-en-en.svg",
+        "zh": "assets/notes/tools-storage-calculator-check-zh.svg"
+      },
+      "sha256": {
+        "en": "13249059e1e4eca7d20f7fedc76be4a112b10e80b8453da995ba841aa4eec676",
+        "zh": "16faecbb0fc2f222971540d8ac7ec367e8cab6f68fcf99ab13fb8504d534de3e"
+      }
+    },
+    {
+      "id": "tools-stripboard-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-stripboard-check-en-en.svg",
+        "zh": "assets/notes/tools-stripboard-check-zh.svg"
+      },
+      "sha256": {
+        "en": "7be2629575d82045b9d9c5498637c2c01fafd4a5b21990086c2c800db708714c",
+        "zh": "7968025566f7d4a93d9ad43bb8699abbabb61e488989a95a52c482aa347f4042"
+      }
+    },
+    {
+      "id": "tools-subtitle-cps-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-subtitle-cps-check-en-en.svg",
+        "zh": "assets/notes/tools-subtitle-cps-check-zh.svg"
+      },
+      "sha256": {
+        "en": "29bf2e410ec173c1c4c11939ff27c3381cd57aceb4b88f024953f8c02875c398",
+        "zh": "13bf61a6f7fe27d2778121002fee12f26798dcd92b5f7e63ed36174ef85de022"
+      }
+    },
+    {
+      "id": "tools-subtitle-srt-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-subtitle-srt-check-en-en.svg",
+        "zh": "assets/notes/tools-subtitle-srt-check-zh.svg"
+      },
+      "sha256": {
+        "en": "be10bd199dc8eaa13beed23511ff3dbffc5156746904926fb11278afcf2e79da",
+        "zh": "50f7dc8d187cff6409929ecbe2268765256d1b7f79c879545c11cc911f096b90"
+      }
+    },
+    {
+      "id": "tools-sync-multicam-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-sync-multicam-check-en-en.svg",
+        "zh": "assets/notes/tools-sync-multicam-check-zh.svg"
+      },
+      "sha256": {
+        "en": "0a4d4970fdba71cd30e6c0ff28311f7a74b6486861fa76b9f1074ce6b2f0ffb9",
+        "zh": "449cfe18857df3c2ed1e31b133335621d4193bcec0ed261a74f5f4938e04dafd"
+      }
+    },
+    {
+      "id": "tools-treatment-deep-check",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/tools-treatment-check-en-en.svg",
+        "zh": "assets/notes/tools-treatment-check-zh.svg"
+      },
+      "sha256": {
+        "en": "6f6eca29e6d69337ba4921634914bcd35fc07dfc7323410a1d425c215d52bb32",
+        "zh": "75c69942dd7b3db2f0639f02dbbcc8b5126c67871e3b0dcc446a507c76517e76"
       }
     },
     {

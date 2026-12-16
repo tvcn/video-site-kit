@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T12:26:39.827Z",
+  "generated_at": "2026-12-16T12:45:32.749Z",
   "strict": false,
   "gates_total": 12,
   "gates_pass": 12,
@@ -28,13 +28,13 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "registry_assets": 1135,
+        "registry_assets": 1327,
         "unregistered_rendered_images": 0,
         "errors": 0,
         "warnings": 397,
         "kind_counts": {
           "ai-illustration": 62,
-          "original-diagram": 1072,
+          "original-diagram": 1264,
           "stock-photo": 1
         }
       },
@@ -47,10 +47,10 @@
       "ok": true,
       "metrics": {
         "pairs": 573,
-        "average_score": 23.52,
+        "average_score": 23.71,
         "pass_ge_22": 573,
         "pass_rate": 1,
-        "perfect_24": 327,
+        "perfect_24": 417,
         "below_target": 0
       },
       "detail": "W4-2 target: 100% of pairs >= 22/24; status warn until remediation completes"
@@ -117,8 +117,8 @@
             ]
           },
           "context": {
-            "bytes": 49548,
-            "gzip": 10302,
+            "bytes": 49482,
+            "gzip": 10281,
             "files": [
               "context/assets/article.css",
               "context/assets/reading.css",

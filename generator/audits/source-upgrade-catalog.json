@@ -1,0 +1,1986 @@
+{
+  "new_sources": [
+    {
+      "id": "S64",
+      "pzh": "Blender Studio",
+      "tzh": "Blender Studio 训练",
+      "pen": "Blender Studio",
+      "ten": "Blender Studio training",
+      "url": "https://studio.blender.org/training/",
+      "uz": "核对动画制作流程与培训资料入口",
+      "ue": "Checks animation production workflow and training entry",
+      "tier": "B",
+      "sites": [
+        "animation"
+      ],
+      "kw": "动画,绑定,渲染,animation,rig,render,shader"
+    },
+    {
+      "id": "S65",
+      "pzh": "Toon Boom",
+      "tzh": "Toon Boom Learn 教学",
+      "pen": "Toon Boom",
+      "ten": "Toon Boom Learn",
+      "url": "https://learn.toonboom.com/",
+      "uz": "核对二维动画软件操作与术语",
+      "ue": "Checks 2D animation software operations and terms",
+      "tier": "B",
+      "sites": [
+        "animation"
+      ],
+      "kw": "二维,逐帧,关键帧,2d,frame,pose,cut-out"
+    },
+    {
+      "id": "S66",
+      "pzh": "Adobe",
+      "tzh": "Adobe Animate 用户指南",
+      "pen": "Adobe",
+      "ten": "Adobe Animate User Guide",
+      "url": "https://helpx.adobe.com/animate/user-guide.html",
+      "uz": "核对逐帧、补间与元件术语",
+      "ue": "Checks frame-by-frame, tween and symbol terms",
+      "tier": "B",
+      "sites": [
+        "animation"
+      ],
+      "kw": "逐帧,补间,元件,animate,tween,symbol,motion"
+    },
+    {
+      "id": "S67",
+      "pzh": "Autodesk",
+      "tzh": "Maya 帮助文档",
+      "pen": "Autodesk",
+      "ten": "Maya Help",
+      "url": "https://help.autodesk.com/view/MAYAUL/2024/ENU/",
+      "uz": "核对三维建模、绑定与动画模块",
+      "ue": "Checks 3D modelling, rigging and animation modules",
+      "tier": "B",
+      "sites": [
+        "animation"
+      ],
+      "kw": "三维,建模,骨骼,3d,model,rig,armature"
+    },
+    {
+      "id": "S68",
+      "pzh": "Esoteric Software",
+      "tzh": "Spine 文档",
+      "pen": "Esoteric Software",
+      "ten": "Spine Documentation",
+      "url": "https://esotericsoftware.com/spine-documentation",
+      "uz": "核对二维骨骼动画与导出格式",
+      "ue": "Checks 2D skeletal animation and export formats",
+      "tier": "B",
+      "sites": [
+        "animation"
+      ],
+      "kw": "骨骼,网格,循环,rig,mesh,loop,deform"
+    },
+    {
+      "id": "S69",
+      "pzh": "Dragonframe",
+      "tzh": "Dragonframe 文档",
+      "pen": "Dragonframe",
+      "ten": "Dragonframe Documentation",
+      "url": "https://www.dragonframe.com/documentation/",
+      "uz": "核对定格动画拍摄与洋葱皮功能",
+      "ue": "Checks stop-motion capture and onion-skin features",
+      "tier": "B",
+      "sites": [
+        "animation"
+      ],
+      "kw": "定格,洋葱皮,stop,motion,frame"
+    },
+    {
+      "id": "S70",
+      "pzh": "Animation Mentor",
+      "tzh": "动画十二原则",
+      "pen": "Animation Mentor",
+      "ten": "12 Principles of Animation",
+      "url": "https://www.animationmentor.com/blog/12-principles-of-animation/",
+      "uz": "核对预备、跟随与挤压拉伸等原则",
+      "ue": "Checks anticipation, follow-through and squash-and-stretch",
+      "tier": "B",
+      "sites": [
+        "animation",
+        "story"
+      ],
+      "kw": "预备,跟随,挤压,节奏,anticipation,follow,squash,principle"
+    },
+    {
+      "id": "S71",
+      "pzh": "Adobe",
+      "tzh": "Mixamo 入口",
+      "pen": "Adobe",
+      "ten": "Mixamo",
+      "url": "https://www.mixamo.com/",
+      "uz": "核对角色动画资源与绑定入口",
+      "ue": "Checks character animation assets and rig entry",
+      "tier": "B",
+      "sites": [
+        "animation"
+      ],
+      "kw": "角色,动作,绑定,character,motion,walk,run"
+    },
+    {
+      "id": "S72",
+      "pzh": "Blender Foundation",
+      "tzh": "Blender 骨架文档",
+      "pen": "Blender Foundation",
+      "ten": "Blender Armatures",
+      "url": "https://docs.blender.org/manual/en/latest/animation/armatures/index.html",
+      "uz": "核对骨骼链与权重概念",
+      "ue": "Checks bone chains and weight concepts",
+      "tier": "A",
+      "sites": [
+        "animation"
+      ],
+      "kw": "骨骼,权重,骨架,armature,bone,weight,rig"
+    },
+    {
+      "id": "S73",
+      "pzh": "Blender Foundation",
+      "tzh": "Blender 合成文档",
+      "pen": "Blender Foundation",
+      "ten": "Blender Compositing",
+      "url": "https://docs.blender.org/manual/en/latest/compositing/index.html",
+      "uz": "核对合成节点与输出流程",
+      "ue": "Checks compositing nodes and output flow",
+      "tier": "A",
+      "sites": [
+        "animation",
+        "post"
+      ],
+      "kw": "合成,节点,渲染,composite,node,render"
+    },
+    {
+      "id": "S74",
+      "pzh": "WIPO",
+      "tzh": "《伯尔尼公约》",
+      "pen": "WIPO",
+      "ten": "Berne Convention",
+      "url": "https://www.wipo.int/treaties/en/ip/berne/",
+      "uz": "核对版权保护范围与国际条约文本",
+      "ue": "Checks copyright scope and treaty text",
+      "tier": "A",
+      "sites": [
+        "context"
+      ],
+      "kw": "版权,著作权,原创,copyright,berne,licen"
+    },
+    {
+      "id": "S75",
+      "pzh": "Creative Commons",
+      "tzh": "CC 许可协议",
+      "pen": "Creative Commons",
+      "ten": "Creative Commons Licenses",
+      "url": "https://creativecommons.org/licenses/",
+      "uz": "核对 CC 许可类型与署名要求",
+      "ue": "Checks CC licence types and attribution",
+      "tier": "A",
+      "sites": [
+        "context"
+      ],
+      "kw": "许可,授权,署名,cc,license,licence,creative"
+    },
+    {
+      "id": "S76",
+      "pzh": "Creative Commons",
+      "tzh": "CC 常见问题",
+      "pen": "Creative Commons",
+      "ten": "Creative Commons FAQ",
+      "url": "https://creativecommons.org/faq/",
+      "uz": "核对商用、改编与署名边界",
+      "ue": "Checks commercial use, adaptation and attribution limits",
+      "tier": "A",
+      "sites": [
+        "context"
+      ],
+      "kw": "商用,改编,署名,commercial,adapt,attribution"
+    },
+    {
+      "id": "S77",
+      "pzh": "美国版权局",
+      "tzh": "合理使用索引",
+      "pen": "U.S. Copyright Office",
+      "ten": "Fair Use Index",
+      "url": "https://www.copyright.gov/fair-use/",
+      "uz": "核对合理使用四要素与判例入口",
+      "ue": "Checks fair-use factors and case entry",
+      "tier": "A",
+      "sites": [
+        "context"
+      ],
+      "kw": "合理使用,引用,二创,fair use,quote,copyright"
+    },
+    {
+      "id": "S78",
+      "pzh": "电子前哨基金会",
+      "tzh": "版权议题",
+      "pen": "Electronic Frontier Foundation",
+      "ten": "Copyright",
+      "url": "https://www.eff.org/issues/copyright",
+      "uz": "核对数字版权与平台执法背景",
+      "ue": "Checks digital copyright and enforcement context",
+      "tier": "B",
+      "sites": [
+        "context"
+      ],
+      "kw": "版权,平台,下架,copyright,platform,takedown"
+    },
+    {
+      "id": "S79",
+      "pzh": "UNESCO",
+      "tzh": "媒介与信息素养",
+      "pen": "UNESCO",
+      "ten": "Media and Information Literacy",
+      "url": "https://www.unesco.org/en/media-information-literacy",
+      "uz": "核对媒介素养框架与辨伪议题",
+      "ue": "Checks media literacy framework and verification",
+      "tier": "A",
+      "sites": [
+        "context"
+      ],
+      "kw": "媒介,信息,素养,辨伪,media,literacy,false,verify"
+    },
+    {
+      "id": "S80",
+      "pzh": "First Draft",
+      "tzh": "信息核验资源",
+      "pen": "First Draft",
+      "ten": "Verification resources",
+      "url": "https://firstdraftnews.org/",
+      "uz": "核对信源溯源与视频核验方法",
+      "ue": "Checks source tracing and video verification",
+      "tier": "B",
+      "sites": [
+        "context"
+      ],
+      "kw": "核验,溯源,信源,verify,source,fact"
+    },
+    {
+      "id": "S81",
+      "pzh": "AP",
+      "tzh": "AP 事实核查",
+      "pen": "AP",
+      "ten": "AP Fact Check",
+      "url": "https://apnews.com/hub/ap-fact-check",
+      "uz": "核对事实核查公开报道的举证方式",
+      "ue": "Checks evidence practice in public fact checks",
+      "tier": "B",
+      "sites": [
+        "context"
+      ],
+      "kw": "事实,核查,证据,fact,check,evidence"
+    },
+    {
+      "id": "S82",
+      "pzh": "Reuters",
+      "tzh": "Reuters 事实核查",
+      "pen": "Reuters",
+      "ten": "Reuters Fact Check",
+      "url": "https://www.reuters.com/fact-check/",
+      "uz": "核对事实核查与影像取证报道",
+      "ue": "Checks fact-check and visual verification reporting",
+      "tier": "B",
+      "sites": [
+        "context"
+      ],
+      "kw": "核查,影像,证据,fact,visual,verify"
+    },
+    {
+      "id": "S83",
+      "pzh": "Poynter",
+      "tzh": "Poynter 媒体学院",
+      "pen": "Poynter",
+      "ten": "Poynter Institute",
+      "url": "https://www.poynter.org/",
+      "uz": "核对新闻伦理与核实流程",
+      "ue": "Checks journalism ethics and verification practice",
+      "tier": "B",
+      "sites": [
+        "context",
+        "story"
+      ],
+      "kw": "伦理,核实,采访,ethics,verify,interview"
+    },
+    {
+      "id": "S84",
+      "pzh": "Center for Media Literacy",
+      "tzh": "媒介素养中心",
+      "pen": "Center for Media Literacy",
+      "ten": "Media Literacy",
+      "url": "https://www.medialit.org/",
+      "uz": "核对媒介素养核心问题清单",
+      "ue": "Checks core media-literacy questions",
+      "tier": "B",
+      "sites": [
+        "context"
+      ],
+      "kw": "媒介,素养,广告,media,literacy,ad"
+    },
+    {
+      "id": "S85",
+      "pzh": "Library of Congress",
+      "tzh": "Chronicling America",
+      "pen": "Library of Congress",
+      "ten": "Chronicling America",
+      "url": "https://www.loc.gov/collections/chronicling-america/",
+      "uz": "核对历史报刊档案与检索入口",
+      "ue": "Checks historical newspaper archive and search",
+      "tier": "B",
+      "sites": [
+        "context"
+      ],
+      "kw": "历史,报刊,档案,history,newspaper,archive"
+    },
+    {
+      "id": "S86",
+      "pzh": "National Film Board of Canada",
+      "tzh": "NFB 影片档案",
+      "pen": "National Film Board of Canada",
+      "ten": "NFB Films",
+      "url": "https://www.nfb.ca/",
+      "uz": "核对纪录片与动画公共档案",
+      "ue": "Checks documentary and animation public archive",
+      "tier": "B",
+      "sites": [
+        "context",
+        "animation"
+      ],
+      "kw": "纪录片,动画,档案,documentary,animation,archive"
+    },
+    {
+      "id": "S87",
+      "pzh": "Criterion Collection",
+      "tzh": "Criterion 影评与修复",
+      "pen": "Criterion Collection",
+      "ten": "Criterion Essays",
+      "url": "https://www.criterion.com/",
+      "uz": "核对电影史与修复版本资料",
+      "ue": "Checks film history and restoration notes",
+      "tier": "B",
+      "sites": [
+        "context",
+        "formats"
+      ],
+      "kw": "电影史,修复,影评,film,history,restoration"
+    },
+    {
+      "id": "S88",
+      "pzh": "YouTube",
+      "tzh": "Creator Academy",
+      "pen": "YouTube",
+      "ten": "Creator Academy",
+      "url": "https://creatoracademy.youtube.com/",
+      "uz": "核对平台创作规范与观众留存方法",
+      "ue": "Checks platform creator guidance and retention",
+      "tier": "B",
+      "sites": [
+        "formats",
+        "post"
+      ],
+      "kw": "短视频,受众,平台,youtube,creator,retention,shorts"
+    },
+    {
+      "id": "S89",
+      "pzh": "Meta",
+      "tzh": "Meta 商业帮助中心",
+      "pen": "Meta",
+      "ten": "Meta Business Help Center",
+      "url": "https://www.facebook.com/business/help",
+      "uz": "核对广告素材规格与投放规则",
+      "ue": "Checks ad creative specs and placement rules",
+      "tier": "B",
+      "sites": [
+        "formats"
+      ],
+      "kw": "广告,投放,信息流,ad,feed,placement,creative"
+    },
+    {
+      "id": "S90",
+      "pzh": "Google",
+      "tzh": "Google Ads 创意帮助",
+      "pen": "Google",
+      "ten": "Google Ads Help",
+      "url": "https://support.google.com/google-ads/answer/6167118",
+      "uz": "核对广告文案与素材政策",
+      "ue": "Checks ad copy and creative policy",
+      "tier": "B",
+      "sites": [
+        "formats"
+      ],
+      "kw": "广告,文案,投放,ad,copy,campaign"
+    },
+    {
+      "id": "S91",
+      "pzh": "TikTok",
+      "tzh": "TikTok Creative Codes",
+      "pen": "TikTok",
+      "ten": "TikTok Creative Codes",
+      "url": "https://www.tiktok.com/business/en/creative-codes",
+      "uz": "核对竖屏短视频创意规范",
+      "ue": "Checks vertical short-video creative conventions",
+      "tier": "B",
+      "sites": [
+        "formats",
+        "post"
+      ],
+      "kw": "竖屏,短视频,带货,tiktok,vertical,short"
+    },
+    {
+      "id": "S92",
+      "pzh": "Vimeo",
+      "tzh": "Vimeo Handbook",
+      "pen": "Vimeo",
+      "ten": "Vimeo Handbook",
+      "url": "https://vimeo.com/handbook",
+      "uz": "核对视频发布与压缩设置",
+      "ue": "Checks video publishing and compression settings",
+      "tier": "B",
+      "sites": [
+        "formats",
+        "post"
+      ],
+      "kw": "发布,压缩,上传,publish,compress,upload,vimeo"
+    },
+    {
+      "id": "S93",
+      "pzh": "Google",
+      "tzh": "Think with Google",
+      "pen": "Google",
+      "ten": "Think with Google",
+      "url": "https://business.google.com/insights/",
+      "uz": "核对消费者与视频观看公开洞察",
+      "ue": "Checks public video-viewing and consumer insights",
+      "tier": "B",
+      "sites": [
+        "formats"
+      ],
+      "kw": "受众,洞察,消费,insight,consumer,trend"
+    },
+    {
+      "id": "S94",
+      "pzh": "NPR",
+      "tzh": "NPR Training",
+      "pen": "NPR",
+      "ten": "NPR Training",
+      "url": "https://training.npr.org/",
+      "uz": "核对音频叙事与采访制作规范",
+      "ue": "Checks audio storytelling and interview practice",
+      "tier": "B",
+      "sites": [
+        "story",
+        "formats"
+      ],
+      "kw": "音频,播客,访谈,audio,podcast,interview,voice"
+    },
+    {
+      "id": "S95",
+      "pzh": "StoryCorps",
+      "tzh": "StoryCorps 故事档案",
+      "pen": "StoryCorps",
+      "ten": "StoryCorps",
+      "url": "https://storycorps.org/",
+      "uz": "核对口述史采访方法与档案伦理",
+      "ue": "Checks oral-history interview method and archive ethics",
+      "tier": "B",
+      "sites": [
+        "story",
+        "context"
+      ],
+      "kw": "口述,访谈,档案,oral,interview,story"
+    },
+    {
+      "id": "S96",
+      "pzh": "Sundance Institute",
+      "tzh": "Sundance Institute 项目",
+      "pen": "Sundance Institute",
+      "ten": "Sundance Institute",
+      "url": "https://www.sundance.org/",
+      "uz": "核对独立叙事开发与工作坊资源",
+      "ue": "Checks independent storytelling development resources",
+      "tier": "B",
+      "sites": [
+        "story",
+        "main"
+      ],
+      "kw": "故事,剧本,独立,story,script,indie"
+    },
+    {
+      "id": "S97",
+      "pzh": "No Film School",
+      "tzh": "No Film School 制作资料",
+      "pen": "No Film School",
+      "ten": "No Film School",
+      "url": "https://nofilmschool.com/",
+      "uz": "核对独立制作流程与器材经验文章",
+      "ue": "Checks indie production workflow and gear articles",
+      "tier": "B",
+      "sites": [
+        "main",
+        "tools",
+        "shoot"
+      ],
+      "kw": "拍摄,制作,器材,film,shoot,gear,production"
+    },
+    {
+      "id": "S98",
+      "pzh": "StudioBinder",
+      "tzh": "StudioBinder 影视制作博客",
+      "pen": "StudioBinder",
+      "ten": "StudioBinder Blog",
+      "url": "https://www.studiobinder.com/blog/",
+      "uz": "核对分镜、场记与制片流程术语",
+      "ue": "Checks storyboard, continuity and production terms",
+      "tier": "B",
+      "sites": [
+        "main",
+        "story",
+        "formats"
+      ],
+      "kw": "分镜,场记,制片,storyboard,shot list,call sheet,producing"
+    },
+    {
+      "id": "S99",
+      "pzh": "PremiumBeat",
+      "tzh": "PremiumBeat 博客",
+      "pen": "PremiumBeat",
+      "ten": "PremiumBeat Blog",
+      "url": "https://www.premiumbeat.com/blog/",
+      "uz": "核对剪辑与音乐授权实践文章",
+      "ue": "Checks editing and music licensing practice",
+      "tier": "B",
+      "sites": [
+        "post",
+        "formats"
+      ],
+      "kw": "剪辑,音乐,授权,edit,music,licens"
+    },
+    {
+      "id": "S100",
+      "pzh": "American Film Institute",
+      "tzh": "AFI 电影教育",
+      "pen": "American Film Institute",
+      "ten": "AFI",
+      "url": "https://www.afi.com/",
+      "uz": "核对电影教育项目与影片档案入口",
+      "ue": "Checks film education programs and archive entry",
+      "tier": "B",
+      "sites": [
+        "main"
+      ],
+      "kw": "短片,电影,项目,film,short,movie"
+    },
+    {
+      "id": "S101",
+      "pzh": "BFI",
+      "tzh": "BFI Film Academy",
+      "pen": "BFI",
+      "ten": "BFI Film Academy",
+      "url": "https://www.bfi.org.uk/get-funding-support/film-academy",
+      "uz": "核对青年影像项目与制作学习路径",
+      "ue": "Checks youth filmmaking programmes and pathways",
+      "tier": "B",
+      "sites": [
+        "main"
+      ],
+      "kw": "项目,团队,学习,project,team,learn"
+    },
+    {
+      "id": "S102",
+      "pzh": "Filmmaker Magazine",
+      "tzh": "Filmmaker Magazine",
+      "pen": "Filmmaker Magazine",
+      "ten": "Filmmaker Magazine",
+      "url": "https://filmmakermagazine.com/",
+      "uz": "核对独立制作与发行公开报道",
+      "ue": "Checks indie production and distribution reporting",
+      "tier": "B",
+      "sites": [
+        "main"
+      ],
+      "kw": "独立,发行,制作,indie,distribution,production"
+    },
+    {
+      "id": "S103",
+      "pzh": "IndieWire",
+      "tzh": "IndieWire",
+      "pen": "IndieWire",
+      "ten": "IndieWire",
+      "url": "https://www.indiewire.com/",
+      "uz": "核对影视行业与电影节公开报道",
+      "ue": "Checks film industry and festival reporting",
+      "tier": "B",
+      "sites": [
+        "main"
+      ],
+      "kw": "电影节,行业,发行,film,festival,industry"
+    },
+    {
+      "id": "S104",
+      "pzh": "美国电影艺术与科学学院",
+      "tzh": "Oscars 官网",
+      "pen": "Academy of Motion Picture Arts and Sciences",
+      "ten": "Oscars",
+      "url": "https://www.oscars.org/",
+      "uz": "核对学院规则与影片资料入口",
+      "ue": "Checks Academy rules and film archive entry",
+      "tier": "B",
+      "sites": [
+        "main"
+      ],
+      "kw": "短片,规则,电影,short,rule,film"
+    },
+    {
+      "id": "S105",
+      "pzh": "BAFTA",
+      "tzh": "BAFTA 官网",
+      "pen": "BAFTA",
+      "ten": "BAFTA",
+      "url": "https://www.bafta.org/",
+      "uz": "核对英国电影与电视教育项目",
+      "ue": "Checks UK film and TV education programmes",
+      "tier": "B",
+      "sites": [
+        "main"
+      ],
+      "kw": "英国,短片,项目,film,short,uk"
+    },
+    {
+      "id": "S106",
+      "pzh": "Frame.io",
+      "tzh": "Frame.io 博客",
+      "pen": "Frame.io",
+      "ten": "Frame.io Blog",
+      "url": "https://blog.frame.io/",
+      "uz": "核对后期协作与剪辑工作流文章",
+      "ue": "Checks post collaboration and editing workflow articles",
+      "tier": "B",
+      "sites": [
+        "post"
+      ],
+      "kw": "后期,协作,剪辑,post,collab,edit,review"
+    },
+    {
+      "id": "S107",
+      "pzh": "FFmpeg",
+      "tzh": "FFmpeg 文档",
+      "pen": "FFmpeg",
+      "ten": "FFmpeg Documentation",
+      "url": "https://ffmpeg.org/documentation.html",
+      "uz": "核对转码、封装与命令行参数",
+      "ue": "Checks transcoding, muxing and CLI options",
+      "tier": "A",
+      "sites": [
+        "post",
+        "tools"
+      ],
+      "kw": "转码,编码,封装,ffmpeg,codec,transcode,export"
+    },
+    {
+      "id": "S108",
+      "pzh": "Apple",
+      "tzh": "Apple ProRes 说明",
+      "pen": "Apple",
+      "ten": "About Apple ProRes",
+      "url": "https://support.apple.com/en-us/101963",
+      "uz": "核对 ProRes 编码家族与工作流",
+      "ue": "Checks ProRes codec family and workflow",
+      "tier": "A",
+      "sites": [
+        "post"
+      ],
+      "kw": "prores,编码,剪辑,codec,edit,export"
+    },
+    {
+      "id": "S109",
+      "pzh": "EBU",
+      "tzh": "EBU R128 响度建议",
+      "pen": "EBU",
+      "ten": "EBU R128 Loudness",
+      "url": "https://tech.ebu.ch/publications/r128",
+      "uz": "核对节目响度与真峰值目标",
+      "ue": "Checks programme loudness and true-peak targets",
+      "tier": "A",
+      "sites": [
+        "post",
+        "shoot"
+      ],
+      "kw": "响度,音频,分贝,loudness,audio,db,lufs"
+    },
+    {
+      "id": "S110",
+      "pzh": "ACESCentral",
+      "tzh": "ACES 文档",
+      "pen": "ACESCentral",
+      "ten": "ACES Documentation",
+      "url": "https://docs.acescentral.com/",
+      "uz": "核对 ACES 色彩流程与交付",
+      "ue": "Checks ACES colour pipeline and delivery",
+      "tier": "A",
+      "sites": [
+        "post"
+      ],
+      "kw": "色彩,调色,aces,color,colour,grade"
+    },
+    {
+      "id": "S111",
+      "pzh": "Blackmagic Design",
+      "tzh": "DaVinci Resolve 培训",
+      "pen": "Blackmagic Design",
+      "ten": "DaVinci Resolve Training",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/training",
+      "uz": "核对剪辑、调色与交付培训入口",
+      "ue": "Checks editing, grading and delivery training",
+      "tier": "B",
+      "sites": [
+        "post"
+      ],
+      "kw": "调色,剪辑,达芬奇,resolve,grade,edit"
+    },
+    {
+      "id": "S112",
+      "pzh": "OSHA",
+      "tzh": "用电安全",
+      "pen": "OSHA",
+      "ten": "Electrical Safety",
+      "url": "https://www.osha.gov/electrical",
+      "uz": "核对电气连接、接地与触电防护",
+      "ue": "Checks electrical connection, grounding and shock protection",
+      "tier": "A",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "电,接地,漏电,电源,power,electrical,ground,cable"
+    },
+    {
+      "id": "S113",
+      "pzh": "OSHA",
+      "tzh": "坠落防护",
+      "pen": "OSHA",
+      "ten": "Fall Protection",
+      "url": "https://www.osha.gov/fall-protection",
+      "uz": "核对高处作业与坠落防护要求",
+      "ue": "Checks work-at-height and fall protection",
+      "tier": "A",
+      "sites": [
+        "shoot"
+      ],
+      "kw": "高处,坠落,安全,height,fall,safety"
+    },
+    {
+      "id": "S114",
+      "pzh": "英国健康与安全执行局",
+      "tzh": "高处作业",
+      "pen": "HSE",
+      "ten": "Work at Height",
+      "url": "https://www.hse.gov.uk/work-at-height/",
+      "uz": "核对高处作业风险评估原则",
+      "ue": "Checks work-at-height risk assessment",
+      "tier": "A",
+      "sites": [
+        "shoot"
+      ],
+      "kw": "高处,梯,安全,height,ladder,safety"
+    },
+    {
+      "id": "S115",
+      "pzh": "美国联邦航空管理局",
+      "tzh": "无人机规则",
+      "pen": "FAA",
+      "ten": "Unmanned Aircraft Systems",
+      "url": "https://www.faa.gov/uas/",
+      "uz": "核对无人机注册与空域规则",
+      "ue": "Checks drone registration and airspace rules",
+      "tier": "A",
+      "sites": [
+        "shoot",
+        "context"
+      ],
+      "kw": "无人机,航拍,空域,drone,aerial,airspace,uav"
+    },
+    {
+      "id": "S116",
+      "pzh": "欧盟航空安全局",
+      "tzh": "EASA 无人机",
+      "pen": "EASA",
+      "ten": "Drones",
+      "url": "https://www.easa.europa.eu/en/domains/drones-air-mobility",
+      "uz": "核对欧盟无人机开放类别与飞行限制",
+      "ue": "Checks EU open-category drone limits",
+      "tier": "A",
+      "sites": [
+        "shoot",
+        "context"
+      ],
+      "kw": "无人机,欧盟,航拍,drone,easa,aerial"
+    },
+    {
+      "id": "S117",
+      "pzh": "英国民航局",
+      "tzh": "CAA 无人机规则",
+      "pen": "UK CAA",
+      "ten": "Drone Code",
+      "url": "https://www.caa.co.uk/drones/",
+      "uz": "核对英国无人机飞行与隐私边界",
+      "ue": "Checks UK drone flight and privacy limits",
+      "tier": "A",
+      "sites": [
+        "shoot",
+        "context"
+      ],
+      "kw": "无人机,航拍,drone,caa,aerial"
+    },
+    {
+      "id": "S118",
+      "pzh": "美国联邦通信委员会",
+      "tzh": "无线麦克风",
+      "pen": "FCC",
+      "ten": "Wireless Microphones",
+      "url": "https://www.fcc.gov/wireless-microphones",
+      "uz": "核对无线音频频谱与发射功率规则",
+      "ue": "Checks wireless audio spectrum and power rules",
+      "tier": "A",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "无线,麦克风,频率,wireless,microphone,spectrum,rf"
+    },
+    {
+      "id": "S119",
+      "pzh": "Shure",
+      "tzh": "Shure 用户指南",
+      "pen": "Shure",
+      "ten": "Shure User Guides",
+      "url": "https://pubs.shure.com/guide/",
+      "uz": "核对动圈、电容与无线话筒使用说明",
+      "ue": "Checks dynamic, condenser and wireless mic guides",
+      "tier": "A",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "麦克风,话筒,指向,mic,microphone,wireless,shotgun"
+    },
+    {
+      "id": "S120",
+      "pzh": "Sennheiser",
+      "tzh": "Sennheiser 支持",
+      "pen": "Sennheiser",
+      "ten": "Sennheiser Support",
+      "url": "https://www.sennheiser.com/en-us/service-support",
+      "uz": "核对耳机与话筒技术资料",
+      "ue": "Checks headphone and microphone technical support",
+      "tier": "B",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "耳机,话筒,监听,headphone,mic,monitor"
+    },
+    {
+      "id": "S121",
+      "pzh": "RØDE",
+      "tzh": "RØDE 支持",
+      "pen": "RØDE",
+      "ten": "RØDE Support",
+      "url": "https://www.rode.com/support",
+      "uz": "核对话筒设置、固件与使用说明",
+      "ue": "Checks microphone settings, firmware and guides",
+      "tier": "B",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "麦克风,话筒,rode,mic,microphone"
+    },
+    {
+      "id": "S122",
+      "pzh": "Zoom",
+      "tzh": "Zoom 支持",
+      "pen": "Zoom",
+      "ten": "Zoom Support",
+      "url": "https://zoomcorp.com/en/us/support/",
+      "uz": "核对录音机输入、增益与文件格式",
+      "ue": "Checks recorder inputs, gain and file formats",
+      "tier": "B",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "录音,录音机,增益,recorder,audio,gain"
+    },
+    {
+      "id": "S123",
+      "pzh": "DJI",
+      "tzh": "DJI 支持",
+      "pen": "DJI",
+      "ten": "DJI Support",
+      "url": "https://www.dji.com/support",
+      "uz": "核对无人机与手持稳定器说明",
+      "ue": "Checks drone and gimbal documentation",
+      "tier": "B",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "无人机,稳定器,云台,drone,gimbal,dji,aerial"
+    },
+    {
+      "id": "S124",
+      "pzh": "Aputure",
+      "tzh": "Aputure 说明书",
+      "pen": "Aputure",
+      "ten": "Aputure Manuals",
+      "url": "https://www.aputure.com/pages/manuals",
+      "uz": "核对 LED 灯具供电、调光与附件",
+      "ue": "Checks LED power, dimming and modifiers",
+      "tier": "B",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "灯,补光,柔光,led,light,softbox,cob,lighting"
+    },
+    {
+      "id": "S125",
+      "pzh": "Godox",
+      "tzh": "Godox 支持",
+      "pen": "Godox",
+      "ten": "Godox Support",
+      "url": "https://godox.com/support/",
+      "uz": "核对闪光灯与持续灯使用说明",
+      "ue": "Checks strobe and continuous light guides",
+      "tier": "B",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "闪光灯,灯,light,strobe,flash"
+    },
+    {
+      "id": "S126",
+      "pzh": "Rosco",
+      "tzh": "Rosco 滤镜与色纸",
+      "pen": "Rosco",
+      "ten": "Rosco",
+      "url": "https://www.rosco.com/",
+      "uz": "核对色温校正与灯光色纸产品资料",
+      "ue": "Checks colour-temperature and lighting gel data",
+      "tier": "B",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "色温,色纸,滤光,gel,color,colour,filter"
+    },
+    {
+      "id": "S127",
+      "pzh": "Tiffen",
+      "tzh": "Tiffen 滤镜",
+      "pen": "Tiffen",
+      "ten": "Tiffen",
+      "url": "https://www.tiffen.com/",
+      "uz": "核对摄影滤镜种类与系数说明",
+      "ue": "Checks photographic filter types and factors",
+      "tier": "B",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "滤镜,nd,偏振,filter,nd,polarizer"
+    },
+    {
+      "id": "S128",
+      "pzh": "LEE Filters",
+      "tzh": "LEE Filters",
+      "pen": "LEE Filters",
+      "ten": "LEE Filters",
+      "url": "https://www.leefilters.com/",
+      "uz": "核对摄影滤镜与照明色纸资料",
+      "ue": "Checks photographic and lighting filter data",
+      "tier": "B",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "滤镜,色纸,filter,gel,nd"
+    },
+    {
+      "id": "S129",
+      "pzh": "Manfrotto",
+      "tzh": "Manfrotto 支持",
+      "pen": "Manfrotto",
+      "ten": "Manfrotto Support",
+      "url": "https://www.manfrotto.com/global/support/",
+      "uz": "核对三脚架、云台与承重说明",
+      "ue": "Checks tripod, head and payload guidance",
+      "tier": "B",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "三脚架,云台,支撑,tripod,head,stand"
+    },
+    {
+      "id": "S130",
+      "pzh": "SmallRig",
+      "tzh": "SmallRig 支持",
+      "pen": "SmallRig",
+      "ten": "SmallRig Support",
+      "url": "https://www.smallrig.com/support",
+      "uz": "核对套件、快装与承重配件说明",
+      "ue": "Checks rigs, quick release and support accessories",
+      "tier": "B",
+      "sites": [
+        "shoot",
+        "tools"
+      ],
+      "kw": "套件,兔笼,配件,rig,cage,accessory"
+    },
+    {
+      "id": "S131",
+      "pzh": "B&H",
+      "tzh": "B&H Explora",
+      "pen": "B&H",
+      "ten": "B&H Explora",
+      "url": "https://www.bhphotovideo.com/explora",
+      "uz": "核对摄影器材选购与技术入门文章",
+      "ue": "Checks gear buying and technical primers",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "shoot"
+      ],
+      "kw": "器材,选购,相机,gear,camera,lens,kit"
+    },
+    {
+      "id": "S132",
+      "pzh": "Adorama",
+      "tzh": "Adorama Learning Center",
+      "pen": "Adorama",
+      "ten": "Adorama Learning Center",
+      "url": "https://www.adorama.com/alc/",
+      "uz": "核对摄影摄像教学与器材文章",
+      "ue": "Checks photo and video learning articles",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "shoot"
+      ],
+      "kw": "器材,摄影,相机,gear,camera,photo,video"
+    },
+    {
+      "id": "S133",
+      "pzh": "Kodak",
+      "tzh": "Kodak 运动影像教育",
+      "pen": "Kodak",
+      "ten": "Kodak Motion Education",
+      "url": "https://www.kodak.com/en/motion/page/education",
+      "uz": "核对胶片规格、曝光与扫描资料",
+      "ue": "Checks film stock, exposure and scanning resources",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "context"
+      ],
+      "kw": "胶片,曝光,电影,film,kodak,exposure"
+    },
+    {
+      "id": "S134",
+      "pzh": "Fujifilm",
+      "tzh": "Fujifilm X 支持",
+      "pen": "Fujifilm",
+      "ten": "Fujifilm X Support",
+      "url": "https://fujifilm-x.com/en-us/support/",
+      "uz": "核对相机说明书与固件下载",
+      "ue": "Checks camera manuals and firmware downloads",
+      "tier": "B",
+      "sites": [
+        "tools"
+      ],
+      "kw": "相机,镜头,fuji,fujifilm,camera,lens"
+    },
+    {
+      "id": "S135",
+      "pzh": "Panasonic",
+      "tzh": "Lumix 支持",
+      "pen": "Panasonic",
+      "ten": "Lumix Support",
+      "url": "https://www.panasonic.com/global/consumer/lumix/support.html",
+      "uz": "核对机身说明书与录制规格",
+      "ue": "Checks camera manuals and recording specs",
+      "tier": "B",
+      "sites": [
+        "tools"
+      ],
+      "kw": "相机,录制,lumix,panasonic,camera"
+    },
+    {
+      "id": "S136",
+      "pzh": "Atomos",
+      "tzh": "Atomos 支持",
+      "pen": "Atomos",
+      "ten": "Atomos Support",
+      "url": "https://www.atomos.com/support/",
+      "uz": "核对监视记录仪与时间码说明",
+      "ue": "Checks monitor-recorders and timecode guides",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "shoot"
+      ],
+      "kw": "监视器,记录仪,monitor,recorder,timecode,atomos"
+    },
+    {
+      "id": "S137",
+      "pzh": "SmallHD",
+      "tzh": "SmallHD 支持",
+      "pen": "SmallHD",
+      "ten": "SmallHD Support",
+      "url": "https://smallhd.com/pages/support",
+      "uz": "核对现场监视器设置与供电",
+      "ue": "Checks on-set monitor setup and power",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "shoot"
+      ],
+      "kw": "监视器,monitor,smallhd"
+    },
+    {
+      "id": "S138",
+      "pzh": "Teradek",
+      "tzh": "Teradek 支持",
+      "pen": "Teradek",
+      "ten": "Teradek Support",
+      "url": "https://teradek.com/pages/support",
+      "uz": "核对无线图传与延迟说明",
+      "ue": "Checks wireless video transmitters and latency",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "shoot"
+      ],
+      "kw": "图传,无线,延迟,transmit,wireless,latency"
+    },
+    {
+      "id": "S139",
+      "pzh": "Sound Devices",
+      "tzh": "Sound Devices 支持",
+      "pen": "Sound Devices",
+      "ten": "Sound Devices Support",
+      "url": "https://www.sounddevices.com/support/",
+      "uz": "核对录音机、时码与输入设置",
+      "ue": "Checks recorders, timecode and input settings",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "shoot"
+      ],
+      "kw": "录音,时码,输入,recorder,timecode,audio"
+    },
+    {
+      "id": "S140",
+      "pzh": "Tentacle Sync",
+      "tzh": "Tentacle Sync 支持",
+      "pen": "Tentacle Sync",
+      "ten": "Tentacle Sync Support",
+      "url": "https://tentaclesync.com/support",
+      "uz": "核对时码同步与蓝牙设置说明",
+      "ue": "Checks timecode sync and Bluetooth setup",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "shoot"
+      ],
+      "kw": "时码,同步,timecode,sync"
+    },
+    {
+      "id": "S141",
+      "pzh": "Cooke Optics",
+      "tzh": "Cooke 镜头",
+      "pen": "Cooke Optics",
+      "ten": "Cooke Optics",
+      "url": "https://cookeoptics.com/",
+      "uz": "核对电影定焦镜头系列与参数入口",
+      "ue": "Checks cine prime lens series and specs",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "shoot"
+      ],
+      "kw": "镜头,定焦,lens,prime,cooke"
+    },
+    {
+      "id": "S142",
+      "pzh": "ZEISS",
+      "tzh": "ZEISS 电影镜头",
+      "pen": "ZEISS",
+      "ten": "ZEISS Cine Lenses",
+      "url": "https://www.zeiss.com/cine/en/home.html",
+      "uz": "核对电影镜头像场、卡口与规格",
+      "ue": "Checks cine lens coverage, mounts and specs",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "shoot"
+      ],
+      "kw": "镜头,卡口,像场,lens,mount,zeiss"
+    },
+    {
+      "id": "S143",
+      "pzh": "Sigma",
+      "tzh": "Sigma 电影镜头",
+      "pen": "Sigma",
+      "ten": "Sigma Cine Lenses",
+      "url": "https://www.sigma-global.com/en/cine-lenses/",
+      "uz": "核对电影镜头焦段与卡口选项",
+      "ue": "Checks cine lens focal lengths and mount options",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "shoot"
+      ],
+      "kw": "镜头,焦段,lens,sigma,prime"
+    },
+    {
+      "id": "S144",
+      "pzh": "Tilta",
+      "tzh": "Tilta 支持",
+      "pen": "Tilta",
+      "ten": "Tilta Support",
+      "url": "https://tilta.com/support/",
+      "uz": "核对套件、供电与承重配件说明",
+      "ue": "Checks rigs, power and support accessories",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "shoot"
+      ],
+      "kw": "套件,供电,配件,rig,power,kit"
+    },
+    {
+      "id": "S145",
+      "pzh": "Accsoon",
+      "tzh": "Accsoon 支持",
+      "pen": "Accsoon",
+      "ten": "Accsoon Support",
+      "url": "https://accsoon.com/support/",
+      "uz": "核对无线图传与手机监看设置",
+      "ue": "Checks wireless video and phone monitoring setup",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "shoot"
+      ],
+      "kw": "图传,监看,wireless,monitor,accsoon"
+    },
+    {
+      "id": "S146",
+      "pzh": "MIT Classics",
+      "tzh": "亚里士多德《诗学》",
+      "pen": "MIT Classics",
+      "ten": "Aristotle Poetics",
+      "url": "https://classics.mit.edu/Aristotle/poetics.html",
+      "uz": "核对情节、结构与模仿的古典论述",
+      "ue": "Checks classical discussion of plot, structure and imitation",
+      "tier": "B",
+      "sites": [
+        "story"
+      ],
+      "kw": "故事,结构,情节,story,plot,structure"
+    },
+    {
+      "id": "S147",
+      "pzh": "Writer's Guild Foundation",
+      "tzh": "编剧工会基金会",
+      "pen": "Writer's Guild Foundation",
+      "ten": "Writer's Guild Foundation",
+      "url": "https://www.wgfoundation.org/",
+      "uz": "核对编剧教育与访谈档案入口",
+      "ue": "Checks screenwriting education and interview archive",
+      "tier": "B",
+      "sites": [
+        "story"
+      ],
+      "kw": "剧本,编剧,script,screenplay,writer"
+    },
+    {
+      "id": "S148",
+      "pzh": "Film Independent",
+      "tzh": "Film Independent",
+      "pen": "Film Independent",
+      "ten": "Film Independent",
+      "url": "https://www.filmindependent.org/",
+      "uz": "核对独立电影人项目与资源入口",
+      "ue": "Checks independent filmmaker programmes and resources",
+      "tier": "B",
+      "sites": [
+        "story",
+        "main"
+      ],
+      "kw": "独立,项目,编剧,indie,project,filmmaker"
+    },
+    {
+      "id": "S149",
+      "pzh": "Austin Film Festival",
+      "tzh": "Austin Film Festival",
+      "pen": "Austin Film Festival",
+      "ten": "Austin Film Festival",
+      "url": "https://austinfilmfestival.com/",
+      "uz": "核对剧本竞赛与编剧会议公开信息",
+      "ue": "Checks screenplay competition and conference info",
+      "tier": "B",
+      "sites": [
+        "story"
+      ],
+      "kw": "剧本,竞赛,编剧,script,screenplay,contest"
+    },
+    {
+      "id": "S150",
+      "pzh": "The Black List",
+      "tzh": "The Black List",
+      "pen": "The Black List",
+      "ten": "The Black List",
+      "url": "https://blcklst.com/",
+      "uz": "核对剧本评估与行业对接入口",
+      "ue": "Checks screenplay evaluation and industry access",
+      "tier": "B",
+      "sites": [
+        "story",
+        "main"
+      ],
+      "kw": "剧本,评估,script,screenplay,evaluation"
+    },
+    {
+      "id": "S151",
+      "pzh": "BBC Academy",
+      "tzh": "BBC Academy",
+      "pen": "BBC Academy",
+      "ten": "BBC Academy",
+      "url": "https://www.bbc.co.uk/academy/en",
+      "uz": "核对广播电视制作与编辑培训资源",
+      "ue": "Checks broadcast production and editorial training",
+      "tier": "B",
+      "sites": [
+        "story",
+        "shoot",
+        "context"
+      ],
+      "kw": "采访,拍摄,编辑,interview,shoot,editorial,broadcast"
+    },
+    {
+      "id": "S152",
+      "pzh": "International Documentary Association",
+      "tzh": "IDA 纪录片协会",
+      "pen": "International Documentary Association",
+      "ten": "IDA",
+      "url": "https://www.documentary.org/",
+      "uz": "核对纪录片伦理、制作与发行资源",
+      "ue": "Checks documentary ethics, production and distribution",
+      "tier": "B",
+      "sites": [
+        "story",
+        "context",
+        "main"
+      ],
+      "kw": "纪录片,伦理,访谈,documentary,ethics,doc"
+    },
+    {
+      "id": "S153",
+      "pzh": "Documentary Educational Resources",
+      "tzh": "DER 纪录片档案",
+      "pen": "Documentary Educational Resources",
+      "ten": "DER",
+      "url": "https://der.org/",
+      "uz": "核对民族志与纪录影像档案入口",
+      "ue": "Checks ethnographic and documentary film archive",
+      "tier": "B",
+      "sites": [
+        "context",
+        "story"
+      ],
+      "kw": "纪录片,档案,历史,documentary,archive,history"
+    },
+    {
+      "id": "S154",
+      "pzh": "Videomaker",
+      "tzh": "Videomaker",
+      "pen": "Videomaker",
+      "ten": "Videomaker",
+      "url": "https://www.videomaker.com/",
+      "uz": "核对视频制作与器材教学文章",
+      "ue": "Checks video production and gear tutorials",
+      "tier": "B",
+      "sites": [
+        "tools",
+        "post",
+        "shoot"
+      ],
+      "kw": "视频,制作,器材,video,gear,edit,tutorial"
+    }
+  ],
+  "assignments": {
+    "main.playbook.spine-sales-60s": [
+      "S97",
+      "S100",
+      "S102"
+    ],
+    "main.playbook.spine-interview-5m": [
+      "S102",
+      "S148",
+      "S97"
+    ],
+    "main.playbook.spine-talk-60s": [
+      "S97",
+      "S102",
+      "S104"
+    ],
+    "main.playbook.spine-vlog-3m": [
+      "S97",
+      "S102",
+      "S98"
+    ],
+    "main.playbook.spine-event-90s": [
+      "S97",
+      "S102",
+      "S152"
+    ],
+    "main.playbook.spine-phone-75s": [
+      "S104",
+      "S97",
+      "S98"
+    ],
+    "main.playbook.spine-course-5m": [
+      "S102",
+      "S148",
+      "S96"
+    ],
+    "main.playbook.spine-product-15s": [
+      "S98",
+      "S101",
+      "S102"
+    ],
+    "formats.interview.interview-breakdown": [
+      "S99",
+      "S94",
+      "S98",
+      "S87"
+    ],
+    "tools.capability.scope-monitor": [
+      "S127",
+      "S112",
+      "S120",
+      "S119"
+    ],
+    "main.case.case-corporate-composite": [
+      "S102",
+      "S148",
+      "S96"
+    ],
+    "main.case.case-vertical-series-composite": [
+      "S100",
+      "S105",
+      "S97"
+    ],
+    "main.case.case-interview-composite": [
+      "S152",
+      "S148",
+      "S100"
+    ],
+    "formats.short-drama.short-drama-breakdown": [
+      "S99",
+      "S98",
+      "S88",
+      "S92"
+    ],
+    "main.case.case-short-drama-composite": [
+      "S100",
+      "S105",
+      "S101"
+    ],
+    "main.case.case-sports-composite": [
+      "S100",
+      "S105",
+      "S148"
+    ],
+    "main.case.case-music-performance-composite": [
+      "S148",
+      "S100",
+      "S101"
+    ],
+    "post.color.color": [
+      "S110",
+      "S106",
+      "S111"
+    ],
+    "main.path.path-producing": [
+      "S97",
+      "S98",
+      "S100"
+    ],
+    "main.case.case-event-composite": [
+      "S148",
+      "S100",
+      "S101"
+    ],
+    "main.case.case-experimental": [
+      "S100",
+      "S101",
+      "S104"
+    ],
+    "main.case.case-food-composite": [
+      "S102",
+      "S148",
+      "S97"
+    ],
+    "tools.producing.casting": [
+      "S127",
+      "S128",
+      "S135",
+      "S121"
+    ],
+    "main.path.path-post": [
+      "S100",
+      "S101",
+      "S105"
+    ],
+    "main.case.case-documentary-composite": [
+      "S152",
+      "S100",
+      "S105"
+    ],
+    "story.screenplay.short-drama-script": [
+      "S96",
+      "S146",
+      "S147",
+      "S70"
+    ],
+    "post.sound.room-tone": [
+      "S106",
+      "S99"
+    ],
+    "tools.calculator.storage-calculator": [
+      "S127",
+      "S135",
+      "S128",
+      "S126"
+    ],
+    "tools.producing.budget-contingency": [
+      "S127",
+      "S128",
+      "S139",
+      "S130"
+    ],
+    "context.law.insurance-equipment": [
+      "S81",
+      "S74",
+      "S79",
+      "S75"
+    ],
+    "tools.guide.buy-monitor-hdr": [
+      "S127",
+      "S136",
+      "S137",
+      "S133"
+    ],
+    "story.directing.notes-to-actor": [
+      "S146",
+      "S95",
+      "S96",
+      "S83"
+    ],
+    "tools.calculator.bitrate-calculator": [
+      "S107",
+      "S127",
+      "S128",
+      "S140"
+    ],
+    "post.editing.mix-dialogue": [
+      "S106",
+      "S109",
+      "S88"
+    ],
+    "shoot.camera.lens-distance": [
+      "S127",
+      "S141",
+      "S142",
+      "S115"
+    ],
+    "shoot.production.slate-continuity": [
+      "S127",
+      "S151",
+      "S97",
+      "S116"
+    ],
+    "post.editing.cutting-points": [
+      "S106",
+      "S99",
+      "S108"
+    ],
+    "tools.calculator.budget-calculator": [
+      "S127",
+      "S132",
+      "S97",
+      "S144"
+    ],
+    "tools.calculator.aspect-calculator": [
+      "S127",
+      "S135",
+      "S128"
+    ],
+    "shoot.camera.shot-size": [
+      "S127",
+      "S132",
+      "S113",
+      "S117"
+    ],
+    "tools.calculator.nd-calculator": [
+      "S127",
+      "S128",
+      "S124"
+    ],
+    "story.directing.directing-nonactors": [
+      "S146",
+      "S151",
+      "S95",
+      "S149"
+    ],
+    "main.method.method-no-light": [
+      "S100",
+      "S101",
+      "S105"
+    ],
+    "shoot.camera.camera-move": [
+      "S113",
+      "S114",
+      "S127"
+    ],
+    "context.viewing.screen-size": [
+      "S74",
+      "S78",
+      "S79",
+      "S76"
+    ],
+    "main.path.path-career": [
+      "S97",
+      "S96"
+    ],
+    "main.path.path-live-film": [
+      "S97",
+      "S100",
+      "S104"
+    ],
+    "tools.producing.stripboard": [
+      "S127",
+      "S124",
+      "S125"
+    ],
+    "post.editing.transitions": [
+      "S106",
+      "S108",
+      "S111"
+    ],
+    "post.vfx.vfx-composite": [
+      "S73",
+      "S106",
+      "S110"
+    ],
+    "tools.calculator.dof-calculator": [
+      "S127",
+      "S134",
+      "S128"
+    ],
+    "tools.calculator.subtitle-cps": [
+      "S127",
+      "S128",
+      "S139"
+    ],
+    "main.method.method-one-location": [
+      "S96",
+      "S97"
+    ],
+    "main.case.case-brand-product-composite": [
+      "S97",
+      "S100",
+      "S103"
+    ],
+    "main.method.method-first-client": [
+      "S100",
+      "S102",
+      "S104"
+    ],
+    "formats.short-drama.short-drama-template": [
+      "S89",
+      "S90",
+      "S91",
+      "S93"
+    ],
+    "formats.product-ad.product-ad-template": [
+      "S89",
+      "S90"
+    ],
+    "tools.capability.ssd-raid": [
+      "S127",
+      "S128",
+      "S129"
+    ],
+    "main.method.method-crew-conflict": [
+      "S98",
+      "S96"
+    ],
+    "main.method.method-budget-overrun": [
+      "S97",
+      "S100",
+      "S101"
+    ],
+    "main.method.method-flat-image": [
+      "S97",
+      "S96"
+    ],
+    "shoot.production.scene-space": [
+      "S113",
+      "S114",
+      "S127"
+    ],
+    "main.method.method-title-boring": [
+      "S96",
+      "S97"
+    ],
+    "main.method.method-audio-hiss": [
+      "S96",
+      "S97"
+    ],
+    "main.method.method-transition-jarring": [
+      "S96",
+      "S97"
+    ],
+    "main.path.path-distribution": [
+      "S102",
+      "S96"
+    ],
+    "main.method.method-too-long": [
+      "S100",
+      "S104"
+    ],
+    "main.method.method-ending-weak": [
+      "S96",
+      "S97"
+    ],
+    "formats.wedding.wedding-template": [
+      "S89",
+      "S90",
+      "S99"
+    ],
+    "tools.capability.ai-audio-tool": [
+      "S139",
+      "S122",
+      "S127"
+    ],
+    "main.method.method-overexposed": [
+      "S96",
+      "S97"
+    ],
+    "main.path.path-story": [
+      "S96",
+      "S148",
+      "S98"
+    ],
+    "tools.capability.animation-software": [
+      "S127",
+      "S124",
+      "S125"
+    ],
+    "main.method.method-continuity-break": [
+      "S96",
+      "S150"
+    ],
+    "main.method.method-pacing-flat": [
+      "S96",
+      "S97"
+    ],
+    "main.method.method-first-idea": [
+      "S97",
+      "S96"
+    ],
+    "main.method.method-dark-footage": [
+      "S100",
+      "S104"
+    ],
+    "main.method.method-no-coverage": [
+      "S100",
+      "S104",
+      "S150"
+    ],
+    "shoot.lighting.ratio": [
+      "S124",
+      "S127",
+      "S112"
+    ],
+    "main.method.method-axis-jump": [
+      "S96",
+      "S97"
+    ],
+    "formats.interview.interview-template": [
+      "S94",
+      "S89",
+      "S90"
+    ],
+    "tools.producing.location-scout": [
+      "S127",
+      "S139",
+      "S97"
+    ],
+    "main.method.method-actor-stiff": [
+      "S100",
+      "S104"
+    ],
+    "main.method.method-ai-rights": [
+      "S97",
+      "S96"
+    ],
+    "main.case.case-news": [
+      "S100",
+      "S101",
+      "S105"
+    ],
+    "formats.event.event-template": [
+      "S89",
+      "S90",
+      "S99"
+    ],
+    "tools.capability.davinci-node": [
+      "S124",
+      "S127",
+      "S125"
+    ],
+    "main.case.case-music-video": [
+      "S100",
+      "S101",
+      "S105"
+    ],
+    "main.case.case-vlog": [
+      "S100",
+      "S101",
+      "S105"
+    ],
+    "main.method.method-ai-consistency": [
+      "S98",
+      "S96"
+    ],
+    "main.method.method-color-cast": [
+      "S100",
+      "S101",
+      "S105"
+    ],
+    "main.method.method-music-over": [
+      "S100",
+      "S104",
+      "S152"
+    ],
+    "tools.capability.wireless-video": [
+      "S138",
+      "S145",
+      "S118"
+    ],
+    "tools.calculators.fov": [
+      "S127",
+      "S134",
+      "S123"
+    ],
+    "tools.capability.led-panel": [
+      "S124",
+      "S134",
+      "S127"
+    ],
+    "tools.capability.cob-light": [
+      "S124",
+      "S125",
+      "S127"
+    ],
+    "main.case.case-wedding": [
+      "S100",
+      "S101",
+      "S105"
+    ],
+    "shoot.camera.interval-shooting": [
+      "S127",
+      "S132",
+      "S151"
+    ],
+    "post.vfx.keying": [
+      "S106",
+      "S110",
+      "S111"
+    ],
+    "tools.capability.anamorphic": [
+      "S127",
+      "S142",
+      "S123"
+    ],
+    "tools.capability.ai-video-tool": [
+      "S127",
+      "S154",
+      "S128"
+    ],
+    "main.method.method-line-flat": [
+      "S100",
+      "S104"
+    ],
+    "main.method.method-ai-uncanny": [
+      "S98",
+      "S96"
+    ],
+    "tools.capability.timecode": [
+      "S132",
+      "S139",
+      "S122"
+    ],
+    "main.method.method-thumbnail-weak": [
+      "S96",
+      "S97"
+    ],
+    "tools.capability.speedbooster": [
+      "S142",
+      "S143",
+      "S127"
+    ],
+    "tools.capability.softbox": [
+      "S124",
+      "S127",
+      "S125"
+    ],
+    "tools.capability.cfexpress": [
+      "S134",
+      "S127",
+      "S131"
+    ],
+    "tools.capability.headphone-monitor": [
+      "S120",
+      "S127",
+      "S112"
+    ],
+    "main.method.method-platform-reject": [
+      "S104",
+      "S96"
+    ],
+    "main.method.method-phone-only": [
+      "S100",
+      "S102",
+      "S104"
+    ],
+    "tools.capability.lto-archive": [
+      "S127",
+      "S118",
+      "S128"
+    ],
+    "tools.capability.field-recorder": [
+      "S122",
+      "S139",
+      "S112"
+    ]
+  }
+}

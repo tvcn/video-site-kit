@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T12:26:37.231Z",
+  "checked_at": "2026-12-16T12:45:29.821Z",
   "out_dir": "out",
   "budget": {
     "schema_version": 1,
@@ -67,8 +67,8 @@
       ]
     },
     "context": {
-      "bytes": 49548,
-      "gzip": 10302,
+      "bytes": 49482,
+      "gzip": 10281,
       "files": [
         "context/assets/article.css",
         "context/assets/reading.css",

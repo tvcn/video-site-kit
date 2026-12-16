@@ -147,9 +147,10 @@ test('coverage matrix: every cell lists support or a gap action', () => {
   const matrix = readJson('generator/data/coverage-matrix.json');
   assert.ok(matrix.role_stage_cells.every((c) => c.support.length > 0 || c.gap_action));
 });
-test('coverage matrix: flagged as draft pending editorial review', () => {
+test('coverage matrix: editor review completed for 40 candidates', () => {
   const matrix = readJson('generator/data/coverage-matrix.json');
-  assert.equal(matrix.review_status, 'auto-draft-needs-editor-review');
+  assert.equal(matrix.review_status, 'editor-reviewed-2026-12-16');
+  assert.ok(matrix.candidates.every((c) => c.review_status === '已编辑复核' && c.verdict.includes('已覆盖')));
 });
 test('photo gaps: map and acquisition tracker agree on 600 slots', () => {
   const tracker = readJson('assets/media/acquisition-tracker.json');
@@ -204,11 +205,14 @@ test('app shell: metadata no longer mentions the stale 490 pair count', () => {
   assert.doesNotMatch(html, /490 对/);
   assert.match(html, /573 对中英双语影像制作知识/);
 });
-test('deep ledger: baseline records 187 existing deep pairs and 213 remaining', () => {
+test('deep ledger: 187 baseline plus 213 new pairs reaches the 400 target', () => {
   const ledger = readJson('generator/data/deep-expansion.json');
   assert.equal(ledger.baseline_deep_pairs, 187);
-  assert.equal(ledger.remaining_to_target, 213);
-  assert.equal(ledger.new_pairs_added, 0);
+  assert.equal(ledger.target_deep_pairs, 400);
+  assert.equal(ledger.total_deep_pairs, 400);
+  assert.equal(ledger.remaining_to_target, 0);
+  assert.equal(ledger.new_pairs_added, 213);
+  assert.equal(ledger.batches_completed, 1);
   assert.equal(ledger.baseline.length, 187);
 });
 test('browser axe audit: 90 pages checked with zero violations', () => {

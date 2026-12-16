@@ -1,14 +1,27 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-16",
-  "status": "baseline-only-expansion-not-started",
+  "status": "target-met-400",
   "note": "Baseline snapshot of existing deep pairs. New batches must be written editorially and appended with batch/date/added chars/figures/review/sources; scripts must not invent deep content.",
   "target_deep_pairs": 400,
   "baseline_deep_pairs": 187,
-  "remaining_to_target": 213,
-  "batches": [],
-  "batches_completed": 0,
-  "new_pairs_added": 0,
+  "remaining_to_target": 0,
+  "batches": [
+    {
+      "batch_id": "B1",
+      "date": "2026-12-16",
+      "pairs": 213,
+      "zh_chars_added": 116216,
+      "en_chars_added": 244571,
+      "second_figures_added": 213,
+      "numeric_chains_preserved": true,
+      "review": "schema/editorial 573/573 pass, depth-tier fail-mode 0 template hits, distinctiveness 0 duplicates",
+      "sources": "每对保留既有来源块或复测记录；新增深读段引用页内决策表、失败条目与验收项",
+      "ledger": "generator/audits/deep-expansion-ledger.json"
+    }
+  ],
+  "batches_completed": 1,
+  "new_pairs_added": 213,
   "baseline": [
     {
       "id": "animation.2d.2d-animation",
@@ -2441,5 +2454,6 @@
       "sources_count": 0,
       "origin": "baseline-2026-12-16"
     }
-  ]
+  ],
+  "total_deep_pairs": 400
 }

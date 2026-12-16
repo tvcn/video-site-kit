@@ -1,16 +1,16 @@
 {
   "audited_at": "2026-12-16",
   "pairs": 573,
-  "average_score": 23.52,
+  "average_score": 23.71,
   "pass_threshold": 22,
   "pass_ge_22": 573,
   "pass_rate": 1.0,
-  "perfect_24": 327,
-  "perfect_rate": 0.5707,
+  "perfect_24": 417,
+  "perfect_rate": 0.7277,
   "score_distribution": {
-    "22": 30,
-    "23": 216,
-    "24": 327
+    "22": 9,
+    "23": 147,
+    "24": 417
   },
   "criteria_zero_counts": {
     "P1": 0,
@@ -32,13 +32,13 @@
     "P11": 572,
     "P12": 573,
     "P2": 565,
-    "P3": 336,
+    "P3": 449,
     "P4": 556,
     "P5": 572,
     "P6": 573,
     "P7": 573,
     "P8": 573,
-    "P9": 564
+    "P9": 562
   },
   "by_site": {
     "animation": {
@@ -48,54 +48,54 @@
     },
     "context": {
       "pairs": 58,
-      "avg": 23.76,
+      "avg": 23.79,
       "pass_ge_22": 58
     },
     "formats": {
       "pairs": 72,
-      "avg": 23.67,
+      "avg": 23.76,
       "pass_ge_22": 72
     },
     "main": {
       "pairs": 88,
-      "avg": 22.83,
+      "avg": 23.48,
       "pass_ge_22": 88
     },
     "post": {
       "pairs": 59,
-      "avg": 23.76,
+      "avg": 23.88,
       "pass_ge_22": 59
     },
     "shoot": {
       "pairs": 55,
-      "avg": 23.78,
+      "avg": 23.91,
       "pass_ge_22": 55
     },
     "story": {
       "pairs": 56,
-      "avg": 23.64,
+      "avg": 23.7,
       "pass_ge_22": 56
     },
     "tools": {
       "pairs": 130,
-      "avg": 23.43,
+      "avg": 23.65,
       "pass_ge_22": 130
     }
   },
   "by_type": {
     "article": {
       "pairs": 368,
-      "avg": 23.79,
+      "avg": 23.87,
       "pass_ge_22": 368
     },
     "calculator": {
       "pairs": 8,
-      "avg": 22.88,
+      "avg": 23.88,
       "pass_ge_22": 8
     },
     "case": {
       "pairs": 30,
-      "avg": 22.6,
+      "avg": 23.1,
       "pass_ge_22": 30
     },
     "history": {
@@ -110,22 +110,22 @@
     },
     "path": {
       "pairs": 15,
-      "avg": 22.53,
+      "avg": 22.93,
       "pass_ge_22": 15
     },
     "playbook": {
       "pairs": 8,
-      "avg": 23.0,
+      "avg": 24.0,
       "pass_ge_22": 8
     },
     "template": {
       "pairs": 48,
-      "avg": 23.06,
+      "avg": 23.65,
       "pass_ge_22": 48
     },
     "tool": {
       "pairs": 56,
-      "avg": 22.91,
+      "avg": 23.21,
       "pass_ge_22": 56
     }
   },

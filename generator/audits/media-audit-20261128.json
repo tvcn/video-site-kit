@@ -1,14 +1,14 @@
 {
   "audited_at": "2026-12-16",
-  "registry_assets": 1135,
+  "registry_assets": 1327,
   "kind_counts": {
     "ai-illustration": 62,
-    "original-diagram": 1072,
+    "original-diagram": 1264,
     "stock-photo": 1
   },
   "license_distribution": {
     "CC-BY-SA-3.0": 1,
-    "CC-BY-SA-4.0": 1134
+    "CC-BY-SA-4.0": 1326
   },
   "photo_source_distribution": {
     "Wikimedia Foundation": 1
@@ -17,12 +17,12 @@
     "shoot": 1
   },
   "derived_file_references": 251,
-  "registered_figures": 1702,
-  "rendered_figures": 1702,
-  "rendered_image_refs": 7634,
+  "registered_figures": 2086,
+  "rendered_figures": 2086,
+  "rendered_image_refs": 8018,
   "jsonld_images": 2732,
   "unregistered_rendered_images": 0,
-  "referenced_media_ids": 738,
+  "referenced_media_ids": 930,
   "errors": [],
   "warnings": [
     "ai-cover-ai-look: registered but not referenced",

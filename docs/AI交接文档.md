@@ -5,13 +5,12 @@
 
 ## 2026-12-16 先读这一段
 
-- 本地已完成：W1-1/W1-4、**W3-2（5 条双语项目主干）**、**W3-3/4/5/6（新增 55 对至 573 对，路径 15、案例 30、记录模板 1,200 个）**、**W4-2（573/573 出版级 ≥22 分）**、**W4-4（六要素 100%、954/954）**、**W4-6（160 术语 + 573 英文页零残留 + 60 对抽样全过）**、**W2-5（CSS 后处理清理 + 术语页 18 页拆分）**、W5-1/W5-2/W5-3/W5-5/W5-7（部分达标）/W5-8、W6-1/W6-2、W7-2，以及 W1-5/W1-6/W2-1~3/W2-6/W7-1 的工程部分；全部接入 `node generator/build-all.mjs`。`sync-static-bodies.py` 已支持缺缓存条目自动建壳，并按 site/type/difficulty/stage 生成站点标签与面包屑；新增 Markdown 不改 JSON 即可构建；14.2 MB 缓存仍保留。
-- 构建命令（本机依赖位于 `C:\Users\chenhua\tvcn-pydeps`）：
-  `$env:PATH="C:\Python314;\Program Files\nodejs;$env:PATH"; $env:PYTHONPATH="C:\Users\chenhua\tvcn-pydeps"; node generator\build-all.mjs`
-- 当前实测：EXIT=0，**9080 文件 / 111.3 MB**，108.5s；gates **12 pass / 0 warn / 0 fail**；`docs-consistency` 25/25；`npm test` 97/97；axe 90 页 0 违规；六视口 54 项 0 溢出；Lighthouse 9 站首页性能/无障碍/BP/SEO 均 100；深度底线 954/954；编辑级 573/573 ≥22（327 对满分、均分 23.52）；媒体台账 1,135 assets（原创图解 1,072 / AI 示意 62 / 授权照片 1）；模板 1,200 个；最大 HTML 48,566 B、最大单站 CSS gzip 12,340 B。
-- **不得谎报**：深读扩充台账仍为基线 187 对（目标 400 对）；真实照片 1 张（不是 600）；`/app/` 首屏仍加载 2.65 MB JS；W1-2 彻底单源化与缓存移除、W1-3 拆分/tsc/ESLint/golden、W2-4 `/app/` 懒加载、W3-1 编辑验证、W4-3 深读 213 对、W4-5 来源升级、W5-4/W5-6、W7-3 连续 3 月记录待做；真人测试按用户要求不做，已有 AI 静态走查替代记录，不能称真人实测。
-- **本轮改动已在本地提交，未推送、未发布**；推送/发布必须取得用户明确授权并走 `docs/发布与回滚手册.md`（先 `-DryRun`，canary story，再全量，`-VerifyOnline`）。
-- 下一步优先顺序：① 若授权发布：`publish.ps1 -DryRun` → story canary → 其余 → `verify-online.mjs`；② W4-3 深读 187→400（213 对逐篇新写，禁止模板脚本凑数）；③ W5 真图采集（按 `generator/data/photo-gaps.md` 600 槽位与许可证据链，不能伪造登记）；④ W1-2/W1-3 壳单源化与构建器拆分测试；⑤ W2-4 `/app/` 懒加载；⑥ W4-5 来源升级。
+- 内容侧已收口：**W3 扩量 573 对 / 1,146 篇 / 模板 1,200 / 路径 15 / 案例 30**、**W4-3 深读 400 对**（B1 新增 213 对，台账 `generator/data/deep-expansion.json`、逐对记录 `generator/audits/deep-expansion-ledger.json`）、**W4-5 来源升级**（sourced 460 / experience 113 均带复测记录块、被引用来源 ID 133）、**W3-1 编辑复核**（40 候选均并入现有页）、**W5-6 判定**（保留 AI 12 / 待替换 50）。工程侧此前已完成项见 `docs/全站最佳化改进计划-2026-12-16.md` 第 7 节。
+- 构建命令：`$env:PATH="C:\Python314;\Program Files\nodejs;$env:PATH"; $env:PYTHONPATH="C:\Users\chenhua\tvcn-pydeps"; node generator\build-all.mjs`（依赖实际路径以本机 `C:\Users\chenhua\tvcn-pydeps` 为准）。
+- 当前实测：EXIT=0，**9778 文件 / 114.3 MB**，133.3s；gates **12 pass / 0 warn / 0 fail**；`docs-consistency` 25/25；出版级 573/573 ≥22（417 对满分、均分 23.71）；深度底线 954/954；独有性 1,146 页全清；媒体台账 1,327 assets（原创图解 1,264 / AI 示意 62 / 授权照片 1）；模板 1,200。
+- **不得谎报**：真实照片仍只有 1 张（目标 600）；62 张 AI 封面中 50 张仅标记待替换、12 张保留 AI 示意图标注；W5-4 候选池 1,800 未建；`/app/` 首屏仍加载约 2.65 MB JS；W1-2 缓存移除、W1-3 拆分/tsc/ESLint/golden、W2-4 `/app/` 懒加载、W7-3 连续 3 月记录未做；真人测试按用户要求不做，不能称真人实测。
+- **未推送、未发布**；推送/发布必须取得用户明确授权并走 `docs/发布与回滚手册.md`。
+- 下一步：① 授权后 `publish.ps1 -DryRun` → story canary → 全量 → `verify-online.mjs`；② W5-4 换可用网络/图源后按 600 槽位补授权真实照片与许可证据，再执行 W5-6 的 50 张替换；③ 非内容侧 W1-2/W1-3/W2-4/W7-3。
 
 ---
 

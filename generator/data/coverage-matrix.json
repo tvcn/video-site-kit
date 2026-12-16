@@ -1,52 +1,52 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-16",
-  "review_status": "auto-draft-needs-editor-review",
+  "review_status": "editor-reviewed-2026-12-16",
   "method": "Keyword matching over content/<site>/zh frontmatter (title+summary+aliases+slug). Stage is inferred from frontmatter stage plus keyword heuristics. Counts are candidate support, not editorial sign-off.",
   "site_coverage": [
     {
       "site": "animation",
-      "pairs": 40
+      "pairs": 55
     },
     {
       "site": "context",
-      "pairs": 48
+      "pairs": 58
     },
     {
       "site": "formats",
-      "pairs": 64
+      "pairs": 72
     },
     {
       "site": "main",
-      "pairs": 83
+      "pairs": 88
     },
     {
       "site": "post",
-      "pairs": 54
+      "pairs": 59
     },
     {
       "site": "shoot",
-      "pairs": 51
+      "pairs": 55
     },
     {
       "site": "story",
-      "pairs": 48
+      "pairs": 56
     },
     {
       "site": "tools",
-      "pairs": 125
+      "pairs": 130
     }
   ],
   "type_distribution": {
-    "article": 360,
+    "article": 368,
     "calculator": 8,
-    "case": 15,
-    "history": 16,
-    "literacy": 14,
-    "path": 9,
-    "playbook": 3,
-    "template": 40,
-    "tool": 48
+    "case": 30,
+    "history": 21,
+    "literacy": 19,
+    "path": 15,
+    "playbook": 8,
+    "template": 48,
+    "tool": 56
   },
   "role_stage_cells": [
     {
@@ -75,7 +75,7 @@
           "title": "MV 拉片：歌的结构怎么变成画面"
         }
       ],
-      "support_count": 43,
+      "support_count": 48,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "编剧/导演在「策划/立项」阶段的产出物/决策记录",
@@ -103,12 +103,12 @@
           "title": "预算为零"
         },
         {
-          "slug": "case-brand-product-composite",
-          "site": "main",
-          "title": "产品案例：一句卖点与六个镜头"
+          "slug": "tool-read-through-check",
+          "site": "story",
+          "title": "剧本围读检查工具：90 分钟读完并记 3 类问题"
         }
       ],
-      "support_count": 9,
+      "support_count": 12,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "编剧/导演在「前期/准备」阶段的产出物/决策记录",
@@ -141,7 +141,7 @@
           "title": "新闻结构：先给现场，再给核实"
         }
       ],
-      "support_count": 20,
+      "support_count": 25,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "编剧/导演在「拍摄/执行」阶段的产出物/决策记录",
@@ -174,7 +174,7 @@
           "title": "音乐表演案例：先过授权门，再同步声音与画面"
         }
       ],
-      "support_count": 5,
+      "support_count": 6,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "编剧/导演在「素材/交接」阶段的产出物/决策记录",
@@ -192,22 +192,22 @@
           "title": "分镜评审：让摄影和剪辑先挑错"
         },
         {
+          "slug": "history-subtitle-culture",
+          "site": "context",
+          "title": "字幕技术演变：从影院字幕到自动字幕的 3 个阶段"
+        },
+        {
           "slug": "method-no-script",
           "site": "main",
           "title": "不会写剧本"
         },
         {
-          "slug": "deep-music-video",
-          "site": "formats",
-          "title": "MV：模板、结构、拆解"
-        },
-        {
-          "slug": "script-format",
-          "site": "story",
-          "title": "剧本格式：让全组读得懂"
+          "slug": "template-mg-storyboard",
+          "site": "animation",
+          "title": "MG 动态分镜表：3 场景 4 图层模板"
         }
       ],
-      "support_count": 35,
+      "support_count": 44,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "编剧/导演在「后期/交付」阶段的产出物/决策记录",
@@ -235,12 +235,12 @@
           "title": "音乐授权：同步权、表演权与平台曲库"
         },
         {
-          "slug": "case-music-performance-composite",
-          "site": "main",
-          "title": "音乐表演案例：先过授权门，再同步声音与画面"
+          "slug": "case-documentary-interview",
+          "site": "story",
+          "title": "案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构"
         }
       ],
-      "support_count": 7,
+      "support_count": 10,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "编剧/导演在「发布/复盘」阶段的产出物/决策记录",
@@ -258,6 +258,11 @@
           "title": "预算为零"
         },
         {
+          "slug": "case-tutorial-series",
+          "site": "formats",
+          "title": "案例拆解：5 集×3 分钟教程系列的结构与交付"
+        },
+        {
           "slug": "loudness",
           "site": "post",
           "title": "响度：平台目标与真峰值"
@@ -266,14 +271,9 @@
           "slug": "method-phone-only",
           "site": "main",
           "title": "只有手机"
-        },
-        {
-          "slug": "product-ad-breakdown",
-          "site": "formats",
-          "title": "产品广告拉片：问题怎么变成证据"
         }
       ],
-      "support_count": 5,
+      "support_count": 7,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "制片/统筹在「策划/立项」阶段的产出物/决策记录",
@@ -301,12 +301,12 @@
           "title": "预算预备金：先触发，再审批，每天预测完工"
         },
         {
-          "slug": "budget-quote",
+          "slug": "tool-budget-trim",
           "site": "tools",
-          "title": "预算与报价：把风险写进数字"
+          "title": "预算削减工具：砍 10% 时先动哪 3 项"
         }
       ],
-      "support_count": 20,
+      "support_count": 26,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "制片/统筹在「前期/准备」阶段的产出物/决策记录",
@@ -339,7 +339,7 @@
           "title": "预算计算器：四块怎么分"
         }
       ],
-      "support_count": 21,
+      "support_count": 26,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "制片/统筹在「拍摄/执行」阶段的产出物/决策记录",
@@ -351,6 +351,11 @@
       "stage": "素材/交接",
       "cell_id": "R2-S4",
       "support": [
+        {
+          "slug": "tool-crew-role-check",
+          "site": "tools",
+          "title": "小团队分工检查工具：4 人拍 1 天各担 3 件事"
+        },
         {
           "slug": "nas",
           "site": "tools",
@@ -365,14 +370,9 @@
           "slug": "deep-rig-handoff",
           "site": "animation",
           "title": "绑定交接：把“能拉”做成“能交”"
-        },
-        {
-          "slug": "nle-compare",
-          "site": "tools",
-          "title": "剪辑软件怎么选：项目先定"
         }
       ],
-      "support_count": 9,
+      "support_count": 11,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "制片/统筹在「素材/交接」阶段的产出物/决策记录",
@@ -405,7 +405,7 @@
           "title": "合同范围：把“再改一版”写进价格之前"
         }
       ],
-      "support_count": 46,
+      "support_count": 61,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "制片/统筹在「后期/交付」阶段的产出物/决策记录",
@@ -438,7 +438,7 @@
           "title": "母版交付：Master、QC、平台"
         }
       ],
-      "support_count": 14,
+      "support_count": 20,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "制片/统筹在「发布/复盘」阶段的产出物/决策记录",
@@ -461,17 +461,17 @@
           "title": "镜头视角计算器：焦距、画幅与水平视角"
         },
         {
+          "slug": "case-live-podcast-video",
+          "site": "formats",
+          "title": "案例拆解：60 分钟直播播客视频化的 3 机位方案"
+        },
+        {
           "slug": "interview-structure",
           "site": "formats",
           "title": "访谈结构：问题比机位重要"
-        },
-        {
-          "slug": "1895",
-          "site": "context",
-          "title": "1895：把电影史变成可执行的制作检查"
         }
       ],
-      "support_count": 15,
+      "support_count": 17,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "摄影/机位在「策划/立项」阶段的产出物/决策记录",
@@ -504,7 +504,7 @@
           "title": "分镜表：把一句话拆成 8 个能拍的镜头"
         }
       ],
-      "support_count": 10,
+      "support_count": 12,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "摄影/机位在「前期/准备」阶段的产出物/决策记录",
@@ -532,12 +532,12 @@
           "title": "多机位同步：时间码与机位图"
         },
         {
-          "slug": "camera-choice",
-          "site": "tools",
-          "title": "相机怎么选：先看约束，不看品牌"
+          "slug": "path-3d-shot",
+          "site": "animation",
+          "title": "5 天 3D 单镜头学习路径"
         }
       ],
-      "support_count": 51,
+      "support_count": 57,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "摄影/机位在「拍摄/执行」阶段的产出物/决策记录",
@@ -588,22 +588,22 @@
           "title": "先买镜头：焦段、光圈与呼吸"
         },
         {
+          "slug": "literacy-lens-focal",
+          "site": "shoot",
+          "title": "焦段语言：广角、标准、长焦各给观众的 3 种信息"
+        },
+        {
+          "slug": "path-3d-shot",
+          "site": "animation",
+          "title": "5 天 3D 单镜头学习路径"
+        },
+        {
           "slug": "camera-choice",
           "site": "tools",
           "title": "相机怎么选：先看约束，不看品牌"
-        },
-        {
-          "slug": "multicam-sync",
-          "site": "shoot",
-          "title": "多机位同步：时间码与机位图"
-        },
-        {
-          "slug": "board-review",
-          "site": "story",
-          "title": "分镜评审：让摄影和剪辑先挑错"
         }
       ],
-      "support_count": 79,
+      "support_count": 84,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "摄影/机位在「后期/交付」阶段的产出物/决策记录",
@@ -621,12 +621,17 @@
           "title": "分镜评审：让摄影和剪辑先挑错"
         },
         {
+          "slug": "case-live-podcast-video",
+          "site": "formats",
+          "title": "案例拆解：60 分钟直播播客视频化的 3 机位方案"
+        },
+        {
           "slug": "case-music-performance-composite",
           "site": "main",
           "title": "音乐表演案例：先过授权门，再同步声音与画面"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "摄影/机位在「发布/复盘」阶段的产出物/决策记录",
@@ -649,17 +654,17 @@
           "title": "竖屏系列案例：同一场景拍十二集"
         },
         {
+          "slug": "article-subtext-action",
+          "site": "story",
+          "title": "把潜台词落成动作：3 个改写步骤"
+        },
+        {
           "slug": "1895",
           "site": "context",
           "title": "1895：把电影史变成可执行的制作检查"
-        },
-        {
-          "slug": "method-one-location",
-          "site": "main",
-          "title": "只有一个房间"
         }
       ],
-      "support_count": 4,
+      "support_count": 5,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "灯光/美术在「策划/立项」阶段的产出物/决策记录",
@@ -682,17 +687,17 @@
           "title": "没有灯怎么拍"
         },
         {
-          "slug": "stop-motion",
-          "site": "animation",
-          "title": "定格动画：一张一张拍"
+          "slug": "article-gear-rental-math",
+          "site": "tools",
+          "title": "器材租赁算账：3 天拍摄租还是买的 3 个临界点"
         },
         {
-          "slug": "audio-position",
-          "site": "tools",
-          "title": "录音入门：话筒位置比设备贵更重要"
+          "slug": "article-wind-sound",
+          "site": "shoot",
+          "title": "外景抗风录声：3 招与 1 次 30 秒测试"
         }
       ],
-      "support_count": 6,
+      "support_count": 9,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "灯光/美术在「前期/准备」阶段的产出物/决策记录",
@@ -725,7 +730,7 @@
           "title": "COB 灯：一盏灯加柔光箱"
         }
       ],
-      "support_count": 34,
+      "support_count": 40,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "灯光/美术在「拍摄/执行」阶段的产出物/决策记录",
@@ -737,6 +742,11 @@
       "stage": "素材/交接",
       "cell_id": "R4-S4",
       "support": [
+        {
+          "slug": "article-animation-sound-sync",
+          "site": "animation",
+          "title": "动画口型与音效同步：把 24fps 误差压到 1 帧"
+        },
         {
           "slug": "led-virtual-production",
           "site": "shoot",
@@ -753,7 +763,7 @@
           "title": "时间不够"
         }
       ],
-      "support_count": 3,
+      "support_count": 4,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "灯光/美术在「素材/交接」阶段的产出物/决策记录",
@@ -786,7 +796,7 @@
           "title": "环境音：同条件录音、切点连续与场景转换"
         }
       ],
-      "support_count": 25,
+      "support_count": 34,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "灯光/美术在「后期/交付」阶段的产出物/决策记录",
@@ -809,12 +819,17 @@
           "title": "版权链：版权、合同、音乐"
         },
         {
+          "slug": "case-sports-highlight",
+          "site": "formats",
+          "title": "案例拆解：90 秒体育集锦的 6 段节奏与素材管理"
+        },
+        {
           "slug": "animation-case",
           "site": "animation",
           "title": "短片复盘：从分镜到成片"
         }
       ],
-      "support_count": 3,
+      "support_count": 5,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "灯光/美术在「发布/复盘」阶段的产出物/决策记录",
@@ -847,7 +862,7 @@
           "title": "只有手机"
         }
       ],
-      "support_count": 10,
+      "support_count": 11,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "录音/音乐在「策划/立项」阶段的产出物/决策记录",
@@ -870,17 +885,17 @@
           "title": "先买录音：麦克风、底噪与增益"
         },
         {
+          "slug": "article-wind-sound",
+          "site": "shoot",
+          "title": "外景抗风录声：3 招与 1 次 30 秒测试"
+        },
+        {
           "slug": "buy-camera-budget",
           "site": "tools",
           "title": "购买相机：先定预算，再定机身"
-        },
-        {
-          "slug": "copyright",
-          "site": "context",
-          "title": "版权核查：把地区、期限和证据写进发布决定"
         }
       ],
-      "support_count": 7,
+      "support_count": 8,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "录音/音乐在「前期/准备」阶段的产出物/决策记录",
@@ -913,7 +928,7 @@
           "title": "现场录音机：通道、32 位浮点与时码"
         }
       ],
-      "support_count": 21,
+      "support_count": 23,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "录音/音乐在「拍摄/执行」阶段的产出物/决策记录",
@@ -946,7 +961,7 @@
           "title": "音乐授权：同步权、表演权与平台曲库"
         }
       ],
-      "support_count": 13,
+      "support_count": 14,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "录音/音乐在「素材/交接」阶段的产出物/决策记录",
@@ -969,17 +984,17 @@
           "title": "对白混音：先清晰，再控制动态与掩蔽"
         },
         {
+          "slug": "tool-sound-deliver-check",
+          "site": "post",
+          "title": "声音交付检查工具：3 条音轨与 3 个指标"
+        },
+        {
           "slug": "room-tone",
           "site": "post",
           "title": "环境音：同条件录音、切点连续与场景转换"
-        },
-        {
-          "slug": "sound-bridge",
-          "site": "post",
-          "title": "声音先走：J-cut 与 L-cut"
         }
       ],
-      "support_count": 65,
+      "support_count": 71,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "录音/音乐在「后期/交付」阶段的产出物/决策记录",
@@ -991,6 +1006,11 @@
       "stage": "发布/复盘",
       "cell_id": "R5-S6",
       "support": [
+        {
+          "slug": "tool-sound-deliver-check",
+          "site": "post",
+          "title": "声音交付检查工具：3 条音轨与 3 个指标"
+        },
         {
           "slug": "case-music-performance-composite",
           "site": "main",
@@ -1005,14 +1025,9 @@
           "slug": "music-license",
           "site": "context",
           "title": "音乐授权：同步权、表演权与平台曲库"
-        },
-        {
-          "slug": "path-post",
-          "site": "main",
-          "title": "剪辑、调色与声音"
         }
       ],
-      "support_count": 8,
+      "support_count": 12,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "录音/音乐在「发布/复盘」阶段的产出物/决策记录",
@@ -1045,7 +1060,7 @@
           "title": "1895：把电影史变成可执行的制作检查"
         }
       ],
-      "support_count": 9,
+      "support_count": 11,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "剪辑/叙事在「策划/立项」阶段的产出物/决策记录",
@@ -1066,9 +1081,14 @@
           "slug": "stripboard",
           "site": "tools",
           "title": "拍摄顺序：拆条、分组与每日完成信号"
+        },
+        {
+          "slug": "tool-read-through-check",
+          "site": "story",
+          "title": "剧本围读检查工具：90 分钟读完并记 3 类问题"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "evidence_strength": "medium",
       "status": "supported",
       "deliverable": "剪辑/叙事在「前期/准备」阶段的产出物/决策记录",
@@ -1080,6 +1100,11 @@
       "stage": "拍摄/执行",
       "cell_id": "R6-S3",
       "support": [
+        {
+          "slug": "case-sports-highlight",
+          "site": "formats",
+          "title": "案例拆解：90 秒体育集锦的 6 段节奏与素材管理"
+        },
         {
           "slug": "board-review",
           "site": "story",
@@ -1094,14 +1119,9 @@
           "slug": "multicam-live",
           "site": "shoot",
           "title": "多机位与直播：先把时间码、返送和录制锁死"
-        },
-        {
-          "slug": "multicam-sync",
-          "site": "shoot",
-          "title": "多机位同步：时间码与机位图"
         }
       ],
-      "support_count": 13,
+      "support_count": 18,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "剪辑/叙事在「拍摄/执行」阶段的产出物/决策记录",
@@ -1134,7 +1154,7 @@
           "title": "剪辑软件怎么选：项目先定"
         }
       ],
-      "support_count": 13,
+      "support_count": 15,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "剪辑/叙事在「素材/交接」阶段的产出物/决策记录",
@@ -1147,6 +1167,11 @@
       "cell_id": "R6-S5",
       "support": [
         {
+          "slug": "history-subtitle-culture",
+          "site": "context",
+          "title": "字幕技术演变：从影院字幕到自动字幕的 3 个阶段"
+        },
+        {
           "slug": "subtitles",
           "site": "post",
           "title": "字幕：让观众读完，不是逐字抄"
@@ -1157,17 +1182,12 @@
           "title": "剪辑点：信息、动作、视线与声音的交接"
         },
         {
-          "slug": "multilingual-subtitles",
+          "slug": "article-edit-rhythm-beat",
           "site": "post",
-          "title": "多语言字幕：别一行塞两种语言"
-        },
-        {
-          "slug": "deep-subtitle-delivery",
-          "site": "post",
-          "title": "字幕交付：SDH、多语、音频描述"
+          "title": "剪辑节奏：按 3 秒与 6 秒呼吸点排镜头"
         }
       ],
-      "support_count": 67,
+      "support_count": 84,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "剪辑/叙事在「后期/交付」阶段的产出物/决策记录",
@@ -1179,6 +1199,11 @@
       "stage": "发布/复盘",
       "cell_id": "R6-S6",
       "support": [
+        {
+          "slug": "case-doc-roughcut",
+          "site": "post",
+          "title": "案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步"
+        },
         {
           "slug": "path-distribution",
           "site": "main",
@@ -1193,14 +1218,9 @@
           "slug": "subtitle-cps",
           "site": "tools",
           "title": "字幕 CPS 计算器：项目工作线不是平台规则"
-        },
-        {
-          "slug": "board-review",
-          "site": "story",
-          "title": "分镜评审：让摄影和剪辑先挑错"
         }
       ],
-      "support_count": 9,
+      "support_count": 16,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "剪辑/叙事在「发布/复盘」阶段的产出物/决策记录",
@@ -1256,12 +1276,12 @@
           "title": "示波器监视：曝光与色彩"
         },
         {
-          "slug": "deep-render-budget",
+          "slug": "template-rig-checklist",
           "site": "animation",
-          "title": "渲染预算：先算，再渲"
+          "title": "绑定交付检查表：3 条骨骼链测试模板"
         }
       ],
-      "support_count": 4,
+      "support_count": 5,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "调色/特效动画在「前期/准备」阶段的产出物/决策记录",
@@ -1279,22 +1299,22 @@
           "title": "动画软件：2D、3D、定格"
         },
         {
+          "slug": "history-stop-motion-evolution",
+          "site": "animation",
+          "title": "定格动画技术演进：从逐帧摆拍到数字合成"
+        },
+        {
+          "slug": "path-3d-shot",
+          "site": "animation",
+          "title": "5 天 3D 单镜头学习路径"
+        },
+        {
           "slug": "stop-motion",
           "site": "animation",
           "title": "定格动画：一张一张拍"
-        },
-        {
-          "slug": "deep-3d-light-material",
-          "site": "animation",
-          "title": "3D 灯光与材质：一次只改一个变量"
-        },
-        {
-          "slug": "layout",
-          "site": "animation",
-          "title": "Layout：镜头与资产交接"
         }
       ],
-      "support_count": 12,
+      "support_count": 15,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "调色/特效动画在「拍摄/执行」阶段的产出物/决策记录",
@@ -1312,6 +1332,11 @@
           "title": "3D 动画管线：从 blockout 到渲染"
         },
         {
+          "slug": "article-animation-sound-sync",
+          "site": "animation",
+          "title": "动画口型与音效同步：把 24fps 误差压到 1 帧"
+        },
+        {
           "slug": "deep-animation-qc",
           "site": "animation",
           "title": "动画 QC：从镜头到资产"
@@ -1320,14 +1345,9 @@
           "slug": "path-post",
           "site": "main",
           "title": "剪辑、调色与声音"
-        },
-        {
-          "slug": "layout",
-          "site": "animation",
-          "title": "Layout：镜头与资产交接"
         }
       ],
-      "support_count": 6,
+      "support_count": 9,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "调色/特效动画在「素材/交接」阶段的产出物/决策记录",
@@ -1360,7 +1380,7 @@
           "title": "合成验收卡：先同光，再修边"
         }
       ],
-      "support_count": 47,
+      "support_count": 61,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "调色/特效动画在「后期/交付」阶段的产出物/决策记录",
@@ -1372,6 +1392,11 @@
       "stage": "发布/复盘",
       "cell_id": "R7-S6",
       "support": [
+        {
+          "slug": "literacy-ai-animation-rights",
+          "site": "animation",
+          "title": "AI 动画风格与授权边界：交付前要查的 3 层证据"
+        },
         {
           "slug": "animation-case",
           "site": "animation",
@@ -1386,14 +1411,9 @@
           "slug": "export-h264",
           "site": "tools",
           "title": "H.264 导出：码率与兼容"
-        },
-        {
-          "slug": "export-prores",
-          "site": "tools",
-          "title": "ProRes 导出：归档与交付"
         }
       ],
-      "support_count": 6,
+      "support_count": 7,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "调色/特效动画在「发布/复盘」阶段的产出物/决策记录",
@@ -1439,12 +1459,17 @@
           "title": "封面缩到 200 像素，还认得出吗"
         },
         {
+          "slug": "literacy-headline-test",
+          "site": "context",
+          "title": "标题与缩略图证据核查：3 步判断有没有夸大"
+        },
+        {
           "slug": "copyright",
           "site": "context",
           "title": "版权核查：把地区、期限和证据写进发布决定"
         }
       ],
-      "support_count": 3,
+      "support_count": 4,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "运营/分发在「前期/准备」阶段的产出物/决策记录",
@@ -1457,6 +1482,11 @@
       "cell_id": "R8-S3",
       "support": [
         {
+          "slug": "spine-talk-60s",
+          "site": "main",
+          "title": "贯通主干：60 秒口播知识短视频"
+        },
+        {
           "slug": "case-vertical-series-composite",
           "site": "main",
           "title": "竖屏系列案例：同一场景拍十二集"
@@ -1467,8 +1497,8 @@
           "title": "HDR 全流程：从监看到交付，不要只在最后加亮"
         }
       ],
-      "support_count": 2,
-      "evidence_strength": "medium",
+      "support_count": 3,
+      "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "运营/分发在「拍摄/执行」阶段的产出物/决策记录",
       "template_hint": "见 assets/templates 与对应页面模板入口（自动草稿未逐一绑定，需编辑复核）",
@@ -1528,7 +1558,7 @@
           "title": "母版交付：Master、QC、平台"
         }
       ],
-      "support_count": 14,
+      "support_count": 17,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "运营/分发在「后期/交付」阶段的产出物/决策记录",
@@ -1561,7 +1591,7 @@
           "title": "标题党：标题承诺了什么，正文给了什么"
         }
       ],
-      "support_count": 27,
+      "support_count": 32,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "运营/分发在「发布/复盘」阶段的产出物/决策记录",
@@ -1827,9 +1857,14 @@
           "slug": "documentary-breakdown",
           "site": "formats",
           "title": "纪录短片拉片：一个人、一件事、一个变化"
+        },
+        {
+          "slug": "case-documentary-interview",
+          "site": "story",
+          "title": "案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -1837,9 +1872,15 @@
       "format_key": "documentary",
       "stage": "前期/准备",
       "cell_id": "F4-S2",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "case-crowdfunded-doc",
+          "site": "context",
+          "title": "案例拆解：众筹纪录短片的预算与授权账"
+        }
+      ],
+      "support_count": 1,
+      "status": "supported"
     },
     {
       "format": "纪录短片",
@@ -1877,14 +1918,14 @@
           "title": "纪录片伦理：拍脆弱的人"
         },
         {
-          "slug": "deep-documentary",
-          "site": "formats",
-          "title": "纪录片：模板、拆解、伦理"
+          "slug": "path-archive-doc",
+          "site": "context",
+          "title": "10 天档案纪录片学习路径"
         },
         {
-          "slug": "documentary-template",
+          "slug": "article-hybrid-format",
           "site": "formats",
-          "title": "纪录模板：一个人、一件事、一个变化"
+          "title": "混合片型边界：3 分钟口播加纪录段落怎么不散"
         }
       ],
       "support_count": 3,
@@ -1897,12 +1938,22 @@
       "cell_id": "F4-S6",
       "support": [
         {
+          "slug": "case-crowdfunded-doc",
+          "site": "context",
+          "title": "案例拆解：众筹纪录短片的预算与授权账"
+        },
+        {
           "slug": "case-documentary-composite",
           "site": "main",
           "title": "纪录案例：不可重来的九十分钟"
+        },
+        {
+          "slug": "case-doc-roughcut",
+          "site": "post",
+          "title": "案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步"
         }
       ],
-      "support_count": 1,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -2228,9 +2279,20 @@
       "format_key": "short-drama",
       "stage": "发布/复盘",
       "cell_id": "F8-S6",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "case-vertical-drama-post",
+          "site": "post",
+          "title": "案例拆解：2 分钟竖屏短剧的后期交付包"
+        },
+        {
+          "slug": "case-short-drama-pilot",
+          "site": "story",
+          "title": "案例拆解：2 分钟竖屏短剧首集的 3 次钩子"
+        }
+      ],
+      "support_count": 2,
+      "status": "supported"
     },
     {
       "format": "竖屏短剧",
@@ -2297,12 +2359,22 @@
       "cell_id": "F9-S5",
       "support": [
         {
+          "slug": "history-newsreel",
+          "site": "context",
+          "title": "新闻短片形态演变：从影院新闻片到竖屏快讯"
+        },
+        {
           "slug": "case-short-drama-composite",
           "site": "main",
           "title": "短剧案例：三天的钩子与代价"
+        },
+        {
+          "slug": "case-vertical-drama-post",
+          "site": "post",
+          "title": "案例拆解：2 分钟竖屏短剧的后期交付包"
         }
       ],
-      "support_count": 1,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -2315,9 +2387,19 @@
           "slug": "case-vertical-series-composite",
           "site": "main",
           "title": "竖屏系列案例：同一场景拍十二集"
+        },
+        {
+          "slug": "case-vertical-drama-post",
+          "site": "post",
+          "title": "案例拆解：2 分钟竖屏短剧的后期交付包"
+        },
+        {
+          "slug": "case-short-drama-pilot",
+          "site": "story",
+          "title": "案例拆解：2 分钟竖屏短剧首集的 3 次钩子"
         }
       ],
-      "support_count": 1,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -2335,9 +2417,14 @@
           "slug": "event-structure",
           "site": "formats",
           "title": "活动片结构：先给结果，再给过程"
+        },
+        {
+          "slug": "spine-event-90s",
+          "site": "main",
+          "title": "贯通主干：90 秒活动快剪"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -2593,9 +2680,9 @@
           "title": "访谈结构：问题比机位重要"
         },
         {
-          "slug": "interview-questions",
+          "slug": "case-documentary-interview",
           "site": "story",
-          "title": "采访别问“你有什么感受”：把问题换成动作"
+          "title": "案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构"
         }
       ],
       "support_count": 3,
@@ -2622,14 +2709,14 @@
           "title": "访谈结构：问题比机位重要"
         },
         {
+          "slug": "spine-interview-5m",
+          "site": "main",
+          "title": "贯通主干：5 分钟双机访谈"
+        },
+        {
           "slug": "deep-interview-light",
           "site": "shoot",
           "title": "访谈布光：窗光、单灯与混合光"
-        },
-        {
-          "slug": "interview-questions",
-          "site": "story",
-          "title": "采访别问“你有什么感受”：把问题换成动作"
         }
       ],
       "support_count": 3,
@@ -2674,9 +2761,20 @@
       "format_key": "interview",
       "stage": "发布/复盘",
       "cell_id": "F13-S6",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "case-doc-roughcut",
+          "site": "post",
+          "title": "案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步"
+        },
+        {
+          "slug": "case-documentary-interview",
+          "site": "story",
+          "title": "案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构"
+        }
+      ],
+      "support_count": 2,
+      "status": "supported"
     },
     {
       "format": "直播播客",
@@ -2685,12 +2783,17 @@
       "cell_id": "F14-S1",
       "support": [
         {
+          "slug": "case-live-podcast-video",
+          "site": "formats",
+          "title": "案例拆解：60 分钟直播播客视频化的 3 机位方案"
+        },
+        {
           "slug": "live-podcast-structure",
           "site": "formats",
           "title": "直播播客结构：六个拍点"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -2709,6 +2812,11 @@
       "cell_id": "F14-S3",
       "support": [
         {
+          "slug": "case-live-podcast-video",
+          "site": "formats",
+          "title": "案例拆解：60 分钟直播播客视频化的 3 机位方案"
+        },
+        {
           "slug": "live-podcast-template",
           "site": "formats",
           "title": "直播播客模板：一张表拍完"
@@ -2717,11 +2825,6 @@
           "slug": "tool-card-live-kit",
           "site": "main",
           "title": "直播推流"
-        },
-        {
-          "slug": "live-encoding",
-          "site": "shoot",
-          "title": "直播编码：码率、推流、备份"
         }
       ],
       "support_count": 3,
@@ -2767,9 +2870,14 @@
           "slug": "live-podcast-breakdown",
           "site": "formats",
           "title": "直播播客拉片：六个段落怎么落地"
+        },
+        {
+          "slug": "template-live-run-sheet",
+          "site": "formats",
+          "title": "直播流程单模板：60 分钟 12 段逐段检查"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -2777,9 +2885,15 @@
       "format_key": "live-podcast",
       "stage": "发布/复盘",
       "cell_id": "F14-S6",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "case-live-podcast-video",
+          "site": "formats",
+          "title": "案例拆解：60 分钟直播播客视频化的 3 机位方案"
+        }
+      ],
+      "support_count": 1,
+      "status": "supported"
     },
     {
       "format": "新闻短片",
@@ -2849,18 +2963,30 @@
       "format_key": "news",
       "stage": "后期/交付",
       "cell_id": "F15-S5",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "history-newsreel",
+          "site": "context",
+          "title": "新闻短片形态演变：从影院新闻片到竖屏快讯"
+        }
+      ],
+      "support_count": 1,
+      "status": "supported"
     },
     {
       "format": "新闻短片",
       "format_key": "news",
       "stage": "发布/复盘",
       "cell_id": "F15-S6",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "case-news-verify-video",
+          "site": "context",
+          "title": "案例拆解：60 秒新闻短片的 3 信源核实流程"
+        }
+      ],
+      "support_count": 1,
+      "status": "supported"
     },
     {
       "format": "产品广告",
@@ -2938,6 +3064,11 @@
       "cell_id": "F16-S5",
       "support": [
         {
+          "slug": "case-mg-product-launch",
+          "site": "animation",
+          "title": "案例拆解：30 秒 MG 产品发布短片的 4 图层节奏"
+        },
+        {
           "slug": "product-ad-template",
           "site": "formats",
           "title": "产品广告模板：三秒问题、十秒证明"
@@ -2946,11 +3077,6 @@
           "slug": "spine-product-15s",
           "site": "main",
           "title": "贯通主干：15 秒竖版产品广告"
-        },
-        {
-          "slug": "buy-monitor-hdr",
-          "site": "tools",
-          "title": "购买 HDR 监视器：把五种用途分开验收"
         }
       ],
       "support_count": 3,
@@ -2963,12 +3089,17 @@
       "cell_id": "F16-S6",
       "support": [
         {
+          "slug": "case-mg-product-launch",
+          "site": "animation",
+          "title": "案例拆解：30 秒 MG 产品发布短片的 4 图层节奏"
+        },
+        {
           "slug": "case-corporate-composite",
           "site": "main",
           "title": "企业案例：工厂与三个部门"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -3098,9 +3229,15 @@
       "format_key": "talking-head",
       "stage": "拍摄/执行",
       "cell_id": "F18-S3",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "spine-talk-60s",
+          "site": "main",
+          "title": "贯通主干：60 秒口播知识短视频"
+        }
+      ],
+      "support_count": 1,
+      "status": "supported"
     },
     {
       "format": "口播",
@@ -3118,6 +3255,11 @@
       "cell_id": "F18-S5",
       "support": [
         {
+          "slug": "article-hybrid-format",
+          "site": "formats",
+          "title": "混合片型边界：3 分钟口播加纪录段落怎么不散"
+        },
+        {
           "slug": "talking-head",
           "site": "formats",
           "title": "口播：把60秒做成可验收的单观点视频"
@@ -3128,7 +3270,7 @@
           "title": "口播模板：一句话、三个例子、一个动作"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -3147,6 +3289,11 @@
       "cell_id": "F19-S1",
       "support": [
         {
+          "slug": "case-tutorial-series",
+          "site": "formats",
+          "title": "案例拆解：5 集×3 分钟教程系列的结构与交付"
+        },
+        {
           "slug": "tutorial-breakdown",
           "site": "formats",
           "title": "教程拉片：5 分钟怎么让人学会"
@@ -3155,11 +3302,6 @@
           "slug": "tutorial-structure",
           "site": "formats",
           "title": "教程结构：一个问题只教一件事"
-        },
-        {
-          "slug": "tutorial-template",
-          "site": "formats",
-          "title": "教程模板：目标、步骤、验收"
         }
       ],
       "support_count": 3,
@@ -3179,9 +3321,15 @@
       "format_key": "tutorial",
       "stage": "拍摄/执行",
       "cell_id": "F19-S3",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "case-tutorial-series",
+          "site": "formats",
+          "title": "案例拆解：5 集×3 分钟教程系列的结构与交付"
+        }
+      ],
+      "support_count": 1,
+      "status": "supported"
     },
     {
       "format": "教程",
@@ -3205,12 +3353,17 @@
       "cell_id": "F19-S5",
       "support": [
         {
+          "slug": "case-tutorial-series",
+          "site": "formats",
+          "title": "案例拆解：5 集×3 分钟教程系列的结构与交付"
+        },
+        {
           "slug": "nle-compare",
           "site": "tools",
           "title": "剪辑软件怎么选：项目先定"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -3220,12 +3373,17 @@
       "cell_id": "F19-S6",
       "support": [
         {
+          "slug": "case-tutorial-series",
+          "site": "formats",
+          "title": "案例拆解：5 集×3 分钟教程系列的结构与交付"
+        },
+        {
           "slug": "tutorial-breakdown",
           "site": "formats",
           "title": "教程拉片：5 分钟怎么让人学会"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -3243,9 +3401,14 @@
           "slug": "vlog-structure",
           "site": "formats",
           "title": "旅拍 Vlog 结构：先给一个地方的理由"
+        },
+        {
+          "slug": "spine-vlog-3m",
+          "site": "main",
+          "title": "贯通主干：3 分钟旅行 Vlog"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -3253,18 +3416,30 @@
       "format_key": "vlog",
       "stage": "前期/准备",
       "cell_id": "F20-S2",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "template-vlog-shot-list",
+          "site": "formats",
+          "title": "Vlog 拍摄清单模板：1 天 8 镜随手拍"
+        }
+      ],
+      "support_count": 1,
+      "status": "supported"
     },
     {
       "format": "Vlog",
       "format_key": "vlog",
       "stage": "拍摄/执行",
       "cell_id": "F20-S3",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "template-vlog-shot-list",
+          "site": "formats",
+          "title": "Vlog 拍摄清单模板：1 天 8 镜随手拍"
+        }
+      ],
+      "support_count": 1,
+      "status": "supported"
     },
     {
       "format": "Vlog",
@@ -3468,6 +3643,11 @@
       "cell_id": "F22-S5",
       "support": [
         {
+          "slug": "case-mg-product-launch",
+          "site": "animation",
+          "title": "案例拆解：30 秒 MG 产品发布短片的 4 图层节奏"
+        },
+        {
           "slug": "product-ad-template",
           "site": "formats",
           "title": "产品广告模板：三秒问题、十秒证明"
@@ -3476,11 +3656,6 @@
           "slug": "spine-product-15s",
           "site": "main",
           "title": "贯通主干：15 秒竖版产品广告"
-        },
-        {
-          "slug": "board-review",
-          "site": "story",
-          "title": "分镜评审：让摄影和剪辑先挑错"
         }
       ],
       "support_count": 3,
@@ -3493,6 +3668,11 @@
       "cell_id": "F22-S6",
       "support": [
         {
+          "slug": "case-mg-product-launch",
+          "site": "animation",
+          "title": "案例拆解：30 秒 MG 产品发布短片的 4 图层节奏"
+        },
+        {
           "slug": "case-corporate-composite",
           "site": "main",
           "title": "企业案例：工厂与三个部门"
@@ -3501,11 +3681,6 @@
           "slug": "deep-remote-review",
           "site": "post",
           "title": "远程审片：版本、标注与回批"
-        },
-        {
-          "slug": "board-review",
-          "site": "story",
-          "title": "分镜评审：让摄影和剪辑先挑错"
         }
       ],
       "support_count": 3,
@@ -3540,9 +3715,15 @@
       "format_key": "knowledge",
       "stage": "拍摄/执行",
       "cell_id": "F23-S3",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "spine-talk-60s",
+          "site": "main",
+          "title": "贯通主干：60 秒口播知识短视频"
+        }
+      ],
+      "support_count": 1,
+      "status": "supported"
     },
     {
       "format": "知识讲解",
@@ -3696,12 +3877,22 @@
       "cell_id": "F25-S5",
       "support": [
         {
+          "slug": "history-newsreel",
+          "site": "context",
+          "title": "新闻短片形态演变：从影院新闻片到竖屏快讯"
+        },
+        {
           "slug": "case-short-drama-composite",
           "site": "main",
           "title": "短剧案例：三天的钩子与代价"
+        },
+        {
+          "slug": "case-vertical-drama-post",
+          "site": "post",
+          "title": "案例拆解：2 分钟竖屏短剧的后期交付包"
         }
       ],
-      "support_count": 1,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -3714,9 +3905,19 @@
           "slug": "case-vertical-series-composite",
           "site": "main",
           "title": "竖屏系列案例：同一场景拍十二集"
+        },
+        {
+          "slug": "case-vertical-drama-post",
+          "site": "post",
+          "title": "案例拆解：2 分钟竖屏短剧的后期交付包"
+        },
+        {
+          "slug": "case-short-drama-pilot",
+          "site": "story",
+          "title": "案例拆解：2 分钟竖屏短剧首集的 3 次钩子"
         }
       ],
-      "support_count": 1,
+      "support_count": 3,
       "status": "supported"
     }
   ],
@@ -3724,7 +3925,7 @@
     "role_cells_total": 48,
     "role_cells_supported": 48,
     "format_cells_total": 150,
-    "format_cells_supported": 79,
+    "format_cells_supported": 90,
     "candidates_total": 40,
     "candidates_build": 40,
     "candidates_skip": 0
@@ -3736,10 +3937,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "tools/lighting-window",
+        "main/spine-talk-60s"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T02",
@@ -3747,10 +3955,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "main/spine-interview-5m",
+        "main/case-interview-composite"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T03",
@@ -3758,21 +3973,41 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "main/spine-event-90s",
+        "formats/event-template"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T04",
       "topic": "旅行 Vlog 的现场收音清单",
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
-      "existing_support": [],
+      "existing_support": [
+        {
+          "slug": "spine-vlog-3m",
+          "site": "main",
+          "title": "贯通主干：3 分钟旅行 Vlog"
+        }
+      ],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "main/spine-vlog-3m",
+        "formats/template-vlog-shot-list"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T05",
@@ -3780,10 +4015,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "main/spine-sales-60s",
+        "formats/product-ad-template"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T06",
@@ -3791,10 +4033,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "main/method-no-light",
+        "shoot/window-light"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T07",
@@ -3802,10 +4051,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "tools/white-balance-gray",
+        "shoot/mixed-light"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T08",
@@ -3813,10 +4069,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "main/spine-phone-75s",
+        "shoot/exposure"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T09",
@@ -3824,10 +4087,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "tools/buy-tripod",
+        "tools/buy-gimbal-first"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T10",
@@ -3835,10 +4105,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "shoot/wireless-lav",
+        "tools/audio-position"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T11",
@@ -3846,10 +4123,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "tools/buy-audio-field",
+        "shoot/multicam-live"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T12",
@@ -3857,10 +4141,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "tools/proxy-create",
+        "post/conform-online"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T13",
@@ -3868,10 +4159,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "post/fine-cut",
+        "post/case-doc-roughcut"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T14",
@@ -3879,10 +4177,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "post/article-edit-rhythm-beat",
+        "post/rough-cut"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T15",
@@ -3890,10 +4195,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "post/scopes",
+        "tools/scope-monitor"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T16",
@@ -3912,10 +4224,17 @@
         }
       ],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（补缺/合并）",
-      "reason": "仅有 2 页部分覆盖，建议新建 1 对或并入现有页作独立章节",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "post/hdr-workflow",
+        "tools/buy-monitor-hdr"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T17",
@@ -3923,10 +4242,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/short-drama-breakdown",
+        "story/case-short-drama-pilot"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T18",
@@ -3934,10 +4260,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "animation/blockout",
+        "formats/short-drama-breakdown"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T19",
@@ -3945,10 +4278,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/interview-breakdown",
+        "formats/documentary-breakdown"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T20",
@@ -3956,10 +4296,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "context/documentary-ethics",
+        "main/case-documentary-composite"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T21",
@@ -3967,10 +4314,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/wedding-structure",
+        "formats/wedding-breakdown"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T22",
@@ -3978,10 +4332,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/music-video-breakdown",
+        "story/shot-sheet"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T23",
@@ -3989,10 +4350,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/brand-film",
+        "formats/brand-film-template"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T24",
@@ -4000,10 +4368,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/corporate-video-structure",
+        "formats/corporate-video-breakdown"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T25",
@@ -4011,10 +4386,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/product-ad-template",
+        "formats/product-ad"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T26",
@@ -4022,10 +4404,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/deep-food-tabletop",
+        "formats/food-video-structure"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T27",
@@ -4033,10 +4422,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/fashion-beauty-video-structure",
+        "shoot/exposure"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T28",
@@ -4044,10 +4440,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/deep-real-estate-video",
+        "formats/real-estate-video-structure"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T29",
@@ -4055,10 +4458,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/live-podcast-structure",
+        "formats/live-podcast-template"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T30",
@@ -4066,10 +4476,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "context/case-news-verify-video",
+        "main/case-news"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T31",
@@ -4077,10 +4494,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/sports-video-structure",
+        "formats/case-sports-highlight"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T32",
@@ -4088,10 +4512,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/deep-course-video",
+        "formats/tutorial-template"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T33",
@@ -4099,10 +4530,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/deep-course-video",
+        "formats/tutorial-template"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T34",
@@ -4110,10 +4548,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/case-tutorial-series",
+        "tools/subtitle-cps"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T35",
@@ -4121,10 +4566,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "tools/delivery-specs",
+        "post/deep-master-delivery"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T36",
@@ -4132,10 +4584,16 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "formats/publish/thumbnail"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T37",
@@ -4143,10 +4601,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "context/deep-copyright-chain",
+        "context/path-media-project"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T38",
@@ -4154,10 +4619,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "tools/ai-video-tool",
+        "tools/deep-ai-toolchain"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T39",
@@ -4165,10 +4637,17 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "tools/ai-audio-tool",
+        "tools/deep-ai-toolchain"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     },
     {
       "id": "T40",
@@ -4176,10 +4655,18 @@
       "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
       "existing_support": [],
       "has_own_decision_table": false,
-      "source_available": "待编辑核实（需可核查来源或复测记录）",
-      "conclusion": "建（空白缺口）",
-      "reason": "现有 513 对中未检索到高相关支撑，属于待验证缺口",
-      "status": "auto-draft-needs-editor-review"
+      "source_available": "现有页来源/复测记录；需求证据仍为待验证假设",
+      "conclusion": "已覆盖（并入现有页）",
+      "reason": "2026-12-16 编辑复核：由 primary_support 所列现有页覆盖，不再新建",
+      "status": "editor-reviewed",
+      "verdict": "已覆盖（并入现有页）",
+      "review_status": "已编辑复核",
+      "primary_support": [
+        "tools/tool-crew-role-check",
+        "tools/call-sheet"
+      ],
+      "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     }
-  ]
+  ],
+  "review_note": "2026-12-16 编辑复核：40 个候选主题均已在现有 573 对内容中找到主支撑页，全部按“并入/引用现有页”处理，不再新增页面；需求证据仍为假设，未做真人研究。"
 }

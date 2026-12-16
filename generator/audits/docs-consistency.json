@@ -1,9 +1,9 @@
 {
-  "audited_at": "2026-12-16T12:26:39.769Z",
+  "audited_at": "2026-12-16T12:46:30.409Z",
   "expected": {
     "pairs": 573,
     "documents": 1146,
-    "deep_pairs": 187
+    "deep_pairs": 400
   },
   "checks": [
     {
@@ -44,7 +44,7 @@
     {
       "name": "dashboard-deep",
       "ok": true,
-      "detail": "dashboard should list 深读对 = 187"
+      "detail": "dashboard should list 深读对 = 400"
     },
     {
       "name": "manifest-main",
@@ -129,7 +129,7 @@
     {
       "name": "build-manifest-files",
       "ok": true,
-      "detail": "build-manifest files=9080, out/ has 9080"
+      "detail": "build-manifest files=9778, out/ has 9778"
     }
   ],
   "errors": [],
