@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+"""W4-6: extend the working glossary from 100 to 160 terms, refresh glossary
+count strings, and write generator/data/terminology-en.json (160 terms)."""
+import json, re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+
+NEW = [
+ ('shoot','A-roll','主线镜头','A-roll','承载主要信息、采访或动作的镜头；它决定观众必须听懂什么，要先拍稳、拍全。','The footage that carries the main information, interview or action; it decides what the viewer must hear and must be shot clean and complete first.','30 秒：在拍摄清单里标出 A-roll 镜头，确认每一条都有可用声音与干净起点。','30 sec: Mark A-roll shots on the shot list and confirm each has usable sound and a clean head.','talking-head'),
+ ('shoot','B-roll','补镜头','B-roll','解释主线镜头、遮盖剪辑点或给出环境信息的辅助镜头；每一条都要能独立用 3 秒以上。','Supporting shots that explain A-roll, cover cuts or give context; each should stand alone for three seconds or more.','30 秒：为每个 A-roll 镜头列 2 个 B-roll 画面，并写上拍什么、拍多久。','30 sec: List two B-roll shots for each A-roll beat, with subject and duration.','b-roll'),
+ ('post','Jump cut','跳切','Jump cut','同一机位的时间被硬切掉一段，画面人物位置突然跳动；用得好是节奏，用不好是穿帮。','A hard cut that removes time within the same framing, making the subject jump; useful for pace, careless when it breaks continuity.','30 秒：回放跳切前后各 5 秒，确认跳动服务节奏而不是误删了动作。','30 sec: Watch five seconds either side of the jump and confirm it serves pace, not hides a lost action.','cutting-points'),
+ ('post','Match cut','匹配剪辑','Match cut','用形状、动作或声音相似把两个不同场景接在一起；相似点要在画面上 1 秒内可辨。','Joins two different scenes through similar shape, action or sound; the match should read within one second on screen.','30 秒：找一处动作匹配点，把切点前后各留 6 帧，回放看是否顺。','30 sec: Find an action match and keep six frames on each side of the cut; play it back to check flow.','cutting-points'),
+ ('post','Cross-dissolve','叠化','Cross-dissolve','两个画面在重叠区间同时变亮变暗；用来表示时间过去，不拿来掩盖剪不动的转场。','Two shots overlap, one fading up as the other fades down; use it for passing time, not to hide an unmotivated cut.','30 秒：把叠化缩到 8 帧看是否还成立；不成立就先修切点。','30 sec: Shorten the dissolve to eight frames; if it stops working, fix the cut instead.','transitions'),
+ ('post','Wipe','划像','Wipe','用一条边界把旧画面推出、新画面带入；方向要服务画面运动，别逆着人物视线。','A moving edge pushes one shot out while the next enters; match its direction to screen movement and eyeline.','30 秒：同一条划像做左右两个方向，保留让视线更顺的那一个。','30 sec: Try the wipe in both directions and keep the one that follows the eyeline.','transitions'),
+ ('post','Cutaway','切出镜头','Cutaway','在主线画面中插入相关空镜、手部或反应，用来压缩时间或补信息；插入后要能回到原语境。','An insert, detail or reaction cut into the main action to compress time or add information; the return must still read.','30 秒：在粗剪里找一处需要压缩的对白，插一个 2 秒切出并回原句。','30 sec: Find one slow line in the rough cut, insert a two-second cutaway and return to the same line.','insert-shot'),
+ ('story','Reaction shot','反应镜头','Reaction shot','拍听者而不是说者的镜头；它让观众知道这句话对谁产生了什么影响。','A shot of the listener rather than the speaker; it shows who is changed by the line and how.','30 秒：给一段对白补听者反应，要求眼神或呼吸在 2 秒内有一个变化。','30 sec: Add a listener reaction to one line; require an eye or breath change within two seconds.','scene-sequence'),
+ ('story','Establishing shot','建立镜头','Establishing shot','开场交代地点、人物与空间关系的镜头；先让观众知道自己在哪，再谈细节。','An opening shot that sets place, people and spatial relationships before detail.','30 秒：用 5 秒建立镜头写清“在哪、几个人”，再进入第一个动作。','30 sec: Use a five-second establishing shot to answer where and how many people, then cut to action.','scene-sequence'),
+ ('shoot','Master shot','主镜头','Master shot','一次把整段动作或场景完整拍下来的机位；覆盖剪辑先有主镜头，再补近景。','A complete run of the action or scene from one position; coverage starts with a master before moving closer.','30 秒：先保一条完整主镜头，再检查近景能否从它接上。','30 sec: Protect one complete master take, then check that closer shots cut from it.','coverage'),
+ ('shoot','Coverage','覆盖镜头','Coverage','同一场戏从不同景别与角度拍出的可用素材，给剪辑留下选择；至少要有主镜头和反应。','Usable takes of one scene from different sizes and angles that leave the edit choices; include a master and reactions.','30 秒：检查每场戏是否有远景、中景、近景和 1 个反应镜头。','30 sec: Check that each scene has a wide, medium, close and one reaction.','coverage'),
+ ('shoot','Eyeline match','视线匹配','Eyeline match','两个镜头的视线方向、高度与看的目标一致；观众才不会以为两人不在同一空间。','Two shots share gaze direction, height and target so the viewer believes they occupy one space.','30 秒：并排看对话两人的视线，若一个看高一个看低，重拍其中一条。','30 sec: Compare both eyelines side by side; if one looks high and one low, reshoot one.','axis-line'),
+ ('story','Mise-en-scène','场面调度','Mise-en-scene','摄影机前的一切安排：站位、走位、道具、灯光与背景如何一起讲故事。','Everything arranged in front of the camera: blocking, props, light and background working as one story.','30 秒：用一张分镜写明人物走位、道具和背景各承担什么信息。','30 sec: On one storyboard panel, name the job of blocking, prop and background.','blocking'),
+ ('shoot','Depth of field','景深','Depth of field','从最近清晰点到最远清晰点的范围；由光圈、焦距、画幅与对焦距离共同决定。','The range from nearest to farthest acceptable sharpness, set by aperture, focal length, format and focus distance.','30 秒：用景深计算器比较 f/2 与 f/5.6 的清晰范围，再决定背景要不要虚。','30 sec: Compare depth of field at f/2 and f/5.6 in the calculator before choosing background blur.','dof-calculator'),
+ ('tools','Bokeh','虚化光斑','Bokeh','失焦高光在画面里形成的形状与柔硬程度；它受光圈叶片与镜头设计影响，不等于景深大小。','The shape and texture of out-of-focus highlights, set by aperture blades and lens design; it is not the same as how deep focus is.','30 秒：在夜景高光处收一档再看光斑，确认形状和边缘是否可接受。','30 sec: Stop down one stop on night highlights and check the bokeh shape and edges.','prime-lens'),
+ ('tools','Crop factor','转换系数','Crop factor','小画幅相对全画幅的视角倍率；用来换算等效焦距，不改变镜头实际进光。','The view-angle multiplier of a smaller sensor against full frame; it converts equivalent focal length, not light intake.','30 秒：把 25 mm 镜头装到 2 倍系数机身上，写下等效 50 mm 的取景并实拍确认。','30 sec: Put a 25 mm lens on a 2x sensor, write the 50 mm equivalent framing and confirm on screen.','sensor-size'),
+ ('tools','Sensor size','传感器画幅','Sensor size','感光元件的尺寸；影响视角、景深、低光与镜头选型，不只看像素多少。','The physical size of the imaging sensor; it drives view angle, depth of field, low light and lens choice, not just pixel count.','30 秒：查清手头机身的画幅与卡口，再决定买全画幅镜头还是转接。','30 sec: Check your body format and mount before buying full-frame glass or an adapter.','sensor-size'),
+ ('shoot','Dynamic range','动态范围','Dynamic range','画面能同时保留的最亮与最暗细节范围，用档数表示；它决定逆光与夜景可救的余地。','How many stops of bright and dark detail a camera can hold at once; it limits what can be rescued in backlight and night.','30 秒：对同一逆光场景用普通与 Log 各拍 3 秒，比较高光与阴影可读性。','30 sec: Shoot the same backlit scene for three seconds in standard and Log, then compare highlight and shadow detail.','exposure-check'),
+ ('shoot','Log profile','Log 曲线','Log profile','把亮暗压成灰平的伽马曲线，保留高光与阴影给后期；必须正确曝光与套还原 LUT。','A flat gamma curve that stores highlights and shadows for post; it needs correct exposure and a conversion LUT.','30 秒：在 Log 模式下加 1 档曝光拍 5 秒，回看示波器确认高光没剪。','30 sec: Expose one stop over in Log for five seconds and check the scope for clipped highlights.','log-footage'),
+ ('shoot','Tint','色调偏移','Tint','白平衡里偏绿或偏品红的第二轴；人物肤色发绿时先调它，不要只动色温。','The second white-balance axis between green and magenta; if skin looks green, fix tint before color temperature.','30 秒：在窗边拍灰卡，先把色温调到正常，再用 Tint 去绿。','30 sec: Shoot a gray card by the window; set color temperature first, then remove green with tint.','color-checker'),
+ ('shoot','Zebra','斑马纹','Zebra','相机在过曝区域叠出的斜纹提示；设到 90% 或 95% 用来保护皮肤和高光。','Diagonal stripes the camera overlays on overexposed areas; set around 90% or 95% to protect skin and highlights.','30 秒：把斑马纹设到 90%，拍一条人脸并确认条纹只落在纯白高光。','30 sec: Set zebra to 90%, shoot a face and confirm stripes sit only on pure white highlights.','exposure-check'),
+ ('shoot','Histogram','直方图','Histogram','按亮度统计像素分布的图；看两端是否堆墙，决定曝光而不是看屏幕亮度。','A graph of pixel brightness; check both ends for clipping before trusting the monitor.','30 秒：对着同一张脸开关斑马纹与直方图，确认两者都指向同一曝光。','30 sec: Toggle zebra and histogram on one face and confirm both agree on the exposure.','exposure-check'),
+ ('shoot','Waveform','波形图','Waveform','按画面横向位置显示亮度的示波器；能看出哪儿亮、哪儿黑，比直方图多了位置。','A scope that plots brightness against horizontal position, showing where tones sit across the frame.','30 秒：用波形图看窗口与脸，把脸放到 60–70 IRE 区间。','30 sec: Use the waveform on window and face, and place skin around 60 to 70 IRE.','waveform'),
+ ('post','Vectorscope','矢量示波器','Vectorscope','显示色相与饱和度的圆形示波器；用来检查肤色线、整体偏色与过饱和。','A circular scope showing hue and saturation; use it to check skin-tone line, overall cast and clipping.','30 秒：打开矢量示波器，确认肤色沿肤色线而不是飘向绿或红。','30 sec: Open the vectorscope and confirm skin sits on the skin-tone line rather than drifting green or red.','scopes'),
+ ('tools','Shutter angle','快门角度','Shutter angle','用角度表示快门开合时间；180° 在 25 fps 下等于 1/50 秒，动作模糊更自然。','Expresses shutter open time as an angle; 180 degrees at 25 fps is 1/50 second and gives natural motion blur.','30 秒：把快门从 180° 调到 90°，各拍一段挥手，比较拖影与运动感。','30 sec: Shoot a wave at 180 and 90 degrees shutter angle and compare blur and motion feel.','shutter-angle'),
+ ('tools','ND filter','中灰滤镜','ND filter','均匀减光的无色滤镜，让强光下仍能用大光圈与慢快门；买前按档数计算。','A neutral filter that cuts light evenly so you can keep a wide aperture or slow shutter in bright sun; choose by stops.','30 秒：用 ND 计算器算出 4 档需求，拍 3 秒确认没有偏色与暗角。','30 sec: Use the ND calculator for four stops, shoot three seconds and check cast and vignetting.','nd-calculator'),
+ ('tools','Polarizer','偏振镜','Polarizer','旋转后可压掉水面、玻璃与天空的部分反光；会吃 1–2 档光，广角易出现不均匀天空。','A rotatable filter that removes some reflection from water, glass and sky; it costs one to two stops and can darken wide skies unevenly.','30 秒：转动偏振镜各拍 1 张，保留反光最少但不发紫的那张。','30 sec: Rotate the polarizer for two shots and keep the one with less glare and no purple cast.','nd-filter'),
+ ('shoot','Fill light','辅光','Fill light','从主光反侧补暗部的灯或反光板；只抬阴影，不抢主光方向。','Light or bounce opposite the key that lifts shadows without stealing the key direction.','30 秒：关掉辅光看阴影，再打开确认暗部有细节但不出现第二影子。','30 sec: Turn fill off to read the shadow, then on again and confirm detail with no second shadow.','lighting-one-light'),
+ ('shoot','Backlight','轮廓光','Backlight','从人物或物体后方打来的光，勾出边缘与空间；要防止镜头吃光发灰。','Light from behind the subject that draws an edge and depth; keep it from flaring into the lens.','30 秒：把灯移到人物后 45°，加遮扉看发丝边缘是否干净。','30 sec: Move the light 45 degrees behind the subject, add a flag and check the edge is clean.','lighting-window'),
+ ('shoot','Practical light','实用光','Practical light','画面里看得见的灯：台灯、窗灯、霓虹；要有意识地控制亮度与色温。','A lamp or light source visible in frame; you must control its brightness and color like any other light.','30 秒：关掉现场灯看基础曝光，再开实用光确认它没有过曝成白块。','30 sec: Note the base exposure with practicals off, then on, checking they do not blow out.','practical-light'),
+ ('shoot','Golden hour','黄金时刻','Golden hour','日落前或日出后阳光低、色温暖的一段时间；光比变化快，要按分钟排表。','The low, warm-light window near sunrise or sunset; light shifts fast, so schedule by the minute.','30 秒：查当天日落时间，倒推 60 分钟列出必须拍完的 3 个镜头。','30 sec: Check sunset, subtract 60 minutes and list three shots that must finish in the window.','lighting-window'),
+ ('tools','Aspect ratio','画幅比例','Aspect ratio','画面宽与高之比，如 16:9 或 9:16；它决定构图、安全区和交付容器。','The ratio of frame width to height, such as 16:9 or 9:16; it drives composition, safe areas and delivery.','30 秒：用画幅计算器把 16:9 切为 9:16，写下需要重排的 2 处字幕。','30 sec: Use the aspect calculator to compare 16:9 and 9:16, and note two subtitle changes needed.','aspect-calculator'),
+ ('tools','Frame rate','帧率','Frame rate','每秒记录的帧数；决定运动平滑与慢动作空间，改变它要同步快门与交付设置。','Frames recorded per second; it sets motion and slow-motion range, and changing it affects shutter and delivery.','30 秒：设定 25 fps 与 50 fps 各拍 2 秒，写下哪些镜头需要慢放。','30 sec: Shoot two seconds at 25 and 50 fps and note which shots need slow motion.','frame-rate'),
+ ('tools','Codec','编码器','Codec','把画面压成文件的编码方式，如 H.264、ProRes；影响画质、体积与电脑压力。','The method that compresses picture into a file, such as H.264 or ProRes; it changes quality, size and edit load.','30 秒：按交付用途选 1 个编码，写清分辨率、码率与容器再导出测试 10 秒。','30 sec: Choose one codec for delivery, write resolution and bitrate, then export a 10-second test.','export-h264'),
+ ('tools','Chroma subsampling','色度抽样','Chroma subsampling','颜色信息相对亮度被压缩的比例，如 4:2:0；调色和抠像前要知道素材损失了多少色彩。','How much color detail is stored relative to brightness, such as 4:2:0; know the loss before grading or keying.','30 秒：查相机菜单确认录制是 4:2:0 还是 4:2:2，并记在项目规格里。','30 sec: Check whether the camera records 4:2:0 or 4:2:2 and note it in the project spec.','export-h264'),
+ ('post','True peak','真峰值','True peak','采样重建后的真实最高电平，可能比采样峰值高；交付前要控制在平台上限下。','The real maximum level after reconstruction, which can exceed sample peak; keep it below the platform ceiling.','30 秒：用响度表看真峰值，若超过 -1 dBTP 就降总线 1 dB 再测。','30 sec: Read true peak on the meter; if above -1 dBTP, lower the master 1 dB and check again.','loudness'),
+ ('post','ADR','自动对白替换','ADR','在棚里按画面重录对白，用来修现场噪声或台词错误；口型、呼吸与空间要重配。','Re-recording dialogue in a studio to match picture when location sound fails; lip sync, breath and room must be rebuilt.','30 秒：挑一句有噪声的台词写 3 个重录原因，并标出需要补的环境声。','30 sec: Pick one noisy line, write three reasons to re-record it and note the room tone needed.','sound-post-workflow'),
+ ('tools','Lavalier mic','领夹麦','Lavalier mic','夹在衣领附近的小型麦克风；离嘴近、能藏线，但要防摩擦与衣物遮挡。','A small mic clipped near the collar; close to the mouth and easy to hide, but prone to cloth rustle and blockage.','30 秒：夹好领夹麦后让说话人转头、低头，戴耳机确认没有摩擦声。','30 sec: Clip the lav, have the speaker turn and look down, and listen for rustle.','wireless-lav'),
+ ('tools','Boom mic','枪麦','Boom mic','装在杆前端的指向性麦克风；靠位置得到干净对白，比后期降噪可靠。','A directional mic on a pole; it gets clean dialogue by position, which beats fixing it in post.','30 秒：把枪麦放到画外 40 cm、略高于头顶，录 10 秒确认对白清楚。','30 sec: Place the boom 40 cm out of frame just above the head and record 10 seconds to confirm clarity.','shotgun-mic'),
+ ('tools','Ambience','环境声','Ambience','场景在没有对白和动作时的空间声；录制 30 秒以上，剪辑时可填缝与统一空间。','The sound of a space without dialogue or action; record 30 seconds or more to fill edits and smooth space.','30 秒：全场安静后录 30 秒环境声，回听是否有人声、脚步或空调突变。','30 sec: Record 30 seconds of room tone and listen for voices, steps or air-conditioning changes.','room-tone-record'),
+ ('post','Sound design','声音设计','Sound design','为画面设计细节声、空间与情绪；不是堆音效，而是让动作和空间更可信。','Choosing detail sounds, space and feel for the picture; not stacking effects, but making action and place believable.','30 秒：给一个开门镜头列 3 层声音：门锁、地板、房间底噪。','30 sec: For one door shot, list three sound layers: latch, floor and room tone.','sound-post-workflow'),
+ ('post','Color contrast','色彩对比','Color contrast','用冷暖和明暗把主体与背景分开；先看分离度，再谈风格。','Separating subject and background with warm-cool and light-dark contrast; solve separation before style.','30 秒：把画面转成黑白看主体是否仍突出，再决定加不加冷暖差。','30 sec: Turn the frame black and white; if the subject still reads, then decide on warm-cool contrast.','color-management'),
+ ('post','Color space','色彩空间','Color space','一组定义颜色范围与编码方式的规则，如 Rec.709、Rec.2020；转码前必须统一。','Rules defining the range and encoding of color, such as Rec.709 or Rec.2020; align it before converting files.','30 秒：检查相机、剪辑时间线和导出设置的色彩空间是否都写 Rec.709。','30 sec: Check that camera, timeline and export all state Rec.709.','color-management'),
+ ('post','Rec.709','Rec.709 色彩标准','Rec.709','高清 SDR 的常用色彩标准；网络与电视交付默认按它校验亮度与色域。','The common HD SDR color standard; online and broadcast delivery are checked against it by default.','30 秒：把导出指定为 Rec.709，回放灰卡与肤色确认没有偏灰或过饱和。','30 sec: Export as Rec.709 and check gray card and skin for flatness or oversaturation.','color-management'),
+ ('post','HDR','高动态范围','HDR','比 SDR 保留更多亮度与色彩细节的交付格式；需要 HDR 监看与平台支持，不能只看普通屏。','A delivery format with more brightness and color detail than SDR; it needs HDR monitoring and platform support.','30 秒：先确认平台与显示器支持哪种 HDR，再决定是否需要 1000 尼特监看。','30 sec: Confirm which HDR format platform and monitor support before planning 1000-nit monitoring.','hdr-workflow'),
+ ('post','Bit depth','位深','Bit depth','每个颜色通道用多少位记录明暗，如 8-bit 或 10-bit；位深高，调色时更不容易断层。','How many bits store each color channel, such as 8-bit or 10-bit; more bits resist banding in the grade.','30 秒：查项目记录是 8-bit 还是 10-bit，并写下是否足够做天空渐变。','30 sec: Check whether the project is 8-bit or 10-bit and note whether sky gradients will hold.','color-management'),
+ ('post','Chroma key','色度键','Chroma key','按颜色把绿幕或蓝幕抠掉，换成新背景；光线均匀与边缘处理决定成败。','Removes a green or blue screen by color to replace the background; even light and edge work decide the result.','30 秒：拍 5 秒绿幕，用键控看头发边缘是否带绿，再补一层溢色抑制。','30 sec: Shoot five seconds on green, key it to check hair edges, then add spill suppression.','keying'),
+ ('post','Green screen','绿幕','Green screen','一块高饱和绿色背景，用来后期替换场景；人物离幕至少 1 米，避免绿光反射。','A saturated green backdrop for replacing the set in post; keep the subject at least one meter away to avoid green spill.','30 秒：让人物离绿幕 1 米，检查肩膀与头发有没有明显绿边。','30 sec: Place the subject one meter from green and check shoulders and hair for green spill.','keying'),
+ ('animation','Motion blur','运动模糊','Motion blur','快速动作在单帧里留下的拖影；由快门或后期决定，缺失会让动作像卡帧。','The smear a fast action leaves in one frame, set by shutter or post; without it motion looks choppy.','30 秒：拍一段快速挥手，对比有与无运动模糊各 1 秒，选更自然的。','30 sec: Shoot a fast wave with and without motion blur for one second and keep the natural one.','animation-principles'),
+ ('animation','Frame blending','帧混合','Frame blending','把相邻两帧叠成中间帧来补帧；能让慢动作更顺，也可能产生重影。','Blends adjacent frames to create in-between frames; smooths slow motion but can ghost.','30 秒：把一段 25 fps 慢放到 50%，对比帧混合开与关各 2 秒。','30 sec: Slow 25 fps footage to 50% and compare frame blending on and off for two seconds.','animation-timing'),
+ ('animation','Rotoscope','转描','Rotoscope','逐帧描出真人或物体轮廓，用来抠像、画动画或加特效；费工但控制最细。','Tracing live-action outlines frame by frame for keying, animation or effects; slow but precise.','30 秒：挑 12 帧挥手画面描出轮廓，检查边缘是否抖动。','30 sec: Trace 12 frames of a wave and check edge stability.','rotoscoping'),
+ ('animation','Onion skin','洋葱皮','Onion skin','动画软件把前后帧半透明叠在当前帧上；用来对齐动作与间距。','An animation view that ghosts previous and next frames under the current one for spacing and alignment.','30 秒：打开洋葱皮看 3 帧循环，确认第 1 帧与下一循环接缝不错位。','30 sec: Turn onion skin on for a three-frame cycle and check the loop seam.','2d-animation'),
+ ('story','Beat sheet','节拍表','Beat sheet','把故事拆成一串短节拍并标出转折；适合在写完整剧本前先查结构。','A list of short story beats with turns marked; use it to test structure before drafting the full script.','30 秒：为 90 秒短片写 8 个节拍，并在每拍旁标上秒数。','30 sec: Write eight beats for a 90-second short and put seconds beside each.','three-act'),
+ ('story','Treatment','策划案','Treatment','用文字与参考图说明影片方向、结构与基调的提案；拍摄前让各方对齐。','A written and visual proposal for direction, structure and tone; align everyone before shooting.','30 秒：写 3 段策划案：问题、做法、成片样式，各配 1 张参考图。','30 sec: Write three treatment paragraphs: problem, approach, look, each with one reference image.','treatment'),
+ ('animation','Animatic','动态分镜','Animatic','把分镜按时间剪成带临时声音的动态预览；用来查节奏与镜头长度。','Storyboard panels cut to timing with temporary sound to test pace and shot length.','30 秒：把 6 张分镜按 24 秒排进时间线，删掉看不懂的那一张。','30 sec: Lay six storyboard panels on a 24-second timeline and cut the one that confuses.','animatic-boarding'),
+ ('story','Script breakdown','剧本拆解','Script breakdown','把剧本拆成角色、道具、场地、特技与时间需求，用来做预算和通告。','Breaking a script into cast, props, locations, stunts and time needs for budget and call sheets.','30 秒：选 1 页剧本，用 4 种颜色标出角色、道具、场地与特技。','30 sec: Mark one script page in four colors for cast, props, location and stunts.','stripboard'),
+ ('shoot','Shooting ratio','拍摄比','Shooting ratio','拍到的素材时长与成片时长之比；纪录与广告通常要留更高余量。','The ratio of shot material to finished runtime; documentary and ads usually need a higher margin.','30 秒：90 秒成片按 10:1 算需要 900 秒素材，写下当前已拍多少。','30 sec: For a 90-second cut at 10:1, plan 900 seconds of material and note how much is shot.','shot-list'),
+ ('shoot','Pickup','补拍','Pickup','主拍结束后为补漏或改台词追加的小镜头；要带原服装与连续性记录。','A small extra shoot after principal photography to fill gaps or change a line; bring wardrobe and continuity notes.','30 秒：把补拍写成 3 行清单：缺什么、为什么缺、何时补。','30 sec: Write a three-line pickup list: what is missing, why, and when to shoot it.','shot-list'),
+ ('post','Stem','分轨','Stem','把混音按对白、音乐、音效分开的成组轨道；交付或重混时给平台与译制用。','Grouped mix tracks by dialogue, music and effects, delivered for platform delivery or foreign versions.','30 秒：导出 3 条分轨，分别独听确认没有漏掉对白或音效。','30 sec: Export three stems and solo each to confirm no dialogue or effect is missing.','sound-post-workflow'),
+ ('tools','Noise floor','本底噪声','Noise floor','设备或房间在没有目标声音时的噪声电平；录音前先测，才能判断信噪比够不够。','The noise level of a room or device with no target sound; measure it before recording to judge headroom.','30 秒：安静房间录 10 秒，读本底噪声并写下是否需要换场地。','30 sec: Record 10 seconds of a quiet room, read the noise floor and note whether to move.','audio-noise-fix'),
+]
+
+assert len(NEW) == 60, len(NEW)
+
+def js_escape(v):
+    return json.dumps(v, ensure_ascii=False)
+
+lines = []
+for site, zh, en, en_label, dz, de, az, ae, slug in NEW:
+    lines.append(
+        '  { site: %s, term: { zh: %s, en: %s }, def: { zh: %s, en: %s }, action: { zh: %s, en: %s }, href: %s },'
+        % (js_escape(site), js_escape(zh), js_escape(en_label), js_escape(dz), js_escape(de), js_escape(az), js_escape(ae), js_escape('?r=article/' + slug))
+    )
+
+app_path = ROOT / 'app/tvcn-ui-v2.js'
+s = app_path.read_text(encoding='utf-8')
+marker = '\n];\n\nconst GLOSSARY_FORMAT_MAP'
+if marker not in s:
+    raise SystemExit('GLOSSARY end marker not found')
+if 'A-roll' in s and '主线镜头' in s:
+    print('glossary already extended')
+else:
+    s = s.replace(marker, '\n' + ',\n'.join(lines) + '\n];\n\nconst GLOSSARY_FORMAT_MAP', 1)
+    app_path.write_text(s, encoding='utf-8')
+    print('appended 60 glossary entries')
+
+# update count strings in build-site.mjs
+bpath = ROOT / 'generator/build-site.mjs'
+b = bpath.read_text(encoding='utf-8')
+b = b.replace("'术语表 / 100 条' : 'Glossary / 100 terms'", "`术语表 / ${GLOSSARY.length} 条` : `Glossary / ${GLOSSARY.length} terms`")
+b = b.replace("'按站点分组的 100 条常用术语。每条给一句可执行的定义，并链到相关指南；没有对应指南的，转到搜索。' : 'One hundred working terms grouped by desk.", "`按站点分组的 ${GLOSSARY.length} 条常用术语。每条给一句可执行的定义，并链到相关指南；没有对应指南的，转到搜索。` : `Working terms grouped by desk (${GLOSSARY.length} in total).")
+b = b.replace("'100 条影像制作术语，按站点分组，每条给一句可执行定义、30 秒动作、易混项和相关指南链接。' : 'One hundred video-production terms, grouped by desk, each with an actionable definition, a 30-second action, confusion p", "`${GLOSSARY.length} 条影像制作术语，按站点分组，每条给一句可执行定义、30 秒动作、易混项和相关指南链接。` : `${GLOSSARY.length} video-production terms, grouped by desk, each with an actionable definition, a 30-second action, confusion p")
+bpath.write_text(b, encoding='utf-8')
+
+# build terminology-en.json from existing glossary + new entries
+import re
+s = app_path.read_text(encoding='utf-8')
+i = s.find('const GLOSSARY = ['); j = s.find('const GLOSSARY_FORMAT_MAP')
+seg = s[i:j]
+existing = re.findall(r'term: \{ zh: "([^"]+)", en: "([^"]+)" \}', seg)
+# all terms are in app order; rebuild term map with definitions from JS via a minimal node eval is safer
+# write JSON with zh/en pairs and site/slug; enrich def/action in English via regex parse
+terms = []
+pat = re.compile(r'\{ site: "([^"]+)", term: \{ zh: "([^"]+)", en: "([^"]+)" \}, def: \{ zh: "((?:[^"\\]|\\.)*)", en: "((?:[^"\\]|\\.)*)" \}, action: \{ zh: "((?:[^"\\]|\\.)*)", en: "((?:[^"\\]|\\.)*)" \}, href: "([^"]+)" \}')
+for m in pat.finditer(seg):
+    site, zh, en, dz, de, az, ae, href = [json.loads('"' + x + '"') if k in (1, 2, 3, 4, 5, 6) else x for k, x in enumerate(m.groups())]
+    terms.append({'zh': zh, 'en': en, 'site': site, 'slug_en': en, 'definition_en': de, 'action_en': ae, 'guide': href.replace('?r=article/', '')})
+out = {'schema_version': 1, 'generated_at': '2026-12-16', 'source': 'app/tvcn-ui-v2.js GLOSSARY', 'term_count': len(terms), 'terms': terms}
+(ROOT / 'generator/data/terminology-en.json').write_text(json.dumps(out, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+print('terminology terms:', len(terms))

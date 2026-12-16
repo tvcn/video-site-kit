@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T10:30:50.234Z",
+  "checked_at": "2026-12-16T10:56:09.821Z",
   "out_dir": "out",
   "budget": {
     "schema_version": 1,
@@ -13,26 +13,20 @@
     "app_shell_max_bytes": 204800
   },
   "html": {
-    "count": 2224,
-    "max_bytes": 161302,
+    "count": 2256,
+    "max_bytes": 48566,
     "top": [
-      {
-        "rel": "main/en/glossary/index.html",
-        "ext": ".html",
-        "bytes": 161302,
-        "gzip": 33349
-      },
-      {
-        "rel": "main/glossary/index.html",
-        "ext": ".html",
-        "bytes": 147379,
-        "gzip": 32490
-      },
       {
         "rel": "ai/drama/storyboard/index.html",
         "ext": ".html",
         "bytes": 48566,
         "gzip": 13680
+      },
+      {
+        "rel": "main/en/glossary/shoot/index.html",
+        "ext": ".html",
+        "bytes": 47913,
+        "gzip": 9565
       },
       {
         "rel": "ai/en/drama/storyboard/index.html",
@@ -41,25 +35,31 @@
         "gzip": 11929
       },
       {
+        "rel": "main/en/glossary/post/index.html",
+        "ext": ".html",
+        "bytes": 46347,
+        "gzip": 9375
+      },
+      {
         "rel": "tools/index.html",
         "ext": ".html",
         "bytes": 45105,
-        "gzip": 16545
+        "gzip": 16542
       }
     ]
   },
   "css": {
     "ai": {
-      "bytes": 122236,
-      "gzip": 20097,
+      "bytes": 56447,
+      "gzip": 10871,
       "files": [
         "ai/assets/ai6.css",
         "ai/assets/article.css"
       ]
     },
     "animation": {
-      "bytes": 98897,
-      "gzip": 17824,
+      "bytes": 49056,
+      "gzip": 10181,
       "files": [
         "animation/assets/article.css",
         "animation/assets/reading.css",
@@ -67,8 +67,8 @@
       ]
     },
     "context": {
-      "bytes": 98897,
-      "gzip": 17824,
+      "bytes": 49548,
+      "gzip": 10302,
       "files": [
         "context/assets/article.css",
         "context/assets/reading.css",
@@ -76,8 +76,8 @@
       ]
     },
     "formats": {
-      "bytes": 98897,
-      "gzip": 17824,
+      "bytes": 49520,
+      "gzip": 10295,
       "files": [
         "formats/assets/article.css",
         "formats/assets/reading.css",
@@ -85,10 +85,9 @@
       ]
     },
     "main": {
-      "bytes": 177569,
-      "gzip": 31083,
+      "bytes": 57123,
+      "gzip": 12340,
       "files": [
-        "main/app/tvcn-ui-v2.css",
         "main/assets/app-shell.css",
         "main/assets/article.css",
         "main/assets/reading.css",
@@ -96,8 +95,8 @@
       ]
     },
     "post": {
-      "bytes": 98897,
-      "gzip": 17824,
+      "bytes": 49056,
+      "gzip": 10181,
       "files": [
         "post/assets/article.css",
         "post/assets/reading.css",
@@ -105,8 +104,8 @@
       ]
     },
     "shoot": {
-      "bytes": 98897,
-      "gzip": 17824,
+      "bytes": 49494,
+      "gzip": 10293,
       "files": [
         "shoot/assets/article.css",
         "shoot/assets/reading.css",
@@ -114,8 +113,8 @@
       ]
     },
     "story": {
-      "bytes": 98897,
-      "gzip": 17824,
+      "bytes": 48673,
+      "gzip": 10160,
       "files": [
         "story/assets/article.css",
         "story/assets/reading.css",
@@ -123,8 +122,8 @@
       ]
     },
     "tools": {
-      "bytes": 98897,
-      "gzip": 17824,
+      "bytes": 49845,
+      "gzip": 10332,
       "files": [
         "tools/assets/article.css",
         "tools/assets/reading.css",
@@ -175,27 +174,6 @@
   "app_shell": {
     "bytes": 9420
   },
-  "violations": [
-    "HTML main/en/glossary/index.html: 161302 > 51200",
-    "HTML main/glossary/index.html: 147379 > 51200",
-    "CSS ai: 122236 > 61440",
-    "CSS gzip ai: 20097 > 15360",
-    "CSS animation: 98897 > 61440",
-    "CSS gzip animation: 17824 > 15360",
-    "CSS context: 98897 > 61440",
-    "CSS gzip context: 17824 > 15360",
-    "CSS formats: 98897 > 61440",
-    "CSS gzip formats: 17824 > 15360",
-    "CSS main: 177569 > 61440",
-    "CSS gzip main: 31083 > 15360",
-    "CSS post: 98897 > 61440",
-    "CSS gzip post: 17824 > 15360",
-    "CSS shoot: 98897 > 61440",
-    "CSS gzip shoot: 17824 > 15360",
-    "CSS story: 98897 > 61440",
-    "CSS gzip story: 17824 > 15360",
-    "CSS tools: 98897 > 61440",
-    "CSS gzip tools: 17824 > 15360"
-  ],
-  "ok": false
+  "violations": [],
+  "ok": true
 }

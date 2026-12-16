@@ -1,55 +1,55 @@
 {
   "schema_version": 1,
   "generated_at": "2026-12-16T10:13:50.693Z",
-  "duration_seconds": 96.2,
-  "files": 8216,
-  "bytes": 111419687,
-  "digest": "26350468013c4bb47595a21ead79c55c2eb77ebea7b2ad587dc5c2c76a80a22b",
+  "duration_seconds": 94.8,
+  "files": 8248,
+  "bytes": 111524098,
+  "digest": "8bdf748a616daaa60f9a869315ec278a4ad39bf2f9eb785d57d1bf59c007edf1",
   "sites": {
     "ai": {
       "files": 138,
-      "bytes": 5195885,
-      "digest": "6d70c0b0d7204a0d9070796aab779001b9d762d64b5e501ed0776a5f8c967fdf"
+      "bytes": 5130096,
+      "digest": "1b422be3d14df5758d204f5cd9c9826be669dc5d1fb0a6794924fcbf230174bd"
     },
     "animation": {
       "files": 300,
-      "bytes": 6156362,
-      "digest": "2b9950810602e77cb5e69c0c666dc3597c13a5f33fc8e8742a8e692ea395357d"
+      "bytes": 6106517,
+      "digest": "be5618c58d720cd1f633e5918d3e40a4302dc085b7e9f485b9e26b6fb642d748"
     },
     "context": {
       "files": 345,
-      "bytes": 6292848,
-      "digest": "90c751ab1fe0967e28527d9e8381da6f300bc79198d9db266f58ba52d9a67598"
+      "bytes": 6243495,
+      "digest": "c6478a10fb75b51087f03a529934eff048feccfe8f2ea2a10738e4202bee5d03"
     },
     "formats": {
       "files": 539,
-      "bytes": 9925911,
-      "digest": "8174d6da6cd9fb47e6c7ff16dc583b017be323801ac5f38d70b46fd108ce0a1c"
+      "bytes": 9876530,
+      "digest": "49359d3c7d5f2711e8f0bd8f6659e4e9385104fb4f9cd04b1370f0996c266c0e"
     },
     "main": {
-      "files": 4811,
-      "bytes": 44211962,
-      "digest": "b28d4206d69f9d86614b018bf750ccea15c28a85e54a2d8d614495a96ce4bc8f"
+      "files": 4843,
+      "bytes": 44729275,
+      "digest": "9729c53aead70e8f87068e37d6896bd0ffc55633b7a9608beecbf8c70171cabe"
     },
     "post": {
       "files": 409,
-      "bytes": 8150887,
-      "digest": "09f147439bc88e97e16a5160f1c73290d7a05f727b221baf1e6263c3d8e88528"
+      "bytes": 8101042,
+      "digest": "ab367133d3924562e507060201f7d210716c3a46646f57276a100eddd515e3a7"
     },
     "shoot": {
       "files": 408,
-      "bytes": 8737481,
-      "digest": "dffb69641615c3b4ea3c6d8efd21a25ee649f954c43bf24f9081a08459b450fd"
+      "bytes": 8688074,
+      "digest": "a22dc007003079105ca6b17743a46cc9213569aee78e544936778d9dad673e64"
     },
     "story": {
       "files": 363,
-      "bytes": 7317137,
-      "digest": "57701372692648e1236d5f51e100a5d324baf73ce547f7c1f097ee2ade4c24d8"
+      "bytes": 7266909,
+      "digest": "ad31c95a9df012b856f4c366f9074976cb5c844754e7777e7a3df513e7644bcc"
     },
     "tools": {
       "files": 903,
-      "bytes": 15431214,
-      "digest": "9c699bc8f6cde7a2e04fbb87371afd1d1d219860b47057f74eeea544981e34de"
+      "bytes": 15382160,
+      "digest": "361b2c16c83addb6b413c262492cdd8b041478a7c5bdb18f8969dcddbc22293a"
     }
   },
   "gates": []

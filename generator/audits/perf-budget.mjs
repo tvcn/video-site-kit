@@ -43,7 +43,7 @@ for (const r of htmlRows) {
 const cssBudget = budget.css_total_max_bytes;
 const cssGzipBudget = budget.css_total_max_gzip_bytes;
 const cssBySite = {};
-for (const r of rows.filter((x) => x.ext === '.css')) {
+for (const r of rows.filter((x) => x.ext === '.css' && !isAppShell(x.rel))) {
   const site = r.rel.includes('/') ? r.rel.split('/')[0] : '(root)';
   if (!cssBySite[site]) cssBySite[site] = { bytes: 0, gzip: 0, files: [] };
   cssBySite[site].bytes += r.bytes;

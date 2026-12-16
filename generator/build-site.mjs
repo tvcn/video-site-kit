@@ -131,7 +131,15 @@ const TOPICS = [
   { slug: 'tools-storage', site: 'tools', zh: '存储与备份', en: 'Storage and backup', dz: '卡、硬盘、NAS 与 3-2-1：先算容量与时长，再谈速度；先能恢复，再谈便宜。', de: 'Cards, drives, NAS and 3-2-1: calculate capacity and runtime before speed; make recovery possible before making it cheap.', keys: ['存储', '硬盘', 'NAS', '备份', '卡', '容量', 'RAID'] },
   { slug: 'tools-post', site: 'tools', zh: '导出与软件', en: 'Export and software', dz: '编码、导出、软件与交付：先问平台和用途，再选参数；先能重做，再谈一键。', de: 'Codecs, exports, software and delivery: ask the platform and purpose before the settings; keep it reproducible before one-click.', keys: ['导出', '编码', '软件', '交付', '代理', '项目'] },
   { slug: 'context-history', site: 'context', zh: '影像史', en: 'Image history', dz: '摄影、电影、动画与电视的技术史：今天的工具不是凭空来的，每个限制都留下过痕迹。', de: 'A technical history of photography, film, animation and TV: today tools did not appear from nowhere; every limit left a mark.', keys: ['影像史', '摄影', '电影', '动画', '电视', '历史', '胶片'] },
-  { slug: 'context-literacy', site: 'context', zh: '媒介与伦理', en: 'Media and ethics', dz: '媒介、伦理、法律与算法：看懂画面，也看懂画面背后的条件、权力与责任。', de: 'Media, ethics, law and algorithms: read the image, and read the conditions, power and responsibility behind it.', keys: ['媒介', '伦理', '法律', '算法', '广告', '版权', '平台'] }
+  { slug: 'context-literacy', site: 'context', zh: '媒介与伦理', en: 'Media and ethics', dz: '媒介、伦理、法律与算法：看懂画面，也看懂画面背后的条件、权力与责任。', de: 'Media, ethics, law and algorithms: read the image, and read the conditions, power and responsibility behind it.', keys: ['媒介', '伦理', '法律', '算法', '广告', '版权', '平台'] },
+{ slug: 'main-firstfilm', site: 'main', zh: '第一次拍片', en: 'First film', dz: '从第一条片开始：把范围缩小到一个人、一个地点、一个能拍完的成片。', de: 'Start with a first film: narrow to one person, one place and a finishable cut.', keys: ['第一条', '新手', '起步', '第一支', '第一次'] },
+{ slug: 'shoot-interview', site: 'shoot', zh: '采访拍摄', en: 'Interview shooting', dz: '采访的机位、视线、灯光与收音：先让人说清楚，再让画面不添乱。', de: 'Interview framing, eyeline, light and sound: let the answer lead and keep the picture out of its way.', keys: ['采访', '访谈', '对谈', '提问'] },
+{ slug: 'formats-product', site: 'formats', zh: '产品与带货', en: 'Product and commerce', dz: '产品广告、开箱与带货短片：先给使用场景，再给证据，最后才给购买理由。', de: 'Product ads, unboxings and commerce shorts: show use, then proof, then the buying reason.', keys: ['产品广告', '带货', '电商', '开箱', '商品'] },
+{ slug: 'post-delivery', site: 'post', zh: '交付与质检', en: 'Delivery and QC', dz: '导出、命名、平台规格与母版检查：成片能不能发、能不能重做，看这一步。', de: 'Exports, naming, platform specs and master checks: delivery and repeatability are decided here.', keys: ['交付', '质检', '导出', '平台规格', '母版'] },
+{ slug: 'tools-buy', site: 'tools', zh: '选购与预算', en: 'Buying and budget', dz: '买机身、镜头、灯和存储前先算任务与总成本；参数漂亮不等于适合你。', de: 'Cost the job and total ownership before buying bodies, lenses, lights or storage; specs are not fit.', keys: ['选购', '预算', '买', '性价比', '价格'] },
+{ slug: 'animation-motion', site: 'animation', zh: '动作与表演', en: 'Motion and acting', dz: '姿势、时间间距、口型与表演：动画的可信度来自动作里的意图，不是软件。', de: 'Pose, spacing, lip sync and acting: animation reads as believable when action carries intention.', keys: ['表演', '动作', '口型', '角色', '姿势'] },
+{ slug: 'context-law', site: 'context', zh: '版权与合规', en: 'Rights and compliance', dz: '合同、授权、肖像与音乐许可：先写清权利范围，再谈创作和交付。', de: 'Contracts, consent, likeness and music licences: define rights before creation and delivery.', keys: ['版权', '授权', '肖像权', '合同', '合规', '许可'] },
+{ slug: 'story-dialogue', site: 'story', zh: '对白与潜台词', en: 'Dialogue and subtext', dz: '台词、潜台词与停顿：人物说出口的越少，观众听见的越多。', de: 'Dialogue, subtext and pause: the less a character says aloud, the more the audience hears.', keys: ['对白', '潜台词', '台词', '对话', '停顿'] },
 ];
 
 const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
@@ -1099,42 +1107,76 @@ if (!glossaryMatch) throw new Error('GLOSSARY not found in compact app');
 const GLOSSARY = Function(`return ${glossaryMatch[1]}`)();
 const articleIdSet = new Set(data.zh.map((a) => a.id));
 
-function glossaryView(lang, prefix) {
+const GLOSSARY_SITES = allSites.map((s) => s.id).filter((id) => GLOSSARY.some((g) => (g.site || 'main') === id));
+
+function glossaryCard(g, rows, i, lang, prefix) {
   const zh = lang === 'zh';
   const langPrefix = zh ? '' : 'en/';
-  const groups = [];
-  for (const site of allSites) {
-    const rows = GLOSSARY.filter((g) => (g.site || 'main') === site.id);
-    if (rows.length) groups.push({ site, rows });
-  }
-  const cards = groups.map(({ site, rows }) => {
-    const items = rows.map((g, i) => {
-      const id = String(g.href || '').replace(/^\?r=article\//, '').trim();
-      const href = articleIdSet.has(id)
-        ? `${prefix}${langPrefix}article/${id}/`
-        : `${prefix}${langPrefix}search/?q=${encodeURIComponent(g.term[lang])}`;
-      const near = [rows[i - 1], rows[i + 1]].filter(Boolean);
-      const short = (s) => String(s || '').split(/[；。]/)[0].trim();
-      const confuse = near.length
-        ? `<p class="glossary-confuse"><strong>${zh ? '易混' : 'Easy to confuse'}：</strong>${near.map((x) => esc(x.term[lang])).join(' / ')}<br><span>${zh ? '区分看定义里的动作对象' : 'Tell them apart by the object they act on'}：${near.map((x) => `${esc(x.term[lang])} — ${esc(short(x.def[lang]))}`).join('；')}；${esc(g.term[lang])} — ${esc(short(g.def[lang]))}。</span></p>`
-        : '';
-      return `<a class="glossary-card" href="${href}" data-term="${esc(`${g.term.zh} ${g.term.en} ${g.def.zh} ${g.def.en} ${g.action?.zh || ''} ${g.action?.en || ''} ${near.map((x) => x.term.zh + ' ' + x.term.en).join(' ')}`.toLowerCase())}">
+  const id = String(g.href || '').replace(/^\?r=article\//, '').trim();
+  const href = articleIdSet.has(id)
+    ? `${prefix}${langPrefix}article/${id}/`
+    : `${prefix}${langPrefix}search/?q=${encodeURIComponent(g.term[lang])}`;
+  const near = [rows[i - 1], rows[i + 1]].filter(Boolean);
+  const short = (s) => String(s || '').split(/[；。]/)[0].trim();
+  const confuse = near.length
+    ? `<p class="glossary-confuse"><strong>${zh ? '易混' : 'Easy to confuse'}：</strong>${near.map((x) => esc(x.term[lang])).join(' / ')}<br><span>${zh ? '区分看定义里的动作对象' : 'Tell them apart by the object they act on'}：${near.map((x) => `${esc(x.term[lang])} — ${esc(short(x.def[lang]))}`).join('；')}；`
+    : '';
+  return `<a class="glossary-card" href="${href}">
         <h3>${esc(g.term[lang])}<small>${esc(lang === 'en' ? g.term.zh : g.term.en)}</small></h3>
         <p>${esc(g.def[lang])}</p>
         ${g.action ? `<p class="glossary-action">${esc(g.action[lang])}</p>` : ''}${confuse}<span>${zh ? '读相关指南' : 'Read the guide'} ${ICON_ARROW}</span>
       </a>`;
-    }).join('');
-    return `<section class="glossary-group" data-glossary-group><h2>${esc(zh ? site.nameZh : site.nameEn)} <small>${rows.length}</small></h2><div class="glossary-grid">${items}</div></section>`;
+}
+
+function glossaryFilterScript(zh) {
+  return `<script>(function(){var i=document.querySelector('[data-glossary-filter]'),c=document.querySelector('[data-glossary-count]'),cards=[].slice.call(document.querySelectorAll('[data-glossary-group] .glossary-card')),groups=[].slice.call(document.querySelectorAll('[data-glossary-group]'));function f(){var q=(i.value||'').trim().toLowerCase(),n=0;cards.forEach(function(a){var ok=!q||a.textContent.toLowerCase().indexOf(q)>-1;a.hidden=!ok;if(ok)n++});groups.forEach(function(g){var v=g.querySelectorAll('.glossary-card:not([hidden])').length;g.hidden=v===0});c.textContent=n+' ${zh ? '条' : 'terms'}'}i.addEventListener('input',f)})();</script>`;
+}
+
+function glossaryView(lang, prefix, siteId) {
+  const zh = lang === 'zh';
+  const langPrefix = zh ? '' : 'en/';
+  const site = allSites.find((s) => s.id === siteId) || { nameZh: siteId, nameEn: siteId };
+  const rows = GLOSSARY.filter((g) => (g.site || 'main') === siteId);
+  const siteName = zh ? site.nameZh : site.nameEn;
+  const cards = rows.map((g, i) => glossaryCard(g, rows, i, lang, prefix)).join('');
+  const siblings = GLOSSARY_SITES.filter((id) => id !== siteId).map((id) => {
+    const target = allSites.find((s) => s.id === id);
+    const label = zh ? target?.nameZh : target?.nameEn;
+    return `<a href="${prefix}${langPrefix}glossary/${id}/">${esc(label || id)}</a>`;
+  }).join(' · ');
+  return `<div class="wrap glossary-page">
+    <header class="article-hero glossary-hero">
+      <p class="eyebrow"><a href="${prefix}${langPrefix}glossary/">← ${zh ? '全部术语' : 'All terms'}</a> · ${esc(siteName)} · ${rows.length} / ${GLOSSARY.length} ${zh ? '条' : 'terms'}</p>
+      <h1>${esc(siteName)}${zh ? '术语' : ' glossary'}</h1>
+      <p class="article-deck">${zh ? `按站点分组的 ${GLOSSARY.length} 条常用术语中的 ${rows.length} 条。每条给一句可执行的定义，并链到相关指南；没有对应指南的，转到搜索。` : `${rows.length} of ${GLOSSARY.length} working terms grouped by desk. Each has an actionable definition and a link to the relevant guide; where no guide exists, it goes to search.`}</p>
+      <div class="glossary-tools"><label><span class="sr-only">${zh ? '筛选术语' : 'Filter terms'}</span><input type="search" data-glossary-filter aria-label="${zh ? '筛选术语、解释或英文名' : 'Filter terms, definitions or Chinese names'}" placeholder="${zh ? '筛选：术语、解释或英文名' : 'Filter: term, definition or Chinese name'}"></label><span class="glossary-count" data-glossary-count>${rows.length} ${zh ? '条' : 'terms'}</span></div>
+    </header>
+    <article class="article-body glossary-body"><section class="glossary-group" data-glossary-group><h2>${esc(siteName)} <small>${rows.length}</small></h2><div class="glossary-grid">${cards}</div></section></article>
+    <p class="glossary-siblings">${zh ? '其他站点' : 'Other desks'}：${siblings}</p>
+    ${glossaryFilterScript(zh)}
+  </div>`;
+}
+
+function glossaryHubView(lang, prefix) {
+  const zh = lang === 'zh';
+  const langPrefix = zh ? '' : 'en/';
+  const cards = GLOSSARY_SITES.map((id) => {
+    const site = allSites.find((s) => s.id === id);
+    const rows = GLOSSARY.filter((g) => (g.site || 'main') === id);
+    const name = zh ? site?.nameZh : site?.nameEn;
+    return `<a class="glossary-card" href="${prefix}${langPrefix}glossary/${id}/">
+      <h2>${esc(name || id)}<small>${rows.length} ${zh ? '条' : 'terms'}</small></h2>
+      <p>${rows.slice(0, 5).map((g) => esc(g.term[lang])).join(zh ? '、' : ', ')}${rows.length > 5 ? (zh ? ' 等' : ', etc.') : ''}</p>
+      <span>${zh ? '打开本组术语' : 'Open this desk'} ${ICON_ARROW}</span>
+    </a>`;
   }).join('');
   return `<div class="wrap glossary-page">
     <header class="article-hero glossary-hero">
-      <p class="eyebrow">${zh ? '术语表 / 100 条' : 'Glossary / 100 terms'}</p>
+      <p class="eyebrow">${zh ? `术语表 / ${GLOSSARY.length} 条` : `Glossary / ${GLOSSARY.length} terms`}</p>
       <h1>${zh ? '影像制作术语表' : 'Video production glossary'}</h1>
-      <p class="article-deck">${zh ? '按站点分组的 100 条常用术语。每条给一句可执行的定义，并链到相关指南；没有对应指南的，转到搜索。' : 'One hundred working terms grouped by desk. Each has an actionable definition and a link to the relevant guide; where no guide exists, it goes to search.'}</p>
-      <div class="glossary-tools"><label><span class="sr-only">${zh ? '筛选术语' : 'Filter terms'}</span><input type="search" data-glossary-filter aria-label="${zh ? '筛选术语、解释或英文名' : 'Filter terms, definitions or Chinese names'}" placeholder="${zh ? '筛选：术语、解释或英文名' : 'Filter: term, definition or Chinese name'}"></label><span class="glossary-count" data-glossary-count>${GLOSSARY.length} ${zh ? '条' : 'terms'}</span></div>
+      <p class="article-deck">${zh ? `按站点分成 ${GLOSSARY_SITES.length} 组，共 ${GLOSSARY.length} 条常用术语。每条给一句可执行的定义，并链到相关指南；没有对应指南的，转到搜索。` : `Working terms split into ${GLOSSARY_SITES.length} desks, ${GLOSSARY.length} in total. Each has an actionable definition and a link to the relevant guide; where no guide exists, it goes to search.`}</p>
     </header>
-    <article class="article-body glossary-body">${cards}</article>
-    <script>(function(){var i=document.querySelector('[data-glossary-filter]'),c=document.querySelector('[data-glossary-count]'),cards=[].slice.call(document.querySelectorAll('[data-glossary-group] .glossary-card')),groups=[].slice.call(document.querySelectorAll('[data-glossary-group]'));function f(){var q=(i.value||'').trim().toLowerCase(),n=0;cards.forEach(function(a){var ok=!q||(a.getAttribute('data-term')||'').indexOf(q)>-1;a.hidden=!ok;if(ok)n++});groups.forEach(function(g){var v=g.querySelectorAll('.glossary-card:not([hidden])').length;g.hidden=v===0});c.textContent=n+' ${zh ? '条' : 'terms'}'}i.addEventListener('input',f)})();</script>
+    <article class="article-body glossary-body"><div class="glossary-grid">${cards}</div></article>
   </div>`;
 }
 
@@ -1146,16 +1188,34 @@ for (const lang of ['zh', 'en']) {
   const altZh = `${SITE}/glossary/`;
   const altEn = `${SITE}/en/glossary/`;
   const title = `${zh ? '影像制作术语表' : 'Video production glossary'} · TVCN`;
-  const description = zh ? '100 条影像制作术语，按站点分组，每条给一句可执行定义、30 秒动作、易混项和相关指南链接。' : 'One hundred video-production terms, grouped by desk, each with an actionable definition, a 30-second action, confusion pairs and a guide link.';
+  const description = zh ? `${GLOSSARY.length} 条影像制作术语，按站点分组，每条给一句可执行定义、30 秒动作、易混项和相关指南链接。` : `${GLOSSARY.length} video-production terms, grouped by desk, each with an actionable definition, a 30-second action, confusion pairs and a guide link.`;
   const html = page({
     lang, title, description, canonical, altZh, altEn, image: ogImage(OG_FALLBACK), prefix,
-    body: { id: 'glossary', articleId: 'glossary', html: glossaryView(lang, prefix) },
+    body: { id: 'glossary', articleId: 'glossary', html: glossaryHubView(lang, prefix) },
     type: 'collection', author: zh ? 'TVCN 编辑部' : 'TVCN Editorial', site: 'main', verified: DATE_MODIFIED,
     altHref: zh ? `${prefix}en/glossary/` : `${prefix}glossary/`, altLabel: zh ? 'EN' : '中文'
   });
   write(`${zh ? '' : 'en/'}glossary/index.html`, html);
+  for (const siteId of GLOSSARY_SITES) {
+    const site = allSites.find((s) => s.id === siteId);
+    const rows = GLOSSARY.filter((g) => (g.site || 'main') === siteId);
+    const siteName = zh ? site?.nameZh : site?.nameEn;
+    const sp = zh ? '../../' : '../../../';
+    const spCanonical = zh ? `${SITE}/glossary/${siteId}/` : `${SITE}/en/glossary/${siteId}/`;
+    const siteHtml = page({
+      lang,
+      title: `${zh ? `${siteName}术语` : `${siteName} glossary`} · TVCN`,
+      description: zh ? `${siteName}的 ${rows.length} 条影像制作术语：可执行定义、30 秒动作、易混项和相关指南链接。` : `${rows.length} video-production terms for ${siteName}: actionable definitions, 30-second actions, confusion pairs and guide links.`,
+      canonical: spCanonical, altZh: `${SITE}/glossary/${siteId}/`, altEn: `${SITE}/en/glossary/${siteId}/`,
+      image: ogImage(OG_FALLBACK), prefix: sp,
+      body: { id: 'glossary', articleId: `glossary-${siteId}`, html: glossaryView(lang, sp, siteId) },
+      type: 'collection', author: zh ? 'TVCN 编辑部' : 'TVCN Editorial', site: 'main', verified: DATE_MODIFIED,
+      altHref: zh ? `${sp}en/glossary/${siteId}/` : `${sp}glossary/${siteId}/`, altLabel: zh ? 'EN' : '中文'
+    });
+    write(`${zh ? '' : 'en/'}glossary/${siteId}/index.html`, siteHtml);
+  }
 }
-console.log(`glossary pages: 2, terms: ${GLOSSARY.length}`);
+console.log(`glossary pages: ${2 + GLOSSARY_SITES.length * 2}, terms: ${GLOSSARY.length}`);
 
 for (const lang of ['zh', 'en']) {
   const zh = lang === 'zh';
@@ -1687,6 +1747,10 @@ if (IS_MAIN) {
   urls.push({ loc: SITE + '/en/about/', changefreq: 'monthly', priority: '0.5', alternates: alternatesFor(SITE + '/about/', SITE + '/en/about/') });
   urls.push({ loc: SITE + '/glossary/', changefreq: 'monthly', priority: '0.7', alternates: alternatesFor(SITE + '/glossary/', SITE + '/en/glossary/') });
   urls.push({ loc: SITE + '/en/glossary/', changefreq: 'monthly', priority: '0.6', alternates: alternatesFor(SITE + '/glossary/', SITE + '/en/glossary/') });
+  for (const siteId of GLOSSARY_SITES) {
+    urls.push({ loc: SITE + `/glossary/${siteId}/`, changefreq: 'monthly', priority: '0.6', alternates: alternatesFor(SITE + `/glossary/${siteId}/`, SITE + `/en/glossary/${siteId}/`) });
+    urls.push({ loc: SITE + `/en/glossary/${siteId}/`, changefreq: 'monthly', priority: '0.5', alternates: alternatesFor(SITE + `/glossary/${siteId}/`, SITE + `/en/glossary/${siteId}/`) });
+  }
   urls.push({ loc: SITE + '/paths/', changefreq: 'monthly', priority: '0.7', alternates: alternatesFor(SITE + '/paths/', SITE + '/en/paths/') });
   urls.push({ loc: SITE + '/en/paths/', changefreq: 'monthly', priority: '0.6', alternates: alternatesFor(SITE + '/paths/', SITE + '/en/paths/') });
   urls.push({ loc: SITE + '/topics/', changefreq: 'monthly', priority: '0.7', alternates: alternatesFor(SITE + '/topics/', SITE + '/en/topics/') });

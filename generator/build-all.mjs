@@ -68,6 +68,9 @@ fs.rmSync(aiOut, { recursive: true, force: true });
 fs.cpSync(path.join(root, 'generator/ai6/site'), aiOut, { recursive: true });
 pyStep('ai6-qa', 'generator/ai6/qa_site.py', ['--site', path.join(root, 'out/ai')]);
 
+// W2-5: drop selectors absent from every rendered page, then run gates as usual.
+nodeStep('purge-css', 'generator/audits/purge-css.mjs');
+
 nodeStep('qa-sites', 'generator/qa-sites.mjs');
 nodeStep('qa-links', 'generator/qa-links.mjs');
 pyStep('media-audit-rendered', 'generator/audits/media-audit.py', ['--rendered']);
@@ -81,6 +84,7 @@ nodeStep('jsonld-audit', 'generator/audits/jsonld-audit.mjs');
 nodeStep('compat-audit', 'generator/audits/compat-audit.mjs');
 // W4/W2/W7 gates (warn-mode gates write reports and exit 0 unless strict).
 pyStep('editorial-grade-audit', 'generator/audits/editorial-grade-audit.py');
+pyStep('terminology-audit', 'generator/audits/terminology-audit.py');
 pyStep('depth-baseline-audit', 'generator/audits/depth-baseline-audit.py');
 nodeStep('a11y-audit', 'generator/audits/a11y-audit.mjs', ['--warn-only']);
 nodeStep('perf-budget', 'generator/audits/perf-budget.mjs', ['--warn-only']);

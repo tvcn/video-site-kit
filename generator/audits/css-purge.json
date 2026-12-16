@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-16T10:55:00.011Z",
+  "note": "Post-build CSS purge: drops selectors whose classes appear in no rendered HTML; runtime state classes are safelisted.",
+  "sites": [
+    {
+      "site": "main",
+      "before_bytes": 91791,
+      "after_bytes": 45174,
+      "before_gzip": 15161,
+      "after_gzip": 8206
+    },
+    {
+      "site": "story",
+      "before_bytes": 91791,
+      "after_bytes": 41499,
+      "before_gzip": 15161,
+      "after_gzip": 7489
+    },
+    {
+      "site": "shoot",
+      "before_bytes": 91791,
+      "after_bytes": 42320,
+      "before_gzip": 15161,
+      "after_gzip": 7622
+    },
+    {
+      "site": "post",
+      "before_bytes": 91791,
+      "after_bytes": 41882,
+      "before_gzip": 15161,
+      "after_gzip": 7510
+    },
+    {
+      "site": "animation",
+      "before_bytes": 91791,
+      "after_bytes": 41882,
+      "before_gzip": 15161,
+      "after_gzip": 7510
+    },
+    {
+      "site": "formats",
+      "before_bytes": 91791,
+      "after_bytes": 42346,
+      "before_gzip": 15161,
+      "after_gzip": 7624
+    },
+    {
+      "site": "tools",
+      "before_bytes": 91791,
+      "after_bytes": 42671,
+      "before_gzip": 15161,
+      "after_gzip": 7661
+    },
+    {
+      "site": "context",
+      "before_bytes": 91791,
+      "after_bytes": 42374,
+      "before_gzip": 15161,
+      "after_gzip": 7631
+    },
+    {
+      "site": "ai",
+      "before_bytes": 104268,
+      "after_bytes": 37153,
+      "before_gzip": 16501,
+      "after_gzip": 7225
+    }
+  ],
+  "saved_bytes": 461295
+}

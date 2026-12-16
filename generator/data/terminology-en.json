@@ -1,0 +1,1448 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-16",
+  "source": "app/tvcn-ui-v2.js GLOSSARY",
+  "term_count": 160,
+  "terms": [
+    {
+      "zh": "一句话梗概",
+      "en": "Logline",
+      "site": "story",
+      "slug_en": "Logline",
+      "definition_en": "One sentence: who wants what, and what blocks them. If it takes a paragraph, the idea is not clear yet.",
+      "action_en": "30 sec: Write one line for your story: who wants what, and what blocks them. Cut every adjective; keep only those three parts.",
+      "guide": "logline"
+    },
+    {
+      "zh": "三幕",
+      "en": "Three-act",
+      "site": "story",
+      "slug_en": "Three-act",
+      "definition_en": "Setup, confrontation, resolution. A skeleton, not a law.",
+      "action_en": "30 sec: Mark a second count for each act in a 90-second short. If any act takes over half, re-cut the timing.",
+      "guide": "three-act"
+    },
+    {
+      "zh": "分镜",
+      "en": "Storyboard",
+      "site": "story",
+      "slug_en": "Storyboard",
+      "definition_en": "Turning text into shootable shots, with size, action, and order.",
+      "action_en": "30 sec: Break a 30-second scene into six frames. Each frame gets only shot size + action, no adjectives; walk through the frames.",
+      "guide": "storyboard"
+    },
+    {
+      "zh": "对白",
+      "en": "Dialogue",
+      "site": "story",
+      "slug_en": "Dialogue",
+      "definition_en": "What a character says out loud. Under every line, there should be something they want.",
+      "action_en": "30 sec: Take one line, cut the explanatory second half, and leave only what the character wants. Read it again.",
+      "guide": "dialogue"
+    },
+    {
+      "zh": "潜台词",
+      "en": "Subtext",
+      "site": "story",
+      "slug_en": "Subtext",
+      "definition_en": "The layer the line does not say, but the character is actually fighting for.",
+      "action_en": "30 sec: Pair a direct line with an opposite action (turn away, stop, or smile) so words and body disagree; shoot 10 seconds.",
+      "guide": "dialogue"
+    },
+    {
+      "zh": "欲望",
+      "en": "Want",
+      "site": "story",
+      "slug_en": "Want",
+      "definition_en": "What the character must get in this scene. It has to be visible or audible.",
+      "action_en": "30 sec: Write the object or answer the protagonist must get in this scene. If it cannot be filmed, rewrite the scene.",
+      "guide": "logline"
+    },
+    {
+      "zh": "障碍",
+      "en": "Obstacle",
+      "site": "story",
+      "slug_en": "Obstacle",
+      "definition_en": "What blocks the want: time, distance, rules, or the character’s own fear.",
+      "action_en": "30 sec: Add an obstacle that pushes back immediately (time, person, or rule) and make it appear within the first 30 seconds.",
+      "guide": "logline"
+    },
+    {
+      "zh": "冲突",
+      "en": "Conflict",
+      "site": "story",
+      "slug_en": "Conflict",
+      "definition_en": "Two valid reasons collide and only one result can stand. Volume is irrelevant.",
+      "action_en": "30 sec: Write two valid reasons and make them collide in one line. If removing either kills the scene, it is a real conflict.",
+      "guide": "conflict"
+    },
+    {
+      "zh": "场景",
+      "en": "Scene",
+      "site": "story",
+      "slug_en": "Scene",
+      "definition_en": "One place, one stretch of time, one change. Without change, it is only footage.",
+      "action_en": "30 sec: Write a scene in three lines: who enters, what they want, what changes. If line three has no change, cut the scene.",
+      "guide": "three-act"
+    },
+    {
+      "zh": "动作匹配",
+      "en": "Match on action",
+      "site": "story",
+      "slug_en": "Match on action",
+      "definition_en": "Cut inside an action so two shots read as one continuous move.",
+      "action_en": "30 sec: Shoot A reaching for a door and B catching the handle inside. Cut only the six overlapping frames and check the match.",
+      "guide": "storyboard"
+    },
+    {
+      "zh": "曝光三角",
+      "en": "Exposure triangle",
+      "site": "shoot",
+      "slug_en": "Exposure triangle",
+      "definition_en": "Aperture, shutter, and ISO trade against each other. Protect the one you cannot lose.",
+      "action_en": "30 sec: Lock the frame, change aperture, shutter, and ISO one stop each, shoot three frames, and note which blows out or blurs first.",
+      "guide": "exposure"
+    },
+    {
+      "zh": "光圈",
+      "en": "Aperture",
+      "site": "shoot",
+      "slug_en": "Aperture",
+      "definition_en": "Controls light and depth of field. Wider means a softer background.",
+      "action_en": "30 sec: Shoot the same medium shot at f/2.8 and f/8, compare background separation and face depth, and keep the deliverable one.",
+      "guide": "exposure"
+    },
+    {
+      "zh": "快门",
+      "en": "Shutter",
+      "site": "shoot",
+      "slug_en": "Shutter",
+      "definition_en": "Sets exposure time and motion feel. Too fast kills motion blur.",
+      "action_en": "30 sec: Shoot a walking person at 1/50 and 1/250, zoom in on the feet, and decide whether you want smear or freeze.",
+      "guide": "exposure"
+    },
+    {
+      "zh": "ISO",
+      "en": "ISO",
+      "site": "shoot",
+      "slug_en": "ISO",
+      "definition_en": "How much the sensor amplifies light. Higher is brighter and noisier.",
+      "action_en": "30 sec: Raise ISO from 800 to 3200 in the existing light and shoot the shadows; compare noise against the cost of adding light.",
+      "guide": "exposure"
+    },
+    {
+      "zh": "灯比",
+      "en": "Lighting ratio",
+      "site": "shoot",
+      "slug_en": "Lighting ratio",
+      "definition_en": "The brightness difference between key and fill. 2:1 soft, 4:1 standard, 8:1 hard.",
+      "action_en": "30 sec: Keep the key fixed; shoot with the fill off and half on, and check whether the face still reads in shadow.",
+      "guide": "ratio"
+    },
+    {
+      "zh": "主光",
+      "en": "Key light",
+      "site": "shoot",
+      "slug_en": "Key light",
+      "definition_en": "The light that shapes the face and sets the direction.",
+      "action_en": "30 sec: Use one light, move it 45 degrees around the subject three times, shoot 10 seconds at each, and keep the best nose shadow.",
+      "guide": "ratio"
+    },
+    {
+      "zh": "色温",
+      "en": "Color temperature",
+      "site": "shoot",
+      "slug_en": "Color temperature",
+      "definition_en": "How warm or cool a light is, in kelvin. Keep it consistent within a film.",
+      "action_en": "30 sec: Shoot the same white paper under window light and tungsten, set 5600K and 3200K manually, and compare which white is true.",
+      "guide": "window-light"
+    },
+    {
+      "zh": "白平衡",
+      "en": "White balance",
+      "site": "shoot",
+      "slug_en": "White balance",
+      "definition_en": "Keeping white white. Match skin first, then style.",
+      "action_en": "30 sec: Fill one third of the frame with a gray card for five seconds, click-white in post, and compare with auto white balance.",
+      "guide": "color"
+    },
+    {
+      "zh": "180° 线",
+      "en": "180-degree line",
+      "site": "shoot",
+      "slug_en": "180-degree line",
+      "definition_en": "An imaginary line between two people. Keep the camera on one side so the room stays clear.",
+      "action_en": "30 sec: Shoot a two-person talk with A left and B right; keep the camera on the same side and cut the scene to check eyelines.",
+      "guide": "axis-line"
+    },
+    {
+      "zh": "机位",
+      "en": "Camera position",
+      "site": "shoot",
+      "slug_en": "Camera position",
+      "definition_en": "Where the camera sits relative to the subject. Moving it changes the audience’s relationship.",
+      "action_en": "30 sec: Shoot the same scene at eye level, 30 degrees down, and 30 degrees up; keep the one that shows power, not the prettiest.",
+      "guide": "composition"
+    },
+    {
+      "zh": "场景陈设",
+      "en": "Set dressing",
+      "site": "shoot",
+      "slug_en": "Set dressing",
+      "definition_en": "Props, wear, and practical light that show who lived here, what just happened, and what is hidden.",
+      "action_en": "30 sec: Remove three objects unrelated to the character's want, shoot the same beat again, and see whether the information clears.",
+      "guide": "scene-space"
+    },
+    {
+      "zh": "运镜",
+      "en": "Camera movement",
+      "site": "shoot",
+      "slug_en": "Camera movement",
+      "definition_en": "A motivated camera move: follow, reveal, or pressure. One per shot.",
+      "action_en": "30 sec: Shoot the same action locked off, following, and panning for 10 seconds each; keep one only if it reveals change sooner.",
+      "guide": "camera-move"
+    },
+    {
+      "zh": "场记单",
+      "en": "Continuity log",
+      "site": "shoot",
+      "slug_en": "Continuity log",
+      "definition_en": "The record of shot, take, and status. Without it, the edit cannot find anything.",
+      "action_en": "30 sec: After each take, log shot number, take, OK/NG, and whether sound was recorded separately; check the log before wrap.",
+      "guide": "shot-list"
+    },
+    {
+      "zh": "双系统录音",
+      "en": "Dual-system sound",
+      "site": "shoot",
+      "slug_en": "Dual-system sound",
+      "definition_en": "Picture and sound recorded separately, synced later with a clap or transient.",
+      "action_en": "30 sec: Clap in frame so camera and recorder both catch it; align waveforms in post and re-sync if drift exceeds two frames.",
+      "guide": "sound"
+    },
+    {
+      "zh": "粗剪",
+      "en": "Rough cut",
+      "site": "post",
+      "slug_en": "Rough cut",
+      "definition_en": "Assemble the film so it can be watched end to end, exposing structural holes.",
+      "action_en": "30 sec: Ignore effects and cut the scene to 45 seconds by goal-obstacle-result. If it runs long, remove events, not breaths.",
+      "guide": "rough-cut"
+    },
+    {
+      "zh": "细剪",
+      "en": "Fine cut",
+      "site": "post",
+      "slug_en": "Fine cut",
+      "definition_en": "Refine performance, breath, pacing, and transitions. Structure is no longer moving.",
+      "action_en": "30 sec: Take an eight-second passage and inspect every cut frame by frame; ask only whether the audience needs new information at that frame.",
+      "guide": "rough-cut"
+    },
+    {
+      "zh": "剪辑点",
+      "en": "Cut point",
+      "site": "post",
+      "slug_en": "Cut point",
+      "definition_en": "The frame where two shots meet. Put it where the audience wants the next second.",
+      "action_en": "30 sec: Cut the same action two frames before and two frames after; compare which is less visible, then choose mid-action.",
+      "guide": "edit-pacing"
+    },
+    {
+      "zh": "J-cut / L-cut",
+      "en": "J-cut / L-cut",
+      "site": "post",
+      "slug_en": "J-cut / L-cut",
+      "definition_en": "Sound enters early or leaves late, softening the picture cut.",
+      "action_en": "30 sec: Make two versions, one with sound 12 frames early and one with picture 12 frames early; keep the one that explains the next scene sooner.",
+      "guide": "sound-bridge"
+    },
+    {
+      "zh": "代理文件",
+      "en": "Proxy",
+      "site": "post",
+      "slug_en": "Proxy",
+      "definition_en": "A low-bitrate copy for smooth editing. Delivery still uses the original.",
+      "action_en": "30 sec: Generate 1080p proxies from 4K, cut 30 seconds, then relink to originals before export and check for drift.",
+      "guide": "storage"
+    },
+    {
+      "zh": "示波器",
+      "en": "Scopes",
+      "site": "post",
+      "slug_en": "Scopes",
+      "definition_en": "Waveform, vectorscope, and other objective reads. Check them before trusting the feeling.",
+      "action_en": "30 sec: Open the waveform, find the brightest and darkest points, and pull highlights above 100 IRE back; do not eyeball it.",
+      "guide": "color"
+    },
+    {
+      "zh": "LUT",
+      "en": "LUT",
+      "site": "post",
+      "slug_en": "LUT",
+      "definition_en": "A color lookup table. A starting point, not a magic filter.",
+      "action_en": "30 sec: Apply three LUTs to one shot, grab a frame from each, compare side by side, and keep only the one that preserves skin tone.",
+      "guide": "color"
+    },
+    {
+      "zh": "一级调色",
+      "en": "Primary grade",
+      "site": "post",
+      "slug_en": "Primary grade",
+      "definition_en": "Balance exposure, white, and contrast so one scene looks like one day.",
+      "action_en": "30 sec: Adjust only exposure, white balance, and contrast, with no local masks; match the scene first, style second.",
+      "guide": "color"
+    },
+    {
+      "zh": "二级调色",
+      "en": "Secondary grade",
+      "site": "post",
+      "slug_en": "Secondary grade",
+      "definition_en": "Change one color or one area without touching the whole frame.",
+      "action_en": "30 sec: Use a mask to change one area of the face only; toggle it off and confirm you are not hiding an exposure error.",
+      "guide": "color"
+    },
+    {
+      "zh": "混音",
+      "en": "Mix",
+      "site": "post",
+      "slug_en": "Mix",
+      "definition_en": "Layer dialogue, room, music, and effects into one listenable track.",
+      "action_en": "30 sec: Mute music and keep dialogue plus ambience; audition dialogue at -12 LUFS, then add music only up to the point it does not mask words.",
+      "guide": "sound-post"
+    },
+    {
+      "zh": "字幕",
+      "en": "Subtitles",
+      "site": "post",
+      "slug_en": "Subtitles",
+      "definition_en": "Deliver the meaning to the eye before the ear falls behind. One thought per line, two lines max.",
+      "action_en": "30 sec: Subtitle a 30-second clip with no more than 16 characters per line; watch muted and check whether the action still reads.",
+      "guide": "subtitles"
+    },
+    {
+      "zh": "响度",
+      "en": "Loudness (LUFS)",
+      "site": "post",
+      "slug_en": "Loudness (LUFS)",
+      "definition_en": "Platforms measure overall loudness in LUFS. Peak level is not loudness.",
+      "action_en": "30 sec: Measure a 30-second delivery clip with a loudness meter; target -14 LUFS and redo if it is off by more than 1 LU.",
+      "guide": "sound-post"
+    },
+    {
+      "zh": "Foley",
+      "en": "Foley",
+      "site": "post",
+      "slug_en": "Foley",
+      "definition_en": "Footsteps, cloth, and contact sounds performed and recorded in a studio.",
+      "action_en": "30 sec: Foley only three actions: steps, cloth, and a set-down; mute production sound and check whether it feels more believable.",
+      "guide": "sound-post"
+    },
+    {
+      "zh": "对白优先",
+      "en": "Dialogue first",
+      "site": "post",
+      "slug_en": "Dialogue first",
+      "definition_en": "Make the voice clear first; music and effects move aside.",
+      "action_en": "30 sec: Build the dialogue track first, then add music and ambience; drop music 3 dB whenever one line becomes unclear.",
+      "guide": "sound"
+    },
+    {
+      "zh": "首帧",
+      "en": "First frame",
+      "site": "ai",
+      "slug_en": "First frame",
+      "definition_en": "The starting image for image-to-video. It locks framing, light, and character.",
+      "action_en": "30 sec: Generate four first frames from the same prompt; keep only a composition that can lead into the next action, or regenerate.",
+      "guide": "image-to-video"
+    },
+    {
+      "zh": "尾帧",
+      "en": "Last frame",
+      "site": "ai",
+      "slug_en": "Last frame",
+      "definition_en": "Where the motion must land. Lock the ends and the middle has a direction.",
+      "action_en": "30 sec: Freeze the last frame as an image and work backward to the first; if they match, the shot has no movement, so reset it.",
+      "guide": "image-to-video"
+    },
+    {
+      "zh": "角色一致性",
+      "en": "Character consistency",
+      "site": "ai",
+      "slug_en": "Character consistency",
+      "definition_en": "Keeping the same face, wardrobe, and space across shots.",
+      "action_en": "30 sec: Generate three angles of one character with the same reference and seed; discard if the face changes more than 10 percent.",
+      "guide": "consistency"
+    },
+    {
+      "zh": "场景锚点",
+      "en": "Scene anchor",
+      "site": "ai",
+      "slug_en": "Scene anchor",
+      "definition_en": "One sentence that locks door, window, table, and light direction; carry it into every new shot.",
+      "action_en": "30 sec: Give the scene one fixed object (door sign or table corner), include it in every shot, and cut them together to test the space.",
+      "guide": "ai-scene-consistency"
+    },
+    {
+      "zh": "参考图",
+      "en": "Reference image",
+      "site": "ai",
+      "slug_en": "Reference image",
+      "definition_en": "A fixed sample for the model. One clean front view beats ten noisy references.",
+      "action_en": "30 sec: Run two images from one reference, changing only action in one and only light in the other; see which instruction actually lands.",
+      "guide": "consistency"
+    },
+    {
+      "zh": "种子",
+      "en": "Seed",
+      "site": "ai",
+      "slug_en": "Seed",
+      "definition_en": "The starting point for randomness. Fix it to compare two variables.",
+      "action_en": "30 sec: Fix the seed, generate four images, and record the seed; change one word only and check whether the change is controllable.",
+      "guide": "consistency"
+    },
+    {
+      "zh": "数字人",
+      "en": "Digital human",
+      "site": "ai",
+      "slug_en": "Digital human",
+      "definition_en": "A presenter built from a real performance or generation. Consent and disclosure come before publishing.",
+      "action_en": "30 sec: Have the digital human read a 15-second real script; check lips, blinks, and stress. If one of three feels fake, downgrade to voice-over.",
+      "guide": "digital-human"
+    },
+    {
+      "zh": "图生视频",
+      "en": "Image-to-video",
+      "site": "ai",
+      "slug_en": "Image-to-video",
+      "definition_en": "Generate motion from a still. Best when the frame is already decided.",
+      "action_en": "30 sec: Generate five seconds from one still with a slight push-in only; if there are more than two actions, split the shot.",
+      "guide": "image-to-video"
+    },
+    {
+      "zh": "文生视频",
+      "en": "Text-to-video",
+      "site": "ai",
+      "slug_en": "Text-to-video",
+      "definition_en": "Generate from text alone. Less control, more rework. Write the action first.",
+      "action_en": "30 sec: Write one subject, one action, one environment, and generate five seconds; if a third subject appears, cut words and rerun.",
+      "guide": "image-to-video"
+    },
+    {
+      "zh": "授权",
+      "en": "Consent",
+      "site": "ai",
+      "slug_en": "Consent",
+      "definition_en": "Permission to use likeness, voice, and performance. A verbal yes is not enough.",
+      "action_en": "30 sec: Get written consent before face-swapping or voice-cloning a real person; without it, switch to a fictional character.",
+      "guide": "digital-human"
+    },
+    {
+      "zh": "AI 标注",
+      "en": "AI disclosure",
+      "site": "ai",
+      "slug_en": "AI disclosure",
+      "definition_en": "Tell the audience when an image is generated or altered. Do not let it pose as a record.",
+      "action_en": "30 sec: Add “AI-generated/assisted” to the caption or end card, name the part, and never label it “fully shot.”",
+      "guide": "digital-human"
+    },
+    {
+      "zh": "关键帧",
+      "en": "Key frame",
+      "site": "animation",
+      "slug_en": "Key frame",
+      "definition_en": "The essential poses. Set the keys, then fill the in-betweens.",
+      "action_en": "30 sec: Draw only three key frames for a 12-frame action: start, extreme, settle; play at 12 fps and check whether the pose reads.",
+      "guide": "animation-timing"
+    },
+    {
+      "zh": "中间帧",
+      "en": "In-between",
+      "site": "animation",
+      "slug_en": "In-between",
+      "definition_en": "The drawings between keys. They decide whether the action feels light or heavy.",
+      "action_en": "30 sec: Add one in-between between keys and check the motion; add another only if it still breaks, never fill all at once.",
+      "guide": "animation-timing"
+    },
+    {
+      "zh": "时间间距",
+      "en": "Spacing",
+      "site": "animation",
+      "slug_en": "Spacing",
+      "definition_en": "Distance between consecutive drawings. Same path, different spacing, different weight.",
+      "action_en": "30 sec: Animate the same action with slow-in/fast-out and with even spacing, 12 frames each; keep the one that obeys gravity.",
+      "guide": "animation-timing"
+    },
+    {
+      "zh": "口型",
+      "en": "Lip sync",
+      "site": "animation",
+      "slug_en": "Lip sync",
+      "definition_en": "Land the closed consonants, then open on vowels. Four mouth shapes cover most dialogue.",
+      "action_en": "30 sec: Match six mouth shapes to 10 seconds of dialogue, vowels first, then consonant closures; redo if off by two frames.",
+      "guide": "animation-lip-sync"
+    },
+    {
+      "zh": "循环",
+      "en": "Cycle",
+      "site": "animation",
+      "slug_en": "Cycle",
+      "definition_en": "An action that loops cleanly: walk, run, breathe.",
+      "action_en": "30 sec: Build a 24-frame cycle with two overlapping frames at each end and play it three times to check the seam.",
+      "guide": "2d-animation"
+    },
+    {
+      "zh": "灰模",
+      "en": "Blockout",
+      "site": "animation",
+      "slug_en": "Blockout",
+      "definition_en": "Simple boxes and spheres that lock timing, blocking, and camera.",
+      "action_en": "30 sec: Block out 15 seconds in gray, with no materials; fix camera motion in blockout before touching materials.",
+      "guide": "3d-pipeline"
+    },
+    {
+      "zh": "绑定",
+      "en": "Rig",
+      "site": "animation",
+      "slug_en": "Rig",
+      "definition_en": "A skeleton that lets the model bend, turn, and perform.",
+      "action_en": "30 sec: Pose the rig in three extremes: arms up, squat, and turn; check elbows and knees for inversion.",
+      "guide": "3d-pipeline"
+    },
+    {
+      "zh": "定格",
+      "en": "Stop motion",
+      "site": "animation",
+      "slug_en": "Stop motion",
+      "definition_en": "Move a physical object frame by frame, then play it back. Two seconds a day is normal.",
+      "action_en": "30 sec: Shoot 12 stop-motion frames, moving one object two centimeters per frame; play back and check it feels pushed, not jumped.",
+      "guide": "stop-motion"
+    },
+    {
+      "zh": "12 格 / 24 格",
+      "en": "On twos / on ones",
+      "site": "animation",
+      "slug_en": "On twos / on ones",
+      "definition_en": "Twelve or twenty-four drawings per second. Make the action read at the lowest count first.",
+      "action_en": "30 sec: Animate the same action on twos and on ones for one second each; compare cost and smoothness and keep the deliverable one.",
+      "guide": "animation-timing"
+    },
+    {
+      "zh": "赛璐珞",
+      "en": "Cel",
+      "site": "animation",
+      "slug_en": "Cel",
+      "definition_en": "The transparent sheet of early 2D animation. It separated character from background.",
+      "action_en": "30 sec: Watch a cel clip, pause, and count background and character layers; test three seconds with the same count and add any missing layer.",
+      "guide": "animation-history"
+    },
+    {
+      "zh": "口播",
+      "en": "Talking head",
+      "site": "formats",
+      "slug_en": "Talking head",
+      "definition_en": "One person delivers one argument to camera. The first three seconds and sentence density hold the viewer.",
+      "action_en": "30 sec: Write a 15-second talking-head script: line one asks, line three answers; record it and check the first three seconds.",
+      "guide": "?r=format/talking-head"
+    },
+    {
+      "zh": "产品广告",
+      "en": "Product ad",
+      "site": "formats",
+      "slug_en": "Product ad",
+      "definition_en": "Result, proof, one action.",
+      "action_en": "30 sec: Shoot a 15-second product ad; the first three seconds show the change in use, not the logo; then test whether the selling point lands.",
+      "guide": "product-ad"
+    },
+    {
+      "zh": "纪录短片",
+      "en": "Documentary short",
+      "site": "formats",
+      "slug_en": "Documentary short",
+      "definition_en": "One person, one ongoing event, one change. No scripted lines.",
+      "action_en": "30 sec: Write one line each for goal, resistance, and cost in a three-minute doc; if one is missing, shoot an interview, not voice-over.",
+      "guide": "documentary"
+    },
+    {
+      "zh": "品牌片",
+      "en": "Brand film",
+      "site": "formats",
+      "slug_en": "Brand film",
+      "definition_en": "One person’s choice proves a sentence. The product is evidence.",
+      "action_en": "30 sec: Cut 30 seconds with the brand name covered; if the tone is still recognizable it works, if not, rewrite the images.",
+      "guide": "brand-film"
+    },
+    {
+      "zh": "信息流",
+      "en": "Feed ad",
+      "site": "formats",
+      "slug_en": "Feed ad",
+      "definition_en": "A vertical ad inside a content feed. The first three seconds must say “this is about me.”",
+      "action_en": "30 sec: Make a six-second 9:16 cut: action at second one, result at second three; ask three people to repeat it back.",
+      "guide": "?r=format/product-ad"
+    },
+    {
+      "zh": "CTA",
+      "en": "Call to action",
+      "site": "formats",
+      "slug_en": "Call to action",
+      "definition_en": "One action at the end: buy, tap, search, watch.",
+      "action_en": "30 sec: Rewrite the closing CTA as a verb plus a concrete next step (e.g. “download the checklist”), delete “learn more,” and compare intent.",
+      "guide": "?r=format/product-ad"
+    },
+    {
+      "zh": "短剧",
+      "en": "Short drama",
+      "site": "formats",
+      "slug_en": "Short drama",
+      "definition_en": "One location, two people, one information gap, one turn.",
+      "action_en": "30 sec: Write a 90-second three-episode hook: episode one ends on an unanswered question, episode two answers half in three seconds, with no narrator.",
+      "guide": "?r=format/short-drama"
+    },
+    {
+      "zh": "竖屏短剧",
+      "en": "Vertical drama",
+      "site": "formats",
+      "slug_en": "Vertical drama",
+      "definition_en": "Drama shot for a vertical screen: face high, hands low, want and obstacle in the first three seconds.",
+      "action_en": "30 sec: Shoot the same scene horizontally and vertically; in vertical, put the key prop in the central third and compare what gets lost.",
+      "guide": "vertical-drama"
+    },
+    {
+      "zh": "Vlog",
+      "en": "Vlog",
+      "site": "formats",
+      "slug_en": "Vlog",
+      "definition_en": "One person does one thing in one place: arrive, act, turn, leave.",
+      "action_en": "30 sec: From a day of footage, keep only five moments where something changes, six seconds each; cut waking and walking.",
+      "guide": "?r=format/vlog"
+    },
+    {
+      "zh": "MV",
+      "en": "Music video",
+      "site": "formats",
+      "slug_en": "Music video",
+      "definition_en": "The track sets structure. Three visual motifs repeat and vary. Emotion before story.",
+      "action_en": "30 sec: Storyboard eight shots for a 30-second chorus with one recurring visual anchor; if there is no anchor, redraw.",
+      "guide": "?r=format/music-video"
+    },
+    {
+      "zh": "通告单",
+      "en": "Call sheet",
+      "site": "tools",
+      "slug_en": "Call sheet",
+      "definition_en": "Who arrives where, when, with what, and who to call. One page.",
+      "action_en": "30 sec: Write an eight-person call sheet with only time, place, contact, and latest arrival; delete any mood description.",
+      "guide": "first-shoot-day"
+    },
+    {
+      "zh": "拍摄清单",
+      "en": "Shot list",
+      "site": "tools",
+      "slug_en": "Shot list",
+      "definition_en": "A must-get list ordered by camera and light, every row with a fallback.",
+      "action_en": "30 sec: List ten must-get shots by scene, each with shot size, action, and OK criteria; on set, only tick the list.",
+      "guide": "shot-list"
+    },
+    {
+      "zh": "预算缓冲",
+      "en": "Contingency",
+      "site": "tools",
+      "slug_en": "Contingency",
+      "definition_en": "A separate ten percent with written rules for when it can and cannot move.",
+      "action_en": "30 sec: Keep a 10 percent contingency on a 50,000 budget, only for pickups or overrun; other overages do not touch it.",
+      "guide": "budget-contingency"
+    },
+    {
+      "zh": "场地许可",
+      "en": "Location release",
+      "site": "tools",
+      "slug_en": "Location release",
+      "definition_en": "Written permission from the owner or manager covering hours, crew, power, noise, and cleanup.",
+      "action_en": "30 sec: Before the shoot, confirm the permit states date, hours, shootable areas, and noise limits; if one is missing, do not enter.",
+      "guide": "location-scout"
+    },
+    {
+      "zh": "3-2-1 备份",
+      "en": "3-2-1 backup",
+      "site": "tools",
+      "slug_en": "3-2-1 backup",
+      "definition_en": "Three copies, two media types, one off-site.",
+      "action_en": "30 sec: Before wrap, make three copies on two media types with one off-site; randomly open one file to verify.",
+      "guide": "storage"
+    },
+    {
+      "zh": "代理工作流",
+      "en": "Proxy workflow",
+      "site": "tools",
+      "slug_en": "Proxy workflow",
+      "definition_en": "Low-bitrate copies plus a relink path for editing. Delivery goes back to the original.",
+      "action_en": "30 sec: Cut one minute on proxies, relink to originals, and check timecode; if it is off by one frame, rebuild the proxies.",
+      "guide": "storage"
+    },
+    {
+      "zh": "交付码率",
+      "en": "Delivery bitrate",
+      "site": "tools",
+      "slug_en": "Delivery bitrate",
+      "definition_en": "The data rate a platform accepts. Read the spec before chasing quality.",
+      "action_en": "30 sec: Export a one-minute test to platform spec and check resolution, frame rate, and bitrate; if over spec, re-export.",
+      "guide": "publish-checklist"
+    },
+    {
+      "zh": "达盖尔法",
+      "en": "Daguerreotype",
+      "site": "context",
+      "slug_en": "Daguerreotype",
+      "definition_en": "The silver-plate process announced in 1839. Images became reproducible, and alterable.",
+      "action_en": "30 sec: Look at a daguerreotype, note its exposure time and uniqueness; photograph the same person with a phone and compare reproducibility.",
+      "guide": "1839"
+    },
+    {
+      "zh": "蒙太奇",
+      "en": "Montage",
+      "site": "context",
+      "slug_en": "Montage",
+      "definition_en": "Two unrelated shots placed together so the audience makes a third meaning.",
+      "action_en": "30 sec: Cut three unrelated shots (hand, clock, door) into three seconds and see whether viewers invent causality; then reorder.",
+      "guide": "edit-pacing"
+    },
+    {
+      "zh": "媒介素养",
+      "en": "Media literacy",
+      "site": "context",
+      "slug_en": "Media literacy",
+      "definition_en": "When you see a video, ask who made it, what was removed, and what it wants you to believe.",
+      "action_en": "30 sec: Take a 15-second viral clip and label each second as fact, emotion, or omission; if no fact appears, call it an emotion piece.",
+      "guide": "media-literacy"
+    },
+    {
+      "zh": "肖像权",
+      "en": "Likeness rights",
+      "site": "context",
+      "slug_en": "Likeness rights",
+      "definition_en": "Using a person’s face and voice needs permission, including where it will be published.",
+      "action_en": "30 sec: Before posting a video with bystander faces, check each for recognizability; if recognizable without consent, blur or cut.",
+      "guide": "copyright"
+    },
+    {
+      "zh": "CC BY-SA",
+      "en": "CC BY-SA",
+      "site": "context",
+      "slug_en": "CC BY-SA",
+      "definition_en": "Credit the author and share under the same terms. It is not public domain.",
+      "action_en": "30 sec: Use a CC BY-SA image as a cover with credit, link, and share-alike; if one is missing, replace the image.",
+      "guide": "copyright"
+    },
+    {
+      "zh": "AI 痕迹",
+      "en": "AI trace",
+      "site": "context",
+      "slug_en": "AI trace",
+      "definition_en": "Odd hands, text, physics, or reflections. A trace does not prove the whole image is fake.",
+      "action_en": "30 sec: Take an AI image and zoom into fingers, text, and edges; if two look wrong, label it AI-generated.",
+      "guide": "media-literacy"
+    },
+    {
+      "zh": "平台推荐",
+      "en": "Platform ranking",
+      "site": "context",
+      "slug_en": "Platform ranking",
+      "definition_en": "Completion, engagement, and dwell time decide who sees what. The platform is also editing your world.",
+      "action_en": "30 sec: A/B two covers or titles for one video and judge only by three-second retention and completion, not personal taste.",
+      "guide": "media-literacy"
+    },
+    {
+      "zh": "观看距离",
+      "en": "Viewing distance",
+      "site": "context",
+      "slug_en": "Viewing distance",
+      "definition_en": "How far the viewer sits from the screen. Closer viewing pulls the framing tighter and kills the wide shot.",
+      "action_en": "30 sec: Set viewing distance at three times screen height, watch 30 seconds there, and redo subtitles if they are unreadable.",
+      "guide": "screen-size"
+    },
+    {
+      "zh": "场记",
+      "en": "Continuity supervisor",
+      "site": "shoot",
+      "slug_en": "Continuity supervisor",
+      "definition_en": "The person tracking wardrobe, props, screen direction, and light so the takes cut together.",
+      "action_en": "30 sec: Assign one person to continuity only; after each take, call out costume, props, and position; if any breaks, reshoot.",
+      "guide": "slate-continuity"
+    },
+    {
+      "zh": "接点",
+      "en": "Cutting point",
+      "site": "post",
+      "slug_en": "Cutting point",
+      "definition_en": "The frame where two shots meet. Action, eye line, or sound carries the viewer across.",
+      "action_en": "30 sec: Find the least visible cut between two shots, move it three frames earlier and later, and keep the version where the cut disappears.",
+      "guide": "cutting-points"
+    },
+    {
+      "zh": "通告变更页",
+      "en": "Call sheet update",
+      "site": "tools",
+      "slug_en": "Call sheet update",
+      "definition_en": "The day’s shared page of times, places, contacts, and changes. Not a formality.",
+      "action_en": "30 sec: Write only what changed, who it affects, and the new time; send it and require a reply from everyone, not a full call sheet.",
+      "guide": "call-sheet"
+    },
+    {
+      "zh": "口播稿",
+      "en": "Talking-head script",
+      "site": "formats",
+      "slug_en": "Talking-head script",
+      "definition_en": "One person speaking to camera. It lives or dies on speakable sentences, not perfect diction.",
+      "action_en": "30 sec: Cut a 300-character script to 120, with no sentence over 20 characters; read it aloud and cut wherever you stumble.",
+      "guide": "talking-head"
+    },
+    {
+      "zh": "人物弧光",
+      "en": "Character arc",
+      "site": "story",
+      "slug_en": "Character arc",
+      "definition_en": "Under the same pressure, the character’s choice changes, and they pay for it.",
+      "action_en": "30 sec: Write one choice for the protagonist at the start, middle, and end; if the end repeats the start, there is no arc.",
+      "guide": "character-arc"
+    },
+    {
+      "zh": "机位高度",
+      "en": "Camera height",
+      "site": "shoot",
+      "slug_en": "Camera height",
+      "definition_en": "How high the lens sits relative to the subject’s eyes. It sets who is big before it sets the shot size.",
+      "action_en": "30 sec: Shoot the same person at knee, eye, and overhead height for 10 seconds each; keep one that neither demeans nor glorifies.",
+      "guide": "camera-height"
+    },
+    {
+      "zh": "对白混音",
+      "en": "Dialogue mix",
+      "site": "post",
+      "slug_en": "Dialogue mix",
+      "definition_en": "Placing dialogue, music, and room tone at their proper levels. Dialogue stands first.",
+      "action_en": "30 sec: Export the dialogue track alone, check sibilance and plosives, then cut 2 dB in a narrow band around 2 kHz and compare.",
+      "guide": "mix-dialogue"
+    },
+    {
+      "zh": "预算表",
+      "en": "Budget",
+      "site": "tools",
+      "slug_en": "Budget",
+      "definition_en": "Split must-pay, on-screen, swappable, and buffer, and decide in advance what can be cut.",
+      "action_en": "30 sec: Split the budget into fixed, per-day, and per-item costs, mark which overrun delays post, and cut only what does not affect delivery.",
+      "guide": "budget-map"
+    },
+    {
+      "zh": "焦距",
+      "en": "Focal length",
+      "site": "shoot",
+      "slug_en": "Focal length",
+      "definition_en": "The lens decides how close the audience stands. Wide opens space; long presses the person into the background.",
+      "action_en": "30 sec: Shoot the same medium shot at 24mm and 85mm with the face the same size; compare background compression and keep what fits the scene.",
+      "guide": "lens-distance"
+    },
+    {
+      "zh": "拆条",
+      "en": "Stripboard",
+      "site": "tools",
+      "slug_en": "Stripboard",
+      "definition_en": "Break the script into strips by location, day or night, and cast, then build shoot days.",
+      "action_en": "30 sec: Strip ten script pages into 30 strips, grouped by scene, day/night, and cast; if a day exceeds eight pages, reorder.",
+      "guide": "stripboard"
+    },
+    {
+      "zh": "环境音",
+      "en": "Room tone",
+      "site": "post",
+      "slug_en": "Room tone",
+      "definition_en": "Thirty seconds of a space with no action. It stitches shots when dialogue breaks.",
+      "action_en": "30 sec: Record 30 seconds of room tone at each location; place it under dialogue gaps 18 dB below dialogue and check whether scenes connect.",
+      "guide": "room-tone"
+    },
+    {
+      "zh": "转场",
+      "en": "Transition",
+      "site": "post",
+      "slug_en": "Transition",
+      "definition_en": "How two scenes connect. Answer how long and where first, then decide whether an effect is needed.",
+      "action_en": "30 sec: Cut a hard-cut version first; add a dissolve only when information needs a time jump, otherwise keep the hard cut.",
+      "guide": "transitions"
+    },
+    {
+      "zh": "景别",
+      "en": "Shot size",
+      "site": "shoot",
+      "slug_en": "Shot size",
+      "definition_en": "The distance between viewer and person: wide for situation, full for action, medium for hands, close for hesitation, detail for one piece of information.",
+      "action_en": "30 sec: Shoot wide, medium, close, and detail of one scene, cut 10 seconds, and delete any size that brings no new information.",
+      "guide": "shot-size"
+    },
+    {
+      "zh": "试镜",
+      "en": "Audition",
+      "site": "tools",
+      "slug_en": "Audition",
+      "definition_en": "Give the actor an action, not a monologue. Watch for a real response inside the doing.",
+      "action_en": "30 sec: Audition three people with the same 30-second scene; compare only whether they are clear and make you want the next line, not looks.",
+      "guide": "casting"
+    },
+    {
+      "zh": "旁白",
+      "en": "Voice-over",
+      "site": "story",
+      "slug_en": "Voice-over",
+      "definition_en": "A voice outside the frame. It gives a fact the picture cannot, or one person’s judgment. It does not summarize for the viewer.",
+      "action_en": "30 sec: Write three voice-over lines that add only what the picture cannot show; if a line repeats the image, cut it and put the information into action.",
+      "guide": "voice-over"
+    },
+    {
+      "zh": "交付规格",
+      "en": "Delivery spec",
+      "site": "tools",
+      "slug_en": "Delivery spec",
+      "definition_en": "The ratio, resolution, frame rate, bitrate, color, audio, and filename a platform or client requires. Write it into a sheet first.",
+      "action_en": "30 sec: Write one delivery spec page: resolution, frame rate, bitrate, channels, subtitle format, naming; get client sign-off before export.",
+      "guide": "delivery-specs"
+    },
+    {
+      "zh": "A-roll",
+      "en": "A-roll",
+      "site": "shoot",
+      "slug_en": "A-roll",
+      "definition_en": "The footage that carries the main information, interview or action; it decides what the viewer must hear and must be shot clean and complete first.",
+      "action_en": "30 sec: Mark A-roll shots on the shot list and confirm each has usable sound and a clean head.",
+      "guide": "talking-head"
+    },
+    {
+      "zh": "B-roll",
+      "en": "B-roll",
+      "site": "shoot",
+      "slug_en": "B-roll",
+      "definition_en": "Supporting shots that explain A-roll, cover cuts or give context; each should stand alone for three seconds or more.",
+      "action_en": "30 sec: List two B-roll shots for each A-roll beat, with subject and duration.",
+      "guide": "b-roll"
+    },
+    {
+      "zh": "Jump cut",
+      "en": "Jump cut",
+      "site": "post",
+      "slug_en": "Jump cut",
+      "definition_en": "A hard cut that removes time within the same framing, making the subject jump; useful for pace, careless when it breaks continuity.",
+      "action_en": "30 sec: Watch five seconds either side of the jump and confirm it serves pace, not hides a lost action.",
+      "guide": "cutting-points"
+    },
+    {
+      "zh": "Match cut",
+      "en": "Match cut",
+      "site": "post",
+      "slug_en": "Match cut",
+      "definition_en": "Joins two different scenes through similar shape, action or sound; the match should read within one second on screen.",
+      "action_en": "30 sec: Find an action match and keep six frames on each side of the cut; play it back to check flow.",
+      "guide": "cutting-points"
+    },
+    {
+      "zh": "Cross-dissolve",
+      "en": "Cross-dissolve",
+      "site": "post",
+      "slug_en": "Cross-dissolve",
+      "definition_en": "Two shots overlap, one fading up as the other fades down; use it for passing time, not to hide an unmotivated cut.",
+      "action_en": "30 sec: Shorten the dissolve to eight frames; if it stops working, fix the cut instead.",
+      "guide": "transitions"
+    },
+    {
+      "zh": "Wipe",
+      "en": "Wipe",
+      "site": "post",
+      "slug_en": "Wipe",
+      "definition_en": "A moving edge pushes one shot out while the next enters; match its direction to screen movement and eyeline.",
+      "action_en": "30 sec: Try the wipe in both directions and keep the one that follows the eyeline.",
+      "guide": "transitions"
+    },
+    {
+      "zh": "Cutaway",
+      "en": "Cutaway",
+      "site": "post",
+      "slug_en": "Cutaway",
+      "definition_en": "An insert, detail or reaction cut into the main action to compress time or add information; the return must still read.",
+      "action_en": "30 sec: Find one slow line in the rough cut, insert a two-second cutaway and return to the same line.",
+      "guide": "insert-shot"
+    },
+    {
+      "zh": "Reaction shot",
+      "en": "Reaction shot",
+      "site": "story",
+      "slug_en": "Reaction shot",
+      "definition_en": "A shot of the listener rather than the speaker; it shows who is changed by the line and how.",
+      "action_en": "30 sec: Add a listener reaction to one line; require an eye or breath change within two seconds.",
+      "guide": "scene-sequence"
+    },
+    {
+      "zh": "Establishing shot",
+      "en": "Establishing shot",
+      "site": "story",
+      "slug_en": "Establishing shot",
+      "definition_en": "An opening shot that sets place, people and spatial relationships before detail.",
+      "action_en": "30 sec: Use a five-second establishing shot to answer where and how many people, then cut to action.",
+      "guide": "scene-sequence"
+    },
+    {
+      "zh": "Master shot",
+      "en": "Master shot",
+      "site": "shoot",
+      "slug_en": "Master shot",
+      "definition_en": "A complete run of the action or scene from one position; coverage starts with a master before moving closer.",
+      "action_en": "30 sec: Protect one complete master take, then check that closer shots cut from it.",
+      "guide": "coverage"
+    },
+    {
+      "zh": "Coverage",
+      "en": "Coverage",
+      "site": "shoot",
+      "slug_en": "Coverage",
+      "definition_en": "Usable takes of one scene from different sizes and angles that leave the edit choices; include a master and reactions.",
+      "action_en": "30 sec: Check that each scene has a wide, medium, close and one reaction.",
+      "guide": "coverage"
+    },
+    {
+      "zh": "Eyeline match",
+      "en": "Eyeline match",
+      "site": "shoot",
+      "slug_en": "Eyeline match",
+      "definition_en": "Two shots share gaze direction, height and target so the viewer believes they occupy one space.",
+      "action_en": "30 sec: Compare both eyelines side by side; if one looks high and one low, reshoot one.",
+      "guide": "axis-line"
+    },
+    {
+      "zh": "Mise-en-scène",
+      "en": "Mise-en-scene",
+      "site": "story",
+      "slug_en": "Mise-en-scene",
+      "definition_en": "Everything arranged in front of the camera: blocking, props, light and background working as one story.",
+      "action_en": "30 sec: On one storyboard panel, name the job of blocking, prop and background.",
+      "guide": "blocking"
+    },
+    {
+      "zh": "Depth of field",
+      "en": "Depth of field",
+      "site": "shoot",
+      "slug_en": "Depth of field",
+      "definition_en": "The range from nearest to farthest acceptable sharpness, set by aperture, focal length, format and focus distance.",
+      "action_en": "30 sec: Compare depth of field at f/2 and f/5.6 in the calculator before choosing background blur.",
+      "guide": "dof-calculator"
+    },
+    {
+      "zh": "Bokeh",
+      "en": "Bokeh",
+      "site": "tools",
+      "slug_en": "Bokeh",
+      "definition_en": "The shape and texture of out-of-focus highlights, set by aperture blades and lens design; it is not the same as how deep focus is.",
+      "action_en": "30 sec: Stop down one stop on night highlights and check the bokeh shape and edges.",
+      "guide": "prime-lens"
+    },
+    {
+      "zh": "Crop factor",
+      "en": "Crop factor",
+      "site": "tools",
+      "slug_en": "Crop factor",
+      "definition_en": "The view-angle multiplier of a smaller sensor against full frame; it converts equivalent focal length, not light intake.",
+      "action_en": "30 sec: Put a 25 mm lens on a 2x sensor, write the 50 mm equivalent framing and confirm on screen.",
+      "guide": "sensor-size"
+    },
+    {
+      "zh": "Sensor size",
+      "en": "Sensor size",
+      "site": "tools",
+      "slug_en": "Sensor size",
+      "definition_en": "The physical size of the imaging sensor; it drives view angle, depth of field, low light and lens choice, not just pixel count.",
+      "action_en": "30 sec: Check your body format and mount before buying full-frame glass or an adapter.",
+      "guide": "sensor-size"
+    },
+    {
+      "zh": "Dynamic range",
+      "en": "Dynamic range",
+      "site": "shoot",
+      "slug_en": "Dynamic range",
+      "definition_en": "How many stops of bright and dark detail a camera can hold at once; it limits what can be rescued in backlight and night.",
+      "action_en": "30 sec: Shoot the same backlit scene for three seconds in standard and Log, then compare highlight and shadow detail.",
+      "guide": "exposure-check"
+    },
+    {
+      "zh": "Log profile",
+      "en": "Log profile",
+      "site": "shoot",
+      "slug_en": "Log profile",
+      "definition_en": "A flat gamma curve that stores highlights and shadows for post; it needs correct exposure and a conversion LUT.",
+      "action_en": "30 sec: Expose one stop over in Log for five seconds and check the scope for clipped highlights.",
+      "guide": "log-footage"
+    },
+    {
+      "zh": "Tint",
+      "en": "Tint",
+      "site": "shoot",
+      "slug_en": "Tint",
+      "definition_en": "The second white-balance axis between green and magenta; if skin looks green, fix tint before color temperature.",
+      "action_en": "30 sec: Shoot a gray card by the window; set color temperature first, then remove green with tint.",
+      "guide": "color-checker"
+    },
+    {
+      "zh": "Zebra",
+      "en": "Zebra",
+      "site": "shoot",
+      "slug_en": "Zebra",
+      "definition_en": "Diagonal stripes the camera overlays on overexposed areas; set around 90% or 95% to protect skin and highlights.",
+      "action_en": "30 sec: Set zebra to 90%, shoot a face and confirm stripes sit only on pure white highlights.",
+      "guide": "exposure-check"
+    },
+    {
+      "zh": "Histogram",
+      "en": "Histogram",
+      "site": "shoot",
+      "slug_en": "Histogram",
+      "definition_en": "A graph of pixel brightness; check both ends for clipping before trusting the monitor.",
+      "action_en": "30 sec: Toggle zebra and histogram on one face and confirm both agree on the exposure.",
+      "guide": "exposure-check"
+    },
+    {
+      "zh": "Waveform",
+      "en": "Waveform",
+      "site": "shoot",
+      "slug_en": "Waveform",
+      "definition_en": "A scope that plots brightness against horizontal position, showing where tones sit across the frame.",
+      "action_en": "30 sec: Use the waveform on window and face, and place skin around 60 to 70 IRE.",
+      "guide": "waveform"
+    },
+    {
+      "zh": "Vectorscope",
+      "en": "Vectorscope",
+      "site": "post",
+      "slug_en": "Vectorscope",
+      "definition_en": "A circular scope showing hue and saturation; use it to check skin-tone line, overall cast and clipping.",
+      "action_en": "30 sec: Open the vectorscope and confirm skin sits on the skin-tone line rather than drifting green or red.",
+      "guide": "scopes"
+    },
+    {
+      "zh": "Shutter angle",
+      "en": "Shutter angle",
+      "site": "tools",
+      "slug_en": "Shutter angle",
+      "definition_en": "Expresses shutter open time as an angle; 180 degrees at 25 fps is 1/50 second and gives natural motion blur.",
+      "action_en": "30 sec: Shoot a wave at 180 and 90 degrees shutter angle and compare blur and motion feel.",
+      "guide": "shutter-angle"
+    },
+    {
+      "zh": "ND filter",
+      "en": "ND filter",
+      "site": "tools",
+      "slug_en": "ND filter",
+      "definition_en": "A neutral filter that cuts light evenly so you can keep a wide aperture or slow shutter in bright sun; choose by stops.",
+      "action_en": "30 sec: Use the ND calculator for four stops, shoot three seconds and check cast and vignetting.",
+      "guide": "nd-calculator"
+    },
+    {
+      "zh": "Polarizer",
+      "en": "Polarizer",
+      "site": "tools",
+      "slug_en": "Polarizer",
+      "definition_en": "A rotatable filter that removes some reflection from water, glass and sky; it costs one to two stops and can darken wide skies unevenly.",
+      "action_en": "30 sec: Rotate the polarizer for two shots and keep the one with less glare and no purple cast.",
+      "guide": "nd-filter"
+    },
+    {
+      "zh": "Fill light",
+      "en": "Fill light",
+      "site": "shoot",
+      "slug_en": "Fill light",
+      "definition_en": "Light or bounce opposite the key that lifts shadows without stealing the key direction.",
+      "action_en": "30 sec: Turn fill off to read the shadow, then on again and confirm detail with no second shadow.",
+      "guide": "lighting-one-light"
+    },
+    {
+      "zh": "Backlight",
+      "en": "Backlight",
+      "site": "shoot",
+      "slug_en": "Backlight",
+      "definition_en": "Light from behind the subject that draws an edge and depth; keep it from flaring into the lens.",
+      "action_en": "30 sec: Move the light 45 degrees behind the subject, add a flag and check the edge is clean.",
+      "guide": "lighting-window"
+    },
+    {
+      "zh": "Practical light",
+      "en": "Practical light",
+      "site": "shoot",
+      "slug_en": "Practical light",
+      "definition_en": "A lamp or light source visible in frame; you must control its brightness and color like any other light.",
+      "action_en": "30 sec: Note the base exposure with practicals off, then on, checking they do not blow out.",
+      "guide": "practical-light"
+    },
+    {
+      "zh": "Golden hour",
+      "en": "Golden hour",
+      "site": "shoot",
+      "slug_en": "Golden hour",
+      "definition_en": "The low, warm-light window near sunrise or sunset; light shifts fast, so schedule by the minute.",
+      "action_en": "30 sec: Check sunset, subtract 60 minutes and list three shots that must finish in the window.",
+      "guide": "lighting-window"
+    },
+    {
+      "zh": "Aspect ratio",
+      "en": "Aspect ratio",
+      "site": "tools",
+      "slug_en": "Aspect ratio",
+      "definition_en": "The ratio of frame width to height, such as 16:9 or 9:16; it drives composition, safe areas and delivery.",
+      "action_en": "30 sec: Use the aspect calculator to compare 16:9 and 9:16, and note two subtitle changes needed.",
+      "guide": "aspect-calculator"
+    },
+    {
+      "zh": "Frame rate",
+      "en": "Frame rate",
+      "site": "tools",
+      "slug_en": "Frame rate",
+      "definition_en": "Frames recorded per second; it sets motion and slow-motion range, and changing it affects shutter and delivery.",
+      "action_en": "30 sec: Shoot two seconds at 25 and 50 fps and note which shots need slow motion.",
+      "guide": "frame-rate"
+    },
+    {
+      "zh": "Codec",
+      "en": "Codec",
+      "site": "tools",
+      "slug_en": "Codec",
+      "definition_en": "The method that compresses picture into a file, such as H.264 or ProRes; it changes quality, size and edit load.",
+      "action_en": "30 sec: Choose one codec for delivery, write resolution and bitrate, then export a 10-second test.",
+      "guide": "export-h264"
+    },
+    {
+      "zh": "Chroma subsampling",
+      "en": "Chroma subsampling",
+      "site": "tools",
+      "slug_en": "Chroma subsampling",
+      "definition_en": "How much color detail is stored relative to brightness, such as 4:2:0; know the loss before grading or keying.",
+      "action_en": "30 sec: Check whether the camera records 4:2:0 or 4:2:2 and note it in the project spec.",
+      "guide": "export-h264"
+    },
+    {
+      "zh": "True peak",
+      "en": "True peak",
+      "site": "post",
+      "slug_en": "True peak",
+      "definition_en": "The real maximum level after reconstruction, which can exceed sample peak; keep it below the platform ceiling.",
+      "action_en": "30 sec: Read true peak on the meter; if above -1 dBTP, lower the master 1 dB and check again.",
+      "guide": "loudness"
+    },
+    {
+      "zh": "ADR",
+      "en": "ADR",
+      "site": "post",
+      "slug_en": "ADR",
+      "definition_en": "Re-recording dialogue in a studio to match picture when location sound fails; lip sync, breath and room must be rebuilt.",
+      "action_en": "30 sec: Pick one noisy line, write three reasons to re-record it and note the room tone needed.",
+      "guide": "sound-post-workflow"
+    },
+    {
+      "zh": "Lavalier mic",
+      "en": "Lavalier mic",
+      "site": "tools",
+      "slug_en": "Lavalier mic",
+      "definition_en": "A small mic clipped near the collar; close to the mouth and easy to hide, but prone to cloth rustle and blockage.",
+      "action_en": "30 sec: Clip the lav, have the speaker turn and look down, and listen for rustle.",
+      "guide": "wireless-lav"
+    },
+    {
+      "zh": "Boom mic",
+      "en": "Boom mic",
+      "site": "tools",
+      "slug_en": "Boom mic",
+      "definition_en": "A directional mic on a pole; it gets clean dialogue by position, which beats fixing it in post.",
+      "action_en": "30 sec: Place the boom 40 cm out of frame just above the head and record 10 seconds to confirm clarity.",
+      "guide": "shotgun-mic"
+    },
+    {
+      "zh": "Ambience",
+      "en": "Ambience",
+      "site": "tools",
+      "slug_en": "Ambience",
+      "definition_en": "The sound of a space without dialogue or action; record 30 seconds or more to fill edits and smooth space.",
+      "action_en": "30 sec: Record 30 seconds of room tone and listen for voices, steps or air-conditioning changes.",
+      "guide": "room-tone-record"
+    },
+    {
+      "zh": "Sound design",
+      "en": "Sound design",
+      "site": "post",
+      "slug_en": "Sound design",
+      "definition_en": "Choosing detail sounds, space and feel for the picture; not stacking effects, but making action and place believable.",
+      "action_en": "30 sec: For one door shot, list three sound layers: latch, floor and room tone.",
+      "guide": "sound-post-workflow"
+    },
+    {
+      "zh": "Color contrast",
+      "en": "Color contrast",
+      "site": "post",
+      "slug_en": "Color contrast",
+      "definition_en": "Separating subject and background with warm-cool and light-dark contrast; solve separation before style.",
+      "action_en": "30 sec: Turn the frame black and white; if the subject still reads, then decide on warm-cool contrast.",
+      "guide": "color-management"
+    },
+    {
+      "zh": "Color space",
+      "en": "Color space",
+      "site": "post",
+      "slug_en": "Color space",
+      "definition_en": "Rules defining the range and encoding of color, such as Rec.709 or Rec.2020; align it before converting files.",
+      "action_en": "30 sec: Check that camera, timeline and export all state Rec.709.",
+      "guide": "color-management"
+    },
+    {
+      "zh": "Rec.709",
+      "en": "Rec.709",
+      "site": "post",
+      "slug_en": "Rec.709",
+      "definition_en": "The common HD SDR color standard; online and broadcast delivery are checked against it by default.",
+      "action_en": "30 sec: Export as Rec.709 and check gray card and skin for flatness or oversaturation.",
+      "guide": "color-management"
+    },
+    {
+      "zh": "HDR",
+      "en": "HDR",
+      "site": "post",
+      "slug_en": "HDR",
+      "definition_en": "A delivery format with more brightness and color detail than SDR; it needs HDR monitoring and platform support.",
+      "action_en": "30 sec: Confirm which HDR format platform and monitor support before planning 1000-nit monitoring.",
+      "guide": "hdr-workflow"
+    },
+    {
+      "zh": "Bit depth",
+      "en": "Bit depth",
+      "site": "post",
+      "slug_en": "Bit depth",
+      "definition_en": "How many bits store each color channel, such as 8-bit or 10-bit; more bits resist banding in the grade.",
+      "action_en": "30 sec: Check whether the project is 8-bit or 10-bit and note whether sky gradients will hold.",
+      "guide": "color-management"
+    },
+    {
+      "zh": "Chroma key",
+      "en": "Chroma key",
+      "site": "post",
+      "slug_en": "Chroma key",
+      "definition_en": "Removes a green or blue screen by color to replace the background; even light and edge work decide the result.",
+      "action_en": "30 sec: Shoot five seconds on green, key it to check hair edges, then add spill suppression.",
+      "guide": "keying"
+    },
+    {
+      "zh": "Green screen",
+      "en": "Green screen",
+      "site": "post",
+      "slug_en": "Green screen",
+      "definition_en": "A saturated green backdrop for replacing the set in post; keep the subject at least one meter away to avoid green spill.",
+      "action_en": "30 sec: Place the subject one meter from green and check shoulders and hair for green spill.",
+      "guide": "keying"
+    },
+    {
+      "zh": "Motion blur",
+      "en": "Motion blur",
+      "site": "animation",
+      "slug_en": "Motion blur",
+      "definition_en": "The smear a fast action leaves in one frame, set by shutter or post; without it motion looks choppy.",
+      "action_en": "30 sec: Shoot a fast wave with and without motion blur for one second and keep the natural one.",
+      "guide": "animation-principles"
+    },
+    {
+      "zh": "Frame blending",
+      "en": "Frame blending",
+      "site": "animation",
+      "slug_en": "Frame blending",
+      "definition_en": "Blends adjacent frames to create in-between frames; smooths slow motion but can ghost.",
+      "action_en": "30 sec: Slow 25 fps footage to 50% and compare frame blending on and off for two seconds.",
+      "guide": "animation-timing"
+    },
+    {
+      "zh": "Rotoscope",
+      "en": "Rotoscope",
+      "site": "animation",
+      "slug_en": "Rotoscope",
+      "definition_en": "Tracing live-action outlines frame by frame for keying, animation or effects; slow but precise.",
+      "action_en": "30 sec: Trace 12 frames of a wave and check edge stability.",
+      "guide": "rotoscoping"
+    },
+    {
+      "zh": "Onion skin",
+      "en": "Onion skin",
+      "site": "animation",
+      "slug_en": "Onion skin",
+      "definition_en": "An animation view that ghosts previous and next frames under the current one for spacing and alignment.",
+      "action_en": "30 sec: Turn onion skin on for a three-frame cycle and check the loop seam.",
+      "guide": "2d-animation"
+    },
+    {
+      "zh": "Beat sheet",
+      "en": "Beat sheet",
+      "site": "story",
+      "slug_en": "Beat sheet",
+      "definition_en": "A list of short story beats with turns marked; use it to test structure before drafting the full script.",
+      "action_en": "30 sec: Write eight beats for a 90-second short and put seconds beside each.",
+      "guide": "three-act"
+    },
+    {
+      "zh": "Treatment",
+      "en": "Treatment",
+      "site": "story",
+      "slug_en": "Treatment",
+      "definition_en": "A written and visual proposal for direction, structure and tone; align everyone before shooting.",
+      "action_en": "30 sec: Write three treatment paragraphs: problem, approach, look, each with one reference image.",
+      "guide": "treatment"
+    },
+    {
+      "zh": "Animatic",
+      "en": "Animatic",
+      "site": "animation",
+      "slug_en": "Animatic",
+      "definition_en": "Storyboard panels cut to timing with temporary sound to test pace and shot length.",
+      "action_en": "30 sec: Lay six storyboard panels on a 24-second timeline and cut the one that confuses.",
+      "guide": "animatic-boarding"
+    },
+    {
+      "zh": "Script breakdown",
+      "en": "Script breakdown",
+      "site": "story",
+      "slug_en": "Script breakdown",
+      "definition_en": "Breaking a script into cast, props, locations, stunts and time needs for budget and call sheets.",
+      "action_en": "30 sec: Mark one script page in four colors for cast, props, location and stunts.",
+      "guide": "stripboard"
+    },
+    {
+      "zh": "Shooting ratio",
+      "en": "Shooting ratio",
+      "site": "shoot",
+      "slug_en": "Shooting ratio",
+      "definition_en": "The ratio of shot material to finished runtime; documentary and ads usually need a higher margin.",
+      "action_en": "30 sec: For a 90-second cut at 10:1, plan 900 seconds of material and note how much is shot.",
+      "guide": "shot-list"
+    },
+    {
+      "zh": "Pickup",
+      "en": "Pickup",
+      "site": "shoot",
+      "slug_en": "Pickup",
+      "definition_en": "A small extra shoot after principal photography to fill gaps or change a line; bring wardrobe and continuity notes.",
+      "action_en": "30 sec: Write a three-line pickup list: what is missing, why, and when to shoot it.",
+      "guide": "shot-list"
+    },
+    {
+      "zh": "Stem",
+      "en": "Stem",
+      "site": "post",
+      "slug_en": "Stem",
+      "definition_en": "Grouped mix tracks by dialogue, music and effects, delivered for platform delivery or foreign versions.",
+      "action_en": "30 sec: Export three stems and solo each to confirm no dialogue or effect is missing.",
+      "guide": "sound-post-workflow"
+    },
+    {
+      "zh": "Noise floor",
+      "en": "Noise floor",
+      "site": "tools",
+      "slug_en": "Noise floor",
+      "definition_en": "The noise level of a room or device with no target sound; measure it before recording to judge headroom.",
+      "action_en": "30 sec: Record 10 seconds of a quiet room, read the noise floor and note whether to move.",
+      "guide": "audio-noise-fix"
+    }
+  ]
+}

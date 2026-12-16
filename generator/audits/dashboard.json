@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:30:52.422Z",
+  "generated_at": "2026-12-16T10:56:12.067Z",
   "content": {
     "pairs": 513,
     "documents": 1026,
@@ -18,7 +18,7 @@
     "editorial.pairs": 513,
     "editorial.average_score": 23.58,
     "editorial.pass_ge_22": 513,
-    "editorial.perfect_24": 328,
+    "editorial.perfect_24": 327,
     "depth.files_checked": 870,
     "depth.passed_all_six": 870,
     "depth.coverage_numeric_chain": 100,
@@ -27,11 +27,11 @@
     "depth.coverage_acceptance": 100,
     "depth.coverage_figure": 100,
     "depth.coverage_template": 100,
-    "build.files": 8216,
-    "build.bytes": 111419687,
-    "build.duration_seconds": 96.2,
-    "perf.html_max_bytes": 161302,
-    "perf.css_gzip_max_bytes": 31083,
+    "build.files": 8248,
+    "build.bytes": 111524098,
+    "build.duration_seconds": 94.8,
+    "perf.html_max_bytes": 48566,
+    "perf.css_gzip_max_bytes": 12340,
     "a11y.error_count": 0,
     "schema.errors": 0,
     "seo.issues": 0,
@@ -113,10 +113,26 @@
         "average_score": 23.58,
         "pass_ge_22": 513,
         "pass_rate": 1,
-        "perfect_24": 328,
+        "perfect_24": 327,
         "below_target": 0
       },
       "detail": "W4-2 target: 100% of pairs >= 22/24; status warn until remediation completes"
+    },
+    {
+      "name": "terminology-bilingual",
+      "source": "terminology-audit.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "terms": 160,
+        "en_pages_checked": 513,
+        "en_pages_with_cjk": 0,
+        "en_pages_with_fullwidth": 0,
+        "guide_links_valid": 143,
+        "sample_pairs": 60,
+        "sample_pass_ge_22": 60
+      },
+      "detail": ""
     },
     {
       "name": "depth-baseline",
@@ -141,22 +157,22 @@
     {
       "name": "perf-budget",
       "source": "perf-budget.json",
-      "status": "warn",
-      "ok": false,
+      "status": "pass",
+      "ok": true,
       "metrics": {
-        "html_max_bytes": 161302,
+        "html_max_bytes": 48566,
         "css_sites": {
           "ai": {
-            "bytes": 122236,
-            "gzip": 20097,
+            "bytes": 56447,
+            "gzip": 10871,
             "files": [
               "ai/assets/ai6.css",
               "ai/assets/article.css"
             ]
           },
           "animation": {
-            "bytes": 98897,
-            "gzip": 17824,
+            "bytes": 49056,
+            "gzip": 10181,
             "files": [
               "animation/assets/article.css",
               "animation/assets/reading.css",
@@ -164,8 +180,8 @@
             ]
           },
           "context": {
-            "bytes": 98897,
-            "gzip": 17824,
+            "bytes": 49548,
+            "gzip": 10302,
             "files": [
               "context/assets/article.css",
               "context/assets/reading.css",
@@ -173,8 +189,8 @@
             ]
           },
           "formats": {
-            "bytes": 98897,
-            "gzip": 17824,
+            "bytes": 49520,
+            "gzip": 10295,
             "files": [
               "formats/assets/article.css",
               "formats/assets/reading.css",
@@ -182,10 +198,9 @@
             ]
           },
           "main": {
-            "bytes": 177569,
-            "gzip": 31083,
+            "bytes": 57123,
+            "gzip": 12340,
             "files": [
-              "main/app/tvcn-ui-v2.css",
               "main/assets/app-shell.css",
               "main/assets/article.css",
               "main/assets/reading.css",
@@ -193,8 +208,8 @@
             ]
           },
           "post": {
-            "bytes": 98897,
-            "gzip": 17824,
+            "bytes": 49056,
+            "gzip": 10181,
             "files": [
               "post/assets/article.css",
               "post/assets/reading.css",
@@ -202,8 +217,8 @@
             ]
           },
           "shoot": {
-            "bytes": 98897,
-            "gzip": 17824,
+            "bytes": 49494,
+            "gzip": 10293,
             "files": [
               "shoot/assets/article.css",
               "shoot/assets/reading.css",
@@ -211,8 +226,8 @@
             ]
           },
           "story": {
-            "bytes": 98897,
-            "gzip": 17824,
+            "bytes": 48673,
+            "gzip": 10160,
             "files": [
               "story/assets/article.css",
               "story/assets/reading.css",
@@ -220,8 +235,8 @@
             ]
           },
           "tools": {
-            "bytes": 98897,
-            "gzip": 17824,
+            "bytes": 49845,
+            "gzip": 10332,
             "files": [
               "tools/assets/article.css",
               "tools/assets/reading.css",
@@ -229,18 +244,11 @@
             ]
           }
         },
-        "violations": 20,
+        "violations": 0,
         "app_shell_bytes": 9420,
-        "sample_violations": [
-          "HTML main/en/glossary/index.html: 161302 > 51200",
-          "HTML main/glossary/index.html: 147379 > 51200",
-          "CSS ai: 122236 > 61440",
-          "CSS gzip ai: 20097 > 15360",
-          "CSS animation: 98897 > 61440",
-          "CSS gzip animation: 17824 > 15360"
-        ]
+        "sample_violations": []
       },
-      "detail": "超预算 20 项（目标值见 site-kit/perf-budget.json，未达标如实记录）"
+      "detail": ""
     },
     {
       "name": "a11y-static",
@@ -248,7 +256,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages_checked": 1306,
+        "pages_checked": 1338,
         "error_count": 0
       },
       "detail": ""
@@ -270,7 +278,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages": 1131,
+        "pages": 1163,
         "issues": 0
       },
       "detail": ""
@@ -281,8 +289,8 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages": 1298,
-        "blocks": 1298,
+        "pages": 1330,
+        "blocks": 1330,
         "image_objects": 1026,
         "errors": 0
       },
@@ -314,9 +322,9 @@
       "detail": ""
     }
   ],
-  "gates_total": 11,
-  "gates_pass": 10,
-  "gates_warn": 1,
+  "gates_total": 12,
+  "gates_pass": 12,
+  "gates_warn": 0,
   "gates_failed": 0,
   "sources": [
     "content-schema-audit.json",

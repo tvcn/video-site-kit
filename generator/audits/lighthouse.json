@@ -1,10 +1,10 @@
 {
-  "audited_at": "2026-12-16T10:36:20.364Z",
+  "audited_at": "2026-12-16T11:01:05.979Z",
   "mode": "mobile-local-static",
   "ok": true,
   "summary": {
     "sites": 9,
-    "perf_avg": 99,
+    "perf_avg": 100,
     "a11y_avg": 100,
     "bp_avg": 100,
     "seo_avg": 100
@@ -12,103 +12,79 @@
   "rows": [
     {
       "site": "main",
-      "url": "http://127.0.0.1:58841/",
-      "performance": 99,
+      "url": "http://127.0.0.1:51342/",
+      "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1654,
+      "lcp_ms": 1353,
       "cls": 0,
       "tbt_ms": 0,
-      "speed_index_ms": 1654
+      "speed_index_ms": 1353
     },
     {
       "site": "story",
-      "url": "http://127.0.0.1:58565/",
-      "performance": 99,
+      "url": "http://127.0.0.1:57706/",
+      "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1653,
+      "lcp_ms": 1353,
       "cls": 0,
       "tbt_ms": 0,
-      "speed_index_ms": 1653
+      "speed_index_ms": 1353
     },
     {
       "site": "shoot",
-      "url": "http://127.0.0.1:53906/",
-      "performance": 99,
+      "url": "http://127.0.0.1:58556/",
+      "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1653,
+      "lcp_ms": 1352,
       "cls": 0,
       "tbt_ms": 0,
-      "speed_index_ms": 1653
+      "speed_index_ms": 1352
     },
     {
       "site": "post",
-      "url": "http://127.0.0.1:53812/",
-      "performance": 99,
+      "url": "http://127.0.0.1:57773/",
+      "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1653,
+      "lcp_ms": 1352,
       "cls": 0,
       "tbt_ms": 0,
-      "speed_index_ms": 1653
+      "speed_index_ms": 1352
     },
     {
       "site": "animation",
-      "url": "http://127.0.0.1:53064/",
-      "performance": 99,
+      "url": "http://127.0.0.1:58645/",
+      "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1653,
+      "lcp_ms": 1353,
       "cls": 0,
       "tbt_ms": 0,
-      "speed_index_ms": 1653
+      "speed_index_ms": 1353
     },
     {
       "site": "formats",
-      "url": "http://127.0.0.1:58571/",
-      "performance": 99,
+      "url": "http://127.0.0.1:65388/",
+      "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1653,
+      "lcp_ms": 1353,
       "cls": 0,
       "tbt_ms": 0,
-      "speed_index_ms": 1653
+      "speed_index_ms": 1353
     },
     {
       "site": "tools",
-      "url": "http://127.0.0.1:56892/",
-      "performance": 98,
-      "accessibility": 100,
-      "best_practices": 100,
-      "seo": 100,
-      "lcp_ms": 1803,
-      "cls": 0,
-      "tbt_ms": 0,
-      "speed_index_ms": 1803
-    },
-    {
-      "site": "context",
-      "url": "http://127.0.0.1:59346/",
-      "performance": 99,
-      "accessibility": 100,
-      "best_practices": 100,
-      "seo": 100,
-      "lcp_ms": 1653,
-      "cls": 0,
-      "tbt_ms": 0,
-      "speed_index_ms": 1653
-    },
-    {
-      "site": "ai",
-      "url": "http://127.0.0.1:54951/",
+      "url": "http://127.0.0.1:53525/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
@@ -117,6 +93,30 @@
       "cls": 0,
       "tbt_ms": 0,
       "speed_index_ms": 1503
+    },
+    {
+      "site": "context",
+      "url": "http://127.0.0.1:55077/",
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100,
+      "lcp_ms": 1353,
+      "cls": 0,
+      "tbt_ms": 0,
+      "speed_index_ms": 1353
+    },
+    {
+      "site": "ai",
+      "url": "http://127.0.0.1:62287/",
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 100,
+      "lcp_ms": 1203,
+      "cls": 0,
+      "tbt_ms": 0,
+      "speed_index_ms": 1203
     }
   ]
 }

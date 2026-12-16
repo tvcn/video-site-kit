@@ -5,12 +5,12 @@
   "pass_threshold": 22,
   "pass_ge_22": 513,
   "pass_rate": 1.0,
-  "perfect_24": 328,
-  "perfect_rate": 0.6394,
+  "perfect_24": 327,
+  "perfect_rate": 0.6374,
   "score_distribution": {
     "22": 30,
-    "23": 155,
-    "24": 328
+    "23": 156,
+    "24": 327
   },
   "criteria_zero_counts": {
     "P1": 0,
@@ -29,7 +29,7 @@
   "criteria_two_counts": {
     "P1": 513,
     "P10": 510,
-    "P11": 513,
+    "P11": 512,
     "P12": 513,
     "P2": 505,
     "P3": 336,
@@ -78,7 +78,7 @@
     },
     "tools": {
       "pairs": 125,
-      "avg": 23.46,
+      "avg": 23.45,
       "pass_ge_22": 125
     }
   },

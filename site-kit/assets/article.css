@@ -1154,8 +1154,8 @@ img{max-width:100%;height:auto}
 .static-page .glossary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .static-page .glossary-card{display:flex;flex-direction:column;gap:4px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);text-decoration:none;color:var(--ink)}
 .static-page .glossary-card:hover{border-color:var(--line-strong);transform:translateY(-1px)}
-.static-page .glossary-card h3{display:flex;align-items:baseline;gap:7px;margin:0;font-size:14.5px;line-height:1.35}
-.static-page .glossary-card h3 small{color:var(--muted);font:400 10px/1.3 var(--mono,monospace)}
+.static-page .glossary-card h3,.static-page .glossary-card h2{display:flex;align-items:baseline;gap:7px;margin:0;font-size:14.5px;line-height:1.35}
+.static-page .glossary-card h3 small,.static-page .glossary-card h2 small{color:var(--muted);font:400 10px/1.3 var(--mono,monospace)}
 .static-page .glossary-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
 .static-page .glossary-card span{margin-top:2px;color:var(--accent);font-size:10.5px}
 .static-page .glossary-card[hidden],.static-page .glossary-group[hidden]{display:none}

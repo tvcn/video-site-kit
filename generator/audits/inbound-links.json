@@ -66,7 +66,7 @@
       }
     },
     "main": {
-      "html_pages": 1258,
+      "html_pages": 1290,
       "article_pages": 166,
       "compat_pages": 1028,
       "orphan_pages": 0,
@@ -80,8 +80,8 @@
         "e4to9": 150,
         "e10plus": 0
       },
-      "topic_hubs": 46,
-      "topic_hubs_min_children": 15,
+      "topic_hubs": 62,
+      "topic_hubs_min_children": 13,
       "topic_hubs_under8": [],
       "topic_hub_broken": 0,
       "topic_hub_broken_list": [],
@@ -95,8 +95,16 @@
           "child_links": 22
         },
         {
+          "page": "en/topics/animation-motion/index.html",
+          "child_links": 19
+        },
+        {
           "page": "en/topics/context-history/index.html",
           "child_links": 25
+        },
+        {
+          "page": "en/topics/context-law/index.html",
+          "child_links": 15
         },
         {
           "page": "en/topics/context-literacy/index.html",
@@ -111,12 +119,16 @@
           "child_links": 25
         },
         {
+          "page": "en/topics/formats-product/index.html",
+          "child_links": 13
+        },
+        {
           "page": "en/topics/formats-social/index.html",
           "child_links": 19
         },
         {
           "page": "en/topics/index.html",
-          "child_links": 22
+          "child_links": 30
         },
         {
           "page": "en/topics/main-business/index.html",
@@ -127,12 +139,20 @@
           "child_links": 25
         },
         {
+          "page": "en/topics/main-firstfilm/index.html",
+          "child_links": 13
+        },
+        {
           "page": "en/topics/post-audio/index.html",
           "child_links": 25
         },
         {
           "page": "en/topics/post-color/index.html",
           "child_links": 18
+        },
+        {
+          "page": "en/topics/post-delivery/index.html",
+          "child_links": 21
         },
         {
           "page": "en/topics/post-edit/index.html",
@@ -143,6 +163,10 @@
           "child_links": 25
         },
         {
+          "page": "en/topics/shoot-interview/index.html",
+          "child_links": 13
+        },
+        {
           "page": "en/topics/shoot-light/index.html",
           "child_links": 15
         },
@@ -151,11 +175,19 @@
           "child_links": 16
         },
         {
+          "page": "en/topics/story-dialogue/index.html",
+          "child_links": 14
+        },
+        {
           "page": "en/topics/story-structure/index.html",
           "child_links": 25
         },
         {
           "page": "en/topics/story-writing/index.html",
+          "child_links": 25
+        },
+        {
+          "page": "en/topics/tools-buy/index.html",
           "child_links": 25
         },
         {
@@ -187,8 +219,16 @@
           "child_links": 22
         },
         {
+          "page": "topics/animation-motion/index.html",
+          "child_links": 19
+        },
+        {
           "page": "topics/context-history/index.html",
           "child_links": 25
+        },
+        {
+          "page": "topics/context-law/index.html",
+          "child_links": 15
         },
         {
           "page": "topics/context-literacy/index.html",
@@ -203,12 +243,16 @@
           "child_links": 25
         },
         {
+          "page": "topics/formats-product/index.html",
+          "child_links": 13
+        },
+        {
           "page": "topics/formats-social/index.html",
           "child_links": 19
         },
         {
           "page": "topics/index.html",
-          "child_links": 22
+          "child_links": 30
         },
         {
           "page": "topics/main-business/index.html",
@@ -219,12 +263,20 @@
           "child_links": 25
         },
         {
+          "page": "topics/main-firstfilm/index.html",
+          "child_links": 13
+        },
+        {
           "page": "topics/post-audio/index.html",
           "child_links": 25
         },
         {
           "page": "topics/post-color/index.html",
           "child_links": 18
+        },
+        {
+          "page": "topics/post-delivery/index.html",
+          "child_links": 21
         },
         {
           "page": "topics/post-edit/index.html",
@@ -235,6 +287,10 @@
           "child_links": 25
         },
         {
+          "page": "topics/shoot-interview/index.html",
+          "child_links": 13
+        },
+        {
           "page": "topics/shoot-light/index.html",
           "child_links": 15
         },
@@ -243,11 +299,19 @@
           "child_links": 16
         },
         {
+          "page": "topics/story-dialogue/index.html",
+          "child_links": 14
+        },
+        {
           "page": "topics/story-structure/index.html",
           "child_links": 25
         },
         {
           "page": "topics/story-writing/index.html",
+          "child_links": 25
+        },
+        {
+          "page": "topics/tools-buy/index.html",
           "child_links": 25
         },
         {
@@ -344,8 +408,8 @@
     "orphan_list": [],
     "editorial_lt2": 0,
     "editorial_lt2_list": [],
-    "topic_hubs": 46,
-    "topic_hubs_min_children": 15,
+    "topic_hubs": 62,
+    "topic_hubs_min_children": 13,
     "topic_hubs_under8": 0,
     "topic_hub_broken": 0
   }

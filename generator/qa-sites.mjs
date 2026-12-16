@@ -85,8 +85,14 @@ for (const cfg of registry.sites.filter((s) => s.kind !== 'ai')) {
 
   const sitemap = fs.readFileSync(path.join(out, 'sitemap.xml'), 'utf8');
   const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  // main sitemap baseline was 210 URLs at 77 pairs; each added pair adds 2 URLs.
-  const expectedSitemap = site === 'main' ? 210 + (expectedPairs - 77) * 2 + 6 : 4 + expectedPairs * 2 + 2;
+  // main sitemap: 18 fixed hub URLs + 2 per article pair + 2 per topic page.
+  const topicDirs = site === 'main'
+    ? fs.readdirSync(path.join(out, 'topics'), { withFileTypes: true }).filter((e) => e.isDirectory()).length
+    : 0;
+  const glossaryDirs = site === 'main'
+    ? fs.readdirSync(path.join(out, 'glossary'), { withFileTypes: true }).filter((e) => e.isDirectory()).length
+    : 0;
+  const expectedSitemap = site === 'main' ? 18 + expectedPairs * 2 + topicDirs * 2 + glossaryDirs * 2 : 4 + expectedPairs * 2 + 2;
   if (locs.length !== expectedSitemap) fail(site, `sitemap ${locs.length} != ${expectedSitemap}`);
   for (const loc of locs) {
     const u = new URL(loc);

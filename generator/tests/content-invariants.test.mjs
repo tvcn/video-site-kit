@@ -163,9 +163,9 @@ test('perf budget: config has positive thresholds', () => {
     assert.ok(budget[key] > 0, key);
   }
 });
-test('gates: 11 gates evaluated and none failed', () => {
+test('gates: 12 gates evaluated and none failed', () => {
   const gates = readJson('generator/audits/gates.json');
-  assert.equal(gates.gates_total, 11);
+  assert.equal(gates.gates_total, 12);
   assert.equal(gates.gates_failed, 0);
 });
 test('gates: at least 8 gates pass', () => {

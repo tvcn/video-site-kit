@@ -47,6 +47,17 @@ if (editorial) {
   }, 'W4-2 target: 100% of pairs >= 22/24; status warn until remediation completes');
 } else add('editorial-grade', 'editorial-grade.json', false, 'missing', {}, 'report missing');
 
+const terminology = load('terminology-audit.json');
+if (terminology) {
+  add('terminology-bilingual', 'terminology-audit.json', Boolean(terminology.ok), terminology.ok ? 'pass' : 'warn', {
+    terms: terminology.terms, en_pages_checked: terminology.en_pages_checked,
+    en_pages_with_cjk: (terminology.en_pages_with_cjk || []).length,
+    en_pages_with_fullwidth: (terminology.en_pages_with_fullwidth || []).length,
+    guide_links_valid: terminology.guide_links_valid, sample_pairs: terminology.sample_pairs,
+    sample_pass_ge_22: terminology.sample_pass_ge_22,
+  });
+} else add('terminology-bilingual', 'terminology-audit.json', false, 'missing', {}, 'report missing');
+
 const depth = load('depth-baseline.json');
 if (depth) {
   add('depth-baseline', 'depth-baseline.json', Boolean(depth.ok), depth.ok ? 'pass' : 'warn', {

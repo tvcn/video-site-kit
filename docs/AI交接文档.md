@@ -5,12 +5,12 @@
 
 ## 2026-12-16 先读这一段
 
-- 本地已完成：W1-1/W1-4、W4-1、**W4-4（六要素 100%、深读页 2 图 350/350）**、W5-1/W5-2/W5-3/W5-5/W5-7（部分达标）/W5-8、W6-1/W6-2、W7-2，以及 W1-5/W1-6/W2-1~3/W2-5~6/W7-1 的工程部分；全部接入 `node generator/build-all.mjs`。W4-2 当前 513 对全部 ≥22 分（328 对满分），但 573 对扩量目标仍依赖 W3。
+- 本地已完成：W1-1/W1-4、W4-1、**W4-4（六要素 100%、深读页 2 图 350/350）**、**W4-6（160 术语 + 513 英文页零残留 + 60 对抽样全过，terminology-bilingual 门禁）**、**W2-5（CSS 后处理清理 + 术语页 18 页拆分，性能预算全绿）**、W5-1/W5-2/W5-3/W5-5/W5-7（部分达标）/W5-8、W6-1/W6-2、W7-2，以及 W1-5/W1-6/W2-1~3/W2-6/W7-1 的工程部分；全部接入 `node generator/build-all.mjs`。W4-2 当前 513 对全部 ≥22 分（327 对满分），但 573 对扩量目标仍依赖 W3。
 - 构建命令（本机依赖位于 `C:\Users\chenhua\tvcn-pydeps`）：
   `$env:PATH="C:\Python314;\Program Files\nodejs;$env:PATH"; $env:PYTHONPATH="C:\Users\chenhua\tvcn-pydeps"; node generator\build-all.mjs`
-- 当前实测：EXIT=0，**8216 文件 / 106.3 MB**，约 96s；gates **10 pass / 1 warn / 0 fail**（唯一 warn：perf-budget CSS/glossary HTML）；`docs-consistency` 25/25；`npm test` 97/97；axe 90 页 0 违规；六视口 54 项 0 溢出；Lighthouse 9 站首页性能/无障碍/BP/SEO 达标（9 站首页均 ≥98/100/100/100）。
-- **不得谎报**：内容仍 513 对（不是 573）；深读扩充台账仍为基线 187 对（目标 400 对）；真实照片 1 张（不是 600）；模板 1,066；CSS 98.9 KB（main 177.6 KB）仍超 60 KB；`/app/` 首屏仍加载 2.65 MB JS；W1-2 壳缓存、W1-3 拆分/tsc/ESLint/golden、W4-3/W4-5/W4-6/W5-4/W5-6 待做；真人测试按用户要求不做，已有 AI 静态走查替代记录，不能称真人实测。
-- **已在本地提交（root `ad07748`、content `9d3de3a`），未推送、未发布**；推送/发布必须取得用户明确授权并走 `docs/发布与回滚手册.md`（先 `-DryRun`，canary story，再全量，`-VerifyOnline`）。
+- 当前实测：EXIT=0，**8248 文件 / 106.4 MB**，约 95s；gates **12 pass / 0 warn / 0 fail**；`docs-consistency` 25/25；`npm test` 97/97；axe 90 页 0 违规；六视口 54 项 0 溢出；Lighthouse 9 站首页性能/无障碍/BP/SEO 均 100；最大 HTML 48,566 B、最大单站 CSS gzip 12,340 B。
+- **不得谎报**：内容仍 513 对（不是 573）；深读扩充台账仍为基线 187 对（目标 400 对）；真实照片 1 张（不是 600）；模板 1,066；`/app/` 首屏仍加载 2.65 MB JS；W1-2 壳缓存、W1-3 拆分/tsc/ESLint/golden、W3 剩余扩量（573 对/5 主干/路径 15/route-card 25/案例 30/模板 1,200+）、W4-3/W4-5/W5-4/W5-6 待做；真人测试按用户要求不做，已有 AI 静态走查替代记录，不能称真人实测。
+- **本轮改动已在本地提交，未推送、未发布**；推送/发布必须取得用户明确授权并走 `docs/发布与回滚手册.md`（先 `-DryRun`，canary story，再全量，`-VerifyOnline`）。
 - 下一步优先顺序：① 若授权发布：`publish.ps1 -DryRun` → story canary → 其余 → `verify-online.mjs`；② W1-2/W1-3 壳单源化与拆分测试；③ W3/W4 内容扩量与深读（必须逐篇撰写）；④ W5 真图采集（按 `generator/data/photo-gaps.md` 600 槽位，不能伪造登记）。
 
 ---
@@ -23,7 +23,7 @@
 
 ## 0. 先记住 12 件事
 
-1. **规模**：513 对中英 Markdown = 1,026 篇；187 对深读；22 主题 / 46 页；100 条术语；9 条路径。
+1. **规模**：513 对中英 Markdown = 1,026 篇；187 对深读；30 主题 / 62 页；160 条术语（18 个术语页）；9 条路径。
 2. **质量**：V0–V7 全部完成；513/513 对 P2，模板句 0、英文全角标点 0、英文中文残留 0；完整构建 EXIT=0、101,167 内链 0 broken。
 3. **线上**：story canary → 九站全量 → 两个源仓已发布并核验；Pages 全部 `built`，首页与 sitemap 200，HEAD 见 1.3。
 4. **一篇文章只属于一个站**，以 `article.site` 为唯一归属。

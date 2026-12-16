@@ -14635,7 +14635,7 @@
     "site": "tools",
     "type": "article",
     "depth": false,
-    "score": 24,
+    "score": 23,
     "criteria": {
       "P1": 2,
       "P2": 2,
@@ -14647,7 +14647,7 @@
       "P8": 2,
       "P9": 2,
       "P10": 2,
-      "P11": 2,
+      "P11": 1,
       "P12": 2
     },
     "notes": {},
