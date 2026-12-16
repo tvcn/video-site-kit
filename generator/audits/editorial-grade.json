@@ -1,15 +1,15 @@
 {
   "audited_at": "2026-12-16",
-  "pairs": 513,
-  "average_score": 23.58,
+  "pairs": 518,
+  "average_score": 23.57,
   "pass_threshold": 22,
-  "pass_ge_22": 513,
+  "pass_ge_22": 518,
   "pass_rate": 1.0,
   "perfect_24": 327,
-  "perfect_rate": 0.6374,
+  "perfect_rate": 0.6313,
   "score_distribution": {
     "22": 30,
-    "23": 156,
+    "23": 161,
     "24": 327
   },
   "criteria_zero_counts": {
@@ -27,18 +27,18 @@
     "P9": 0
   },
   "criteria_two_counts": {
-    "P1": 513,
-    "P10": 510,
-    "P11": 512,
-    "P12": 513,
-    "P2": 505,
+    "P1": 518,
+    "P10": 515,
+    "P11": 517,
+    "P12": 518,
+    "P2": 510,
     "P3": 336,
-    "P4": 496,
-    "P5": 512,
-    "P6": 513,
-    "P7": 513,
-    "P8": 513,
-    "P9": 504
+    "P4": 501,
+    "P5": 517,
+    "P6": 518,
+    "P7": 518,
+    "P8": 518,
+    "P9": 509
   },
   "by_site": {
     "animation": {
@@ -57,9 +57,9 @@
       "pass_ge_22": 64
     },
     "main": {
-      "pairs": 83,
-      "avg": 22.82,
-      "pass_ge_22": 83
+      "pairs": 88,
+      "avg": 22.83,
+      "pass_ge_22": 88
     },
     "post": {
       "pairs": 54,
@@ -114,9 +114,9 @@
       "pass_ge_22": 9
     },
     "playbook": {
-      "pairs": 3,
+      "pairs": 8,
       "avg": 23.0,
-      "pass_ge_22": 3
+      "pass_ge_22": 8
     },
     "template": {
       "pairs": 40,

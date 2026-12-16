@@ -41,6 +41,76 @@
     "figures": 10,
     "captions3": 9
   },
+  "spine-talk-60s/zh": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 8,
+    "figures": 10,
+    "captions3": 10
+  },
+  "spine-talk-60s/en": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 8,
+    "figures": 10,
+    "captions3": 9
+  },
+  "spine-interview-5m/zh": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 8,
+    "figures": 10,
+    "captions3": 10
+  },
+  "spine-interview-5m/en": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 8,
+    "figures": 10,
+    "captions3": 9
+  },
+  "spine-event-90s/zh": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 9,
+    "figures": 10,
+    "captions3": 10
+  },
+  "spine-event-90s/en": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 9,
+    "figures": 10,
+    "captions3": 9
+  },
+  "spine-vlog-3m/zh": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 10,
+    "figures": 10,
+    "captions3": 10
+  },
+  "spine-vlog-3m/en": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 10,
+    "figures": 10,
+    "captions3": 9
+  },
+  "spine-sales-60s/zh": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 10,
+    "figures": 10,
+    "captions3": 10
+  },
+  "spine-sales-60s/en": {
+    "stages": 6,
+    "stages_with_5_elements": 6,
+    "artifact_filenames": 10,
+    "figures": 10,
+    "captions3": 9
+  },
   "errors": 0,
   "error_list": []
 }

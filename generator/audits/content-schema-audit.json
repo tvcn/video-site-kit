@@ -1,7 +1,7 @@
 {
   "audited_at": "2026-12-16",
   "schema": "site-kit/content-schema.json",
-  "files": 1026,
+  "files": 1036,
   "errors": [],
   "warnings": [],
   "self_test": {

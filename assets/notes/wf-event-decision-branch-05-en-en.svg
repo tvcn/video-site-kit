@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Project spine: a 90-second event highlight cut — Stage speech live audio is missing">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">Stage speech live audio is missing</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">Stage speech live audio is missing → Use backup </text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">camera or lav audio; never fake speech with musi</text>
+<rect x="80" y="226" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">S04 peak has under 20 seconds of footage → Cut i</text>
+<text x="104" y="282" font-family="sans-serif" font-size="20" fill="#1c3247">n camera B audience reactions; do not slow foota</text>
+<rect x="80" y="316" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="346" font-family="sans-serif" font-size="20" fill="#1c3247">Someone asks not to be on camera → Remove or cro</text>
+<text x="104" y="372" font-family="sans-serif" font-size="20" fill="#1c3247">p them out with no identifiable feature left</text>
+<rect x="80" y="406" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="436" font-family="sans-serif" font-size="20" fill="#1c3247">The cut runs past 90 seconds → Delete repeated r</text>
+<text x="104" y="462" font-family="sans-serif" font-size="20" fill="#1c3247">eaction shots first, then trim opening and close</text>
+</svg>

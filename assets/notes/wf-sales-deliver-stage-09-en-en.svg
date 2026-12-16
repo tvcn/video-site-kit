@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Project spine: a 60-second live-clip sales short — Deliver and review (day 1 afternoon)">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">Deliver and review (day 1 afternoon)</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">Export the single master `sales60_master`, deriv</text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">e the vertical version, cover and subtitle file,</text>
+<rect x="80" y="226" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">delivery-manifest.md plus review.md.</text>
+<rect x="80" y="290" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="320" font-family="sans-serif" font-size="20" fill="#1c3247">delivery-qc columns for master / derivatives / c</text>
+<text x="104" y="346" font-family="sans-serif" font-size="20" fill="#1c3247">hecksum / receipt.</text>
+<rect x="80" y="380" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="410" font-family="sans-serif" font-size="20" fill="#1c3247">All 7 gates pass: subtitles, rights, ad disclosu</text>
+<text x="104" y="436" font-family="sans-serif" font-size="20" fill="#1c3247">re, platform spec, single master and receipt.</text>
+</svg>

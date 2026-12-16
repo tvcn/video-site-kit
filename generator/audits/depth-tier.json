@@ -1,9 +1,9 @@
 {
   "summary": {
-    "generated_at": "2026-12-16T19:06:38+08:00",
+    "generated_at": "2026-12-16T19:59:50+08:00",
     "mode": "fail",
-    "files": 1026,
-    "pairs": 513,
+    "files": 1036,
+    "pairs": 518,
     "template_deep_case": {
       "zh_files": 0,
       "en_files": 0,
@@ -21,19 +21,19 @@
     "link_paths": {
       "files": 4,
       "pairs": 2,
-      "body_links_total": 6080,
-      "template_download_links": 1022
+      "body_links_total": 6230,
+      "template_download_links": 1032
     },
     "generic_caption_tail": {
       "files": 0,
       "note": "Extra observation, not part of the four E0 checks. Reserved for E4."
     },
     "template_crosscheck": {
-      "pages_with_template": 1022,
+      "pages_with_template": 1032,
       "failing_files": 0,
       "note": "E6: linked work record must exist, be non-empty and carry page-specific fields traceable to the page body."
     },
-    "pass_files": 829,
+    "pass_files": 839,
     "note": "Warn-mode baseline. Link path layers are a heuristic proxy; E5 must confirm them by hand. Body links exclude template downloads and site navigation."
   },
   "items": [
@@ -14728,6 +14728,86 @@
       "pass": true
     },
     {
+      "file": "main/en/spine-event-90s.md",
+      "translation_key": "main.playbook.spine-event-90s",
+      "site": "main",
+      "slug": "spine-event-90s",
+      "lang": "en",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "Recompute: the 6 segments are 5, 15, 20, 20, 20 and 10 seconds; 5+15+20+20+20+10=90 seconds",
+        "Two main takes per segment make 12 clips, stored as 3 copies on 2 media with 1 off-site"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 11,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "spine-event-90s-record.en.md"
+      },
+      "body_links": 15,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/en/spine-interview-5m.md",
+      "translation_key": "main.playbook.spine-interview-5m",
+      "site": "main",
+      "slug": "spine-interview-5m",
+      "lang": "en",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "Recompute: the 6 segments are 20, 80, 80, 70, 40 and 10 seconds; 20+80+80+70+40+10=300 seconds",
+        "Cameras A and B record 6 segments each, 12 clips total, stored as 3 copies on 2 media with 1 off-site"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 11,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "spine-interview-5m-record.en.md"
+      },
+      "body_links": 15,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
       "file": "main/en/spine-phone-75s.md",
       "translation_key": "main.playbook.spine-phone-75s",
       "site": "main",
@@ -14791,6 +14871,126 @@
         "template": "spine-product-15s-record.en.md"
       },
       "body_links": 16,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/en/spine-sales-60s.md",
+      "translation_key": "main.playbook.spine-sales-60s",
+      "site": "main",
+      "slug": "spine-sales-60s",
+      "lang": "en",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 4,
+      "numeric_evidence": [
+        "Recompute: the 6 segments are 5, 10, 15, 15, 10 and 5 seconds; 5+10+15+15+10+5=60 seconds",
+        "Two candidates per segment make 12 clips, stored as 3 copies on 2 media with 1 off-site"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 12,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "spine-sales-60s-record.en.md"
+      },
+      "body_links": 15,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/en/spine-talk-60s.md",
+      "translation_key": "main.playbook.spine-talk-60s",
+      "site": "main",
+      "slug": "spine-talk-60s",
+      "lang": "en",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "Recompute: the six shots are 5, 12, 14, 14, 10 and 5 seconds; 5+12+14+14+10+5=60 seconds",
+        "The three steps total 12+14+14=40 seconds, 66.7% of the runtime"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 11,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "spine-talk-60s-record.en.md"
+      },
+      "body_links": 15,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/en/spine-vlog-3m.md",
+      "translation_key": "main.playbook.spine-vlog-3m",
+      "site": "main",
+      "slug": "spine-vlog-3m",
+      "lang": "en",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "Recompute: the 6 segments are 10, 30, 40, 45, 35 and 20 seconds; 10+30+40+45+35+20=180 seconds",
+        "Two main takes per segment make 12 clips, stored as 3 copies on 2 media with 1 off-site"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 11,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "spine-vlog-3m-record.en.md"
+      },
+      "body_links": 15,
       "path_layers": [
         "downstream",
         "lateral",
@@ -17953,6 +18153,86 @@
       "pass": true
     },
     {
+      "file": "main/zh/spine-event-90s.md",
+      "translation_key": "main.playbook.spine-event-90s",
+      "site": "main",
+      "slug": "spine-event-90s",
+      "lang": "zh",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "复算：6 段分别 5 秒、15 秒、20 秒、20 秒、20 秒、10 秒，5+15+20+20+20+10=90 秒；",
+        "每段 2 条共 12 条主素材，按 3 份、2 种介质、1 份异地保存；"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "spine-event-90s-record.zh.md"
+      },
+      "body_links": 15,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/zh/spine-interview-5m.md",
+      "translation_key": "main.playbook.spine-interview-5m",
+      "site": "main",
+      "slug": "spine-interview-5m",
+      "lang": "zh",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "复算：6 个段落分别 20 秒、80 秒、80 秒、70 秒、40 秒、10 秒，20+80+80+70+40+10=300 秒；",
+        "A 机与 B 机各 6 段共 12 条素材，按 3 份、2 种介质、1 份异地保存；"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 3,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "spine-interview-5m-record.zh.md"
+      },
+      "body_links": 15,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
       "file": "main/zh/spine-phone-75s.md",
       "translation_key": "main.playbook.spine-phone-75s",
       "site": "main",
@@ -18018,6 +18298,126 @@
         "template": "spine-product-15s-record.zh.md"
       },
       "body_links": 16,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/zh/spine-sales-60s.md",
+      "translation_key": "main.playbook.spine-sales-60s",
+      "site": "main",
+      "slug": "spine-sales-60s",
+      "lang": "zh",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 2,
+      "numeric_evidence": [
+        "复算：6 段分别 5 秒、10 秒、15 秒、15 秒、10 秒、5 秒，5+10+15+15+10+5=60 秒；",
+        "每段 2 条候选共 12 条，按 3 份、2 种介质、1 份异地保存；"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "spine-sales-60s-record.zh.md"
+      },
+      "body_links": 15,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/zh/spine-talk-60s.md",
+      "translation_key": "main.playbook.spine-talk-60s",
+      "site": "main",
+      "slug": "spine-talk-60s",
+      "lang": "zh",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "复算：6 个镜头分别 5 秒、12 秒、14 秒、14 秒、10 秒、5 秒，5+12+14+14+10+5=60 秒；",
+        "三步合计 12+14+14=40 秒，占总时长 66.7%；"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 2,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "spine-talk-60s-record.zh.md"
+      },
+      "body_links": 15,
+      "path_layers": [
+        "downstream",
+        "lateral",
+        "upstream"
+      ],
+      "checks": {
+        "template_deep_case": true,
+        "numeric_chain": true,
+        "figure_sequence": true,
+        "link_paths": true
+      },
+      "scoped_figure_check": false,
+      "pass": true
+    },
+    {
+      "file": "main/zh/spine-vlog-3m.md",
+      "translation_key": "main.playbook.spine-vlog-3m",
+      "site": "main",
+      "slug": "spine-vlog-3m",
+      "lang": "zh",
+      "depth": "",
+      "type": "playbook",
+      "template_hits": [],
+      "numeric_chains": 3,
+      "numeric_evidence": [
+        "复算：6 段分别 10 秒、30 秒、40 秒、45 秒、35 秒、20 秒，10+30+40+45+35+20=180 秒；",
+        "每段 2 条共 12 条主素材，按 3 份、2 种介质、1 份异地保存；"
+      ],
+      "figures": 10,
+      "captions": 12,
+      "observable_captions": 1,
+      "generic_caption_tail": false,
+      "template_links": 1,
+      "template_check": {
+        "linked": true,
+        "ok": true,
+        "reason": "no specific-fields section",
+        "template": "spine-vlog-3m-record.zh.md"
+      },
+      "body_links": 15,
       "path_layers": [
         "downstream",
         "lateral",

@@ -1,25 +1,25 @@
 {
-  "audited_at": "2026-12-16T11:11:54.169Z",
+  "audited_at": "2026-12-16T12:01:54.072Z",
   "expected": {
-    "pairs": 513,
-    "documents": 1026,
+    "pairs": 518,
+    "documents": 1036,
     "deep_pairs": 187
   },
   "checks": [
     {
       "name": "index-documents",
       "ok": true,
-      "detail": "content/index.json items=1026, data.meta.documents=1026"
+      "detail": "content/index.json items=1036, data.meta.documents=1036"
     },
     {
       "name": "index-pairs",
       "ok": true,
-      "detail": "zh=513 en=513, meta.articles=513"
+      "detail": "zh=518 en=518, meta.articles=518"
     },
     {
       "name": "readme-pairs",
       "ok": true,
-      "detail": "README should contain \"513 对中英 Markdown\""
+      "detail": "README should contain \"518 对中英 Markdown\""
     },
     {
       "name": "readme-no-stale-462",
@@ -34,12 +34,12 @@
     {
       "name": "dashboard-pairs",
       "ok": true,
-      "detail": "dashboard should list 内容对 = 513"
+      "detail": "dashboard should list 内容对 = 518"
     },
     {
       "name": "dashboard-documents",
       "ok": true,
-      "detail": "dashboard should list 文档篇数 = 1026"
+      "detail": "dashboard should list 文档篇数 = 1036"
     },
     {
       "name": "dashboard-deep",
@@ -49,7 +49,7 @@
     {
       "name": "manifest-main",
       "ok": true,
-      "detail": "description should include \"513 对\""
+      "detail": "description should include \"518 对\""
     },
     {
       "name": "manifest-main-no-462",
@@ -59,7 +59,7 @@
     {
       "name": "manifest-story",
       "ok": true,
-      "detail": "description should include \"513 对\""
+      "detail": "description should include \"518 对\""
     },
     {
       "name": "manifest-story-no-462",
@@ -69,7 +69,7 @@
     {
       "name": "manifest-shoot",
       "ok": true,
-      "detail": "description should include \"513 对\""
+      "detail": "description should include \"518 对\""
     },
     {
       "name": "manifest-shoot-no-462",
@@ -79,7 +79,7 @@
     {
       "name": "manifest-post",
       "ok": true,
-      "detail": "description should include \"513 对\""
+      "detail": "description should include \"518 对\""
     },
     {
       "name": "manifest-post-no-462",
@@ -89,7 +89,7 @@
     {
       "name": "manifest-animation",
       "ok": true,
-      "detail": "description should include \"513 对\""
+      "detail": "description should include \"518 对\""
     },
     {
       "name": "manifest-animation-no-462",
@@ -99,7 +99,7 @@
     {
       "name": "manifest-formats",
       "ok": true,
-      "detail": "description should include \"513 对\""
+      "detail": "description should include \"518 对\""
     },
     {
       "name": "manifest-formats-no-462",
@@ -109,7 +109,7 @@
     {
       "name": "manifest-tools",
       "ok": true,
-      "detail": "description should include \"513 对\""
+      "detail": "description should include \"518 对\""
     },
     {
       "name": "manifest-tools-no-462",
@@ -119,7 +119,7 @@
     {
       "name": "manifest-context",
       "ok": true,
-      "detail": "description should include \"513 对\""
+      "detail": "description should include \"518 对\""
     },
     {
       "name": "manifest-context-no-462",
@@ -129,7 +129,7 @@
     {
       "name": "build-manifest-files",
       "ok": true,
-      "detail": "build-manifest files=8248, out/ has 8248"
+      "detail": "build-manifest files=8368, out/ has 8368"
     }
   ],
   "errors": [],

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="贯通主干：3 分钟旅行 Vlog — 结构设计（出发前）">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">结构设计（出发前）</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">把 6 段分配到 S01–S06，按 10-30-40-45-35-20 分配秒数，安排每天拍 </text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">2 段。</text>
+<rect x="80" y="226" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">shot-sheet.csv（6 行）+ structure.md。</text>
+<rect x="80" y="290" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="320" font-family="sans-serif" font-size="20" fill="#1c3247">shot-list 的段号 / 地点 / 日期 / 秒数四栏。</text>
+<rect x="80" y="354" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="384" font-family="sans-serif" font-size="20" fill="#1c3247">6 段合计 180 秒；每天不超过 2 段；每段至少 1 个动作镜头和 1 个环境镜头。</text>
+</svg>

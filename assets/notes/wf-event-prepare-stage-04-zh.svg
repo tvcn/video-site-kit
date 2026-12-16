@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="贯通主干：90 秒活动快剪 — 开机准备（活动当天开场前）">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">开机准备（活动当天开场前）</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">提前 30 分钟到场，确认电源、存储卡、双机同步和主舞台声源；拍手同步。</text>
+<rect x="80" y="200" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="230" font-family="sans-serif" font-size="20" fill="#1c3247">prep-checklist.md + 场地许可与音乐授权证据。</text>
+<rect x="80" y="264" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="294" font-family="sans-serif" font-size="20" fill="#1c3247">music 的曲目 / 授权范围 / 平台 / 证据栏。</text>
+<rect x="80" y="328" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="358" font-family="sans-serif" font-size="20" fill="#1c3247">双机存储卡剩余容量足够；拍手同步完成；现场声能录到清晰致辞。</text>
+</svg>

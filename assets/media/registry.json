@@ -24918,6 +24918,446 @@
       }
     },
     {
+      "id": "wf-event-brief-stage-02",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-event-brief-stage-02-en-en.svg",
+        "zh": "assets/notes/wf-event-brief-stage-02-zh.svg"
+      },
+      "sha256": {
+        "en": "82e0a98654043470cee848b6a3c65add98c454c1c4d44f89e7132692fc72acd9",
+        "zh": "940278ae6b7c6f225bf9d0c2c0f1420e8f7a8187b0c1635226f33dce6af60068"
+      }
+    },
+    {
+      "id": "wf-event-decision-branch-05",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-event-decision-branch-05-en-en.svg",
+        "zh": "assets/notes/wf-event-decision-branch-05-zh.svg"
+      },
+      "sha256": {
+        "en": "ed6abe8534b8b1259b0f73d09b2b40df8551ee09459c9b22594fe5aee477183d",
+        "zh": "041079aa995533cbd38f7161d49cc53e0a20e9e895a9916f62bade1428f5a5ce"
+      }
+    },
+    {
+      "id": "wf-event-deliver-stage-09",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-event-deliver-stage-09-en-en.svg",
+        "zh": "assets/notes/wf-event-deliver-stage-09-zh.svg"
+      },
+      "sha256": {
+        "en": "d0d3416ab91bdcf026d227b5aed191233a243ae1f271cecdffd6a223025e20bd",
+        "zh": "cf8d3c7dff27d9241f48b65c745260c65384420856c4386790765204a5a31147"
+      }
+    },
+    {
+      "id": "wf-event-failure-phenomenon-08",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-event-failure-phenomenon-08-en-en.svg",
+        "zh": "assets/notes/wf-event-failure-phenomenon-08-zh.svg"
+      },
+      "sha256": {
+        "en": "057062660b9c8c7123d94252bbb8ae009c3b3b61fe809aa174807a66fcb2d044",
+        "zh": "c24ce18fdd6a2799d369032c7a5d80d788c86a63b2413e54cd663bd6fc39094d"
+      }
+    },
+    {
+      "id": "wf-event-prepare-stage-04",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-event-prepare-stage-04-en-en.svg",
+        "zh": "assets/notes/wf-event-prepare-stage-04-zh.svg"
+      },
+      "sha256": {
+        "en": "27dbaba7205eef721eb66b72ed13ef2cfb7fbd51ca31b3e1241b632d9827e7c6",
+        "zh": "34e3d82b79755808f75fb69c43d3600ef10d541a0929941fa0bbd7a2e754a403"
+      }
+    },
+    {
+      "id": "wf-event-route-overview-01",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-event-route-overview-01-en-en.svg",
+        "zh": "assets/notes/wf-event-route-overview-01-zh.svg"
+      },
+      "sha256": {
+        "en": "f252acf435516ffed2bfd7f10603e9c5bd29b614be265fff9545a50269d643cc",
+        "zh": "9a8b3b3fc6c46cfa6a62fa60f1ec988ce706fb82a758a6a5b7de666d4e1c1b1b"
+      }
+    },
+    {
+      "id": "wf-event-shoot-stage-06",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-event-shoot-stage-06-en-en.svg",
+        "zh": "assets/notes/wf-event-shoot-stage-06-zh.svg"
+      },
+      "sha256": {
+        "en": "5da50b0766d9bf4b30e40109728eb570668894bacc7401cfb7c11b1fa85c7d04",
+        "zh": "587246f0c379fce5928121893a18c5a34b119f51baf53175ad87b4803de20169"
+      }
+    },
+    {
+      "id": "wf-event-structure-stage-03",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-event-structure-stage-03-en-en.svg",
+        "zh": "assets/notes/wf-event-structure-stage-03-zh.svg"
+      },
+      "sha256": {
+        "en": "6154626a0e648e91b9ddfd6a077846e89b2f30cf23dba7fbcbef37f4fa3e2ec3",
+        "zh": "94596eda95a0858af3c0276b1ca24e015383d670a9725f9bfba34e9ab274d9a9"
+      }
+    },
+    {
+      "id": "wf-event-timecode-sheet-07",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-event-timecode-sheet-07-en-en.svg",
+        "zh": "assets/notes/wf-event-timecode-sheet-07-zh.svg"
+      },
+      "sha256": {
+        "en": "75e63ab66bb1af46d004cad2f1767133154a7dd502a551cd7600fe9c0a53e293",
+        "zh": "f6ad0d81213240b51a920736a74997b9a5fc2bc643fd50f8f674335f7a3e4cca"
+      }
+    },
+    {
+      "id": "wf-event-version-chain-10",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-event-version-chain-10-en-en.svg",
+        "zh": "assets/notes/wf-event-version-chain-10-zh.svg"
+      },
+      "sha256": {
+        "en": "8fa8515e0c82f2c9c748315b730bedcedcf809f7eb37d27edb6c3c220669bec6",
+        "zh": "f1024856cfd879cc4430306907a550c1f4ba5e77555f5fa1672925daf1ff2b3b"
+      }
+    },
+    {
+      "id": "wf-intv-brief-stage-02",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-intv-brief-stage-02-en-en.svg",
+        "zh": "assets/notes/wf-intv-brief-stage-02-zh.svg"
+      },
+      "sha256": {
+        "en": "741a880e21e96b82ee7a8b60e3cdaf325ab77b17756a9e2f1817c0e0ed4f484f",
+        "zh": "b37370e8deab40aec4501b1f6ba62ac9035e4f99e9e0d4a2cc40292d84289f99"
+      }
+    },
+    {
+      "id": "wf-intv-decision-branch-05",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-intv-decision-branch-05-en-en.svg",
+        "zh": "assets/notes/wf-intv-decision-branch-05-zh.svg"
+      },
+      "sha256": {
+        "en": "e740555054b02d1f1d6907540ca21aaf9e349ac6d23b6f191aba79fa8541e1f4",
+        "zh": "86d5bcddcd51348dd75861a9f6efc14ff8a0d461f420d166f610bdfdc772434e"
+      }
+    },
+    {
+      "id": "wf-intv-deliver-stage-09",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-intv-deliver-stage-09-en-en.svg",
+        "zh": "assets/notes/wf-intv-deliver-stage-09-zh.svg"
+      },
+      "sha256": {
+        "en": "fd0bb2afd45f8e23c86ead8025746788d6d5a72e6c9c63f526330501592bbd0f",
+        "zh": "57a34f9a993e37f92b4b0bb89219c9b3e29c5435d651715d67f6dd1b3a010bf1"
+      }
+    },
+    {
+      "id": "wf-intv-failure-phenomenon-08",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-intv-failure-phenomenon-08-en-en.svg",
+        "zh": "assets/notes/wf-intv-failure-phenomenon-08-zh.svg"
+      },
+      "sha256": {
+        "en": "ab7d7ff9e440b782ddcb9dfd6d8e6022bf921fe8739628319d11107d9e4485e7",
+        "zh": "23d901574ab8e3b450182eed930fc134797cb6cd66e17196bcf9399a305b87f2"
+      }
+    },
+    {
+      "id": "wf-intv-prepare-stage-04",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-intv-prepare-stage-04-en-en.svg",
+        "zh": "assets/notes/wf-intv-prepare-stage-04-zh.svg"
+      },
+      "sha256": {
+        "en": "a5eb034bce0a71267c49502646ad816f30d3998c2663251beb380f5988d1e5b1",
+        "zh": "f1f0e239b22a8798dfe669fa2e06278f228e2e7ab0f4c75553b33cd4f67b68ec"
+      }
+    },
+    {
+      "id": "wf-intv-route-overview-01",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-intv-route-overview-01-en-en.svg",
+        "zh": "assets/notes/wf-intv-route-overview-01-zh.svg"
+      },
+      "sha256": {
+        "en": "cc478fa5d9d3db85f40d5d5eb25d46de46c64366d83caa1eda11765483e31297",
+        "zh": "34c175734057cc4a530c35de5279cecf98c523fd529815e3946c9d96c45b8142"
+      }
+    },
+    {
+      "id": "wf-intv-shoot-stage-06",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-intv-shoot-stage-06-en-en.svg",
+        "zh": "assets/notes/wf-intv-shoot-stage-06-zh.svg"
+      },
+      "sha256": {
+        "en": "711fbf7f71552ab64dfa916ac4cbdb4bf2d5017f6490faf3daecdbf212bc0671",
+        "zh": "c8fe74e699bdd1b46cd114ebfa1bcca930856e7e8ae72ae92b5719424573e213"
+      }
+    },
+    {
+      "id": "wf-intv-structure-stage-03",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-intv-structure-stage-03-en-en.svg",
+        "zh": "assets/notes/wf-intv-structure-stage-03-zh.svg"
+      },
+      "sha256": {
+        "en": "a73d7b4635f7ea85c8e811458051eafb4bd5364d65ead30587141bb19d526f35",
+        "zh": "609c87a6c7fbd5541ec83ff46f8756c98e2995d4df890ea6159da26e35203f44"
+      }
+    },
+    {
+      "id": "wf-intv-timecode-sheet-07",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-intv-timecode-sheet-07-en-en.svg",
+        "zh": "assets/notes/wf-intv-timecode-sheet-07-zh.svg"
+      },
+      "sha256": {
+        "en": "9ed17699dfcd6ce3c62eb0e0b904ca42aaf625f08eac1ec501ba130d4fdc009b",
+        "zh": "c6c3396240648b305f45e00020406c8ce7f8dc9dd582901b79860ed0871119fa"
+      }
+    },
+    {
+      "id": "wf-intv-version-chain-10",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-intv-version-chain-10-en-en.svg",
+        "zh": "assets/notes/wf-intv-version-chain-10-zh.svg"
+      },
+      "sha256": {
+        "en": "3e1229d77289a94afb6779865112d69c4a716da55c5ff4a4ff67ba092a060959",
+        "zh": "9c026b1934e8e6cf7a8968b85fd2e19836b3549a7ad49d1267d6533bbf0cb539"
+      }
+    },
+    {
       "id": "wf-phone-brief-stage-02",
       "kind": "original-diagram",
       "creator": "TVCN",
@@ -25135,6 +25575,666 @@
       "sha256": {
         "en": "32dfd3049163dfbb1bd71ef2f7d0a7f943bd61674e85ba9d6a4ed6ef0e67364c",
         "zh": "707cf45a2d799a73f9baff484ed92d9cd4b4fbf758137b9abba14ddd45068892"
+      }
+    },
+    {
+      "id": "wf-sales-brief-stage-02",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-sales-brief-stage-02-en-en.svg",
+        "zh": "assets/notes/wf-sales-brief-stage-02-zh.svg"
+      },
+      "sha256": {
+        "en": "5cdaf69cae5fe69f6be9e9150ac78c9895f3f35f3cd1d2aa9d8dc08123f3606b",
+        "zh": "84744924bfa27851655d4ecbb61161ffeeb0fde07c2d22550aba88d8a4787a6a"
+      }
+    },
+    {
+      "id": "wf-sales-decision-branch-05",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-sales-decision-branch-05-en-en.svg",
+        "zh": "assets/notes/wf-sales-decision-branch-05-zh.svg"
+      },
+      "sha256": {
+        "en": "9260d073ee80ecfd8766cbb8086f05907bcfab7d79b32bd728c507e829b2c547",
+        "zh": "c5fa779fc5d46794b2a6d57da3f80aea1723d283ae3ab2541a542de63d0bc3db"
+      }
+    },
+    {
+      "id": "wf-sales-deliver-stage-09",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-sales-deliver-stage-09-en-en.svg",
+        "zh": "assets/notes/wf-sales-deliver-stage-09-zh.svg"
+      },
+      "sha256": {
+        "en": "ebab3ba2954f6116f71e8785f69b2a04646bc5fc9ad9b01e0f5e0858aa3b40ba",
+        "zh": "8bb3bd5e56b83086b9a0a3927ee1532256409f85b890df01781e426869f3fee7"
+      }
+    },
+    {
+      "id": "wf-sales-failure-phenomenon-08",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-sales-failure-phenomenon-08-en-en.svg",
+        "zh": "assets/notes/wf-sales-failure-phenomenon-08-zh.svg"
+      },
+      "sha256": {
+        "en": "bf05aab10e8df045c0e00a57ebf927da660e26712c137da188bb138de726d517",
+        "zh": "91f0296958ccd8eb6b30e7c334adbfd82a120defba550aba667578b88cde69d6"
+      }
+    },
+    {
+      "id": "wf-sales-prepare-stage-04",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-sales-prepare-stage-04-en-en.svg",
+        "zh": "assets/notes/wf-sales-prepare-stage-04-zh.svg"
+      },
+      "sha256": {
+        "en": "24b0953154d44cf8a8d6233c388151b82038586f1ad0f05acc6b323724dbf5f4",
+        "zh": "4461772523f672698459033f54538841d3db83d2770ce286906d40f7598fc8d4"
+      }
+    },
+    {
+      "id": "wf-sales-route-overview-01",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-sales-route-overview-01-en-en.svg",
+        "zh": "assets/notes/wf-sales-route-overview-01-zh.svg"
+      },
+      "sha256": {
+        "en": "65f30522b62c976e42aa1a2d3bdbc48b6631d93fd7b91aba01193fce9474df74",
+        "zh": "5c7e18646129e74d4a8452d1169812336937531bdb7e787b686ba335a0fbcb9b"
+      }
+    },
+    {
+      "id": "wf-sales-shoot-stage-06",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-sales-shoot-stage-06-en-en.svg",
+        "zh": "assets/notes/wf-sales-shoot-stage-06-zh.svg"
+      },
+      "sha256": {
+        "en": "5c127351e51bec6bf5cd4616f5a4191137bbda05a4b8bf83602e442c619e446a",
+        "zh": "a23bd610002d4a2deaf76c7fddeb23d055b239588f61e6fe411efce4c5fad8bb"
+      }
+    },
+    {
+      "id": "wf-sales-structure-stage-03",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-sales-structure-stage-03-en-en.svg",
+        "zh": "assets/notes/wf-sales-structure-stage-03-zh.svg"
+      },
+      "sha256": {
+        "en": "d1a64db02531342d40432dfed4625133e4c21a96fdd54a1fe5c80b49155cee61",
+        "zh": "f54943e585ecdf1c3a707978324ddcb046b56c62a5959998463f387b01b9a76e"
+      }
+    },
+    {
+      "id": "wf-sales-timecode-sheet-07",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-sales-timecode-sheet-07-en-en.svg",
+        "zh": "assets/notes/wf-sales-timecode-sheet-07-zh.svg"
+      },
+      "sha256": {
+        "en": "42cc45dddae5751b2075228b8e51846d8873d6fed806a3cd9b2f46097d739875",
+        "zh": "00e6dca9a9fb9b6979e31669f6bd720280fcdfcd5825ba058cf5428982117af0"
+      }
+    },
+    {
+      "id": "wf-sales-version-chain-10",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-sales-version-chain-10-en-en.svg",
+        "zh": "assets/notes/wf-sales-version-chain-10-zh.svg"
+      },
+      "sha256": {
+        "en": "8d3c9f90b5efa4e8d73ca87323fa442cb291f25d59805b17a60cec1d8ce6ca77",
+        "zh": "daabfd7c678aa8c66bf48f1577a7c398eeb310dc7b7169939ec3e46d504db081"
+      }
+    },
+    {
+      "id": "wf-talk-brief-stage-02",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-talk-brief-stage-02-en-en.svg",
+        "zh": "assets/notes/wf-talk-brief-stage-02-zh.svg"
+      },
+      "sha256": {
+        "en": "906309b0f2342e128c6534d0b06906f7d92ed061664bc4e780ab83f3e2e1a3f7",
+        "zh": "15abd099c25f4c2ed8b6c5754f6a52c1f82a9de7ca16eaf02313b203770c56fb"
+      }
+    },
+    {
+      "id": "wf-talk-decision-branch-05",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-talk-decision-branch-05-en-en.svg",
+        "zh": "assets/notes/wf-talk-decision-branch-05-zh.svg"
+      },
+      "sha256": {
+        "en": "fce25fe8d5c1608824c0c637c0ad7cdfb8f85456022d946b50b3f43e666bbed5",
+        "zh": "d556739b9c822e44fb0e4a11a7c66b8eeee1c09904593f0efccd1d29a0e06587"
+      }
+    },
+    {
+      "id": "wf-talk-deliver-stage-09",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-talk-deliver-stage-09-en-en.svg",
+        "zh": "assets/notes/wf-talk-deliver-stage-09-zh.svg"
+      },
+      "sha256": {
+        "en": "8ad28aefd5e6ad4b841dfd78282b3a946ee04d8368b4413241b9e049d4ab7065",
+        "zh": "878951c4222ef84489d07a85252eb129ceb1fba724c4b5b3eea41be59539f9ad"
+      }
+    },
+    {
+      "id": "wf-talk-failure-phenomenon-08",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-talk-failure-phenomenon-08-en-en.svg",
+        "zh": "assets/notes/wf-talk-failure-phenomenon-08-zh.svg"
+      },
+      "sha256": {
+        "en": "0992507826d68a8119e4e974c509330236497a5a0b20f2bf2e617b5601161ab4",
+        "zh": "0b5cb887c48e3a8d02b83ad990a5cf851e0598c5da51a1cd85e4a5580804c9a7"
+      }
+    },
+    {
+      "id": "wf-talk-prepare-stage-04",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-talk-prepare-stage-04-en-en.svg",
+        "zh": "assets/notes/wf-talk-prepare-stage-04-zh.svg"
+      },
+      "sha256": {
+        "en": "097c5696314668844341a4e1b52df2b455b7e632709c11e014b754d8909b0094",
+        "zh": "8fb08719f4a40a0422123f0174b8c10555d0c08349fea55728fd0b1fba52b540"
+      }
+    },
+    {
+      "id": "wf-talk-route-overview-01",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-talk-route-overview-01-en-en.svg",
+        "zh": "assets/notes/wf-talk-route-overview-01-zh.svg"
+      },
+      "sha256": {
+        "en": "0d7bcb9b23b577c18aa5be1fbead40469a6e4d52c44e2031ead7e683dcebe0c6",
+        "zh": "9f7bf2709b8d91588912d573e5472e4d82bdf11c5e0af279ea6b60a976da61c4"
+      }
+    },
+    {
+      "id": "wf-talk-shoot-stage-06",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-talk-shoot-stage-06-en-en.svg",
+        "zh": "assets/notes/wf-talk-shoot-stage-06-zh.svg"
+      },
+      "sha256": {
+        "en": "c2e984753f3883447295290482e87ed86d6bbaadbc8bd9be34d5b6744bc6bc3d",
+        "zh": "a5097be073398fa0bd915dafb8c3f8e1e53cfc29023eddc4b69a94859bc21899"
+      }
+    },
+    {
+      "id": "wf-talk-structure-stage-03",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-talk-structure-stage-03-en-en.svg",
+        "zh": "assets/notes/wf-talk-structure-stage-03-zh.svg"
+      },
+      "sha256": {
+        "en": "a4c51cfbfaf5b2d6794fd87c0e8e31bb70d9c61b9a4cff25fd99c6c5b538d83c",
+        "zh": "1799485c674cb8fb136943edbdd5d84b77ab5c3fb347852cfccd275e074273a5"
+      }
+    },
+    {
+      "id": "wf-talk-timecode-sheet-07",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-talk-timecode-sheet-07-en-en.svg",
+        "zh": "assets/notes/wf-talk-timecode-sheet-07-zh.svg"
+      },
+      "sha256": {
+        "en": "e02cb57cd0bb803f4b7f990ccf4a1701fe97442b8ab87195958fbcd14c2ea83a",
+        "zh": "4fd62c1bdcdabfbe090ff927ef7fb430968e704c9853d6df7d2c71acf14f4d29"
+      }
+    },
+    {
+      "id": "wf-talk-version-chain-10",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-talk-version-chain-10-en-en.svg",
+        "zh": "assets/notes/wf-talk-version-chain-10-zh.svg"
+      },
+      "sha256": {
+        "en": "0ca5e181176de58b773d989e28b38891fe059a929054b1d5894b1d143ecde11d",
+        "zh": "b1cd447f936a051ff740df7afbbd233f1d6e98f820a9d353850cb9b7966d4c3d"
+      }
+    },
+    {
+      "id": "wf-vlog-brief-stage-02",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-vlog-brief-stage-02-en-en.svg",
+        "zh": "assets/notes/wf-vlog-brief-stage-02-zh.svg"
+      },
+      "sha256": {
+        "en": "4829dc0c4749759be835685d67c0d2d9fd2baf0572e748f6a5c8bee0434b32bb",
+        "zh": "be04b7a75e091a2faf9d68d7de05ea65878ea503223a0ce3de935c07329ecb66"
+      }
+    },
+    {
+      "id": "wf-vlog-decision-branch-05",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-vlog-decision-branch-05-en-en.svg",
+        "zh": "assets/notes/wf-vlog-decision-branch-05-zh.svg"
+      },
+      "sha256": {
+        "en": "aba00eb759b5967a00361aa511af4656186582bc93a98c51b6e578aa0833af38",
+        "zh": "22c99a36f7ff948ad9d063d2a8c92981363fb38fac3f0fde9747270c4a540323"
+      }
+    },
+    {
+      "id": "wf-vlog-deliver-stage-09",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-vlog-deliver-stage-09-en-en.svg",
+        "zh": "assets/notes/wf-vlog-deliver-stage-09-zh.svg"
+      },
+      "sha256": {
+        "en": "573a1186e0cfcfaf0049656a871f417680633d4fc14f0866fda99853ca0dadcd",
+        "zh": "f32e2d704461512bebb71e3128d9fb2a057270d4d0363f5255d35b698742cf99"
+      }
+    },
+    {
+      "id": "wf-vlog-failure-phenomenon-08",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-vlog-failure-phenomenon-08-en-en.svg",
+        "zh": "assets/notes/wf-vlog-failure-phenomenon-08-zh.svg"
+      },
+      "sha256": {
+        "en": "d32503e6928ecd1f32f18572985698132eaaedd7f8dcd8efe16ceb35a09de5f9",
+        "zh": "c266b4510a82000d52685d04136ccb0941962e9450a32fcaa0a177f192bf87fe"
+      }
+    },
+    {
+      "id": "wf-vlog-prepare-stage-04",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-vlog-prepare-stage-04-en-en.svg",
+        "zh": "assets/notes/wf-vlog-prepare-stage-04-zh.svg"
+      },
+      "sha256": {
+        "en": "b91521d8d3258e549ead873a8457111ad1ec1cc74d520ac2f1e6ff2b444c2691",
+        "zh": "22612073cd1a117c36b56d4505c66ec0dc8fe66c5dac19dd94a0161efd0e7aab"
+      }
+    },
+    {
+      "id": "wf-vlog-route-overview-01",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-vlog-route-overview-01-en-en.svg",
+        "zh": "assets/notes/wf-vlog-route-overview-01-zh.svg"
+      },
+      "sha256": {
+        "en": "6156811c699062362f91dfd9ef905258726030df80ba56e66f0ab49e17ede016",
+        "zh": "46fcb2162f5bd319c03161440fd8a762f6e7502dfc0661b08e1169ae493e483d"
+      }
+    },
+    {
+      "id": "wf-vlog-shoot-stage-06",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-vlog-shoot-stage-06-en-en.svg",
+        "zh": "assets/notes/wf-vlog-shoot-stage-06-zh.svg"
+      },
+      "sha256": {
+        "en": "66442765baeb21568c18390987d6aa4df6fa4ce80d93df5b63b9d0123de8e4d9",
+        "zh": "a1d46f8a316cec5c9740fcb69dadf2778f5dc73a2cb63a706baaf9ca7082cb7e"
+      }
+    },
+    {
+      "id": "wf-vlog-structure-stage-03",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-vlog-structure-stage-03-en-en.svg",
+        "zh": "assets/notes/wf-vlog-structure-stage-03-zh.svg"
+      },
+      "sha256": {
+        "en": "6cffe610f87de467cd502c706cf5f6e71313c697e3aab5ca72039f01a4bbb9ae",
+        "zh": "13e683e7136bd8b24d5155c386da8634488697c828b0241df886383ecd1adb94"
+      }
+    },
+    {
+      "id": "wf-vlog-timecode-sheet-07",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-vlog-timecode-sheet-07-en-en.svg",
+        "zh": "assets/notes/wf-vlog-timecode-sheet-07-zh.svg"
+      },
+      "sha256": {
+        "en": "ad9590f610db04fc452c17ff99067cb51a92da472ed768847265721d71c75ebe",
+        "zh": "5242f4e2b92a9bbc70c8ebe15f4983fdd336dfba69930a50d3c7842af569f477"
+      }
+    },
+    {
+      "id": "wf-vlog-version-chain-10",
+      "kind": "original-diagram",
+      "creator": "TVCN",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "commercial_use": "yes",
+      "status": "approved",
+      "attribution_required": true,
+      "credit_zh": "TVCN 原创图解 · CC BY-SA 4.0",
+      "credit_en": "Original TVCN diagram · CC BY-SA 4.0",
+      "license_checked_at": "2026-11-28",
+      "source_url": "tvcn-original",
+      "files": {
+        "en": "assets/notes/wf-vlog-version-chain-10-en-en.svg",
+        "zh": "assets/notes/wf-vlog-version-chain-10-zh.svg"
+      },
+      "sha256": {
+        "en": "69da5b87198f7bfdb7d8bb37c074d806db121d3e1cc29369ca087e20c2bc3af6",
+        "zh": "e7b0db4922c72866549973f5df4b5cf308137d9d8ff679480895c6e48673aab4"
       }
     },
     {

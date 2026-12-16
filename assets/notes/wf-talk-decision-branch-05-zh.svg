@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="贯通主干：60 秒口播知识短视频 — 某一步需要专业仪器才能判断">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">某一步需要专业仪器才能判断</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">某一步需要专业仪器才能判断 → 删掉该步，换成肉眼可见动作或明确写「需专业检测」</text>
+<rect x="80" y="200" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="230" font-family="sans-serif" font-size="20" fill="#1c3247">口播稿超过 240 字 → 先删形容词和重复解释，保留动作与数字</text>
+<rect x="80" y="264" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="294" font-family="sans-serif" font-size="20" fill="#1c3247">提词器在镜片里出现白色反光 → 把提词器移出镜头轴外或改用大字提示卡</text>
+<rect x="80" y="328" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="358" font-family="sans-serif" font-size="20" fill="#1c3247">S04 反例拍成第二个观点 → 把反例压缩成一句「什么时候不要这样做」</text>
+</svg>

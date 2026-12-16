@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Project spine: a 60-second live-clip sales short — Select clips (day 1 afternoon)">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">Select clips (day 1 afternoon)</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">Pull 2 candidates per segment (12 total) from th</text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">e replay and tag original live timecodes; keep s</text>
+<rect x="80" y="226" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">shoot-log.md plus sales60_S01_t01.mp4 ... sales6</text>
+<text x="104" y="282" font-family="sans-serif" font-size="20" fill="#1c3247">0_S06_t02.mp4.</text>
+<rect x="80" y="316" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="346" font-family="sans-serif" font-size="20" fill="#1c3247">call-sheet columns for segment / original timeco</text>
+<text x="104" y="372" font-family="sans-serif" font-size="20" fill="#1c3247">de / take / backup location.</text>
+<rect x="80" y="406" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="436" font-family="sans-serif" font-size="20" fill="#1c3247">All 12 candidates trace to the replay; demo read</text>
+<text x="104" y="462" font-family="sans-serif" font-size="20" fill="#1c3247">ings are readable; key speech is not cut mid-sen</text>
+</svg>

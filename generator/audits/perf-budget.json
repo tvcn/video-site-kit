@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T11:07:59.599Z",
+  "checked_at": "2026-12-16T12:01:27.188Z",
   "out_dir": "out",
   "budget": {
     "schema_version": 1,
@@ -13,7 +13,7 @@
     "app_shell_max_bytes": 204800
   },
   "html": {
-    "count": 2256,
+    "count": 2266,
     "max_bytes": 48566,
     "top": [
       {

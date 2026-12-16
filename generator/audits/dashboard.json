@@ -1,35 +1,35 @@
 {
-  "generated_at": "2026-12-16T11:08:01.762Z",
+  "generated_at": "2026-12-16T12:01:29.625Z",
   "content": {
-    "pairs": 513,
-    "documents": 1026,
+    "pairs": 518,
+    "documents": 1036,
     "deep_pairs": 187
   },
   "metrics": {
-    "content.pairs": 513,
-    "content.documents": 1026,
+    "content.pairs": 518,
+    "content.documents": 1036,
     "content.deep_pairs": 187,
-    "media.registry_assets": 1030,
-    "media.diagrams": 967,
+    "media.registry_assets": 1080,
+    "media.diagrams": 1017,
     "media.ai_illustrations": 62,
     "media.real_photos": 1,
     "media.unregistered_rendered": 0,
     "media.errors": 0,
-    "editorial.pairs": 513,
-    "editorial.average_score": 23.58,
-    "editorial.pass_ge_22": 513,
+    "editorial.pairs": 518,
+    "editorial.average_score": 23.57,
+    "editorial.pass_ge_22": 518,
     "editorial.perfect_24": 327,
-    "depth.files_checked": 870,
-    "depth.passed_all_six": 870,
+    "depth.files_checked": 880,
+    "depth.passed_all_six": 880,
     "depth.coverage_numeric_chain": 100,
     "depth.coverage_decision_table": 100,
     "depth.coverage_failure_fixes": 100,
     "depth.coverage_acceptance": 100,
     "depth.coverage_figure": 100,
     "depth.coverage_template": 100,
-    "build.files": 8248,
-    "build.bytes": 111553926,
-    "build.duration_seconds": 92.7,
+    "build.files": 8368,
+    "build.bytes": 112261599,
+    "build.duration_seconds": 108.4,
     "perf.html_max_bytes": 48566,
     "perf.css_gzip_max_bytes": 12340,
     "a11y.error_count": 0,
@@ -76,7 +76,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "files": 1026,
+        "files": 1036,
         "errors": 0,
         "self_test": {
           "ran": false,
@@ -91,13 +91,13 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "registry_assets": 1030,
+        "registry_assets": 1080,
         "unregistered_rendered_images": 0,
         "errors": 0,
         "warnings": 397,
         "kind_counts": {
           "ai-illustration": 62,
-          "original-diagram": 967,
+          "original-diagram": 1017,
           "stock-photo": 1
         }
       },
@@ -109,9 +109,9 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pairs": 513,
-        "average_score": 23.58,
-        "pass_ge_22": 513,
+        "pairs": 518,
+        "average_score": 23.57,
+        "pass_ge_22": 518,
         "pass_rate": 1,
         "perfect_24": 327,
         "below_target": 0
@@ -125,7 +125,7 @@
       "ok": true,
       "metrics": {
         "terms": 160,
-        "en_pages_checked": 513,
+        "en_pages_checked": 518,
         "en_pages_with_cjk": 0,
         "en_pages_with_fullwidth": 0,
         "guide_links_valid": 143,
@@ -140,8 +140,8 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "files_checked": 870,
-        "passed_all_six": 870,
+        "files_checked": 880,
+        "passed_all_six": 880,
         "passed_all_pct": 100,
         "coverage_pct": {
           "numeric_chain": 100,
@@ -256,7 +256,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages_checked": 1338,
+        "pages_checked": 1348,
         "error_count": 0
       },
       "detail": ""
@@ -278,7 +278,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages": 1163,
+        "pages": 1173,
         "issues": 0
       },
       "detail": ""
@@ -289,9 +289,9 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages": 1330,
-        "blocks": 1330,
-        "image_objects": 1026,
+        "pages": 1340,
+        "blocks": 1340,
+        "image_objects": 1036,
         "errors": 0
       },
       "detail": ""

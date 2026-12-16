@@ -206,6 +206,72 @@ def strip_tags(text: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", text or "")).strip()
 
 
+def new_cache_entry(item: dict, meta: dict, index_by_key: dict, domain_by_site: dict) -> dict:
+    """Build a minimal renderable shell for a new Markdown page (no JSON edit needed)."""
+    lang = item["lang"]
+    zh = lang == "zh"
+    title = str(meta.get("title") or item.get("title") or "").strip()
+    summary = str(meta.get("summary") or item.get("summary") or "").strip()
+    kicker = "主站 / 项目主干" if zh else "Main / Project spine"
+    meta_line = "6 阶段 · 演练主干 · 入门" if zh else "6 stages · practice spine · beginner"
+    author = (meta.get("authors") or ["TVCN 编辑部" if zh else "TVCN editors"])[0]
+    diagram = str(meta.get("diagram") or "").strip()
+    image = ""
+    if diagram:
+        stem = Path(diagram).stem
+        candidates = [f"assets/notes/{stem}.svg", f"assets/notes/{stem}-en.svg", f"assets/notes/{stem}-en-en.svg"]
+        for c in candidates:
+            if (ROOT / c).exists():
+                image = c
+                break
+    if not image:
+        image = "assets/og-cover.jpg"
+    rel_links = []
+    for rid in (meta.get("related") or [])[:6]:
+        target = index_by_key.get((str(rid), lang))
+        if not target:
+            continue
+        slug = target["slug"]
+        site = target["site"]
+        domain = domain_by_site.get(site, f"{site}.tvcn.org")
+        if zh:
+            href = f"/article/{slug}/" if site == "main" else f"https://{domain}/article/{slug}/"
+        else:
+            href = f"/en/article/{slug}/" if site == "main" else f"https://{domain}/en/article/{slug}/"
+        rel_links.append(f'<a href="{html_mod.escape(href, quote=True)}">{html_mod.escape(target.get("title") or slug)}</a>')
+    arrow = ' <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg>'
+    related = ('<div class="related">' + ''.join(a + arrow for a in rel_links) + '</div>') if rel_links else ''
+    verified = str(meta.get("last_verified") or "2026-12-16")
+    if zh:
+        crumb, crumb_site = "首页", "主站"
+        nature = "贯穿演练主干，不是客户案例；主张、时长与文件名为练习设定。"
+        limits = "判据来自站内既有方法页；平台规则以原页登记为准。"
+        alt = f"{title} 编辑封面"
+        cap1, cap2 = "这是为这一页画的编辑封面，不是实拍。", "TVCN 图解"
+        edited = "编辑 2026-12"
+    else:
+        crumb, crumb_site = "Home", "Main"
+        nature = "Connected practice spine, not a client case; claims, durations and filenames are exercise settings."
+        limits = "Criteria come from existing TVCN method pages; platform rules follow the original pages."
+        alt = f"{title} editorial cover"
+        cap1, cap2 = "This editorial cover was drawn for this page; it is not a photograph.", "TVCN diagram"
+        edited = "Edited 2026-12"
+    html = (f'<div class="wrap" data-content-v2="1">\n'
+            f'<div class="breadcrumbs"><a href="#/">{crumb}</a><span>/</span><a href="#/site/main">{crumb_site}</a><span>/</span><span>{html_mod.escape(title)}</span></div>\n'
+            f'<header class="article-hero"><p class="eyebrow">{kicker}</p><h1>{html_mod.escape(title)}</h1><p>{html_mod.escape(summary)}</p>'
+            f'<div class="article-meta"><span>{meta_line}</span><span>{html_mod.escape(str(author))}</span><span>{edited}</span></div></header>\n'
+            f'<figure class="article-media"><img src="{image}" alt="{html_mod.escape(alt, quote=True)}" loading="lazy" decoding="async">'
+            f'<figcaption><span>{cap1}</span><span class="mono">{cap2}</span></figcaption></figure>\n'
+            f'<article class="article-body"></article>\n'
+            f'<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">{"作者与演练说明" if zh else "Author and exercise note"}</p><span class="mono">{verified}</span></div>'
+            f'<div class="article-credit-grid"><div><b>{"作者" if zh else "Author"}</b><p>{html_mod.escape(str(author))}</p></div>'
+            f'<div><b>{"性质" if zh else "Nature"}</b><p>{nature}</p></div>'
+            f'<div><b>{"限制" if zh else "Limits"}</b><p>{limits}</p></div></div></aside>\n'
+            f'{related}\n</div>')
+    return {"id": item["slug"], "site": item["site"], "title": title, "kicker": kicker,
+            "summary": summary, "meta": meta_line, "image": image, "html": html}
+
+
 def main() -> int:
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
     index = json.loads(INDEX_PATH.read_text(encoding="utf-8"))
@@ -213,6 +279,8 @@ def main() -> int:
         "zh": {(x["site"], x["id"]): x for x in data["zh"]},
         "en": {(x["site"], x["id"]): x for x in data["en"]},
     }
+    index_by_key = {(x["translation_key"], x["lang"]): x for x in index["items"]}
+    domain_by_site = {s["id"]: s.get("domain", f"{s['id']}.tvcn.org") for s in data.get("sites", [])}
     log = {"pages": 0, "missing": [], "with_source": 0, "without_source": 0, "diagram_removed": 0}
     for item in index["items"]:
         if item.get("status") != "published":
@@ -227,8 +295,10 @@ def main() -> int:
         lang = item["lang"]
         entry = maps[lang].get((item["site"], item["slug"]))
         if not entry or not entry.get("html"):
-            log["missing"].append(item["file"])
-            continue
+            entry = new_cache_entry(item, meta, index_by_key, domain_by_site)
+            data[lang].append(entry)
+            maps[lang][(item["site"], item["slug"])] = entry
+            log["created"] = log.get("created", 0) + 1
         source_html = source_aside(source_md, str(meta.get("source_kind") or "experience"), lang)
         old = entry["html"]
         old_article = ARTICLE.search(old)

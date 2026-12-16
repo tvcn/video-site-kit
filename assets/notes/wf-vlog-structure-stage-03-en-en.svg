@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Project spine: a 3-minute travel vlog — Design structure (before departure)">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">Design structure (before departure)</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">Assign the 6 segments to S01-S06 at 10-30-40-45-</text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">35-20 seconds and schedule 2 segments per day.</text>
+<rect x="80" y="226" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">shot-sheet.csv (6 rows) plus structure.md.</text>
+<rect x="80" y="290" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="320" font-family="sans-serif" font-size="20" fill="#1c3247">shot-list columns for segment / location / date </text>
+<text x="104" y="346" font-family="sans-serif" font-size="20" fill="#1c3247">/ seconds.</text>
+<rect x="80" y="380" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="410" font-family="sans-serif" font-size="20" fill="#1c3247">Six segments total 180 seconds; no more than 2 p</text>
+<text x="104" y="436" font-family="sans-serif" font-size="20" fill="#1c3247">er day; each has 1 action shot and 1 environment</text>
+</svg>

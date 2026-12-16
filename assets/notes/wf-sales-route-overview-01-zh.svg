@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="贯通主干：60 秒直播切片带货短片 — 贯通主干：60 秒直播切片带货短片">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">贯通主干：60 秒直播切片带货短片</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">1. 任务边界（第 1 天上午） — brief.md：60 秒、6 段、1 件商品、1 个卖点</text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">、授权范围。</text>
+<rect x="80" y="226" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">2. 结构设计（第 1 天上午） — shot-sheet.csv（6 行）+ structur</text>
+<text x="104" y="282" font-family="sans-serif" font-size="20" fill="#1c3247">e.md。</text>
+<rect x="80" y="316" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="346" font-family="sans-serif" font-size="20" fill="#1c3247">3. 开机准备（切片前） — prep-checklist.md + 回放授权与当天价格页截图。</text>
+<rect x="80" y="380" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="410" font-family="sans-serif" font-size="20" fill="#1c3247">4. 拍摄/截取（第 1 天下午） — shoot-log.md + sales60_S01_t</text>
+<text x="104" y="436" font-family="sans-serif" font-size="20" fill="#1c3247">01.mp4 … sales60_S06_t02.mp4。</text>
+<rect x="80" y="470" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="500" font-family="sans-serif" font-size="20" fill="#1c3247">5. 后期（第 1 天下午） — edit-handoff.md + 字幕文件。</text>
+<rect x="80" y="534" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="564" font-family="sans-serif" font-size="20" fill="#1c3247">6. 交付复盘（第 1 天下午） — delivery-manifest.md + review</text>
+<text x="104" y="590" font-family="sans-serif" font-size="20" fill="#1c3247">.md。</text>
+</svg>

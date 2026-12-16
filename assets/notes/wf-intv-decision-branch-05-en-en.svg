@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Project spine: a 5-minute two-camera interview — An answer mentions an unconsented third party">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">An answer mentions an unconsented third party</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">An answer mentions an unconsented third party → </text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">Pause release, rewrite, blur or cut that segment</text>
+<rect x="80" y="226" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">Camera B close-up is out of focus but A is usabl</text>
+<text x="104" y="282" font-family="sans-serif" font-size="20" fill="#1c3247">e → Keep A and pick up a spoken bridge; do not f</text>
+<rect x="80" y="316" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="346" font-family="sans-serif" font-size="20" fill="#1c3247">One answer runs past 80 seconds → Keep one compl</text>
+<text x="104" y="372" font-family="sans-serif" font-size="20" fill="#1c3247">ete cause-and-effect block and move background t</text>
+<rect x="80" y="406" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="436" font-family="sans-serif" font-size="20" fill="#1c3247">The interviewee gives only a one-line opinion → </text>
+<text x="104" y="462" font-family="sans-serif" font-size="20" fill="#1c3247">Ask an open follow-up: what did you do first?</text>
+</svg>

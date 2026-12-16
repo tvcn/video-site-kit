@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T11:08:01.677Z",
+  "generated_at": "2026-12-16T12:01:29.521Z",
   "strict": false,
   "gates_total": 12,
   "gates_pass": 12,
@@ -13,7 +13,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "files": 1026,
+        "files": 1036,
         "errors": 0,
         "self_test": {
           "ran": false,
@@ -28,13 +28,13 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "registry_assets": 1030,
+        "registry_assets": 1080,
         "unregistered_rendered_images": 0,
         "errors": 0,
         "warnings": 397,
         "kind_counts": {
           "ai-illustration": 62,
-          "original-diagram": 967,
+          "original-diagram": 1017,
           "stock-photo": 1
         }
       },
@@ -46,9 +46,9 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pairs": 513,
-        "average_score": 23.58,
-        "pass_ge_22": 513,
+        "pairs": 518,
+        "average_score": 23.57,
+        "pass_ge_22": 518,
         "pass_rate": 1,
         "perfect_24": 327,
         "below_target": 0
@@ -62,7 +62,7 @@
       "ok": true,
       "metrics": {
         "terms": 160,
-        "en_pages_checked": 513,
+        "en_pages_checked": 518,
         "en_pages_with_cjk": 0,
         "en_pages_with_fullwidth": 0,
         "guide_links_valid": 143,
@@ -77,8 +77,8 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "files_checked": 870,
-        "passed_all_six": 870,
+        "files_checked": 880,
+        "passed_all_six": 880,
         "passed_all_pct": 100,
         "coverage_pct": {
           "numeric_chain": 100,
@@ -193,7 +193,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages_checked": 1338,
+        "pages_checked": 1348,
         "error_count": 0
       },
       "detail": ""
@@ -215,7 +215,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages": 1163,
+        "pages": 1173,
         "issues": 0
       },
       "detail": ""
@@ -226,9 +226,9 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages": 1330,
-        "blocks": 1330,
-        "image_objects": 1026,
+        "pages": 1340,
+        "blocks": 1340,
+        "image_objects": 1036,
         "errors": 0
       },
       "detail": ""

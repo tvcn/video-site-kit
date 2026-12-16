@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Project spine: a 3-minute travel vlog — Camera and phone clocks disagree">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">Camera and phone clocks disagree</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">Camera and phone clocks disagree → Film 3 second</text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">s of the screen date each day and sync to that r</text>
+<rect x="80" y="226" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">One day yields only 1 main take → Pick up the sa</text>
+<text x="104" y="282" font-family="sans-serif" font-size="20" fill="#1c3247">me segment number next day without claiming it i</text>
+<rect x="80" y="316" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="346" font-family="sans-serif" font-size="20" fill="#1c3247">A stranger face is clearly visible → Crop, blur </text>
+<text x="104" y="372" font-family="sans-serif" font-size="20" fill="#1c3247">or switch to a back view or environment shot</text>
+<rect x="80" y="406" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="436" font-family="sans-serif" font-size="20" fill="#1c3247">The cut runs past 180 seconds → Delete repeated </text>
+<text x="104" y="462" font-family="sans-serif" font-size="20" fill="#1c3247">transitions and empty shots first, then trim the</text>
+</svg>

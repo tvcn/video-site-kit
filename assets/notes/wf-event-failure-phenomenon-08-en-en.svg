@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Project spine: a 90-second event highlight cut — the main stage live audio is missing">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">the main stage live audio is missing</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">Failure signal: S03 stage speech has pictures wh</text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">ile the mixer audio file is empty.</text>
+<rect x="80" y="226" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">Cause: before doors opened the crew checked pict</text>
+<text x="104" y="282" font-family="sans-serif" font-size="20" fill="#1c3247">ure and batteries but never test-recorded and pl</text>
+<rect x="80" y="316" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="346" font-family="sans-serif" font-size="20" fill="#1c3247">Fix: use camera B lav backup audio, align it on </text>
+<text x="104" y="372" font-family="sans-serif" font-size="20" fill="#1c3247">the clap waveform and edit; add &quot;test-record and</text>
+</svg>

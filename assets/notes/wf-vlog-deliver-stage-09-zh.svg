@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="贯通主干：3 分钟旅行 Vlog — 交付复盘（回家后）">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">交付复盘（回家后）</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">导出唯一母版 `vlog180_master`，派生发布版、封面和字幕版，完成交付清单与复盘。</text>
+<rect x="80" y="200" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="230" font-family="sans-serif" font-size="20" fill="#1c3247">delivery-manifest.md + review.md。</text>
+<rect x="80" y="264" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="294" font-family="sans-serif" font-size="20" fill="#1c3247">delivery-qc 的母版 / 派生版本 / 校验值 / 回执栏。</text>
+<rect x="80" y="328" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="358" font-family="sans-serif" font-size="20" fill="#1c3247">字幕、授权、AI 披露、平台规格、唯一母版、回执 7 道门全过。</text>
+</svg>

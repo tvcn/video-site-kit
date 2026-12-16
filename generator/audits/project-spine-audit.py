@@ -13,6 +13,11 @@ SPINES=[
  ('spine-phone-75s','phone','75','60–90'),
  ('spine-product-15s','ad','15','15'),
  ('spine-course-5m','course','300','5'),
+ ('spine-talk-60s','talk','60','60'),
+ ('spine-interview-5m','intv','300','300'),
+ ('spine-event-90s','event','90','90'),
+ ('spine-vlog-3m','vlog','180','180'),
+ ('spine-sales-60s','sales','60','60'),
 ]
 errors=[]
 summary={}

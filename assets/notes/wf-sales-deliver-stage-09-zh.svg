@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="贯通主干：60 秒直播切片带货短片 — 交付复盘（第 1 天下午）">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">交付复盘（第 1 天下午）</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">导出唯一母版 `sales60_master`，派生竖版、封面和字幕版，填写原回放时间码对照与交</text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">付清单。</text>
+<rect x="80" y="226" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">delivery-manifest.md + review.md。</text>
+<rect x="80" y="290" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="320" font-family="sans-serif" font-size="20" fill="#1c3247">delivery-qc 的母版 / 派生版本 / 校验值 / 回执栏。</text>
+<rect x="80" y="354" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="384" font-family="sans-serif" font-size="20" fill="#1c3247">字幕、授权、广告披露、平台规格、唯一母版、回执 7 道门全过。</text>
+</svg>

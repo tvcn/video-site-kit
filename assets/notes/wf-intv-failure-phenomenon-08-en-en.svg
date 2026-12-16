@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Project spine: a 5-minute two-camera interview — a loaded question turns the answer into a stance">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">a loaded question turns the answer into a stance</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">Failure signal: both S03 answers stay on attitud</text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">e and contain no time, action or result.</text>
+<rect x="80" y="226" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">Cause: the question embedded a conclusion and as</text>
+<text x="104" y="282" font-family="sans-serif" font-size="20" fill="#1c3247">ked for an evaluation of a third party.</text>
+<rect x="80" y="316" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="346" font-family="sans-serif" font-size="20" fill="#1c3247">Fix: re-ask &quot;what time did you get the notice an</text>
+<text x="104" y="372" font-family="sans-serif" font-size="20" fill="#1c3247">d what did you do first&quot;, record 2 new takes and</text>
+</svg>

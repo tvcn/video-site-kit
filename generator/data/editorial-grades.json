@@ -6943,6 +6943,68 @@
       "tables": 3
     }
   },
+  "main.playbook.spine-event-90s": {
+    "site": "main",
+    "type": "playbook",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 9403,
+      "en_body_chars": 17611,
+      "figures": 10,
+      "figures_with_alt": 10,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 3
+    }
+  },
+  "main.playbook.spine-interview-5m": {
+    "site": "main",
+    "type": "playbook",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 9523,
+      "en_body_chars": 17926,
+      "figures": 10,
+      "figures_with_alt": 10,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 3
+    }
+  },
   "main.playbook.spine-phone-75s": {
     "site": "main",
     "type": "playbook",
@@ -6997,6 +7059,99 @@
     "factors": {
       "body_chars": 8334,
       "en_body_chars": 15469,
+      "figures": 10,
+      "figures_with_alt": 10,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 3
+    }
+  },
+  "main.playbook.spine-sales-60s": {
+    "site": "main",
+    "type": "playbook",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 9689,
+      "en_body_chars": 18305,
+      "figures": 10,
+      "figures_with_alt": 10,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 3
+    }
+  },
+  "main.playbook.spine-talk-60s": {
+    "site": "main",
+    "type": "playbook",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 9516,
+      "en_body_chars": 17924,
+      "figures": 10,
+      "figures_with_alt": 10,
+      "sources": 0,
+      "source_kind": "experience",
+      "deep": false,
+      "tables": 3
+    }
+  },
+  "main.playbook.spine-vlog-3m": {
+    "site": "main",
+    "type": "playbook",
+    "depth": false,
+    "score": 23,
+    "criteria": {
+      "P1": 2,
+      "P2": 2,
+      "P3": 1,
+      "P4": 2,
+      "P5": 2,
+      "P6": 2,
+      "P7": 2,
+      "P8": 2,
+      "P9": 2,
+      "P10": 2,
+      "P11": 2,
+      "P12": 2
+    },
+    "notes": {},
+    "factors": {
+      "body_chars": 9457,
+      "en_body_chars": 17716,
       "figures": 10,
       "figures_with_alt": 10,
       "sources": 0,

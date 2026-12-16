@@ -15,8 +15,8 @@ const haystack = (item) => [
 ].join(' ').toLowerCase();
 const search = (q) => items.filter((item) => haystack(item).includes(q.toLowerCase()));
 
-test('search index: global zh index contains 513 items', () => {
-  assert.equal(items.length, 513);
+test('search index: global zh index contains 518 items', () => {
+  assert.equal(items.length, 518);
 });
 const QUERIES = [
   '曝光', '白平衡', '布光', '录音', '剪辑', '调色', '分镜', '剧本', '预算', '合同',

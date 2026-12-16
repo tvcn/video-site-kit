@@ -66,8 +66,8 @@
       }
     },
     "main": {
-      "html_pages": 1290,
-      "article_pages": 166,
+      "html_pages": 1300,
+      "article_pages": 176,
       "compat_pages": 1028,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -76,8 +76,8 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 16,
-        "e4to9": 150,
+        "e2to3": 18,
+        "e4to9": 158,
         "e10plus": 0
       },
       "topic_hubs": 62,
@@ -402,7 +402,7 @@
     }
   },
   "totals": {
-    "article_pages": 1026,
+    "article_pages": 1036,
     "compat_pages": 1028,
     "orphan_pages": 0,
     "orphan_list": [],

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="贯通主干：5 分钟双机访谈 — 任务边界（第 1 天上午）">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">任务边界（第 1 天上午）</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">确定受访者、主题和 6 段结构，写清哪些内容不拍、不公开。</text>
+<rect x="80" y="200" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="230" font-family="sans-serif" font-size="20" fill="#1c3247">brief.md：受访者、主题、300 秒、6 段、同意范围。</text>
+<rect x="80" y="264" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="294" font-family="sans-serif" font-size="20" fill="#1c3247">client-brief 的受访者 / 主题 / 禁区 / 用途四栏。</text>
+<rect x="80" y="328" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="358" font-family="sans-serif" font-size="20" fill="#1c3247">受访者同意范围写明；每个段落有 2 个开放问题；未授权内容列为禁区。</text>
+</svg>

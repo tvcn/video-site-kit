@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Project spine: a 3-minute travel vlog — cross-device timecodes drift">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">cross-device timecodes drift</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">Failure signal: S04 camera files sit 47 minutes </text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">earlier than phone files, and the logged date ca</text>
+<rect x="80" y="226" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">Cause: device clocks were never unified before d</text>
+<text x="104" y="282" font-family="sans-serif" font-size="20" fill="#1c3247">eparture and no screen-date reference was record</text>
+<rect x="80" y="316" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="346" font-family="sans-serif" font-size="20" fill="#1c3247">Fix: align the sequence to the 3-second date-ref</text>
+<text x="104" y="372" font-family="sans-serif" font-size="20" fill="#1c3247">erence clip, correct the log by that reference a</text>
+</svg>

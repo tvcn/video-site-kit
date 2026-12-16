@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="贯通主干：90 秒活动快剪 — 结构设计（活动前 1 天）">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">结构设计（活动前 1 天）</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">把 6 段分配到 S01–S06，按 5-15-20-20-20-10 分配秒数，安排 A/B </text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247">机分工。</text>
+<rect x="80" y="226" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">shot-sheet.csv（6 行）+ structure.md。</text>
+<rect x="80" y="290" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="320" font-family="sans-serif" font-size="20" fill="#1c3247">shot-list 的段号 / 机位 / 对象 / 秒数四栏。</text>
+<rect x="80" y="354" width="1120" height="54" rx="8" fill="#f4f7fa"/>
+<text x="104" y="384" font-family="sans-serif" font-size="20" fill="#1c3247">6 段合计 90 秒；每段至少 2 条主素材；双机不抢同一机位。</text>
+</svg>

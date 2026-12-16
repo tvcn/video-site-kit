@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Project spine: a 60-second talking-head explainer — One step needs a lab meter to judge">
+<rect width="1280" height="720" fill="#f7f9fb"/>
+<rect x="40" y="40" width="1200" height="640" rx="18" fill="#ffffff" stroke="#d7dee7" stroke-width="2"/>
+<text x="80" y="104" font-family="sans-serif" font-size="30" font-weight="700" fill="#12263a">One step needs a lab meter to judge</text>
+<line x1="80" y1="126" x2="1200" y2="126" stroke="#e3e9f0" stroke-width="2"/>
+<rect x="80" y="136" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="166" font-family="sans-serif" font-size="20" fill="#1c3247">One step needs a lab meter to judge → Delete the</text>
+<text x="104" y="192" font-family="sans-serif" font-size="20" fill="#1c3247"> step, replace it with a visible action or say i</text>
+<rect x="80" y="226" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="256" font-family="sans-serif" font-size="20" fill="#1c3247">The script runs past 240 characters → Cut adject</text>
+<text x="104" y="282" font-family="sans-serif" font-size="20" fill="#1c3247">ives and repeated explanations first; keep actio</text>
+<rect x="80" y="316" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="346" font-family="sans-serif" font-size="20" fill="#1c3247">A white teleprompter reflection shows in the len</text>
+<text x="104" y="372" font-family="sans-serif" font-size="20" fill="#1c3247">s → Move the teleprompter 30 degrees off axis or</text>
+<rect x="80" y="406" width="1120" height="80" rx="8" fill="#f4f7fa"/>
+<text x="104" y="436" font-family="sans-serif" font-size="20" fill="#1c3247">S04 turns into a second full lesson → Compress t</text>
+<text x="104" y="462" font-family="sans-serif" font-size="20" fill="#1c3247">he counterexample to one line: when not to do th</text>
+</svg>

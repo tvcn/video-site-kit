@@ -1,12 +1,12 @@
 {
   "summary": {
     "audited_at": "2026-11-28",
-    "pairs": 513,
+    "pairs": 518,
     "priority_counts": {
-      "P2": 513
+      "P2": 518
     },
     "score_bands": {
-      "80-100": 513
+      "80-100": 518
     },
     "template_pairs": 0,
     "english_cjk_pairs": 0,
@@ -8784,6 +8784,108 @@
       }
     },
     {
+      "translation_key": "main.playbook.spine-event-90s",
+      "site": "main",
+      "type": "playbook",
+      "slug": "spine-event-90s",
+      "title_zh": "贯通主干：90 秒活动快剪",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 20,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2822,
+      "words_en": 2019,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [
+        "wf-event-route-overview-01",
+        "wf-event-brief-stage-02",
+        "wf-event-structure-stage-03",
+        "wf-event-prepare-stage-04",
+        "wf-event-decision-branch-05",
+        "wf-event-shoot-stage-06",
+        "wf-event-timecode-sheet-07",
+        "wf-event-failure-phenomenon-08",
+        "wf-event-deliver-stage-09",
+        "wf-event-version-chain-10"
+      ],
+      "media_ids_en": [
+        "wf-event-route-overview-01",
+        "wf-event-brief-stage-02",
+        "wf-event-structure-stage-03",
+        "wf-event-prepare-stage-04",
+        "wf-event-decision-branch-05",
+        "wf-event-shoot-stage-06",
+        "wf-event-timecode-sheet-07",
+        "wf-event-failure-phenomenon-08",
+        "wf-event-deliver-stage-09",
+        "wf-event-version-chain-10"
+      ],
+      "files": {
+        "zh": "main/zh/spine-event-90s.md",
+        "en": "main/en/spine-event-90s.md"
+      }
+    },
+    {
+      "translation_key": "main.playbook.spine-interview-5m",
+      "site": "main",
+      "type": "playbook",
+      "slug": "spine-interview-5m",
+      "title_zh": "贯通主干：5 分钟双机访谈",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 20,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2904,
+      "words_en": 2056,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [
+        "wf-intv-route-overview-01",
+        "wf-intv-brief-stage-02",
+        "wf-intv-structure-stage-03",
+        "wf-intv-prepare-stage-04",
+        "wf-intv-decision-branch-05",
+        "wf-intv-shoot-stage-06",
+        "wf-intv-timecode-sheet-07",
+        "wf-intv-failure-phenomenon-08",
+        "wf-intv-deliver-stage-09",
+        "wf-intv-version-chain-10"
+      ],
+      "media_ids_en": [
+        "wf-intv-route-overview-01",
+        "wf-intv-brief-stage-02",
+        "wf-intv-structure-stage-03",
+        "wf-intv-prepare-stage-04",
+        "wf-intv-decision-branch-05",
+        "wf-intv-shoot-stage-06",
+        "wf-intv-timecode-sheet-07",
+        "wf-intv-failure-phenomenon-08",
+        "wf-intv-deliver-stage-09",
+        "wf-intv-version-chain-10"
+      ],
+      "files": {
+        "zh": "main/zh/spine-interview-5m.md",
+        "en": "main/en/spine-interview-5m.md"
+      }
+    },
+    {
       "translation_key": "main.playbook.spine-phone-75s",
       "site": "main",
       "type": "playbook",
@@ -8883,6 +8985,159 @@
       "files": {
         "zh": "main/zh/spine-product-15s.md",
         "en": "main/en/spine-product-15s.md"
+      }
+    },
+    {
+      "translation_key": "main.playbook.spine-sales-60s",
+      "site": "main",
+      "type": "playbook",
+      "slug": "spine-sales-60s",
+      "title_zh": "贯通主干：60 秒直播切片带货短片",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 20,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 3000,
+      "words_en": 2110,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [
+        "wf-sales-route-overview-01",
+        "wf-sales-brief-stage-02",
+        "wf-sales-structure-stage-03",
+        "wf-sales-prepare-stage-04",
+        "wf-sales-decision-branch-05",
+        "wf-sales-shoot-stage-06",
+        "wf-sales-timecode-sheet-07",
+        "wf-sales-failure-phenomenon-08",
+        "wf-sales-deliver-stage-09",
+        "wf-sales-version-chain-10"
+      ],
+      "media_ids_en": [
+        "wf-sales-route-overview-01",
+        "wf-sales-brief-stage-02",
+        "wf-sales-structure-stage-03",
+        "wf-sales-prepare-stage-04",
+        "wf-sales-decision-branch-05",
+        "wf-sales-shoot-stage-06",
+        "wf-sales-timecode-sheet-07",
+        "wf-sales-failure-phenomenon-08",
+        "wf-sales-deliver-stage-09",
+        "wf-sales-version-chain-10"
+      ],
+      "files": {
+        "zh": "main/zh/spine-sales-60s.md",
+        "en": "main/en/spine-sales-60s.md"
+      }
+    },
+    {
+      "translation_key": "main.playbook.spine-talk-60s",
+      "site": "main",
+      "type": "playbook",
+      "slug": "spine-talk-60s",
+      "title_zh": "贯通主干：60 秒口播知识短视频",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 20,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2872,
+      "words_en": 2102,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [
+        "wf-talk-route-overview-01",
+        "wf-talk-brief-stage-02",
+        "wf-talk-structure-stage-03",
+        "wf-talk-prepare-stage-04",
+        "wf-talk-decision-branch-05",
+        "wf-talk-shoot-stage-06",
+        "wf-talk-timecode-sheet-07",
+        "wf-talk-failure-phenomenon-08",
+        "wf-talk-deliver-stage-09",
+        "wf-talk-version-chain-10"
+      ],
+      "media_ids_en": [
+        "wf-talk-route-overview-01",
+        "wf-talk-brief-stage-02",
+        "wf-talk-structure-stage-03",
+        "wf-talk-prepare-stage-04",
+        "wf-talk-decision-branch-05",
+        "wf-talk-shoot-stage-06",
+        "wf-talk-timecode-sheet-07",
+        "wf-talk-failure-phenomenon-08",
+        "wf-talk-deliver-stage-09",
+        "wf-talk-version-chain-10"
+      ],
+      "files": {
+        "zh": "main/zh/spine-talk-60s.md",
+        "en": "main/en/spine-talk-60s.md"
+      }
+    },
+    {
+      "translation_key": "main.playbook.spine-vlog-3m",
+      "site": "main",
+      "type": "playbook",
+      "slug": "spine-vlog-3m",
+      "title_zh": "贯通主干：3 分钟旅行 Vlog",
+      "score_zh": 100,
+      "score_en": 100,
+      "score_avg": 100,
+      "priority": "P2",
+      "priority_score": 20,
+      "missing_zh": [],
+      "missing_en": [],
+      "template_hits": [],
+      "en_cjk": 0,
+      "en_fullwidth_punct": 0,
+      "duplicate_h2": 0,
+      "thin": false,
+      "words_zh": 2788,
+      "words_en": 2043,
+      "tables_zh": 3,
+      "tables_en": 3,
+      "media_ids_zh": [
+        "wf-vlog-route-overview-01",
+        "wf-vlog-brief-stage-02",
+        "wf-vlog-structure-stage-03",
+        "wf-vlog-prepare-stage-04",
+        "wf-vlog-decision-branch-05",
+        "wf-vlog-shoot-stage-06",
+        "wf-vlog-timecode-sheet-07",
+        "wf-vlog-failure-phenomenon-08",
+        "wf-vlog-deliver-stage-09",
+        "wf-vlog-version-chain-10"
+      ],
+      "media_ids_en": [
+        "wf-vlog-route-overview-01",
+        "wf-vlog-brief-stage-02",
+        "wf-vlog-structure-stage-03",
+        "wf-vlog-prepare-stage-04",
+        "wf-vlog-decision-branch-05",
+        "wf-vlog-shoot-stage-06",
+        "wf-vlog-timecode-sheet-07",
+        "wf-vlog-failure-phenomenon-08",
+        "wf-vlog-deliver-stage-09",
+        "wf-vlog-version-chain-10"
+      ],
+      "files": {
+        "zh": "main/zh/spine-vlog-3m.md",
+        "en": "main/en/spine-vlog-3m.md"
       }
     },
     {

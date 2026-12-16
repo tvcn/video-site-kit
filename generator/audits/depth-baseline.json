@@ -1,15 +1,15 @@
 {
   "audited_at": "2026-12-16",
-  "files_checked": 870,
-  "passed_all_six": 870,
+  "files_checked": 880,
+  "passed_all_six": 880,
   "passed_all_pct": 100.0,
   "criteria_passed": {
-    "numeric_chain": 870,
-    "decision_table": 870,
-    "failure_fixes": 870,
-    "acceptance": 870,
-    "figure": 870,
-    "template": 870
+    "numeric_chain": 880,
+    "decision_table": 880,
+    "failure_fixes": 880,
+    "acceptance": 880,
+    "figure": 880,
+    "template": 880
   },
   "coverage_pct": {
     "numeric_chain": 100.0,
@@ -59,15 +59,15 @@
       }
     },
     "playbook": {
-      "files": 6,
-      "passed_all": 6,
+      "files": 16,
+      "passed_all": 16,
       "criteria": {
-        "numeric_chain": 6,
-        "decision_table": 6,
-        "failure_fixes": 6,
-        "acceptance": 6,
-        "figure": 6,
-        "template": 6
+        "numeric_chain": 16,
+        "decision_table": 16,
+        "failure_fixes": 16,
+        "acceptance": 16,
+        "figure": 16,
+        "template": 16
       }
     },
     "tool": {
