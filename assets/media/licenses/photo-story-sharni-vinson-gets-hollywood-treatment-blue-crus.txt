@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-sharni-vinson-gets-hollywood-treatment-blue-crus
+commons_title: File:Sharni Vinson gets Hollywood Treatment Blue Crush Eva Rinaldi Photography (5876487766).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sharni_Vinson_gets_Hollywood_Treatment_Blue_Crush_Eva_Rinaldi_Photography_(5876487766).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Sharni_Vinson_gets_Hollywood_Treatment_Blue_Crush_Eva_Rinaldi_Photography_%285876487766%29.jpg/1920px-Sharni_Vinson_gets_Hollywood_Treatment_Blue_Crush_Eva_Rinaldi_Photography_%285876487766%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/06/Sharni_Vinson_gets_Hollywood_Treatment_Blue_Crush_Eva_Rinaldi_Photography_%285876487766%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Eva Rinaldi
+credit: Flickr
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 3888x2592
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Sharni Vinson (born July 22, 1983) is an Australian model, actress and dancer known for her work in the soap opera Home and Away and the film Step Up 3D. The Aussie actor joined the cast of Universal's “Blue Crush 2 proving that surfing and bikinis are a woefully under-appreciated combination. We can’t wait for the DVD/Blu-ray to come out June 29th, 2011. Don’t forget to look for Roxy Team Rider Rosie Hodge in the movie!
+categories: Sharni Vinson|Taken with Canon EOS 40D|Flickr images reviewed by FlickreviewR|Flickr images missing SDC creator|Flickr images missing SDC source of file|Photographs by Eva Rinaldi|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

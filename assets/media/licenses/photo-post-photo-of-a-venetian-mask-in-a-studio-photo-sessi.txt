@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-photo-of-a-venetian-mask-in-a-studio-photo-sessi
+commons_title: File:Photo of a venetian mask in a studio photo session.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Photo_of_a_venetian_mask_in_a_studio_photo_session.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Photo_of_a_venetian_mask_in_a_studio_photo_session.jpg/1920px-Photo_of_a_venetian_mask_in_a_studio_photo_session.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d5/Photo_of_a_venetian_mask_in_a_studio_photo_session.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Oncewerecolours
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 3888x2592
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Taken during some studio photography training in Dublin, Ireland, 2014
+categories: Self-published work|Featured pictures by others nominated by Yann Forget|Featured pictures of women|Photo challenge winners|2014 portrait photographs of women|Carnival masks of Venice|People with carnival masks|Studio portrait photographs of people
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

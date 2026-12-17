@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-camera-cinecitt-studios-46760148102
+commons_title: File:Camera, Cinecittà Studios (46760148102).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Camera,_Cinecitt%C3%A0_Studios_(46760148102).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Camera%2C_Cinecitt%C3%A0_Studios_%2846760148102%29.jpg/1920px-Camera%2C_Cinecitt%C3%A0_Studios_%2846760148102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/5a/Camera%2C_Cinecitt%C3%A0_Studios_%2846760148102%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Sonse
+credit: Camera, Cinecittà Studios
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 4809x3369
+saved_dimensions: 1600x1121
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Rome, Italy
+categories: Cameras|Cinecittà studios|Flickr images reviewed by FlickreviewR 2
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

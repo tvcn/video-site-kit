@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-partnership-cgtn-razor-broadcast-studio-54919125
+commons_title: File:Partnership - CGTN & Razor Broadcast Studio (54919125534).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Partnership_-_CGTN_%26_Razor_Broadcast_Studio_(54919125534).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Partnership_-_CGTN_%26_Razor_Broadcast_Studio_%2854919125534%29.jpg/1920px-Partnership_-_CGTN_%26_Razor_Broadcast_Studio_%2854919125534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/10/Partnership_-_CGTN_%26_Razor_Broadcast_Studio_%2854919125534%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Web Summit
+credit: Partnership - CGTN & Razor Broadcast Studio
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 6000x4000
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Partnership - CGTN & Razor Broadcast Studio
+categories: Max Tegmark|Images with extracted images|Flickr images reviewed by FlickreviewR 2
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-rode-wireless-go-ii-set-2
+commons_title: File:Rode Wireless Go II Set 2.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Rode_Wireless_Go_II_Set_2.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Rode_Wireless_Go_II_Set_2.jpg/1920px-Rode_Wireless_Go_II_Set_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Rode_Wireless_Go_II_Set_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: -stk
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4850x3233
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Rode Wireless Go II set, Receiver in the middle, both microphones left and right. The front of the microphones has been covered with a matte black decal.
+categories: Self-published work|Hausfotografie temporärhaus (2025)|Equipment of temporärhaus|Rode Wireless Go
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

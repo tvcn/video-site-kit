@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-animation-mirror-with-mandarin-duck-iris-and-chinese-chara
+commons_title: File:Mirror with mandarin duck, iris, and Chinese character design, Japan, Edo period, 1700s-1800s AD, bronze - Tokyo National Museum - Tokyo, Japan - DSC08894.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Mirror_with_mandarin_duck,_iris,_and_Chinese_character_design,_Japan,_Edo_period,_1700s-1800s_AD,_bronze_-_Tokyo_National_Museum_-_Tokyo,_Japan_-_DSC08894.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Mirror_with_mandarin_duck%2C_iris%2C_and_Chinese_character_design%2C_Japan%2C_Edo_period%2C_1700s-1800s_AD%2C_bronze_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC08894.jpg/1920px-Mirror_with_mandarin_duck%2C_iris%2C_and_Chinese_character_design%2C_Japan%2C_Edo_period%2C_1700s-1800s_AD%2C_bronze_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC08894.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/13/Mirror_with_mandarin_duck%2C_iris%2C_and_Chinese_character_design%2C_Japan%2C_Edo_period%2C_1700s-1800s_AD%2C_bronze_-_Tokyo_National_Museum_-_Tokyo%2C_Japan_-_DSC08894.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Daderot
+credit: Own work
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 4193x3324
+saved_dimensions: 1600x1268
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Exhibit in the Tokyo National Museum - Tokyo, Japan.
+categories: CC-Zero|Author died more than 100 years ago public domain images|Self-published work|CC-PD-Mark|Files uploaded by Daderot|Edo bronze mirrors in the Tokyo National Museum
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

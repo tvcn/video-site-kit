@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-rehearsal-in-the-studio-royal-exchange-theatre-g
+commons_title: File:Rehearsal in The Studio, Royal Exchange Theatre - geograph.org.uk - 3373947.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Rehearsal_in_The_Studio,_Royal_Exchange_Theatre_-_geograph.org.uk_-_3373947.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/3/3c/Rehearsal_in_The_Studio%2C_Royal_Exchange_Theatre_-_geograph.org.uk_-_3373947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/3c/Rehearsal_in_The_Studio%2C_Royal_Exchange_Theatre_-_geograph.org.uk_-_3373947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: David Hawgood
+credit: Geograph Britain and Ireland
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 1579x1185
+saved_dimensions: 1579x1185
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Rehearsal in The Studio, Royal Exchange Theatre
+categories: Royal Exchange, Manchester|Images from Geograph Britain and Ireland
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

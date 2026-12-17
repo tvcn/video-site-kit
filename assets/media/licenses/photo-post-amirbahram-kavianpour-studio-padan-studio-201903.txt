@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-amirbahram-kavianpour-studio-padan-studio-201903
+commons_title: File:Amirbahram-kavianpour-studio-padan-studio-20190313-2.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Amirbahram-kavianpour-studio-padan-studio-20190313-2.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Amirbahram-kavianpour-studio-padan-studio-20190313-2.jpg/1920px-Amirbahram-kavianpour-studio-padan-studio-20190313-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a9/Amirbahram-kavianpour-studio-padan-studio-20190313-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Padan Art Group
+credit: امیربهرام کاویان‌پور در استودیو پادان
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 5472x3648
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Amirbahram Kavianpour, Iranian voice actor and dubber, recording at the Padan Recording Studio. This photograph was taken on March 13, 2019.
+categories: Files with coordinates missing SDC location of creation|Photos from Padan-art.com|Amirbahram Kavianpour
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

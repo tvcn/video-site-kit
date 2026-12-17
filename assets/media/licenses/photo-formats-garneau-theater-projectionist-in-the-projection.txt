@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-garneau-theater-projectionist-in-the-projection
+commons_title: File:Garneau Theater projectionist in the projection booth.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Garneau_Theater_projectionist_in_the_projection_booth.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Garneau_Theater_projectionist_in_the_projection_booth.jpg/1920px-Garneau_Theater_projectionist_in_the_projection_booth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/53/Garneau_Theater_projectionist_in_the_projection_booth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Rhododendrites
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4045x3046
+saved_dimensions: 1600x1205
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Garneau Theater long-time projectionist in the projection booth
+categories: Projectionists|Garneau Theatre|Self-published work|Files uploaded by Rhododendrites (all)|September 2026 in Alberta|Projection booth|Files by Rhododendrites - 2026-09|WikiConference North America 2026 Culture Crawl|Photographs taken by Rhododendrites - Alberta
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

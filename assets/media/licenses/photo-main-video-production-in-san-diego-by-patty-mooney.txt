@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-video-production-in-san-diego-by-patty-mooney
+commons_title: File:Video Production in San Diego by Patty Mooney.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Video_Production_in_San_Diego_by_Patty_Mooney.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Video_Production_in_San_Diego_by_Patty_Mooney.jpg/1920px-Video_Production_in_San_Diego_by_Patty_Mooney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/14/Video_Production_in_San_Diego_by_Patty_Mooney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Pattymooney
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-17
+source_dimensions: 3072x2048
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Mark Schulze, Videographer and Director of Photography, Crystal Pyramid Productions, Videotapes Juan Vargas for a Political Television Commercial in San Diego. Photograph by Patty Mooney, San Diego, California.
+categories: GFDL|Taken with Canon EOS 10D|Events in San Diego, California|License migration redundant|Video production companies|Film and video technology|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-rehearsal-of-the-play-les-amoureux-at-the-denise
+commons_title: File:Rehearsal of the play "Les amoureux" at the Denise-Pelletier Theatre.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Rehearsal_of_the_play_%22Les_amoureux%22_at_the_Denise-Pelletier_Theatre.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Rehearsal_of_the_play_%22Les_amoureux%22_at_the_Denise-Pelletier_Theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/8e/Rehearsal_of_the_play_%22Les_amoureux%22_at_the_Denise-Pelletier_Theatre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Isabeau Blanche
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 1776x1184
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Rehearsal of the play "Les amoureux" at the Denise-Pelletier Theatre. We can see the actors Éric Bernier et Catherine Chabot.
+categories: Theatres in Quebec|Actors from Quebec|Items with VRTS permission confirmed
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

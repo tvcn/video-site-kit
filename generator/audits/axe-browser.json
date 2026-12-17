@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-16T15:59:28.769Z",
+  "audited_at": "2026-12-17T03:41:25.913Z",
   "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
   "axe_version": "4.14.1",
   "pages_checked": 90,
@@ -11,7 +11,7 @@
       "site": "main",
       "path": "/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -40,14 +40,14 @@
       "path": "/article/path-documentary/",
       "violations": [],
       "passes": 26,
-      "incomplete": 0
+      "incomplete": 1
     },
     {
       "site": "main",
       "path": "/article/path-ecommerce-ads/",
       "violations": [],
       "passes": 26,
-      "incomplete": 0
+      "incomplete": 1
     },
     {
       "site": "main",
@@ -67,7 +67,7 @@
       "site": "main",
       "path": "/en/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -81,7 +81,7 @@
       "site": "story",
       "path": "/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -137,7 +137,7 @@
       "site": "story",
       "path": "/en/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -151,7 +151,7 @@
       "site": "shoot",
       "path": "/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -207,7 +207,7 @@
       "site": "shoot",
       "path": "/en/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -221,7 +221,7 @@
       "site": "post",
       "path": "/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -277,7 +277,7 @@
       "site": "post",
       "path": "/en/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -291,7 +291,7 @@
       "site": "animation",
       "path": "/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -347,7 +347,7 @@
       "site": "animation",
       "path": "/en/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -361,7 +361,7 @@
       "site": "formats",
       "path": "/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -417,7 +417,7 @@
       "site": "formats",
       "path": "/en/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -431,7 +431,7 @@
       "site": "tools",
       "path": "/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -487,7 +487,7 @@
       "site": "tools",
       "path": "/en/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -501,7 +501,7 @@
       "site": "context",
       "path": "/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -557,7 +557,7 @@
       "site": "context",
       "path": "/en/",
       "violations": [],
-      "passes": 16,
+      "passes": 18,
       "incomplete": 0
     },
     {
@@ -571,70 +571,70 @@
       "site": "ai",
       "path": "/",
       "violations": [],
-      "passes": 15,
+      "passes": 17,
       "incomplete": 0
     },
     {
       "site": "ai",
       "path": "/search/",
       "violations": [],
-      "passes": 18,
+      "passes": 19,
       "incomplete": 0
     },
     {
       "site": "ai",
       "path": "/about/",
       "violations": [],
-      "passes": 17,
+      "passes": 18,
       "incomplete": 0
     },
     {
       "site": "ai",
       "path": "/articles/",
       "violations": [],
-      "passes": 17,
+      "passes": 18,
       "incomplete": 0
     },
     {
       "site": "ai",
       "path": "/start/route/",
       "violations": [],
-      "passes": 20,
+      "passes": 24,
       "incomplete": 1
     },
     {
       "site": "ai",
       "path": "/start/budget/",
       "violations": [],
-      "passes": 22,
+      "passes": 26,
       "incomplete": 1
     },
     {
       "site": "ai",
       "path": "/drama/",
       "violations": [],
-      "passes": 21,
+      "passes": 25,
       "incomplete": 1
     },
     {
       "site": "ai",
       "path": "/drama/script/",
       "violations": [],
-      "passes": 22,
+      "passes": 26,
       "incomplete": 1
     },
     {
       "site": "ai",
       "path": "/drama/storyboard/",
       "violations": [],
-      "passes": 22,
+      "passes": 26,
       "incomplete": 1
     },
     {
       "site": "ai",
       "path": "/drama/character/",
       "violations": [],
-      "passes": 22,
+      "passes": 26,
       "incomplete": 1
     }
   ]

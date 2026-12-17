@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-cctv-microphone-by-gibson-torreon
+commons_title: File:CCTV Microphone By Gibson Torreon.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:CCTV_Microphone_By_Gibson_Torreon.JPG
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/CCTV_Microphone_By_Gibson_Torreon.JPG/1920px-CCTV_Microphone_By_Gibson_Torreon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d3/CCTV_Microphone_By_Gibson_Torreon.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Gibson Torreon C
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4320x3240
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: hidden microphone for cctv camera's used for residential and commercial.
+categories: Taken with Nikon Coolpix S3100|Security cameras|Self-published work|Microphones in 2013|Wireless closed-circuit televsion (CCTV)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

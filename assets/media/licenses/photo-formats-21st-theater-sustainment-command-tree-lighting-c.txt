@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-21st-theater-sustainment-command-tree-lighting-c
+commons_title: File:21st Theater Sustainment Command Tree Lighting Ceremony (8158292).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:21st_Theater_Sustainment_Command_Tree_Lighting_Ceremony_(8158292).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/21st_Theater_Sustainment_Command_Tree_Lighting_Ceremony_%288158292%29.jpg/1920px-21st_Theater_Sustainment_Command_Tree_Lighting_Ceremony_%288158292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/93/21st_Theater_Sustainment_Command_Tree_Lighting_Ceremony_%288158292%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: U.S. Army photo by Spc. Samuel Signor
+credit: This image was released by the United States Army with the ID 231208-A-SS112-1008 (next). This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing. العربية ∙ বাংলা ∙ Bahasa Indonesia ∙ Bahaso Jambi ∙ Deutsch ∙ Deutsch (Sie-Form) ∙ English ∙ español ∙ euskara ∙ فارسی ∙ français ∙ italiano ∙ 日本語 ∙ 한국어 ∙ македонски ∙ മലയാളം ∙ Plattdüütsch ∙ Nederlands ∙ polski ∙ پښتو ∙ português ∙ русский ∙ slovenščina ∙ svenska ∙ Türkçe ∙ українська ∙ 简体中文 ∙ 繁體中文 ∙ +/−
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 4652x3101
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: U.S. Army Soldiers from the 21st Theater Sustainment Command, drive decorated Humvees in a convoy that delivered Santa to the annual 21st Theater Sustainment Command Tree Lighting Ceremony on Panzer Kaserne, Kaiserslautern, Germany, on Dec. 7, 2023. The annual event is held every first Thursday of the year and is a way to spread holiday cheer, build morale and get everyone in the holiday spirit. (U.S. Army photo by Spc. Samuel Signor)
+categories: PD US Army|21st Theater Sustainment Command|Files created by the United States Army with known IDs|Rhineland-Palatinate photographs taken on 2023-12-07|DVIDS files uploaded by OptimusPrimeBot|Panzerkaserne Kaiserslautern
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

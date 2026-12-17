@@ -28,17 +28,23 @@ if (pathCards !== 20) issues.push(`/paths/ has ${pathCards} cards, expected 20`)
 if (!/<h1>20 条路径<\/h1>/.test(pathsHtml)) issues.push('/paths/ h1 is not 20 条路径');
 if (pathsHtml.includes('9 条路径')) issues.push('/paths/ still contains 9 条路径');
 
+let metrics = null;
+try { metrics = JSON.parse(read('generator/audits/site-metrics.json')); } catch {}
+const pairsN = metrics?.pairs || 670;
+const aiZh = metrics?.ai_pages_zh || 28;
+const aiEn = metrics?.ai_pages_en || 21;
 // 2. App copy/data/catalog checks.
 const appData = read('out/main/app/tvcn-ui-v2-data.js');
 const catalog = JSON.parse(read('out/main/app/tvcn-catalog.json'));
-checks.push({ name: 'app_catalog_articles', ok: catalog.articles.length === 719, detail: `${catalog.articles.length} articles` });
+const expectedCatalog = pairsN + (metrics?.ai_pages || (aiZh + aiEn));
+checks.push({ name: 'app_catalog_articles', ok: catalog.articles.length === expectedCatalog, detail: `${catalog.articles.length} articles` });
 checks.push({ name: 'app_catalog_paths', ok: catalog.paths.length === 20, detail: `${catalog.paths.length} paths` });
-if (catalog.articles.length !== 719) issues.push(`app catalog has ${catalog.articles.length} articles, expected 719`);
+if (catalog.articles.length !== expectedCatalog) issues.push(`app catalog has ${catalog.articles.length} articles, expected ${expectedCatalog}`);
 if (catalog.paths.length !== 20) issues.push(`app catalog has ${catalog.paths.length} paths, expected 20`);
 if (/9 PATHS|9 条路径|pagePathsTitle":"9 /.test(appData)) issues.push('app data still contains stale 9-path copy');
 
 // 3. Global search indexes include AI.
-for (const [lang, total, ai] of [['zh', 698, 28], ['en', 691, 21]]) {
+for (const [lang, total, ai] of [['zh', pairsN + aiZh, aiZh], ['en', pairsN + aiEn, aiEn]]) {
   const idx = JSON.parse(read(`out/main/search-index-global-${lang}.json`));
   const aiN = idx.filter((x) => x.site === 'ai').length;
   const ok = idx.length === total && aiN === ai;

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-aphrodisias-theatre-stage-front-4442
+commons_title: File:Aphrodisias Theatre Stage front 4442.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Aphrodisias_Theatre_Stage_front_4442.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Aphrodisias_Theatre_Stage_front_4442.jpg/1920px-Aphrodisias_Theatre_Stage_front_4442.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/79/Aphrodisias_Theatre_Stage_front_4442.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Dosseman
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4256x2832
+saved_dimensions: 1600x1065
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: This is the edge of a raised platform containing the proskēnion. One could get under the latter, we see an entrance. The theatre dates from the second half of the first century under the patronage of Gaius Julius Zoilus. Zoilus was believed to have been from Aphrodisias and was enslaved by pirates. He was freed by Octavian Augustus, the first Roman emperor, and returned to Aphrodisias a wealthy man. A number of the significant public buildings in Aprhodisias were paid for by Zoilus.On a wall near the north parados (entrance) a set of inscriptions was found from the first half of the third century, with letters and historical annotations, going back to the first century BC. It was rebuilt near the end of the second. The Aphrodisias Theatre had a seating capacity of 7,000 persons. The two ma
+categories: Ancient Roman theatre (Aphrodisias)|Self-published work|Files with coordinates missing SDC location of creation
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

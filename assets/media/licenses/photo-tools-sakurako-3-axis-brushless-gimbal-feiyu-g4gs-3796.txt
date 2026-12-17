@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-sakurako-3-axis-brushless-gimbal-feiyu-g4gs-3796
+commons_title: File:SAKURAKO - 3 Axis Brushless Gimbal "Feiyu G4GS". (37969494271).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:SAKURAKO_-_3_Axis_Brushless_Gimbal_%22Feiyu_G4GS%22._(37969494271).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/SAKURAKO_-_3_Axis_Brushless_Gimbal_%22Feiyu_G4GS%22._%2837969494271%29.jpg/1920px-SAKURAKO_-_3_Axis_Brushless_Gimbal_%22Feiyu_G4GS%22._%2837969494271%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a6/SAKURAKO_-_3_Axis_Brushless_Gimbal_%22Feiyu_G4GS%22._%2837969494271%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: MIKI Yoshihito from Sapporo City, Hokkaido, Japan
+credit: SAKURAKO - 3 Axis Brushless Gimbal "Feiyu G4GS".
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 4881x2744
+saved_dimensions: 1600x899
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: My daughter. (櫻子、8歳11ヶ月)
+categories: Taken with Canon EOS 100D|Gimbals|Camera stabilizers|Girls with cameras|Girls wearing glasses in Japan|Girls with purses|Japan photographs taken on 2017-10-07|Flickr images reviewed by FlickreviewR 2|Sakurako Miki in 2017|Girls walking|1 girl|Sakurako Miki with cameras|Sakurako Miki with ponytails
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

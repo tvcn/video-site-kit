@@ -173,7 +173,7 @@ function latestRow(item) {
 function heroArt() {
   return `<div class="hero-art" aria-hidden="true">
     <div class="hero-frame">
-      <img class="hero-still" src="assets/brand-set.jpg" alt="" loading="eager" decoding="async">
+      <img class="hero-still" src="assets/media/derived/ai-cover-brand-set-800.webp" srcset="assets/media/derived/ai-cover-brand-set-400.webp 400w, assets/media/derived/ai-cover-brand-set-800.webp 800w" sizes="(max-width: 720px) 92vw, 44vw" alt="" width="800" height="450" loading="eager" fetchpriority="high" decoding="async">
       <span class="frame-label mono">FRAME 01 / 410</span>
       <span class="frame-copy mono"><span>35mm · 1/48 · 3200K</span><span>TVCN / 2026</span></span>
     </div>
@@ -2139,7 +2139,7 @@ function render() {
   updateTabs();
   bindView();
   renderMenu();
-  const currentArticle = ARTICLES.find((item) => item.id === route.id) || ARTICLES[0];
+  const currentArticle = ARTICLES.find((item) => item.id === route.id) || ARTICLES[0] || { title: "" };
   const currentSite = SITES.find((item) => item.id === route.id) || SITES[0];
   const currentFormat = FORMATS.find((item) => item.id === route.id) || FORMATS[0];
   const currentGuide = HOWTOS.find((item) => item.id === route.id) || HOWTOS[0];

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-cherating-malaysia-filming-on-the-beach
+commons_title: File:Cherating, Malaysia, Filming on the beach.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Cherating,_Malaysia,_Filming_on_the_beach.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Cherating%2C_Malaysia%2C_Filming_on_the_beach.jpg/1920px-Cherating%2C_Malaysia%2C_Filming_on_the_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/96/Cherating%2C_Malaysia%2C_Filming_on_the_beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Vyacheslav Argenberg
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 3984x2656
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Cherating, Pahang, Malaysia. Bay facing the South China Sea with the fishing village inland.
+categories: People of Malaysia|Photos by Vyacheslav Argenberg|Film production|Filming|Self-published work|Night in Pahang|Malaysia photographs taken on 2008-04-03|Cherating Beach|Photos by Vyacheslav Argenberg in 2008|Photos by Vyacheslav Argenberg in Malaysia
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

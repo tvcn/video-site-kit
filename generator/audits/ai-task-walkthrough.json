@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:52:19.666Z",
+  "generated_at": "2026-12-17T03:43:15.477Z",
   "disclaimer": "AI 浏览器模拟走查（入口—搜索—目标页—关键结构），不是真人测试，也不代表真人完成了制作任务。",
   "tasks_total": 10,
   "tasks_passed": 10,
@@ -180,7 +180,7 @@
       "steps": [
         "站内搜索 “镜头表 交接 母版” 返回 3+ 条，首条：角色交接包：谁交给谁，交什么，怎么验收",
         "打开目标页 https://tvcn.org/article/role-handoff/（本地镜像 HTTP 200），标题「角色交接包：谁交给谁，交什么，怎么验收」",
-        "关键结构检查（download-or-table）：表 5 / 列表项 24 / 下载 1 / 复制引用 1 / 清单 5"
+        "关键结构检查（download-or-table）：表 5 / 列表项 25 / 下载 1 / 复制引用 1 / 清单 5"
       ],
       "issues": [],
       "search_results": 3,
@@ -193,7 +193,7 @@
         "status": 200,
         "h1": "角色交接包：谁交给谁，交什么，怎么验收",
         "tables": 5,
-        "steps": 24,
+        "steps": 25,
         "downloads": 1,
         "copyCite": 1,
         "checklist": 5
@@ -237,7 +237,7 @@
         "站内搜索 “AI 披露 生成” 返回 3+ 条，首条：AI 工具链：生成、配音、渲染",
         "打开目标页 https://tools.tvcn.org/article/deep-ai-toolchain/（本地镜像 HTTP 200），标题「AI 工具链：生成、配音、渲染」",
         "关键结构检查（ai-app-search）：表 4 / 列表项 29 / 下载 1 / 复制引用 1 / 清单 7",
-        "交互版搜索命中 79 条，其中 AI 站 49 条（https://ai.tvcn.org/brand/）"
+        "交互版搜索命中 101 条，其中 AI 站 71 条（https://ai.tvcn.org/brand/）"
       ],
       "issues": [],
       "search_results": 3,
@@ -257,8 +257,8 @@
       },
       "criteria_ok": true,
       "ai_app_search": {
-        "total": 79,
-        "ai": 49,
+        "total": 101,
+        "ai": 71,
         "sample": "https://ai.tvcn.org/brand/"
       },
       "pass": true
@@ -271,7 +271,7 @@
         "站内搜索 “AI 生成 失败 归因” 返回 3+ 条，首条：AI 工具链：生成、配音、渲染",
         "打开目标页 https://tools.tvcn.org/article/deep-ai-toolchain/（本地镜像 HTTP 200），标题「AI 工具链：生成、配音、渲染」",
         "关键结构检查（ai-app-search）：表 4 / 列表项 29 / 下载 1 / 复制引用 1 / 清单 7",
-        "交互版搜索命中 79 条，其中 AI 站 49 条（https://ai.tvcn.org/brand/）"
+        "交互版搜索命中 101 条，其中 AI 站 71 条（https://ai.tvcn.org/brand/）"
       ],
       "issues": [],
       "search_results": 3,
@@ -291,8 +291,8 @@
       },
       "criteria_ok": true,
       "ai_app_search": {
-        "total": 79,
-        "ai": 49,
+        "total": 101,
+        "ai": 71,
         "sample": "https://ai.tvcn.org/brand/"
       },
       "pass": true

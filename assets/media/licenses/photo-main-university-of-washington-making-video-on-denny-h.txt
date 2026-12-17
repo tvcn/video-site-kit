@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-university-of-washington-making-video-on-denny-h
+commons_title: File:University of Washington - making video on Denny Hall lawn 01.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:University_of_Washington_-_making_video_on_Denny_Hall_lawn_01.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/University_of_Washington_-_making_video_on_Denny_Hall_lawn_01.jpg/1920px-University_of_Washington_-_making_video_on_Denny_Hall_lawn_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/c1/University_of_Washington_-_making_video_on_Denny_Hall_lawn_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Joe Mabel
+credit: Photo by Joe Mabel
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4288x2848
+saved_dimensions: 1600x1062
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Making a video on the lawn in front of Denny Hall (not shown), University of Washington, Seattle, Washington, U.S.
+categories: GFDL|Video productions|License migration redundant|Self-published work|April 2017 in Seattle|Photographs taken on 2017-04-02|University of Washington Seattle campus
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-home-theater-projection-and-film-editing-room-lo-2
+commons_title: File:Home theater projection and film editing room, Los Angeles California - house in probate 2026 06.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Home_theater_projection_and_film_editing_room,_Los_Angeles_California_-_house_in_probate_2026_06.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Home_theater_projection_and_film_editing_room%2C_Los_Angeles_California_-_house_in_probate_2026_06.jpg/1920px-Home_theater_projection_and_film_editing_room%2C_Los_Angeles_California_-_house_in_probate_2026_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a2/Home_theater_projection_and_film_editing_room%2C_Los_Angeles_California_-_house_in_probate_2026_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Jengod
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 5712x4284
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Home theater projection and film editing room, Los Angeles California - house in probate 2026
+categories: CC-Zero|Self-published work|Projection booth
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

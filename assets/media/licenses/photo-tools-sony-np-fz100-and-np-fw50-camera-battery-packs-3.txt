@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-sony-np-fz100-and-np-fw50-camera-battery-packs-3
+commons_title: File:Sony NP-FZ100 and NP-FW50 camera battery packs (34514012031).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sony_NP-FZ100_and_NP-FW50_camera_battery_packs_(34514012031).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Sony_NP-FZ100_and_NP-FW50_camera_battery_packs_%2834514012031%29.jpg/1920px-Sony_NP-FZ100_and_NP-FW50_camera_battery_packs_%2834514012031%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Sony_NP-FZ100_and_NP-FW50_camera_battery_packs_%2834514012031%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Tinh tế Photo
+credit: DSCF0239
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 5299x3533
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Sony NP-FW50 camera battery pack (left, smaller) and Sony NP-FZ100 camera battery pack (right, larger).
+categories: Taken with Fujifilm X-A3|CC-Zero|Sony ILCE-9|Flickr images reviewed by FlickreviewR|Sony batteries
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

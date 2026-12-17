@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-coach-house-control-room-53720408036
+commons_title: File:Coach House control room (53720408036).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Coach_House_control_room_(53720408036).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Coach_House_control_room_%2853720408036%29.jpg/1920px-Coach_House_control_room_%2853720408036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/00/Coach_House_control_room_%2853720408036%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Steve Knight from Halstead, United Kingdom
+credit: Coach House control room
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 5977x3697
+saved_dimensions: 1600x990
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: A tour of Rockfield Studios near Monmouth, Wales. So many great records have been recorded at Rockfield that it is difficult to know where to start - beginning with Dave Edmunds "Can you hear me knocking?" and "How Long" by Ace (featuring Paul Carrack on vocals, through Silver Machine by Hawkwind, two Rush albums (A Farewell to Kings and Hemispheres) right up to today with Royal Blood and Paulo Nutini. But perhaps the most famous artists and certainly the most iconic instruments in the studios are the pianos used by Chris Martin (Coldplay) to write "Yellow", Freddie Mercury to practice "Bohemian Rhapsody" (he did not like the action of the keyboard and hired in a Beckstein instead) and Oasis to record Wonderwall. Guided by Lisa & Amanda, two members of the KIngsley-Ward family who grew up 
+categories: TEAC|Focal|Studio monitors|Recording studio racks|Master recorders|Flickr images reviewed by FlickreviewR 2|500-Series racks|Files with coordinates missing SDC location of creation (51° N, 3° W)|Near field monitors|Files from Steve Knight Flickr stream|Control rooms of recording studios|TASCAM DAT recorders|Bantam (TT) patchbays|Auratone|Digital reverb|JBL studio monitors|Rockfield Studios (all fi
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

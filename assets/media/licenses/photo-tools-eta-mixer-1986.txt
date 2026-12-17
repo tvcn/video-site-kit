@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-eta-mixer-1986
+commons_title: File:ETA mixer 1986.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:ETA_mixer_1986.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/ETA_mixer_1986.jpg/1920px-ETA_mixer_1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/2a/ETA_mixer_1986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Liilia Moroz
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 4667x3503
+saved_dimensions: 1600x1201
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: ETA mixer. Made in Czechoslovakia, 1986
+categories: CC-Zero|Mixers|Self-published work|Products of Czechoslovakia|1986 productions|Mixers ETA 0042
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

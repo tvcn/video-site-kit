@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-rt-outside-broadcast-unit-december-2009-2
+commons_title: File:RTÉ Outside Broadcast Unit December 2009 2.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:RT%C3%89_Outside_Broadcast_Unit_December_2009_2.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/RT%C3%89_Outside_Broadcast_Unit_December_2009_2.jpg/1920px-RT%C3%89_Outside_Broadcast_Unit_December_2009_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e2/RT%C3%89_Outside_Broadcast_Unit_December_2009_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: William Murphy
+credit: originally posted to Flickr as RTE Outside Broadcast Unit - Covering The Fire At Guinness
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 5616x3744
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: RTÉ Outside Broadcast Unit - Covering a Fire At the Guinness Brewery
+categories: Taken with Canon EOS-1Ds Mark III|Outside broadcasting vans|Raidió Teilifís Éireann|Mercedes-Benz Sprinter (2000)|Republic of Ireland photographs taken on 2009-12-21|Flickr images uploaded by Flickr upload bot|Photographs by William Murphy|Mercedes-Benz Sprinter outside broadcasting vans|Guinness Brewery fire (December 2009)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

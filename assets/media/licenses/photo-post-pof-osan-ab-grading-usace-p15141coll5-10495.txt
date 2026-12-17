@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-pof-osan-ab-grading-usace-p15141coll5-10495
+commons_title: File:POF Osan AB grading - USACE-p15141coll5-10495.jpeg
+source_page_url: https://commons.wikimedia.org/wiki/File:POF_Osan_AB_grading_-_USACE-p15141coll5-10495.jpeg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/POF_Osan_AB_grading_-_USACE-p15141coll5-10495.jpeg/1920px-POF_Osan_AB_grading_-_USACE-p15141coll5-10495.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d9/POF_Osan_AB_grading_-_USACE-p15141coll5-10495.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Wikimedia Commons contributor
+credit: https://usace.contentdm.oclc.org/digital/collection/p15141coll5/id/10495
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 6650x4544
+saved_dimensions: 1600x1093
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: CD No. 11-82. Airfield Upgrade [probably Osan Air Base]. 802nd Eng. Bn. Built, FED Supervised Proj. Grade Clear Zone. Fifty percent.
+categories: Files with no machine-readable author|Uploaded with OpenRefine|PD US Army USACE|Images from USACE to check|Images from USACE, Photographs collection
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

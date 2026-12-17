@@ -4,53 +4,53 @@
   "files": {
     "main/index.html": {
       "snapshot": "generator/golden/main__index.html.html",
-      "bytes": 18007,
-      "sha256": "4a8b4d33ca72d9100feee3f0fb95ed5ab9bf2db9d45f32628130780f9b5be3d3"
+      "bytes": 19278,
+      "sha256": "1c13dd0d80fc61041892d54911c0093dcdabdf40713cff0f4a8ce4195fa5e002"
     },
     "story/index.html": {
       "snapshot": "generator/golden/story__index.html.html",
-      "bytes": 26350,
-      "sha256": "e3b235e0419d4eb980563d4d1d687e5f966ccc5210fc22f71e635f6b4b012e7f"
+      "bytes": 27697,
+      "sha256": "26db78e9d01390050cff7a54fcf4913a1479d53d9b07da7f328fdb897f4a5473"
     },
     "shoot/index.html": {
       "snapshot": "generator/golden/shoot__index.html.html",
-      "bytes": 25995,
-      "sha256": "983c169b70381c5c5b0fdd8a379de9e36edae9e6642ee5c6f0297c90be8c9517"
+      "bytes": 27575,
+      "sha256": "d39b5baf5468231a215f6951cb756d81c21c67c214f90bad41ae3c69190fa6de"
     },
     "post/index.html": {
       "snapshot": "generator/golden/post__index.html.html",
-      "bytes": 28430,
-      "sha256": "9fd2f646ab67aa2922aaa50eea44ca82013e9220efadcc7d291e92076674a3aa"
+      "bytes": 30201,
+      "sha256": "339f78d6693abf32bb73ff31d5cd049b2157eea3c0f5acf5acbb17d0d7c4296a"
     },
     "ai/index.html": {
       "snapshot": "generator/golden/ai__index.html.html",
-      "bytes": 17165,
-      "sha256": "7c6773869ebd6842c2ece0fb03cd4dadee99122dc873e97544cd230dd6d30fbb"
+      "bytes": 17651,
+      "sha256": "a11c813b4f43e7eebf62234afe10b8b8c803dc9fafa831a11bed9044eab95105"
     },
     "animation/index.html": {
       "snapshot": "generator/golden/animation__index.html.html",
-      "bytes": 25583,
-      "sha256": "515ea80a51013d4a7f03fea1a0492cdb6a7af41fa406e2edea6bcdd9953e11c1"
+      "bytes": 27477,
+      "sha256": "3f8c015ab61d744812d8a1f81b1c1c273d2f01d473ea659048f787ba7f61e9a5"
     },
     "formats/index.html": {
       "snapshot": "generator/golden/formats__index.html.html",
-      "bytes": 32796,
-      "sha256": "af8203c64261f4d082886d3ca90ad1c28490af46fbda385d49979fca8126c4c1"
+      "bytes": 34970,
+      "sha256": "5308ee04f3ec939d316a13137f57098eb114f14b6b3a43f824ca579fb84ea474"
     },
     "tools/index.html": {
       "snapshot": "generator/golden/tools__index.html.html",
-      "bytes": 47608,
-      "sha256": "235869b053a756a1080506b54a4b2f6ec3da3a0ddb5e275b3d89cd896b57f482"
+      "bytes": 50840,
+      "sha256": "6781037866773cf934fedf945f42f00c3b17c4b8b21d693c6e4d6f5b250e97bb"
     },
     "context/index.html": {
       "snapshot": "generator/golden/context__index.html.html",
-      "bytes": 29251,
-      "sha256": "8685320b408489f344bf800cd1cb6bdae7d39601592947a7d780afa0ecf77ce0"
+      "bytes": 30799,
+      "sha256": "a5b53e83b6e03d662bbc0a23e4d23c0a928ceb0aa7ce50dc2b2b6786ec380f1a"
     },
     "main/search/index.html": {
       "snapshot": "generator/golden/main__search__index.html.html",
-      "bytes": 21051,
-      "sha256": "bd167bdef48b59209ca9bd94e78b8642e8a5d864a8e049d7a45ca8933c0b890e"
+      "bytes": 21052,
+      "sha256": "ab8450be957fea5f7a2f323e1275b669728373c00d399cc37bc7fde015156ca7"
     },
     "main/404.html": {
       "snapshot": "generator/golden/main__404.html.html",
@@ -59,148 +59,148 @@
     },
     "main/glossary/index.html": {
       "snapshot": "generator/golden/main__glossary__index.html.html",
-      "bytes": 11672,
-      "sha256": "82cedb912348f3c545cc223d14959adc81b5372af218bacfcd48a0464eb8a450"
+      "bytes": 11673,
+      "sha256": "e3d8fd7c0236d28c1a5d429957e391d405c0750fcf46640e3eeee411cb95ef1b"
     },
     "main/image-credits/index.html": {
       "snapshot": "generator/golden/main__image-credits__index.html.html",
-      "bytes": 38639,
-      "sha256": "cad732d2446fb909a8233117a4f0e34f907dfbd3e052871ad031858df482a041"
+      "bytes": 38600,
+      "sha256": "e55826a8e4835c76125e2ffcc628d60412d50d7565c037b8e4aaf108deedd701"
     },
     "main/article/first-film/index.html": {
       "snapshot": "generator/golden/main__article__first-film__index.html.html",
-      "bytes": 27205,
-      "sha256": "9154392203ad57a642834065569a55753a05243f0d458bfa6067039202fa99e9"
+      "bytes": 29217,
+      "sha256": "cf299bbf90dd9a7acaf91be201ec2c0f06d77ba1d1e25cfdd1301b8b5d8622d2"
     },
     "main/en/article/first-film/index.html": {
       "snapshot": "generator/golden/main__en__article__first-film__index.html.html",
-      "bytes": 28917,
-      "sha256": "a5d9af7f10672444a03656518863a54bb649f9634ff48684dd26a9e6135aa3b7"
+      "bytes": 31036,
+      "sha256": "e43d0b39e703dbc2200f6eb3c79d2a24b4f4b1d622517aeee40486b0f1f24dbe"
     },
     "story/article/logline/index.html": {
       "snapshot": "generator/golden/story__article__logline__index.html.html",
-      "bytes": 24326,
-      "sha256": "6db401c1734bbbff28c1539a78d388b7206b7657544bba12b095b3c141c8993e"
+      "bytes": 27935,
+      "sha256": "231e3baf685b8b32fd1f442955136dc235349a29a0d91e5da39ffe69f76c5a9f"
     },
     "story/en/index.html": {
       "snapshot": "generator/golden/story__en__index.html.html",
-      "bytes": 26235,
-      "sha256": "96a4cfa139ce35e87ffdc83cd9a30b8c7d937acd873d816daa1c4efceeb7117c"
+      "bytes": 27573,
+      "sha256": "6b5a5b4ec53a58ced9344388e2947772d9537ec9cabb698b059e1706b21a1b99"
     },
     "main/about/index.html": {
       "snapshot": "generator/golden/main__about__index.html.html",
-      "bytes": 11030,
-      "sha256": "5636b6e5ce0f89911f7c881a1aea6e85554b314210e725ad00d921ac42c85a7e"
+      "bytes": 11031,
+      "sha256": "fa488cf14fa9214a9ab1536976f26b915996a7421082f4602211d955f8c0968d"
     },
     "main/recent/index.html": {
       "snapshot": "generator/golden/main__recent__index.html.html",
-      "bytes": 28193,
-      "sha256": "bfddd51bfa0e363a5f46d047451c8bb629c7a5b1326a3e776170791bb5e3a246"
+      "bytes": 27540,
+      "sha256": "0981c9dac3b15684b134340821f272d9ffd763d6e43607fd3f2da15df89110f2"
     },
     "main/en/search/index.html": {
       "snapshot": "generator/golden/main__en__search__index.html.html",
-      "bytes": 21151,
-      "sha256": "8168aab804a7048e959995e329898179dc5f91feab292178b1c5661e3575c4ff"
+      "bytes": 21152,
+      "sha256": "30c3a7a39570017a2bc23d340e2ded717191af459fdd08c0ddbd0d07b35997d3"
     },
     "main/en/index.html": {
       "snapshot": "generator/golden/main__en__index.html.html",
-      "bytes": 18772,
-      "sha256": "54ac87db5980d25a2f08cc5d37645a3817511dd9dfc76cc36ac424dbc5c1c662"
+      "bytes": 20068,
+      "sha256": "0224904fe4d374e1d6114aaf4b843e02f5f0e0eb7a65bf3b7a0134863ae14c7e"
     },
     "ai/en/index.html": {
       "snapshot": "generator/golden/ai__en__index.html.html",
-      "bytes": 14666,
-      "sha256": "d9b9736209b2d28a523618099b59ed227025593fa90c7aabd18e6ba098e74d87"
+      "bytes": 18345,
+      "sha256": "812f2ce3ae02dabc53e1df8157d839a16372418b5a9e3af18cefba6a5a50a2d3"
     },
     "ai/brand/index.html": {
       "snapshot": "generator/golden/ai__brand__index.html.html",
       "bytes": 21729,
-      "sha256": "eb7d257b8fd8d515a10e9e0c4e9e51e8b93e86f2c8aeaaa9d6814e8219315660"
+      "sha256": "934a7879cc51285f0c2a914345163ea692d6551b5268eaf9261bf371cdf7322b"
     },
     "ai/drama/index.html": {
       "snapshot": "generator/golden/ai__drama__index.html.html",
       "bytes": 21710,
-      "sha256": "cf6e3897da8eed94031b1f2c6beeaed211516fe875a8879779cd2f29a537cbb8"
+      "sha256": "c93650aab4803543e8c69ce9991941ff50261c2fca53239473b98bacb66402fb"
     },
     "story/article/article-scene-economy/index.html": {
       "snapshot": "generator/golden/story__article__article-scene-economy__index.html.html",
-      "bytes": 20992,
-      "sha256": "68173ea37cf005e13b55aa5d0ff13d43d03ceb5adaed7820f5346b2acb1bf600"
+      "bytes": 24439,
+      "sha256": "a5f82e421a22f829a4319e060f027f758e9ecd7ddef9df6a72d098c871143550"
     },
     "shoot/article/article-exposure-swap/index.html": {
       "snapshot": "generator/golden/shoot__article__article-exposure-swap__index.html.html",
-      "bytes": 23628,
-      "sha256": "651697c6411ff06bdc52e4dc034d70fe0fa150b7538423884acb342afabe7c0d"
+      "bytes": 23431,
+      "sha256": "cf83e53d3d5544125e41df8223d58cca21de174356a6e125d74f7184272bb414"
     },
     "post/article/case-doc-roughcut/index.html": {
       "snapshot": "generator/golden/post__article__case-doc-roughcut__index.html.html",
-      "bytes": 23929,
-      "sha256": "3eae05f2720bc8121e9308e925182b8bc14b6854f816991056d75b9e3f5809aa"
+      "bytes": 23728,
+      "sha256": "4c89e89a1fd93fefc438ab72e18dfcb4672426dc464d43e2914dcfb3046a3886"
     },
     "animation/article/2d-animation/index.html": {
       "snapshot": "generator/golden/animation__article__2d-animation__index.html.html",
-      "bytes": 31984,
-      "sha256": "eea41995daca1ae03e2b1f7da4926dbd14dfe029277c2c0323fe1076da51ad7e"
+      "bytes": 33162,
+      "sha256": "2c80618ef60dcb92ccf4aa1f4537c90aa5214ab4452d51759f8f56d210738f96"
     },
     "formats/article/case-sports-highlight/index.html": {
       "snapshot": "generator/golden/formats__article__case-sports-highlight__index.html.html",
-      "bytes": 24098,
-      "sha256": "f9e9cd04ec4cb31fda2c5eb44ec57cba7ee08414bbd883f43b25fb918d29d14f"
+      "bytes": 23891,
+      "sha256": "00f4deebd53eeec03995868f85f8cceb2db8c222b2737a1145fbc65e64193eda"
     },
     "formats/article/brand-film/index.html": {
       "snapshot": "generator/golden/formats__article__brand-film__index.html.html",
-      "bytes": 33345,
-      "sha256": "1f4e278ffcea22fa1f7929ccb998c01215f438f26b473256bf0d9efa6cdac035"
+      "bytes": 34700,
+      "sha256": "d327505f25ae835852f00be2474ce90a729ab10cc0e480e956a2c7daf211b69a"
     },
     "tools/article/aspect-calculator/index.html": {
       "snapshot": "generator/golden/tools__article__aspect-calculator__index.html.html",
-      "bytes": 32691,
-      "sha256": "9b30d9835aab15047fd0cfec29098e8fb9555efdbf53b3fadb1d7ef48d45ec4c"
+      "bytes": 32504,
+      "sha256": "0d3a35ed7ea8112782e4eadc60e0748005ac666b21a1fe37dd44b537ff33b39c"
     },
     "tools/article/subtitle-cps/index.html": {
       "snapshot": "generator/golden/tools__article__subtitle-cps__index.html.html",
-      "bytes": 30772,
-      "sha256": "74c496f6d09a454a3151f8c034717581da52d9ba0217463aca7be41fddf998b5"
+      "bytes": 30683,
+      "sha256": "cffc9824f141f74e48c827d02fab7dd2ab3256a0b8e8b3f76b794daa1c628f79"
     },
     "context/article/16mm/index.html": {
       "snapshot": "generator/golden/context__article__16mm__index.html.html",
-      "bytes": 28546,
-      "sha256": "75c6d0c1d33b10bdfc0120145f5a5623dfff80869d364c8d76410e86fe15d08b"
+      "bytes": 28377,
+      "sha256": "8821c9c818d63fef87943d25c17ad6e6f3e11d5ec0cfd2f89af6e56b9e619f5c"
     },
     "context/article/accessibility-caption/index.html": {
       "snapshot": "generator/golden/context__article__accessibility-caption__index.html.html",
-      "bytes": 27706,
-      "sha256": "b1ff28d3cb1f39b6125dae5bac6fe100e9e8e11e659f94d85cc355c97f762257"
+      "bytes": 27521,
+      "sha256": "7d2d57e380524c6f9e8b5466f9d0236ee65571ae96bc1d7929fe73b139675c51"
     },
     "main/paths/index.html": {
       "snapshot": "generator/golden/main__paths__index.html.html",
-      "bytes": 14789,
-      "sha256": "c08c815d468b2655ef3a48c35d95bda71c0b6de4a2b6904646a4b9b39e5bd995"
+      "bytes": 14790,
+      "sha256": "837c9f3c8e0df458ae35a4b537ca7d0f0a08d803439dc7b3f1c0079aa9a795e1"
     },
     "main/articles/index.html": {
       "snapshot": "generator/golden/main__articles__index.html.html",
-      "bytes": 36101,
-      "sha256": "0f20e378bf68946eea273d0baf8350a7205e9e5225427f5eaab9087a5781e1b9"
+      "bytes": 41092,
+      "sha256": "ef47fa0deb2b91d0467399e3156739de453730f24424f964c11f648d9e3abf2e"
     },
     "main/topics/index.html": {
       "snapshot": "generator/golden/main__topics__index.html.html",
-      "bytes": 12146,
-      "sha256": "cf78dc3ed7e0553612878e459b8f396aae93d6a58666b3830960224a1dd810aa"
+      "bytes": 12147,
+      "sha256": "744a8b04aa6e676259140c7681e066464977c8dc1cad2a05000335d6a606eaf9"
     },
     "main/en/paths/index.html": {
       "snapshot": "generator/golden/main__en__paths__index.html.html",
-      "bytes": 15421,
-      "sha256": "a48bde1a88fe8e7ba1bca054071d9ea6b27f3f2083316f733daccd33a941a258"
+      "bytes": 15422,
+      "sha256": "eed89cd522e88b8e06c4f329421a050ea99373086103e8774488b18f159f3d90"
     },
     "main/en/glossary/index.html": {
       "snapshot": "generator/golden/main__en__glossary__index.html.html",
-      "bytes": 11958,
-      "sha256": "2bbcfd18c805cc366f87d91e7e768872e5a108871106e676d541bf4afb16b91d"
+      "bytes": 11959,
+      "sha256": "75a4e57e171b9089aeb8eff4f21b665a95696973364de72a1f7550df1c0d81ee"
     },
     "main/en/about/index.html": {
       "snapshot": "generator/golden/main__en__about__index.html.html",
-      "bytes": 11350,
-      "sha256": "62563ca6300e015b6d1c049ca1869aeb1168cb09087af57171695f4c02905da1"
+      "bytes": 11351,
+      "sha256": "4f7fa6e9cd76035786ea4fd5b2e6b6f4fdbac69336a2e739b743c48226f15dcb"
     }
   }
 }

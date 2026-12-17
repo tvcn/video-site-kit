@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-uwe-karpa
+commons_title: File:Uwe Karpa.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:Uwe_Karpa.JPG
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Uwe_Karpa.JPG/1920px-Uwe_Karpa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/73/Uwe_Karpa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Eric Hordes
+credit: Own work (Original text: eigene Arbeit)
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 3648x2736
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Uwe Karpa im Synchronstudio
+categories: Uwe Karpa|Taken with Sony DSC-W170|PD-user|Dubbing studios|Portrait photographs of men|Crop for Wikidata|Files by User:Hordes
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-battery-point-lighthouse-crescent-city
+commons_title: File:Battery Point Lighthouse, Crescent City.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Battery_Point_Lighthouse,_Crescent_City.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Battery_Point_Lighthouse%2C_Crescent_City.jpg/1920px-Battery_Point_Lighthouse%2C_Crescent_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/6a/Battery_Point_Lighthouse%2C_Crescent_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Frank Schulenburg
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-17
+source_dimensions: 4592x3058
+saved_dimensions: 1600x1066
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Battery Point Light, Crescent City, California.
+categories: 2013 in California|Taken with Canon EOS 7D|Self-published work|Selection WikiCon 2013|National Register of Historic Places with known IDs|Images from Wiki Loves Monuments 2013|Images from Wiki Loves Monuments 2013 in the United States|WLM 2013 United States unreviewed|WLM US 2013 for Jury|Uploaded via Campaign:wlm-us|United States photographs taken on 2013-09-26|Battery Point Light
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

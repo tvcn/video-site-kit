@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-canon-hi8-pal-version-video-camera-recorder-uc2h
+commons_title: File:Canon Hi8 (PAL version) video camera recorder UC2Hi.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Canon_Hi8_(PAL_version)_video_camera_recorder_UC2Hi.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Canon_Hi8_%28PAL_version%29_video_camera_recorder_UC2Hi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Canon_Hi8_%28PAL_version%29_video_camera_recorder_UC2Hi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Nabukodinosaure
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 1920x1280
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Canon UC2Hi, Hi8 Video camera recorder (PAL) - European counterpart of Canon UCS3 (NTSC). According to [1], released in November 1992
+categories: Hi8|Canon camcorders|Self-published work|1992 productions
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

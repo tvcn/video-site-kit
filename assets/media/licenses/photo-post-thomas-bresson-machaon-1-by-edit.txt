@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-thomas-bresson-machaon-1-by-edit
+commons_title: File:Thomas Bresson - Machaon-1 (by) edit.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Thomas_Bresson_-_Machaon-1_(by)_edit.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Thomas_Bresson_-_Machaon-1_%28by%29_edit.jpg/1920px-Thomas_Bresson_-_Machaon-1_%28by%29_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f7/Thomas_Bresson_-_Machaon-1_%28by%29_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Thomas Bresson
+credit: Machaon sur du buddleia
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 3421x2541
+saved_dimensions: 1600x1188
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Old World Swallowtail on Buddleja davidii
+categories: Taken with Nikon Coolpix P5000|Featured pictures on Wikipedia, English|Commons featured desktop backgrounds|Photos by ComputerHotline|Flickr images reviewed by FlickreviewR|Files with coordinates missing SDC location of creation|Unidentified Buddleja|Files with Assessments template missing SDC Commons no value quality assessment|Papilio machaon on Buddleja flowers|Flickr images missing SDC Flickr 
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

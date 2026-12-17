@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-cyclops-digital-video-camera-image
+commons_title: File:Cyclops digital video camera image.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Cyclops_digital_video_camera_image.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Cyclops_digital_video_camera_image.jpg/1920px-Cyclops_digital_video_camera_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/9b/Cyclops_digital_video_camera_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Trammell Hudson
+credit: https://www.flickr.com/photos/osr/41312902825/
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 3136x2353
+saved_dimensions: 1600x1201
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: A photo of a 0.001 megapixel (1 kilopixel, 32x32) digital camera image displayed on an oscilloscope at VCF East 2018. Schematics for the cameram, built with a 1Kb RAM chip, were published in Popular Electronics 1975-02
+categories: Cromemco digital cameras|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

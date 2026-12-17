@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-standard-front-discharge-mixer-of-hollingshead-m
+commons_title: File:Standard Front Discharge Mixer of Hollingshead Mixer Company.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Standard_Front_Discharge_Mixer_of_Hollingshead_Mixer_Company.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Standard_Front_Discharge_Mixer_of_Hollingshead_Mixer_Company.jpg/1920px-Standard_Front_Discharge_Mixer_of_Hollingshead_Mixer_Company.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Standard_Front_Discharge_Mixer_of_Hollingshead_Mixer_Company.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Oleg Yunakov
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4567x3425
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Standard Front Discharge Mixer of Hollingshead Mixer Company
+categories: Self-published work|Cement mixer trucks in the United States|Cement mixer trucks (front discharge)|Files with coordinates missing SDC location of creation|Eight-wheeled trucks|Oshkosh S-series
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

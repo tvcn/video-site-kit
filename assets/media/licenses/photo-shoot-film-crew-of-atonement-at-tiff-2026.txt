@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-shoot-film-crew-of-atonement-at-tiff-2026
+commons_title: File:Film crew of "Atonement" at TIFF 2026.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Film_crew_of_%22Atonement%22_at_TIFF_2026.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Film_crew_of_%22Atonement%22_at_TIFF_2026.jpg/1920px-Film_crew_of_%22Atonement%22_at_TIFF_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/23/Film_crew_of_%22Atonement%22_at_TIFF_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: K6ka
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 6850x4567
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: From left to right: Chelsi Johnston, Jon Peter, Zak Engel, Ava Skolnik. At the screening of Atonement at the 2026 Toronto International Film Festival.
+categories: Personality rights warning|Creative Commons Attribution-Share Alike missing SDC copyright status|Self-published work|Creative Commons Attribution-Share Alike 4.0 missing SDC copyright license|Self-published work missing SDC copyright license|Files with coordinates missing SDC location of creation|Photographs taken by K6ka|Taken with Nikon Z 8|2026 Toronto International Film Festival|WikiPortraits 
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

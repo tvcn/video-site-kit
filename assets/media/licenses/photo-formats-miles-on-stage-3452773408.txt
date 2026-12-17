@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-miles-on-stage-3452773408
+commons_title: File:Miles on Stage (3452773408).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Miles_on_Stage_(3452773408).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Miles_on_Stage_%283452773408%29.jpg/1920px-Miles_on_Stage_%283452773408%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Miles_on_Stage_%283452773408%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Faisal Akram from Dhaka, Bangladesh
+credit: Miles on Stage
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 4272x2848
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Taken During GP Night 2009
+categories: Taken with Canon EOS 450D|Stage lighting|Flickr images reviewed by File Upload Bot (Magnus Manske)|Photographs by Faisal Akram|Concerts in Dhaka
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

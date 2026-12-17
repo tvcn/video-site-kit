@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-animation-storyboard-for-the-radio-adventures-of-dr-floyd
+commons_title: File:Storyboard for The Radio Adventures of Dr. Floyd.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg/1920px-Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d0/Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: https://www.flickr.com/photos/tmray02/
+credit: https://www.flickr.com/photos/tmray02/1440415101/
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 3300x2550
+saved_dimensions: 1600x1237
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: A storyboard for The Radio Adventures of Dr. Floyd episode #408 drawn by Tom Ray.
+categories: Storyboards|Files uploaded by Anna Frodesiak|Flickr images reviewed by FlickreviewR 2|Files from Tom Ray Flickr stream
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

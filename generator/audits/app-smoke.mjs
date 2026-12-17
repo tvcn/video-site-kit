@@ -129,9 +129,12 @@ try {
   if (server.listening) await new Promise((r) => server.close(r));
 }
 const badRoutes = routeResults.filter((r) => !r.h1 || r.notFound || r.overflow);
+const metrics = JSON.parse(fs.readFileSync(path.join(root, 'generator/audits/site-metrics.json'), 'utf8'));
+const expectedPairs = String(metrics.pairs);
+const expectedCatalog = metrics.pairs + metrics.ai_pages;
 const ok = errors.length === 0 && badRoutes.length === 0
-  && homeSnapshot.h1.length > 0 && /670/.test(homeSnapshot.stat || '')
-  && searchSnapshot.hasInput && searchSnapshot.catalogArts === 719 && searchSnapshot.catalogPaths === 20
+  && homeSnapshot.h1.length > 0 && homeSnapshot.stat.includes(expectedPairs)
+  && searchSnapshot.hasInput && searchSnapshot.catalogArts === expectedCatalog && searchSnapshot.catalogPaths === 20
   && searchSnapshot.hits > 0 && searchSnapshot.recoveryLinks >= 6 && searchSnapshot.recoveryChips >= 5
   && searchSnapshot.articleRedirect?.pathname?.includes('/article/path-career/')
   && axes.every((a) => !a.error && a.violations === 0)

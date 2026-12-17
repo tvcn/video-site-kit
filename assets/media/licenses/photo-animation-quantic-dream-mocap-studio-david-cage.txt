@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-animation-quantic-dream-mocap-studio-david-cage
+commons_title: File:Quantic Dream Mocap Studio - David Cage.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Quantic_Dream_Mocap_Studio_-_David_Cage.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Quantic_Dream_Mocap_Studio_-_David_Cage.jpg/1920px-Quantic_Dream_Mocap_Studio_-_David_Cage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a4/Quantic_Dream_Mocap_Studio_-_David_Cage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: FR
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 3699x2482
+saved_dimensions: 1600x1073
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: David Cage giving a speech in Quantic Dream's mocap studio (2017)
+categories: Motion capture|David Cage|Quantic Dream|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

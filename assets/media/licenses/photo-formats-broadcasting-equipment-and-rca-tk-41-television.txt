@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-broadcasting-equipment-and-rca-tk-41-television
+commons_title: File:Broadcasting equipment and RCA TK-41 television camera at the Early Television Museum June 2022.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Broadcasting_equipment_and_RCA_TK-41_television_camera_at_the_Early_Television_Museum_June_2022.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Broadcasting_equipment_and_RCA_TK-41_television_camera_at_the_Early_Television_Museum_June_2022.jpg/1920px-Broadcasting_equipment_and_RCA_TK-41_television_camera_at_the_Early_Television_Museum_June_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/02/Broadcasting_equipment_and_RCA_TK-41_television_camera_at_the_Early_Television_Museum_June_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: DogsRNice
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 6000x4000
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Broadcasting equipment and television camera
+categories: Taken with Canon EOS 2000D|Television cameras|Early Television Museum|Self-published work|Files with coordinates missing SDC location of creation|Photographs by User:DogsRNice
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

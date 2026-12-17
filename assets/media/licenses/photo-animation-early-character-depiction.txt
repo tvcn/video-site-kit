@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-animation-early-character-depiction
+commons_title: File:Early Character Depiction.png
+source_page_url: https://commons.wikimedia.org/wiki/File:Early_Character_Depiction.png
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Early_Character_Depiction.png/1920px-Early_Character_Depiction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/45/Early_Character_Depiction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: W017
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 7000x3000
+saved_dimensions: 1600x686
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Checkaria Early Character design [copyright CavernProd ] 2025
+categories: Self-published work|All media needing categories as of 2026|Media needing categories as of 23 March 2026
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

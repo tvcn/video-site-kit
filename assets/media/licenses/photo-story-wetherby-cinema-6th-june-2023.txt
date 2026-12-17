@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-wetherby-cinema-6th-june-2023
+commons_title: File:Wetherby Cinema (6th June 2023).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Wetherby_Cinema_(6th_June_2023).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Wetherby_Cinema_%286th_June_2023%29.jpg/1920px-Wetherby_Cinema_%286th_June_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/ed/Wetherby_Cinema_%286th_June_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Mtaylor848
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 3840x2304
+saved_dimensions: 1600x960
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Wetherby Cinema
+categories: Wetherby's Cinema|Self-published work|Cinemas in the United Kingdom photographed in 2023|Files with coordinates missing SDC location of creation (53° N, 2° W)|England photographs taken on 2016-06-06|June 2023 in the City of Leeds|2023 in Wetherby|Taken with Unihertz Titan Slim
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

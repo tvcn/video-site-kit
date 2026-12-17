@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-16T16:00:23.572Z",
+  "audited_at": "2026-12-17T03:42:51.754Z",
   "mode": "mobile-local-static",
   "ok": true,
   "summary": {
@@ -12,111 +12,111 @@
   "rows": [
     {
       "site": "main",
-      "url": "http://127.0.0.1:63264/",
+      "url": "http://127.0.0.1:53498/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1353,
+      "lcp_ms": 1430,
       "cls": 0,
-      "tbt_ms": 0,
-      "speed_index_ms": 1353
+      "tbt_ms": 19,
+      "speed_index_ms": 905
     },
     {
       "site": "story",
-      "url": "http://127.0.0.1:56710/",
+      "url": "http://127.0.0.1:63454/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1353,
+      "lcp_ms": 1279,
       "cls": 0,
-      "tbt_ms": 0,
-      "speed_index_ms": 1353
+      "tbt_ms": 28,
+      "speed_index_ms": 904
     },
     {
       "site": "shoot",
-      "url": "http://127.0.0.1:55970/",
+      "url": "http://127.0.0.1:55443/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1353,
+      "lcp_ms": 1428,
       "cls": 0,
-      "tbt_ms": 18,
-      "speed_index_ms": 1353
+      "tbt_ms": 0,
+      "speed_index_ms": 903
     },
     {
       "site": "post",
-      "url": "http://127.0.0.1:62537/",
+      "url": "http://127.0.0.1:64592/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1353,
+      "lcp_ms": 1580,
       "cls": 0,
-      "tbt_ms": 11,
-      "speed_index_ms": 1353
+      "tbt_ms": 0,
+      "speed_index_ms": 905
     },
     {
       "site": "animation",
-      "url": "http://127.0.0.1:54623/",
+      "url": "http://127.0.0.1:61175/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1353,
+      "lcp_ms": 1430,
       "cls": 0,
-      "tbt_ms": 0,
-      "speed_index_ms": 1353
+      "tbt_ms": 25,
+      "speed_index_ms": 905
     },
     {
       "site": "formats",
-      "url": "http://127.0.0.1:64014/",
+      "url": "http://127.0.0.1:65039/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1502,
+      "lcp_ms": 1429,
       "cls": 0,
       "tbt_ms": 0,
-      "speed_index_ms": 1502
+      "speed_index_ms": 904
     },
     {
       "site": "tools",
-      "url": "http://127.0.0.1:61333/",
+      "url": "http://127.0.0.1:57609/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1503,
+      "lcp_ms": 1432,
       "cls": 0,
-      "tbt_ms": 0,
-      "speed_index_ms": 1503
+      "tbt_ms": 46,
+      "speed_index_ms": 1057
     },
     {
       "site": "context",
-      "url": "http://127.0.0.1:63503/",
+      "url": "http://127.0.0.1:53339/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1352,
+      "lcp_ms": 1579,
       "cls": 0,
-      "tbt_ms": 20,
-      "speed_index_ms": 1352
+      "tbt_ms": 38,
+      "speed_index_ms": 904
     },
     {
       "site": "ai",
-      "url": "http://127.0.0.1:60608/",
+      "url": "http://127.0.0.1:60417/",
       "performance": 100,
       "accessibility": 100,
       "best_practices": 100,
       "seo": 100,
-      "lcp_ms": 1203,
+      "lcp_ms": 1055,
       "cls": 0,
       "tbt_ms": 0,
-      "speed_index_ms": 1203
+      "speed_index_ms": 1054
     }
   ]
 }

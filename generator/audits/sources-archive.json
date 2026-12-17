@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "total": 133,
-  "archived": 105,
+  "archived": 115,
   "rows": [
     {
       "id": "S01",
@@ -20,9 +20,9 @@
     {
       "id": "S03",
       "url": "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
-      "archive_url": "",
-      "timestamp": "",
-      "status": "no-snapshot"
+      "archive_url": "https://web.archive.org/web/20261210213129/http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
+      "timestamp": "20261210213129",
+      "status": "available"
     },
     {
       "id": "S04",
@@ -190,7 +190,11 @@
       "url": "https://partnerhelp.netflixstudios.com/",
       "archive_url": "",
       "timestamp": "",
-      "status": "no-snapshot"
+      "status": "no-snapshot",
+      "reviewed_at": "2026-12-17",
+      "review_http": 200,
+      "review_status": "live",
+      "review_note": "Wayback 无可用快照（2026-12-17 查询）；2026-12-17 由 AI 单独核验官方页面可访问（HTTP 200）。"
     },
     {
       "id": "S29",
@@ -218,7 +222,11 @@
       "url": "https://pro.sony/ue_US/support",
       "archive_url": "",
       "timestamp": "",
-      "status": "no-snapshot"
+      "status": "no-snapshot",
+      "reviewed_at": "2026-12-17",
+      "review_http": 403,
+      "review_status": "live",
+      "review_note": "Wayback 无可用快照（2026-12-17 查询）；2026-12-17 由 AI 单独核验官方页面可访问（HTTP 403）。403 为站点反爬拦截，非死链。"
     },
     {
       "id": "S33",
@@ -244,9 +252,9 @@
     {
       "id": "S36",
       "url": "https://www.nrta.gov.cn/",
-      "archive_url": "",
-      "timestamp": "",
-      "status": "no-snapshot"
+      "archive_url": "https://web.archive.org/web/20261215004649/https://www.nrta.gov.cn/",
+      "timestamp": "20261215004649",
+      "status": "available"
     },
     {
       "id": "S38",
@@ -265,16 +273,16 @@
     {
       "id": "S41",
       "url": "https://www.wga.org/",
-      "archive_url": "",
-      "timestamp": "",
-      "status": "no-snapshot"
+      "archive_url": "https://web.archive.org/web/20261214203700/https://www.wga.org/",
+      "timestamp": "20261214203700",
+      "status": "available"
     },
     {
       "id": "S42",
       "url": "https://www.khanacademy.org/partner-content/pixar",
-      "archive_url": "",
-      "timestamp": "",
-      "status": "no-snapshot"
+      "archive_url": "https://web.archive.org/web/20261128075811/https://www.khanacademy.org/partner-content/pixar",
+      "timestamp": "20261128075811",
+      "status": "available"
     },
     {
       "id": "S43",
@@ -316,7 +324,11 @@
       "url": "https://pro.sony/ue_US/products/handheld-camcorders/ilme-fx6v",
       "archive_url": "",
       "timestamp": "",
-      "status": "no-snapshot"
+      "status": "no-snapshot",
+      "reviewed_at": "2026-12-17",
+      "review_http": 403,
+      "review_status": "live",
+      "review_note": "Wayback 无可用快照（2026-12-17 查询）；2026-12-17 由 AI 单独核验官方页面可访问（HTTP 403）。403 为站点反爬拦截，非死链。"
     },
     {
       "id": "S57",
@@ -363,9 +375,9 @@
     {
       "id": "S63",
       "url": "https://docs.toonboom.com/",
-      "archive_url": "",
-      "timestamp": "",
-      "status": "no-snapshot"
+      "archive_url": "https://web.archive.org/web/20260916125010/https://docs.toonboom.com/",
+      "timestamp": "20260916125010",
+      "status": "available"
     },
     {
       "id": "S65",
@@ -414,14 +426,18 @@
       "url": "https://www.manhattantheatreclub.com/learning/theatrelink-2025/",
       "archive_url": "",
       "timestamp": "",
-      "status": "no-snapshot"
+      "status": "no-snapshot",
+      "reviewed_at": "2026-12-17",
+      "review_http": 200,
+      "review_status": "live",
+      "review_note": "Wayback 无可用快照（2026-12-17 查询）；2026-12-17 由 AI 单独核验官方页面可访问（HTTP 200）。"
     },
     {
       "id": "S85",
       "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
-      "archive_url": "",
-      "timestamp": "",
-      "status": "no-snapshot"
+      "archive_url": "https://web.archive.org/web/20261213222428/https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "timestamp": "20261213222428",
+      "status": "available"
     },
     {
       "id": "S73",
@@ -433,9 +449,9 @@
     {
       "id": "S74",
       "url": "https://www.wipo.int/treaties/en/ip/berne/",
-      "archive_url": "",
-      "timestamp": "",
-      "status": "no-snapshot"
+      "archive_url": "https://web.archive.org/web/20261105232529/https://www.wipo.int/treaties/en/ip/berne/",
+      "timestamp": "20261105232529",
+      "status": "available"
     },
     {
       "id": "S75",
@@ -447,9 +463,9 @@
     {
       "id": "S76",
       "url": "https://creativecommons.org/faq/",
-      "archive_url": "",
-      "timestamp": "",
-      "status": "no-snapshot"
+      "archive_url": "https://web.archive.org/web/20261215052444/https://creativecommons.org/faq/",
+      "timestamp": "20261215052444",
+      "status": "available"
     },
     {
       "id": "S78",
@@ -496,16 +512,20 @@
     {
       "id": "S91",
       "url": "https://www.tiktok.com/business/en/creative-codes",
-      "archive_url": "",
-      "timestamp": "",
-      "status": "no-snapshot"
+      "archive_url": "https://web.archive.org/web/20240714232150/https://www.tiktok.com/business/en/creative-codes",
+      "timestamp": "20240714232150",
+      "status": "available"
     },
     {
       "id": "S92",
       "url": "https://vimeo.com/handbook",
       "archive_url": "",
       "timestamp": "",
-      "status": "no-snapshot"
+      "status": "no-snapshot",
+      "reviewed_at": "2026-12-17",
+      "review_http": 200,
+      "review_status": "live",
+      "review_note": "Wayback 无可用快照（2026-12-17 查询）；2026-12-17 由 AI 单独核验官方页面可访问（HTTP 200）。"
     },
     {
       "id": "S93",
@@ -622,9 +642,9 @@
     {
       "id": "S109",
       "url": "https://tech.ebu.ch/publications/r128",
-      "archive_url": "",
-      "timestamp": "",
-      "status": "no-snapshot"
+      "archive_url": "https://web.archive.org/web/20261212151845/https://tech.ebu.ch/publications/r128",
+      "timestamp": "20261212151845",
+      "status": "available"
     },
     {
       "id": "S110",
@@ -673,7 +693,11 @@
       "url": "https://www.easa.europa.eu/en/domains/drones-air-mobility",
       "archive_url": "",
       "timestamp": "",
-      "status": "lookup-failed"
+      "status": "lookup-failed",
+      "reviewed_at": "2026-12-17",
+      "review_http": 200,
+      "review_status": "live",
+      "review_note": "Wayback 无可用快照（2026-12-17 查询）；2026-12-17 由 AI 单独核验官方页面可访问（HTTP 200）。"
     },
     {
       "id": "S117",
@@ -687,7 +711,11 @@
       "url": "https://www.fcc.gov/wireless-microphones",
       "archive_url": "",
       "timestamp": "",
-      "status": "lookup-failed"
+      "status": "lookup-failed",
+      "reviewed_at": "2026-12-17",
+      "review_http": 403,
+      "review_status": "live",
+      "review_note": "Wayback 无可用快照（2026-12-17 查询）；2026-12-17 由 AI 单独核验官方页面可访问（HTTP 403）。403 为站点反爬拦截，非死链。"
     },
     {
       "id": "S119",
@@ -806,7 +834,11 @@
       "url": "https://www.panasonic.com/global/consumer/lumix/support.html",
       "archive_url": "",
       "timestamp": "",
-      "status": "lookup-failed"
+      "status": "lookup-failed",
+      "reviewed_at": "2026-12-17",
+      "review_http": 403,
+      "review_status": "live",
+      "review_note": "Wayback 无可用快照（2026-12-17 查询）；2026-12-17 由 AI 单独核验官方页面可访问（HTTP 403）。403 为站点反爬拦截，非死链。"
     },
     {
       "id": "S136",
@@ -934,5 +966,6 @@
       "timestamp": "20261202081938",
       "status": "available"
     }
-  ]
+  ],
+  "manually_reviewed": 8
 }

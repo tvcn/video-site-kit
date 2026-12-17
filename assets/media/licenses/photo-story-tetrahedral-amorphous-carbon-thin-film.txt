@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-tetrahedral-amorphous-carbon-thin-film
+commons_title: File:Tetrahedral amorphous carbon thin film.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Tetrahedral_amorphous_carbon_thin_film.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/0/0e/Tetrahedral_amorphous_carbon_thin_film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/0e/Tetrahedral_amorphous_carbon_thin_film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Daniel Schwen
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-17
+source_dimensions: 1600x1309
+saved_dimensions: 1600x1309
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Tetrahedral amorphous carbon thin film grown by ion beam deposition at University of Goettingen, Germany. The two colors result from interference at the 80nm (blue) and 40nm (tan) region. The trench was caused by a wire across the substrate to facilitate the thickness measurement. The light aura around the carbon film is the result of a 1keV Argon ion sputter cleaning treatment prior to deposition.
+categories: GFDL|Taken with Canon EOS 5D|CC-BY-SA-2.5,2.0,1.0|Wafers|License migration redundant|Diamond-like carbon|Self-published work|Files by User:Dschwen|Thin-film objects
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

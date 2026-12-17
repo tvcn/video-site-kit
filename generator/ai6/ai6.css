@@ -219,7 +219,7 @@
 .ai6-evidence-kicker { display: block; color: var(--muted); font: 600 9px/1.45 var(--mono, monospace); letter-spacing: .04em; text-transform: uppercase; }
 .ai6-evidence-card figcaption strong { display: block; margin-top: 3px; font-size: 13px; line-height: 1.4; }
 .ai6-evidence-card figcaption p { margin: 4px 0 6px; font-size: 11px; line-height: 1.62; color: var(--ink); }
-.ai6-evidence-card figcaption > a { font-size: 10px; color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
+.ai6-evidence-card figcaption > a { font-size: 10px; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
 .ai6-evidence-card figcaption > a:hover { border-bottom-color: var(--accent); }
 @media (max-width: 640px) { .ai6-evidence-grid { grid-template-columns: 1fr; } }
 
@@ -267,4 +267,7 @@
 .static-page .ai6-home .article-hero{max-width:none}
 .static-page .ai6-home .article-hero h1{font-size:clamp(30px,4.8vw,48px);line-height:1.04}
 @media (max-width:560px){.static-page .ai6-home .article-hero h1{font-size:30px}}
+.static-page .ai6-home .ai6-hero-figure{margin:22px 0 0;max-width:1100px}
+.static-page .ai6-home .ai6-hero-figure img{display:block;width:100%;height:auto;border:1px solid #2e443d;border-radius:14px;background:#0d1513}
+.static-page .ai6-home .ai6-hero-figure figcaption{margin-top:8px;font-size:13px;line-height:1.55;color:var(--muted,#5b6b66)}
 

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-editing-of-you-only-die-twice-summer-2017
+commons_title: File:Editing of You Only Die Twice – Summer 2017.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Editing_of_You_Only_Die_Twice_%E2%80%93_Summer_2017.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Editing_of_You_Only_Die_Twice_%E2%80%93_Summer_2017.jpg/1920px-Editing_of_You_Only_Die_Twice_%E2%80%93_Summer_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/1c/Editing_of_You_Only_Die_Twice_%E2%80%93_Summer_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Fschoepf
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4128x2322
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Yaniv Rize Sheffy und David Deri beim Schnitt des Films "Der Mann, der zweimal starb"
+categories: You Only Die Twice|Film editing|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

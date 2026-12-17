@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-17T01:16:49.763Z",
+  "generated_at": "2026-12-17T03:36:09.508Z",
   "content": {
-    "pairs": 670,
-    "documents": 1340,
-    "deep_pairs": 450
+    "pairs": 702,
+    "documents": 1404,
+    "deep_pairs": 702
   },
   "metrics": {
-    "content.pairs": 670,
-    "content.documents": 1340,
-    "content.deep_pairs": 450,
-    "media.registry_assets": 2030,
-    "media.diagrams": 1367,
+    "content.pairs": 702,
+    "content.documents": 1404,
+    "content.deep_pairs": 702,
+    "media.registry_assets": 2765,
+    "media.diagrams": 1652,
     "media.ai_illustrations": 12,
-    "media.real_photos": 651,
+    "media.real_photos": 1101,
     "media.unregistered_rendered": 0,
     "media.errors": 0,
-    "editorial.pairs": 670,
-    "editorial.average_score": 23.63,
-    "editorial.pass_ge_22": 670,
-    "editorial.perfect_24": 430,
-    "depth.files_checked": 1144,
-    "depth.passed_all_six": 1144,
+    "editorial.pairs": 702,
+    "editorial.average_score": 23.65,
+    "editorial.pass_ge_22": 702,
+    "editorial.perfect_24": 465,
+    "depth.files_checked": 1196,
+    "depth.passed_all_six": 1196,
     "depth.coverage_numeric_chain": 100,
     "depth.coverage_decision_table": 100,
     "depth.coverage_failure_fixes": 100,
     "depth.coverage_acceptance": 100,
     "depth.coverage_figure": 100,
     "depth.coverage_template": 100,
-    "build.files": 12862,
-    "build.bytes": 229192426,
-    "build.duration_seconds": 350.7,
-    "perf.html_max_bytes": 50646,
-    "perf.css_gzip_max_bytes": 16266,
+    "build.files": 10195,
+    "build.bytes": 154864347,
+    "build.duration_seconds": 43.3,
+    "perf.html_max_bytes": 50844,
+    "perf.css_gzip_max_bytes": 16435,
     "a11y.error_count": 0,
     "schema.errors": 0,
     "seo.issues": 0,
@@ -76,7 +76,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "files": 1340,
+        "files": 1404,
         "errors": 0,
         "self_test": {
           "ran": false,
@@ -91,14 +91,14 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "registry_assets": 2030,
+        "registry_assets": 2765,
         "unregistered_rendered_images": 0,
         "errors": 0,
-        "warnings": 454,
+        "warnings": 455,
         "kind_counts": {
           "ai-illustration": 12,
-          "original-diagram": 1367,
-          "stock-photo": 651
+          "original-diagram": 1652,
+          "stock-photo": 1101
         }
       },
       "detail": ""
@@ -109,11 +109,11 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pairs": 670,
-        "average_score": 23.63,
-        "pass_ge_22": 670,
+        "pairs": 702,
+        "average_score": 23.65,
+        "pass_ge_22": 702,
         "pass_rate": 1,
-        "perfect_24": 430,
+        "perfect_24": 465,
         "below_target": 0
       },
       "detail": "W4-2 target: 100% of pairs >= 22/24; status warn until remediation completes"
@@ -125,7 +125,7 @@
       "ok": true,
       "metrics": {
         "terms": 220,
-        "en_pages_checked": 670,
+        "en_pages_checked": 702,
         "en_pages_with_cjk": 0,
         "en_pages_with_fullwidth": 0,
         "guide_links_valid": 203,
@@ -140,8 +140,8 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "files_checked": 1144,
-        "passed_all_six": 1144,
+        "files_checked": 1196,
+        "passed_all_six": 1196,
         "passed_all_pct": 100,
         "coverage_pct": {
           "numeric_chain": 100,
@@ -160,11 +160,11 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "html_max_bytes": 50646,
+        "html_max_bytes": 50844,
         "css_sites": {
           "ai": {
-            "bytes": 72358,
-            "gzip": 16266,
+            "bytes": 72999,
+            "gzip": 16435,
             "files": [
               "ai/assets/ai6.css",
               "ai/assets/app-shell.css",
@@ -174,8 +174,8 @@
             ]
           },
           "animation": {
-            "bytes": 50422,
-            "gzip": 10586,
+            "bytes": 50723,
+            "gzip": 10675,
             "files": [
               "animation/assets/article.css",
               "animation/assets/reading.css",
@@ -183,8 +183,8 @@
             ]
           },
           "context": {
-            "bytes": 50422,
-            "gzip": 10586,
+            "bytes": 50723,
+            "gzip": 10675,
             "files": [
               "context/assets/article.css",
               "context/assets/reading.css",
@@ -192,8 +192,8 @@
             ]
           },
           "formats": {
-            "bytes": 50460,
-            "gzip": 10601,
+            "bytes": 50761,
+            "gzip": 10690,
             "files": [
               "formats/assets/article.css",
               "formats/assets/reading.css",
@@ -201,8 +201,8 @@
             ]
           },
           "main": {
-            "bytes": 61885,
-            "gzip": 13414,
+            "bytes": 62186,
+            "gzip": 13474,
             "files": [
               "main/assets/app-shell.css",
               "main/assets/article.css",
@@ -211,8 +211,8 @@
             ]
           },
           "post": {
-            "bytes": 50181,
-            "gzip": 10518,
+            "bytes": 50482,
+            "gzip": 10607,
             "files": [
               "post/assets/article.css",
               "post/assets/reading.css",
@@ -220,8 +220,8 @@
             ]
           },
           "shoot": {
-            "bytes": 50434,
-            "gzip": 10599,
+            "bytes": 50735,
+            "gzip": 10688,
             "files": [
               "shoot/assets/article.css",
               "shoot/assets/reading.css",
@@ -229,8 +229,8 @@
             ]
           },
           "story": {
-            "bytes": 50757,
-            "gzip": 10622,
+            "bytes": 51058,
+            "gzip": 10712,
             "files": [
               "story/assets/article.css",
               "story/assets/reading.css",
@@ -238,8 +238,8 @@
             ]
           },
           "tools": {
-            "bytes": 50785,
-            "gzip": 10665,
+            "bytes": 51086,
+            "gzip": 10726,
             "files": [
               "tools/assets/article.css",
               "tools/assets/reading.css",
@@ -248,7 +248,7 @@
           }
         },
         "violations": 0,
-        "app_shell_bytes": 15639,
+        "app_shell_bytes": 16144,
         "sample_violations": []
       },
       "detail": ""
@@ -259,7 +259,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages_checked": 1690,
+        "pages_checked": 1764,
         "error_count": 0
       },
       "detail": ""
@@ -281,7 +281,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages": 1507,
+        "pages": 1581,
         "issues": 0
       },
       "detail": ""
@@ -292,9 +292,9 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "pages": 1674,
-        "blocks": 1674,
-        "image_objects": 1340,
+        "pages": 1748,
+        "blocks": 1748,
+        "image_objects": 1404,
         "errors": 0
       },
       "detail": ""
@@ -305,7 +305,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "redirect_pages": 1132,
+        "redirect_pages": 1164,
         "old_ai_pages": 168,
         "errors": 0
       },
@@ -331,8 +331,8 @@
       "ok": true,
       "metrics": {
         "rows": 133,
-        "archived": 105,
-        "no_snapshot": 28,
+        "archived": 115,
+        "no_snapshot": 10,
         "cited_sources": 80,
         "pages_with_visible_archive_note": 244
       },
@@ -344,8 +344,8 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "stock_photo_assets": 651,
-        "rendered_stock_photo_figures": 1202,
+        "stock_photo_assets": 1101,
+        "rendered_stock_photo_figures": 2166,
         "issues": 0
       },
       "detail": ""
@@ -382,7 +382,7 @@
         "total": 133,
         "reachable": 109,
         "failed": 24,
-        "generated_at": "2026-12-16T15:50:01+00:00"
+        "generated_at": "2026-12-17T03:24:04+00:00"
       },
       "detail": "外链健康受 403/429/超时/失效影响，明细见 external-link-audit.json"
     }

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-jean-marie-le-pen-6661137251
+commons_title: File:Jean-Marie Le Pen (6661137251).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Jean-Marie_Le_Pen_(6661137251).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Jean-Marie_Le_Pen_%286661137251%29.jpg/1920px-Jean-Marie_Le_Pen_%286661137251%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/df/Jean-Marie_Le_Pen_%286661137251%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Mathias Destal from Paris, France
+credit: Jean-Marie Le Pen
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 4372x2914
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Pluie de micros.
+categories: Boom operators (media)|Marine Le Pen in French presidential election (2012)|January 2012 in Paris|Jean-Marie Le Pen in 2012|Flickr images reviewed by FlickreviewR 2|Commemoration of Jeanne d'Arc, 2012-01-07
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

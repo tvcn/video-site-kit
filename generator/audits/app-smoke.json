@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T01:17:39.059Z",
+  "checked_at": "2026-12-17T03:41:44.773Z",
   "ok": true,
   "errors": [],
   "routes_tested": 40,
@@ -9,10 +9,10 @@
     "notFound": false,
     "docTitle": "TVCN · 影像制作知识库",
     "overflow": false,
-    "stat": "20路径 8专业分站 670双语文章 19片型"
+    "stat": "20路径 8专业分站 702双语文章 19片型"
   },
   "search": {
-    "catalogArts": 719,
+    "catalogArts": 773,
     "catalogPaths": 20,
     "hasInput": true,
     "hits": 15,
@@ -44,10 +44,10 @@
     "supported": true,
     "ready": true,
     "active": true,
-    "controlled": true,
+    "controlled": false,
     "controlledAfterReload": true,
     "cacheNames": [
-      "tvcn-shell-main-aba7a4c58cfd"
+      "tvcn-shell-main-e6e2d923de07"
     ],
     "offlineBodyText": "跳到正文 TVCN 当前处于离线状态 页面没有连上网络。TVCN 只缓存你最近访问过的页面与静态资源，不会假装整站都可以离线使用。 返回首页 · 打开交互版 Offline. TVCN caches only pages and asset",
     "offlineTitle": "离线 · TVCN",

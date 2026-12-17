@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-photographer-with-camera-and-tripod-51832409816
+commons_title: File:Photographer with Camera and Tripod (51832409816).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Photographer_with_Camera_and_Tripod_(51832409816).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg/1920px-Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/78/Photographer_with_Camera_and_Tripod_%2851832409816%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: ShenandoahNPS
+credit: Photographer with Camera and Tripod
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 5472x3648
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Photographer with Camera and Tripod
+categories: PD US NPS|United States photographs taken on 2014-09-17|Flickr images reviewed by FlickreviewR 2|People photographing in the United States|U.S. National Park Service Flickr files uploaded by OptimusPrimeBot|Files from Shenandoah NPS Flickr stream|Flickr images missing SDC published in
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

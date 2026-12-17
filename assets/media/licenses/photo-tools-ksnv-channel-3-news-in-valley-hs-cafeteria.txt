@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-ksnv-channel-3-news-in-valley-hs-cafeteria
+commons_title: File:KSNV Channel 3 News in Valley HS Cafeteria.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:KSNV_Channel_3_News_in_Valley_HS_Cafeteria.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/KSNV_Channel_3_News_in_Valley_HS_Cafeteria.jpg/1920px-KSNV_Channel_3_News_in_Valley_HS_Cafeteria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d8/KSNV_Channel_3_News_in_Valley_HS_Cafeteria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Noah Wulf
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-17
+source_dimensions: 4656x3492
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Cameras and camera men of KSNV Channel 3 News in the cafeteria of Valley High School.
+categories: Tripods (photography)|Movie cameras|Self-published work|Schools in Las Vegas|United States photographs taken on 2022-03-07|Camera operators in the United States|March 2022 in Winchester, Nevada
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

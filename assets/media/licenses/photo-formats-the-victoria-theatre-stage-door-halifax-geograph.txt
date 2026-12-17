@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-the-victoria-theatre-stage-door-halifax-geograph
+commons_title: File:The Victoria Theatre stage door, Halifax (geograph 6402810).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:The_Victoria_Theatre_stage_door,_Halifax_(geograph_6402810).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/The_Victoria_Theatre_stage_door%2C_Halifax_%28geograph_6402810%29.jpg/1920px-The_Victoria_Theatre_stage_door%2C_Halifax_%28geograph_6402810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f1/The_Victoria_Theatre_stage_door%2C_Halifax_%28geograph_6402810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Peter Evans
+credit: From geograph.org.uk
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 4032x3024
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: The Victoria Theatre stage door, Halifax
+categories: Victoria Theatre, Halifax|Images from Geograph Britain and Ireland|Information field template with formatting|United Kingdom photographs taken on 2020-03-01|Images by Peter Evans|Stage doors in England|Doors in Halifax, West Yorkshire|2020 in Halifax, West Yorkshire|March 2020 in the Metropolitan Borough of Calderdale
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

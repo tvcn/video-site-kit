@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-studio-a-broadcast-area-4039602492
+commons_title: File:Studio A broadcast area (4039602492).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Studio_A_broadcast_area_(4039602492).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Studio_A_broadcast_area_%284039602492%29.jpg/1920px-Studio_A_broadcast_area_%284039602492%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/2e/Studio_A_broadcast_area_%284039602492%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Atomic Taco from Seattle, WA, USA
+credit: Studio A broadcast area
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 4272x2848
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: This is similar to what you'd see looking in from the hallway, but your perspective would be a little bit to the left. Check out all of the photos!
+categories: KNHC-FM|2009 in Seattle|2009 in radio|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|October 2009 in Seattle|Microphones in 2009|FM radio studios|Flickr images missing SDC published in
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

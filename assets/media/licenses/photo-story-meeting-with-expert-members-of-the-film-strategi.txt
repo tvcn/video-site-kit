@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-meeting-with-expert-members-of-the-film-strategi
+commons_title: File:Meeting with Expert Members of the Film Strategic Planning Committee.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Meeting_with_Expert_Members_of_the_Film_Strategic_Planning_Committee.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Meeting_with_Expert_Members_of_the_Film_Strategic_Planning_Committee.jpg/1920px-Meeting_with_Expert_Members_of_the_Film_Strategic_Planning_Committee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/de/Meeting_with_Expert_Members_of_the_Film_Strategic_Planning_Committee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: 首相官邸
+credit: https://japan.kantei.go.jp/103/actions/202504/10kondankai.html
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 2600x1734
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Meeting with Expert Members of the Film Strategic Planning Committee
+categories: Hideaki Anno|Hirokazu Koreeda|Takashi Yamazaki|Prime Minister's Official Residence (Japan) in 2025|PDL1.0|Shigeru Ishiba in April 2025
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

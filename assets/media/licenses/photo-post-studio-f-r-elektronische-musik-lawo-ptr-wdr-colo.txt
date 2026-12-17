@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-studio-f-r-elektronische-musik-lawo-ptr-wdr-colo
+commons_title: File:Studio für Elektronische Musik, Lawo PTR, WDR, Cologne.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:Studio_f%C3%BCr_Elektronische_Musik,_Lawo_PTR,_WDR,_Cologne.JPG
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Studio_f%C3%BCr_Elektronische_Musik%2C_Lawo_PTR%2C_WDR%2C_Cologne.JPG/1920px-Studio_f%C3%BCr_Elektronische_Musik%2C_Lawo_PTR%2C_WDR%2C_Cologne.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/3c/Studio_f%C3%BCr_Elektronische_Musik%2C_Lawo_PTR%2C_WDR%2C_Cologne.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: McNitefly
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-17
+source_dimensions: 4000x3000
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: This is the Lawo PTR mixing console, once used by Karl Heinz Stockhausen. Now kept clean & in working condition by Volker Müller from the Studio für Elektronische Musik at WDR, Cologne.
+categories: Taken with Panasonic Lumix DMC-TZ10|Music industry|Karlheinz Stockhausen|Pro Tools|Studio for Electronic Music of WDR Cologne|Studio monitors|Quadraphonic sound|Coaxial loudspeakers|Self-published work|Recording studio racks|Digital audio consoles|Patchbays|UREI|Lawo AG
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-mini-tripod-k-nig-kn-tripod19n-in-tuntorp-2
+commons_title: File:Mini tripod König KN-TRIPOD19N in Tuntorp 2.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Mini_tripod_K%C3%B6nig_KN-TRIPOD19N_in_Tuntorp_2.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Mini_tripod_K%C3%B6nig_KN-TRIPOD19N_in_Tuntorp_2.jpg/1920px-Mini_tripod_K%C3%B6nig_KN-TRIPOD19N_in_Tuntorp_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/aa/Mini_tripod_K%C3%B6nig_KN-TRIPOD19N_in_Tuntorp_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: W.carter
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4436x2957
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Mini tripod, König KN-TRIPOD19N, for cameras up to 1 kilo. Photographed in Tuntorp, Brastad, Lysekil Municipality, Sweden. Height 37–112 cm (15–44 in).
+categories: Tripods (photography)|Taken with Canon EOS 600D and Canon EF-S 18-55mm f/3.5-5.6 IS II|Product photography|Self-published work|Images by W.carter|Files with coordinates missing SDC location of creation|Studio photography by W.carter in Tuntorp, Brastad
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

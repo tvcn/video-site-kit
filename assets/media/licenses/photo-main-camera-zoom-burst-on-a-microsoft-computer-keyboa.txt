@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-camera-zoom-burst-on-a-microsoft-computer-keyboa
+commons_title: File:Camera zoom burst on a Microsoft computer keyboard in Tuntorp 8.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg/1920px-Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/08/Camera_zoom_burst_on_a_Microsoft_computer_keyboard_in_Tuntorp_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: W.carter
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 5067x3377
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Camera zoom burst, centering on the letter "U", on a black Microsoft Wired 600 computer keyboard with Swedish language characters. This is one photo, not a double exposure, made with tiny pauses at the start and end of the shot to make the letters slightly more distinct at those points. The keyboard was lit by two normal desk lamps. Different zoom speeds, starting and ending points were explored, giving widely different patterns and effects. The zoom lens' full range (18-55mm) was used. Photographed in Tuntorp, Brastad, Lysekil Municipality, Sweden.
+categories: Retouched pictures|Microsoft keyboards|Taken with Canon EOS 600D and Canon EF-S 18-55mm f/3.5-5.6 IS II|Self-published work|Images with extracted images|Black computer keyboards|Featured pictures of zoom bursts|Images by W.carter|Files with coordinates missing SDC location of creation|Letter U on objects|Featured pictures of Lysekil Municipality|Computer keyboard zoom bursts|Featured pictures of o
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

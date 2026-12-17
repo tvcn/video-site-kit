@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-film-production-at-q22-building-in-warsaw-at-sep-2
+commons_title: File:Film production at Q22 building in Warsaw at Sept 4th, 2022, 4.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Film_production_at_Q22_building_in_Warsaw_at_Sept_4th,_2022,_4.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Film_production_at_Q22_building_in_Warsaw_at_Sept_4th%2C_2022%2C_4.jpg/1920px-Film_production_at_Q22_building_in_Warsaw_at_Sept_4th%2C_2022%2C_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/c9/Film_production_at_Q22_building_in_Warsaw_at_Sept_4th%2C_2022%2C_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Wistula
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4032x3024
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Film production at Q22 building in Warsaw at Sept 4th, 2022. WUMAG Elevant WT610
+categories: WUMAG elevant|Self-published work|Files by Wistula|Files with coordinates missing SDC location of creation|Film equipment in Poland|Film production at Q22 building in Warsaw at Sept 4th, 2022
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

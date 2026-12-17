@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:17:19.581Z",
+  "generated_at": "2026-12-17T03:36:06.280Z",
   "ok": true,
   "checks": [
     {
@@ -10,7 +10,7 @@
     {
       "name": "app_catalog_articles",
       "ok": true,
-      "detail": "719 articles"
+      "detail": "773 articles"
     },
     {
       "name": "app_catalog_paths",
@@ -20,17 +20,17 @@
     {
       "name": "search_index_zh",
       "ok": true,
-      "detail": "698 items, 28 AI"
+      "detail": "741 items, 39 AI"
     },
     {
       "name": "search_index_en",
       "ok": true,
-      "detail": "691 items, 21 AI"
+      "detail": "734 items, 32 AI"
     },
     {
       "name": "ai_shared_shell",
       "ok": true,
-      "detail": "59 pages, stale 0, no-shared 0, bad-anchor 0"
+      "detail": "81 pages, stale 0, no-shared 0, bad-anchor 0"
     },
     {
       "name": "pwa_nine_sites",

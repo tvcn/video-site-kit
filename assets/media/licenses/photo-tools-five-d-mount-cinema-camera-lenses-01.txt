@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-five-d-mount-cinema-camera-lenses-01
+commons_title: File:Five D-mount Cinema Camera Lenses 01.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Five_D-mount_Cinema_Camera_Lenses_01.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Five_D-mount_Cinema_Camera_Lenses_01.jpg/1920px-Five_D-mount_Cinema_Camera_Lenses_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/60/Five_D-mount_Cinema_Camera_Lenses_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: JosephCoston
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 6000x4000
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: 5 D-mount cinema camera lenses arranged in a row. Now considered antiques, some dating back to the 1930s.
+categories: Yashinon lenses|Antiques|Nikon lenses|Wollensak|Cine lenses|Self-published work|Uploaded via Campaign:wsc-us|General category images from Wiki Science Competition 2025|Images from Wiki Science Competition 2025 in the United States|General category images from Wiki Science Competition 2025 in the United States
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-example-of-subtitles-charade-1963
+commons_title: File:Example of subtitles (Charade, 1963).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Example_of_subtitles_(Charade,_1963).jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Example_of_subtitles_%28Charade%2C_1963%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/eb/Example_of_subtitles_%28Charade%2C_1963%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Directed and produced by Stanley Donen
+credit: Charade (Criterion Blu-ray edition 2010) (1963)
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 1920x1038
+saved_dimensions: 1600x865
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Example of a film with subtitles
+categories: Subtitles|Images with annotations|PD US no notice|Audrey Hepburn in 1963|Charade (film screenshots)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

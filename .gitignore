@@ -36,3 +36,4 @@ node_modules/
 .pytest_cache/
 *.tsbuildinfo
 /generator/audits/.manifest-time
+/generator/cache/

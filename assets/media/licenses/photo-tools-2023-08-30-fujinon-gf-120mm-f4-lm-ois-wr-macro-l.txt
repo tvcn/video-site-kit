@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-2023-08-30-fujinon-gf-120mm-f4-lm-ois-wr-macro-l
+commons_title: File:2023-08-30 - Fujinon GF 120mm F4 LM OIS WR Macro Lens - DSG6179 - (HiRes focus stack).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:2023-08-30_-_Fujinon_GF_120mm_F4_LM_OIS_WR_Macro_Lens_-_DSG6179_-_(HiRes_focus_stack).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/2023-08-30_-_Fujinon_GF_120mm_F4_LM_OIS_WR_Macro_Lens_-_DSG6179_-_%28HiRes_focus_stack%29.jpg/1920px-2023-08-30_-_Fujinon_GF_120mm_F4_LM_OIS_WR_Macro_Lens_-_DSG6179_-_%28HiRes_focus_stack%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/85/2023-08-30_-_Fujinon_GF_120mm_F4_LM_OIS_WR_Macro_Lens_-_DSG6179_-_%28HiRes_focus_stack%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Franz van Duns
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 9504x6336
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Fujinon GF 120mm F4 LM OIS WR Macro lens with hood and rear cap. High resolution focus stack composed of 10 images.
+categories: Taken with Sony ILCE-7RM4|ISO speed rating 100|Taken with Sony FE 90mm F2.8 Macro G OSS|Photographs with aspect ratio of 4:3|Self-published work|Exposure time 1/40 sec|F-number f/9|Cameras and lenses on white background|Created with Zerene Stacker|AdobeRGB photographs|Images by Franz van Duns|North Rhine-Westphalia photographs taken on 2023-08-30|Fujinon GF 120mm F4 R LM OIS WR Macro|Focus stackin
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

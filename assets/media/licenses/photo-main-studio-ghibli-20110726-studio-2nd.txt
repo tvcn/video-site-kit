@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-studio-ghibli-20110726-studio-2nd
+commons_title: File:Studio Ghibli 20110726(studio 2nd).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Studio_Ghibli_20110726(studio_2nd).jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/e/e2/Studio_Ghibli_20110726%28studio_2nd%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e2/Studio_Ghibli_20110726%28studio_2nd%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Kly
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 1600x1200
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Studio Ghibli, studio 2nd
+categories: Studio Ghibli|Buildings in Koganei, Tokyo|Self-published work|Files with coordinates missing SDC location of creation
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

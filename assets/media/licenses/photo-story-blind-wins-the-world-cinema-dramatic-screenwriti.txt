@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-blind-wins-the-world-cinema-dramatic-screenwriti
+commons_title: File:"Blind" Wins the World Cinema Dramatic Screenwriting Award (12186266463).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:%22Blind%22_Wins_the_World_Cinema_Dramatic_Screenwriting_Award_(12186266463).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/%22Blind%22_Wins_the_World_Cinema_Dramatic_Screenwriting_Award_%2812186266463%29.jpg/1920px-%22Blind%22_Wins_the_World_Cinema_Dramatic_Screenwriting_Award_%2812186266463%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d1/%22Blind%22_Wins_the_World_Cinema_Dramatic_Screenwriting_Award_%2812186266463%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: PunkToad from oakland, us
+credit: "Blind" Wins the World Cinema Dramatic Screenwriting Award
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 2880x2160
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Eskil Vogt with baby Skyping the Sundance 2014 Awards Ceremony. Blind won the Screenwriting Award at the 2014 Sundance Film Festival.
+categories: Taken with Nikon Coolpix AW100|2014 Sundance Film Festival|Images with extracted images|Flickr images reviewed by File Upload Bot (Magnus Manske)|Files from Punk Toad Flickr stream|Blind (2014 film)|Eskil Vogt
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

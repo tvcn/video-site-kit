@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-pressekonferenz-zur-ernennung-von-kardinal-woelk
+commons_title: File:Pressekonferenz zur Ernennung von Kardinal Woelki zum Erzbischof von Köln-3114.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Pressekonferenz_zur_Ernennung_von_Kardinal_Woelki_zum_Erzbischof_von_K%C3%B6ln-3114.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Pressekonferenz_zur_Ernennung_von_Kardinal_Woelki_zum_Erzbischof_von_K%C3%B6ln-3114.jpg/1920px-Pressekonferenz_zur_Ernennung_von_Kardinal_Woelki_zum_Erzbischof_von_K%C3%B6ln-3114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/44/Pressekonferenz_zur_Ernennung_von_Kardinal_Woelki_zum_Erzbischof_von_K%C3%B6ln-3114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Raimond Spekking
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4670x3126
+saved_dimensions: 1600x1071
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Pressekonferenz zur Ernennung von Rainer Maria Kardinal Woelki zum Erzbischof von Köln Foto: Fernsehkamera/Videokamera des katholischen Fernsehsenders EWTN (Eternal Word Television Network)
+categories: Taken with Canon EOS 60D|Television cameras|Eternal Word Television Network|Self-published work|Information field template with formatting|Files by User:Raymond from de.wikipedia/People|Canon video cameras|Pressekonferenz zur Ernennung von Rainer Maria Kardinal Woelki zum Erzbischof von Köln
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

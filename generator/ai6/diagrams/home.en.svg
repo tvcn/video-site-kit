@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">Six-step AI video delivery flow</title>
+  <desc id="desc">Six steps from deliverable, route, shot list, generation and edit to QC. If a step fails, go back one step instead of carrying the defect forward.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#8fe3c2"/></marker>
+    <style>
+      .bg{fill:#0d1513}.card{fill:#182823;stroke:#3b5b50}.accent{fill:#8fe3c2}.muted{fill:#a8bdb5}.text{fill:#f2f6f4}.small{font-size:13px}.body{font-size:16px;font-weight:700}.label{font-size:12px;font-weight:700;letter-spacing:1.3px}.title{font-size:26px;font-weight:700}.sub{font-size:14px}.flow{fill:none;stroke:#8fe3c2;stroke-width:3;marker-end:url(#arrow)}text{font-family:"Noto Sans",Arial,sans-serif}
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="420"/>
+  <text class="label accent" x="48" y="46">DELIVERY FLOW / HOW IT CONNECTS</text>
+  <text class="title text" x="48" y="86">Fix the deliverable, then run six steps with checkable output</text>
+  <text class="sub muted" x="48" y="116">Not "generate a clip": turn one brief into a video that can be uploaded and delivered.</text>
+
+  <rect class="card" x="48" y="152" width="176" height="156" rx="14"/>
+  <text class="label accent" x="66" y="182">01 / BRIEF</text>
+  <text class="body text" x="66" y="214">Platform &amp; length</text>
+  <text class="small muted" x="66" y="242">Landscape or vertical</text>
+  <text class="small muted" x="66" y="266">Goal and selling point</text>
+  <text class="small muted" x="66" y="290">Budget and deadline</text>
+  <path class="flow" d="M228 230 H244"/>
+
+  <rect class="card" x="248" y="152" width="176" height="156" rx="14"/>
+  <text class="label accent" x="266" y="182">02 / ROUTE</text>
+  <text class="body text" x="266" y="214">Pick one only</text>
+  <text class="small muted" x="266" y="242">90s drama</text>
+  <text class="small muted" x="266" y="266">15s short</text>
+  <text class="small muted" x="266" y="290">Brand / talking head</text>
+  <path class="flow" d="M428 230 H444"/>
+
+  <rect class="card" x="448" y="152" width="176" height="156" rx="14"/>
+  <text class="label accent" x="466" y="182">03 / SHOT LIST</text>
+  <text class="body text" x="466" y="214">Write before generating</text>
+  <text class="small muted" x="466" y="242">Shot / size / duration</text>
+  <text class="small muted" x="466" y="266">Action and dialogue</text>
+  <text class="small muted" x="466" y="290">Refs and continuity</text>
+  <path class="flow" d="M628 230 H644"/>
+
+  <rect class="card" x="648" y="152" width="176" height="156" rx="14"/>
+  <text class="label accent" x="666" y="182">04 / GENERATE</text>
+  <text class="body text" x="666" y="214">Take by shot</text>
+  <text class="small muted" x="666" y="242">Main / backup tool</text>
+  <text class="small muted" x="666" y="266">Three passes, then pick</text>
+  <text class="small muted" x="666" y="290">Log the prompt</text>
+  <path class="flow" d="M828 230 H844"/>
+
+  <rect class="card" x="848" y="152" width="176" height="156" rx="14"/>
+  <text class="label accent" x="866" y="182">05 / EDIT</text>
+  <text class="body text" x="866" y="214">Rhythm and sound</text>
+  <text class="small muted" x="866" y="242">Rough cut / captions</text>
+  <text class="small muted" x="866" y="266">Voice / ambience</text>
+  <text class="small muted" x="866" y="290">Loudness and transitions</text>
+  <path class="flow" d="M1028 230 H1044"/>
+
+  <rect class="card" x="1048" y="152" width="184" height="156" rx="14"/>
+  <text class="label accent" x="1066" y="182">06 / QC</text>
+  <text class="body text" x="1066" y="214">Uploadable = done</text>
+  <text class="small muted" x="1066" y="242">Hands / faces / flicker</text>
+  <text class="small muted" x="1066" y="266">Sync / typos</text>
+  <text class="small muted" x="1066" y="290">Specs / naming / archive</text>
+
+  <path d="M1140 318 V346 H136 V322" fill="none" stroke="#a8bdb5" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <rect x="456" y="330" width="368" height="32" rx="16" fill="#15211e" stroke="#2e443d"/>
+  <text class="small muted" x="640" y="351" text-anchor="middle">Any failed step → go back one step; never carry a defect forward</text>
+</svg>

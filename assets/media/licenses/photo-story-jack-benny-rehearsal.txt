@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-jack-benny-rehearsal
+commons_title: File:Jack Benny rehearsal.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Jack_Benny_rehearsal.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Jack_Benny_rehearsal.jpg/1920px-Jack_Benny_rehearsal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/30/Jack_Benny_rehearsal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Los Angeles Times
+credit: https://digital.library.ucla.edu/catalog/ark:/21198/zz0002q9tb
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 5700x4263
+saved_dimensions: 1600x1197
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Title: Jack Benny rehearsal with members of the California Junior Symphony Orchestra, 1959 Published caption: BENNY REHEARSES WITH JUNIOR SYMPHONY STARS-Turning a serious moment toward his music, Jack Benny has engaged the California Junior Symphony Orchestra for the second half of his Greek Theater engagement, Aug. 10-22. Here, Benny emphasizes part of the arrangement during rehearsal with Charlotte Motley, 18, and Robert Korda, 18, members of group.
+categories: Music in 1959|Violinists from the United States|Files uploaded by PDTillman|Los Angeles Times, 1959|Los Angeles Times Photographic Collection at UCLA|Jack Benny in 1959|People with violins in the United States|Rehearsals (music) in the United States|Youth orchestras from the United States|Orchestras from California
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

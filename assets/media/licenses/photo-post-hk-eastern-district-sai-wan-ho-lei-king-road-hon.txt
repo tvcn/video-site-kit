@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-hk-eastern-district-sai-wan-ho-lei-king-road-hon
+commons_title: File:HK 港島東區 Eastern District 西灣河 Sai Wan Ho 鯉景道 Lei King Road 香港電影資料館 Hong Kong Film Archive Library 圖書館 August 2021 SS2 04.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:HK_%E6%B8%AF%E5%B3%B6%E6%9D%B1%E5%8D%80_Eastern_District_%E8%A5%BF%E7%81%A3%E6%B2%B3_Sai_Wan_Ho_%E9%AF%89%E6%99%AF%E9%81%93_Lei_King_Road_%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1%E8%B3%87%E6%96%99%E9%A4%A8_Hong_Kong_Film_Archive_Library_%E5%9C%96%E6%9B%B8%E9%A4%A8_August_2021_SS2_04.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/HK_%E6%B8%AF%E5%B3%B6%E6%9D%B1%E5%8D%80_Eastern_District_%E8%A5%BF%E7%81%A3%E6%B2%B3_Sai_Wan_Ho_%E9%AF%89%E6%99%AF%E9%81%93_Lei_King_Road_%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1%E8%B3%87%E6%96%99%E9%A4%A8_Hong_Kong_Film_Archive_Library_%E5%9C%96%E6%9B%B8%E9%A4%A8_August_2021_SS2_04.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/42/HK_%E6%B8%AF%E5%B3%B6%E6%9D%B1%E5%8D%80_Eastern_District_%E8%A5%BF%E7%81%A3%E6%B2%B3_Sai_Wan_Ho_%E9%AF%89%E6%99%AF%E9%81%93_Lei_King_Road_%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1%E8%B3%87%E6%96%99%E9%A4%A8_Hong_Kong_Film_Archive_Library_%E5%9C%96%E6%9B%B8%E9%A4%A8_August_2021_SS2_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Ting Yuet Tsang 08
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4128x3096
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: HK zh:港島東區 Eastern District 西灣河 Sai Wan Ho zh:鯉景道 Lei King Road Hong Kong Film Archive Library in August 2021
+categories: Film editing|Walter Murch|Public libraries in Hong Kong|Self-published work|Files with coordinates missing SDC location of creation|August 2021 in Sai Wan Ho|Hong Kong photographs taken on 2021-08-30|Hong Kong Film Archive Library|2021 in Hong Kong Film Archive|2021 in Lei King Road|Chen Po-Wen (Taiwanese Editor) 陳博文
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

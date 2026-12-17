@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-thomasfentonatfanfestbts
+commons_title: File:ThomasfentonatFanFestBTS.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:ThomasfentonatFanFestBTS.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/ThomasfentonatFanFestBTS.jpg/1920px-ThomasfentonatFanFestBTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/95/ThomasfentonatFanFestBTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Filmwatcher
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 4245x3564
+saved_dimensions: 1600x1343
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Screenwriter Thomas Fenton at Fantastic Fest 2026
+categories: CC-Zero|Horror films|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

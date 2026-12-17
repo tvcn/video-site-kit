@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-commodore-64-at-video-game-museum-in-berlin-4594
+commons_title: File:Commodore 64 at Video Game Museum in Berlin (45946155851).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Commodore_64_at_Video_Game_Museum_in_Berlin_(45946155851).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Commodore_64_at_Video_Game_Museum_in_Berlin_%2845946155851%29.jpg/1920px-Commodore_64_at_Video_Game_Museum_in_Berlin_%2845946155851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Commodore_64_at_Video_Game_Museum_in_Berlin_%2845946155851%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Marcin Wichary from San Francisco, Calif.
+credit: Flickr
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 7000x5000
+saved_dimensions: 1600x1142
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: The video game Q*Bert on an original style Commodore 64, with 1541 floppy and a datasette.
+categories: Computerspielemuseum Berlin|Joysticks|Q*Bert|Commodore Datassette|Commodore 1541|Soldering stations|Photographs by Marcin Wichary|Edited with GIMP|Flickr images reviewed by FlickreviewR 2|Commodore 64 (original style case)|CRT television sets used for video gaming|CRT television sets used as computer monitors|Commodore 64 on display in exhibitions
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

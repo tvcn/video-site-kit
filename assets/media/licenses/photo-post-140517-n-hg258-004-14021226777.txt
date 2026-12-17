@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-140517-n-hg258-004-14021226777
+commons_title: File:140517-N-HG258-004 (14021226777).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:140517-N-HG258-004_(14021226777).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/140517-N-HG258-004_%2814021226777%29.jpg/1920px-140517-N-HG258-004_%2814021226777%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e1/140517-N-HG258-004_%2814021226777%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: United States Navy Band from Washington, D.C., USA
+credit: 140517-N-HG258-004
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 4928x3264
+saved_dimensions: 1600x1060
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: 140517-N-HG258-004 SAN ANTONIO, TEXAS (May 17, 2014) Musician 1st Class Scott Shepherd adjust sound levels during an afternoon concert by the Cruisers at the Alamo in San Antonio, Texas. The U.S. Navy Band Cruisers, based in Washington and led by Senior Chief Musician Leon Alexander, is currently on an 12-day tour of Texas. One of the band's primary responsibilities, national tours increase awareness of the Navy in places that don't see the Navy work on a regular basis. (U.S. Navy photo by MUC Stephen Hassay/Released)
+categories: United States Navy Band|PD US Navy|Flickr images reviewed by trusted users|CC-PD-Mark|Photographs by the United States Navy Band
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

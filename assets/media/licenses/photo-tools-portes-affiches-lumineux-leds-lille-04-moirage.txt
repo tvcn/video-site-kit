@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-portes-affiches-lumineux-leds-lille-04-moirage
+commons_title: File:"Portes affiches lumineux à Leds" Lille 04 Moirage.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:%22Portes_affiches_lumineux_%C3%A0_Leds%22_Lille_04_Moirage.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%22Portes_affiches_lumineux_%C3%A0_Leds%22_Lille_04_Moirage.jpg/1920px-%22Portes_affiches_lumineux_%C3%A0_Leds%22_Lille_04_Moirage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/10/%22Portes_affiches_lumineux_%C3%A0_Leds%22_Lille_04_Moirage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Lamiot
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4608x3456
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: "DEL lightint supports of posters", hung on steel cables stretched (exists in single and double sided) with strong and white light used for advertising or information by real estate agencies. Here in Lille (Northern France), These luminous panels remained for several days, lit all night without placards.
+categories: Visual communication|Light pollution|Self-published work|Night in Lille|Files with coordinates missing SDC location of creation (50° N, 3° E)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

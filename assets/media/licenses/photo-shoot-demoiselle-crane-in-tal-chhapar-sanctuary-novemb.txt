@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-shoot-demoiselle-crane-in-tal-chhapar-sanctuary-novemb
+commons_title: File:Demoiselle Crane in Tal Chhapar Sanctuary November 2025 by Tisha Mukherjee 09.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Demoiselle_Crane_in_Tal_Chhapar_Sanctuary_November_2025_by_Tisha_Mukherjee_09.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Demoiselle_Crane_in_Tal_Chhapar_Sanctuary_November_2025_by_Tisha_Mukherjee_09.jpg/1920px-Demoiselle_Crane_in_Tal_Chhapar_Sanctuary_November_2025_by_Tisha_Mukherjee_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f4/Demoiselle_Crane_in_Tal_Chhapar_Sanctuary_November_2025_by_Tisha_Mukherjee_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Tisha Mukherjee
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 5420x3871
+saved_dimensions: 1600x1142
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Demoiselle Crane (Grus virgo, Gruidae, Gruiformes) in Tal Chhapar Sanctuary, Rajasthan, India.
+categories: Grus virgo|Self-published work|Files with Assessments template missing SDC Commons quality assessment|Birds on the ground|Featured pictures of Gruiformes|Files with coordinates missing SDC location of creation|Taken with Canon EOS R8|Front views of birds|Taken with Canon RF 800mm F11 IS STM|November 2025 in Rajasthan|Featured pictures of India by Tisha Mukherjee|Featured pictures by Tisha Mukherje
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

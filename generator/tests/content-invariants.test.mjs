@@ -73,9 +73,9 @@ test('image pipeline: every generated WebP exists on disk', () => {
     }
   }
 });
-test('editorial grade: audit covers 670 pairs', () => {
+test('editorial grade: audit covers 702 pairs', () => {
   const report = readJson('generator/audits/editorial-grade.json');
-  assert.equal(report.pairs, 670);
+  assert.equal(report.pairs, 702);
 });
 test('editorial grade: average score stays above 21', () => {
   const report = readJson('generator/audits/editorial-grade.json');
@@ -83,14 +83,14 @@ test('editorial grade: average score stays above 21', () => {
 });
 test('editorial grade: pass_ge_22 count is consistent', () => {
   const report = readJson('generator/audits/editorial-grade.json');
-  assert.equal(report.pass_ge_22, 670);
+  assert.equal(report.pass_ge_22, 702);
   assert.equal(report.pass_rate, 1);
 });
 test('editorial grades ledger: has an entry per pair', () => {
   const ledger = readJson('generator/data/editorial-grades.json');
   const rows = ledger.pairs || ledger.grades || ledger;
   const n = Array.isArray(rows) ? rows.length : Object.keys(rows).length;
-  assert.equal(n, 670);
+  assert.equal(n, 702);
 });
 test('depth baseline: checks at least 954 teaching pages', () => {
   const report = readJson('generator/audits/depth-baseline.json');
@@ -148,9 +148,9 @@ test('coverage matrix: editor review completed for 40 candidates', () => {
   assert.equal(matrix.review_status, 'editor-reviewed-2026-12-16');
   assert.ok(matrix.candidates.every((c) => c.review_status === '已编辑复核' && c.verdict.includes('已覆盖')));
 });
-test('photo gaps: map and acquisition tracker agree on 600 slots', () => {
+test('photo gaps: map and acquisition tracker agree on 1050 slots', () => {
   const tracker = readJson('assets/media/acquisition-tracker.json');
-  assert.ok(Array.isArray(tracker.slots) && tracker.slots.length === 600);
+  assert.ok(Array.isArray(tracker.slots) && tracker.slots.length === 1050);
   assert.ok(tracker.slots.every((s) => s.slot_id && s.status));
   assert.ok(exists('generator/data/photo-gaps.md'));
 });
@@ -199,7 +199,7 @@ test('app shell: references external cacheable css and deferred js', () => {
 test('app shell: metadata no longer mentions the stale 490 pair count', () => {
   const html = fs.readFileSync(path.join(root, 'out/main/app/index.html'), 'utf8');
   assert.doesNotMatch(html, /490 对/);
-  assert.match(html, /670 对中英双语影像制作知识/);
+  assert.match(html, /702 对中英双语影像制作知识/);
 });
 test('app shell: first-screen JS <= 300 KB raw / 100 KB gzip; core and catalog are deferred chunks', () => {
   const entry = fs.readFileSync(path.join(root, 'out/main/app/tvcn-ui-v2.js'));
@@ -207,9 +207,10 @@ test('app shell: first-screen JS <= 300 KB raw / 100 KB gzip; core and catalog a
   assert.ok(zlib.gzipSync(entry, { level: 9 }).length <= 102400, 'entry js gzip');
   assert.ok(exists('out/main/app/tvcn-ui-v2-core.js'));
   assert.ok(exists('out/main/app/tvcn-ui-v2-data.js'));
+  assert.ok(exists('out/main/app/tvcn-ui-v2-data-lite.js'));
   const boot = entry.toString('utf8');
   assert.match(boot, /tvcn-ui-v2-core\.js/);
-  assert.match(boot, /tvcn-ui-v2-data\.js/);
+  assert.match(boot, /tvcn-ui-v2-data/);
   const perf = readJson('generator/audits/perf-budget.json');
   assert.equal(perf.ok, true);
   assert.ok(perf.app_shell.first_screen_js.bytes <= 307200);

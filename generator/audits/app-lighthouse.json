@@ -1,20 +1,29 @@
 {
-  "audited_at": "2026-12-17T01:17:53.569Z",
+  "audited_at": "2026-12-17T03:43:07.758Z",
   "mode": "mobile-local-gzip-static",
-  "url": "http://127.0.0.1:4174/app/",
-  "ok": true,
+  "url": "/app/",
+  "lighthouse_version": "13.8.0",
   "summary": {
-    "performance": 99,
+    "performance": 100,
     "accessibility": 100,
     "best_practices": 100,
     "seo": 69,
-    "lcp_ms": 2030,
-    "fcp_ms": 1055,
-    "tbt_ms": 88,
+    "lcp_ms": 1279,
+    "fcp_ms": 1054,
+    "tbt_ms": 35,
     "cls": 0.001,
-    "tti_ms": 4684,
-    "speed_index_ms": 1055,
-    "transfer_kib": 720
+    "tti_ms": 1287,
+    "speed_index_ms": 1054,
+    "transfer_kib": 294,
+    "requests": 11
   },
-  "notes": "Local gzip static server, mobile emulation, noindex app shell explains SEO 69; TTI 4.7s still above 3.5s target (1.6MB app data chunk)."
+  "budget": {
+    "performance_min": 90,
+    "lcp_ms_max": 2500,
+    "cls_max": 0.05,
+    "tti_ms_max": 3500,
+    "transfer_kib_max": 600
+  },
+  "checks": [],
+  "ok": true
 }

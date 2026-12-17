@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-gestapo-room-lofoten-krigsminnemuseum-wwii-museu
+commons_title: File:Gestapo room Lofoten Krigsminnemuseum WWII museum Norway. Office Nazi Germany swastika flag Reich service Hitler photo plaque typewriter Fernsprechbuch Berlin wine cooler RAD Reichsadler clock etc 2022 IMG 8139.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Gestapo_room_Lofoten_Krigsminnemuseum_WWII_museum_Norway._Office_Nazi_Germany_swastika_flag_Reich_service_Hitler_photo_plaque_typewriter_Fernsprechbuch_Berlin_wine_cooler_RAD_Reichsadler_clock_etc_2022_IMG_8139.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Gestapo_room_Lofoten_Krigsminnemuseum_WWII_museum_Norway._Office_Nazi_Germany_swastika_flag_Reich_service_Hitler_photo_plaque_typewriter_Fernsprechbuch_Berlin_wine_cooler_RAD_Reichsadler_clock_etc_2022_IMG_8139.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/1b/Gestapo_room_Lofoten_Krigsminnemuseum_WWII_museum_Norway._Office_Nazi_Germany_swastika_flag_Reich_service_Hitler_photo_plaque_typewriter_Fernsprechbuch_Berlin_wine_cooler_RAD_Reichsadler_clock_etc_2022_IMG_8139.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Wolfmann
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4032x3024
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Photo taken in the "Gestapo room/office" at the Lofoten War Memorial Museum (Norwegian: Lofoten Krigsminnemuseum) in Svolvær, Norway's largest exhibition of uniforms and smaller items related to the Second World War, Nazi Germany and the German occupation of Norway 1940 – 1945: Offentlig kunngjøring, Norwegian announcement WWII * Photos, relief/quotation, and painting of Adolf Hitler (large-format print of propaganda portrait oil painting of Hitler by Willy Exner) on wall Die deutsche Frau raucht nicht ("The German woman does not smoke"), framed wall sign with anti-smoking slogan in Blackletter typeface Reich Service flag (Reichsdienstflagge), Third Reich State Service flag Office furniture (desk) and items: German typewriter with "SS key" (Schreibmaschine Marke "Continental" mit SS Runent
+categories: Typewriter manufacturers of Germany|Nazi memorabilia|Lofoten Krigsminnemuseum|Self-published work|Nazi symbols|Wine bottle coolers|Norway photographs taken on 2022-02-23|Typewriter desks|Table clocks|Typewriters in museums in Norway
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

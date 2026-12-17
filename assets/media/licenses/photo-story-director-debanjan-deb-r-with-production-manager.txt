@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-director-debanjan-deb-r-with-production-manager
+commons_title: File:Director Debanjan Deb (R) with production manager (L)..jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Director_Debanjan_Deb_(R)_with_production_manager_(L)..jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Director_Debanjan_Deb_%28R%29_with_production_manager_%28L%29..jpg/1920px-Director_Debanjan_Deb_%28R%29_with_production_manager_%28L%29..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d6/Director_Debanjan_Deb_%28R%29_with_production_manager_%28L%29..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Sunita chopra
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-17
+source_dimensions: 5528x2680
+saved_dimensions: 1600x776
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Director Debanjan Deb (R) with production manager (L).
+categories: Taken with Nikon D3200|Unidentified people|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

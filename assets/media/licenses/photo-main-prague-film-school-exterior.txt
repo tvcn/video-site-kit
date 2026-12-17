@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-prague-film-school-exterior
+commons_title: File:Prague Film School exterior.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Prague_Film_School_exterior.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Prague_Film_School_exterior.jpg/1920px-Prague_Film_School_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/fe/Prague_Film_School_exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Mx. Granger
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 2592x1944
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Prague Film School, Pštrossova 201/19, Nové Město.
+categories: CC-Zero|U Hrubšů|Self-published work|Uploaded with Mobile/Android|Files with coordinates missing SDC location of creation|Prague Film School
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

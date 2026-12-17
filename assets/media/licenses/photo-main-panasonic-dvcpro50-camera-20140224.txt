@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-panasonic-dvcpro50-camera-20140224
+commons_title: File:Panasonic DVCPRO50 camera 20140224.png
+source_page_url: https://commons.wikimedia.org/wiki/File:Panasonic_DVCPRO50_camera_20140224.png
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Panasonic_DVCPRO50_camera_20140224.png/1920px-Panasonic_DVCPRO50_camera_20140224.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/fe/Panasonic_DVCPRO50_camera_20140224.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: bandvela
+credit: https://pixabay.com/photos/video-camera-camera-cinema-tv-273750/
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 4256x2832
+saved_dimensions: 1600x1065
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: ​Panasonic DVCPRO50攝影機。
+categories: CC-Zero|Tripods (photography)|DV (video standards)|Images from Pixabay|Files uploaded by Solomon203 in 2021|Canon studio/field lenses|Panasonic television cameras
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-imaginated-memories-of-meeting-gatsby-after-colo
+commons_title: File:Imaginated Memories of Meeting Gatsby, After Color Grading.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Imaginated_Memories_of_Meeting_Gatsby,_After_Color_Grading.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Imaginated_Memories_of_Meeting_Gatsby%2C_After_Color_Grading.jpg/1920px-Imaginated_Memories_of_Meeting_Gatsby%2C_After_Color_Grading.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f6/Imaginated_Memories_of_Meeting_Gatsby%2C_After_Color_Grading.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: SavidgeMichael
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 5868x3172
+saved_dimensions: 1600x865
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: "...fifty feet away a figure had emerged from the shadow of my neighbor’s mansion and was standing with his hands in his pockets regarding the silver pepper of the stars. Something in his leisurely movements and the secure position of his feet upon the lawn suggested that it was Mr. Gatsby himself, come out to determine what share was his of our local heavens."
+categories: The Great Gatsby|Old Westbury Gardens|Self-published work|Files with coordinates missing SDC location of creation
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

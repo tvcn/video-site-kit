@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-yamaha-gs1-digital-synthesizer-with-fm-synthesis
+commons_title: File:Yamaha GS1 digital synthesizer with FM synthesis (1980) and included control computer.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Yamaha_GS1_digital_synthesizer_with_FM_synthesis_(1980)_and_included_control_computer.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Yamaha_GS1_digital_synthesizer_with_FM_synthesis_%281980%29_and_included_control_computer.jpg/1920px-Yamaha_GS1_digital_synthesizer_with_FM_synthesis_%281980%29_and_included_control_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/79/Yamaha_GS1_digital_synthesizer_with_FM_synthesis_%281980%29_and_included_control_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: File:Yamaha GS1 FM Synthesizer (inside), Center for Computer Research in Music and Acoustics (CCRMA), Stanford University (2015-04-26 01.45.47 by Daniel Hart...
+credit: For both original source images depicted below: The Knoll
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 7533x3200
+saved_dimensions: 1600x680
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Yamaha GS1 Synthesizer, the image was strongly changed compared to the original which featured an open lid. On the right is the Yamaha control and programming computer which came with the synthesizer, which cost about $16,000. The programming computer was needed because the device itself had very few control elements and no display. This was the first digital synthesizer from Yamaha using the then pioneering frequency modulation synthesis (short FM synthesis) developed by John Chowning at the music research center of Stanford University (CCRMA) in the United States, where these devices were photographed in 2015.Note: The sizes of both devices are not depicted correctly with respect to each other, meaning one of them appears too small relative to the other, which is a compromise owing to th
+categories: Retouched pictures|Center for Computer Research in Music and Acoustics (CCRMA)|Yamaha GS1|Extracted images|2x2 arrays|Digitally manipulated photographs|1980 instrument introductions|Images and videos depicting intentional intermixing of (related) realities|Photomontages of objects|Music computers|History of synthesizers|Images edited with GIMP and IrfanView|FM synthesizers|Electronic instrument mo
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

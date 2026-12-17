@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-film-editing-equipment-momi
+commons_title: File:Film editing equipment, MoMI.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Film_editing_equipment,_MoMI.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Film_editing_equipment%2C_MoMI.jpg/1920px-Film_editing_equipment%2C_MoMI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/78/Film_editing_equipment%2C_MoMI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Marcin Wichary from San Francisco, U.S.A.
+credit: Editing Uploaded by clusternote
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 3888x2588
+saved_dimensions: 1600x1065
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Manual (analogue) editing equipment. I learned that the clapboard used on movie sets not only serves to carry information about the take number, and as a signal for actors/cameramen/director/etc... but also to synchronize the visuals (moving part of the clapboard) and audio (the sound) later during the editing – as they are saved on different reels.
+categories: Taken with Canon EOS 400D|Flickr images reviewed by File Upload Bot (Magnus Manske)|Photographs by Marcin Wichary|Uploaded by user Clusternote|Film editing equipment|Museum of the Moving Image in 2007
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

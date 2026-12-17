@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-context-archive-consultation-space-03
+commons_title: File:Archive Consultation Space 03.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Archive_Consultation_Space_03.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Archive_Consultation_Space_03.jpg/1920px-Archive_Consultation_Space_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/1c/Archive_Consultation_Space_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Vatbunchanthona
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4608x3456
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Archive Consultation Space at Bophana Center
+categories: Film projectors|Self-published work|Library bookshelves in Cambodia|Bophana Center|Projector Zeiss TK35
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

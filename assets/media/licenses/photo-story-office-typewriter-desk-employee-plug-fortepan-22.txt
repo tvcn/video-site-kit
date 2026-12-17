@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-office-typewriter-desk-employee-plug-fortepan-22
+commons_title: File:Office, typewriter, desk, employee, plug Fortepan 2201.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Office,_typewriter,_desk,_employee,_plug_Fortepan_2201.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Office%2C_typewriter%2C_desk%2C_employee%2C_plug_Fortepan_2201.jpg/1920px-Office%2C_typewriter%2C_desk%2C_employee%2C_plug_Fortepan_2201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/6c/Office%2C_typewriter%2C_desk%2C_employee%2C_plug_Fortepan_2201.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: FOTO:Fortepan — ID 2201: Adományozó/Donor: Unknown.
+credit: http://www.fortepan.hu/_photo/download/fortepan_6089.jpg
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 3764x2714
+saved_dimensions: 1600x1153
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: People of Hungary? Tags: office, typewriter, desk, employee, plug
+categories: Images from Fortepan|Images uploaded by Fæ|PD-anon-70-EU|People of Hungary in 1939|PD-anon-80-1996|Typewriter desks
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

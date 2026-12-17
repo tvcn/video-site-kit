@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-mixing-console-and-laptop-46148884894
+commons_title: File:Mixing Console and Laptop (46148884894).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Mixing_Console_and_Laptop_(46148884894).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Mixing_Console_and_Laptop_%2846148884894%29.jpg/1920px-Mixing_Console_and_Laptop_%2846148884894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f1/Mixing_Console_and_Laptop_%2846148884894%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Dejan Krsmanovic
+credit: Mixing Console and Laptop
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 5100x3356
+saved_dimensions: 1600x1052
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Modern musical equipment, mixing console, laptop and keyboard.
+categories: MIDI keyboard controllers|Dell Latitude|Flickr images reviewed by FlickreviewR 2|2010s laptops|Audio control surfaces|Dejan Krsmanovic's small bedroom studio|Files from Dejan Krsmanovic Flickr stream
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

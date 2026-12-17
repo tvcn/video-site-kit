@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-feinmess-dresden-bonotar-105-mm-v-front-view-ver
+commons_title: File:FEINMESS DRESDEN Bonotar 105 mm V front view ver 02.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:FEINMESS_DRESDEN_Bonotar_105_mm_V_front_view_ver_02.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/FEINMESS_DRESDEN_Bonotar_105_mm_V_front_view_ver_02.jpg/1920px-FEINMESS_DRESDEN_Bonotar_105_mm_V_front_view_ver_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/2f/FEINMESS_DRESDEN_Bonotar_105_mm_V_front_view_ver_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Alexey V. Kurochkin
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 5273x4265
+saved_dimensions: 1600x1294
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Photographic lens FEINMESS DRESDEN Bonotar 1:4,5/105 V with original leather holster and original caps.
+categories: Taken with Pentax K-1 II|Self-published work|FEINMESS DRESDEN Bonotar 1:4,5/105 V|Photographs by Alexey V. Kurochkin|Cameras and lenses on wooden background|Focus stacking images of photography equipment|Edited in Affinity Photo|Taken with Laowa 105mm F2.0 STF|Focus stacking images by User:LexKurochkin
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

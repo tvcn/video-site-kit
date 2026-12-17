@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-studio-ghibli-studio-3
+commons_title: File:Studio Ghibli studio 3.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Studio_Ghibli_studio_3.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Studio_Ghibli_studio_3.jpg/1920px-Studio_Ghibli_studio_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/52/Studio_Ghibli_studio_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Akonnchiroll
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 3324x2374
+saved_dimensions: 1600x1142
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Studio Ghibli studio in Koganei, Tokyo
+categories: Studio Ghibli|Self-published work|Files with coordinates missing SDC location of creation
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

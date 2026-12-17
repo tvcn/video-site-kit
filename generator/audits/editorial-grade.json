@@ -1,21 +1,21 @@
 {
   "audited_at": "2026-12-17",
-  "pairs": 670,
-  "average_score": 23.63,
+  "pairs": 702,
+  "average_score": 23.65,
   "pass_threshold": 22,
-  "pass_ge_22": 670,
+  "pass_ge_22": 702,
   "pass_rate": 1.0,
-  "perfect_24": 430,
-  "perfect_rate": 0.6418,
+  "perfect_24": 465,
+  "perfect_rate": 0.6624,
   "score_distribution": {
-    "22": 8,
-    "23": 232,
-    "24": 430
+    "22": 6,
+    "23": 231,
+    "24": 465
   },
   "criteria_zero_counts": {
     "P1": 0,
     "P10": 0,
-    "P11": 2,
+    "P11": 0,
     "P12": 0,
     "P2": 0,
     "P3": 0,
@@ -27,59 +27,59 @@
     "P9": 0
   },
   "criteria_two_counts": {
-    "P1": 670,
-    "P10": 668,
-    "P11": 668,
-    "P12": 670,
-    "P2": 662,
-    "P3": 454,
-    "P4": 653,
-    "P5": 669,
-    "P6": 670,
-    "P7": 670,
-    "P8": 670,
-    "P9": 670
+    "P1": 702,
+    "P10": 701,
+    "P11": 702,
+    "P12": 702,
+    "P2": 694,
+    "P3": 486,
+    "P4": 685,
+    "P5": 701,
+    "P6": 702,
+    "P7": 702,
+    "P8": 702,
+    "P9": 702
   },
   "by_site": {
     "animation": {
-      "pairs": 63,
-      "avg": 23.63,
-      "pass_ge_22": 63
-    },
-    "context": {
-      "pairs": 71,
-      "avg": 23.65,
-      "pass_ge_22": 71
-    },
-    "formats": {
-      "pairs": 86,
-      "avg": 23.72,
-      "pass_ge_22": 86
-    },
-    "main": {
-      "pairs": 104,
-      "avg": 23.41,
-      "pass_ge_22": 104
-    },
-    "post": {
-      "pairs": 72,
-      "avg": 23.72,
-      "pass_ge_22": 72
-    },
-    "shoot": {
-      "pairs": 63,
-      "avg": 23.79,
-      "pass_ge_22": 63
-    },
-    "story": {
       "pairs": 65,
-      "avg": 23.6,
+      "avg": 23.65,
       "pass_ge_22": 65
     },
+    "context": {
+      "pairs": 72,
+      "avg": 23.65,
+      "pass_ge_22": 72
+    },
+    "formats": {
+      "pairs": 89,
+      "avg": 23.73,
+      "pass_ge_22": 89
+    },
+    "main": {
+      "pairs": 120,
+      "avg": 23.53,
+      "pass_ge_22": 120
+    },
+    "post": {
+      "pairs": 74,
+      "avg": 23.73,
+      "pass_ge_22": 74
+    },
+    "shoot": {
+      "pairs": 64,
+      "avg": 23.8,
+      "pass_ge_22": 64
+    },
+    "story": {
+      "pairs": 66,
+      "avg": 23.61,
+      "pass_ge_22": 66
+    },
     "tools": {
-      "pairs": 146,
-      "avg": 23.62,
-      "pass_ge_22": 146
+      "pairs": 152,
+      "avg": 23.63,
+      "pass_ge_22": 152
     }
   },
   "by_type": {
@@ -89,14 +89,14 @@
       "pass_ge_22": 443
     },
     "calculator": {
-      "pairs": 10,
-      "avg": 23.7,
-      "pass_ge_22": 10
+      "pairs": 16,
+      "avg": 23.81,
+      "pass_ge_22": 16
     },
     "case": {
-      "pairs": 30,
-      "avg": 23.1,
-      "pass_ge_22": 30
+      "pairs": 50,
+      "avg": 23.46,
+      "pass_ge_22": 50
     },
     "history": {
       "pairs": 21,
@@ -110,17 +110,17 @@
     },
     "path": {
       "pairs": 20,
-      "avg": 23.0,
+      "avg": 23.2,
       "pass_ge_22": 20
     },
     "playbook": {
-      "pairs": 9,
-      "avg": 23.89,
-      "pass_ge_22": 9
+      "pairs": 15,
+      "avg": 23.93,
+      "pass_ge_22": 15
     },
     "template": {
       "pairs": 48,
-      "avg": 23.65,
+      "avg": 23.67,
       "pass_ge_22": 48
     },
     "tool": {

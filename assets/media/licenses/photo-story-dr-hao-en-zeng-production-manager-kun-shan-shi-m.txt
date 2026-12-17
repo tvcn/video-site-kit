@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-dr-hao-en-zeng-production-manager-kun-shan-shi-m
+commons_title: File:Dr. Hao-En Zeng, Production Manager, Kun Shan Shi Ming (3965727288).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Dr._Hao-En_Zeng,_Production_Manager,_Kun_Shan_Shi_Ming_(3965727288).jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/1/1e/Dr._Hao-En_Zeng%2C_Production_Manager%2C_Kun_Shan_Shi_Ming_%283965727288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/1e/Dr._Hao-En_Zeng%2C_Production_Manager%2C_Kun_Shan_Shi_Ming_%283965727288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: VIA Gallery from Hsintien, Taiwan
+credit: Dr. Hao-En Zeng, Production Manager, Kun Shan Shi Ming
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 1800x1200
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Dr. Hao-En Zeng, Production Manager, Kun Shan Shi Ming
+categories: Shan|Flickr images reviewed by FlickreviewR
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

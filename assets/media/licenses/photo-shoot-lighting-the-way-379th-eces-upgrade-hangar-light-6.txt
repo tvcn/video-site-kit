@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-shoot-lighting-the-way-379th-eces-upgrade-hangar-light-6
+commons_title: File:Lighting the way- 379th ECES upgrade hangar lights (9028939).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Lighting_the_way-_379th_ECES_upgrade_hangar_lights_(9028939).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Lighting_the_way-_379th_ECES_upgrade_hangar_lights_%289028939%29.jpg/1920px-Lighting_the_way-_379th_ECES_upgrade_hangar_lights_%289028939%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/53/Lighting_the_way-_379th_ECES_upgrade_hangar_lights_%289028939%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: U.S. Air Force photo by Senior Airman Amanda Jett
+credit: This image was released by the United States Air Force with the ID 250507-F-PU288-1156 (next). This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing. العربية ∙ বাংলা ∙ Bahasa Indonesia ∙ Bahaso Jambi ∙ Deutsch ∙ Deutsch (Sie-Form) ∙ English ∙ español ∙ euskara ∙ فارسی ∙ français ∙ italiano ∙ 日本語 ∙ 한국어 ∙ македонски ∙ മലയാളം ∙ Plattdüütsch ∙ Nederlands ∙ polski ∙ پښتو ∙ português ∙ русский ∙ slovenščina ∙ svenska ∙ Türkçe ∙ українська ∙ 简体中文 ∙ 繁體中文 ∙ +/−
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 6557x4533
+saved_dimensions: 1600x1106
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: U.S. Air Force Senior Airman Esteban Figueroa, 379th Expeditionary Civil Engineer Squadron electrical technician, operates a manlift after a wiring upgrade and bulb replacement inside a hangar within the U.S. Central Command area of responsibility, May 7, 2025. From airfield systems to interior lighting, 379th ECES electrical technicians maintain and modernize electrical grids and components to enhance safety, efficiency and mission readiness across the installation. (U.S. Air Force photo by Senior Airman Amanda Jett)
+categories: PD US Air Force|Files created by the United States Air Force with known IDs|Photographs taken on 2025-05-07|DVIDS files uploaded by OptimusPrimeBot|379th Expeditionary Civil Engineer Squadron
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17T01:16:46.776Z",
+  "generated_at": "2026-12-17T03:36:05.567Z",
   "stats": {
-    "pairs": 670,
+    "pairs": 702,
     "paths": 20,
     "pathsMain": 14,
     "pathsSub": 6,
     "sites": 8,
     "formats": 19,
-    "articles": 719,
-    "ai": 49,
-    "aiZh": 28,
-    "aiEn": 21
+    "articles": 773,
+    "ai": 71,
+    "aiZh": 39,
+    "aiEn": 32
   },
-  "catalog_bytes": 648981
+  "catalog_bytes": 732806
 }

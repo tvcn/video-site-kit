@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-kt-190-video-camera
+commons_title: File:KT-190 video camera.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:KT-190_video_camera.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/KT-190_video_camera.jpg/1920px-KT-190_video_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/24/KT-190_video_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Runner1616
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 3054x2535
+saved_dimensions: 1600x1328
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Soviet broadcasting camera KT-190 for ENG/EFP
+categories: CC-Zero|Video cameras|Television cameras|Broadcasting equipment|Self-published work|ENG cameras
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

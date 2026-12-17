@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-digico-quantum-852-digital-mixing-console-202507
+commons_title: File:DiGiCo Quantum 852 Digital Mixing Console 20250726120254.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:DiGiCo_Quantum_852_Digital_Mixing_Console_20250726120254.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/DiGiCo_Quantum_852_Digital_Mixing_Console_20250726120254.jpg/1920px-DiGiCo_Quantum_852_Digital_Mixing_Console_20250726120254.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/2a/DiGiCo_Quantum_852_Digital_Mixing_Console_20250726120254.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: TurnOnTheNight
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 6000x4000
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: DiGiCo Quantum 852 Digital Mixing Console
+categories: DiGiCo|Self-published work|Digital audio consoles|China photographs taken on 2025-07-26|BIRTV 2025|Taken with Panasonic Lumix DC-S5M2X and Panasonic Lumix S 24-105mm F4 Macro O.I.S. by User:TurnOnTheNight
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

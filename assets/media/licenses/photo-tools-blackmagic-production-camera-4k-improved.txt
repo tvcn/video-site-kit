@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-blackmagic-production-camera-4k-improved
+commons_title: File:Blackmagic Production Camera 4K (improved).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Blackmagic_Production_Camera_4K_(improved).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Blackmagic_Production_Camera_4K_%28improved%29.jpg/1920px-Blackmagic_Production_Camera_4K_%28improved%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/8a/Blackmagic_Production_Camera_4K_%28improved%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Smashing Film
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 5184x2912
+saved_dimensions: 1600x899
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Blackmagic Production Camera 4K — это профессиональная портативная кинокамера форматов Ultra HD TV и 4K, обладающая широкоформатным сенсором Super 35, высококачественным кадровым затвором, байонетом под сменную оптику EF и записью в компрессированные файловые форматы CinemaDNG RAW и Apple ProRes 422 (HQ).
+categories: Blackmagic Cinema Camera|Self-published work|Extracted images
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-agfa-f28mm-ver-01-02
+commons_title: File:Agfa F28mm ver 01 02.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Agfa_F28mm_ver_01_02.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Agfa_F28mm_ver_01_02.jpg/1920px-Agfa_F28mm_ver_01_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/31/Agfa_F28mm_ver_01_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Alexey V. Kurochkin
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4078x3261
+saved_dimensions: 1600x1279
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Photographic lens AGFA COLOR MULTI-COATED 1:2.8 f=28 mm (front view)
+categories: Taken with Pentax K-1 II|Self-published work|Agfa Color Multi-Coated 1:2.8 f=28mm|Photographs by Alexey V. Kurochkin|Cameras and lenses on wooden background|Focus stacking images of lenses|Edited in Affinity Photo|Taken with Laowa 105mm F2.0 STF|Focus stacking images by User:LexKurochkin
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

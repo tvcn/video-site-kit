@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-nintendo-switch-console-docked-wjoyconrb
+commons_title: File:Nintendo-Switch-Console-Docked-wJoyConRB.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Console-Docked-wJoyConRB.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nintendo-Switch-Console-Docked-wJoyConRB.jpg/1920px-Nintendo-Switch-Console-Docked-wJoyConRB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/76/Nintendo-Switch-Console-Docked-wJoyConRB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Evan-Amos
+credit: Own work
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 4900x2800
+saved_dimensions: 1600x914
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: The Nintendo Switch, a hybrid portable/home console released by Nintendo in 2017. It is shown here in the docked/home mode, with the controllers detached from the main unit and in the included grip.
+categories: Taken with Nikon D7100|Nintendo Switch|With trademark|Self-published work|Featured pictures on Wikipedia, English|PD-self|Featured pictures on Wikipedia, Persian|Evan Amos|Nintendo Switch Dock|Handheld game consoles on white background
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-sony-d1-vtr
+commons_title: File:Sony D1 VTR.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sony_D1_VTR.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Sony_D1_VTR.jpg/1920px-Sony_D1_VTR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/94/Sony_D1_VTR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Keoni Tyler
+credit: Used my camera to take a picture of the machine in my editing suite
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-17
+source_dimensions: 2048x1536
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Sony D1 4:2:2 2nd Generation DVR-2100 VTR, $120,000 U.S. MSRP, circa 1989. Photo courtesy of Keoni Tyler, Film & Television Director-Writer-Editor, Hollywood
+categories: GFDL|Taken with BlackBerry Tour|License migration redundant|Self-published work|Uploaded with en.wp upload wizard|Sony broadcasting equipment|Sony digital video tape recorders|D-1 (video)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

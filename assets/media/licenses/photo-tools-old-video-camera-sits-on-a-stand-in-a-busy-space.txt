@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-old-video-camera-sits-on-a-stand-in-a-busy-space
+commons_title: File:Old video camera sits on a stand in a busy space.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Old_video_camera_sits_on_a_stand_in_a_busy_space.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Old_video_camera_sits_on_a_stand_in_a_busy_space.jpg/1920px-Old_video_camera_sits_on_a_stand_in_a_busy_space.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/cc/Old_video_camera_sits_on_a_stand_in_a_busy_space.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Shixart1985
+credit: Own work
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 5499x3659
+saved_dimensions: 1600x1065
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: An old video camera is mounted on a stand, capturing the busy atmosphere of a room filled with people talking and interacting. The space has a lively energy.
+categories: Nikon lenses|Video cameras|Self-published work|Ikegami television cameras
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

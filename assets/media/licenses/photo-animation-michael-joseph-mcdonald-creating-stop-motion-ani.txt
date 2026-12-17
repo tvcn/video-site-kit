@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-animation-michael-joseph-mcdonald-creating-stop-motion-ani
+commons_title: File:Michael Joseph McDonald creating stop-motion animation for 6,000 Waiting, 2019.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Michael_Joseph_McDonald_creating_stop-motion_animation_for_6,000_Waiting,_2019.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Michael_Joseph_McDonald_creating_stop-motion_animation_for_6%2C000_Waiting%2C_2019.jpg/1920px-Michael_Joseph_McDonald_creating_stop-motion_animation_for_6%2C000_Waiting%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f9/Michael_Joseph_McDonald_creating_stop-motion_animation_for_6%2C000_Waiting%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: CopperHerons35
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 4032x3024
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Michael Joseph McDonald working on a stop-motion sequence in Montreal, Canada for 6,000 Waiting, 2019
+categories: CC-Zero|Stop motion|Animation|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

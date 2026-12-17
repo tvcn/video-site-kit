@@ -10,30 +10,30 @@ const read = (rel) => fs.readFileSync(path.join(root, rel), 'utf8');
 const json = (rel) => JSON.parse(read(rel));
 const exists = (rel) => fs.existsSync(path.join(root, rel));
 
-test('V4 metrics: 670 pairs / 450 deep / 20 paths / 49 AI / 2030 media', () => {
+test('V4 metrics: 702 pairs / 702 deep / 20 paths / 71 AI / 2765 media', () => {
   const m = json('generator/audits/site-metrics.json');
-  assert.equal(m.pairs, 670);
-  assert.equal(m.documents, 1340);
-  assert.equal(m.deep_pairs, 450);
+  assert.equal(m.pairs, 702);
+  assert.equal(m.documents, 1404);
+  assert.equal(m.deep_pairs, 702);
   assert.equal(m.paths, 20);
   assert.equal(m.paths_main, 14);
   assert.equal(m.paths_sub, 6);
-  assert.equal(m.ai_pages, 49);
-  assert.equal(m.media.total, 2030);
-  assert.equal(m.search_entries, 719);
+  assert.equal(m.ai_pages, 71);
+  assert.equal(m.media.total, 2765);
+  assert.equal(m.search_entries, 773);
 });
 
-test('V4 counts: sitemap total is 1,561', () => {
-  assert.equal(json('generator/audits/site-metrics.json').sitemap_total, 1561);
+test('V4 counts: sitemap total is 1,657', () => {
+  assert.equal(json('generator/audits/site-metrics.json').sitemap_total, 1657);
 });
 
-test('V4 app catalog: 719 entries (670 pairs + 49 AI) and 20 paths', () => {
+test('V4 app catalog: 773 entries (702 pairs + 71 AI) and 20 paths', () => {
   const c = json('out/main/app/tvcn-catalog.json');
-  assert.equal(c.articles.length, 719);
+  assert.equal(c.articles.length, 773);
   assert.equal(c.paths.length, 20);
-  assert.equal(c.stats.aiZh, 28);
-  assert.equal(c.stats.aiEn, 21);
-  assert.equal(c.articles.filter((a) => a.site === 'ai').length, 49);
+  assert.equal(c.stats.aiZh, 39);
+  assert.equal(c.stats.aiEn, 32);
+  assert.equal(c.articles.filter((a) => a.site === 'ai').length, 71);
 });
 
 test('V4 app catalog: canonical URLs have no duplicated /en/en prefix', () => {
@@ -45,16 +45,16 @@ test('V4 app catalog: canonical URLs have no duplicated /en/en prefix', () => {
   }
 });
 
-test('V4 global search index zh: 698 entries incl. 28 AI', () => {
+test('V4 global search index zh: 741 entries incl. 39 AI', () => {
   const idx = json('out/main/search-index-global-zh.json');
-  assert.equal(idx.length, 698);
-  assert.equal(idx.filter((x) => x.site === 'ai').length, 28);
+  assert.equal(idx.length, 741);
+  assert.equal(idx.filter((x) => x.site === 'ai').length, 39);
 });
 
-test('V4 global search index en: 691 entries incl. 21 AI', () => {
+test('V4 global search index en: 734 entries incl. 32 AI', () => {
   const idx = json('out/main/search-index-global-en.json');
-  assert.equal(idx.length, 691);
-  assert.equal(idx.filter((x) => x.site === 'ai').length, 21);
+  assert.equal(idx.length, 734);
+  assert.equal(idx.filter((x) => x.site === 'ai').length, 32);
 });
 
 test('V4 paths page: dynamic 20 paths heading and 20 cards', () => {
@@ -78,7 +78,7 @@ test('V4 app boot: catalog loaded only for catalog routes', () => {
   assert.ok(boot.includes('__TVCN_CATALOG__'));
 });
 
-test('V4 AI shell: 59 HTML swapped to shared CSS/static-ui without stale ?v=20261128', () => {
+test('V4 AI shell: 80 HTML swapped to shared CSS/static-ui without stale ?v=20261128', () => {
   const dir = path.join(root, 'out/ai');
   const files = [];
   (function walk(d) {
@@ -87,7 +87,7 @@ test('V4 AI shell: 59 HTML swapped to shared CSS/static-ui without stale ?v=2026
       if (e.isDirectory()) walk(p); else if (e.name === 'index.html') files.push(p);
     }
   })(dir);
-  assert.ok(files.length >= 55);
+  assert.ok(files.length >= 71);
   for (const f of files) {
     const h = fs.readFileSync(f, 'utf8');
     assert.ok(!h.includes('20261128'), path.relative(root, f));
@@ -97,11 +97,11 @@ test('V4 AI shell: 59 HTML swapped to shared CSS/static-ui without stale ?v=2026
   }
 });
 
-test('V4 AI feeds: zh feed 49 entries, en feed exists', () => {
+test('V4 AI feeds: zh feed 71 entries, en feed exists', () => {
   const zh = read('out/ai/feed.xml');
-  assert.equal((zh.match(/<entry>/g) || []).length, 49);
+  assert.equal((zh.match(/<entry>/g) || []).length, 71);
   const en = read('out/ai/en/feed.xml');
-  assert.ok((en.match(/<entry>/g) || []).length >= 20);
+  assert.ok((en.match(/<entry>/g) || []).length >= 32);
 });
 
 test('V4 AI sw and offline exist', () => {

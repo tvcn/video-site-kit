@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-scott-alexander-and-larry-karaszewski
+commons_title: File:Scott Alexander and Larry Karaszewski.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Scott_Alexander_and_Larry_Karaszewski.jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Scott_Alexander_and_Larry_Karaszewski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f0/Scott_Alexander_and_Larry_Karaszewski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Poorlarry
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 1500x1200
+saved_dimensions: 1500x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: The screenwriting team of Scott Alexander and Larry Karaszewski
+categories: Self-published work|Black and white photographs of screenwriters
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

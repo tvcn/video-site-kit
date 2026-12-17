@@ -8,8 +8,8 @@
     "home": {
       "url": "/app/",
       "snapshot": "generator/golden/app-home.png",
-      "bytes": 419423,
-      "sha256": "c08844081a4bb2ac8d93334657d08b19163f24b5393e94cf44fa8cd7bb31260e"
+      "bytes": 365285,
+      "sha256": "a9bc667af1b005bb676cb71685e9537148c4f0c13520c16772398735e343eff5"
     },
     "search": {
       "url": "/app/?r=search",

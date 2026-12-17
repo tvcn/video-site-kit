@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-drum-set-in-a-music-studio-with-wooden-walls
+commons_title: File:Drum set in a music studio with wooden walls.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Drum_set_in_a_music_studio_with_wooden_walls.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Drum_set_in_a_music_studio_with_wooden_walls.jpg/1920px-Drum_set_in_a_music_studio_with_wooden_walls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/80/Drum_set_in_a_music_studio_with_wooden_walls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Shixart1985
+credit: Own work
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 6048x4032
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: A drum set is set up in a music studio with wooden walls. Equipment and instruments are arranged around the space for a recording session.
+categories: Self-published work|Microphones in 2026|Recording studio equipment|2020s drum-kits
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

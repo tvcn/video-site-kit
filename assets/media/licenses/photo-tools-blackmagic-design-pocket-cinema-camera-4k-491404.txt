@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-blackmagic-design-pocket-cinema-camera-4k-491404
+commons_title: File:Blackmagic Design Pocket Cinema Camera 4K (49140477487).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Blackmagic_Design_Pocket_Cinema_Camera_4K_(49140477487).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Blackmagic_Design_Pocket_Cinema_Camera_4K_%2849140477487%29.jpg/1920px-Blackmagic_Design_Pocket_Cinema_Camera_4K_%2849140477487%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/91/Blackmagic_Design_Pocket_Cinema_Camera_4K_%2849140477487%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Dennis Dudda
+credit: Blackmagic Design // Pocket Cinema Camera 4K
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 5472x3648
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: VIDEO totale // Equipsment // Rent
+categories: Flickr images reviewed by FlickreviewR 2|Pocket Cinema Camera 4K
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

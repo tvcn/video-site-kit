@@ -2,10 +2,12 @@
 """V4-33: keep served images <=200 KiB and fill missing img dimensions.
 Runs on out/ after assemble/postprocess-ai, before audits and manifest.
 """
+import hashlib
 import io
 import json
 import os
 import re
+import shutil
 import sys
 
 from PIL import Image
@@ -13,7 +15,20 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, "out")
 LIMIT = 200 * 1024
+CACHE_DIR = os.path.join(ROOT, "generator", "cache", "opt-images")
 IMG_EXT = (".jpg", ".jpeg", ".png", ".webp", ".avif", ".gif")
+
+
+def file_sha(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def cache_path(sha, ext):
+    return os.path.join(CACHE_DIR, f"{sha}{ext.lower()}")
 
 
 def optimize_image(path):
@@ -21,6 +36,13 @@ def optimize_image(path):
     if before <= LIMIT:
         return None
     ext = os.path.splitext(path)[1].lower()
+    sha = file_sha(path)
+    cached = cache_path(sha, ext)
+    if os.path.isfile(cached) and os.path.getsize(cached) < before:
+        os.makedirs(CACHE_DIR, exist_ok=True)
+        with open(cached, "rb") as src, open(path, "wb") as dst:
+            shutil.copyfileobj(src, dst)
+        return {"path": os.path.relpath(path, ROOT).replace(os.sep, "/"), "before": before, "after": os.path.getsize(cached), "cached": True}
     try:
         im = Image.open(path)
         im.load()
@@ -77,6 +99,9 @@ def optimize_image(path):
     if len(data) < before:
         with open(path, "wb") as fh:
             fh.write(data)
+        os.makedirs(CACHE_DIR, exist_ok=True)
+        with open(cached, "wb") as fh:
+            fh.write(data)
         return {"path": os.path.relpath(path, ROOT).replace(os.sep, "/"), "before": before, "after": len(data), "size": list(orig_size), "changed": changed}
     return None
 
@@ -127,17 +152,21 @@ def parse_dimensions(path):
 
 
 def fix_html():
+    import time
     fixed_files = 0
     fixed_tags = 0
     missing = []
+    t_read = t_sub = t_write = 0.0
     for base, _, files in os.walk(OUT):
         for name in files:
             if not name.endswith(".html"):
                 continue
             path = os.path.join(base, name)
             site_root = os.path.join(OUT, os.path.relpath(path, OUT).split(os.sep)[0])
+            _t = time.time()
             with open(path, "r", encoding="utf-8") as fh:
                 html = fh.read()
+            t_read += time.time() - _t
             if "<img" not in html:
                 continue
 
@@ -159,13 +188,16 @@ def fix_html():
                         missing.append(os.path.relpath(path, OUT).replace(os.sep, "/"))
                     return tag
                 new = tag
-                dims = parse_dimensions(candidate)
-                if dims and (not re.search(r"\bwidth=", new) or not re.search(r"\bheight=", new)):
-                    w, h = dims
-                    if not re.search(r"\bwidth=", new):
-                        new = new[:-1] + f' width="{w}"' + ">"
-                    if not re.search(r"\bheight=", new):
-                        new = new[:-1] + f' height="{h}"' + ">"
+                has_w = re.search(r"\bwidth=", new)
+                has_h = re.search(r"\bheight=", new)
+                if not has_w or not has_h:
+                    dims = parse_dimensions(candidate)
+                    if dims:
+                        w, h = dims
+                        if not has_w:
+                            new = new[:-1] + f' width="{w}"' + ">"
+                        if not has_h:
+                            new = new[:-1] + f' height="{h}"' + ">"
                 if not re.search(r"\bloading=", new):
                     new = new[:-1] + ' loading="lazy"' + ">"
                 if not re.search(r"\bdecoding=", new):
@@ -174,17 +206,23 @@ def fix_html():
                     fixed_tags += 1
                 return new
 
+            _t = time.time()
             new_html = IMG_RE.sub(repl, html)
+            t_sub += time.time() - _t
             if new_html != html:
+                _t = time.time()
                 with open(path, "w", encoding="utf-8", newline="") as fh:
                     fh.write(new_html)
+                t_write += time.time() - _t
                 fixed_files += 1
-    return {"files": fixed_files, "tags": fixed_tags, "unresolved": len(missing), "unresolved_sample": missing[:10]}
+    return {"files": fixed_files, "tags": fixed_tags, "unresolved": len(missing), "unresolved_sample": missing[:10], "seconds": {"read": round(t_read, 2), "sub": round(t_sub, 2), "write": round(t_write, 2)}}
 
 
 def main():
     imgs = walk_images()
-    html = fix_html()
+    # HTML attribute backfill lives in generator/scripts/fix-html-images.mjs
+    # (one fast Node pass); this script only enforces the 200 KiB raster budget.
+    html = {"skipped": "handled by fix-html-images.mjs"}
     report = {
         "generated_at": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat(),
         "limit_bytes": LIMIT,

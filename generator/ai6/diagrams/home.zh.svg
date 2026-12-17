@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
+  <title id="title">AI 视频交付六步流程图</title>
+  <desc id="desc">从交付物、路线、镜头表、生成、剪辑到验收的六个步骤；任何一步不通过就回到上一步修正，不带问题进入下一环。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#8fe3c2"/></marker>
+    <style>
+      .bg{fill:#0d1513}.card{fill:#182823;stroke:#3b5b50}.accent{fill:#8fe3c2}.muted{fill:#a8bdb5}.text{fill:#f2f6f4}.small{font-size:14px}.body{font-size:18px;font-weight:700}.label{font-size:13px;font-weight:700;letter-spacing:1.5px}.title{font-size:28px;font-weight:700}.sub{font-size:15px}.flow{fill:none;stroke:#8fe3c2;stroke-width:3;marker-end:url(#arrow)}text{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif}
+    </style>
+  </defs>
+  <rect class="bg" width="1280" height="420"/>
+  <text class="label accent" x="48" y="46">DELIVERY FLOW / 任务关系</text>
+  <text class="title text" x="48" y="86">先定交付物，再走六步；每步都有可验收的产出</text>
+  <text class="sub muted" x="48" y="116">不是“生成一段视频”，而是把一句需求变成能上传、能交付的成片。</text>
+
+  <rect class="card" x="48" y="152" width="176" height="156" rx="14"/>
+  <text class="label accent" x="66" y="182">01 / 交付物</text>
+  <text class="body text" x="66" y="214">平台与时长</text>
+  <text class="small muted" x="66" y="242">横屏或竖屏</text>
+  <text class="small muted" x="66" y="266">用途与卖点</text>
+  <text class="small muted" x="66" y="290">预算与截止</text>
+  <path class="flow" d="M228 230 H244"/>
+
+  <rect class="card" x="248" y="152" width="176" height="156" rx="14"/>
+  <text class="label accent" x="266" y="182">02 / 路线</text>
+  <text class="body text" x="266" y="214">只选一条</text>
+  <text class="small muted" x="266" y="242">90 秒短剧</text>
+  <text class="small muted" x="266" y="266">15 秒短片</text>
+  <text class="small muted" x="266" y="290">品牌 / 口播</text>
+  <path class="flow" d="M428 230 H444"/>
+
+  <rect class="card" x="448" y="152" width="176" height="156" rx="14"/>
+  <text class="label accent" x="466" y="182">03 / 镜头表</text>
+  <text class="body text" x="466" y="214">先写后生成</text>
+  <text class="small muted" x="466" y="242">镜号 / 景别 / 时长</text>
+  <text class="small muted" x="466" y="266">动作与对白</text>
+  <text class="small muted" x="466" y="290">参考与连续性</text>
+  <path class="flow" d="M628 230 H644"/>
+
+  <rect class="card" x="648" y="152" width="176" height="156" rx="14"/>
+  <text class="label accent" x="666" y="182">04 / 生成</text>
+  <text class="body text" x="666" y="214">按镜头抽条</text>
+  <text class="small muted" x="666" y="242">主选 / 备用工具</text>
+  <text class="small muted" x="666" y="266">三遍法与选条</text>
+  <text class="small muted" x="666" y="290">记录提示词</text>
+  <path class="flow" d="M828 230 H844"/>
+
+  <rect class="card" x="848" y="152" width="176" height="156" rx="14"/>
+  <text class="label accent" x="866" y="182">05 / 剪辑</text>
+  <text class="body text" x="866" y="214">节奏与声音</text>
+  <text class="small muted" x="866" y="242">粗剪 / 字幕</text>
+  <text class="small muted" x="866" y="266">配音 / 环境声</text>
+  <text class="small muted" x="866" y="290">响度与转场</text>
+  <path class="flow" d="M1028 230 H1044"/>
+
+  <rect class="card" x="1048" y="152" width="184" height="156" rx="14"/>
+  <text class="label accent" x="1066" y="182">06 / 验收</text>
+  <text class="body text" x="1066" y="214">能上传再交付</text>
+  <text class="small muted" x="1066" y="242">手 / 脸 / 闪烁</text>
+  <text class="small muted" x="1066" y="266">音画同步 / 错字</text>
+  <text class="small muted" x="1066" y="290">规格 / 命名归档</text>
+
+  <path d="M1140 318 V346 H136 V322" fill="none" stroke="#a8bdb5" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <rect x="486" y="330" width="308" height="32" rx="16" fill="#15211e" stroke="#2e443d"/>
+  <text class="small muted" x="640" y="351" text-anchor="middle">任何一步不过 → 回到上一步修，不带病进入下一环</text>
+</svg>

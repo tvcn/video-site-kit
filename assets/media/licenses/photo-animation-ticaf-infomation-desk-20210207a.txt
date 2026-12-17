@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-animation-ticaf-infomation-desk-20210207a
+commons_title: File:TICAF infomation desk 20210207a.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:TICAF_infomation_desk_20210207a.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/TICAF_infomation_desk_20210207a.jpg/1920px-TICAF_infomation_desk_20210207a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/21/TICAF_infomation_desk_20210207a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Solomon203
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4352x2448
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: ​2021台北國際動漫節，大會服務台。
+categories: Information desks in Taiwan|Self-published work|Photographs by Solomon203 taken in 2021|2021 Taipei International Comics & Animation Festival
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

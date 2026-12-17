@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-photo-two-female-technicians-at-editing-tables-w
+commons_title: File:Photo Two female technicians at editing tables working on film reels 1930 - Touring Club Italiano 04 0690.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Photo_Two_female_technicians_at_editing_tables_working_on_film_reels_1930_-_Touring_Club_Italiano_04_0690.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Photo_Two_female_technicians_at_editing_tables_working_on_film_reels_1930_-_Touring_Club_Italiano_04_0690.jpg/1920px-Photo_Two_female_technicians_at_editing_tables_working_on_film_reels_1930_-_Touring_Club_Italiano_04_0690.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d6/Photo_Two_female_technicians_at_editing_tables_working_on_film_reels_1930_-_Touring_Club_Italiano_04_0690.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Unknown authorUnknown author
+credit: Touring Club Italiano
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 3657x2695
+saved_dimensions: 1600x1179
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Two female technicians at editing tables working on film reels.
+categories: Film editing|Cines|Film production companies of Italy|Uploaded with OpenRefine|Items with VRTS permission confirmed|Making of films|Women at work in Italy|Template Unknown (author)|1930 in Rome|Media from Archivio Storico Touring Club Italiano|Cines films|1930 Touring Club Italiano photos|Media provided by Touring Club Italiano in 2024|Touring Club Italiano photos of cinema
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

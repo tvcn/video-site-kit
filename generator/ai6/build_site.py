@@ -17,14 +17,14 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(HERE / "content"))
 
 from schema import SITE_URL, DATE, load_cards, card_by_id, article_page, simple_page, site_header, site_footer, esc  # noqa: E402
-import pages_start, pages_drama, pages_drama2, pages_short, pages_ext, pages_kb, pages_kb2, pages_fix, pages_lab, pages_en, pages_en_drama, pages_en_short, pages_en_hubs, home  # noqa: E402
+import pages_start, pages_drama, pages_drama2, pages_short, pages_ext, pages_kb, pages_kb2, pages_fix, pages_lab, pages_v4, pages_en, pages_en_drama, pages_en_short, pages_en_hubs, home  # noqa: E402
 
 PAGES = (
     pages_start.PAGES + pages_drama.PAGES + pages_drama2.PAGES + pages_short.PAGES
     + pages_ext.PAGES + pages_kb.PAGES + pages_kb2.PAGES + pages_fix.PAGES
-    + pages_lab.PAGES
+    + pages_lab.PAGES + pages_v4.PAGES
 )
-EN_PAGES = pages_en.PAGES + pages_lab.EN_PAGES + pages_en_hubs.PAGES + pages_en_drama.PAGES + pages_en_short.PAGES
+EN_PAGES = pages_en.PAGES + pages_lab.EN_PAGES + pages_en_hubs.PAGES + pages_en_drama.PAGES + pages_en_short.PAGES + pages_v4.EN_PAGES
 
 
 def out_path(site_root, url_path):
@@ -184,8 +184,8 @@ def main():
         shutil.copytree(HERE / "diagrams", site_root / "assets" / "diagrams", dirs_exist_ok=True)
 
     # Homepages
-    zh_home = home.home_zh(PAGES, cards)
-    en_home = home.home_en(EN_PAGES, cards)
+    zh_home = home.home_zh(PAGES, cards, len(EN_PAGES))
+    en_home = home.home_en(EN_PAGES, cards, len(PAGES))
     (site_root / "index.html").write_text(
         simple_page("zh", "AI 视频工作库", f"{len(PAGES)+1} 个中文页 + {len(EN_PAGES)+1} 个英文页：短剧、短视频、产品、口播、工具与模型、排障交付。只用解释性图解，按任务选工具。", "/", zh_home, section="AI 视频", page_type="website", section_key="start", en_path="/en/", zh_path="/"),
         encoding="utf-8")
@@ -222,8 +222,8 @@ def main():
 
     # Search pages + indexes
     for lang, path, entries, idx_rel in (
-        ("zh", "/search/", zh_entries + [search_entry("首页", "/", "开始", "首页", "五个入口、三条路线、28 中文页 + 21 英文页", "首页 28 页 五个入口")], "search-index.json"),
-        ("en", "/en/search/", en_entries + [search_entry("Home", "/en/", "Start", "Home", "Five entries, three routes, fourteen English pages", "home five entries three routes")], "en/search-index.json"),
+        ("zh", "/search/", zh_entries + [search_entry("首页", "/", "开始", "首页", f"五个入口、三条路线、{len(PAGES)} 中文页 + {len(EN_PAGES)} 英文页", f"首页 {len(PAGES)} 页 五个入口")], "search-index.json"),
+        ("en", "/en/search/", en_entries + [search_entry("Home", "/en/", "Start", "Home", f"Five entries, three routes, {len(EN_PAGES)} English pages", "home five entries three routes")], "en/search-index.json"),
     ):
         target = out_path(site_root, path)
         target.parent.mkdir(parents=True, exist_ok=True)

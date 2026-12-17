@@ -28,6 +28,7 @@ const seo = load('seo-audit.json', {});
 const contrast = load('a11y-contrast.json', {});
 const online = load('online-verify.json', null);
 const imagePipeline = load('image-pipeline.json', {});
+const perfBudgetSpec = load('../../site-kit/perf-budget.json', {});
 
 const prev = load('dashboard.json', null);
 const prevMetrics = prev?.metrics || {};
@@ -108,12 +109,12 @@ const md = `# TVCN 质量看板
 
 | 指标 | 当前 | 上次 | 变化 | 说明 |
 |---|---:|---:|---:|---|
-| 内容对（中英双语） | ${metrics['content.pairs']} | ${fmt(prevMetrics['content.pairs'])} | ${fmtDelta('content.pairs')} | content Markdown 唯一源，V2 总量目标见计划 |
+| 内容对（中英双语） | ${metrics['content.pairs']} | ${fmt(prevMetrics['content.pairs'])} | ${fmtDelta('content.pairs')} | content Markdown 唯一源（中英成对） |
 | 文档篇数 | ${metrics['content.documents']} | ${fmt(prevMetrics['content.documents'])} | ${fmtDelta('content.documents')} | 中英各一份 |
-| 深读对（depth=deep） | ${metrics['content.deep_pairs']} | ${fmt(prevMetrics['content.deep_pairs'])} | ${fmtDelta('content.deep_pairs')} | V2 目标 400 |
+| 深读对（depth=deep） | ${metrics['content.deep_pairs']} | ${fmt(prevMetrics['content.deep_pairs'])} | ${fmtDelta('content.deep_pairs')} | V4 目标 ≥600 对 |
 | 图片登记素材 | ${metrics['media.registry_assets']} | ${fmt(prevMetrics['media.registry_assets'])} | ${fmtDelta('media.registry_assets')} | 原创图解 ${diagrams} · AI 示意 ${aiCount} · 授权照片 ${photos} |
 | 未登记渲染图片 | ${fmt(metrics['media.unregistered_rendered'])} | ${fmt(prevMetrics['media.unregistered_rendered'])} | ${fmtDelta('media.unregistered_rendered')} | 门槛：0 |
-| 图片管线派生 WebP/OG | ${imagePipeline.assets_processed ?? '—'} 素材 | — | — | 640/960/1280 WebP + 1200×630 OG |
+| 图片管线派生 WebP/OG | ${imagePipeline.assets_processed ?? '—'} 素材 | — | — | ${(imagePipeline.widths || [400, 800]).join('/')} WebP + 1200×630 OG |
 
 ## 出版级与深度门禁
 
@@ -136,11 +137,11 @@ const md = `# TVCN 质量看板
 |---|---:|---:|---:|---|
 | 构建产物文件数 | ${fmt(metrics['build.files'])} | ${fmt(prevMetrics['build.files'])} | ${fmtDelta('build.files')} | out/ 全量 |
 | 构建产物体积（MB） | ${metrics['build.bytes'] ? round(metrics['build.bytes'] / 1048576, 1) : '—'} | ${prevMetrics['build.bytes'] ? round(prevMetrics['build.bytes'] / 1048576, 1) : '—'} | ${delta['build.bytes'] !== null ? round(delta['build.bytes'] / 1048576, 1) : '—'} | 含派生 WebP |
-| 全量构建耗时（秒） | ${fmt(metrics['build.duration_seconds'])} | ${fmt(prevMetrics['build.duration_seconds'])} | ${fmtDelta('build.duration_seconds')} | 目标 ≤180 |
-| 最大 HTML 字节 | ${fmt(metrics['perf.html_max_bytes'])} | ${fmt(prevMetrics['perf.html_max_bytes'])} | ${fmtDelta('perf.html_max_bytes')} | 预算 51200（不含 /app/） |
-| 最大单站 CSS gzip 字节 | ${fmt(metrics['perf.css_gzip_max_bytes'])} | ${fmt(prevMetrics['perf.css_gzip_max_bytes'])} | ${fmtDelta('perf.css_gzip_max_bytes')} | 预算 15360 |
+| 全量构建耗时（秒） | ${fmt(metrics['build.duration_seconds'])} | ${fmt(prevMetrics['build.duration_seconds'])} | ${fmtDelta('build.duration_seconds')} | V4 目标 ≤60 |
+| 最大 HTML 字节 | ${fmt(metrics['perf.html_max_bytes'])} | ${fmt(prevMetrics['perf.html_max_bytes'])} | ${fmtDelta('perf.html_max_bytes')} | 预算 ${perfBudgetSpec.html_max_bytes || 51200}（不含 /app/） |
+| 最大单站 CSS gzip 字节 | ${fmt(metrics['perf.css_gzip_max_bytes'])} | ${fmt(prevMetrics['perf.css_gzip_max_bytes'])} | ${fmtDelta('perf.css_gzip_max_bytes')} | 预算 ${perfBudgetSpec.css_total_max_gzip_bytes || 20480} |
 | 静态无障碍问题数 | ${fmt(metrics['a11y.error_count'])} | ${fmt(prevMetrics['a11y.error_count'])} | ${fmtDelta('a11y.error_count')} | 静态 WCAG 2.2 AA 检查 |
-| Schema 错误数 | ${fmt(metrics['schema.errors'])} | ${fmt(prevMetrics['schema.errors'])} | ${fmtDelta('schema.errors')} | 1026 篇 frontmatter |
+| Schema 错误数 | ${fmt(metrics['schema.errors'])} | ${fmt(prevMetrics['schema.errors'])} | ${fmtDelta('schema.errors')} | ${meta.documents} 篇 frontmatter |
 | SEO 问题数 | ${fmt(metrics['seo.issues'])} | ${fmt(prevMetrics['seo.issues'])} | ${fmtDelta('seo.issues')} | seo-audit |
 | 对比度失败数 | ${fmt(metrics['contrast.failed'])} | ${fmt(prevMetrics['contrast.failed'])} | ${fmtDelta('contrast.failed')} | a11y-contrast-audit |
 

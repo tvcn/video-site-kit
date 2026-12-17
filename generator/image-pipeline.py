@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """W5-7 image engineering pipeline.
 
-Generates WebP derivatives (640/960/1280 w) + a 1200x630 social/OG crop for every
+Generates WebP derivatives (400/800 w) + a 1200x630 social/OG crop for every
 raster asset registered in assets/media/registry.json, plus a compressed
 assets/og-cover.jpg for the default OG image. Writes derivative metadata back to
 the registry so the page builder can emit <picture srcset> markup.
@@ -29,7 +29,7 @@ ROOT = Path(os.environ.get("TVCN_ROOT") or Path(__file__).resolve().parents[1]).
 REGISTRY = ROOT / "assets/media/registry.json"
 OUT_DIR = ROOT / "assets/media/derived"
 REPORT = ROOT / "generator/audits/image-pipeline.json"
-WIDTHS = (640, 960, 1280)
+WIDTHS = (400, 800)
 OG_SIZE = (1200, 630)
 OG_MAX_BYTES = 120 * 1024
 TODAY = "2026-12-16"
@@ -65,6 +65,41 @@ def up_to_date(target: Path, source: Path) -> bool:
     return target.exists() and target.stat().st_mtime >= source.stat().st_mtime and target.stat().st_size > 0
 
 
+def fast_reuse(asset: dict, source: Path, fp: str) -> dict | None:
+    """Reuse existing derivative files when the source fingerprint and target sizes match."""
+    if asset.get("_src_fp") not in (None, fp):
+        return None
+    der = asset.get("derivatives") or {}
+    webps = der.get("webp") or []
+    og = der.get("og") or {}
+    picked = []
+    for w in WIDTHS:
+        entry = next((e for e in webps if e.get("width") == w and e.get("path", "").endswith(f"-{w}.webp")), None)
+        if not entry:
+            if w == WIDTHS[-1] and (asset.get("_src_width") or 99999) < WIDTHS[-1] and picked:
+                continue
+            return None
+        target = ROOT / entry["path"]
+        if not target.exists() or target.stat().st_size != entry.get("bytes"):
+            return None
+        picked.append(entry)
+    if not og.get("path"):
+        return None
+    og_path = ROOT / og["path"]
+    if not og_path.exists() or og_path.stat().st_size != og.get("bytes"):
+        return None
+    asset["derivatives"] = {"webp": picked, "og": og}
+    asset["_src_fp"] = fp
+    return {
+        "id": asset["id"],
+        "source": asset["files"]["zh"] if asset.get("files", {}).get("zh") else asset["files"]["en"],
+        "source_bytes": source.stat().st_size,
+        "webp": sum(e["bytes"] for e in picked),
+        "webp_count": len(picked),
+        "og_bytes": og["bytes"],
+    }
+
+
 def process_asset(asset: dict, force: bool) -> dict:
     files = asset.get("files") or {}
     source_rel = files.get("zh") or files.get("en") or ""
@@ -74,6 +109,13 @@ def process_asset(asset: dict, force: bool) -> dict:
     if not source.exists() or source.suffix.lower() not in {".jpg", ".jpeg", ".png", ".webp"}:
         return {"id": asset["id"], "skipped": "non-raster-or-missing"}
     aid = asset["id"]
+    st = source.stat()
+    fp = f"{st.st_mtime_ns}:{st.st_size}"
+    if not force:
+        reused = fast_reuse(asset, source, fp)
+        if reused:
+            return reused
+    asset.pop("_src_fp", None)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     with Image.open(source) as im:
         im.load()
@@ -88,7 +130,7 @@ def process_asset(asset: dict, force: bool) -> dict:
             out = OUT_DIR / f"{aid}-{target_w}.webp"
             if force or not up_to_date(out, source):
                 resized = rgb.resize((target_w, target_h), Image.LANCZOS)
-                resized.save(out, "WEBP", quality=78, method=6)
+                resized.save(out, "WEBP", quality=68, method=6)
             webp_entries.append({
                 "format": "webp",
                 "width": target_w,
@@ -115,6 +157,8 @@ def process_asset(asset: dict, force: bool) -> dict:
             "sha256": sha256_file(og_out),
         }
     asset["derivatives"] = {"webp": webp_entries, "og": og_entry}
+    asset["_src_fp"] = fp
+    asset["_src_width"] = orig_w
     asset.setdefault("editorial_note", "AI 示意图，仅作概念示意，非实拍。")
     return {
         "id": aid,
@@ -203,3 +247,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

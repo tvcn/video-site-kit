@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-vintage-radio-microphone-attach-the-mike-to-your
+commons_title: File:Vintage Radio Microphone, Attach the Mike to Your Radio to Broadcast Your Voice or Music, Empire Radio & Television, Brooklyn, N.Y. (9758989506).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Vintage_Radio_Microphone,_Attach_the_Mike_to_Your_Radio_to_Broadcast_Your_Voice_or_Music,_Empire_Radio_%26_Television,_Brooklyn,_N.Y._(9758989506).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Vintage_Radio_Microphone%2C_Attach_the_Mike_to_Your_Radio_to_Broadcast_Your_Voice_or_Music%2C_Empire_Radio_%26_Television%2C_Brooklyn%2C_N.Y._%289758989506%29.jpg/1920px-Vintage_Radio_Microphone%2C_Attach_the_Mike_to_Your_Radio_to_Broadcast_Your_Voice_or_Music%2C_Empire_Radio_%26_Television%2C_Brooklyn%2C_N.Y._%289758989506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/53/Vintage_Radio_Microphone%2C_Attach_the_Mike_to_Your_Radio_to_Broadcast_Your_Voice_or_Music%2C_Empire_Radio_%26_Television%2C_Brooklyn%2C_N.Y._%289758989506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Joe Haupt from USA
+credit: Vintage Radio Microphone, Attach the Mike to Your Radio to Broadcast Your Voice or Music, Empire Radio & Television, Brooklyn, N.Y.
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 4363x2972
+saved_dimensions: 1600x1090
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Vintage Radio Microphone, Attach the Mike to Your Radio to Broadcast Your Voice or Music, Empire Radio & Television, Brooklyn, N.Y.
+categories: Taken with Polaroid iS2132|Flickr images reviewed by FlickreviewR|Collections by Joe Haupt (flat list)|Radio receiver collection by Joe Haupt (from Flickr stream)|Home radio microphones
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

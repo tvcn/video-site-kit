@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-animation-the-walt-disney-studios-lot-animation-courtyard
+commons_title: File:The Walt Disney Studios Lot, Animation Courtyard.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:The_Walt_Disney_Studios_Lot,_Animation_Courtyard.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/The_Walt_Disney_Studios_Lot%2C_Animation_Courtyard.jpg/1920px-The_Walt_Disney_Studios_Lot%2C_Animation_Courtyard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/1/15/The_Walt_Disney_Studios_Lot%2C_Animation_Courtyard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Jedi94
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 6240x4160
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: A photo of The Walt Disney Studios Lot / Animation Courtyard themed land at Disney's Hollywood Studios.
+categories: Animation Courtyard at Disney's Hollywood Studios|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

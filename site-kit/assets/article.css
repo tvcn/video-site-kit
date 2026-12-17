@@ -985,7 +985,7 @@ img{max-width:100%;height:auto}
 .static-page .home-lead span{white-space:nowrap}
 .static-page .home-lead span+span::before{content:"·";margin-right:10px;color:var(--line-strong)}
 .static-page .home-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
-.static-page .home-block{padding:22px 0 4px}
+.static-page .home-block{padding:22px 0 4px;content-visibility:auto;contain-intrinsic-size:auto 760px}
 .static-page .home-block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:12px}
 .static-page .home-block-head h2{font-size:clamp(20px,2.4vw,26px);margin:2px 0 0}
 .static-page .home-block-head a{font-size:12px;color:var(--muted);text-decoration:none}
@@ -1208,6 +1208,8 @@ img{max-width:100%;height:auto}
 /* AI 2.0 hubs and home */
 .static-page .home-hero-art{margin:18px 0 4px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#0d100f}
 .static-page .home-hero-art img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.static-page .home-hero-credit{padding:8px 12px;margin:0;font:11px/1.5 var(--mono,monospace);color:var(--muted);background:var(--surface)}
+.static-page .home-hero-credit a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
 .static-page .hub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 6px}
 .static-page .hub-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface);color:var(--ink);text-decoration:none}
 .static-page .hub-card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#eee}

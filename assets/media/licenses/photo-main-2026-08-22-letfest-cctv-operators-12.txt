@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-2026-08-22-letfest-cctv-operators-12
+commons_title: File:2026-08-22 Letfest CCTV operators 12.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:2026-08-22_Letfest_CCTV_operators_12.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2026-08-22_Letfest_CCTV_operators_12.jpg/1920px-2026-08-22_Letfest_CCTV_operators_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a8/2026-08-22_Letfest_CCTV_operators_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Retired electrician
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 3000x1893
+saved_dimensions: 1600x1010
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: 2026-08-22 Letfest show in Moscow - video crews providing CCTV picture for big video screens
+categories: CC-Zero|Closed-circuit television camera|Self-published work|People with television cameras in Russia|Closed-circuit television (CCTV) in Russia|Photographs by Retired electrician/people|Moscow photographs taken on 2026-08-22|Letfest 2026
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

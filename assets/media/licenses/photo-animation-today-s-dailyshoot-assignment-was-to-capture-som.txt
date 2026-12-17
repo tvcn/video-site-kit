@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-animation-today-s-dailyshoot-assignment-was-to-capture-som
+commons_title: File:Today's @dailyshoot assignment was to capture something in motion; here a a slower exposure on a spinning windmill type thingie creates the blur motion effect, but locking center on the nut keeps it (4134764596).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Today%27s_@dailyshoot_assignment_was_to_capture_something_in_motion;_here_a_a_slower_exposure_on_a_spinning_windmill_type_thingie_creates_the_blur_motion_effect,_but_locking_center_on_the_nut_keeps_it_(4134764596).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Today%27s_%40dailyshoot_assignment_was_to_capture_something_in_motion%3B_here_a_a_slower_exposure_on_a_spinning_windmill_type_thingie_creates_the_blur_motion_effect%2C_but_locking_center_on_the_nut_keeps_it_%284134764596%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/64/Today%27s_%40dailyshoot_assignment_was_to_capture_something_in_motion%3B_here_a_a_slower_exposure_on_a_spinning_windmill_type_thingie_creates_the_blur_motion_effect%2C_but_locking_center_on_the_nut_keeps_it_%284134764596%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: cogdogblog
+credit: https://www.flickr.com/photos/cogdog/4134764596/
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 2376x1581
+saved_dimensions: 1600x1065
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Today's @dailyshoot assignment was to capture something in motion; here a a slower exposure on a spinning windmill type thingie creates the blur motion effect, but locking center on the nut keeps it sharp. This is the actually the tail end of "<a href="https://www.flickr.com/photos/cogdog/3634337061/">Spike</a>" a doggy themed piece of yard art (the wind turns the blades and sets the legs and mouth of Spike in motion)
+categories: CC-Zero|Motion|Photos uploaded from Flickr by Fæ using a script|Flickr images reviewed by FlickreviewR|Photographs by Alan Levine
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

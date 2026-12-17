@@ -1,15 +1,15 @@
 {
   "audited_at": "2026-12-17",
-  "files_checked": 1144,
-  "passed_all_six": 1144,
+  "files_checked": 1196,
+  "passed_all_six": 1196,
   "passed_all_pct": 100.0,
   "criteria_passed": {
-    "numeric_chain": 1144,
-    "decision_table": 1144,
-    "failure_fixes": 1144,
-    "acceptance": 1144,
-    "figure": 1144,
-    "template": 1144
+    "numeric_chain": 1196,
+    "decision_table": 1196,
+    "failure_fixes": 1196,
+    "acceptance": 1196,
+    "figure": 1196,
+    "template": 1196
   },
   "coverage_pct": {
     "numeric_chain": 100.0,
@@ -19,8 +19,8 @@
     "figure": 100.0,
     "template": 100.0
   },
-  "deep_files": 742,
-  "deep_with_two_figures": 742,
+  "deep_files": 1196,
+  "deep_with_two_figures": 1196,
   "per_type": {
     "article": {
       "files": 886,
@@ -35,15 +35,15 @@
       }
     },
     "case": {
-      "files": 60,
-      "passed_all": 60,
+      "files": 100,
+      "passed_all": 100,
       "criteria": {
-        "numeric_chain": 60,
-        "decision_table": 60,
-        "failure_fixes": 60,
-        "acceptance": 60,
-        "figure": 60,
-        "template": 60
+        "numeric_chain": 100,
+        "decision_table": 100,
+        "failure_fixes": 100,
+        "acceptance": 100,
+        "figure": 100,
+        "template": 100
       }
     },
     "path": {
@@ -59,15 +59,15 @@
       }
     },
     "playbook": {
-      "files": 18,
-      "passed_all": 18,
+      "files": 30,
+      "passed_all": 30,
       "criteria": {
-        "numeric_chain": 18,
-        "decision_table": 18,
-        "failure_fixes": 18,
-        "acceptance": 18,
-        "figure": 18,
-        "template": 18
+        "numeric_chain": 30,
+        "decision_table": 30,
+        "failure_fixes": 30,
+        "acceptance": 30,
+        "figure": 30,
+        "template": 30
       }
     },
     "tool": {

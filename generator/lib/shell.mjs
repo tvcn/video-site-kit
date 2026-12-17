@@ -88,7 +88,9 @@ if(toc){
   }
 }
 var prog=document.querySelector('.reading-progress > span');
-if(prog&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+// Reading progress belongs to article pages only; skip the initial scrollHeight
+// read on homepages/index pages so it does not force an early synchronous layout.
+if(prog&&document.querySelector('.article-body')&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
   var ticking=false;
   var update=function(){var h=doc.scrollHeight-window.innerHeight;var p=h>0?Math.min(1,Math.max(0,window.scrollY/h)):0;prog.style.width=(p*100).toFixed(2)+'%';ticking=false};
   window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update)}},{passive:true});
@@ -148,10 +150,20 @@ document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventList
   function page({ lang, title, description, canonical, altZh, altEn, image, prefix, body, type = 'article', author = 'TVCN 编辑部', site = 'main', verified = dateModified, altHref = '/', altLabel = lang === 'en' ? '中文' : 'EN', origin = undefined, robots = '' }) {
     const headHtml = head({ lang, title, description, canonical, altZh, altEn, image, type, author, site, verified, origin, robots }).replaceAll('PREFIX', prefix);
     const themeScript = `<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>`;
+    // Homepages mark their hero image fetchpriority=high; preload it in <head>
+    // so the browser starts the LCP request before parsing the full hero markup.
+    const hiImg = (body.html.match(/<img\b[^>]*fetchpriority="high"[^>]*>/i) || [''])[0];
+    const hiSrc = (hiImg.match(/\bsrc="([^"]+)"/i) || [])[1];
+    const hiSrcset = (hiImg.match(/\bsrcset="([^"]+)"/i) || [])[1];
+    const hiSizes = (hiImg.match(/\bsizes="([^"]+)"/i) || [])[1];
+    const heroPreload = hiSrc && !/^https?:/i.test(hiSrc)
+      ? `<link rel="preload" as="image" href="${hiSrc}"${hiSrcset ? ` imagesrcset="${hiSrcset}"` : ''}${hiSizes ? ` imagesizes="${hiSizes}"` : ''} fetchpriority="high">`
+      : '';
     return `<!doctype html>
 <html lang="${lang === 'en' ? 'en' : 'zh-CN'}" data-theme="light" data-theme-pref="auto">
 <head>
 ${headHtml}
+${heroPreload}
 <link rel="manifest" href="${prefix}manifest.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="TVCN ${lang === 'en' ? 'English' : '中文'}" href="${prefix}${lang === 'en' ? 'en/' : ''}feed.xml">
 <link rel="stylesheet" href="${prefix}assets/tokens.css?v=${assetVersion}">

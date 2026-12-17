@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-shoot-nandan-lawande-operating-camera-on-the-set-of-va
+commons_title: File:Nandan Lawande operating camera on the set of Vande Bharat via America.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Nandan_Lawande_operating_camera_on_the_set_of_Vande_Bharat_via_America.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Nandan_Lawande_operating_camera_on_the_set_of_Vande_Bharat_via_America.jpg/1920px-Nandan_Lawande_operating_camera_on_the_set_of_Vande_Bharat_via_America.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/ed/Nandan_Lawande_operating_camera_on_the_set_of_Vande_Bharat_via_America.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Nandancine
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 7728x5152
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Behind-the-scenes photograph of cinematographer Nandan Lawande working on the feature film Vande Bharat via America (2025)
+categories: Cinematographers from India|Film production|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

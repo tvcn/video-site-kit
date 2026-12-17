@@ -1,7 +1,9 @@
 // Build, assemble and verify all nine sites.
 // Records per-step timings/results in generator/audits/gates-last-run.json and
 // finishes with build-manifest → dashboard → docs-consistency → run-gates → dashboard.
-import { execFileSync } from 'node:child_process';
+import { execFileSync, execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+const execFileP = promisify(execFile);
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -29,6 +31,24 @@ function record(name, fn) {
 const run = (script, args = []) => execFileSync(process.execPath, [script, ...args], { cwd: root, stdio: 'inherit' });
 const runPy = (rel, args = []) => execFileSync('python', [path.join(root, rel), ...args], { cwd: root, stdio: 'inherit' });
 const nodeStep = (name, script, args = []) => record(name, () => run(script, args));
+const runPool = async (tasks, limit) => {
+  const queue = [...tasks];
+  const workers = Array.from({ length: Math.min(limit, queue.length) }, async () => {
+    while (queue.length) await queue.shift()();
+  });
+  await Promise.all(workers);
+};
+const parallel = async (name, command, script, args = []) => {
+  const t0 = Date.now();
+  try {
+    await execFileP(command, [script, ...args], { cwd: root, env: process.env, maxBuffer: 64 * 1024 * 1024 });
+    steps.push({ name, ok: true, ms: Date.now() - t0 });
+  } catch (error) {
+    steps.push({ name, ok: false, ms: Date.now() - t0, error: String(error?.stderr || error?.message || error).slice(0, 500) });
+    writeSteps();
+    throw error;
+  }
+};
 const pyStep = (name, rel, args = []) => record(name, () => runPy(rel, args));
 
 // Markdown 是唯一内容源：每次构建先校验 frontmatter Schema，再重建索引并把正文渲染进页面片段缓存。
@@ -37,7 +57,9 @@ pyStep('make-content-index', 'generator/make-content-index.py');
 // Single source of truth: generate the render payload from content/*.md into an OS temp file.
 const articlesDataPath = path.join(os.tmpdir(), `tvcn-articles-data-${process.pid}.json`);
 process.env.TVCN_ARTICLES_DATA = articlesDataPath;
-record('build-content-data', () => execFileSync('python', [path.join(root, 'generator/build-content-data.py'), '--out', articlesDataPath], { cwd: root, stdio: 'inherit' }));
+// Content rendering (CPU/py) runs in parallel with the media registration and
+// depth/outcome gates; both finish before any site is rendered.
+const buildDataTask = parallel('build-content-data', process.env.PYTHON || 'python', path.join(root, 'generator/build-content-data.py'), ['--out', articlesDataPath]);
 pyStep('register-original-media', 'generator/audits/register-original-media.py');
 pyStep('image-pipeline', 'generator/image-pipeline.py', ['--quiet']);
 pyStep('media-audit', 'generator/audits/media-audit.py');
@@ -61,10 +83,11 @@ pyStep('sample-media-audit', 'generator/audits/sample-media-audit.py');
 // V6/V7: full outcome coverage across formats, roles, AI bridge and specs.
 pyStep('outcome-coverage-audit', 'generator/audits/outcome-coverage-audit.py');
 
-for (const site of sites) {
-  nodeStep(`build-site:${site}`, 'generator/build-site.mjs', [`--site=${site}`]);
-  nodeStep(`assemble-site:${site}`, 'generator/assemble-site.mjs', [`--site=${site}`]);
-}
+await buildDataTask;
+await runPool(sites.map((site) => async () => {
+  await parallel(`build-site:${site}`, process.execPath, path.join(root, 'generator/build-site.mjs'), [`--site=${site}`]);
+  await parallel(`assemble-site:${site}`, process.execPath, path.join(root, 'generator/assemble-site.mjs'), [`--site=${site}`]);
+}), 8);
 
 record('ai6-build', () => execFileSync('python', [path.join(root, 'generator/ai6/build_site.py'), '--out', path.join(root, 'generator/ai6/site')], { cwd: root, stdio: 'inherit' }));
 const aiOut = path.join(root, 'out', 'ai');
@@ -72,29 +95,35 @@ fs.rmSync(aiOut, { recursive: true, force: true });
 fs.cpSync(path.join(root, 'generator/ai6/site'), aiOut, { recursive: true });
 pyStep('ai6-qa', 'generator/ai6/qa_site.py', ['--site', path.join(root, 'out/ai')]);
 nodeStep('postprocess-ai', 'generator/scripts/postprocess-ai.mjs');
-// V4-33: image weight budget + img width/height/loading/decoding backfill.
+// V4-33: backfill img width/height/loading/decoding (Node, one pass) then
+// enforce the 200 KiB raster budget (Python, cached derivatives only).
+nodeStep('fix-html-images', 'generator/scripts/fix-html-images.mjs');
 pyStep('optimize-images', 'generator/scripts/optimize-images.py');
 
 // W2-5: drop selectors absent from every rendered page, then run gates as usual.
 nodeStep('purge-css', 'generator/audits/purge-css.mjs');
 
-nodeStep('qa-sites', 'generator/qa-sites.mjs');
-nodeStep('qa-links', 'generator/qa-links.mjs');
-pyStep('media-audit-rendered', 'generator/audits/media-audit.py', ['--rendered']);
-nodeStep('audit-inbound-links', 'generator/audits/audit-inbound-links.mjs');
-pyStep('audit-intent-clusters', 'generator/audits/audit-intent-clusters.py');
-pyStep('content-utility-audit', 'generator/audits/content-utility-audit.py');
-pyStep('content-distinctiveness-audit', 'generator/audits/content-distinctiveness-audit.py');
-pyStep('a11y-contrast-audit', 'generator/audits/a11y-contrast-audit.py');
-pyStep('seo-audit', 'generator/audits/seo-audit.py');
-nodeStep('jsonld-audit', 'generator/audits/jsonld-audit.mjs');
-nodeStep('compat-audit', 'generator/audits/compat-audit.mjs');
-// W4/W2/W7 gates (warn-mode gates write reports and exit 0 unless strict).
-pyStep('editorial-grade-audit', 'generator/audits/editorial-grade-audit.py');
-pyStep('terminology-audit', 'generator/audits/terminology-audit.py');
-pyStep('depth-baseline-audit', 'generator/audits/depth-baseline-audit.py');
-nodeStep('a11y-audit', 'generator/audits/a11y-audit.mjs', ['--warn-only']);
-nodeStep('perf-budget', 'generator/audits/perf-budget.mjs', ['--warn-only']);
+// Read-only audits run concurrently: each writes only its own report file.
+const py = 'python';
+const auditTasks = [
+  ['qa-sites', process.execPath, 'generator/qa-sites.mjs', []],
+  ['qa-links', process.execPath, 'generator/qa-links.mjs', []],
+  ['media-audit-rendered', py, 'generator/audits/media-audit.py', ['--rendered']],
+  ['audit-inbound-links', process.execPath, 'generator/audits/audit-inbound-links.mjs', []],
+  ['audit-intent-clusters', py, 'generator/audits/audit-intent-clusters.py', []],
+  ['content-utility-audit', py, 'generator/audits/content-utility-audit.py', []],
+  ['content-distinctiveness-audit', py, 'generator/audits/content-distinctiveness-audit.py', []],
+  ['a11y-contrast-audit', py, 'generator/audits/a11y-contrast-audit.py', []],
+  ['seo-audit', py, 'generator/audits/seo-audit.py', []],
+  ['jsonld-audit', process.execPath, 'generator/audits/jsonld-audit.mjs', []],
+  ['compat-audit', process.execPath, 'generator/audits/compat-audit.mjs', []],
+  ['editorial-grade-audit', py, 'generator/audits/editorial-grade-audit.py', []],
+  ['terminology-audit', py, 'generator/audits/terminology-audit.py', []],
+  ['depth-baseline-audit', py, 'generator/audits/depth-baseline-audit.py', []],
+  ['a11y-audit', process.execPath, 'generator/audits/a11y-audit.mjs', ['--warn-only']],
+  ['perf-budget', process.execPath, 'generator/audits/perf-budget.mjs', ['--warn-only']],
+];
+await runPool(auditTasks.map(([name, command, script, args]) => () => parallel(name, command, path.join(root, script), args)), 12);
 
 // W1-5/W7-2/W7-1: manifest, dashboard, docs consistency, unified gates.
 const duration = (Date.now() - START) / 1000;

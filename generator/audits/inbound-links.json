@@ -2,7 +2,7 @@
   "audited_at": "2026-12-17",
   "sites": {
     "ai": {
-      "html_pages": 59,
+      "html_pages": 81,
       "article_pages": 0,
       "compat_pages": 0,
       "orphan_pages": 0,
@@ -18,8 +18,8 @@
       }
     },
     "animation": {
-      "html_pages": 134,
-      "article_pages": 126,
+      "html_pages": 138,
+      "article_pages": 130,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -28,14 +28,14 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 86,
+        "e2to3": 90,
         "e4to9": 40,
         "e10plus": 0
       }
     },
     "context": {
-      "html_pages": 150,
-      "article_pages": 142,
+      "html_pages": 152,
+      "article_pages": 144,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -44,14 +44,14 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 98,
+        "e2to3": 100,
         "e4to9": 44,
         "e10plus": 0
       }
     },
     "formats": {
-      "html_pages": 180,
-      "article_pages": 172,
+      "html_pages": 186,
+      "article_pages": 178,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -60,15 +60,15 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 130,
-        "e4to9": 42,
+        "e2to3": 134,
+        "e4to9": 44,
         "e10plus": 0
       }
     },
     "main": {
-      "html_pages": 1635,
-      "article_pages": 208,
-      "compat_pages": 1300,
+      "html_pages": 1709,
+      "article_pages": 240,
+      "compat_pages": 1332,
       "orphan_pages": 0,
       "orphan_list": [],
       "editorial_lt2": 0,
@@ -76,7 +76,7 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 36,
+        "e2to3": 68,
         "e4to9": 166,
         "e10plus": 6
       },
@@ -92,7 +92,7 @@
         },
         {
           "page": "en/topics/animation-3d/index.html",
-          "child_links": 23
+          "child_links": 24
         },
         {
           "page": "en/topics/animation-motion/index.html",
@@ -140,7 +140,7 @@
         },
         {
           "page": "en/topics/main-business/index.html",
-          "child_links": 23
+          "child_links": 25
         },
         {
           "page": "en/topics/main-client/index.html",
@@ -168,7 +168,7 @@
         },
         {
           "page": "en/topics/post-edit/index.html",
-          "child_links": 22
+          "child_links": 23
         },
         {
           "page": "en/topics/post-workflow/index.html",
@@ -240,7 +240,7 @@
         },
         {
           "page": "topics/animation-3d/index.html",
-          "child_links": 23
+          "child_links": 24
         },
         {
           "page": "topics/animation-motion/index.html",
@@ -288,7 +288,7 @@
         },
         {
           "page": "topics/main-business/index.html",
-          "child_links": 23
+          "child_links": 25
         },
         {
           "page": "topics/main-client/index.html",
@@ -316,7 +316,7 @@
         },
         {
           "page": "topics/post-edit/index.html",
-          "child_links": 22
+          "child_links": 23
         },
         {
           "page": "topics/post-workflow/index.html",
@@ -385,8 +385,8 @@
       ]
     },
     "post": {
-      "html_pages": 152,
-      "article_pages": 144,
+      "html_pages": 156,
+      "article_pages": 148,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -395,14 +395,14 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 110,
-        "e4to9": 34,
+        "e2to3": 112,
+        "e4to9": 36,
         "e10plus": 0
       }
     },
     "shoot": {
-      "html_pages": 134,
-      "article_pages": 126,
+      "html_pages": 136,
+      "article_pages": 128,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -411,14 +411,14 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 104,
+        "e2to3": 106,
         "e4to9": 22,
         "e10plus": 0
       }
     },
     "story": {
-      "html_pages": 138,
-      "article_pages": 130,
+      "html_pages": 140,
+      "article_pages": 132,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -428,13 +428,13 @@
         "e0": 0,
         "e1": 0,
         "e2to3": 98,
-        "e4to9": 32,
+        "e4to9": 34,
         "e10plus": 0
       }
     },
     "tools": {
-      "html_pages": 300,
-      "article_pages": 292,
+      "html_pages": 312,
+      "article_pages": 304,
       "compat_pages": 0,
       "orphan_pages": 0,
       "orphan_list": [],
@@ -443,15 +443,15 @@
       "editorial_distribution": {
         "e0": 0,
         "e1": 0,
-        "e2to3": 172,
+        "e2to3": 184,
         "e4to9": 118,
         "e10plus": 2
       }
     }
   },
   "totals": {
-    "article_pages": 1340,
-    "compat_pages": 1300,
+    "article_pages": 1404,
+    "compat_pages": 1332,
     "orphan_pages": 0,
     "orphan_list": [],
     "editorial_lt2": 0,

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-animation-university-of-portsmouth-ccixr-2-motion-capture
+commons_title: File:University of Portsmouth CCIXR 2 Motion Capture (Mo-Cap) Studio.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:University_of_Portsmouth_CCIXR_2_Motion_Capture_(Mo-Cap)_Studio.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/University_of_Portsmouth_CCIXR_2_Motion_Capture_%28Mo-Cap%29_Studio.jpg/1920px-University_of_Portsmouth_CCIXR_2_Motion_Capture_%28Mo-Cap%29_Studio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/70/University_of_Portsmouth_CCIXR_2_Motion_Capture_%28Mo-Cap%29_Studio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Tim Sheerman-Chase
+credit: https://www.flickr.com/photos/68932647@N00/53396282227/
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 4608x3456
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: University of Portsmouth CCIXR 2 Motion Capture (Mo-Cap) Studio
+categories: Motion capture|Personality rights warning|University of Portsmouth|Files from Tim Sheerman-Chase Flickr stream|Flickr images reviewed by FlickreviewR 2|Files with coordinates missing SDC location of creation (50° N, 2° W)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

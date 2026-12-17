@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-video-camera
+commons_title: File:Video Camera.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:Video_Camera.JPG
+download_url: https://upload.wikimedia.org/wikipedia/commons/4/41/Video_Camera.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/41/Video_Camera.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Popperipopp
+credit: Own work
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 1204x800
+saved_dimensions: 1204x800
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Video camera in action.
+categories: Taken with Nikon D70|Video cameras|Self-published work|PD-self|Pictures by Popperipopp
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

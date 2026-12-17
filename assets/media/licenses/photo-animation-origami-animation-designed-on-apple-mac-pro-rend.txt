@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-animation-origami-animation-designed-on-apple-mac-pro-rend
+commons_title: File:Origami Animation Designed on Apple Mac Pro, Rendered in the Cloud.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Origami_Animation_Designed_on_Apple_Mac_Pro,_Rendered_in_the_Cloud.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Origami_Animation_Designed_on_Apple_Mac_Pro%2C_Rendered_in_the_Cloud.jpg/1920px-Origami_Animation_Designed_on_Apple_Mac_Pro%2C_Rendered_in_the_Cloud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/b3/Origami_Animation_Designed_on_Apple_Mac_Pro%2C_Rendered_in_the_Cloud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Intel Free Press
+credit: https://www.flickr.com/photos/intelfreepress/6523896041/sizes/o/in/photostream/
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 2957x1883
+saved_dimensions: 1600x1019
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: In September, John McNeil Studio was asked to create an immersive, 3-D animation using origami art to illustrate how a laptop unleashes human creativity. J Walton, co-director of image and motion at McNeil, knew that their eight Mac Book Pros wouldn’t allow them to meet their two month deadline. “To make things move like it’s paper, to model characters in 3-D that look like they could’ve been made from paper and then have the whole thing come together in a way that’s natural and tells a story is a big challenge,” said Walton. “And it required lots of computer crunching power to render graphic images into motion.” Intel Free Press story: Cloud Computing Democratizes Digital Animation. Pay-as-you-go datacenter processing power creates opportunity for smaller business.
+categories: Taken with Canon EOS 350D|Origami|Flickr images reviewed by FlickreviewR|Flickr images missing SDC source of file|3D computer animations|Files from Intel Free Press Flickr stream|Animation production|John McNeil Studio - creating Origami animation using Amazon ec2 as render farm|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

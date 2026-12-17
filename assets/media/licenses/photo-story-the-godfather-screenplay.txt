@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-the-godfather-screenplay
+commons_title: File:The Godfather Screenplay.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:The_Godfather_Screenplay.JPG
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/The_Godfather_Screenplay.JPG/1920px-The_Godfather_Screenplay.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/2c/The_Godfather_Screenplay.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Eippol
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-17
+source_dimensions: 3648x2736
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: The original screenplay of The Godfather Part II in the National Museum of the Cinema in Turin, Italy.
+categories: The Godfather Part II|GFDL|License migration redundant|Self-published work|Photographs of screenplays|Screenplays in the Museo nazionale del Cinema
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

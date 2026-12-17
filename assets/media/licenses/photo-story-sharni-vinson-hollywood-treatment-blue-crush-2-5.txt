@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-sharni-vinson-hollywood-treatment-blue-crush-2-5
+commons_title: File:Sharni Vinson Hollywood Treatment Blue Crush 2 (5876535084).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sharni_Vinson_Hollywood_Treatment_Blue_Crush_2_(5876535084).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Sharni_Vinson_Hollywood_Treatment_Blue_Crush_2_%285876535084%29.jpg/1920px-Sharni_Vinson_Hollywood_Treatment_Blue_Crush_2_%285876535084%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/54/Sharni_Vinson_Hollywood_Treatment_Blue_Crush_2_%285876535084%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Eva Rinaldi
+credit: Flickr
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 2414x1717
+saved_dimensions: 1600x1138
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Sharni Vinson (born July 22, 1983) is an Australian model, actress and dancer known for her work in the soap opera Home and Away and the film Step Up 3D. The Aussie actor joined the cast of Universal's “Blue Crush 2 proving that surfing and bikinis are a woefully under-appreciated combination. We can’t wait for the DVD/Blu-ray to come out June 29th, 2011. Don’t forget to look for Roxy Team Rider Rosie Hodge in the movie!
+categories: Sharni Vinson|Flickr images reviewed by FlickreviewR|Flickr images missing SDC creator|Flickr images missing SDC source of file|Photographs by Eva Rinaldi|Ali Daher (journalist)|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -113,10 +113,23 @@ def main():
         parsed[f] = p
         content = f.read_text(encoding="utf-8")
         task_figures = re.findall(r'<figure class="ai6-task-figure"[^>]*>.*?</figure>', content, re.S)
+        home_pages = {site / "index.html", site / "en" / "index.html"}
+        hero_figures = re.findall(r'<figure class="ai6-hero-figure"[^>]*>.*?</figure>', content, re.S) if f in home_pages else []
+        if f in home_pages:
+            if len(hero_figures) != 1:
+                failures.append(f"{f}: homepage expected 1 explanatory hero diagram, got {len(hero_figures)}")
+            for figure in hero_figures:
+                expected_svg = "home.zh.svg" if f == site / "index.html" else "home.en.svg"
+                if expected_svg not in figure:
+                    failures.append(f"{f}: homepage hero diagram must use {expected_svg}")
+                if not re.search(r'<img\b[^>]*alt="[^"]+"', figure, re.I):
+                    failures.append(f"{f}: hero diagram missing alt")
+                if not re.search(r'<figcaption\b[^>]*>[\s\S]*?\S[\s\S]*?</figcaption>', figure, re.I):
+                    failures.append(f"{f}: hero diagram missing caption")
         if p.videos and f not in evidence_pages:
             failures.append(f"{f}: unexpected {p.videos} <video> tags")
-        if p.imgs > len(task_figures) and f not in evidence_pages:
-            failures.append(f"{f}: unexpected {p.imgs} <img> tags outside task figures")
+        if p.imgs > len(task_figures) + len(hero_figures) and f not in evidence_pages:
+            failures.append(f"{f}: unexpected {p.imgs} <img> tags outside task figures and homepage hero diagram")
         if f in evidence_pages and (p.imgs != 6 or p.figures != 8 or p.videos != 2):
             failures.append(f"{f}: evidence expected 6 imgs / 8 figures / 2 videos, got {p.imgs}/{p.figures}/{p.videos}")
         for figure in task_figures:

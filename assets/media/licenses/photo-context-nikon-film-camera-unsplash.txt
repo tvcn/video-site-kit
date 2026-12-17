@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-context-nikon-film-camera-unsplash
+commons_title: File:Nikon Film Camera (Unsplash).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Nikon_Film_Camera_(Unsplash).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nikon_Film_Camera_%28Unsplash%29.jpg/1920px-Nikon_Film_Camera_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/67/Nikon_Film_Camera_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Lilly Rum rumandraisin
+credit: https://unsplash.com/photos/dtCZ4xEDHKg Image at the Wayback Machine Gallery at the Wayback Machine
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 5437x3625
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Lilly Rum 2017-05-03
+categories: CC-Zero|Nikon cameras|Images uploaded by Fæ|Images from Unsplash|Images from Unsplash (review needed)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

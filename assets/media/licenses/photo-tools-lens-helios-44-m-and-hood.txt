@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-lens-helios-44-m-and-hood
+commons_title: File:Lens Helios 44 M and hood.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Lens_Helios_44_M_and_hood.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lens_Helios_44_M_and_hood.jpg/1920px-Lens_Helios_44_M_and_hood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/b7/Lens_Helios_44_M_and_hood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Dmitry Makeev
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4000x3409
+saved_dimensions: 1600x1363
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Lens Helios 44 M and hood.
+categories: Lens hoods|Self-published work|Photographs by Dmitry Makeev/Photographic equipment|Photographic lenses on white background|Helios-44M|Images of Russia by Dmitry Makeev|Photographs by Dmitry Makeev taken in 2019
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

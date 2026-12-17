@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-cinema-hartlepool-geograph-org-uk-5989551
+commons_title: File:Cinema, Hartlepool - geograph.org.uk - 5989551.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Cinema,_Hartlepool_-_geograph.org.uk_-_5989551.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Cinema%2C_Hartlepool_-_geograph.org.uk_-_5989551.jpg/1920px-Cinema%2C_Hartlepool_-_geograph.org.uk_-_5989551.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/5d/Cinema%2C_Hartlepool_-_geograph.org.uk_-_5989551.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Graham Robson
+credit: Geograph Britain and Ireland
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 2000x1500
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Cinema, Hartlepool
+categories: Vue Cinemas|Images from Geograph Britain and Ireland|Cinemas in County Durham|Buildings in Hartlepool
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

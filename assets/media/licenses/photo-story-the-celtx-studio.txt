@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-the-celtx-studio
+commons_title: File:The Celtx Studio.png
+source_page_url: https://commons.wikimedia.org/wiki/File:The_Celtx_Studio.png
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/The_Celtx_Studio.png/1920px-The_Celtx_Studio.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/3d/The_Celtx_Studio.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Drivethru70
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 3840x2160
+saved_dimensions: 1600x900
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: An image depicting the Celtx Studio.
+categories: Software|Screenwriting|Self-published work
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

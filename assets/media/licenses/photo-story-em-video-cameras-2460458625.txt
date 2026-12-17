@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-em-video-cameras-2460458625
+commons_title: File:EM Video Cameras (2460458625).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:EM_Video_Cameras_(2460458625).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/EM_Video_Cameras_%282460458625%29.jpg/1920px-EM_Video_Cameras_%282460458625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/ae/EM_Video_Cameras_%282460458625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Eddie Maloney from North Las Vegas, USA
+credit: Video Cameras
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 3872x2592
+saved_dimensions: 1600x1071
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Video Cameras
+categories: Taken with Nikon D40x|Video cameras|Flickr images reviewed by FlickreviewR|Photographs by Eddie Maloney
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

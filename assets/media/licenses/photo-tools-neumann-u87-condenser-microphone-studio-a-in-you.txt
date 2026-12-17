@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-neumann-u87-condenser-microphone-studio-a-in-you
+commons_title: File:Neumann U87 Condenser Microphone - Studio A, In Your Ear Studios.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Neumann_U87_Condenser_Microphone_-_Studio_A,_In_Your_Ear_Studios.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Neumann_U87_Condenser_Microphone_-_Studio_A%2C_In_Your_Ear_Studios.jpg/1920px-Neumann_U87_Condenser_Microphone_-_Studio_A%2C_In_Your_Ear_Studios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a6/Neumann_U87_Condenser_Microphone_-_Studio_A%2C_In_Your_Ear_Studios.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Will Fisher from Richmond, VA, United States
+credit: Neumann U87 Condenser Microphone
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 5184x3456
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: In Your Ear Studios | Richmond, VA
+categories: Taken with Canon EOS 550D|Neumann U87|Flickr images reviewed by FlickreviewR|Photographs by Will Fisher|Files with coordinates missing SDC location of creation|Piano recording microphone setting|In Your Ear Studios, Richmond, VA
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

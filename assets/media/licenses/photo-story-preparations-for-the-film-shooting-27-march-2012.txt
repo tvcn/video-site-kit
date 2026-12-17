@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-preparations-for-the-film-shooting-27-march-2012
+commons_title: File:Preparations for the film shooting, 27 March 2012 (6877492492).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Preparations_for_the_film_shooting,_27_March_2012_(6877492492).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Preparations_for_the_film_shooting%2C_27_March_2012_%286877492492%29.jpg/1920px-Preparations_for_the_film_shooting%2C_27_March_2012_%286877492492%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/66/Preparations_for_the_film_shooting%2C_27_March_2012_%286877492492%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: SuSanA Secretariat
+credit: https://www.flickr.com/photos/gtzecosan/6877492492/
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 3648x2736
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: On 27 March 2012 the camera crew of the German TV show "Planet Wissen" and the moderator Jo Hiller visited SANIRESCH to shoot a short documentary about the urine treatment practised in Eschborn. Picture: Enno Schröder, March 2012
+categories: Urine|Taken with Pentax Optio W60|Eschborn|Files created by Sustainable Sanitation Alliance (SuSanA)|Photos uploaded from Flickr by Fæ using a script|Flickr images reviewed by FlickreviewR
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

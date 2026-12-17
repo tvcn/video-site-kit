@@ -1,25 +1,25 @@
 {
-  "audited_at": "2026-12-17T01:19:33.581Z",
+  "audited_at": "2026-12-17T03:44:29.526Z",
   "expected": {
-    "pairs": 670,
-    "documents": 1340,
-    "deep_pairs": 450
+    "pairs": 702,
+    "documents": 1404,
+    "deep_pairs": 702
   },
   "checks": [
     {
       "name": "index-documents",
       "ok": true,
-      "detail": "content/index.json items=1340, data.meta.documents=1340"
+      "detail": "content/index.json items=1404, data.meta.documents=1404"
     },
     {
       "name": "index-pairs",
       "ok": true,
-      "detail": "zh=670 en=670, meta.articles=670"
+      "detail": "zh=702 en=702, meta.articles=702"
     },
     {
       "name": "readme-pairs",
       "ok": true,
-      "detail": "README should contain \"670 对中英 Markdown\""
+      "detail": "README should contain \"702 对中英 Markdown\""
     },
     {
       "name": "readme-no-stale-462",
@@ -29,7 +29,7 @@
     {
       "name": "readme-sitemap-total",
       "ok": true,
-      "detail": "README should state sitemap total 1561"
+      "detail": "README should state sitemap total 1657"
     },
     {
       "name": "readme-no-stale-1686",
@@ -44,22 +44,22 @@
     {
       "name": "dashboard-pairs",
       "ok": true,
-      "detail": "dashboard should list 内容对 = 670"
+      "detail": "dashboard should list 内容对 = 702"
     },
     {
       "name": "dashboard-documents",
       "ok": true,
-      "detail": "dashboard should list 文档篇数 = 1340"
+      "detail": "dashboard should list 文档篇数 = 1404"
     },
     {
       "name": "dashboard-deep",
       "ok": true,
-      "detail": "dashboard should list 深读对 = 450"
+      "detail": "dashboard should list 深读对 = 702"
     },
     {
       "name": "manifest-main",
       "ok": true,
-      "detail": "description should include \"670 对\""
+      "detail": "description should include \"702 对\""
     },
     {
       "name": "manifest-main-no-462",
@@ -69,7 +69,7 @@
     {
       "name": "manifest-story",
       "ok": true,
-      "detail": "description should include \"670 对\""
+      "detail": "description should include \"702 对\""
     },
     {
       "name": "manifest-story-no-462",
@@ -79,7 +79,7 @@
     {
       "name": "manifest-shoot",
       "ok": true,
-      "detail": "description should include \"670 对\""
+      "detail": "description should include \"702 对\""
     },
     {
       "name": "manifest-shoot-no-462",
@@ -89,7 +89,7 @@
     {
       "name": "manifest-post",
       "ok": true,
-      "detail": "description should include \"670 对\""
+      "detail": "description should include \"702 对\""
     },
     {
       "name": "manifest-post-no-462",
@@ -99,7 +99,7 @@
     {
       "name": "manifest-animation",
       "ok": true,
-      "detail": "description should include \"670 对\""
+      "detail": "description should include \"702 对\""
     },
     {
       "name": "manifest-animation-no-462",
@@ -109,7 +109,7 @@
     {
       "name": "manifest-formats",
       "ok": true,
-      "detail": "description should include \"670 对\""
+      "detail": "description should include \"702 对\""
     },
     {
       "name": "manifest-formats-no-462",
@@ -119,7 +119,7 @@
     {
       "name": "manifest-tools",
       "ok": true,
-      "detail": "description should include \"670 对\""
+      "detail": "description should include \"702 对\""
     },
     {
       "name": "manifest-tools-no-462",
@@ -129,7 +129,7 @@
     {
       "name": "manifest-context",
       "ok": true,
-      "detail": "description should include \"670 对\""
+      "detail": "description should include \"702 对\""
     },
     {
       "name": "manifest-context-no-462",
@@ -139,7 +139,7 @@
     {
       "name": "build-manifest-files",
       "ok": true,
-      "detail": "build-manifest files=12862, out/ has 12862"
+      "detail": "build-manifest files=10195, out/ has 10195"
     }
   ],
   "errors": [],

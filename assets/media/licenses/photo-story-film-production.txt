@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-film-production
+commons_title: File:Film production.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Film_production.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Film_production.jpg/1920px-Film_production.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/44/Film_production.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Yemi festus
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4608x3072
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: This image describes a process involved in film production. Activities going on there include: a cameraman trying to capture the actor interpreting a script given to him; and the director trying to view the picture from the camera monitor.
+categories: Self-published work|Images from Wiki Loves Africa 2024|Images from Wiki Loves Africa 2024 in Nigeria|Images from Wiki Loves Africa 2024 to check|Images from Wiki Loves Africa 2024 without categories|Images from Wiki Loves Africa 2024 in the Yoruba community|Uploaded via Campaign:wlafrica-ng|Photos by Yemi festus
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

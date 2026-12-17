@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-hungarian-kfor-soldiers-maintain-community-relat
+commons_title: File:Hungarian KFOR soldiers maintain community relationships during COVID-19 (6456437).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Hungarian_KFOR_soldiers_maintain_community_relationships_during_COVID-19_(6456437).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Hungarian_KFOR_soldiers_maintain_community_relationships_during_COVID-19_%286456437%29.jpg/1920px-Hungarian_KFOR_soldiers_maintain_community_relationships_during_COVID-19_%286456437%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/72/Hungarian_KFOR_soldiers_maintain_community_relationships_during_COVID-19_%286456437%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: U.S. Army National Guard photo by Sgt. Jonathan Perdelwitz
+credit: This image was released by the United States National Guard with the ID 201209-Z-TN401-1009 (next). This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing. العربية ∙ বাংলা ∙ Bahasa Indonesia ∙ Bahaso Jambi ∙ Deutsch ∙ Deutsch (Sie-Form) ∙ English ∙ español ∙ euskara ∙ فارسی ∙ français ∙ italiano ∙ 日本語 ∙ 한국어 ∙ македонски ∙ മലയാളം ∙ Plattdüütsch ∙ Nederlands ∙ polski ∙ پښتو ∙ português ∙ русский ∙ slovenščina ∙ svenska ∙ Türkçe ∙ українська ∙ 简体中文 ∙ 繁體中文 ∙ +/−
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 2651x1598
+saved_dimensions: 1600x964
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: 2nd Lt. Csilla Egyed, a liaison monitoring team platoon leader assigned to the Civil-Military Cooperation and Psychological Operation Center, Hungarian Defense Forces, speaks with a director of education at Camp Film City, Kosovo, on Dec. 9, 2020. Despite COVID-19 restrictions, the LMTs assigned to the NATO led Kosovo Force, Regional Command-East, have continued to build relationships with institutions in Kosovo. Outreach to local communities is essential to the KFOR mission of ensuring a safe and secure environment for all the people in Kosovo. (U.S. Army National Guard photo by Sgt. Jonathan Perdelwitz)
+categories: PD US National Guard|Files created by the United States National Guard with known IDs|Kosovo photographs taken on 2020-12-09|DVIDS files uploaded by OptimusPrimeBot|Milimedia files, Kosovo (review needed)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

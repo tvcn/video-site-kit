@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-belt-type-turret-lathe-belt-type-table-top-lathe
+commons_title: File:Belt Type Turret Lathe - Belt Type Table-top Lathe (21032514333).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Belt_Type_Turret_Lathe_-_Belt_Type_Table-top_Lathe_(21032514333).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Belt_Type_Turret_Lathe_-_Belt_Type_Table-top_Lathe_%2821032514333%29.jpg/1920px-Belt_Type_Turret_Lathe_-_Belt_Type_Table-top_Lathe_%2821032514333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/7f/Belt_Type_Turret_Lathe_-_Belt_Type_Table-top_Lathe_%2821032514333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: 先従隗始
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 4608x3072
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Built in 1890 by W. F & J. Barnes Co., Rockford, Illinois. Built in 1887 by W. F & J. Barnes Co., Rockford, Illinois. On display at The Yamazaki Mazak Museum of Machine Tools, Minokamo, Gifu. 25th March 2021
+categories: CC-Zero|Self-published work|Collections of the Yamazaki Mazak Museum of Machine Tools
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

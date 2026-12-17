@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-oluwafemi-jonathan
+commons_title: File:OLUWAFEMI JONATHAN.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:OLUWAFEMI_JONATHAN.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/OLUWAFEMI_JONATHAN.jpg/1920px-OLUWAFEMI_JONATHAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/be/OLUWAFEMI_JONATHAN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: OLUWAFEMI JONATHAN
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 5472x3648
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: My name is Oluwafemi Jonathan, I am currently work as a service-base freelance Camera Editor in Lagos, Nigeria. My internship and subsequence work experience was in the TV/Film Production, Shooting and Video Editing. I have been working in the Nolly wood Film and Television Industry shooting and video edit content for TV and Corporate body. I have experience in Cinematography (Television/Film), (maximum exposure), Lighting, Sound, and Video Editing for Television Production. My function as a service-base camera editor is to produce video content of the highest quality for the live transmission or recording, providing a representative visual and audio account of events. This will include camerawork, sound work and lighting in the filed and where require, at base. Selecting, preparing and ed
+categories: People of Nigeria|Self-published work|Editor,Film Maker
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

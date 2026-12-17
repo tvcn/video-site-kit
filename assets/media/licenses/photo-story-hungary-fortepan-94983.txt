@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-hungary-fortepan-94983
+commons_title: File:Hungary Fortepan 94983.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Hungary_Fortepan_94983.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Hungary_Fortepan_94983.jpg/1920px-Hungary_Fortepan_94983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e0/Hungary_Fortepan_94983.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: FOTO:Fortepan — ID 94983: Adományozó/Donor: UVATERV.
+credit: http://www.fortepan.hu/_photo/download/fortepan_94983.jpg
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-17
+source_dimensions: 4448x3648
+saved_dimensions: 1600x1312
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: UVATERV office Location: Hungary Tags: colorful, typewriter
+categories: Images from Fortepan|Images uploaded by Fæ|Women at work in Hungary|People of Hungary in 1972|Colour photographs from Fortepan|Offices in the 1970s|Women at work in the 1970s|UVATERV
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

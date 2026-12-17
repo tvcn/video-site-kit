@@ -18,6 +18,10 @@ EN_PATHS = {
     "/models/seedance-kling/", "/drama/", "/short/", "/short/15s/", "/fix/", "/deliver/export/", "/lab/",
     "/drama/script/", "/drama/storyboard/", "/drama/character/", "/drama/shots/", "/drama/audio/", "/drama/edit/",
     "/short/product/", "/short/talking-head/",
+    "/start/client-brief/", "/start/rights-clearance/", "/drama/vertical-hook/",
+    "/drama/continuity-check/", "/short/beauty-product/", "/short/food-menu/",
+    "/knowledge/ai-voice/", "/knowledge/subtitles/", "/fix/compression/",
+    "/fix/watermark-license/", "/workflow/team-review/",
 }
 SECTION_ORDER = [
     ("开始", "/", "start"),

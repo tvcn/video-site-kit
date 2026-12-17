@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-sts028-17-033-mark-n-brown-with-an-arriflex-came
+commons_title: File:STS028-17-033 - Mark N. Brown with an Arriflex camera on the flight deck of Columbia during STS-28.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:STS028-17-033_-_Mark_N._Brown_with_an_Arriflex_camera_on_the_flight_deck_of_Columbia_during_STS-28.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/STS028-17-033_-_Mark_N._Brown_with_an_Arriflex_camera_on_the_flight_deck_of_Columbia_during_STS-28.jpg/1920px-STS028-17-033_-_Mark_N._Brown_with_an_Arriflex_camera_on_the_flight_deck_of_Columbia_during_STS-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/25/STS028-17-033_-_Mark_N._Brown_with_an_Arriflex_camera_on_the_flight_deck_of_Columbia_during_STS-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: NASA
+credit: NASA Image and Video Library
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 3991x2632
+saved_dimensions: 1600x1055
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: STS028-17-033 (August 1989) --- Astronaut Mark N. Brown, STS-28 mission specialist, pauses from a session of motion-picture photography conducted through one of the aft windows on the flight deck of the Earth-orbiting Space Shuttle Columbia. He is using an Arriflex camera. The horizon of the blue and white appearing Earth and its airglow are visible in the background.
+categories: PD NASA|Mark N. Brown|Blue jumpsuits|Men wearing jumpsuits|Files from NASA with known IDs|Jumpsuits in spaceflight|Jumpsuits in outer space|Astronaut photography during STS-28
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

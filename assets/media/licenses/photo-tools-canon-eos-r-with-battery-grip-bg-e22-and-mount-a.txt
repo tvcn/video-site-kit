@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-canon-eos-r-with-battery-grip-bg-e22-and-mount-a
+commons_title: File:Canon EOS R with Battery Grip BG-E22 and Mount Adapter EF-EOS R.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Canon_EOS_R_with_Battery_Grip_BG-E22_and_Mount_Adapter_EF-EOS_R.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Canon_EOS_R_with_Battery_Grip_BG-E22_and_Mount_Adapter_EF-EOS_R.jpg/1920px-Canon_EOS_R_with_Battery_Grip_BG-E22_and_Mount_Adapter_EF-EOS_R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/af/Canon_EOS_R_with_Battery_Grip_BG-E22_and_Mount_Adapter_EF-EOS_R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Bobulous
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 5596x3731
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Canon EOS R mirrorless full-frame camera with attached battery grip BG-E22 and Mount Adapter EF-EOS R.
+categories: Taken with Canon EOS 5D Mark II|Canon EOS R|With trademark|Taken with Canon EF 85mm F1.8 USM|Camera straps|Self-published work|Canon battery grips|Canon Lens Mount Adapter EF-EOS R
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -5,7 +5,7 @@ TVCN 是面向中文影像创作者的双语知识库，主站 `https://tvcn.org
 ## 架构
 
 ```text
-content/                 唯一内容源：670 对中英 Markdown、图解与来源
+content/                 唯一内容源：702 对中英 Markdown、图解与来源
         +
 site-kit/                共享核心：article.css、UI 契约、站点清单
         +
@@ -26,7 +26,7 @@ GitHub Pages             9 个站点仓
 - **主站保留旧 URL 兼容页**：原先在 `tvcn.org/article/<slug>/` 的非主站文章，现在是 `noindex` 跳转页，指向对应分站。
 - **共享页只在主站**：about、glossary、paths、topics、全站索引、`/app/` 交互壳只在主站；分站页脚用绝对地址链接过去。
 - **旧 AI 2.0 兼容页只在主站**：84 对，`noindex,follow`，canonical 指向 `ai.tvcn.org`。
-- **AI 站独立**：`generator/ai6/` 产出 58 个 HTML（29 个中文页面 + 22 个英文页面，均含首页）和 55 条 sitemap，不经过内容站构建器。
+- **AI 站独立**：`generator/ai6/` 产出 80 个 HTML（42 个中文页面 + 35 个英文页面，含首页、404 与离线页）和 77 条 sitemap，其中内容页 71 个（39 中文 + 32 英文），不经过内容站构建器。
 
 ## 目录
 
@@ -66,29 +66,20 @@ docs/                    计划、标准、看板、手册与交接文档（见�
 
 | 站 | 域名 | 仓库 | 本站内容对 | 文章目录/语言 | sitemap |
 |---|---|---|---:|---:|---:|
-| main | `tvcn.org` | `video-production-hub` | 104 | 332 sitemap URLs（含中英正文、旧 AI 与兼容页） | 332 |
-| story | `story.tvcn.org` | `video-storytelling` | 65 | 65 | 136 |
-| shoot | `shoot.tvcn.org` | `video-shooting` | 63 | 63 | 132 |
-| post | `post.tvcn.org` | `video-editing` | 72 | 72 | 150 |
-| animation | `animation.tvcn.org` | `video-animation` | 63 | 63 | 132 |
-| formats | `formats.tvcn.org` | `video-formats` | 86 | 86 | 178 |
-| tools | `tools.tvcn.org` | `video-tools` | 146 | 146 | 298 |
-| context | `context.tvcn.org` | `media-literacy` | 71 | 71 | 148 |
-| ai | `ai.tvcn.org` | `ai-video` | 28 中 + 21 英 AI 任务页 | 59 HTML | 55 |
+| main | `tvcn.org` | `video-production-hub` | 120 | 374 sitemap URLs（含中英正文、旧 AI 与兼容页） | 374 |
+| story | `story.tvcn.org` | `video-storytelling` | 66 | 66 | 138 |
+| shoot | `shoot.tvcn.org` | `video-shooting` | 64 | 64 | 134 |
+| post | `post.tvcn.org` | `video-editing` | 74 | 74 | 154 |
+| animation | `animation.tvcn.org` | `video-animation` | 65 | 65 | 136 |
+| formats | `formats.tvcn.org` | `video-formats` | 89 | 89 | 184 |
+| tools | `tools.tvcn.org` | `video-tools` | 152 | 152 | 310 |
+| context | `context.tvcn.org` | `media-literacy` | 72 | 72 | 150 |
+| ai | `ai.tvcn.org` | `ai-video` | 39 中 + 32 英 AI 任务页 | 80 HTML | 77 |
 
-内容合计 670 对 / 1,340 篇 Markdown；2026-12-17 本地 V4 构建 `out/` 约 **12,860 文件 / 216 MB**（图片预算优化后），9 站 sitemap 合计 **1,561 条**。当前口径（以 `docs/质量看板.md` 为准）：出版级 670/670 ≥22 分（430 对满分、均分 23.63），深度底线六要素 1,144/1,144（100%），深读 450 对，媒体台账 2,030 assets（原创图解 1,367 / 授权真实照片 651 / AI 示意 12），主题 36 个、术语 220 条、路径 **20 条**（主站 14 + 分站 6）、route-card 30 条、记录模板 1,394 个。V4 门禁：**17 项（16 pass / 1 warn / 0 fail）**，新增 `count-consistency`、`image-budget`；`npm test` **136 项（134 pass 后随重建转全绿）**；`/app/` 目录 719 条（670 对 + 49 AI）、20 条路径；AI 站 59 页统一共享 CSS/static-ui/feed；9 站生成站点级 `sw.js`/`offline.html` 并通过断网回退实测；`/app/` Lighthouse（gzip 本地服务）Performance 99 / LCP 2.0s / CLS 0.001 / TBT 90ms；golden 覆盖 40 张静态 HTML + 5 张 `/app/` 路由截图；AI 独立 rubric 复核 100 对均分 24/24（非真人），AI 任务走查 10/10（非真人）。V4 计划与验收见 `docs/全站全量审计与V4改进计划-2026-12-17.md`、`docs/V4完成报告与交接-2026-12-17.md`。
+内容合计 702 对 / 1,404 篇 Markdown；2026-12-17 本地 V4 最终构建 `out/` 约 **10,195 文件 / 147.7 MB**，全量构建约 **50 秒**（构建内计时 43.3 秒），9 站 sitemap 合计 **1,657 条**。当前口径（以 `docs/质量看板.md` 为准）：出版级 702/702 ≥22 分（465 对满分、均分 23.65），深度底线六要素 1,196/1,196 已检教学类文档（100%），702 对深读，媒体台账 2,765 assets（原创图解 1,652 / 授权真实照片 1,101 / AI 示意 12），术语 220 条、路径 **20 条**（主站 14 + 分站 6）、记录模板 1,458 个、案例 50 个、计算器 16 个、playbook 15 个。V4 门禁：**17 项（16 pass / 1 warn / 0 fail）**，新增 `count-consistency`、`image-budget`；`/app/` 目录 773 条（702 对 + 71 AI）、20 条路径；AI 站 71 个内容页（39 中 + 32 英）统一共享 CSS/static-ui/feed；9 站生成站点级 `sw.js`/`offline.html` 并通过断网回退实测；Lighthouse 9 站首页四项均 100，`/app/` Performance 100 / LCP 1.28 s / CLS 0.001 / TTI 1.29 s / 首路由传输 294 KiB（gzip）；axe 90 页 0 违规、溢出 54 项 0、自动化测试 139 通过（行 97.95% / 分支 82.83%）、Golden 40 静态页 + 5 个 `/app/` 路由截图。AI 独立 rubric 复核（100 对，均分 24）与 AI 任务走查（10/10）均为 AI 复核，**非真人**。V4 计划与验收见 `docs/全站全量审计与V4改进计划-2026-12-17.md`、`docs/V4完成报告与交接-2026-12-17.md`。
 
 
-实用性提升进度：全部 513 对 Markdown 内容和 8 个 AI 任务页已完成双语实用性升级（累计验收 1,034 个语言页面）；P0/P1 清零，全部 P2。全站内容与体验改善计划已完成阶段 A–F 的本地改造与门禁：
-
-- 阶段 A（去同质化）：1,026 页独有性审计全清、0 重复决策表、0 通用句；通用模板句全部替换为逐页独有判断。
-- 阶段 B（媒体与下载）：560 个 figure 补 `data-media-id`，108 页补模板下载入口，媒体登记从 233 增至 513。
-- 阶段 C（深度与外链）：16 条外链人工复核闭环（均为官方入口被反爬拦截，链接有效）；案例披露保持全 A。深读从 129 对扩充到 300 对的目标尚未执行，见 `docs/深读扩充清单.md`。
-- 阶段 D（发现与导航）：英文页 related 本地化，编辑入链 <2 从 448 页降到 0、孤儿页 0；搜索页改为全站 513 对索引并加站点筛选；文章页新增阅读时长、最后核对日期、上/下篇、复制链接。
-- 阶段 E（SEO/a11y）：决策表 `<th scope="col">`、明暗主题 18/18 对比度达标、hreflang 双向配对与 sitemap 覆盖 0 问题，三项已纳入 `build-all.mjs` 门禁。
-- 阶段 F（流程门禁）：新增独有性/对比度/SEO 审计命令，更新运营手册与交接文档，建立月度审计与季度抽检机制。
-
-批次与指标见 `docs/项目总结.md` 和 `generator/data/content-rollout.json`。
+早期 513 对阶段的实用性改造记录已归档到 `docs/项目总结.md` 与 `generator/data/content-rollout.json`；当前规模、质量与复验数字一律以 `docs/质量看板.md` 和 `docs/V4完成报告与交接-2026-12-17.md` 为准。
 
 ## 构建
 

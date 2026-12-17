@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-willie-watson-old-crow-medicine-show-38th-annual
+commons_title: File:Willie Watson Old Crow Medicine Show 38th annual Telluride Bluegrass Festival Telluride CO June 2011.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Willie_Watson_Old_Crow_Medicine_Show_38th_annual_Telluride_Bluegrass_Festival_Telluride_CO_June_2011.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Willie_Watson_Old_Crow_Medicine_Show_38th_annual_Telluride_Bluegrass_Festival_Telluride_CO_June_2011.jpg/1920px-Willie_Watson_Old_Crow_Medicine_Show_38th_annual_Telluride_Bluegrass_Festival_Telluride_CO_June_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/50/Willie_Watson_Old_Crow_Medicine_Show_38th_annual_Telluride_Bluegrass_Festival_Telluride_CO_June_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: MichaelB from Lafayette, USA
+credit: Willie Watson howl
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 5184x3456
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Willie Watson plays guitar with Old Crow Medicine Show at the 38th annual Telluride Bluegrass Festival in Telluride, Colorado on June 18, 2011. (Photo by Michael Bialas)
+categories: Taken with Canon EOS 550D|Telluride Bluegrass Festival|Willie Watson|Stage lighting|Flickr images reviewed by FlickreviewR|Music performances in Colorado|Men with microphones|June 2011 in Colorado|Men singing with eyes closed|Musicians from the United States in 2011|2011 concerts in the United States|United States photographs taken on 2011-06-18|Men playing acoustic guitars|Men wearing hats in Col
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

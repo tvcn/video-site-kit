@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-context-the-theatre-first-built-in-the-late-hellenistic
+commons_title: File:The theatre, first built in the Late Hellenistic period but the current architectural features date to the 2nd century AD, Nysa on the Meander, Turkey (20859272602).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:The_theatre,_first_built_in_the_Late_Hellenistic_period_but_the_current_architectural_features_date_to_the_2nd_century_AD,_Nysa_on_the_Meander,_Turkey_(20859272602).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/The_theatre%2C_first_built_in_the_Late_Hellenistic_period_but_the_current_architectural_features_date_to_the_2nd_century_AD%2C_Nysa_on_the_Meander%2C_Turkey_%2820859272602%29.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/bf/The_theatre%2C_first_built_in_the_Late_Hellenistic_period_but_the_current_architectural_features_date_to_the_2nd_century_AD%2C_Nysa_on_the_Meander%2C_Turkey_%2820859272602%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Carole Raddato from FRANKFURT, Germany
+credit: The theatre, first built in the Late Hellenistic period but the current architectural features date to the 2nd century AD, Nysa on the Meander, Turkey
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 4928x3264
+saved_dimensions: 1600x1060
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: The theatre, first built in the Late Hellenistic period but the current architectural features date to the 2nd century AD, Nysa on the Meander, Turkey
+categories: Turkey photographs taken on 2015-04-05|Flickr images reviewed by FlickreviewR|Photographs by Carole Raddato|Ancient Greek theatre (Nysa)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

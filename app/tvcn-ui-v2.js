@@ -1,7 +1,7 @@
 // TVCN interactive entry: paint the shell first, then load the core logic and
 // catalog data as deferred chunks so the initial script stays tiny.
 (function () {
-  var VERSION = "20261217";
+  var VERSION = "20261218a";
   function showLoading() {
     var main = document.getElementById("main");
     if (!main || main.children.length) return;
@@ -25,9 +25,10 @@
         var r = "";
         try { r = new URLSearchParams(location.search).get("r") || ""; } catch (e) {}
         var needsCatalog = /^(search|articles|paths|site\/|article\/|path\/)/.test(r);
+        var liteOnly = !r || r === "home" || r === "match";
         var jobs = [
           load("/app/tvcn-ui-v2-core.js?v=" + VERSION),
-          load("/app/tvcn-ui-v2-data.js?v=" + VERSION)
+          load("/app/tvcn-ui-v2-data" + (liteOnly ? "-lite" : "") + ".js?v=" + VERSION)
         ];
         if (needsCatalog) {
           jobs.push(fetch("/app/tvcn-catalog.json", { cache: "force-cache" }).then(function (res) {

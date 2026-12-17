@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-context-vitascope
+commons_title: File:Vitascope.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Vitascope.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Vitascope.jpg/1920px-Vitascope.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/8c/Vitascope.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Metropolitan Print Company; Copyright 1896 by Raff & Gammon
+credit: This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ppmsca.05943.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 5725x4300
+saved_dimensions: 1600x1202
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Edison's Greatest Marvel--The Vitascopelabel QS:Len,"Edison's Greatest Marvel--The Vitascope" Motion picture poster for "Edison's greatest marvel--The Vitascope" show movie audience watching large screen with woman dancing on screen and others in background watching. Scene from New York. Lithographic colour poster, height: 97 cm (38.1 in); width: 73 cm (28.7 in)dimensions QS:P2048,97U174728dimensions QS:P2049,73U174728 29057B U.S. Copyright Office
+categories: 1896 in New York City|1896 in film|Images from the Library of Congress|Film projectors|Superseded|Vitascope|Dance in New York City|Formerly featured pictures on Wikimedia Commons|1896 lithographs|1896 advertisements|PD US expired|1896 posters of the United States|1896 film posters
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

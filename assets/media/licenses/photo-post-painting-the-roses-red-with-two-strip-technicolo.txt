@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-painting-the-roses-red-with-two-strip-technicolo
+commons_title: File:Painting the Roses Red with Two-Strip Technicolor.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Painting_the_Roses_Red_with_Two-Strip_Technicolor.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Painting_the_Roses_Red_with_Two-Strip_Technicolor.jpg/1920px-Painting_the_Roses_Red_with_Two-Strip_Technicolor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/ce/Painting_the_Roses_Red_with_Two-Strip_Technicolor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: SavidgeMichael
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 5363x2282
+saved_dimensions: 1600x681
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: "A large rose-tree stood near the entrance of the garden: the roses growing on it were white, but there were three gardeners at it, busily painting them red."
+categories: Taken with Sony ZV-1|Self-published work|Unidentified Rosa cultivars
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

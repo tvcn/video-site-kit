@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-monitoring-a-live-transmission-130802-n-kl657-05
+commons_title: File:Monitoring a live transmission 130802-N-KL657-055.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Monitoring_a_live_transmission_130802-N-KL657-055.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Monitoring_a_live_transmission_130802-N-KL657-055.jpg/1920px-Monitoring_a_live_transmission_130802-N-KL657-055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/a/a9/Monitoring_a_live_transmission_130802-N-KL657-055.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Canadian Forces PO 2 Jennifer Lebron
+credit: https://www.dvidshub.net/image/987821/monitoring-live-transmission
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 7360x4912
+saved_dimensions: 1600x1068
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Roland Smith, a technician at Defense Media Activity, monitors a live transmission of Navy SEAL Cmdr. Christopher J. Cassidy, an astronaut aboard the International Space Station, as he is interviewed on the Navy Live blog by U.S. Naval Academy Midshipman 2nd Class Lucas Papadakis. (U.S. Navy photo by Mass Communication Specialist Seaman Jennifer Lebron/Released) Unit: Navy Media Content Services DVIDS Tags: International Space Station; Monitoring; live transmission
+categories: Defense Media Activity|PD US Navy|Files created by the United States Navy with known IDs|CC-PD-Mark|Images from DoD uploaded by Fæ|August 2013 in Maryland|United States photographs taken on 2013-08-02
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

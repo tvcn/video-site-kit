@@ -157,25 +157,12 @@ if (IS_MAIN) {
     .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="从第一条 60 秒短片到商业交付：故事、拍摄、后期、AI、动画、片型与工具，${appPairs} 对中英双语影像制作知识，每篇给出做法与验收。">`)
     .replace('</head>', `<script>window.__TVCN_STATS__=${JSON.stringify(appData)};window.__TVCN_EXTRA_PATHS__=${JSON.stringify(extraPaths)};</script>\n</head>`);
   write('app/index.html', app);
-  for (const file of ['tvcn-ui-v2.css', 'tvcn-ui-v2.js', 'tvcn-ui-v2-core.js', 'tvcn-ui-v2-data.js']) {
+  for (const file of ['tvcn-ui-v2.css', 'tvcn-ui-v2.js', 'tvcn-ui-v2-core.js', 'tvcn-ui-v2-data.js', 'tvcn-ui-v2-data-lite.js']) {
     const src = path.join(root, 'app', file);
     if (fs.existsSync(src)) copy(`app/${file}`, src);
   }
-  // Copy shared assets except large media folders; referenced media is copied by the
-  // selective pass below, keeping the main deployment small as the photo library grows.
-  fs.cpSync(path.join(root, 'assets'), path.join(outRoot, 'assets'), {
-    recursive: true, force: true,
-    filter: (src) => {
-      const rel = path.relative(path.join(root, 'assets'), src).replaceAll('\\', '/');
-      return !(rel === 'media/photos' || rel.startsWith('media/photos/') || rel === 'media/derived' || rel.startsWith('media/derived/'));
-    },
-  });
-  // Media referenced dynamically by the app shell (covers) is kept available.
-  for (const dir of ['media/photos', 'media/derived']) {
-    const srcDir = path.join(root, 'assets', dir);
-    if (!fs.existsSync(srcDir)) continue;
-    // copy only the media referenced by main-site article pages (same rule as pass 5)
-  }
+  // Referenced assets (including those embedded in the app's JS data chunk) are copied
+  // by the selective pass below; unreferenced notes/templates/audio stay out of out/.
   // The /app/ shell links the shared app-shell stylesheet; keep it beside the other site-kit CSS.
   const appShellCss = path.join(root, 'site-kit/assets/app-shell.css');
   if (fs.existsSync(appShellCss)) copy('assets/app-shell.css', appShellCss);
@@ -249,6 +236,15 @@ if (true) {
     for (const m of text.matchAll(/(?:src|href|poster|content)="([^"]*assets\/[^"]+)"/g)) add(m[1]);
     for (const m of text.matchAll(/srcset="([^"]+)"/g)) {
       for (const part of m[1].split(',')) add(part.trim().split(/\s+/)[0]);
+    }
+  }
+  // App shell JS/CSS reference catalog image/note/audio paths as string literals.
+  const appDir = path.join(outRoot, 'app');
+  if (fs.existsSync(appDir)) {
+    for (const name of fs.readdirSync(appDir)) {
+      if (!/\.(js|css|json)$/.test(name)) continue;
+      const text = fs.readFileSync(path.join(appDir, name), 'utf8');
+      for (const m of text.matchAll(/assets\/[A-Za-z0-9_\-./]+/g)) add(m[0]);
     }
   }
   for (const name of ['article.css', 'calculators.js']) refs.add(name);

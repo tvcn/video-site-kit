@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-editing-file-el-tovar-hotel-inside-staircase
+commons_title: File:Editing File-El Tovar Hotel inside staircase.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:Editing_File-El_Tovar_Hotel_inside_staircase.JPG
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Editing_File-El_Tovar_Hotel_inside_staircase.JPG/1920px-Editing_File-El_Tovar_Hotel_inside_staircase.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/3e/Editing_File-El_Tovar_Hotel_inside_staircase.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the pub...
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-17
+source_dimensions: 7311x4912
+saved_dimensions: 1600x1075
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: El Tovar Hotel, Grand Canyon Village, Arizona.
+categories: Taken with Nikon D800|Self-published work|Featured pictures by Moroder|Moroder/United States of America|Photos by Moroder|Featured pictures of building interiors|Files with coordinates missing SDC location of creation|Featured pictures of Grand Canyon National Park|Wooden balustrades in the United States|Rotunda (El Tovar Hotel)|Featured pictures of buildings in the United States
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

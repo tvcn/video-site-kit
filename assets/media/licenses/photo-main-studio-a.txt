@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-studio-a
+commons_title: File:Studio-A.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Studio-A.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Studio-A.jpg/1920px-Studio-A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/b9/Studio-A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: The Audio Guys (TAG) Institute
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 4032x3024
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Studio A
+categories: CC-Zero|Recording studios in India|Self-published work|Files with coordinates missing SDC location of creation|November 2024 in Mumbai
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

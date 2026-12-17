@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-china-central-newsreel-and-documentary-film-stud
+commons_title: File:China Central Newsreel and Documentary Film Studio, southwest gate (20240125141630).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:China_Central_Newsreel_and_Documentary_Film_Studio,_southwest_gate_(20240125141630).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/China_Central_Newsreel_and_Documentary_Film_Studio%2C_southwest_gate_%2820240125141630%29.jpg/1920px-China_Central_Newsreel_and_Documentary_Film_Studio%2C_southwest_gate_%2820240125141630%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/2/2c/China_Central_Newsreel_and_Documentary_Film_Studio%2C_southwest_gate_%2820240125141630%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: N509FZ
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 6369x4246
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Taken from a counter-clockwise 368.
+categories: Self-published work|January 2024 in Beijing|Files with coordinates missing SDC location of creation|China photographs taken on 2024-01-25|China Central Newsreel and Documentary Film Studio (Group)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

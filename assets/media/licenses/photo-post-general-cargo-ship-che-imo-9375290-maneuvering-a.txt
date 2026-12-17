@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-general-cargo-ship-che-imo-9375290-maneuvering-a
+commons_title: File:General cargo ship 'Che' (IMO 9375290) maneuvering at the anchorage of the Port of Haifa, Israel - 2023-08-06 (DSC6481; Hugin de-vignette; G'MIC Color Grading).guetzli.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:General_cargo_ship_%27Che%27_(IMO_9375290)_maneuvering_at_the_anchorage_of_the_Port_of_Haifa,_Israel_-_2023-08-06_(DSC6481;_Hugin_de-vignette;_G%27MIC_Color_Grading).guetzli.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/General_cargo_ship_%27Che%27_%28IMO_9375290%29_maneuvering_at_the_anchorage_of_the_Port_of_Haifa%2C_Israel_-_2023-08-06_%28DSC6481%3B_Hugin_de-vignette%3B_G%27MIC_Color_Grading%29.guetzli.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/56/General_cargo_ship_%27Che%27_%28IMO_9375290%29_maneuvering_at_the_anchorage_of_the_Port_of_Haifa%2C_Israel_-_2023-08-06_%28DSC6481%3B_Hugin_de-vignette%3B_G%27MIC_Color_Grading%29.guetzli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: DmitTrix
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 5472x2736
+saved_dimensions: 1600x800
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: General cargo ship Che (IMO 9375290) maneuvering at the anchorage of the Port of Haifa, Israel
+categories: Self-published work|Files with coordinates missing SDC location of creation|Che (ship, 2006)|General cargo ships in Haifa
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

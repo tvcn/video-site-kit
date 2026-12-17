@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-etc-ion-xe20
+commons_title: File:ETC Ion XE20.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:ETC_Ion_XE20.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/ETC_Ion_XE20.jpg/1920px-ETC_Ion_XE20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/6d/ETC_Ion_XE20.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Masonvanmeurs
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4032x3024
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: An ETC Ion XE 20 lighting control console made by Electronic Theatre Controls, installed in the control booth of an auditorium. The Ion XE series was introduced in 2017, as part of the Eos Family line of lighting control systems, which has been produced since 2006. In this configuration, the console is equipped with two monitors, an additional bank of faders, a keyboard, and a mouse. The console is effectively a standard PC running custom software, and it uses standard PC accessories such as keyboards and mice.The monitor at left shows the "Live Table Patched" display, which shows all channels available for use. Typically, a channel represents a single lighting fixture. The console itself is at center, labeled "Ion Xe", and features 16 faders, four rotary encoders, and a keypad. To its lef
+categories: Lighting consoles|Self-published work|ETC lighting consoles
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

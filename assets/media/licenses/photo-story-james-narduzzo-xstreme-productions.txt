@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-james-narduzzo-xstreme-productions
+commons_title: File:James Narduzzo Xstreme Productions.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:James_Narduzzo_Xstreme_Productions.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/James_Narduzzo_Xstreme_Productions.jpg/1920px-James_Narduzzo_Xstreme_Productions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/09/James_Narduzzo_Xstreme_Productions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Simone Motta
+credit: Personal photos
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 8246x6994
+saved_dimensions: 1600x1357
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Production Manager James Narduzzo
+categories: CC-Zero|Men wearing sunglasses
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

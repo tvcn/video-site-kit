@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-control-room-of-supernatural-sound
+commons_title: File:Control room of Supernatural Sound.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Control_room_of_Supernatural_Sound.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Control_room_of_Supernatural_Sound.jpg/1920px-Control_room_of_Supernatural_Sound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/b/b3/Control_room_of_Supernatural_Sound.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: eyeliam from Portland, United States
+credit: IMG_6371 Uploaded by shoulder-synth
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 3264x2448
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Supernatural Sound - control room console API Legacy Plus 48ch with flying faders
+categories: Taken with Canon Digital IXUS 950 IS|Audio consoles|Automated Processes, Inc. (API)|Flickr images reviewed by File Upload Bot (Magnus Manske)|Flickr images missing SDC creator|Supernatural Sound Recording Studio|Audio signal processors|Control rooms of recording studios|Antecedents recoording at Supernatural, May~June 2008|API Legacy Plus
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

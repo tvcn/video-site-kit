@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-red-rose-in-a-basket-no-edits-perform-post-produ
+commons_title: File:Red rose in a basket. No edits perform post production.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Red_rose_in_a_basket._No_edits_perform_post_production.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Red_rose_in_a_basket._No_edits_perform_post_production.jpg/1920px-Red_rose_in_a_basket._No_edits_perform_post_production.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/93/Red_rose_in_a_basket._No_edits_perform_post_production.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Sabalo22
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 6000x4000
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Red rose in a basket. No edits perform post production.
+categories: CC-Zero|Self-published work|Unidentified red Rosa cultivars|Water droplets on roses
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

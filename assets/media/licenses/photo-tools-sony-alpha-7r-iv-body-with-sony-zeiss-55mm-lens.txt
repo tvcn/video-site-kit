@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-sony-alpha-7r-iv-body-with-sony-zeiss-55mm-lens
+commons_title: File:Sony Alpha 7R IV body with Sony Zeiss 55mm lens.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sony_Alpha_7R_IV_body_with_Sony_Zeiss_55mm_lens.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Sony_Alpha_7R_IV_body_with_Sony_Zeiss_55mm_lens.jpg/1920px-Sony_Alpha_7R_IV_body_with_Sony_Zeiss_55mm_lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/08/Sony_Alpha_7R_IV_body_with_Sony_Zeiss_55mm_lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Franz van Duns
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 7952x5304
+saved_dimensions: 1600x1068
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Sony Alpha 7R IV body with Sony Zeiss 55mm f1.8 lens. This focus stack is a composition of 15 individual images.
+categories: Taken with Sony ILCE-7RM3|Sony ILCE-7RM4|Sony FE 55mm F1.8 ZA|Taken with Sony FE 90mm F2.8 Macro G OSS|Self-published work|Cameras and lenses on white background|Created with Zerene Stacker|Images by Franz van Duns|North Rhine-Westphalia photographs taken on 2021-02-19|Focus stacking images of cameras|Focus stacking images of lenses
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

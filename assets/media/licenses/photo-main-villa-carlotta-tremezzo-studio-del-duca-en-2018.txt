@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-villa-carlotta-tremezzo-studio-del-duca-en-2018
+commons_title: File:Villa Carlotta (Tremezzo) - Studio del Duca en 2018.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Villa_Carlotta_(Tremezzo)_-_Studio_del_Duca_en_2018.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Villa_Carlotta_%28Tremezzo%29_-_Studio_del_Duca_en_2018.jpg/1920px-Villa_Carlotta_%28Tremezzo%29_-_Studio_del_Duca_en_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/5f/Villa_Carlotta_%28Tremezzo%29_-_Studio_del_Duca_en_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Pierre André Leclercq
+credit: Own work
+license_short: CC-BY-4.0
+license_raw: cc-by-4.0
+usage_terms: Creative Commons Attribution 4.0
+license_url: https://creativecommons.org/licenses/by/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 3919x3205
+saved_dimensions: 1600x1308
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: The "Duke's study", interior of Villa Carlotta in Tremezzo, municipality of Tremezzina, province of Como, Italy.
+categories: Tapestries in Italy|Majolica|Images with annotations|Inkstands|Blotting paper holders|Self-published work|Extracted images|Cultural heritage monuments in Italy with known IDs|Files by User:Pierre André Leclercq|République d"Italie, by PIERRE ANDRE LECLERCQ|Files with coordinates missing SDC location of creation|Italy photographs taken on 2018-09-23|Cultural heritage monuments in Italy missing SDC 
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

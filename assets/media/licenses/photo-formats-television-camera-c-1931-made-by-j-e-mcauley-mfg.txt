@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-television-camera-c-1931-made-by-j-e-mcauley-mfg
+commons_title: File:Television camera, c. 1931, made by J. E. McAuley Mfg. Company, used by Chicago television station W9XAP - Museum of Science and Industry (Chicago) - DSC06619.JPG
+source_page_url: https://commons.wikimedia.org/wiki/File:Television_camera,_c._1931,_made_by_J._E._McAuley_Mfg._Company,_used_by_Chicago_television_station_W9XAP_-_Museum_of_Science_and_Industry_(Chicago)_-_DSC06619.JPG
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Television_camera%2C_c._1931%2C_made_by_J._E._McAuley_Mfg._Company%2C_used_by_Chicago_television_station_W9XAP_-_Museum_of_Science_and_Industry_%28Chicago%29_-_DSC06619.JPG/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/8/8c/Television_camera%2C_c._1931%2C_made_by_J._E._McAuley_Mfg._Company%2C_used_by_Chicago_television_station_W9XAP_-_Museum_of_Science_and_Industry_%28Chicago%29_-_DSC06619.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Daderot
+credit: Own work
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 5472x3648
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Exhibit in the Museum of Science and Industry, Chicago, Illinois, USA. Photography was permitted in the museum without restriction.
+categories: Taken with Sony DSC-RX100 III|CC-Zero|Television cameras|Television in the 1930s|1931 in technology|Self-published work|Files uploaded by Daderot|Electrical equipment in the Museum of Science and Industry (Chicago)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-studio-workshop-in-abramtsevo
+commons_title: File:Studio-workshop in Abramtsevo.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Studio-workshop_in_Abramtsevo.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Studio-workshop_in_Abramtsevo.jpg/1920px-Studio-workshop_in_Abramtsevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/3a/Studio-workshop_in_Abramtsevo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Елена Нечипоренко
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 6230x4154
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Studio-workshop in Abramtsevo estate, Moscow Oblast, Russia
+categories: Self-published work|Cultural heritage monuments in Russia with known IDs|Images from Wiki Loves Monuments 2024|Uploaded via Campaign:wlm-ru|Files with coordinates missing SDC location of creation|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Cultural heritage monuments in Russia missing SDC location of creation|Cultural herit
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

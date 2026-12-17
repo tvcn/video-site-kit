@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-animation-damon-shelton-capturing-the-last-of-us-motion-ca
+commons_title: File:Damon Shelton, Capturing The Last of Us- Motion Capture Pipeline, GDC 2015 (16532062708).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Damon_Shelton,_Capturing_The_Last_of_Us-_Motion_Capture_Pipeline,_GDC_2015_(16532062708).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Damon_Shelton%2C_Capturing_The_Last_of_Us-_Motion_Capture_Pipeline%2C_GDC_2015_%2816532062708%29.jpg/1920px-Damon_Shelton%2C_Capturing_The_Last_of_Us-_Motion_Capture_Pipeline%2C_GDC_2015_%2816532062708%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/c6/Damon_Shelton%2C_Capturing_The_Last_of_Us-_Motion_Capture_Pipeline%2C_GDC_2015_%2816532062708%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Official GDC
+credit: Capturing The Last of Us: Motion Capture Pipeline
+license_short: CC-BY-2.0
+license_raw: cc-by-2.0
+usage_terms: Creative Commons Attribution 2.0
+license_url: https://creativecommons.org/licenses/by/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 2400x1595
+saved_dimensions: 1600x1063
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Capturing The Last of Us: Motion Capture Pipeline
+categories: The Last of Us|Motion capture|Video game development|Flickr images reviewed by FlickreviewR|Game Developers Conference 2015|Video game files uploaded by czar|Files from the Game Developers Conference Flickr stream
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

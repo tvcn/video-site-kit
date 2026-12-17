@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-tv-studio-panorama-sergej-majboroda-via-poly-hav
+commons_title: File:Tv studio – Panorama (Sergej Majboroda via Poly Haven).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Tv_studio_%E2%80%93_Panorama_(Sergej_Majboroda_via_Poly_Haven).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Tv_studio_%E2%80%93_Panorama_%28Sergej_Majboroda_via_Poly_Haven%29.jpg/1920px-Tv_studio_%E2%80%93_Panorama_%28Sergej_Majboroda_via_Poly_Haven%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/4b/Tv_studio_%E2%80%93_Panorama_%28Sergej_Majboroda_via_Poly_Haven%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Sergej Majboroda
+credit: https://polyhaven.com/a/tv_studio https://web.archive.org/web/20241111133231/https://polyhaven.com/a/tv_studio
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 16384x8192
+saved_dimensions: 1600x800
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Panorama of a television studio. EVs: 14, WB: 5400K.
+categories: CC-Zero|360° panoramas|Files uploaded by PantheraLeo1359531|Files from Poly Haven (flat list)|TV Studio (Poly Haven)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

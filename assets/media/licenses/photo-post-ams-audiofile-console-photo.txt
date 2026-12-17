@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-ams-audiofile-console-photo
+commons_title: File:AMS AUDIOFILE CONSOLE photo.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:AMS_AUDIOFILE_CONSOLE_photo.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/AMS_AUDIOFILE_CONSOLE_photo.jpg/1920px-AMS_AUDIOFILE_CONSOLE_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/9c/AMS_AUDIOFILE_CONSOLE_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Rups63
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 4288x2848
+saved_dimensions: 1600x1062
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: AMS AUDIOFILE CONSOLE
+categories: Digital audio workstations|Post-production|AMS (Advanced Music Systems)|Hard disk recorders|Self-published work|1984 instrument introductions|History of samplers (instruments)|AMS AudioFile
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

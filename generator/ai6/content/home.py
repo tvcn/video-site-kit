@@ -3,7 +3,7 @@
 
 ZH_CATALOG = [
     ("开始", [
-        ("P01", "首页", "/", "五个入口、三条路线、全站 28 页索引"),
+        ("P01", "首页", "/", "五个入口、三条路线、全站索引"),
         ("P02", "10 分钟选路线", "/start/route/", "四问诊断；先定交付物，再定模型"),
         ("P03", "硬件与预算", "/start/budget/", "8GB / 16GB / 24GB / 云，分别能做什么"),
     ]),
@@ -49,7 +49,7 @@ ZH_CATALOG = [
 
 EN_CATALOG = [
     ("Start", [
-        ("EN01", "Home", "/en/", "Five entries, three routes, fourteen English pages"),
+        ("EN01", "Home", "/en/", "Five entries, three routes, full English index"),
         ("EN02", "Starter route", "/en/start/route/", "Four questions; pick one deliverable"),
         ("EN03", "Hardware & budget", "/en/start/budget/", "Cloud/local/hybrid; usable-second cost"),
     ]),
@@ -70,15 +70,46 @@ EN_CATALOG = [
         ("EN27", "Export & QC", "/en/deliver/export/", "Platform specs, encoding, 12 checks"),
     ]),
     ("Lab", [("EN29", "Demo lab", "/en/lab/", "Three recipes, shot strip, tool picker")]),
+    ("New in 2026-12", [
+        ("P30", "Brief 拆解", "/start/client-brief/", "一页纸决定交付物与预算"),
+        ("P31", "商用授权核对", "/start/rights-clearance/", "发布前 6 项检查"),
+        ("P32", "前 3 秒钩子", "/drama/vertical-hook/", "先给冲突，再交代人"),
+        ("P33", "连续性核对", "/drama/continuity-check/", "6 栏逐镜核对不换脸"),
+        ("P34", "美妆产品片", "/short/beauty-product/", "质地、手部与合规用词"),
+        ("P35", "菜品短片", "/short/food-menu/", "蒸汽、色泽与菜单一致"),
+        ("P36", "AI 配音边界", "/knowledge/ai-voice/", "TTS 与声音克隆授权"),
+        ("P37", "字幕与翻译交付", "/knowledge/subtitles/", "自动字幕后还要校 5 项"),
+        ("P38", "压缩与发糊", "/fix/compression/", "5 项排查平台二次压缩"),
+        ("P39", "水印与版权排障", "/fix/watermark-license/", "4 步找回素材来源"),
+        ("P40", "审片与版本命名", "/workflow/team-review/", "30 分钟改完一轮"),
+    ]),
 ]
 
+NEW_EN_CATALOG = [
+    ("New in 2026-12", [
+        ("EN32", "Brief breakdown", "/en/start/client-brief/", "One page fixes deliverable and budget"),
+        ("EN33", "Rights check", "/en/start/rights-clearance/", "Six checks before publishing"),
+        ("EN34", "3-second hook", "/en/drama/vertical-hook/", "Conflict first, context second"),
+        ("EN35", "Continuity check", "/en/drama/continuity-check/", "Six columns across every shot"),
+        ("EN36", "Beauty product", "/en/short/beauty-product/", "Texture, hands and compliant copy"),
+        ("EN37", "Food short", "/en/short/food-menu/", "Steam, colour and menu match"),
+        ("EN38", "AI voice limits", "/en/knowledge/ai-voice/", "TTS and cloning consent"),
+        ("EN39", "Subtitle delivery", "/en/knowledge/subtitles/", "Five checks after auto captions"),
+        ("EN40", "Compression softness", "/en/fix/compression/", "Five-item recompression table"),
+        ("EN41", "Watermark and provenance", "/en/fix/watermark-license/", "Four-step source trace"),
+        ("EN42", "Review and naming", "/en/workflow/team-review/", "One 30-minute revision loop"),
+    ]),
+]
+EN_CATALOG = EN_CATALOG + NEW_EN_CATALOG
 
-def home_zh(pages, cards):
+
+def home_zh(pages, cards, en_count=21):
+    zh_count = len(pages)
     stats = f'''<div class="ai6-stat-grid">
-<div class="ai6-stat"><span>中文页</span><b>28 页</b></div>
-<div class="ai6-stat"><span>英文页</span><b>21 页</b></div>
+<div class="ai6-stat"><span>中文页</span><b>{zh_count} 页</b></div>
+<div class="ai6-stat"><span>英文页</span><b>{en_count} 页</b></div>
 <div class="ai6-stat"><span>工具 / 模型卡</span><b>21 / 19</b></div>
-<div class="ai6-stat"><span>装饰图</span><b>0 张</b></div>
+<div class="ai6-stat"><span>首页图解</span><b>1 张原创</b></div>
 </div>'''
     entries = f'''<div class="ai6-home-grid">
 <a class="ai6-home-card" href="/start/route/"><span>01 开始</span><b>先选路线，不要先选模型</b><p>四个问题、三条路线、7 天计划。10 分钟内知道自己这周做什么、不做什么。</p><em>进入开始 →</em></a>
@@ -104,16 +135,17 @@ def home_zh(pages, cards):
 <header class="article-hero">
 <p class="eyebrow">AI 视频工作库 / v6 / 2026-11-25</p>
 <h1>把 AI 视频做成能交付的作品，不是一堆演示片</h1>
-<p class="article-deck">28 个中文页 + 21 个英文页，按“开始、短剧、短视频、工具与模型、排障交付”组织，外加一个可交互实验室。没有装饰图，没有“最强模型”，只有任务、参数、成本、验收和失败处置。</p>
+<p class="article-deck">{zh_count} 个中文页 + {en_count} 个英文页，按“开始、短剧、短视频、工具与模型、排障交付”组织，外加一个可交互实验室。没有装饰图，没有“最强模型”，只有任务、参数、成本、验收和失败处置。</p>
+<figure class="ai6-hero-figure"><img src="/assets/diagrams/home.zh.svg" width="1280" height="420" alt="AI 视频交付六步流程图：交付物、路线、镜头表、生成、剪辑、验收，任何一步不过就回到上一步" fetchpriority="high" decoding="async"><figcaption>原创图解：从一句需求到能上传的成片，六步各自有验收点；不放假装饰图。</figcaption></figure>
 <div class="ai6-quick"><a href="/start/route/">10 分钟选路线</a><a href="/drama/">做 90 秒短剧</a><a href="/short/15s/">做第一条 15 秒</a><a href="/lab/">Demo 实验室</a><a href="/tools/">只看工具</a><a href="/fix/">我卡住了</a></div>
-<div class="article-meta"><span>TVCN AI Desk</span><span>28 页中文 / 21 页英文</span><span>编辑 2026-11-25</span></div>
+<div class="article-meta"><span>TVCN AI Desk</span><span>{zh_count} 页中文 / {en_count} 页英文</span><span>编辑 2026-11-25</span></div>
 </header>
 {stats}
 <section><h2>五个入口 + 实验室</h2><p class="ai6-section-lead">第一次来，先走“开始”；有明确片子，直接进对应片型；先想看一条片子怎么拆，去实验室；只有工具问题，去工具与模型；已经崩了，去排障。</p>{entries}</section>
 <section><h2>三条起步路线</h2><p class="ai6-section-lead">不要同时开三条。选一条，做完一条，再开下一条。</p>{three}</section>
-<section><h2>全站 28 页</h2><p class="ai6-section-lead">按顺序读，或按问题跳。每一页都有产出、时间、成本、步骤、提示词、验收和排障；实验室是唯一的交互页。</p>{catalog}</section>
+<section><h2>全站 {zh_count} 页</h2><p class="ai6-section-lead">按顺序读，或按问题跳。每一页都有产出、时间、成本、步骤、提示词、验收和排障；实验室是唯一的交互页。</p>{catalog}</section>
 <section><h2>本站的取舍</h2>
-<div class="ai6-rule"><b>解释性视觉</b><p>不使用 AI hero、图库氛围图或装饰插画；只使用能解释任务关系、时间线、机位或决策的原创图解。真实截图与授权照片单独标注，文字、表格和可复制提示词仍是主体。</p></div>
+<div class="ai6-rule"><b>解释性视觉</b><p>不使用 AI hero、图库氛围图或装饰插画；首页只放一张说明交付流程的原创图解，全文只使用能解释任务关系、时间线、机位或决策的原创图解。真实截图与授权照片单独标注，文字、表格和可复制提示词仍是主体。</p></div>
 <div class="ai6-rule"><b>不写“最强/最好”</b><p>只写“在什么条件下适合”。模型/工具都有失败场景；每张卡标读取日期，价格与可用性以官方页为准。</p></div>
 <div class="ai6-rule"><b>先云跑通，再本地</b><p>没有 16GB 显卡不推荐 ComfyUI；没有 24GB 不推荐 H3 本地 2K。云先验证，本地再降本。</p></div>
 <div class="ai6-rule"><b>自动剪辑只省粗活</b><p>AI 能转写、粗剪、字幕、拆条；选条、叙事、混音仍然是人。不要把“一键成片”当交付。</p></div>
@@ -121,12 +153,13 @@ def home_zh(pages, cards):
 </div>'''
 
 
-def home_en(pages, cards):
+def home_en(pages, cards, zh_count=28):
+    en_count = len(pages)
     stats = f'''<div class="ai6-stat-grid">
-<div class="ai6-stat"><span>Chinese pages</span><b>28</b></div>
-<div class="ai6-stat"><span>English pages</span><b>14</b></div>
+<div class="ai6-stat"><span>Chinese pages</span><b>{zh_count}</b></div>
+<div class="ai6-stat"><span>English pages</span><b>{en_count}</b></div>
 <div class="ai6-stat"><span>Tool / model cards</span><b>21 / 19</b></div>
-<div class="ai6-stat"><span>Decorative images</span><b>0</b></div>
+<div class="ai6-stat"><span>Home diagram</span><b>1 original</b></div>
 </div>'''
     entries = f'''<div class="ai6-home-grid">
 <a class="ai6-home-card" href="/en/start/route/"><span>01 Start</span><b>Pick a route, not a model</b><p>Four questions, three routes, a seven-day plan. Know what you will ship this week.</p><em>Start here →</em></a>
@@ -152,16 +185,17 @@ def home_en(pages, cards):
 <header class="article-hero">
 <p class="eyebrow">AI Video Field Guide / v6 / 2026-11-25</p>
 <h1>Make AI video you can actually deliver</h1>
-<p class="article-deck">Twenty-one English pages backed by 28 Chinese pages: start, drama, short-form, tools and models, fix and deliver, plus an interactive lab. Explanatory diagrams only, no "best model", only tasks, settings, cost, QC and failure handling.</p>
+<p class="article-deck">{en_count} English pages backed by {zh_count} Chinese pages: start, drama, short-form, tools and models, fix and deliver, plus an interactive lab. Explanatory diagrams only, no "best model", only tasks, settings, cost, QC and failure handling.</p>
+<figure class="ai6-hero-figure"><img src="/assets/diagrams/home.en.svg" width="1280" height="420" alt="Six-step AI video delivery flow: brief, route, shot list, generate, edit, QC; if any step fails, go back one step" fetchpriority="high" decoding="async"><figcaption>Original diagram: six checkable steps from one brief to an uploadable video; no decorative hero image.</figcaption></figure>
 <div class="ai6-quick"><a href="/en/start/route/">Pick a route</a><a href="/en/drama/">Make a 90s drama</a><a href="/en/short/15s/">First 15s</a><a href="/en/lab/">Demo lab</a><a href="/en/tools/">Tools</a><a href="/en/models/">Models</a></div>
-<div class="article-meta"><span>TVCN AI Desk</span><span>21 English pages</span><span>Edited 2026-11-28</span></div>
+<div class="article-meta"><span>TVCN AI Desk</span><span>{en_count} English pages</span><span>Edited 2026-11-28</span></div>
 </header>
 {stats}
 <section><h2>Five entries + lab</h2><p class="ai6-section-lead">First visit: start with the route. A specific film: open the format. Want to see how a film is structured: open the lab. A tool question: tools and models. Already broken: fix.</p>{entries}</section>
 <section><h2>Three starter routes</h2><p class="ai6-section-lead">Do not run all three. Pick one, ship one, then open the next.</p>{three}</section>
 <section><h2>English pages</h2><p class="ai6-section-lead">Each page has output, time, cost, steps, copy-ready prompts, checks and troubleshooting. The full detail lives in the Chinese pages.</p>{catalog}</section>
 <section><h2>Editorial rules</h2>
-<div class="ai6-rule"><b>Explanatory visuals</b><p>No AI hero, stock mood image or decorative illustration. Original diagrams appear only when they explain a task relationship, timeline, camera position or decision. Screenshots and licensed photographs are labelled separately; text, tables and copyable prompts remain primary.</p></div>
+<div class="ai6-rule"><b>Explanatory visuals</b><p>No AI hero, stock mood image or decorative illustration. The homepage carries a single original delivery-flow diagram; across the site, diagrams appear only when they explain a task relationship, timeline, camera position or decision. Screenshots and licensed photographs are labelled separately; text, tables and copyable prompts remain primary.</p></div>
 <div class="ai6-rule"><b>No "strongest/best"</b><p>Only "best under these conditions". Every model and tool has a failure case. Cards carry a read date; prices and access follow the official page.</p></div>
 <div class="ai6-rule"><b>Cloud first, local later</b><p>No 16GB GPU, no ComfyUI recommendation. No 24GB, no local H3 2K. Validate in the cloud, then cut cost locally.</p></div>
 <div class="ai6-rule"><b>Auto-edit saves chores, not directing</b><p>AI can transcribe, rough-cut, caption and repurpose. Selecting a performance, building narrative and mixing remain human.</p></div>

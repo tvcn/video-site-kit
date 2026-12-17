@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-shoot-holo-camera-rig-nara-17475299
+commons_title: File:HOLO CAMERA RIG - NARA - 17475299.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:HOLO_CAMERA_RIG_-_NARA_-_17475299.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/HOLO_CAMERA_RIG_-_NARA_-_17475299.jpg/1920px-HOLO_CAMERA_RIG_-_NARA_-_17475299.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/6/66/HOLO_CAMERA_RIG_-_NARA_-_17475299.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Unknown authorUnknown author or not provided
+credit: U.S. National Archives and Records Administration
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 6178x4854
+saved_dimensions: 1600x1258
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Scope and content: The original finding aid described this as: Capture Date: 11/7/1979 Photographer: HANK SEIDEL Keywords: Larsen Scan Location Building No: 23 Location Room: W-8
+categories: Holography|PD NASA|Images from the National Archives and Records Administration|Media contributed by the National Archives and Records Administration|Artworks without Wikidata item|Template Unknown (author)|Engine Research Building|US National Archives series: Photographs Relating to Agency Activities, Facilities and Personnel|US National Archives location: other
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

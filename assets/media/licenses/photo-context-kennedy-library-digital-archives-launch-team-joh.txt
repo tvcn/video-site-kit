@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-context-kennedy-library-digital-archives-launch-team-joh
+commons_title: File:Kennedy Library Digital Archives Launch Team - John F Kennedy Library Digital Archives launch at the National Archives in Washington, DC on January 13, 2011.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Kennedy_Library_Digital_Archives_Launch_Team_-_John_F_Kennedy_Library_Digital_Archives_launch_at_the_National_Archives_in_Washington,_DC_on_January_13,_2011.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Kennedy_Library_Digital_Archives_Launch_Team_-_John_F_Kennedy_Library_Digital_Archives_launch_at_the_National_Archives_in_Washington%2C_DC_on_January_13%2C_2011.jpg/1920px-Kennedy_Library_Digital_Archives_Launch_Team_-_John_F_Kennedy_Library_Digital_Archives_launch_at_the_National_Archives_in_Washington%2C_DC_on_January_13%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/5/50/Kennedy_Library_Digital_Archives_Launch_Team_-_John_F_Kennedy_Library_Digital_Archives_launch_at_the_National_Archives_in_Washington%2C_DC_on_January_13%2C_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: archivesnews
+credit: https://www.flickr.com/photos/55218980@N03/5355409402/
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 4992x3320
+saved_dimensions: 1600x1064
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: John F Kennedy Library Digital Archives launch at the National Archives in Washington, DC, on January 13, 2011. Pictured (l-r) Tom Putnam, Director, John F. Kennedy Presidential Library; Edwin Schlossberg, Board Member, JFK Library Foundation; Archivist of the United States David S. Ferriero; Caroline Kennedy, President of the John F. Kennedy Library Foundation; William H. Swanson, Chairman of the Board and Chief Executive Officer of Raytheon Company, and Vice Chairman of the Kennedy Library Foundation; James W. Cicconi, Senior Executive Vice President of External and Legislative Affairs for AT&T; Paul T. Dacier, Executive Vice President & General Counsel, EMC Corporation; and Robert T. Brennan, President and Chief Executive Officer of Iron Mountain.
+categories: January 2011 in Washington, D.C.|PD US Government|Digital libraries|John F. Kennedy Presidential Library and Museum|2011-01-13|CC-PD-Mark|Flickr images reviewed by FlickreviewR 2|Flickr images missing SDC published in
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

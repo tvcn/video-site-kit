@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-my-tho-vietnam-a-viet-cong-base-camp-being-in-th
+commons_title: File:My Tho, Vietnam. A Viet Cong base camp being. In the foreground is Private First Class Raymond Rumpa, St Paul, Minnesota - NARA - 530621 edit.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:My_Tho,_Vietnam._A_Viet_Cong_base_camp_being._In_the_foreground_is_Private_First_Class_Raymond_Rumpa,_St_Paul,_Minnesota_-_NARA_-_530621_edit.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/My_Tho%2C_Vietnam._A_Viet_Cong_base_camp_being._In_the_foreground_is_Private_First_Class_Raymond_Rumpa%2C_St_Paul%2C_Minnesota_-_NARA_-_530621_edit.jpg/1920px-My_Tho%2C_Vietnam._A_Viet_Cong_base_camp_being._In_the_foreground_is_Private_First_Class_Raymond_Rumpa%2C_St_Paul%2C_Minnesota_-_NARA_-_530621_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/e4/My_Tho%2C_Vietnam._A_Viet_Cong_base_camp_being._In_the_foreground_is_Private_First_Class_Raymond_Rumpa%2C_St_Paul%2C_Minnesota_-_NARA_-_530621_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Army Specialist Fourth Class Dennis Kurpius
+credit: U.S. National Archives and Records Administration
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 2951x2420
+saved_dimensions: 1600x1312
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: General notes: The following changes were applied to this restoration: global sharpness increased, filaments/dust removed, levels adjusted, cropped, local colours corrected.
+categories: Soldiers of the United States|People of Saint Paul, Minnesota|Winston (cigarettes)|PD US Army|Raymond (given name)|Images from the National Archives and Records Administration|Media contributed by the National Archives and Records Administration|M67 recoilless rifle|Images with annotations|My Tho|Artworks without Wikidata item|20th-century men of the United States|Commons featured desktop backgrou
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

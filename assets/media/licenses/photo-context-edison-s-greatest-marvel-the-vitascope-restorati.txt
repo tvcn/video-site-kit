@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-context-edison-s-greatest-marvel-the-vitascope-restorati
+commons_title: File:Edison's Greatest Marvel-The Vitascope - Restoration.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Edison%27s_Greatest_Marvel-The_Vitascope_-_Restoration.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Edison%27s_Greatest_Marvel-The_Vitascope_-_Restoration.jpg/1920px-Edison%27s_Greatest_Marvel-The_Vitascope_-_Restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/4/48/Edison%27s_Greatest_Marvel-The_Vitascope_-_Restoration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Metropolitan Print Company; Copyright 1896 by Raff & Gammon
+credit: This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ppmsca.05943.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 5561x4180
+saved_dimensions: 1600x1202
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Edison's Greatest Marvel--The Vitascopelabel QS:Len,"Edison's Greatest Marvel--The Vitascope" Poster for The Vitascope showing a movie audience, watching a large screen with women dancing on it. A small orchestra plays in front of the screen. The theatre has a box which several more people have packed into. The Library of Congress places the scene in New York, this, combined with the date, would make this the April 23, 1896 reveal of the technology at Koster and Bial's Music Hall in New York City. Lithographic colour poster, height: 97 cm (38.1 in); width: 73 cm (28.7 in)dimensions QS:P2048,97U174728dimensions QS:P2049,73U174728 29057B U.S. Copyright Office
+categories: 1896 in New York City|1896 in film|Images from the Library of Congress|Vitascope|Dance in New York City|Featured pictures on Wikipedia, English|1896 lithographs|1896 advertisements|PD US expired|Featured pictures on Wikipedia, Persian|Adam Cuerden's restorations|1896 posters of the United States|Featured pictures of posters|Featured pictures in the public domain|Featured pictures of history of New
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

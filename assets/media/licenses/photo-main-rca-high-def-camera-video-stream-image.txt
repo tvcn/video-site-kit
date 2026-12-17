@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-main-rca-high-def-camera-video-stream-image
+commons_title: File:RCA high Def camera video stream image.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:RCA_high_Def_camera_video_stream_image.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/RCA_high_Def_camera_video_stream_image.jpg/1920px-RCA_high_Def_camera_video_stream_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/3c/RCA_high_Def_camera_video_stream_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Ocean Observatories Initiative
+credit: RCA high Def camera video stream image
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 2542x1584
+saved_dimensions: 1600x997
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: RCA high Def camera video stream image
+categories: PD US NSF|Ocean Observatories Initiative files uploaded by OptimusPrimeBot|Regional Cabled Array
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

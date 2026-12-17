@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-london-bbc-outside-broadcast-studio-geograph-org
+commons_title: File:London - BBC Outside Broadcast Studio - geograph.org.uk - 7485355.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:London_-_BBC_Outside_Broadcast_Studio_-_geograph.org.uk_-_7485355.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/London_-_BBC_Outside_Broadcast_Studio_-_geograph.org.uk_-_7485355.jpg/1920px-London_-_BBC_Outside_Broadcast_Studio_-_geograph.org.uk_-_7485355.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/f/f5/London_-_BBC_Outside_Broadcast_Studio_-_geograph.org.uk_-_7485355.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Colin Smith
+credit: Geograph Britain and Ireland
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 5152x3864
+saved_dimensions: 1600x1200
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: London - BBC Outside Broadcast Studio
+categories: BBC|Images from Geograph Britain and Ireland|Coronation of Charles III and Camilla in London|Flowers in the City of Westminster|Red tulips|Queen's Gardens, Buckingham Palace|Tulips in London
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

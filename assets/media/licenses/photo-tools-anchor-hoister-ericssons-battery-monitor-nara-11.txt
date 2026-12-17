@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-anchor-hoister-ericssons-battery-monitor-nara-11
+commons_title: File:Anchor Hoister, Ericssons Battery Monitor - NARA - 118818362.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Anchor_Hoister,_Ericssons_Battery_Monitor_-_NARA_-_118818362.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Anchor_Hoister%2C_Ericssons_Battery_Monitor_-_NARA_-_118818362.jpg/1920px-Anchor_Hoister%2C_Ericssons_Battery_Monitor_-_NARA_-_118818362.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/0/08/Anchor_Hoister%2C_Ericssons_Battery_Monitor_-_NARA_-_118818362.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Unknown authorUnknown author or not provided
+credit: U.S. National Archives and Records Administration
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 9184x6461
+saved_dimensions: 1600x1126
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: 
+categories: Images from the National Archives and Records Administration|Media contributed by the National Archives and Records Administration|USS Monitor (ship, 1862)|Artworks without Wikidata item|PD US Navy|Template Unknown (author)|CC-PD-Mark|US National Archives series: Ship Design and Construction Drawings|US National Archives location: other
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -1,17 +1,19 @@
 # TVCN 后续 AI 交接文档
 
-- 最后更新：2026-12-17（V4 本地收口：工程/交互/门禁/测试/文档完成；Phase 2 内容与图片扩量待续；未发布）
+- 最后更新：2026-12-17（V4 全量收口：本地实施、复验、发布与线上复验完成；本文件顶部为当前状态，下方 2026-12-16/12-01 段落仅作历史存档）
 - 交接对象：下一支接手 TVCN 的 AI / 工程 / 内容团队
 
-## 2026-12-17 先读这一段（V4 本地收口版）
+## 2026-12-17 先读这一段（V4 最终版）
 
-- 权威报告：`docs/V4完成报告与交接-2026-12-17.md`（含 KPI 实测/目标对照与未完成清单），计划为 `docs/全站全量审计与V4改进计划-2026-12-17.md`。
-- 已落地：口径统一（`generator/audits/site-metrics.json`、`count-consistency`、`docs-consistency` 27 项）；app 目录 719 条 / 20 路径、统一搜索 719（zh 698 / en 691，含 AI 28/21）、零结果恢复 9 链接 + 5 chips；PWA 共享壳注册 `/sw.js`、离线回退实测；AI 站并入统一壳/feed/搜索（49 页，0 坏锚点）；AI 编辑复核 100 对（AI 复核，非真人，均分 24）与 AI 任务走查 10/10（AI 浏览器模拟）；`image-budget` + `optimize-images.py`（仅优化 out，禁止改源 assets，源图哈希须匹配 registry）。
-- 构建（build7）：EXIT=0，**12,862 文件 / 218.6 MB / 350.7 s**，digest `ebad659373581cf86eb397376261398114c3ad863a7c076302afb208c152f1b7`；17 门禁 **16 pass / 1 warn / 0 fail**（warn: external-link-health）；`npm test` **136/136**；typecheck/lint 0 error；golden **40 静态 HTML + 5 app 截图**通过；`npm run audit:app` ok（20 路由双视口、axe 0、离线实测）；`/app/` Lighthouse 99/100/100/69，LCP 2.03 s、CLS 0.001、TTI 4.68 s、720 KiB（`generator/audits/app-lighthouse.json`）。
-- **尚未完成（不要宣称已完成）**：Phase 2 深读 450→≥600、案例 30→≥50、计算器 10→≥16、playbook 9→≥15、AI 49→≥70、真实照片 651→≥1,000、无照片文章 166→≤50、≥2 图文章 96→≥250、9 站首页主视觉 0→9、无快照来源 28→≤10；工程余量：TTI 4.68 s（目标 ≤3.5）、首路由 720 KiB（目标 ≤600 gzip）、产物 218.6 MB（目标 ≤160）、构建 350.7 s（目标 ≤60）、`build-site.mjs` 730 行 / `lib/render.mjs` 511 行拆分、branch 覆盖率未复核。
-- 发布状态：**V4 未 commit、未 push、未发布、未线上复验**。待 Phase 2 收口或用户明确同意先发 V4 工程版后，按 `docs/发布与回滚手册.md` 与 `docs/V4完成报告与交接-2026-12-17.md` 第 4.3 节执行（token 文件绝对不输出）。
+- 权威报告：`docs/V4完成报告与交接-2026-12-17.md`（最终 KPI 对照、复验证据、发布与回滚），计划：`docs/全站全量审计与V4改进计划-2026-12-17.md`。
+- 当前规模（与 `generator/audits/site-metrics.json` / `docs/质量看板.md` 一致）：**702 对 / 1,404 篇**；深读 702 对；路径 20（主站 14 + 分站 6）；案例 50；计算器 16；playbook 15；模板 1,458；术语 220；AI 站 71 个内容页（39 中 + 32 英，80 HTML / 77 sitemap）；`/app/` 目录 773 条（702 对 + 71 AI）/ 20 路径；9 站 sitemap 合计 1,657；媒体台账 2,765（原创图解 1,652 / 授权真实照片 1,101 / AI 示意 12）。出版级 702/702 ≥22（465 满分、均分 23.65），深度底线六要素 1,196/1,196 已检教学类页面（100%）。
+- 本地最终复验：全量构建 `out/` **10,195 文件 / 154,864,347 B（147.7 MB）**，构建约 **50 秒**（构建内计时 43.3 秒）；17 项门禁 **16 pass / 1 warn / 0 fail**（warn：`external-link-health`，官方入口 403/429/超时，真死链 0）；`npm test` **139/139**（行 97.95% / 分支 82.83% / 函数 96.05%）；`npm run lint` / `typecheck` 0 error；Golden 40 静态 HTML + 5 个 `/app/` 路由截图通过。
+- 浏览器与性能实测：axe 90 页 0 违规；六视口溢出 54 项 0 溢出；9 站首页 Lighthouse 移动端四项均 **100**；`/app/` Lighthouse 移动端 Performance **100** / A11y 100 / Best Practices 100 / SEO 69（noindex 预期），LCP 1.28 s、CLS 0.001、TTI 1.29 s、首路由传输 294 KiB（gzip）；`perf-budget`：首路由静态 269,659 B gzip ≤ 614,400 B，全目录 576,422 B gzip ≤ 921,600 B。`app-smoke` 40 路由测试 + 离线回退通过。所有复核/走查均为 AI（独立 rubric 复核 100 对均分 24；AI 浏览器模拟任务走查 10/10），**不是真人测试或真人盲审**。
+- 工程治理：构建器已拆分（`generator/build-site.mjs` 348 行、`generator/lib/render.mjs` 361 行、`generator/lib/render-search.mjs`、`site-config.mjs`、`site-pages.mjs`）；图片派生改为 400/800 WebP（`generator/image-pipeline.py`）；`fix-html-images.mjs` 接替 Python 回填使构建从 350 s 降到约 50 s；测试新增 `render-views.test.mjs` 覆盖视图分支；CI 完整工具链、PWA、统一搜索、AI 站并入、阅读状态与 404 均已落地。
+- 凭据与发布：token 只在 `C:\Users\chenhua\.config\gh_api_env\tvcn.org.env` 内读取，**绝不打印**；本站发布流程 `generator\publish.ps1 -Site all -Push -TokenFile ...`（9 个 deploy 站点仓，`out/` → `deploy/` MIR → commit → push），线上核验用 `verify-online.mjs` 并设置代理 `http://127.0.0.1:7890` + `NODE_USE_ENV_PROXY=1`。最终发布与线上结果以 `generator/audits/online-verify.json` 和 V4 报告第 6 节为准。
+- 注意：下方 `2026-12-16 先读这一段（V3 本地收口版）` 及更早内容为历史基线（670 对 / 513 对时期），数字与状态已过期，不要当作当前事实。
 
-## 2026-12-16 先读这一段（V3 本地收口版）
+## 2026-12-16 先读这一段（V3 本地收口版，历史）
 
 - 当前口径：**670 对 / 1,340 篇 / 深读 450 对 / 模板 1,394 / 术语 220 / 主题 36 / 路径 14 / route-card 30**；出版级 670/670 ≥22（430 满分、均分 23.63）；深度底线 1,144/1,144；媒体台账 2,030 assets（真实授权照片 651、原创图解 1,367、AI 示意 12）。
 - 工程：已删 16 MB `static-articles-data.json` 单源化；全量构建 **12,845 文件 / 227.6 MB / 80.2s**；门禁 **15 项：14 pass / 1 warn / 0 fail**（warn：外链 20 个 403/429 反爬 + 4 个超时，真死链 0）；`npm test` **105/105**（覆盖率 line 97.58% / functions 89.66%）；`npm run typecheck` 与 `npm run lint` 0 error；`npm run golden` 21 页 HTML 快照通过；axe 90 页 0 违规；六视口 54 项 0 溢出；Lighthouse 9 站四项 100；docs-consistency 25/25。详见 `docs/V3完成报告与交接-2026-12-16.md` 与 `docs/质量看板.md`。

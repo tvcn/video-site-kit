@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-context-8-mm-kodak-reel-02
+commons_title: File:8 mm Kodak reel 02.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:8_mm_Kodak_reel_02.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/8_mm_Kodak_reel_02.jpg/1920px-8_mm_Kodak_reel_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/d/d2/8_mm_Kodak_reel_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Coyau
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-17
+source_dimensions: 4890x3260
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: 8 mm Kodak film reel height: 20 mm (0.78 in); width: 10 mm (0.39 in); depth: 30 mm (1.18 in)dimensions QS:P2048,20U174789dimensions QS:P2049,10U174789dimensions QS:P5524,30U174789
+categories: Film reels|GFDL|Taken with Canon EOS 600D|Location not applicable|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|Taken with Canon EF 100mm F2.8 Macro USM|Self-published work|Circular objects|Files by User:Coyau|Images supported by Wikimedia France - Photo studio|Media supported by Wikimedia France|Information field template with formatting|Kodak films|8 mm film boxes|Film on white background
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

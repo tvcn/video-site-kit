@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-tools-sirius-genlock-amiga-video-editing-peripheral-26
+commons_title: File:Sirius Genlock (Amiga Video Editing Peripheral) (26982772667).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sirius_Genlock_(Amiga_Video_Editing_Peripheral)_(26982772667).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Sirius_Genlock_%28Amiga_Video_Editing_Peripheral%29_%2826982772667%29.jpg/1920px-Sirius_Genlock_%28Amiga_Video_Editing_Peripheral%29_%2826982772667%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/3/37/Sirius_Genlock_%28Amiga_Video_Editing_Peripheral%29_%2826982772667%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Wolfgang Stief from Tittmoning, Germany
+credit: Sirius Genlock (Amiga Video Editing Peripheral)
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 4477x2771
+saved_dimensions: 1600x990
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: <a href="http://amiga.resource.cx/exp/sirius" rel="nofollow">amiga.resource.cx/exp/sirius</a>
+categories: CC-Zero|Hi8|Genlock|Flickr images reviewed by FlickreviewR 2|VCFE 2018|Files with coordinates missing SDC location of creation (48° N, 11° E)|Video switchers|Sony video tape recorders|Amiga peripherals
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

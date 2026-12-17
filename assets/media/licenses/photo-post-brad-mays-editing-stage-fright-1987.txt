@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-brad-mays-editing-stage-fright-1987
+commons_title: File:Brad Mays editing "Stage Fright," 1987.jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Brad_Mays_editing_%22Stage_Fright,%22_1987.jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Brad_Mays_editing_%22Stage_Fright%2C%22_1987.jpg/1920px-Brad_Mays_editing_%22Stage_Fright%2C%22_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/75/Brad_Mays_editing_%22Stage_Fright%2C%22_1987.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Bradmays
+credit: Own work
+license_short: CC-BY-SA-3.0
+license_raw: cc-by-sa-3.0
+usage_terms: Creative Commons Attribution-Share Alike 3.0
+license_url: https://creativecommons.org/licenses/by-sa/3.0/
+license_version: 3.0
+retrieved_at: 2026-12-17
+source_dimensions: 3876x3182
+saved_dimensions: 1600x1313
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Filmmaker Brad Mays editing a scene from his first feature film "Stage Fright." Although most of the film was cut on an eight plate Steenbeck flatbed, here Mays is working on an upright Moviola, which he kept in his New York apartment.
+categories: 1987 in New York City|Brad Mays|GFDL|Film editing|Moviola|License migration redundant|Self-published work|Men at work in the 1980s
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

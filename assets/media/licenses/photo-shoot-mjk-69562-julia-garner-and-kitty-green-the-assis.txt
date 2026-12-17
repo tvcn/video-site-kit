@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-shoot-mjk-69562-julia-garner-and-kitty-green-the-assis
+commons_title: File:MJK 69562 Julia Garner and Kitty Green (The Assistant, Berlinale 2020).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:MJK_69562_Julia_Garner_and_Kitty_Green_(The_Assistant,_Berlinale_2020).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/MJK_69562_Julia_Garner_and_Kitty_Green_%28The_Assistant%2C_Berlinale_2020%29.jpg/1920px-MJK_69562_Julia_Garner_and_Kitty_Green_%28The_Assistant%2C_Berlinale_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/c/c8/MJK_69562_Julia_Garner_and_Kitty_Green_%28The_Assistant%2C_Berlinale_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Martin Kraft
+credit: Own work
+license_short: CC-BY-SA-4.0
+license_raw: cc-by-sa-4.0
+usage_terms: Creative Commons Attribution-Share Alike 4.0
+license_url: https://creativecommons.org/licenses/by-sa/4.0/
+license_version: 4.0
+retrieved_at: 2026-12-17
+source_dimensions: 5853x3902
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Julia Garner and Kitty Green presenting the movie The Assistant at the Berlinale 2020
+categories: The Assistant (2019 film)|Kitty Green|Personality rights warning|Images with annotations|Uploaded with LrMediaWiki|Files with coordinates missing SDC location of creation|2020 Berlin Film Festival/Photo Project|Event Photos by Martin Kraft|Press conferences of the 2020 Berlin Film Festival|Items with ticket accreditation|All Images by Martin Kraft|Supported by Wikimedia Deutschland 2020|Julia Garn
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

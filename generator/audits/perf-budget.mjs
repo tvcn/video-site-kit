@@ -72,22 +72,37 @@ const appBytes = appHtml ? appHtml.bytes : 0;
 // entry shell is tiny; core logic and catalog data are deferred chunks loaded
 // after first paint and reported separately (not part of initial HTML bytes).
 const appFirstScreenJs = [];
+const appCssFiles = [];
+let appHtmlGzip = 0;
+let appHtmlRaw = '';
 if (appHtml) {
   const full = path.join(outRoot, appHtml.rel);
-  const html = fs.readFileSync(full, 'utf8');
-  const srcs = [...html.matchAll(/<script\b[^>]*\bsrc=["']([^"']+)["'][^>]*>/gi)].map((m) => m[1]);
+  appHtmlRaw = fs.readFileSync(full, 'utf8');
+  appHtmlGzip = zlib.gzipSync(Buffer.from(appHtmlRaw), { level: 9 }).length;
+  const html = appHtmlRaw;
   const appSite = appHtml.rel.split('/')[0];
+  const resolveRel = (raw) => {
+    const clean = raw.split('?')[0];
+    if (clean.startsWith('/')) return `${appSite}/${clean.replace(/^\/+/, '')}`;
+    return path.posix.join(path.dirname(appHtml.rel), clean);
+  };
+  const srcs = [...html.matchAll(/<script\b[^>]*\bsrc=["']([^"']+)["'][^>]*>/gi)].map((m) => m[1]);
   for (const src of srcs) {
     if (/^https?:/i.test(src)) continue;
-    const clean = src.split('?')[0];
-    const rel = clean.startsWith('/')
-      ? clean.replace(/^\/+/, '')
-      : path.posix.join(path.dirname(appHtml.rel), clean);
-    const resolvedRel = clean.startsWith('/') ? `${appSite}/${clean.replace(/^\/+/, '')}` : rel;
+    const resolvedRel = resolveRel(src);
     const file = path.join(outRoot, resolvedRel);
     if (!fs.existsSync(file)) continue;
     const buf = fs.readFileSync(file);
     appFirstScreenJs.push({ src, rel: resolvedRel, bytes: buf.length, gzip: zlib.gzipSync(buf, { level: 9 }).length });
+  }
+  const cssHrefs = [...html.matchAll(/<link\b[^>]*\brel=["']stylesheet["'][^>]*\bhref=["']([^"']+)["'][^>]*>/gi)].map((m) => m[1]);
+  for (const href of cssHrefs) {
+    if (/^https?:/i.test(href)) continue;
+    const resolvedRel = resolveRel(href);
+    const file = path.join(outRoot, resolvedRel);
+    if (!fs.existsSync(file)) continue;
+    const buf = fs.readFileSync(file);
+    appCssFiles.push({ href, rel: resolvedRel, bytes: buf.length, gzip: zlib.gzipSync(buf, { level: 9 }).length });
   }
 }
 const appJsRaw = appFirstScreenJs.reduce((sum, x) => sum + x.bytes, 0);
@@ -101,6 +116,21 @@ if (appHtml) {
 const appLazyChunks = rows
   .filter((r) => isAppShell(r.rel) && r.ext === '.js' && !appFirstScreenJs.some((x) => x.rel === r.rel))
   .map((r) => ({ rel: r.rel, bytes: r.bytes, gzip: r.gzip }));
+const appCssGzip = appCssFiles.reduce((sum, x) => sum + x.gzip, 0);
+const lazyByKind = (suffix) => appLazyChunks.filter((x) => x.rel.endsWith(suffix)).reduce((sum, x) => sum + x.gzip, 0);
+const appCoreGzip = lazyByKind('-core.js');
+const appLiteGzip = lazyByKind('-data-lite.js');
+const appTotalChunksGzip = appLazyChunks.reduce((sum, x) => sum + x.gzip, 0);
+// First route loads the shell HTML/CSS, boot entry, core logic and lite catalog.
+// The full catalog chunk is fetched only when a route needs deep data.
+const appFirstRouteGzip = appHtmlGzip + appCssGzip + appJsGzip + appCoreGzip + appLiteGzip;
+const appTotalCatalogGzip = appHtmlGzip + appCssGzip + appJsGzip + appTotalChunksGzip;
+const appFirstRouteBudget = budget.app_first_route_gzip_max_bytes || 614400;
+const appTotalCatalogBudget = budget.app_total_catalog_gzip_max_bytes || 921600;
+if (appHtml) {
+  if (appFirstRouteGzip > appFirstRouteBudget) violations.push(`APP first-route gzip: ${appFirstRouteGzip} > ${appFirstRouteBudget}`);
+  if (appTotalCatalogGzip > appTotalCatalogBudget) violations.push(`APP total catalog gzip: ${appTotalCatalogGzip} > ${appTotalCatalogBudget}`);
+}
 
 const report = {
   checked_at: new Date().toISOString(),
@@ -112,8 +142,12 @@ const report = {
   images: { count: imageRows.length, largest: largestImages, over_budget_count: overImage.length },
   app_shell: {
     bytes: appBytes,
+    html_gzip: appHtmlGzip,
+    css: { files: appCssFiles, gzip: appCssGzip },
     first_screen_js: { files: appFirstScreenJs, bytes: appJsRaw, gzip: appJsGzip, max_bytes: appJsRawBudget, max_gzip_bytes: appJsGzipBudget },
     deferred_chunks: appLazyChunks,
+    first_route: { gzip: appFirstRouteGzip, max_gzip_bytes: appFirstRouteBudget },
+    total_catalog: { gzip: appTotalCatalogGzip, max_gzip_bytes: appTotalCatalogBudget },
   },
   violations,
   ok: violations.length === 0,

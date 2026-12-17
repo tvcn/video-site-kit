@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-story-sheikh-hasina-provides-grant-for-ahmed-sharif-tr
+commons_title: File:Sheikh Hasina provides grant for Ahmed Sharif treatment 2019-04-18 (PID-0039030).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_provides_grant_for_Ahmed_Sharif_treatment_2019-04-18_(PID-0039030).jpg
+download_url: https://upload.wikimedia.org/wikipedia/commons/9/9a/Sheikh_Hasina_provides_grant_for_Ahmed_Sharif_treatment_2019-04-18_%28PID-0039030%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+original_url: https://upload.wikimedia.org/wikipedia/commons/9/9a/Sheikh_Hasina_provides_grant_for_Ahmed_Sharif_treatment_2019-04-18_%28PID-0039030%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Press Information Department
+credit: pressinform.gov.bd (archive)
+license_short: Public-Domain
+license_raw: pd
+usage_terms: Public domain
+license_url: https://creativecommons.org/publicdomain/mark/1.0/
+license_version: n/a
+retrieved_at: 2026-12-17
+source_dimensions: 1800x1061
+saved_dimensions: 1600x943
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Prime Minister Sheikh Hasina provided a grant of 35 lakh Taka for the treatment of film actor Ahmed Sharif at her office in Dhaka (Thursday, April 18, 2019)..mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);color:var(--color-base,#202122);box-sizing:border-box;border-inline-start-width:8px}.mw-parser-output .messagebox.mbox-small{font-size:88%;line-height:1.25em}.mw-parser-output .mbox-warning,.mw-parser-output .mbox-speedy{border:2px solid var(--border-color-error,#b22222);background:var(--background-color-error-subtle,#ffdbdb);border-inline-start-width:8px}.mw-parser-output .mbox-serious,.mw-parser-output .mbox-delete,.mw-parser-output .mbo
+categories: Sheikh Hasina in 2019|Bangladesh photographs taken on 2019-04-18|PID-BD images from April 2019|Uploaded with pypan|Ahmed Sharif (Bangladeshi actor)
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

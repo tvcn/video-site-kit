@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-post-recording-studio-console-for-daw-work-2016-03-23
+commons_title: File:Recording studio console for DAW work (2016-03-23 15.01.29 by DayronV @pixabay 1290087).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Recording_studio_console_for_DAW_work_(2016-03-23_15.01.29_by_DayronV_@pixabay_1290087).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Recording_studio_console_for_DAW_work_%282016-03-23_15.01.29_by_DayronV_%40pixabay_1290087%29.jpg/1920px-Recording_studio_console_for_DAW_work_%282016-03-23_15.01.29_by_DayronV_%40pixabay_1290087%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/7/7d/Recording_studio_console_for_DAW_work_%282016-03-23_15.01.29_by_DayronV_%40pixabay_1290087%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Dayron Villaverde from Miami, USA
+credit: Music, Studio, Music Studio, Sound, Audio, Recording (1290087) archive copy at the Wayback Machine
+license_short: CC0-1.0
+license_raw: cc0
+usage_terms: Creative Commons Zero, Public Domain Dedication
+license_url: https://creativecommons.org/publicdomain/zero/1.0/
+license_version: 1.0
+retrieved_at: 2026-12-17
+source_dimensions: 5920x3584
+saved_dimensions: 1600x968
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: Private/unidentified recording studio console using DAW without large audio mixer recording booth found on left side keyboards found on right side
+categories: ADAM Audio|Digital audio workstations|CC-Zero|Clocks|Mastering studios|Mac Pro (second generation)|Recording studio racks|Images from Pixabay|Near field monitors|Sound baffles on recording studios|Music production studios|Mastering consoles|Unidentified recording studios|Unidentified studio monitors
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

@@ -26,7 +26,13 @@ def main() -> int:
             cited |= {s.strip().strip("'\"") for s in m.group(1).split(",") if s.strip()}
     missing_defined = sorted(cited - defined)
     missing_archive = sorted(cited - set(by_id))
-    no_archive = sorted(r["id"] for r in rows if r.get("status") != "available" or not r.get("archive_url"))
+    def has_archive(r: dict) -> bool:
+        return r.get("status") == "available" and bool(r.get("archive_url"))
+    def has_review(r: dict) -> bool:
+        return (not has_archive(r)) and r.get("review_status") == "live" and bool(r.get("reviewed_at"))
+    unresolved = sorted(r["id"] for r in rows if not has_archive(r) and not has_review(r))
+    archived_n = sum(1 for r in rows if has_archive(r))
+    reviewed_n = sum(1 for r in rows if has_review(r))
     # Visible source block coverage: pages with source citations should show an archive note.
     page_missing = []
     checked_pages = 0
@@ -43,11 +49,13 @@ def main() -> int:
             page_missing.append(str(p.relative_to(ROOT)).replace("\\", "/"))
     ok = not missing_defined and not missing_archive and not page_missing
     out = {
-        "generated_at": "2026-12-16",
+        "generated_at": "2026-12-17",
         "ok": ok,
         "rows": len(rows),
-        "archived": archive.get("archived"),
-        "no_snapshot": len(no_archive),
+        "archived": archived_n,
+        "verified_live_no_snapshot": reviewed_n,
+        "no_snapshot": len(unresolved),
+        "unresolved_ids": unresolved,
         "cited_sources": len(cited),
         "defined_in_sources_md": len(defined),
         "missing_defined": missing_defined,

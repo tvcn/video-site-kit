@@ -1,0 +1,21 @@
+TVCN photo licence evidence (V4 acquisition 2026-12-17)
+asset_id: photo-formats-sports-broadcasting-camp-aug-2018-482a7153-43440
+commons_title: File:Sports Broadcasting Camp Aug. 2018 482A7153 (43440825145).jpg
+source_page_url: https://commons.wikimedia.org/wiki/File:Sports_Broadcasting_Camp_Aug._2018_482A7153_(43440825145).jpg
+download_url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Sports_Broadcasting_Camp_Aug._2018_482A7153_%2843440825145%29.jpg/1920px-Sports_Broadcasting_Camp_Aug._2018_482A7153_%2843440825145%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+original_url: https://upload.wikimedia.org/wikipedia/commons/e/ee/Sports_Broadcasting_Camp_Aug._2018_482A7153_%2843440825145%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+creator: Moody College of Communication from Austin, USA
+credit: 482A7153
+license_short: CC-BY-SA-2.0
+license_raw: cc-by-sa-2.0
+usage_terms: Creative Commons Attribution-Share Alike 2.0
+license_url: https://creativecommons.org/licenses/by-sa/2.0/
+license_version: 2.0
+retrieved_at: 2026-12-17
+source_dimensions: 6720x4480
+saved_dimensions: 1600x1067
+modifications: resized to <=1600px long edge, EXIF orientation applied, re-encoded JPEG q84
+description: 
+categories: Moody College of Communication|Flickr images reviewed by FlickreviewR 2
+people_identifiable: no (equipment/workplace composition screened at acquisition)
+trademark_visible: possible (editorial context; no endorsement implied)

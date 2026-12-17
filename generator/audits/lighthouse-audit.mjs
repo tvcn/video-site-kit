@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import lighthouse from 'lighthouse';
 import * as chromeLauncher from 'chrome-launcher';
@@ -20,20 +21,32 @@ function serve(dir) {
       if (rel.endsWith('/')) rel += 'index.html';
       const file = path.normalize(path.join(dir, rel));
       if (!file.startsWith(dir) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) { res.writeHead(404); res.end('not found'); return; }
-      res.writeHead(200, { 'content-type': MIME[path.extname(file).toLowerCase()] || 'application/octet-stream' });
-      fs.createReadStream(file).pipe(res);
+      const ext = path.extname(file).toLowerCase();
+      const headers = { 'content-type': MIME[ext] || 'application/octet-stream' };
+      // Production serves Brotli/gzip for text assets; match that in the local
+      // audit so LCP/transfer numbers reflect the deployed site.
+      if (['.html', '.css', '.js', '.json', '.svg', '.xml'].includes(ext) && /gzip/i.test(req.headers['accept-encoding'] || '')) {
+        headers['content-encoding'] = 'gzip';
+        res.writeHead(200, headers);
+        fs.createReadStream(file).pipe(zlib.createGzip({ level: 6 })).pipe(res);
+      } else {
+        res.writeHead(200, headers);
+        fs.createReadStream(file).pipe(res);
+      }
     });
     server.listen(0, '127.0.0.1', () => resolve(server));
   });
 }
-const chrome = await chromeLauncher.launch({ chromePath, chromeFlags: ['--headless=new', '--no-sandbox', '--disable-gpu'] });
 const rows = [];
 for (const site of sites) {
   const dir = path.join(outRoot, site);
   if (!fs.existsSync(dir)) continue;
   const server = await serve(dir);
   const url = `http://127.0.0.1:${server.address().port}/`;
+  let chrome;
   try {
+    // Fresh browser per site: reused tabs accumulate memory and inflate TBT on later sites.
+    chrome = await chromeLauncher.launch({ chromePath, chromeFlags: ['--headless=new', '--no-sandbox', '--disable-gpu'] });
     const res = await lighthouse(url, { port: chrome.port, output: 'json', logLevel: 'error', onlyCategories: ['performance', 'accessibility', 'best-practices', 'seo'] });
     const lhr = res.lhr;
     const a = lhr.audits;
@@ -48,12 +61,19 @@ for (const site of sites) {
       tbt_ms: Math.round(a['total-blocking-time']?.numericValue || 0),
       speed_index_ms: Math.round(a['speed-index']?.numericValue || 0),
     });
+    if (process.env.LH_DEBUG) {
+      console.log(site, JSON.stringify({
+        long_tasks: a['long-tasks']?.details?.items,
+        bootup: a['bootup-time']?.details?.items,
+        main: a['mainthread-work-breakdown']?.details?.items,
+      }));
+    }
   } catch (e) {
     rows.push({ site, error: String(e.message || e).slice(0, 300) });
   }
+  if (chrome) await chrome.kill();
   await new Promise((r) => server.close(r));
 }
-await chrome.kill();
 const ok = rows.every((r) => !r.error);
 const avg = (key) => Math.round(rows.filter((r) => !r.error).reduce((s, r) => s + r[key], 0) / Math.max(1, rows.filter((r) => !r.error).length));
 const report = {
