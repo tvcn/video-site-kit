@@ -1,71 +1,71 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T03:35:51.443Z",
+  "generated_at": "2026-12-17T04:34:57.185Z",
   "note": "Post-build CSS purge: drops selectors whose classes appear in no rendered HTML; runtime state classes are safelisted.",
   "sites": [
     {
       "site": "main",
-      "before_bytes": 92092,
-      "after_bytes": 47849,
-      "before_gzip": 15227,
-      "after_gzip": 8809
+      "before_bytes": 92578,
+      "after_bytes": 49016,
+      "before_gzip": 15296,
+      "after_gzip": 9004
     },
     {
       "site": "story",
-      "before_bytes": 92092,
-      "after_bytes": 41496,
-      "before_gzip": 15227,
-      "after_gzip": 7510
+      "before_bytes": 92578,
+      "after_bytes": 42663,
+      "before_gzip": 15296,
+      "after_gzip": 7710
     },
     {
       "site": "shoot",
-      "before_bytes": 92092,
-      "after_bytes": 41173,
-      "before_gzip": 15227,
-      "after_gzip": 7486
+      "before_bytes": 92578,
+      "after_bytes": 42340,
+      "before_gzip": 15296,
+      "after_gzip": 7679
     },
     {
       "site": "post",
-      "before_bytes": 92092,
-      "after_bytes": 40920,
-      "before_gzip": 15227,
-      "after_gzip": 7405
+      "before_bytes": 92578,
+      "after_bytes": 42113,
+      "before_gzip": 15296,
+      "after_gzip": 7607
     },
     {
       "site": "animation",
-      "before_bytes": 92092,
-      "after_bytes": 41161,
-      "before_gzip": 15227,
-      "after_gzip": 7473
+      "before_bytes": 92578,
+      "after_bytes": 42328,
+      "before_gzip": 15296,
+      "after_gzip": 7668
     },
     {
       "site": "formats",
-      "before_bytes": 92092,
-      "after_bytes": 41199,
-      "before_gzip": 15227,
-      "after_gzip": 7488
+      "before_bytes": 92578,
+      "after_bytes": 42366,
+      "before_gzip": 15296,
+      "after_gzip": 7681
     },
     {
       "site": "tools",
-      "before_bytes": 92092,
-      "after_bytes": 41524,
-      "before_gzip": 15227,
-      "after_gzip": 7524
+      "before_bytes": 92578,
+      "after_bytes": 42717,
+      "before_gzip": 15296,
+      "after_gzip": 7729
     },
     {
       "site": "context",
-      "before_bytes": 92092,
-      "after_bytes": 41161,
-      "before_gzip": 15227,
-      "after_gzip": 7473
+      "before_bytes": 92578,
+      "after_bytes": 42328,
+      "before_gzip": 15296,
+      "after_gzip": 7668
     },
     {
       "site": "ai",
-      "before_bytes": 104573,
-      "after_bytes": 37454,
-      "before_gzip": 16585,
-      "after_gzip": 7294
+      "before_bytes": 105073,
+      "after_bytes": 39083,
+      "before_gzip": 16673,
+      "after_gzip": 7545
     }
   ],
-  "saved_bytes": 467372
+  "saved_bytes": 460743
 }

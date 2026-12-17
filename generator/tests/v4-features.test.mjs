@@ -242,6 +242,102 @@ test('V4 offline page: unified shell links and noindex', () => {
   assert.ok(h.includes('当前处于离线状态') || h.includes('offline'));
 });
 
+test('V4-03 coverage matrix: 702 pairs aligned with site metrics', () => {
+  const m = json('generator/data/coverage-matrix.json');
+  const metrics = json('generator/audits/site-metrics.json');
+  assert.equal(m.review_status, 'editor-reviewed-2026-12-16');
+  const total = m.site_coverage.reduce((sum, row) => sum + row.pairs, 0);
+  assert.equal(total, 702);
+  for (const row of m.site_coverage) assert.equal(row.pairs, metrics.site_pairs[row.site], row.site);
+  assert.equal(Object.values(m.type_distribution).reduce((a, b) => a + b, 0), 702);
+  assert.equal(m.summary.candidates_total, 40);
+  assert.equal(m.summary.role_cells_supported, 48);
+  assert.equal(m.summary.format_cells_supported, 96);
+});
+
+test('V4-19 app reading state: unified tvcn.v3.reading, no v2 keys', () => {
+  const core = read('app/tvcn-ui-v2-core.js');
+  const outCore = read('out/main/app/tvcn-ui-v2-core.js');
+  for (const source of [core, outCore]) {
+    assert.ok(source.includes('tvcn.v3.reading'));
+    assert.ok(!source.includes('tvcn.v2.progress'));
+    assert.ok(!source.includes('tvcn.v2.siteProgress'));
+    assert.ok(source.includes('function importProgressText'));
+    assert.ok(source.includes('progressImportInput'));
+    assert.ok(source.includes('store.progress.paths'));
+    assert.ok(source.includes('store.progress.sites'));
+  }
+  const ui = read('out/main/assets/static-ui.zh.js');
+  assert.ok(ui.includes('tvcn.v3.reading'));
+  assert.ok(ui.includes('progress.scroll'));
+  const boot = read('out/main/app/tvcn-ui-v2.js');
+  assert.ok(boot.includes('tvcn-ui-v2-core.js'));
+  assert.ok(exists('out/main/app/tvcn-ui-v2-core.js'));
+});
+
+test('V4-22 404/offline: current fingerprint, shared shell, search box and 4 popular entries', () => {
+  const about = read('out/main/about/index.html');
+  const version = (about.match(/assets\/article\.css\?v=([0-9a-f]{8})/) || [])[1];
+  assert.ok(version, 'current asset version');
+  for (const site of ['main', 'story', 'shoot', 'post', 'animation', 'formats', 'tools', 'context']) {
+    for (const page of ['404.html', 'offline.html']) {
+      const h = read(`out/${site}/${page}`);
+      assert.ok(h.includes(`/assets/tokens.css?v=${version}`), `${site}/${page} tokens v`);
+      assert.ok(h.includes(`/assets/article.css?v=${version}`), `${site}/${page} article v`);
+      assert.ok(h.includes('static-footer') && h.includes('footer-sites'), `${site}/${page} shared footer`);
+      assert.ok(h.includes('static-tabbar'), `${site}/${page} tabbar`);
+      assert.ok(!h.includes('20261127'), `${site}/${page} stale css`);
+    }
+  }
+  const nf = read('out/main/404.html');
+  assert.ok(nf.includes('<form class="search-shell"') && nf.includes('name="q"'));
+  assert.ok(nf.includes('popular-grid'));
+  const cards = (nf.match(/class="card"/g) || []).length;
+  assert.equal(cards, 4);
+  assert.ok(nf.includes('/assets/static-ui.zh.js?v=' + version));
+  const aiOff = read('out/ai/offline.html');
+  assert.ok(aiOff.includes(`/assets/article.css?v=${version}`), 'ai offline keeps article.css');
+  assert.ok(aiOff.includes('/assets/static-ui.zh.js?v=' + version), 'ai offline static-ui');
+  assert.ok(aiOff.includes('href="https://tvcn.org/glossary/"'), 'ai offline shared footer link to main');
+  assert.ok(!aiOff.includes('href="/glossary/"'), 'ai offline no broken relative shared link');
+  assert.ok(!/data-site-nav="main" aria-current="page"/.test(aiOff), 'ai offline current site is ai');
+});
+
+test('V4-22 compat/legacy pages: current fingerprint, canonical redirect, no stale css', () => {
+  const about = read('out/main/about/index.html');
+  const version = (about.match(/assets\/article\.css\?v=([0-9a-f]{8})/) || [])[1];
+  let zh = 0;
+  let en = 0;
+  for (const lang of ['article', 'en/article']) {
+    for (const entry of fs.readdirSync(path.join(root, 'out/main', lang), { withFileTypes: true })) {
+      if (!entry.isDirectory()) continue;
+      const f = path.join(root, 'out/main', lang, entry.name, 'index.html');
+      if (!fs.existsSync(f)) continue;
+      const h = fs.readFileSync(f, 'utf8');
+      if (!/<meta http-equiv="refresh"/.test(h)) continue;
+      if (lang === 'article') zh += 1; else en += 1;
+      assert.ok(!h.includes('20261127'), `${lang}/${entry.name} stale css`);
+      assert.ok(h.includes(`/assets/article.css?v=${version}`), `${lang}/${entry.name} current css`);
+      assert.ok(h.includes('noindex,follow') && h.includes('rel="canonical"'), `${lang}/${entry.name} SEO`);
+      assert.ok(h.includes('static-footer'), `${lang}/${entry.name} footer`);
+    }
+  }
+  assert.ok(zh >= 566, `zh compat ${zh}`);
+  assert.ok(en >= 84, `en compat ${en}`);
+  let legacy = 0;
+  for (const entry of fs.readdirSync(path.join(root, 'out/main/article'), { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const f = path.join(root, 'out/main/article', entry.name, 'index.html');
+    if (!fs.existsSync(f)) continue;
+    const h = fs.readFileSync(f, 'utf8');
+    if (!/旧链接已迁移/.test(h)) continue;
+    legacy += 1;
+    assert.ok(!h.includes('20261127'), `legacy ${entry.name} stale css`);
+    assert.ok(h.includes(`?v=${version}`), `legacy ${entry.name} current css`);
+  }
+  assert.ok(legacy >= 84, `legacy ${legacy}`);
+});
+
 test('V4 CI: workflows require content token and run full checks', () => {
   const ci = read('.github/workflows/ci.yml');
   assert.ok(ci.includes('TVCN_CONTENT_TOKEN'));

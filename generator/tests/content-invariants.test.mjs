@@ -228,10 +228,10 @@ test('deep ledger: 187 baseline plus 263 new pairs reaches the 450 target', () =
   assert.ok(ledger.batches_completed >= 1);
   assert.equal(ledger.baseline.length, 187);
 });
-test('browser axe audit: 90 pages checked with zero violations', () => {
+test('browser axe audit: 108 pages checked (incl. 404/offline) with zero violations', () => {
   const report = readJson('generator/audits/axe-browser.json');
   assert.equal(report.ok, true);
-  assert.equal(report.pages_checked, 90);
+  assert.equal(report.pages_checked, 108);
   assert.equal(report.violation_types, 0);
   assert.ok(report.screenshots >= 120);
 });

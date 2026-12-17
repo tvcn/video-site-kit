@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-17T03:43:07.758Z",
+  "audited_at": "2026-12-17T04:42:07.809Z",
   "mode": "mobile-local-gzip-static",
   "url": "/app/",
   "lighthouse_version": "13.8.0",
@@ -10,11 +10,11 @@
     "seo": 69,
     "lcp_ms": 1279,
     "fcp_ms": 1054,
-    "tbt_ms": 35,
+    "tbt_ms": 14,
     "cls": 0.001,
     "tti_ms": 1287,
     "speed_index_ms": 1054,
-    "transfer_kib": 294,
+    "transfer_kib": 296,
     "requests": 11
   },
   "budget": {

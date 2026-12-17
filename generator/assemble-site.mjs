@@ -5,8 +5,10 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { assetVersion, render404, renderOffline, renderCompat } from './lib/static-shell.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const ASSET_VERSION = assetVersion(root);
 const argv = Object.fromEntries(process.argv.slice(2).map((a) => {
   const m = a.match(/^--([^=]+)=(.*)$/);
   return m ? [m[1], m[2]] : [a.replace(/^--/, ''), 'true'];
@@ -51,54 +53,28 @@ if (IS_MAIN) {
   for (const slug of Object.keys(legacyMap)) {
     for (const [lang, prefix] of [['zh', 'article'], ['en', 'en/article']]) {
       const src = path.join(root, 'generator/legacy-ai', prefix, slug, 'index.html');
-      if (fs.existsSync(src)) copy(`${prefix}/${slug}/index.html`, src);
+      if (fs.existsSync(src)) {
+        const legacyHtml = fs.readFileSync(src, 'utf8').replace(/\?v=[^"'#\s<>]+/g, `?v=${ASSET_VERSION}`);
+        write(`${prefix}/${slug}/index.html`, legacyHtml);
+      }
     }
   }
 }
 
-// 2. Old main URLs for articles that now live on a subsite -> tiny redirect stubs.
-function compatPage(lang, slug, target) {
-  const zh = lang === 'zh';
-  const title = zh ? '文章已迁移 · TVCN' : 'Article moved · TVCN';
-  const text = zh
-    ? '这篇文章现在在对应的 TVCN 分站。'
-    : 'This guide now lives on its TVCN desk site.';
-  const label = zh ? '前往新地址' : 'Go to the new address';
-  return `<!doctype html>
-<html lang="${zh ? 'zh-CN' : 'en'}">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,follow">
-<link rel="canonical" href="${target}">
-<meta http-equiv="refresh" content="0;url=${target}">
-<title>${title}</title>
-<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f4f1eb;color:#1c1b18;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:34rem;padding:2rem}a{color:#9a3d22}@media(prefers-color-scheme:dark){body{background:#0d100f;color:#eee}a{color:#e0a184}}</style>
-</head>
-<body><main><h1>${title}</h1><p>${text}</p><p><a href="${target}">${label} →</a></p></main></body>
-</html>`;
-}
+// 2. Old main URLs for articles that now live on a subsite -> shared-shell redirect stubs.
 if (IS_MAIN) {
   for (const a of data.zh) {
     if (a.site === 'main' || a.site === 'ai') continue;
     const target = `https://${domainOf(a.site)}/article/${a.id}/`;
     const targetEn = `https://${domainOf(a.site)}/en/article/${a.id}/`;
-    write(`article/${a.id}/index.html`, compatPage('zh', a.id, target));
-    write(`en/article/${a.id}/index.html`, compatPage('en', a.id, targetEn));
+    write(`article/${a.id}/index.html`, renderCompat({ lang: 'zh', target, version: ASSET_VERSION }));
+    write(`en/article/${a.id}/index.html`, renderCompat({ lang: 'en', target: targetEn, version: ASSET_VERSION }));
   }
 }
 
-// 3. Shared shell files.
-{
-  let notFound = fs.readFileSync(path.join(root, 'site-kit/shell/404.html'), 'utf8');
-  if (!IS_MAIN) {
-    notFound = notFound.replace('href="/app/"', `href="https://tvcn.org/app/?r=${encodeURIComponent(`site/${SITE_ID}`)}"`);
-  }
-  write('404.html', notFound);
-}
-let offlineHtml = fs.readFileSync(path.join(root, 'site-kit/shell/offline.html'), 'utf8');
-if (!IS_MAIN) offlineHtml = offlineHtml.replace('href="/app/"', `href="https://tvcn.org/app/?r=${SITE_ID}"`);
-write('offline.html', offlineHtml);
+// 3. Shared shell files (current asset fingerprint, shared header/footer/tabbar).
+write('404.html', render404({ siteId: SITE_ID, version: ASSET_VERSION }));
+write('offline.html', renderOffline({ siteId: SITE_ID, version: ASSET_VERSION }));
 const robots = fs.readFileSync(path.join(root, 'site-kit/shell/robots.txt'), 'utf8')
   .replace('https://tvcn.org/sitemap.xml', `https://${cfg.domain}/sitemap.xml`);
 write('robots.txt', robots);
@@ -151,7 +127,12 @@ if (IS_MAIN) {
       urlZh: url(x, 'zh'), urlEn: url(en, 'en')
     };
   });
-  const appData = { pairs: contentIndexForRoutes.counts?.pairs || appPairs, documents: contentIndexForRoutes.counts?.documents || appPairs * 2, paths: zhPaths.length, pathsMain: zhPaths.filter((x) => x.site === 'main').length, sites: 8, ai: 49 };
+  let aiPages = 71;
+  try {
+    const metrics = JSON.parse(fs.readFileSync(path.join(root, 'generator/audits/site-metrics.json'), 'utf8'));
+    if (Number.isFinite(metrics.ai_pages)) aiPages = metrics.ai_pages;
+  } catch (e) {}
+  const appData = { pairs: contentIndexForRoutes.counts?.pairs || appPairs, documents: contentIndexForRoutes.counts?.documents || appPairs * 2, paths: zhPaths.length, pathsMain: zhPaths.filter((x) => x.site === 'main').length, sites: 8, ai: aiPages };
   const app = fs.readFileSync(path.join(root, 'app/tvcn-ui-v2.html'), 'utf8')
     .replace('<head>', '<head>\n<base href="/">\n<meta name="robots" content="noindex,follow">')
     .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="从第一条 60 秒短片到商业交付：故事、拍摄、后期、AI、动画、片型与工具，${appPairs} 对中英双语影像制作知识，每篇给出做法与验收。">`)

@@ -8,8 +8,8 @@
     "home": {
       "url": "/app/",
       "snapshot": "generator/golden/app-home.png",
-      "bytes": 365285,
-      "sha256": "a9bc667af1b005bb676cb71685e9537148c4f0c13520c16772398735e343eff5"
+      "bytes": 365282,
+      "sha256": "c1b1d93df82e6e645d822fd2fb9aa988755484314cdf6b374bc895f25ac61e87"
     },
     "search": {
       "url": "/app/?r=search",
@@ -32,8 +32,8 @@
     "progress": {
       "url": "/app/?r=progress",
       "snapshot": "generator/golden/app-progress.png",
-      "bytes": 217714,
-      "sha256": "ddfd175aab4f2a6f55ba2e8acc2740c3f515511275d18f76a96a924cf4e0e1b3"
+      "bytes": 214528,
+      "sha256": "5bf7bbf3caad4eb2ee51586c616247efaf04dee95a0999b1b5193bb57ad19313"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T03:36:09.422Z",
+  "generated_at": "2026-12-17T04:35:19.331Z",
   "strict": false,
   "gates_total": 17,
   "gates_pass": 16,
@@ -100,8 +100,8 @@
         "html_max_bytes": 50844,
         "css_sites": {
           "ai": {
-            "bytes": 72999,
-            "gzip": 16435,
+            "bytes": 74628,
+            "gzip": 16686,
             "files": [
               "ai/assets/ai6.css",
               "ai/assets/app-shell.css",
@@ -111,8 +111,8 @@
             ]
           },
           "animation": {
-            "bytes": 50723,
-            "gzip": 10675,
+            "bytes": 51890,
+            "gzip": 10870,
             "files": [
               "animation/assets/article.css",
               "animation/assets/reading.css",
@@ -120,8 +120,8 @@
             ]
           },
           "context": {
-            "bytes": 50723,
-            "gzip": 10675,
+            "bytes": 51890,
+            "gzip": 10870,
             "files": [
               "context/assets/article.css",
               "context/assets/reading.css",
@@ -129,8 +129,8 @@
             ]
           },
           "formats": {
-            "bytes": 50761,
-            "gzip": 10690,
+            "bytes": 51928,
+            "gzip": 10883,
             "files": [
               "formats/assets/article.css",
               "formats/assets/reading.css",
@@ -138,8 +138,8 @@
             ]
           },
           "main": {
-            "bytes": 62186,
-            "gzip": 13474,
+            "bytes": 63353,
+            "gzip": 13669,
             "files": [
               "main/assets/app-shell.css",
               "main/assets/article.css",
@@ -148,8 +148,8 @@
             ]
           },
           "post": {
-            "bytes": 50482,
-            "gzip": 10607,
+            "bytes": 51675,
+            "gzip": 10809,
             "files": [
               "post/assets/article.css",
               "post/assets/reading.css",
@@ -157,8 +157,8 @@
             ]
           },
           "shoot": {
-            "bytes": 50735,
-            "gzip": 10688,
+            "bytes": 51902,
+            "gzip": 10881,
             "files": [
               "shoot/assets/article.css",
               "shoot/assets/reading.css",
@@ -166,8 +166,8 @@
             ]
           },
           "story": {
-            "bytes": 51058,
-            "gzip": 10712,
+            "bytes": 52225,
+            "gzip": 10912,
             "files": [
               "story/assets/article.css",
               "story/assets/reading.css",
@@ -175,8 +175,8 @@
             ]
           },
           "tools": {
-            "bytes": 51086,
-            "gzip": 10726,
+            "bytes": 52279,
+            "gzip": 10931,
             "files": [
               "tools/assets/article.css",
               "tools/assets/reading.css",

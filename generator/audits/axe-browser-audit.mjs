@@ -54,7 +54,7 @@ function sitePaths(site) {
     if (chosen.length >= 10) break;
     if (!chosen.includes(p)) chosen.push(p);
   }
-  return [...new Set(chosen)].slice(0, 10);
+  return [...new Set([...chosen.slice(0, 10), '/404.html', '/offline.html'])].slice(0, 12);
 }
 
 const browser = await puppeteer.launch({ executablePath: chrome, headless: 'new', args: ['--no-sandbox', '--disable-gpu'] });

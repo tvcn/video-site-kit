@@ -9,6 +9,7 @@ from __future__ import annotations
 import glob
 import json
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 
@@ -170,7 +171,7 @@ def main() -> None:
         elif len(matched) >= 1:
             conclusion, reason = "建（补缺/合并）", f"仅有 {len(matched)} 页部分覆盖，建议新建 1 对或并入现有页作独立章节"
         else:
-            conclusion, reason = "建（空白缺口）", "现有 513 对中未检索到高相关支撑，属于待验证缺口"
+            conclusion, reason = "建（空白缺口）", f"现有 {len(docs)} 对中未检索到高相关支撑，属于待验证缺口"
         candidates.append({
             "id": f"T{i:02d}", "topic": title, "hypothesis": "用户会主动检索该问题（假设，需 W4-7 用户访谈/搜索词验证）",
             "existing_support": support, "has_own_decision_table": False if conclusion.startswith("建") else None,
@@ -179,9 +180,9 @@ def main() -> None:
         })
     matrix = {
         "schema_version": 1,
-        "generated_at": "2026-12-16",
+        "generated_at": "2026-12-17",
         "review_status": "auto-draft-needs-editor-review",
-        "method": "Keyword matching over content/<site>/zh frontmatter (title+summary+aliases+slug). Stage is inferred from frontmatter stage plus keyword heuristics. Counts are candidate support, not editorial sign-off.",
+        "method": f"Keyword matching over content/<site>/zh frontmatter (title+summary+aliases+slug); {len(docs)} bilingual pairs. Stage is inferred from frontmatter stage plus keyword heuristics. Counts are candidate support, not editorial sign-off.",
         "site_coverage": [{"site": s, "pairs": n} for s, n in sorted(sites.items())],
         "type_distribution": dict(sorted(types.items())),
         "role_stage_cells": role_cells,
@@ -197,13 +198,29 @@ def main() -> None:
         },
         "candidates": candidates,
     }
+    if "--refresh-counts" in sys.argv and OUT_JSON.exists():
+        old = json.loads(OUT_JSON.read_text(encoding="utf-8"))
+        old["generated_at"] = "2026-12-17"
+        old["counts_refreshed_at"] = "2026-12-17"
+        old["method"] = f"Keyword matching over content/<site>/zh frontmatter (title+summary+aliases+slug); {len(docs)} bilingual pairs. Counts refreshed without changing the 2026-12-16 editorial verdicts on the 40 candidate topics."
+        old["site_coverage"] = matrix["site_coverage"]
+        old["type_distribution"] = matrix["type_distribution"]
+        old["role_stage_cells"] = role_cells
+        old["format_stage_cells"] = format_cells
+        old["summary"]["role_cells_total"] = len(role_cells)
+        old["summary"]["role_cells_supported"] = sum(1 for c in role_cells if c["status"] == "supported")
+        old["summary"]["format_cells_total"] = len(format_cells)
+        old["summary"]["format_cells_supported"] = sum(1 for c in format_cells if c["status"] == "supported")
+        OUT_JSON.write_text(json.dumps(old, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(json.dumps({"refreshed": True, "pairs": len(docs), "site_coverage": old["site_coverage"], "type_distribution": old["type_distribution"], "summary": old["summary"]}, ensure_ascii=False))
+        return
     OUT_JSON.write_text(json.dumps(matrix, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     s = matrix["summary"]
     lines = [
         "# 主题缺口验证清单（W3-1 自动草稿，待编辑复核）",
         "",
-        "> 生成脚本：`generator/audits/make-coverage-matrix.py`；数据：`generator/data/coverage-matrix.json`（2026-12-16）。",
-        "> **性质**：基于现有 513 对 frontmatter 的关键词匹配草稿。`用户需求证据` 一列全部是待验证假设；不能当作已完成用户研究。覆盖结论需编辑逐条复核后才能进入建页批次。",
+        "> 生成脚本：`generator/audits/make-coverage-matrix.py`；数据：`generator/data/coverage-matrix.json`（2026-12-17）。",
+        "> **性质**：基于现有 {len(docs)} 对 frontmatter 的关键词匹配草稿。`用户需求证据` 一列全部是待验证假设；不能当作已完成用户研究。覆盖结论需编辑逐条复核后才能进入建页批次。",
         "",
         f"- 角色×阶段：{s['role_cells_supported']}/{s['role_cells_total']} 格有候选支撑页；片型×阶段：{s['format_cells_supported']}/{s['format_cells_total']} 格有候选支撑页。",
         f"- 40 个候选主题：建议建/合并 {s['candidates_build']} 个，已有覆盖不建 {s['candidates_skip']} 个。",

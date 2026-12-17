@@ -41,6 +41,7 @@ const routeResults = [];
 let homeSnapshot = {};
 let searchSnapshot = {};
 let axes = [];
+let readingResult = null;
 try {
   for (const vp of viewports) {
     const page = await browser.newPage();
@@ -96,6 +97,73 @@ try {
     }
     await page.close();
   }
+  // V4-19 reading state: a static checklist tick must appear in /app/?r=progress,
+  // and export -> clear -> import must preserve the unified tvcn.v3.reading store.
+  const readingPage = await browser.newPage();
+  await readingPage.setViewport({ width: 1280, height: 900 });
+  await readingPage.goto(`${base}/article/ai-shoot-decision/`, { waitUntil: 'load', timeout: 30000 });
+  await readingPage.evaluate(() => { localStorage.removeItem('tvcn.v3.reading'); localStorage.removeItem('tvcn.v2.progress'); localStorage.removeItem('tvcn.v2.siteProgress'); });
+  await readingPage.reload({ waitUntil: 'load', timeout: 30000 });
+  const checkedStatic = await readingPage.evaluate(() => {
+    const box = document.querySelector('.article-body input[data-check]');
+    if (!box) return false;
+    box.checked = true;
+    box.dispatchEvent(new Event('change', { bubbles: true }));
+    window.scrollTo({ top: Math.min(600, Math.max(0, document.documentElement.scrollHeight - window.innerHeight)), behavior: 'instant' });
+    return true;
+  });
+  await new Promise((r) => setTimeout(r, 800));
+  await readingPage.goto(`${base}/app/?r=progress`, { waitUntil: 'domcontentloaded', timeout: 30000 });
+  await readingPage.waitForFunction(() => document.documentElement.dataset.tvcnReady === '1' && !!document.querySelector('#main [data-reading-static]'), { timeout: 15000 });
+  const staticView = await readingPage.evaluate(() => {
+    const section = document.querySelector('#main [data-reading-static]');
+    const store = JSON.parse(localStorage.getItem('tvcn.v3.reading') || '{}');
+    return {
+      sectionText: (section?.textContent || '').replace(/\s+/g, ' ').trim(),
+      hasVisited: Object.keys(store.visited || {}).length > 0,
+      hasChecks: Object.keys(store.checks || {}).length > 0,
+      hasScroll: Object.keys(store.progress?.scroll || {}).length > 0,
+      v2Keys: Object.keys(localStorage).filter((k) => k.includes('v2.'))
+    };
+  });
+  const exportedText = await readingPage.evaluate(async () => {
+    const origCreate = URL.createObjectURL;
+    const origClick = HTMLAnchorElement.prototype.click;
+    let blob = null;
+    URL.createObjectURL = (b) => { blob = b; return 'blob:tvcn-reading-test'; };
+    HTMLAnchorElement.prototype.click = function () {};
+    try { exportProgress(); } finally { URL.createObjectURL = origCreate; HTMLAnchorElement.prototype.click = origClick; }
+    return blob ? await blob.text() : '';
+  });
+  const exportedStore = JSON.parse(exportedText || '{}');
+  const afterImport = await readingPage.evaluate((text) => {
+    localStorage.removeItem('tvcn.v3.reading');
+    importProgressText(text);
+    const store = JSON.parse(localStorage.getItem('tvcn.v3.reading') || '{}');
+    return {
+      hasVisited: Object.keys(store.visited || {}).length > 0,
+      hasChecks: Object.keys(store.checks || {}).length > 0,
+      hasScroll: Object.keys(store.progress?.scroll || {}).length > 0,
+      sectionText: (document.querySelector('#main [data-reading-static]')?.textContent || '').replace(/\s+/g, ' ').trim()
+    };
+  }, exportedText);
+  readingResult = {
+    checkedStatic,
+    staticSectionShowsTick: /已勾选\s*1/.test(staticView.sectionText),
+    staticHasVisited: staticView.hasVisited,
+    staticHasChecks: staticView.hasChecks,
+    staticHasScroll: staticView.hasScroll,
+    noV2Keys: staticView.v2Keys.length === 0,
+    exportedSchema: exportedStore.schema === 3,
+    exportedHasVisited: Object.keys(exportedStore.visited || {}).length > 0,
+    exportedHasChecks: Object.keys(exportedStore.checks || {}).length > 0,
+    exportedHasProgress: !!exportedStore.progress && typeof exportedStore.progress === 'object' && !!exportedStore.progress.paths && typeof exportedStore.progress.paths === 'object' && !!exportedStore.progress.scroll && typeof exportedStore.progress.scroll === 'object',
+    importedHasVisited: afterImport.hasVisited,
+    importedHasChecks: afterImport.hasChecks,
+    importedHasScroll: afterImport.hasScroll,
+    importSectionShowsTick: /已勾选\s*1/.test(afterImport.sectionText)
+  };
+  await readingPage.close();
   // Offline shell check (main site): register SW, activate, go offline and reload.
   const offlinePage = await browser.newPage();
   await offlinePage.goto(`${base}/app/`, { waitUntil: 'load', timeout: 30000 });
@@ -138,14 +206,18 @@ const ok = errors.length === 0 && badRoutes.length === 0
   && searchSnapshot.hits > 0 && searchSnapshot.recoveryLinks >= 6 && searchSnapshot.recoveryChips >= 5
   && searchSnapshot.articleRedirect?.pathname?.includes('/article/path-career/')
   && axes.every((a) => !a.error && a.violations === 0)
+  && readingResult?.checkedStatic && readingResult?.staticSectionShowsTick && readingResult?.staticHasVisited
+  && readingResult?.staticHasChecks && readingResult?.staticHasScroll && readingResult?.noV2Keys
+  && readingResult?.exportedSchema && readingResult?.exportedHasVisited && readingResult?.exportedHasChecks && readingResult?.exportedHasProgress
+  && readingResult?.importedHasVisited && readingResult?.importedHasChecks && readingResult?.importedHasScroll && readingResult?.importSectionShowsTick
   && swResult?.active && swResult?.controlledAfterReload && /TVCN|离线|Offline/i.test(swResult?.offlineTitle || '');
 const report = {
   checked_at: new Date().toISOString(), ok, errors,
   routes_tested: routeResults.length,
   bad_routes: badRoutes,
-  home: homeSnapshot, search: searchSnapshot, axe: axes, pwa: swResult,
+  home: homeSnapshot, search: searchSnapshot, axe: axes, reading: readingResult, pwa: swResult,
   entry_js_bytes: fs.statSync(path.join(dir, 'app/tvcn-ui-v2.js')).length
 };
 fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\n', 'utf8');
-console.log(JSON.stringify({ ok, errors: errors.slice(0, 5), routes: routeResults.length, badRoutes: badRoutes.slice(0, 5), home: homeSnapshot, search: searchSnapshot, axe: axes, pwa: swResult }, null, 2));
+console.log(JSON.stringify({ ok, errors: errors.slice(0, 5), routes: routeResults.length, badRoutes: badRoutes.slice(0, 5), home: homeSnapshot, search: searchSnapshot, axe: axes, reading: readingResult, pwa: swResult }, null, 2));
 if (!ok) process.exit(1);

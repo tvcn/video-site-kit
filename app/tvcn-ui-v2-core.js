@@ -37,26 +37,52 @@ function parseRoute() {
     depth: inner.get("depth") || search.get("depth") || "all"
   };
 }
-function loadProgress() {
-  try { return JSON.parse(localStorage.getItem("tvcn.v2.progress") || "{}"); } catch (e) { return {}; }
+const READING_KEY = "tvcn.v3.reading";
+function defaultReading() {
+  return { schema: 3, visited: {}, checks: {}, favorites: [], progress: { paths: {}, sites: {}, scroll: {} } };
 }
+function normalizeReading(raw) {
+  const base = defaultReading();
+  const src = raw && typeof raw === "object" && !Array.isArray(raw) ? raw : {};
+  const out = base;
+  out.schema = 3;
+  if (src.visited && typeof src.visited === "object" && !Array.isArray(src.visited)) out.visited = src.visited;
+  if (src.checks && typeof src.checks === "object" && !Array.isArray(src.checks)) out.checks = src.checks;
+  if (Array.isArray(src.favorites)) out.favorites = src.favorites;
+  if (Array.isArray(src.favorites) === false && src.favorites && typeof src.favorites === "object") out.favorites = Object.keys(src.favorites).filter((k) => src.favorites[k]);
+  let progress = src.progress;
+  if (progress && typeof progress === "object" && !Array.isArray(progress) && !progress.paths && !progress.sites && !progress.scroll && src.siteProgress && typeof src.siteProgress === "object") {
+    progress = { paths: progress, sites: src.siteProgress, scroll: {} };
+  }
+  if (progress && typeof progress === "object" && !Array.isArray(progress)) {
+    if (progress.paths && typeof progress.paths === "object" && !Array.isArray(progress.paths)) out.progress.paths = progress.paths;
+    if (progress.sites && typeof progress.sites === "object" && !Array.isArray(progress.sites)) out.progress.sites = progress.sites;
+    if (progress.scroll && typeof progress.scroll === "object" && !Array.isArray(progress.scroll)) out.progress.scroll = progress.scroll;
+  }
+  return out;
+}
+function loadReading() {
+  try { return normalizeReading(JSON.parse(localStorage.getItem(READING_KEY) || "null")); } catch (e) { return defaultReading(); }
+}
+function saveReading(store) {
+  try { store.schema = 3; localStorage.setItem(READING_KEY, JSON.stringify(store)); } catch (e) {}
+}
+const initialReading = loadReading();
 function saveProgress() {
-  try { localStorage.setItem("tvcn.v2.progress", JSON.stringify(state.progress)); } catch (e) {}
+  const store = loadReading();
+  store.progress.paths = state.progress;
+  store.progress.sites = state.siteProgress;
+  saveReading(store);
 }
-function loadSiteProgress() {
-  try { return JSON.parse(localStorage.getItem("tvcn.v2.siteProgress") || "{}"); } catch (e) { return {}; }
-}
-function saveSiteProgress() {
-  try { localStorage.setItem("tvcn.v2.siteProgress", JSON.stringify(state.siteProgress)); } catch (e) {}
-}
+function saveSiteProgress() { saveProgress(); }
 const state = {
   lang: document.documentElement.lang === "en" ? "en" : "zh",
   theme: document.documentElement.dataset.themePref || "auto",
   route: parseRoute(),
   query: "",
   articleFilter: { site: "all", depth: "all", query: "" },
-  progress: loadProgress(),
-  siteProgress: loadSiteProgress(),
+  progress: initialReading.progress.paths,
+  siteProgress: initialReading.progress.sites,
   match: { role: "", format: "", constraint: "" }
 };
 state.query = state.route.query;
@@ -1381,15 +1407,40 @@ function literacyGrid() {
   return `<div class="literacy-grid">${LITERACY.map((item) => `<article class="literacy-card"><div class="literacy-num">${esc(item.num)}</div><h3>${esc(tr(item.title))}</h3><p class="literacy-question">${esc(tr(item.question))}</p><p class="literacy-method">${esc(tr(item.method))}</p></article>`).join("")}</div>`;
 }
 function progressView() {
+  const reading = loadReading();
   const pathDone = PATHS.reduce((total, path) => total + Object.keys(state.progress[path.id] || {}).length, 0);
   const pathTotal = PATHS.reduce((total, path) => total + path.nodes.length, 0);
   const siteDone = SITES.reduce((total, site) => total + Object.keys(state.siteProgress[site.id] || {}).length, 0);
   const siteTotal = SITES.reduce((total, site) => total + (SITE_MAPS[site.id] || []).length, 0);
+  const visitedEntries = Object.entries(reading.visited || {})
+    .filter(([, item]) => item && typeof item === "object")
+    .sort((a, b) => (Number(b[1].at) || 0) - (Number(a[1].at) || 0));
+  const checkedEntries = Object.entries(reading.checks || {})
+    .map(([path, saved]) => ({ path, count: saved && typeof saved === "object" ? Object.values(saved).filter(Boolean).length : 0 }))
+    .filter((item) => item.count > 0)
+    .sort((a, b) => b.count - a.count || a.path.localeCompare(b.path));
+  const checksTotal = checkedEntries.reduce((total, item) => total + item.count, 0);
+  const scrollMap = (reading.progress && reading.progress.scroll) || {};
+  const cleanTitle = (value) => String(value || "").replace(/ · TVCN$/, "");
+  const baseName = (path) => String(path || "").split("/").filter(Boolean).pop() || path;
   return `<div class="wrap"><div class="page-head"><p class="eyebrow">MY / PROGRESS</p><h1>${esc(t("progressTitle"))}</h1><p>${esc(t("progressLead"))}</p></div>
     <div class="progress-stats">
       <div class="progress-stat"><b>${pathDone} / ${pathTotal}</b><span>${dg("路径节点", "Path steps")}</span><small>${dg("各条路径上的可勾选步骤；点进任一条继续。", "Checkable steps across the paths; open any path to continue.")}</small></div>
       <div class="progress-stat"><b>${siteDone} / ${siteTotal}</b><span>${dg("分站地图阶段", "Site map stages")}</span><small>${dg("八个分站各三步；每一步都有一个可验证的过关条件。", "Three stages in each of eight sites; every stage has one verifiable pass condition.")}</small></div>
+      <div class="progress-stat"><b>${visitedEntries.length}</b><span>${dg("静态页阅读记录", "Static pages visited")}</span><small>${dg("与静态文章页共用 tvcn.v3.reading，本机保存。", "Shared with static article pages in tvcn.v3.reading; stored on this device.")}</small></div>
+      <div class="progress-stat"><b>${checksTotal} / ${checkedEntries.length}</b><span>${dg("清单勾选 / 页面", "Checklist ticks / pages")}</span><small>${dg("在静态文章清单里勾过的项目，会同步显示在这里。", "Items ticked in static article checklists show up here too.")}</small></div>
     </div>
+    <section class="progress-section" data-reading-static>
+      <div class="progress-section-head"><div><p class="eyebrow">READING / ${String(visitedEntries.length).padStart(2, "0")}</p><h2>${dg("静态站阅读与清单", "Static reading and checklists")}</h2></div><span>${dg("最近访问与已勾选清单；点标题回到原文。", "Recent visits and ticked checklists; open a title to return.")}</span></div>
+      ${visitedEntries.length || checkedEntries.length ? `<div class="progress-overview">
+        ${visitedEntries.slice(0, 8).map(([path, item]) => {
+          const scroll = Number(scrollMap[path]);
+          const pct = Number.isFinite(scroll) && scroll > 0.02 ? ` · ${dg("读到", "at")} ${Math.min(100, Math.round(scroll * 100))}%` : "";
+          return `<a class="progress-path" href="${esc(path)}"><strong>${esc(cleanTitle(item.title) || path)}</strong><span>${esc(dg("最近访问", "Visited"))}${pct}</span></a>`;
+        }).join("")}
+        ${checkedEntries.slice(0, 8).map((item) => `<a class="progress-path" href="${esc(item.path)}"><strong>${esc(baseName(item.path))}</strong><span>${esc(dg("已勾选", "Ticked"))} ${item.count} ${esc(dg("项", "items"))}</span></a>`).join("")}
+      </div>` : `<p class="article-meta">${dg("还没有静态页阅读记录。打开任意文章并勾选清单，或滚动阅读后回到这里即可看到。", "No static reading history yet. Open any article, tick a checklist item, or scroll, then come back here.")}</p>`}
+    </section>
     <section class="progress-section">
       <div class="progress-section-head"><div><p class="eyebrow">PATHS / ${String(appPaths().length).padStart(2, "0")}</p><h2>${dg("二十条路径", "Twenty paths")}</h2></div><span>${dg("点进去继续，回来会看到进度。", "Open one to continue; progress is here when you return.")}</span></div>
       <div class="progress-overview">${appPaths().map((path) => {
@@ -1413,7 +1464,7 @@ function progressView() {
     </section>
     <section class="settings"><div class="settings-row"><h3>${esc(t("progressLang"))}</h3><div class="segmented"><button type="button" class="${state.lang === "zh" ? "on" : ""}" onclick="setLang('zh')">中文</button><button type="button" class="${state.lang === "en" ? "on" : ""}" onclick="setLang('en')">English</button></div></div>
       <div class="settings-row"><h3>${esc(t("progressTheme"))}</h3><div class="segmented"><button type="button" class="${state.theme === "auto" ? "on" : ""}" onclick="setTheme('auto')">${esc(t("themeAuto"))}</button><button type="button" class="${state.theme === "light" ? "on" : ""}" onclick="setTheme('light')">${esc(t("themeLight"))}</button><button type="button" class="${state.theme === "dark" ? "on" : ""}" onclick="setTheme('dark')">${esc(t("themeDark"))}</button></div></div>
-      <div class="settings-row"><h3>${esc(t("progressSettings"))}</h3><div><button class="ghost-btn" type="button" onclick="exportProgress()">${esc(t("progressExport"))}</button> <button class="ghost-btn" type="button" onclick="resetProgress()">${esc(t("progressReset"))}</button></div></div></section>
+      <div class="settings-row"><h3>${esc(t("progressSettings"))}</h3><div><button class="ghost-btn" type="button" onclick="exportProgress()">${esc(t("progressExport"))}</button> <button class="ghost-btn" type="button" onclick="document.getElementById('progressImportInput').click()">${dg("导入", "Import")}</button> <button class="ghost-btn" type="button" onclick="resetProgress()">${esc(t("progressReset"))}</button><input id="progressImportInput" type="file" accept="application/json,.json" hidden onchange="importProgressFile(this)"><span id="progressImportStatus" role="status" class="article-meta"></span></div></div></section>
   </div>`;
 }
 function articleCard(article) {
@@ -1932,21 +1983,53 @@ function toggleSiteStage(siteId, index, checked) {
   if (checkbox) checkbox.focus({ preventScroll: true });
 }
 function exportProgress() {
-  const payload = { version: 3, exportedAt: new Date().toISOString(), progress: state.progress, siteProgress: state.siteProgress };
+  const store = loadReading();
+  store.progress.paths = state.progress;
+  store.progress.sites = state.siteProgress;
+  saveReading(store);
+  const payload = { version: 3, schema: 3, exportedAt: new Date().toISOString(), visited: store.visited, checks: store.checks, favorites: store.favorites, progress: store.progress };
   const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");
   link.href = url;
-  link.download = "tvcn-progress-v3.json";
+  link.download = "tvcn-reading-v3.json";
   link.click();
   URL.revokeObjectURL(url);
 }
+function importProgressText(text) {
+  const raw = JSON.parse(text);
+  if (!raw || typeof raw !== "object" || Array.isArray(raw) || !["visited", "checks", "favorites", "progress", "siteProgress", "schema", "version"].some((key) => key in raw)) {
+    throw new Error("invalid-reading-data");
+  }
+  const store = normalizeReading(raw);
+  saveReading(store);
+  state.progress = store.progress.paths;
+  state.siteProgress = store.progress.sites;
+  render();
+  const status = document.getElementById("progressImportStatus");
+  if (status) status.textContent = dg("已导入阅读数据。", "Reading data imported.");
+  return true;
+}
+function importProgressFile(input) {
+  const file = input && input.files && input.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = function () {
+    try { importProgressText(String(reader.result || "")); }
+    catch (e) {
+      const status = document.getElementById("progressImportStatus");
+      if (status) status.textContent = dg("导入失败：请选择有效的 TVCN 阅读数据 JSON。", "Import failed: choose a valid TVCN reading data JSON file.");
+    }
+    input.value = "";
+  };
+  reader.readAsText(file);
+}
 function resetProgress() {
   if (confirm(t("progressResetConfirm"))) {
-    state.progress = {};
-    state.siteProgress = {};
-    saveProgress();
-    saveSiteProgress();
+    const store = defaultReading();
+    saveReading(store);
+    state.progress = store.progress.paths;
+    state.siteProgress = store.progress.sites;
     render();
   }
 }

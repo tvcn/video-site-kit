@@ -1,8 +1,8 @@
 {
-  "audited_at": "2026-12-17T03:41:25.913Z",
+  "audited_at": "2026-12-17T04:39:31.209Z",
   "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
   "axe_version": "4.14.1",
-  "pages_checked": 90,
+  "pages_checked": 108,
   "violation_types": 0,
   "screenshots": 126,
   "ok": true,
@@ -78,6 +78,20 @@
       "incomplete": 0
     },
     {
+      "site": "main",
+      "path": "/404.html",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 0
+    },
+    {
+      "site": "main",
+      "path": "/offline.html",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
       "site": "story",
       "path": "/",
       "violations": [],
@@ -143,6 +157,20 @@
     {
       "site": "story",
       "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "story",
+      "path": "/404.html",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 0
+    },
+    {
+      "site": "story",
+      "path": "/offline.html",
       "violations": [],
       "passes": 17,
       "incomplete": 0
@@ -218,6 +246,20 @@
       "incomplete": 0
     },
     {
+      "site": "shoot",
+      "path": "/404.html",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 0
+    },
+    {
+      "site": "shoot",
+      "path": "/offline.html",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
       "site": "post",
       "path": "/",
       "violations": [],
@@ -283,6 +325,20 @@
     {
       "site": "post",
       "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "post",
+      "path": "/404.html",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 0
+    },
+    {
+      "site": "post",
+      "path": "/offline.html",
       "violations": [],
       "passes": 17,
       "incomplete": 0
@@ -358,6 +414,20 @@
       "incomplete": 0
     },
     {
+      "site": "animation",
+      "path": "/404.html",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 0
+    },
+    {
+      "site": "animation",
+      "path": "/offline.html",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
       "site": "formats",
       "path": "/",
       "violations": [],
@@ -423,6 +493,20 @@
     {
       "site": "formats",
       "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "formats",
+      "path": "/404.html",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 0
+    },
+    {
+      "site": "formats",
+      "path": "/offline.html",
       "violations": [],
       "passes": 17,
       "incomplete": 0
@@ -498,6 +582,20 @@
       "incomplete": 0
     },
     {
+      "site": "tools",
+      "path": "/404.html",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 0
+    },
+    {
+      "site": "tools",
+      "path": "/offline.html",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
       "site": "context",
       "path": "/",
       "violations": [],
@@ -563,6 +661,20 @@
     {
       "site": "context",
       "path": "/articles/",
+      "violations": [],
+      "passes": 17,
+      "incomplete": 0
+    },
+    {
+      "site": "context",
+      "path": "/404.html",
+      "violations": [],
+      "passes": 22,
+      "incomplete": 0
+    },
+    {
+      "site": "context",
+      "path": "/offline.html",
       "violations": [],
       "passes": 17,
       "incomplete": 0
@@ -636,6 +748,20 @@
       "violations": [],
       "passes": 26,
       "incomplete": 1
+    },
+    {
+      "site": "ai",
+      "path": "/404.html",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 0
+    },
+    {
+      "site": "ai",
+      "path": "/offline.html",
+      "violations": [],
+      "passes": 18,
+      "incomplete": 0
     }
   ]
 }

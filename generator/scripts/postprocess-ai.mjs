@@ -30,8 +30,14 @@ for (const name of ['static-ui.zh.js', 'static-ui.en.js', 'sw.js', 'app-shell.cs
 }
 // AI site service worker and offline fallback live at the site root.
 if (fs.existsSync(path.join(mainOut, 'offline.html'))) {
-  const off = fs.readFileSync(path.join(mainOut, 'offline.html'), 'utf8')
-    .replaceAll('href="/app/"', 'href="/"');
+  let off = fs.readFileSync(path.join(mainOut, 'offline.html'), 'utf8')
+    .replaceAll('href="/app/"', 'href="/"')
+    .replaceAll('href="/glossary/"', 'href="https://tvcn.org/glossary/"')
+    .replaceAll('href="/image-credits/"', 'href="https://tvcn.org/image-credits/"')
+    .replaceAll('href="/recent/"', 'href="https://tvcn.org/recent/"')
+    .replaceAll('href="/topics/"', 'href="https://tvcn.org/topics/"')
+    .replaceAll('data-site-nav="main" aria-current="page"', 'data-site-nav="main"')
+    .replaceAll('data-site-nav="ai"', 'data-site-nav="ai" aria-current="page"');
   fs.writeFileSync(path.join(aiOut, 'offline.html'), off, 'utf8');
 }
 const aiShell = ['./', './offline.html', './manifest.webmanifest', './assets/icon-192.png', './assets/icon-512.png', './assets/apple-touch-icon.png', './assets/tokens.css', './assets/article.css', './assets/reading.css', './assets/ai6.css', './assets/static-ui.zh.js', './assets/static-ui.en.js'];
@@ -61,10 +67,12 @@ for (const file of htmlFiles) {
   const isContent = !/^(?:en\/)?(?:index\.html|404\.html|search\/index\.html|about\/index\.html|articles\/index\.html)$/.test(rel)
     && /class="article-hero"/.test(html);
 
-  // 1. Replace the old two-stylesheet shell with the shared design system.
-  html = html.replace(/<link rel="stylesheet" href="\/assets\/article\.css[^"]*">\s*/g, '');
-  html = html.replace(/<link rel="stylesheet" href="\/assets\/ai6\.css[^"]*">\s*/g, '');
+  // 1. Replace the old two-stylesheet shell with the shared design system only
+  // for legacy AI pages; pages already on tokens.css (e.g. copied offline shell,
+  // unified 404) must keep article.css instead of being stripped down to tokens only.
   if (!html.includes('/assets/tokens.css')) {
+    html = html.replace(/<link rel="stylesheet" href="\/assets\/article\.css[^"]*">\s*/g, '');
+    html = html.replace(/<link rel="stylesheet" href="\/assets\/ai6\.css[^"]*">\s*/g, '');
     html = html.replace('</head>', [
       `<link rel="stylesheet" href="/assets/tokens.css?v=${hash}">`,
       `<link rel="stylesheet" href="/assets/article.css?v=${hash}">`,

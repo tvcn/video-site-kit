@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T03:41:44.773Z",
+  "checked_at": "2026-12-17T04:40:27.858Z",
   "ok": true,
   "errors": [],
   "routes_tested": 40,
@@ -40,16 +40,32 @@
       "ids": []
     }
   ],
+  "reading": {
+    "checkedStatic": true,
+    "staticSectionShowsTick": true,
+    "staticHasVisited": true,
+    "staticHasChecks": true,
+    "staticHasScroll": true,
+    "noV2Keys": true,
+    "exportedSchema": true,
+    "exportedHasVisited": true,
+    "exportedHasChecks": true,
+    "exportedHasProgress": true,
+    "importedHasVisited": true,
+    "importedHasChecks": true,
+    "importedHasScroll": true,
+    "importSectionShowsTick": true
+  },
   "pwa": {
     "supported": true,
     "ready": true,
     "active": true,
-    "controlled": false,
+    "controlled": true,
     "controlledAfterReload": true,
     "cacheNames": [
-      "tvcn-shell-main-e6e2d923de07"
+      "tvcn-shell-main-0a92b6ec4eb4"
     ],
-    "offlineBodyText": "跳到正文 TVCN 当前处于离线状态 页面没有连上网络。TVCN 只缓存你最近访问过的页面与静态资源，不会假装整站都可以离线使用。 返回首页 · 打开交互版 Offline. TVCN caches only pages and asset",
+    "offlineBodyText": "跳到正文 TVCN 主站 故事 拍摄 后期 AI 动画 片型 工具 影像史 搜索 EN 明暗 OFFLINE / 离线 当前处于离线状态 页面没有连上网络。TVCN 只缓存你最近访问过的页面与静态资源，不会假装整站都可以离线使用。 返回首页",
     "offlineTitle": "离线 · TVCN",
     "offlineAppTitle": "TVCN · 影像制作知识库"
   }

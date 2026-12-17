@@ -1,52 +1,52 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "review_status": "editor-reviewed-2026-12-16",
-  "method": "Keyword matching over content/<site>/zh frontmatter (title+summary+aliases+slug). Stage is inferred from frontmatter stage plus keyword heuristics. Counts are candidate support, not editorial sign-off.",
+  "method": "Keyword matching over content/<site>/zh frontmatter (title+summary+aliases+slug); 702 bilingual pairs. Counts refreshed without changing the 2026-12-16 editorial verdicts on the 40 candidate topics.",
   "site_coverage": [
     {
       "site": "animation",
-      "pairs": 55
+      "pairs": 65
     },
     {
       "site": "context",
-      "pairs": 58
-    },
-    {
-      "site": "formats",
       "pairs": 72
     },
     {
+      "site": "formats",
+      "pairs": 89
+    },
+    {
       "site": "main",
-      "pairs": 88
+      "pairs": 120
     },
     {
       "site": "post",
-      "pairs": 59
+      "pairs": 74
     },
     {
       "site": "shoot",
-      "pairs": 55
+      "pairs": 64
     },
     {
       "site": "story",
-      "pairs": 56
+      "pairs": 66
     },
     {
       "site": "tools",
-      "pairs": 130
+      "pairs": 152
     }
   ],
   "type_distribution": {
-    "article": 368,
-    "calculator": 8,
-    "case": 30,
+    "article": 443,
+    "calculator": 16,
+    "case": 50,
     "history": 21,
     "literacy": 19,
-    "path": 15,
-    "playbook": 8,
+    "path": 20,
+    "playbook": 15,
     "template": 48,
-    "tool": 56
+    "tool": 70
   },
   "role_stage_cells": [
     {
@@ -60,6 +60,11 @@
           "title": "MV：模板、结构、拆解"
         },
         {
+          "slug": "case-3d-packaging-demo",
+          "site": "animation",
+          "title": "3D 包装结构拆解演示复盘"
+        },
+        {
           "slug": "deep-asset-management",
           "site": "post",
           "title": "资产管理：结构、代理、版本"
@@ -68,14 +73,9 @@
           "slug": "deep-structure-turn",
           "site": "story",
           "title": "结构转折：中点、结尾、格式"
-        },
-        {
-          "slug": "music-video-breakdown",
-          "site": "formats",
-          "title": "MV 拉片：歌的结构怎么变成画面"
         }
       ],
-      "support_count": 48,
+      "support_count": 53,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "编剧/导演在「策划/立项」阶段的产出物/决策记录",
@@ -108,7 +108,7 @@
           "title": "剧本围读检查工具：90 分钟读完并记 3 类问题"
         }
       ],
-      "support_count": 12,
+      "support_count": 14,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "编剧/导演在「前期/准备」阶段的产出物/决策记录",
@@ -131,17 +131,17 @@
           "title": "分镜评审：让摄影和剪辑先挑错"
         },
         {
+          "slug": "story-child-actor-direction",
+          "site": "story",
+          "title": "儿童演员现场引导：3 个规则不靠反复喊重来"
+        },
+        {
           "slug": "deep-coverage-board",
           "site": "story",
           "title": "覆盖与分镜：从 Shot Sheet 到 Animatic"
-        },
-        {
-          "slug": "news-structure",
-          "site": "formats",
-          "title": "新闻结构：先给现场，再给核实"
         }
       ],
-      "support_count": 25,
+      "support_count": 27,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "编剧/导演在「拍摄/执行」阶段的产出物/决策记录",
@@ -187,6 +187,11 @@
       "cell_id": "R1-S5",
       "support": [
         {
+          "slug": "animation-storyboard-ratio",
+          "site": "animation",
+          "title": "分镜画幅与安全区：16:9 素材怎么留 9:16 裁切"
+        },
+        {
           "slug": "board-review",
           "site": "story",
           "title": "分镜评审：让摄影和剪辑先挑错"
@@ -200,14 +205,9 @@
           "slug": "method-no-script",
           "site": "main",
           "title": "不会写剧本"
-        },
-        {
-          "slug": "template-mg-storyboard",
-          "site": "animation",
-          "title": "MG 动态分镜表：3 场景 4 图层模板"
         }
       ],
-      "support_count": 44,
+      "support_count": 52,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "编剧/导演在「后期/交付」阶段的产出物/决策记录",
@@ -230,17 +230,17 @@
           "title": "短片复盘：从分镜到成片"
         },
         {
+          "slug": "case-3d-packaging-demo",
+          "site": "animation",
+          "title": "3D 包装结构拆解演示复盘"
+        },
+        {
           "slug": "music-license",
           "site": "context",
           "title": "音乐授权：同步权、表演权与平台曲库"
-        },
-        {
-          "slug": "case-documentary-interview",
-          "site": "story",
-          "title": "案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构"
         }
       ],
-      "support_count": 10,
+      "support_count": 13,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "编剧/导演在「发布/复盘」阶段的产出物/决策记录",
@@ -252,6 +252,11 @@
       "stage": "策划/立项",
       "cell_id": "R2-S1",
       "support": [
+        {
+          "slug": "tool-call-sheet-rain-plan",
+          "site": "tools",
+          "title": "通告单雨天版：把 2 小时转场真的排进时间表"
+        },
         {
           "slug": "method-no-budget",
           "site": "main",
@@ -266,14 +271,9 @@
           "slug": "loudness",
           "site": "post",
           "title": "响度：平台目标与真峰值"
-        },
-        {
-          "slug": "method-phone-only",
-          "site": "main",
-          "title": "只有手机"
         }
       ],
-      "support_count": 7,
+      "support_count": 9,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "制片/统筹在「策划/立项」阶段的产出物/决策记录",
@@ -301,12 +301,12 @@
           "title": "预算预备金：先触发，再审批，每天预测完工"
         },
         {
-          "slug": "tool-budget-trim",
-          "site": "tools",
-          "title": "预算削减工具：砍 10% 时先动哪 3 项"
+          "slug": "main-subcontract-crew-pay",
+          "site": "main",
+          "title": "外包团队结算：按节点付款怎么写不扯皮"
         }
       ],
-      "support_count": 26,
+      "support_count": 37,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "制片/统筹在「前期/准备」阶段的产出物/决策记录",
@@ -324,22 +324,22 @@
           "title": "制片与项目管理"
         },
         {
+          "slug": "location-permit-calculator",
+          "site": "tools",
+          "title": "场地许可与封路成本计算器"
+        },
+        {
+          "slug": "case-live-concert-budget",
+          "site": "main",
+          "title": "450 人 Livehouse 音乐会三机位预算复盘"
+        },
+        {
           "slug": "permit",
           "site": "shoot",
           "title": "拍摄许可：公园、地铁、商铺"
-        },
-        {
-          "slug": "deep-set-safety",
-          "site": "shoot",
-          "title": "现场安全：风险评估、许可、收工"
-        },
-        {
-          "slug": "budget-calculator",
-          "site": "tools",
-          "title": "预算计算器：四块怎么分"
         }
       ],
-      "support_count": 26,
+      "support_count": 42,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "制片/统筹在「拍摄/执行」阶段的产出物/决策记录",
@@ -352,27 +352,27 @@
       "cell_id": "R2-S4",
       "support": [
         {
+          "slug": "case-live-concert-budget",
+          "site": "main",
+          "title": "450 人 Livehouse 音乐会三机位预算复盘"
+        },
+        {
+          "slug": "spine-wedding-highlight-5days",
+          "site": "main",
+          "title": "贯通主干：婚礼 5 天快剪交付"
+        },
+        {
           "slug": "tool-crew-role-check",
           "site": "tools",
           "title": "小团队分工检查工具：4 人拍 1 天各担 3 件事"
         },
         {
-          "slug": "nas",
-          "site": "tools",
-          "title": "NAS：团队共享"
-        },
-        {
-          "slug": "proxy-create",
-          "site": "tools",
-          "title": "代理生成：剪辑不卡"
-        },
-        {
-          "slug": "deep-rig-handoff",
-          "site": "animation",
-          "title": "绑定交接：把“能拉”做成“能交”"
+          "slug": "case-dialogue-cleanup",
+          "site": "post",
+          "title": "纪录访谈对白清理与字幕交付复盘"
         }
       ],
-      "support_count": 11,
+      "support_count": 19,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "制片/统筹在「素材/交接」阶段的产出物/决策记录",
@@ -395,17 +395,17 @@
           "title": "制片与项目管理"
         },
         {
+          "slug": "main-subcontract-crew-pay",
+          "site": "main",
+          "title": "外包团队结算：按节点付款怎么写不扯皮"
+        },
+        {
           "slug": "delivery-gate",
           "site": "main",
           "title": "交付工厂：一条素材交出六种文件"
-        },
-        {
-          "slug": "contract-scope",
-          "site": "context",
-          "title": "合同范围：把“再改一版”写进价格之前"
         }
       ],
-      "support_count": 61,
+      "support_count": 85,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "制片/统筹在「后期/交付」阶段的产出物/决策记录",
@@ -428,17 +428,17 @@
           "title": "合同范围：把“再改一版”写进价格之前"
         },
         {
+          "slug": "case-live-concert-budget",
+          "site": "main",
+          "title": "450 人 Livehouse 音乐会三机位预算复盘"
+        },
+        {
           "slug": "delivery-specs",
           "site": "tools",
           "title": "交付规格：把平台要求变成可验收的文件"
-        },
-        {
-          "slug": "deep-master-delivery",
-          "site": "post",
-          "title": "母版交付：Master、QC、平台"
         }
       ],
-      "support_count": 20,
+      "support_count": 31,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "制片/统筹在「发布/复盘」阶段的产出物/决策记录",
@@ -451,6 +451,11 @@
       "cell_id": "R3-S1",
       "support": [
         {
+          "slug": "shoot-lens-dirty-fix",
+          "site": "shoot",
+          "title": "镜头脏点现场排查：3 个位置 2 分钟确认"
+        },
+        {
           "slug": "2d-camera",
           "site": "animation",
           "title": "二维运镜：pan 与 multiplane"
@@ -461,17 +466,12 @@
           "title": "镜头视角计算器：焦距、画幅与水平视角"
         },
         {
-          "slug": "case-live-podcast-video",
-          "site": "formats",
-          "title": "案例拆解：60 分钟直播播客视频化的 3 机位方案"
-        },
-        {
-          "slug": "interview-structure",
-          "site": "formats",
-          "title": "访谈结构：问题比机位重要"
+          "slug": "tool-call-sheet-rain-plan",
+          "site": "tools",
+          "title": "通告单雨天版：把 2 小时转场真的排进时间表"
         }
       ],
-      "support_count": 17,
+      "support_count": 21,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "摄影/机位在「策划/立项」阶段的产出物/决策记录",
@@ -504,7 +504,7 @@
           "title": "分镜表：把一句话拆成 8 个能拍的镜头"
         }
       ],
-      "support_count": 12,
+      "support_count": 17,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "摄影/机位在「前期/准备」阶段的产出物/决策记录",
@@ -522,22 +522,22 @@
           "title": "机位高度记录：先量眼高，再决定偏移"
         },
         {
-          "slug": "camera-move",
+          "slug": "shoot-two-person-interview-2cam",
           "site": "shoot",
-          "title": "运镜：先问为什么动，再问怎么动"
+          "title": "双人访谈 2 机位：2 人同框不跳轴的摆位图"
         },
         {
-          "slug": "multicam-sync",
-          "site": "shoot",
-          "title": "多机位同步：时间码与机位图"
+          "slug": "format-interview-2cam-rule",
+          "site": "formats",
+          "title": "双机访谈怎么不跳轴：2 台机位 + 1 条视线规则"
         },
         {
-          "slug": "path-3d-shot",
-          "site": "animation",
-          "title": "5 天 3D 单镜头学习路径"
+          "slug": "format-vlog-food-shotlist",
+          "site": "formats",
+          "title": "美食 Vlog 镜头表：1 道菜 8 个必拍镜头怎么排"
         }
       ],
-      "support_count": 57,
+      "support_count": 84,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "摄影/机位在「拍摄/执行」阶段的产出物/决策记录",
@@ -570,7 +570,7 @@
           "title": "多机位同步：时间码与手动"
         }
       ],
-      "support_count": 18,
+      "support_count": 25,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "摄影/机位在「素材/交接」阶段的产出物/决策记录",
@@ -582,6 +582,11 @@
       "stage": "后期/交付",
       "cell_id": "R3-S5",
       "support": [
+        {
+          "slug": "format-interview-2cam-rule",
+          "site": "formats",
+          "title": "双机访谈怎么不跳轴：2 台机位 + 1 条视线规则"
+        },
         {
           "slug": "buy-lens-first",
           "site": "tools",
@@ -596,14 +601,9 @@
           "slug": "path-3d-shot",
           "site": "animation",
           "title": "5 天 3D 单镜头学习路径"
-        },
-        {
-          "slug": "camera-choice",
-          "site": "tools",
-          "title": "相机怎么选：先看约束，不看品牌"
         }
       ],
-      "support_count": 84,
+      "support_count": 103,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "摄影/机位在「后期/交付」阶段的产出物/决策记录",
@@ -621,17 +621,22 @@
           "title": "分镜评审：让摄影和剪辑先挑错"
         },
         {
+          "slug": "case-live-concert-budget",
+          "site": "main",
+          "title": "450 人 Livehouse 音乐会三机位预算复盘"
+        },
+        {
           "slug": "case-live-podcast-video",
           "site": "formats",
           "title": "案例拆解：60 分钟直播播客视频化的 3 机位方案"
         },
         {
-          "slug": "case-music-performance-composite",
-          "site": "main",
-          "title": "音乐表演案例：先过授权门，再同步声音与画面"
+          "slug": "case-multicam-concert-edit",
+          "site": "post",
+          "title": "音乐会多机位同步与混音复盘"
         }
       ],
-      "support_count": 3,
+      "support_count": 9,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "摄影/机位在「发布/复盘」阶段的产出物/决策记录",
@@ -649,6 +654,11 @@
           "title": "三维灯光：三点与 HDRI"
         },
         {
+          "slug": "story-scene-objective-obstacle",
+          "site": "story",
+          "title": "场景目标与障碍：每场写 2 行让对白自然"
+        },
+        {
           "slug": "case-vertical-series-composite",
           "site": "main",
           "title": "竖屏系列案例：同一场景拍十二集"
@@ -657,14 +667,9 @@
           "slug": "article-subtext-action",
           "site": "story",
           "title": "把潜台词落成动作：3 个改写步骤"
-        },
-        {
-          "slug": "1895",
-          "site": "context",
-          "title": "1895：把电影史变成可执行的制作检查"
         }
       ],
-      "support_count": 5,
+      "support_count": 8,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "灯光/美术在「策划/立项」阶段的产出物/决策记录",
@@ -697,7 +702,7 @@
           "title": "外景抗风录声：3 招与 1 次 30 秒测试"
         }
       ],
-      "support_count": 9,
+      "support_count": 11,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "灯光/美术在「前期/准备」阶段的产出物/决策记录",
@@ -709,6 +714,11 @@
       "stage": "拍摄/执行",
       "cell_id": "R4-S3",
       "support": [
+        {
+          "slug": "shoot-practical-window-mix",
+          "site": "shoot",
+          "title": "窗光加实用灯：1 个午后面临的色温与光比"
+        },
         {
           "slug": "deep-interview-light",
           "site": "shoot",
@@ -723,14 +733,9 @@
           "slug": "light-stand",
           "site": "tools",
           "title": "灯架与沙袋：安全第一"
-        },
-        {
-          "slug": "cob-light",
-          "site": "tools",
-          "title": "COB 灯：一盏灯加柔光箱"
         }
       ],
-      "support_count": 40,
+      "support_count": 47,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "灯光/美术在「拍摄/执行」阶段的产出物/决策记录",
@@ -753,17 +758,17 @@
           "title": "LED 虚拟拍摄：墙、跟踪、同步与色温"
         },
         {
+          "slug": "spine-wedding-highlight-5days",
+          "site": "main",
+          "title": "贯通主干：婚礼 5 天快剪交付"
+        },
+        {
           "slug": "3d-pipeline",
           "site": "animation",
           "title": "3D 动画管线：从 blockout 到渲染"
-        },
-        {
-          "slug": "method-deadline",
-          "site": "main",
-          "title": "时间不够"
         }
       ],
-      "support_count": 4,
+      "support_count": 5,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "灯光/美术在「素材/交接」阶段的产出物/决策记录",
@@ -775,6 +780,11 @@
       "stage": "后期/交付",
       "cell_id": "R4-S5",
       "support": [
+        {
+          "slug": "shoot-practical-window-mix",
+          "site": "shoot",
+          "title": "窗光加实用灯：1 个午后面临的色温与光比"
+        },
         {
           "slug": "deep-interview-light",
           "site": "shoot",
@@ -789,14 +799,9 @@
           "slug": "mixed-light",
           "site": "shoot",
           "title": "混合光：两种色温别打平"
-        },
-        {
-          "slug": "room-tone",
-          "site": "post",
-          "title": "环境音：同条件录音、切点连续与场景转换"
         }
       ],
-      "support_count": 34,
+      "support_count": 39,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "灯光/美术在「后期/交付」阶段的产出物/决策记录",
@@ -829,7 +834,7 @@
           "title": "短片复盘：从分镜到成片"
         }
       ],
-      "support_count": 5,
+      "support_count": 7,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "灯光/美术在「发布/复盘」阶段的产出物/决策记录",
@@ -842,27 +847,27 @@
       "cell_id": "R5-S1",
       "support": [
         {
+          "slug": "post-loudness-dialogue-first",
+          "site": "post",
+          "title": "对白优先混音：-16 LUFS 下音乐与音效怎么让位"
+        },
+        {
           "slug": "sound-post",
           "site": "post",
           "title": "声音后期：终混、母版与接收链路测量"
         },
         {
+          "slug": "tool-lav-visibility-check",
+          "site": "tools",
+          "title": "领夹麦隐形检查：3 种衣领的固定位置与摩擦测试"
+        },
+        {
           "slug": "deep-music-video",
           "site": "formats",
           "title": "MV：模板、结构、拆解"
-        },
-        {
-          "slug": "loudness",
-          "site": "post",
-          "title": "响度：平台目标与真峰值"
-        },
-        {
-          "slug": "method-phone-only",
-          "site": "main",
-          "title": "只有手机"
         }
       ],
-      "support_count": 11,
+      "support_count": 15,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "录音/音乐在「策划/立项」阶段的产出物/决策记录",
@@ -890,12 +895,12 @@
           "title": "外景抗风录声：3 招与 1 次 30 秒测试"
         },
         {
-          "slug": "buy-camera-budget",
+          "slug": "tool-lav-visibility-check",
           "site": "tools",
-          "title": "购买相机：先定预算，再定机身"
+          "title": "领夹麦隐形检查：3 种衣领的固定位置与摩擦测试"
         }
       ],
-      "support_count": 8,
+      "support_count": 11,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "录音/音乐在「前期/准备」阶段的产出物/决策记录",
@@ -913,6 +918,11 @@
           "title": "现场声音链：从麦克风到备份"
         },
         {
+          "slug": "shoot-mic-wind-three-layer",
+          "site": "shoot",
+          "title": "户外防风收音：3 层防风什么时候会失效"
+        },
+        {
           "slug": "case-music-performance-composite",
           "site": "main",
           "title": "音乐表演案例：先过授权门，再同步声音与画面"
@@ -921,14 +931,9 @@
           "slug": "deep-sound-rig",
           "site": "shoot",
           "title": "声音吊杆：双系统、无线、杆操"
-        },
-        {
-          "slug": "buy-audio-field",
-          "site": "tools",
-          "title": "现场录音机：通道、32 位浮点与时码"
         }
       ],
-      "support_count": 23,
+      "support_count": 38,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "录音/音乐在「拍摄/执行」阶段的产出物/决策记录",
@@ -961,7 +966,7 @@
           "title": "音乐授权：同步权、表演权与平台曲库"
         }
       ],
-      "support_count": 14,
+      "support_count": 20,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "录音/音乐在「素材/交接」阶段的产出物/决策记录",
@@ -979,6 +984,11 @@
           "title": "声音混音：对白、响度、拟音"
         },
         {
+          "slug": "format-brand-film-music-mix",
+          "site": "formats",
+          "title": "品牌片配乐选型：30 秒镜头与音乐节拍怎么对齐"
+        },
+        {
           "slug": "mix-dialogue",
           "site": "post",
           "title": "对白混音：先清晰，再控制动态与掩蔽"
@@ -987,14 +997,9 @@
           "slug": "tool-sound-deliver-check",
           "site": "post",
           "title": "声音交付检查工具：3 条音轨与 3 个指标"
-        },
-        {
-          "slug": "room-tone",
-          "site": "post",
-          "title": "环境音：同条件录音、切点连续与场景转换"
         }
       ],
-      "support_count": 71,
+      "support_count": 87,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "录音/音乐在「后期/交付」阶段的产出物/决策记录",
@@ -1022,12 +1027,12 @@
           "title": "版权链：版权、合同、音乐"
         },
         {
-          "slug": "music-license",
-          "site": "context",
-          "title": "音乐授权：同步权、表演权与平台曲库"
+          "slug": "case-multicam-concert-edit",
+          "site": "post",
+          "title": "音乐会多机位同步与混音复盘"
         }
       ],
-      "support_count": 12,
+      "support_count": 17,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "录音/音乐在「发布/复盘」阶段的产出物/决策记录",
@@ -1050,17 +1055,17 @@
           "title": "字幕难读"
         },
         {
-          "slug": "deep-music-video",
-          "site": "formats",
-          "title": "MV：模板、结构、拆解"
+          "slug": "tool-call-sheet-rain-plan",
+          "site": "tools",
+          "title": "通告单雨天版：把 2 小时转场真的排进时间表"
         },
         {
-          "slug": "1895",
-          "site": "context",
-          "title": "1895：把电影史变成可执行的制作检查"
+          "slug": "path-short-video-ops",
+          "site": "main",
+          "title": "短视频运营"
         }
       ],
-      "support_count": 11,
+      "support_count": 14,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "剪辑/叙事在「策划/立项」阶段的产出物/决策记录",
@@ -1073,23 +1078,28 @@
       "cell_id": "R6-S2",
       "support": [
         {
+          "slug": "main-deliver-handover-pack",
+          "site": "main",
+          "title": "交付包清单：除成片外客户真正需要的 6 个文件"
+        },
+        {
+          "slug": "tool-call-sheet-rain-plan",
+          "site": "tools",
+          "title": "通告单雨天版：把 2 小时转场真的排进时间表"
+        },
+        {
+          "slug": "main-first-paid-job-3days",
+          "site": "main",
+          "title": "第一次接商单：3 天 1 人 1 机怎么排不翻车"
+        },
+        {
           "slug": "qc",
           "site": "post",
           "title": "技术检查：黑帧、静帧、断音"
-        },
-        {
-          "slug": "stripboard",
-          "site": "tools",
-          "title": "拍摄顺序：拆条、分组与每日完成信号"
-        },
-        {
-          "slug": "tool-read-through-check",
-          "site": "story",
-          "title": "剧本围读检查工具：90 分钟读完并记 3 类问题"
         }
       ],
-      "support_count": 3,
-      "evidence_strength": "medium",
+      "support_count": 6,
+      "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "剪辑/叙事在「前期/准备」阶段的产出物/决策记录",
       "template_hint": "见 assets/templates 与对应页面模板入口（自动草稿未逐一绑定，需编辑复核）",
@@ -1100,6 +1110,11 @@
       "stage": "拍摄/执行",
       "cell_id": "R6-S3",
       "support": [
+        {
+          "slug": "case-dialogue-cleanup",
+          "site": "post",
+          "title": "纪录访谈对白清理与字幕交付复盘"
+        },
         {
           "slug": "case-sports-highlight",
           "site": "formats",
@@ -1114,14 +1129,9 @@
           "slug": "slate-continuity",
           "site": "shoot",
           "title": "打板与连续性：让每条 take 都能回写到剪辑"
-        },
-        {
-          "slug": "multicam-live",
-          "site": "shoot",
-          "title": "多机位与直播：先把时间码、返送和录制锁死"
         }
       ],
-      "support_count": 18,
+      "support_count": 28,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "剪辑/叙事在「拍摄/执行」阶段的产出物/决策记录",
@@ -1139,22 +1149,22 @@
           "title": "剪辑点：信息、动作、视线与声音的交接"
         },
         {
+          "slug": "post-roughcut-notes-batch",
+          "site": "post",
+          "title": "粗剪反馈整理：把 50 条意见合并成 10 个决策"
+        },
+        {
+          "slug": "post-proxy-crash-recovery",
+          "site": "post",
+          "title": "剪辑崩溃恢复：自动保存、代理与备份 3 层怎么设"
+        },
+        {
           "slug": "proxy-create",
           "site": "tools",
           "title": "代理生成：剪辑不卡"
-        },
-        {
-          "slug": "method-subtitle-bad",
-          "site": "main",
-          "title": "字幕难读"
-        },
-        {
-          "slug": "nle-compare",
-          "site": "tools",
-          "title": "剪辑软件怎么选：项目先定"
         }
       ],
-      "support_count": 15,
+      "support_count": 23,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "剪辑/叙事在「素材/交接」阶段的产出物/决策记录",
@@ -1172,6 +1182,11 @@
           "title": "字幕技术演变：从影院字幕到自动字幕的 3 个阶段"
         },
         {
+          "slug": "post-subtitle-burn-vs-srt",
+          "site": "post",
+          "title": "字幕烧录还是外挂：3 个平台规格怎么选"
+        },
+        {
           "slug": "subtitles",
           "site": "post",
           "title": "字幕：让观众读完，不是逐字抄"
@@ -1180,14 +1195,9 @@
           "slug": "cutting-points",
           "site": "post",
           "title": "剪辑点：信息、动作、视线与声音的交接"
-        },
-        {
-          "slug": "article-edit-rhythm-beat",
-          "site": "post",
-          "title": "剪辑节奏：按 3 秒与 6 秒呼吸点排镜头"
         }
       ],
-      "support_count": 84,
+      "support_count": 108,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "剪辑/叙事在「后期/交付」阶段的产出物/决策记录",
@@ -1200,27 +1210,27 @@
       "cell_id": "R6-S6",
       "support": [
         {
+          "slug": "post-subtitle-burn-vs-srt",
+          "site": "post",
+          "title": "字幕烧录还是外挂：3 个平台规格怎么选"
+        },
+        {
           "slug": "case-doc-roughcut",
           "site": "post",
           "title": "案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步"
         },
         {
+          "slug": "case-dialogue-cleanup",
+          "site": "post",
+          "title": "纪录访谈对白清理与字幕交付复盘"
+        },
+        {
           "slug": "path-distribution",
           "site": "main",
           "title": "发布与运营"
-        },
-        {
-          "slug": "subtitle-srt",
-          "site": "tools",
-          "title": "SRT 字幕：编码、时间轴、标点"
-        },
-        {
-          "slug": "subtitle-cps",
-          "site": "tools",
-          "title": "字幕 CPS 计算器：项目工作线不是平台规则"
         }
       ],
-      "support_count": 16,
+      "support_count": 29,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "剪辑/叙事在「发布/复盘」阶段的产出物/决策记录",
@@ -1238,17 +1248,22 @@
           "title": "动画史：从赛璐珞到 3D"
         },
         {
+          "slug": "case-3d-packaging-demo",
+          "site": "animation",
+          "title": "3D 包装结构拆解演示复盘"
+        },
+        {
           "slug": "lighting-3d",
           "site": "animation",
           "title": "三维灯光：三点与 HDRI"
         },
         {
-          "slug": "wedding-structure",
-          "site": "formats",
-          "title": "婚礼片结构：先保仪式，再谈风格"
+          "slug": "post-loudness-dialogue-first",
+          "site": "post",
+          "title": "对白优先混音：-16 LUFS 下音乐与音效怎么让位"
         }
       ],
-      "support_count": 3,
+      "support_count": 5,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "调色/特效动画在「策划/立项」阶段的产出物/决策记录",
@@ -1281,7 +1296,7 @@
           "title": "绑定交付检查表：3 条骨骼链测试模板"
         }
       ],
-      "support_count": 5,
+      "support_count": 6,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "调色/特效动画在「前期/准备」阶段的产出物/决策记录",
@@ -1293,6 +1308,11 @@
       "stage": "拍摄/执行",
       "cell_id": "R7-S3",
       "support": [
+        {
+          "slug": "animation-3d-blockout-cam",
+          "site": "animation",
+          "title": "3D 布局阶段：先定 1 个镜头焦距再摆道具"
+        },
         {
           "slug": "animation-software",
           "site": "tools",
@@ -1307,14 +1327,9 @@
           "slug": "path-3d-shot",
           "site": "animation",
           "title": "5 天 3D 单镜头学习路径"
-        },
-        {
-          "slug": "stop-motion",
-          "site": "animation",
-          "title": "定格动画：一张一张拍"
         }
       ],
-      "support_count": 15,
+      "support_count": 20,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "调色/特效动画在「拍摄/执行」阶段的产出物/决策记录",
@@ -1347,7 +1362,7 @@
           "title": "剪辑、调色与声音"
         }
       ],
-      "support_count": 9,
+      "support_count": 12,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "调色/特效动画在「素材/交接」阶段的产出物/决策记录",
@@ -1365,6 +1380,11 @@
           "title": "3D 动画管线：从 blockout 到渲染"
         },
         {
+          "slug": "animation-3d-blockout-cam",
+          "site": "animation",
+          "title": "3D 布局阶段：先定 1 个镜头焦距再摆道具"
+        },
+        {
           "slug": "animation-software",
           "site": "tools",
           "title": "动画软件：2D、3D、定格"
@@ -1373,14 +1393,9 @@
           "slug": "color",
           "site": "post",
           "title": "调色：先统一，再风格"
-        },
-        {
-          "slug": "vfx-composite",
-          "site": "post",
-          "title": "合成验收卡：先同光，再修边"
         }
       ],
-      "support_count": 61,
+      "support_count": 79,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "调色/特效动画在「后期/交付」阶段的产出物/决策记录",
@@ -1403,17 +1418,17 @@
           "title": "短片复盘：从分镜到成片"
         },
         {
-          "slug": "path-post",
-          "site": "main",
-          "title": "剪辑、调色与声音"
+          "slug": "case-3d-packaging-demo",
+          "site": "animation",
+          "title": "3D 包装结构拆解演示复盘"
         },
         {
-          "slug": "export-h264",
-          "site": "tools",
-          "title": "H.264 导出：码率与兼容"
+          "slug": "case-2d-safety-explainer",
+          "site": "animation",
+          "title": "2D 安全培训动画 6 分钟复盘"
         }
       ],
-      "support_count": 7,
+      "support_count": 12,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "调色/特效动画在「发布/复盘」阶段的产出物/决策记录",
@@ -1426,9 +1441,19 @@
       "cell_id": "R8-S1",
       "support": [
         {
+          "slug": "path-short-video-ops",
+          "site": "main",
+          "title": "短视频运营"
+        },
+        {
           "slug": "loudness",
           "site": "post",
           "title": "响度：平台目标与真峰值"
+        },
+        {
+          "slug": "loudness-delivery-calculator",
+          "site": "tools",
+          "title": "平台响度与真峰值计算器：先定目标再压限"
         },
         {
           "slug": "case-vertical-series-composite",
@@ -1436,7 +1461,7 @@
           "title": "竖屏系列案例：同一场景拍十二集"
         }
       ],
-      "support_count": 2,
+      "support_count": 4,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "运营/分发在「策划/立项」阶段的产出物/决策记录",
@@ -1464,12 +1489,12 @@
           "title": "标题与缩略图证据核查：3 步判断有没有夸大"
         },
         {
-          "slug": "copyright",
-          "site": "context",
-          "title": "版权核查：把地区、期限和证据写进发布决定"
+          "slug": "main-deliver-handover-pack",
+          "site": "main",
+          "title": "交付包清单：除成片外客户真正需要的 6 个文件"
         }
       ],
-      "support_count": 4,
+      "support_count": 5,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "运营/分发在「前期/准备」阶段的产出物/决策记录",
@@ -1482,22 +1507,27 @@
       "cell_id": "R8-S3",
       "support": [
         {
+          "slug": "path-short-video-ops",
+          "site": "main",
+          "title": "短视频运营"
+        },
+        {
+          "slug": "context-fact-check-video",
+          "site": "context",
+          "title": "新闻视频事实核对：发布前 4 个时间与来源锚点"
+        },
+        {
+          "slug": "format-news-video-90",
+          "site": "formats",
+          "title": "新闻短视频 90 秒：1 个事实链的 4 段写法"
+        },
+        {
           "slug": "spine-talk-60s",
           "site": "main",
           "title": "贯通主干：60 秒口播知识短视频"
-        },
-        {
-          "slug": "case-vertical-series-composite",
-          "site": "main",
-          "title": "竖屏系列案例：同一场景拍十二集"
-        },
-        {
-          "slug": "hdr-workflow",
-          "site": "post",
-          "title": "HDR 全流程：从监看到交付，不要只在最后加亮"
         }
       ],
-      "support_count": 3,
+      "support_count": 7,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "运营/分发在「拍摄/执行」阶段的产出物/决策记录",
@@ -1515,17 +1545,22 @@
           "title": "音乐授权：同步权、表演权与平台曲库"
         },
         {
+          "slug": "main-deliver-handover-pack",
+          "site": "main",
+          "title": "交付包清单：除成片外客户真正需要的 6 个文件"
+        },
+        {
+          "slug": "spine-wedding-highlight-5days",
+          "site": "main",
+          "title": "贯通主干：婚礼 5 天快剪交付"
+        },
+        {
           "slug": "path-post",
           "site": "main",
           "title": "剪辑、调色与声音"
-        },
-        {
-          "slug": "versioning",
-          "site": "post",
-          "title": "版本管理：别用“final 真的 final”"
         }
       ],
-      "support_count": 3,
+      "support_count": 5,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "运营/分发在「素材/交接」阶段的产出物/决策记录",
@@ -1538,27 +1573,27 @@
       "cell_id": "R8-S5",
       "support": [
         {
+          "slug": "post-subtitle-burn-vs-srt",
+          "site": "post",
+          "title": "字幕烧录还是外挂：3 个平台规格怎么选"
+        },
+        {
           "slug": "path-distribution",
           "site": "main",
           "title": "发布与运营"
         },
         {
+          "slug": "post-titlesafe-thumbnail",
+          "site": "post",
+          "title": "短视频封面：标题安全区与 3 个尺寸裁切"
+        },
+        {
           "slug": "platform-deliverables",
           "site": "post",
           "title": "平台多版本交付：一版母版，多版安全区"
-        },
-        {
-          "slug": "delivery-specs",
-          "site": "tools",
-          "title": "交付规格：把平台要求变成可验收的文件"
-        },
-        {
-          "slug": "deep-master-delivery",
-          "site": "post",
-          "title": "母版交付：Master、QC、平台"
         }
       ],
-      "support_count": 17,
+      "support_count": 28,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "运营/分发在「后期/交付」阶段的产出物/决策记录",
@@ -1576,22 +1611,22 @@
           "title": "发布与运营"
         },
         {
+          "slug": "post-titlesafe-thumbnail",
+          "site": "post",
+          "title": "短视频封面：标题安全区与 3 个尺寸裁切"
+        },
+        {
           "slug": "publish-checklist",
           "site": "tools",
           "title": "发布前 12 项检查：别在最后一小时翻车"
         },
         {
-          "slug": "thumbnail",
-          "site": "formats",
-          "title": "封面缩到 200 像素，还认得出吗"
-        },
-        {
-          "slug": "clickbait",
-          "site": "context",
-          "title": "标题党：标题承诺了什么，正文给了什么"
+          "slug": "post-subtitle-burn-vs-srt",
+          "site": "post",
+          "title": "字幕烧录还是外挂：3 个平台规格怎么选"
         }
       ],
-      "support_count": 32,
+      "support_count": 45,
       "evidence_strength": "strong",
       "status": "supported",
       "deliverable": "运营/分发在「发布/复盘」阶段的产出物/决策记录",
@@ -1642,12 +1677,22 @@
       "cell_id": "F1-S3",
       "support": [
         {
+          "slug": "context-trademark-background",
+          "site": "context",
+          "title": "画面里的商标与品牌：3 种处理不侵权也不失真"
+        },
+        {
+          "slug": "post-color-management-aces",
+          "site": "post",
+          "title": "多机位色彩管理：3 台不同相机进 1 条时间线怎么统一"
+        },
+        {
           "slug": "camera-choice",
           "site": "tools",
           "title": "相机怎么选：先看约束，不看品牌"
         }
       ],
-      "support_count": 1,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -1676,9 +1721,9 @@
           "title": "品牌片：先让人相信一句话"
         },
         {
-          "slug": "camera-choice",
-          "site": "tools",
-          "title": "相机怎么选：先看约束，不看品牌"
+          "slug": "format-brand-film-music-mix",
+          "site": "formats",
+          "title": "品牌片配乐选型：30 秒镜头与音乐节拍怎么对齐"
         }
       ],
       "support_count": 3,
@@ -1689,9 +1734,25 @@
       "format_key": "brand-film",
       "stage": "发布/复盘",
       "cell_id": "F1-S6",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "context-influencer-disclosure",
+          "site": "context",
+          "title": "品牌合作披露：短视频里 3 种广告标识怎么写"
+        },
+        {
+          "slug": "case-cycling-route-film",
+          "site": "main",
+          "title": "城市骑行路线品牌短片复盘"
+        },
+        {
+          "slug": "case-farm-brand-docu",
+          "site": "main",
+          "title": "农产合作社品牌纪录短片七天复盘"
+        }
+      ],
+      "support_count": 3,
+      "status": "supported"
     },
     {
       "format": "企业宣传片",
@@ -1788,12 +1849,17 @@
           "title": "课程视频：让观众学会，而不是看完"
         },
         {
+          "slug": "format-course-lesson-6min",
+          "site": "formats",
+          "title": "课程切片：6 分钟 1 节课的 4 段结构"
+        },
+        {
           "slug": "spine-course-5m",
           "site": "main",
           "title": "贯通主干：5 分钟课程视频"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -1859,12 +1925,17 @@
           "title": "纪录短片拉片：一个人、一件事、一个变化"
         },
         {
-          "slug": "case-documentary-interview",
-          "site": "story",
-          "title": "案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构"
+          "slug": "format-mini-doc-5min",
+          "site": "formats",
+          "title": "5 分钟微纪录：1 个人物、2 个地点、3 个时间点的结构表"
+        },
+        {
+          "slug": "path-documentary",
+          "site": "main",
+          "title": "纪录片作者路径"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -1877,9 +1948,14 @@
           "slug": "case-crowdfunded-doc",
           "site": "context",
           "title": "案例拆解：众筹纪录短片的预算与授权账"
+        },
+        {
+          "slug": "spine-doc-pitch-10days",
+          "site": "main",
+          "title": "贯通主干：纪录提案 10 天打磨"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -1889,12 +1965,22 @@
       "cell_id": "F4-S3",
       "support": [
         {
+          "slug": "case-documentary-episode",
+          "site": "formats",
+          "title": "45 分钟纪录剧集单集复盘"
+        },
+        {
           "slug": "documentary",
           "site": "formats",
           "title": "纪录短片：拍到一个变化"
+        },
+        {
+          "slug": "case-dialogue-cleanup",
+          "site": "post",
+          "title": "纪录访谈对白清理与字幕交付复盘"
         }
       ],
-      "support_count": 1,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -1902,9 +1988,15 @@
       "format_key": "documentary",
       "stage": "素材/交接",
       "cell_id": "F4-S4",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "case-dialogue-cleanup",
+          "site": "post",
+          "title": "纪录访谈对白清理与字幕交付复盘"
+        }
+      ],
+      "support_count": 1,
+      "status": "supported"
     },
     {
       "format": "纪录短片",
@@ -1943,14 +2035,14 @@
           "title": "案例拆解：众筹纪录短片的预算与授权账"
         },
         {
+          "slug": "case-documentary-episode",
+          "site": "formats",
+          "title": "45 分钟纪录剧集单集复盘"
+        },
+        {
           "slug": "case-documentary-composite",
           "site": "main",
           "title": "纪录案例：不可重来的九十分钟"
-        },
-        {
-          "slug": "case-doc-roughcut",
-          "site": "post",
-          "title": "案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步"
         }
       ],
       "support_count": 3,
@@ -1995,9 +2087,14 @@
           "slug": "food-video-template",
           "site": "formats",
           "title": "美食桌面模板：一张表拍完"
+        },
+        {
+          "slug": "format-vlog-food-shotlist",
+          "site": "formats",
+          "title": "美食 Vlog 镜头表：1 道菜 8 个必拍镜头怎么排"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -2261,14 +2358,14 @@
           "title": "短剧：模板、拆解、剧本"
         },
         {
+          "slug": "format-vertical-cliffhanger",
+          "site": "formats",
+          "title": "竖屏短剧卡点：每集 90 秒里 3 个必须出现的钩子"
+        },
+        {
           "slug": "short-drama-template",
           "site": "formats",
           "title": "短剧模板：30 秒一个钩子"
-        },
-        {
-          "slug": "case-short-drama-composite",
-          "site": "main",
-          "title": "短剧案例：三天的钩子与代价"
         }
       ],
       "support_count": 3,
@@ -2364,14 +2461,14 @@
           "title": "新闻短片形态演变：从影院新闻片到竖屏快讯"
         },
         {
-          "slug": "case-short-drama-composite",
-          "site": "main",
-          "title": "短剧案例：三天的钩子与代价"
+          "slug": "case-vertical-travel-series",
+          "site": "formats",
+          "title": "竖屏城市漫游系列 12 集复盘"
         },
         {
-          "slug": "case-vertical-drama-post",
-          "site": "post",
-          "title": "案例拆解：2 分钟竖屏短剧的后期交付包"
+          "slug": "format-vertical-cliffhanger",
+          "site": "formats",
+          "title": "竖屏短剧卡点：每集 90 秒里 3 个必须出现的钩子"
         }
       ],
       "support_count": 3,
@@ -2384,6 +2481,11 @@
       "cell_id": "F9-S6",
       "support": [
         {
+          "slug": "case-vertical-travel-series",
+          "site": "formats",
+          "title": "竖屏城市漫游系列 12 集复盘"
+        },
+        {
           "slug": "case-vertical-series-composite",
           "site": "main",
           "title": "竖屏系列案例：同一场景拍十二集"
@@ -2392,11 +2494,6 @@
           "slug": "case-vertical-drama-post",
           "site": "post",
           "title": "案例拆解：2 分钟竖屏短剧的后期交付包"
-        },
-        {
-          "slug": "case-short-drama-pilot",
-          "site": "story",
-          "title": "案例拆解：2 分钟竖屏短剧首集的 3 次钩子"
         }
       ],
       "support_count": 3,
@@ -2453,9 +2550,9 @@
           "title": "活动片模板：开场、现场、收束"
         },
         {
-          "slug": "case-event-composite",
-          "site": "main",
-          "title": "活动案例：一晚四个环节"
+          "slug": "format-hybrid-event-2cam",
+          "site": "formats",
+          "title": "活动直播加精剪：2 机位 30 分钟素材怎么分两版交付"
         }
       ],
       "support_count": 3,
@@ -2493,9 +2590,9 @@
           "title": "房产空间：把户型拍成动线"
         },
         {
-          "slug": "case-event-composite",
-          "site": "main",
-          "title": "活动案例：一晚四个环节"
+          "slug": "format-hybrid-event-2cam",
+          "site": "formats",
+          "title": "活动直播加精剪：2 机位 30 分钟素材怎么分两版交付"
         }
       ],
       "support_count": 3,
@@ -2506,9 +2603,15 @@
       "format_key": "event",
       "stage": "发布/复盘",
       "cell_id": "F10-S6",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "case-real-event-adaptation",
+          "site": "story",
+          "title": "真实事件改编短片 15 分钟复盘"
+        }
+      ],
+      "support_count": 1,
+      "status": "supported"
     },
     {
       "format": "实验影像",
@@ -2704,6 +2807,11 @@
       "cell_id": "F13-S3",
       "support": [
         {
+          "slug": "format-interview-2cam-rule",
+          "site": "formats",
+          "title": "双机访谈怎么不跳轴：2 台机位 + 1 条视线规则"
+        },
+        {
           "slug": "interview-structure",
           "site": "formats",
           "title": "访谈结构：问题比机位重要"
@@ -2712,11 +2820,6 @@
           "slug": "spine-interview-5m",
           "site": "main",
           "title": "贯通主干：5 分钟双机访谈"
-        },
-        {
-          "slug": "deep-interview-light",
-          "site": "shoot",
-          "title": "访谈布光：窗光、单灯与混合光"
         }
       ],
       "support_count": 3,
@@ -2727,9 +2830,20 @@
       "format_key": "interview",
       "stage": "素材/交接",
       "cell_id": "F13-S4",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "spine-podcast-video-4days",
+          "site": "main",
+          "title": "贯通主干：播客视频 4 天一期"
+        },
+        {
+          "slug": "case-dialogue-cleanup",
+          "site": "post",
+          "title": "纪录访谈对白清理与字幕交付复盘"
+        }
+      ],
+      "support_count": 2,
+      "status": "supported"
     },
     {
       "format": "访谈",
@@ -2737,6 +2851,11 @@
       "stage": "后期/交付",
       "cell_id": "F13-S5",
       "support": [
+        {
+          "slug": "format-interview-2cam-rule",
+          "site": "formats",
+          "title": "双机访谈怎么不跳轴：2 台机位 + 1 条视线规则"
+        },
         {
           "slug": "interview-template",
           "site": "formats",
@@ -2746,11 +2865,6 @@
           "slug": "case-interview-composite",
           "site": "main",
           "title": "访谈案例：问题链、隐私与双机"
-        },
-        {
-          "slug": "tool-card-interview-kit",
-          "site": "main",
-          "title": "采访双机"
         }
       ],
       "support_count": 3,
@@ -2763,6 +2877,11 @@
       "cell_id": "F13-S6",
       "support": [
         {
+          "slug": "case-dialogue-cleanup",
+          "site": "post",
+          "title": "纪录访谈对白清理与字幕交付复盘"
+        },
+        {
           "slug": "case-doc-roughcut",
           "site": "post",
           "title": "案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步"
@@ -2773,7 +2892,7 @@
           "title": "案例拆解：5 分钟纪录短片只留 1 位受访者的访谈结构"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -2817,14 +2936,14 @@
           "title": "案例拆解：60 分钟直播播客视频化的 3 机位方案"
         },
         {
+          "slug": "format-hybrid-event-2cam",
+          "site": "formats",
+          "title": "活动直播加精剪：2 机位 30 分钟素材怎么分两版交付"
+        },
+        {
           "slug": "live-podcast-template",
           "site": "formats",
           "title": "直播播客模板：一张表拍完"
-        },
-        {
-          "slug": "tool-card-live-kit",
-          "site": "main",
-          "title": "直播推流"
         }
       ],
       "support_count": 3,
@@ -2867,14 +2986,14 @@
           "title": "录像带：电视可以重播"
         },
         {
+          "slug": "format-hybrid-event-2cam",
+          "site": "formats",
+          "title": "活动直播加精剪：2 机位 30 分钟素材怎么分两版交付"
+        },
+        {
           "slug": "live-podcast-breakdown",
           "site": "formats",
           "title": "直播播客拉片：六个段落怎么落地"
-        },
-        {
-          "slug": "template-live-run-sheet",
-          "site": "formats",
-          "title": "直播流程单模板：60 分钟 12 段逐段检查"
         }
       ],
       "support_count": 3,
@@ -2931,19 +3050,19 @@
       "cell_id": "F15-S3",
       "support": [
         {
+          "slug": "context-fact-check-video",
+          "site": "context",
+          "title": "新闻视频事实核对：发布前 4 个时间与来源锚点"
+        },
+        {
           "slug": "news-video",
           "site": "context",
           "title": "新闻视频：现场、二手信源与核实"
         },
         {
-          "slug": "news-breakdown",
+          "slug": "format-news-video-90",
           "site": "formats",
-          "title": "新闻拉片：90 秒怎么把未知留在片里"
-        },
-        {
-          "slug": "news-structure",
-          "site": "formats",
-          "title": "新闻结构：先给现场，再给核实"
+          "title": "新闻短视频 90 秒：1 个事实链的 4 段写法"
         }
       ],
       "support_count": 3,
@@ -2968,9 +3087,14 @@
           "slug": "history-newsreel",
           "site": "context",
           "title": "新闻短片形态演变：从影院新闻片到竖屏快讯"
+        },
+        {
+          "slug": "case-news-explainer-90s",
+          "site": "formats",
+          "title": "90 秒政策新闻解释片复盘"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -2983,9 +3107,19 @@
           "slug": "case-news-verify-video",
           "site": "context",
           "title": "案例拆解：60 秒新闻短片的 3 信源核实流程"
+        },
+        {
+          "slug": "context-fact-check-video",
+          "site": "context",
+          "title": "新闻视频事实核对：发布前 4 个时间与来源锚点"
+        },
+        {
+          "slug": "case-news-explainer-90s",
+          "site": "formats",
+          "title": "90 秒政策新闻解释片复盘"
         }
       ],
-      "support_count": 1,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -2998,9 +3132,14 @@
           "slug": "product-ad-breakdown",
           "site": "formats",
           "title": "产品广告拉片：问题怎么变成证据"
+        },
+        {
+          "slug": "path-ecommerce-ads",
+          "site": "main",
+          "title": "电商广告路径"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -3015,12 +3154,17 @@
           "title": "产品案例：一句卖点与六个镜头"
         },
         {
+          "slug": "path-ecommerce-ads",
+          "site": "main",
+          "title": "电商广告路径"
+        },
+        {
           "slug": "buy-monitor-hdr",
           "site": "tools",
           "title": "购买 HDR 监视器：把五种用途分开验收"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -3040,9 +3184,9 @@
           "title": "产品案例：一句卖点与六个镜头"
         },
         {
-          "slug": "buy-monitor-hdr",
-          "site": "tools",
-          "title": "购买 HDR 监视器：把五种用途分开验收"
+          "slug": "path-ecommerce-ads",
+          "site": "main",
+          "title": "电商广告路径"
         }
       ],
       "support_count": 3,
@@ -3069,14 +3213,14 @@
           "title": "案例拆解：30 秒 MG 产品发布短片的 4 图层节奏"
         },
         {
+          "slug": "format-brand-film-music-mix",
+          "site": "formats",
+          "title": "品牌片配乐选型：30 秒镜头与音乐节拍怎么对齐"
+        },
+        {
           "slug": "product-ad-template",
           "site": "formats",
           "title": "产品广告模板：三秒问题、十秒证明"
-        },
-        {
-          "slug": "spine-product-15s",
-          "site": "main",
-          "title": "贯通主干：15 秒竖版产品广告"
         }
       ],
       "support_count": 3,
@@ -3143,9 +3287,9 @@
           "title": "曝光三角：先把高光保住"
         },
         {
-          "slug": "slider-shot",
-          "site": "tools",
-          "title": "滑轨起停：让运动有头尾"
+          "slug": "shoot-night-street-exposure",
+          "site": "shoot",
+          "title": "夜市实拍：没有补光时高感光度怎么设不糊"
         }
       ],
       "support_count": 3,
@@ -3167,6 +3311,11 @@
       "cell_id": "F17-S5",
       "support": [
         {
+          "slug": "animation-loop-seam-fix",
+          "site": "animation",
+          "title": "循环动画接缝：让首尾 1 帧看不出来的 3 个修正"
+        },
+        {
           "slug": "deep-compositing-2d3d",
           "site": "animation",
           "title": "2D/3D 合成：深度、边缘与运动"
@@ -3175,11 +3324,6 @@
           "slug": "stop-motion-motion-blur",
           "site": "animation",
           "title": "定格运动模糊：拍两遍"
-        },
-        {
-          "slug": "muybridge",
-          "site": "context",
-          "title": "迈布里奇：马跑起来的那一秒"
         }
       ],
       "support_count": 3,
@@ -3192,12 +3336,17 @@
       "cell_id": "F17-S6",
       "support": [
         {
+          "slug": "case-cycling-route-film",
+          "site": "main",
+          "title": "城市骑行路线品牌短片复盘"
+        },
+        {
           "slug": "export-h264",
           "site": "tools",
           "title": "H.264 导出：码率与兼容"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -3260,14 +3409,14 @@
           "title": "混合片型边界：3 分钟口播加纪录段落怎么不散"
         },
         {
+          "slug": "case-news-explainer-90s",
+          "site": "formats",
+          "title": "90 秒政策新闻解释片复盘"
+        },
+        {
           "slug": "talking-head",
           "site": "formats",
           "title": "口播：把60秒做成可验收的单观点视频"
-        },
-        {
-          "slug": "talking-head-template",
-          "site": "formats",
-          "title": "口播模板：一句话、三个例子、一个动作"
         }
       ],
       "support_count": 3,
@@ -3278,9 +3427,20 @@
       "format_key": "talking-head",
       "stage": "发布/复盘",
       "cell_id": "F18-S6",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "context-influencer-disclosure",
+          "site": "context",
+          "title": "品牌合作披露：短视频里 3 种广告标识怎么写"
+        },
+        {
+          "slug": "case-news-explainer-90s",
+          "site": "formats",
+          "title": "90 秒政策新闻解释片复盘"
+        }
+      ],
+      "support_count": 2,
+      "status": "supported"
     },
     {
       "format": "教程",
@@ -3358,12 +3518,17 @@
           "title": "案例拆解：5 集×3 分钟教程系列的结构与交付"
         },
         {
+          "slug": "format-tutorial-3step",
+          "site": "formats",
+          "title": "教程片 3 步法：把“会做”拍成“跟着能做成”"
+        },
+        {
           "slug": "nle-compare",
           "site": "tools",
           "title": "剪辑软件怎么选：项目先定"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -3433,12 +3598,17 @@
       "cell_id": "F20-S3",
       "support": [
         {
+          "slug": "format-vlog-food-shotlist",
+          "site": "formats",
+          "title": "美食 Vlog 镜头表：1 道菜 8 个必拍镜头怎么排"
+        },
+        {
           "slug": "template-vlog-shot-list",
           "site": "formats",
           "title": "Vlog 拍摄清单模板：1 天 8 镜随手拍"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -3457,6 +3627,11 @@
       "cell_id": "F20-S5",
       "support": [
         {
+          "slug": "format-vlog-story-turn",
+          "site": "formats",
+          "title": "Vlog 转折设计：3 分钟日常里放 1 个真实变化"
+        },
+        {
           "slug": "vlog-template",
           "site": "formats",
           "title": "Vlog 模板：出发、遇到、改变"
@@ -3467,7 +3642,7 @@
           "title": "旅拍 Vlog 案例：只拍一个发现"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -3521,12 +3696,22 @@
       "cell_id": "F21-S3",
       "support": [
         {
+          "slug": "format-wedding-ceremony-3cam",
+          "site": "formats",
+          "title": "婚礼仪式 3 机位：10 分钟流程不丢关键瞬间"
+        },
+        {
           "slug": "case-wedding",
           "site": "main",
           "title": "婚礼案例：誓言不能补拍"
+        },
+        {
+          "slug": "path-wedding-team",
+          "site": "main",
+          "title": "婚礼影像团队"
         }
       ],
-      "support_count": 1,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -3534,9 +3719,15 @@
       "format_key": "wedding",
       "stage": "素材/交接",
       "cell_id": "F21-S4",
-      "support": [],
-      "support_count": 0,
-      "status": "gap"
+      "support": [
+        {
+          "slug": "spine-wedding-highlight-5days",
+          "site": "main",
+          "title": "贯通主干：婚礼 5 天快剪交付"
+        }
+      ],
+      "support_count": 1,
+      "status": "supported"
     },
     {
       "format": "婚礼片",
@@ -3553,9 +3744,14 @@
           "slug": "wedding-template",
           "site": "formats",
           "title": "婚礼模板：开场、仪式、祝福"
+        },
+        {
+          "slug": "path-wedding-team",
+          "site": "main",
+          "title": "婚礼影像团队"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -3577,9 +3773,14 @@
           "slug": "product-ad-breakdown",
           "site": "formats",
           "title": "产品广告拉片：问题怎么变成证据"
+        },
+        {
+          "slug": "path-ecommerce-ads",
+          "site": "main",
+          "title": "电商广告路径"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -3594,12 +3795,17 @@
           "title": "产品案例：一句卖点与六个镜头"
         },
         {
+          "slug": "path-ecommerce-ads",
+          "site": "main",
+          "title": "电商广告路径"
+        },
+        {
           "slug": "buy-monitor-hdr",
           "site": "tools",
           "title": "购买 HDR 监视器：把五种用途分开验收"
         }
       ],
-      "support_count": 2,
+      "support_count": 3,
       "status": "supported"
     },
     {
@@ -3619,9 +3825,9 @@
           "title": "产品案例：一句卖点与六个镜头"
         },
         {
-          "slug": "board-review",
-          "site": "story",
-          "title": "分镜评审：让摄影和剪辑先挑错"
+          "slug": "path-ecommerce-ads",
+          "site": "main",
+          "title": "电商广告路径"
         }
       ],
       "support_count": 3,
@@ -3648,14 +3854,14 @@
           "title": "案例拆解：30 秒 MG 产品发布短片的 4 图层节奏"
         },
         {
+          "slug": "format-brand-film-music-mix",
+          "site": "formats",
+          "title": "品牌片配乐选型：30 秒镜头与音乐节拍怎么对齐"
+        },
+        {
           "slug": "product-ad-template",
           "site": "formats",
           "title": "产品广告模板：三秒问题、十秒证明"
-        },
-        {
-          "slug": "spine-product-15s",
-          "site": "main",
-          "title": "贯通主干：15 秒竖版产品广告"
         }
       ],
       "support_count": 3,
@@ -3696,9 +3902,14 @@
           "slug": "deep-course-video",
           "site": "formats",
           "title": "课程视频：让观众学会，而不是看完"
+        },
+        {
+          "slug": "format-course-lesson-6min",
+          "site": "formats",
+          "title": "课程切片：6 分钟 1 节课的 4 段结构"
         }
       ],
-      "support_count": 1,
+      "support_count": 2,
       "status": "supported"
     },
     {
@@ -3882,14 +4093,14 @@
           "title": "新闻短片形态演变：从影院新闻片到竖屏快讯"
         },
         {
-          "slug": "case-short-drama-composite",
-          "site": "main",
-          "title": "短剧案例：三天的钩子与代价"
+          "slug": "case-vertical-travel-series",
+          "site": "formats",
+          "title": "竖屏城市漫游系列 12 集复盘"
         },
         {
-          "slug": "case-vertical-drama-post",
-          "site": "post",
-          "title": "案例拆解：2 分钟竖屏短剧的后期交付包"
+          "slug": "format-vertical-cliffhanger",
+          "site": "formats",
+          "title": "竖屏短剧卡点：每集 90 秒里 3 个必须出现的钩子"
         }
       ],
       "support_count": 3,
@@ -3902,6 +4113,11 @@
       "cell_id": "F25-S6",
       "support": [
         {
+          "slug": "case-vertical-travel-series",
+          "site": "formats",
+          "title": "竖屏城市漫游系列 12 集复盘"
+        },
+        {
           "slug": "case-vertical-series-composite",
           "site": "main",
           "title": "竖屏系列案例：同一场景拍十二集"
@@ -3910,11 +4126,6 @@
           "slug": "case-vertical-drama-post",
           "site": "post",
           "title": "案例拆解：2 分钟竖屏短剧的后期交付包"
-        },
-        {
-          "slug": "case-short-drama-pilot",
-          "site": "story",
-          "title": "案例拆解：2 分钟竖屏短剧首集的 3 次钩子"
         }
       ],
       "support_count": 3,
@@ -3925,7 +4136,7 @@
     "role_cells_total": 48,
     "role_cells_supported": 48,
     "format_cells_total": 150,
-    "format_cells_supported": 90,
+    "format_cells_supported": 96,
     "candidates_total": 40,
     "candidates_build": 40,
     "candidates_skip": 0
@@ -4668,5 +4879,6 @@
       "review_note": "由现有主支撑页覆盖；编辑复核后不再新建，列为该页后续复测引用点。"
     }
   ],
-  "review_note": "2026-12-16 编辑复核：40 个候选主题均已在现有 573 对内容中找到主支撑页，全部按“并入/引用现有页”处理，不再新增页面；需求证据仍为假设，未做真人研究。"
+  "review_note": "2026-12-16 编辑复核：40 个候选主题均已在现有 573 对内容中找到主支撑页，全部按“并入/引用现有页”处理，不再新增页面；需求证据仍为假设，未做真人研究。",
+  "counts_refreshed_at": "2026-12-17"
 }

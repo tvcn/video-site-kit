@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T03:35:59.594Z",
+  "checked_at": "2026-12-17T04:35:15.324Z",
   "out_dir": "out",
   "budget": {
     "schema_version": 1,
@@ -24,7 +24,7 @@
         "rel": "tools/index.html",
         "ext": ".html",
         "bytes": 50844,
-        "gzip": 18575
+        "gzip": 18576
       },
       {
         "rel": "main/en/glossary/post/index.html",
@@ -36,7 +36,7 @@
         "rel": "tools/articles/index.html",
         "ext": ".html",
         "bytes": 49276,
-        "gzip": 17895
+        "gzip": 17896
       },
       {
         "rel": "ai/drama/storyboard/index.html",
@@ -48,14 +48,14 @@
         "rel": "tools/en/index.html",
         "ext": ".html",
         "bytes": 48827,
-        "gzip": 14793
+        "gzip": 14792
       }
     ]
   },
   "css": {
     "ai": {
-      "bytes": 72999,
-      "gzip": 16435,
+      "bytes": 74628,
+      "gzip": 16686,
       "files": [
         "ai/assets/ai6.css",
         "ai/assets/app-shell.css",
@@ -65,8 +65,8 @@
       ]
     },
     "animation": {
-      "bytes": 50723,
-      "gzip": 10675,
+      "bytes": 51890,
+      "gzip": 10870,
       "files": [
         "animation/assets/article.css",
         "animation/assets/reading.css",
@@ -74,8 +74,8 @@
       ]
     },
     "context": {
-      "bytes": 50723,
-      "gzip": 10675,
+      "bytes": 51890,
+      "gzip": 10870,
       "files": [
         "context/assets/article.css",
         "context/assets/reading.css",
@@ -83,8 +83,8 @@
       ]
     },
     "formats": {
-      "bytes": 50761,
-      "gzip": 10690,
+      "bytes": 51928,
+      "gzip": 10883,
       "files": [
         "formats/assets/article.css",
         "formats/assets/reading.css",
@@ -92,8 +92,8 @@
       ]
     },
     "main": {
-      "bytes": 62186,
-      "gzip": 13474,
+      "bytes": 63353,
+      "gzip": 13669,
       "files": [
         "main/assets/app-shell.css",
         "main/assets/article.css",
@@ -102,8 +102,8 @@
       ]
     },
     "post": {
-      "bytes": 50482,
-      "gzip": 10607,
+      "bytes": 51675,
+      "gzip": 10809,
       "files": [
         "post/assets/article.css",
         "post/assets/reading.css",
@@ -111,8 +111,8 @@
       ]
     },
     "shoot": {
-      "bytes": 50735,
-      "gzip": 10688,
+      "bytes": 51902,
+      "gzip": 10881,
       "files": [
         "shoot/assets/article.css",
         "shoot/assets/reading.css",
@@ -120,8 +120,8 @@
       ]
     },
     "story": {
-      "bytes": 51058,
-      "gzip": 10712,
+      "bytes": 52225,
+      "gzip": 10912,
       "files": [
         "story/assets/article.css",
         "story/assets/reading.css",
@@ -129,8 +129,8 @@
       ]
     },
     "tools": {
-      "bytes": 51086,
-      "gzip": 10726,
+      "bytes": 52279,
+      "gzip": 10931,
       "files": [
         "tools/assets/article.css",
         "tools/assets/reading.css",
@@ -140,7 +140,7 @@
   },
   "js": {
     "count": 35,
-    "max_bytes": 9698
+    "max_bytes": 10105
   },
   "images": {
     "count": 2222,
@@ -221,8 +221,8 @@
     "deferred_chunks": [
       {
         "rel": "main/app/tvcn-ui-v2-core.js",
-        "bytes": 163723,
-        "gzip": 46726
+        "bytes": 170127,
+        "gzip": 48633
       },
       {
         "rel": "main/app/tvcn-ui-v2-data-lite.js",
@@ -236,11 +236,11 @@
       }
     ],
     "first_route": {
-      "gzip": 269698,
+      "gzip": 271605,
       "max_gzip_bytes": 614400
     },
     "total_catalog": {
-      "gzip": 576461,
+      "gzip": 578368,
       "max_gzip_bytes": 921600
     }
   },
