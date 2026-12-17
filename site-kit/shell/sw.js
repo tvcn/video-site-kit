@@ -29,11 +29,17 @@ self.addEventListener("fetch", (event) => {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(request, copy));
+          if (response && response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => {});
+          }
           return response;
         })
-        .catch(() => caches.match(request).then((cached) => cached || caches.match("./offline.html") || caches.match("./app/index.html")))
+        .catch(async () => {
+          const offline = new URL("offline.html", self.registration.scope).href;
+          const cached = (await caches.match(request, { ignoreSearch: true })) || (await caches.match(offline)) || (await caches.match(new URL("app/index.html", self.registration.scope).href));
+          return cached || new Response("Offline", { status: 503, headers: { "content-type": "text/plain; charset=utf-8" } });
+        })
     );
     return;
   }
@@ -44,7 +50,7 @@ self.addEventListener("fetch", (event) => {
       return fetch(request).then((response) => {
         if (response.ok && response.type === "basic") {
           const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(request, copy));
+          caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => {});
         }
         return response;
       });

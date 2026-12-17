@@ -13,8 +13,8 @@
     "lint": "eslint generator/lib generator/audits/perf-budget.mjs generator/tests generator/build-site.mjs",
     "test": "node --test --experimental-test-coverage --test-coverage-include=generator/lib/**/*.mjs --test-coverage-lines=70 --test-coverage-functions=70 generator/tests/",
     "test:plain": "node --test generator/tests/",
-    "golden": "node generator/audits/golden-html.mjs",
-    "golden:update": "node generator/audits/golden-html.mjs --update",
+    "golden": "node generator/audits/golden-html.mjs && node generator/audits/golden-app.mjs",
+    "golden:update": "node generator/audits/golden-html.mjs --update && node generator/audits/golden-app.mjs --update",
     "audit:axe": "node generator/audits/axe-browser-audit.mjs",
     "audit:lighthouse": "node generator/audits/lighthouse-audit.mjs",
     "audit:overflow": "node generator/audits/visual-overflow-audit.mjs",
@@ -23,7 +23,11 @@
     "audit:media": "python generator/audits/media-audit.py --rendered",
     "audit:editorial": "python generator/audits/editorial-grade-audit.py --self-test",
     "check": "npm run typecheck && npm run lint && npm test && node generator/audits/run-gates.mjs && npm run golden",
-    "audit:links": "python generator/audits/external-link-audit.py"
+    "audit:links": "python generator/audits/external-link-audit.py",
+    "audit:images": "node generator/audits/image-budget.mjs",
+    "audit:review": "node generator/audits/editorial-ai-review.mjs",
+    "audit:walkthrough": "node generator/audits/ai-task-walkthrough.mjs",
+    "audit:counts": "node generator/audits/count-consistency.mjs"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

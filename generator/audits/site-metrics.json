@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-12-17",
+  "sites": 9,
+  "content_sites": 8,
+  "pairs": 670,
+  "documents": 1340,
+  "deep_pairs": 450,
+  "non_deep_pairs": 220,
+  "site_pairs": {
+    "main": 104,
+    "story": 65,
+    "shoot": 63,
+    "post": 72,
+    "animation": 63,
+    "formats": 86,
+    "tools": 146,
+    "context": 71
+  },
+  "non_deep_by_site": {
+    "main": 34,
+    "story": 19,
+    "shoot": 11,
+    "post": 23,
+    "animation": 17,
+    "formats": 47,
+    "tools": 46,
+    "context": 23
+  },
+  "types": {
+    "path": 20,
+    "article": 443,
+    "template": 48,
+    "tool": 70,
+    "case": 30,
+    "playbook": 9,
+    "history": 21,
+    "literacy": 19,
+    "calculator": 10
+  },
+  "paths": 20,
+  "paths_main": 14,
+  "paths_sub": 6,
+  "cases": 30,
+  "calculators": 10,
+  "playbooks": 9,
+  "glossary": 220,
+  "ai_pages_zh": 28,
+  "ai_pages_en": 21,
+  "ai_pages": 49,
+  "search_entries": 719,
+  "media": {
+    "total": 2030,
+    "diagrams": 1367,
+    "photos": 651,
+    "ai_illustrations": 12
+  },
+  "sitemaps": {
+    "main": 332,
+    "story": 136,
+    "shoot": 132,
+    "post": 150,
+    "ai": 55,
+    "animation": 132,
+    "formats": 178,
+    "tools": 298,
+    "context": 148
+  },
+  "sitemap_total": 1561
+}

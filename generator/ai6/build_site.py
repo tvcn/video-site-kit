@@ -222,7 +222,7 @@ def main():
 
     # Search pages + indexes
     for lang, path, entries, idx_rel in (
-        ("zh", "/search/", zh_entries + [search_entry("首页", "/", "开始", "首页", "五个入口、三条路线、29 中文页 + 14 英文页", "首页 28 页 五个入口")], "search-index.json"),
+        ("zh", "/search/", zh_entries + [search_entry("首页", "/", "开始", "首页", "五个入口、三条路线、28 中文页 + 21 英文页", "首页 28 页 五个入口")], "search-index.json"),
         ("en", "/en/search/", en_entries + [search_entry("Home", "/en/", "Start", "Home", "Five entries, three routes, fourteen English pages", "home five entries three routes")], "en/search-index.json"),
     ):
         target = out_path(site_root, path)
@@ -234,7 +234,7 @@ def main():
         idx_target.parent.mkdir(parents=True, exist_ok=True)
         idx_target.write_text(json.dumps(entries, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    # sitemap: 31 zh (incl home + about/articles) + 16 en = 47
+    # sitemap entries are generated from the real page list
     all_entries = [
         search_entry("首页", "/", "开始", "首页", "", ""),
         search_entry("关于与编辑标准", "/about/", "关于", "website", "编辑标准与 AI 使用边界", ""),

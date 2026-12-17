@@ -1,7 +1,15 @@
 # TVCN 后续 AI 交接文档
 
-- 最后更新：2026-12-16（V2 全站最佳化计划本地工程阶段；详见 `docs/全站最佳化改进计划-2026-12-16.md` 第 7 节状态表与 `docs/质量看板.md`）
+- 最后更新：2026-12-17（V4 本地收口：工程/交互/门禁/测试/文档完成；Phase 2 内容与图片扩量待续；未发布）
 - 交接对象：下一支接手 TVCN 的 AI / 工程 / 内容团队
+
+## 2026-12-17 先读这一段（V4 本地收口版）
+
+- 权威报告：`docs/V4完成报告与交接-2026-12-17.md`（含 KPI 实测/目标对照与未完成清单），计划为 `docs/全站全量审计与V4改进计划-2026-12-17.md`。
+- 已落地：口径统一（`generator/audits/site-metrics.json`、`count-consistency`、`docs-consistency` 27 项）；app 目录 719 条 / 20 路径、统一搜索 719（zh 698 / en 691，含 AI 28/21）、零结果恢复 9 链接 + 5 chips；PWA 共享壳注册 `/sw.js`、离线回退实测；AI 站并入统一壳/feed/搜索（49 页，0 坏锚点）；AI 编辑复核 100 对（AI 复核，非真人，均分 24）与 AI 任务走查 10/10（AI 浏览器模拟）；`image-budget` + `optimize-images.py`（仅优化 out，禁止改源 assets，源图哈希须匹配 registry）。
+- 构建（build7）：EXIT=0，**12,862 文件 / 218.6 MB / 350.7 s**，digest `ebad659373581cf86eb397376261398114c3ad863a7c076302afb208c152f1b7`；17 门禁 **16 pass / 1 warn / 0 fail**（warn: external-link-health）；`npm test` **136/136**；typecheck/lint 0 error；golden **40 静态 HTML + 5 app 截图**通过；`npm run audit:app` ok（20 路由双视口、axe 0、离线实测）；`/app/` Lighthouse 99/100/100/69，LCP 2.03 s、CLS 0.001、TTI 4.68 s、720 KiB（`generator/audits/app-lighthouse.json`）。
+- **尚未完成（不要宣称已完成）**：Phase 2 深读 450→≥600、案例 30→≥50、计算器 10→≥16、playbook 9→≥15、AI 49→≥70、真实照片 651→≥1,000、无照片文章 166→≤50、≥2 图文章 96→≥250、9 站首页主视觉 0→9、无快照来源 28→≤10；工程余量：TTI 4.68 s（目标 ≤3.5）、首路由 720 KiB（目标 ≤600 gzip）、产物 218.6 MB（目标 ≤160）、构建 350.7 s（目标 ≤60）、`build-site.mjs` 730 行 / `lib/render.mjs` 511 行拆分、branch 覆盖率未复核。
+- 发布状态：**V4 未 commit、未 push、未发布、未线上复验**。待 Phase 2 收口或用户明确同意先发 V4 工程版后，按 `docs/发布与回滚手册.md` 与 `docs/V4完成报告与交接-2026-12-17.md` 第 4.3 节执行（token 文件绝对不输出）。
 
 ## 2026-12-16 先读这一段（V3 本地收口版）
 

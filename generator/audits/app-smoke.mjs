@@ -1,5 +1,5 @@
-// Browser smoke test for the split /app/ interactive shell: verifies the boot
-// entry stays tiny, deferred chunks load, and key routes render without errors.
+// V4-31/37: browser smoke for the /app/ shell — 20 routes × 2 viewports,
+// catalog-backed search (719), zero-result recovery, path/article routes, axe and offline check.
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
@@ -9,8 +9,8 @@ import puppeteer from 'puppeteer-core';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const dir = path.join(root, 'out/main');
 const reportPath = path.join(root, 'generator/audits/app-smoke.json');
-const chrome = ['C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'].find((p) => fs.existsSync(p));
-const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp' };
+const chrome = [process.env.CHROME_PATH, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', '/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium', '/usr/bin/chromium-browser'].find((p) => p && fs.existsSync(p));
+const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2' };
 function serve() {
   return new Promise((resolve) => {
     const server = http.createServer((req, res) => {
@@ -24,31 +24,125 @@ function serve() {
     server.listen(0, '127.0.0.1', () => resolve(server));
   });
 }
+const routes = [
+  ['home', ''], ['match', '?r=match'], ['paths', '?r=paths'], ['methods', '?r=methods'],
+  ['articles', '?r=articles'], ['search', '?r=search'], ['sites', '?r=sites'], ['site/story', '?r=site/story'],
+  ['tools', '?r=tools'], ['formats', '?r=formats'], ['format/talking-head', '?r=format/talking-head'],
+  ['cases', '?r=cases'], ['case/vertical-talk', '?r=case/vertical-talk'], ['howtos', '?r=howtos'],
+  ['progress', '?r=progress'], ['glossary', '?r=glossary'], ['templates', '?r=templates'],
+  ['structures', '?r=structures'], ['trust', '?r=trust'], ['about', '?r=about']
+];
+const viewports = [{ name: 'desktop', width: 1280, height: 900 }, { name: 'mobile', width: 390, height: 844, isMobile: true, hasTouch: true, deviceScaleFactor: 2 }];
 const server = await serve();
 const base = `http://127.0.0.1:${server.address().port}`;
 const browser = await puppeteer.launch({ executablePath: chrome, headless: 'new', args: ['--no-sandbox', '--disable-gpu'] });
 const errors = [];
-const page = await browser.newPage();
-page.on('pageerror', (e) => errors.push(String(e.message || e)));
-page.on('console', (msg) => { if (msg.type() === 'error') errors.push(msg.text()); });
-await page.goto(`${base}/app/`, { waitUntil: 'domcontentloaded', timeout: 30000 });
-await page.waitForSelector('#main .home-view, #main .hero', { timeout: 30000 });
-const home = await page.evaluate(() => ({
-  title: document.title,
-  h1: document.querySelector('#main h1')?.textContent || '',
-  stat: document.querySelector('#main .stats')?.textContent.replace(/\s+/g, ' ').trim() || '',
-  chunks: [...document.querySelectorAll('script[src]')].map((s) => s.getAttribute('src'))
-}));
-await page.goto(`${base}/app/?r=search`, { waitUntil: 'domcontentloaded', timeout: 30000 });
-await page.waitForFunction(() => document.querySelector('#main h1') && /搜索/.test(document.querySelector('#main h1').textContent), { timeout: 30000 });
-const search = await page.evaluate(() => ({ h1: document.querySelector('#main h1')?.textContent || '', hasInput: !!document.querySelector('#main input[type="search"]') }));
-await page.goto(`${base}/app/?r=path/first-film`, { waitUntil: 'domcontentloaded', timeout: 30000 });
-await page.waitForSelector('#main .path-hero', { timeout: 30000 });
-const pathTitle = await page.evaluate(() => document.querySelector('#main .path-hero h1')?.textContent || '');
-await browser.close();
-await new Promise((r) => server.close(r));
-const ok = errors.length === 0 && home.h1.length > 0 && search.hasInput && pathTitle.length > 0;
-const report = { checked_at: new Date().toISOString(), ok, errors, home, search, path_title: pathTitle, entry_js_bytes: fs.statSync(path.join(dir, 'app/tvcn-ui-v2.js')).length };
+const routeResults = [];
+let homeSnapshot = {};
+let searchSnapshot = {};
+let axes = [];
+try {
+  for (const vp of viewports) {
+    const page = await browser.newPage();
+    await page.setViewport(vp);
+    page.on('pageerror', (e) => errors.push(`${vp.name}: ${e.message || e}`));
+    page.on('console', (msg) => { if (msg.type() === 'error') errors.push(`${vp.name} console: ${msg.text()}`); });
+    for (const [name, q] of routes) {
+      await page.goto(`${base}/app/${q}`, { waitUntil: 'domcontentloaded', timeout: 30000 });
+      try {
+        await page.waitForFunction(() => {
+          const main = document.querySelector('#main');
+          return document.documentElement.dataset.tvcnReady === '1' && main && (main.querySelector('h1') || main.querySelector('.not-found'));
+        }, { timeout: 12000 });
+      } catch (e) {
+        errors.push(`${vp.name}/${name}: ready timeout`);
+      }
+      const info = await page.evaluate(() => ({
+        h1: (document.querySelector('#main h1')?.textContent || '').replace(/\s+/g, ' ').trim(),
+        notFound: !!document.querySelector('#main .not-found, #main .notfound'),
+        docTitle: document.title,
+        overflow: document.documentElement.scrollWidth > window.innerWidth + 2
+      }));
+      routeResults.push({ viewport: vp.name, route: name, ...info });
+      if (!vp.isMobile && name === 'home') homeSnapshot = { ...info, stat: await page.evaluate(() => document.querySelector('#main .stats')?.textContent.replace(/\s+/g, ' ').trim() || '') };
+      if (!vp.isMobile && name === 'search') {
+        searchSnapshot = await page.evaluate(() => ({
+          catalogArts: window.__TVCN_CATALOG__?.articles?.length || 0,
+          catalogPaths: window.__TVCN_CATALOG__?.paths?.length || 0,
+          hasInput: !!document.querySelector('#main input[type="search"]')
+        }));
+        await page.type('#searchInput', '景别');
+        await page.waitForFunction(() => document.querySelectorAll('#searchResults .search-result').length > 0, { timeout: 10000 });
+        searchSnapshot.hits = await page.evaluate(() => document.querySelectorAll('#searchResults .search-result').length);
+        await page.evaluate(() => { const el = document.querySelector('#searchInput'); el.value = 'zzzz-no-such-query-98765'; el.dispatchEvent(new Event('input', { bubbles: true })); });
+        await page.waitForSelector('#searchResults .search-recovery', { timeout: 10000 });
+        searchSnapshot.recoveryLinks = await page.evaluate(() => document.querySelectorAll('#searchResults .search-recovery a').length);
+        searchSnapshot.recoveryChips = await page.evaluate(() => document.querySelectorAll('#searchResults .search-recovery .chips .chip, #searchResults .empty .chips .chip').length);
+      }
+      if (!vp.isMobile && (name === 'home' || name === 'search' || name === 'tools')) {
+        try {
+          const axePkg = (await import('axe-core')).default || await import('axe-core');
+          await page.evaluate(axePkg.source);
+          const res = await page.evaluate(async () => await window.axe.run(document, { runOnly: ['wcag2a', 'wcag2aa'] }));
+          axes.push({ route: name, violations: res.violations.length, ids: res.violations.map((v) => v.id).slice(0, 6) });
+        } catch (e) { axes.push({ route: name, error: String(e) }); }
+      }
+    }
+    if (vp.isMobile) {
+      // Direct article route should redirect once to the canonical static article.
+      await page.goto(`${base}/app/?r=article/path-career`, { waitUntil: 'domcontentloaded', timeout: 30000 });
+      await page.waitForFunction(() => location.pathname.includes('/article/path-career/'), { timeout: 15000 }).catch(() => {});
+      searchSnapshot.articleRedirect = await page.evaluate(() => ({ pathname: location.pathname, h1: (document.querySelector('h1')?.textContent || '').trim() }));
+    }
+    await page.close();
+  }
+  // Offline shell check (main site): register SW, activate, go offline and reload.
+  const offlinePage = await browser.newPage();
+  await offlinePage.goto(`${base}/app/`, { waitUntil: 'load', timeout: 30000 });
+  const sw = await offlinePage.evaluate(async () => {
+    if (!('serviceWorker' in navigator)) return { supported: false };
+    const reg = await Promise.race([navigator.serviceWorker.ready, new Promise((r) => setTimeout(() => r(null), 12000))]);
+    await new Promise((r) => setTimeout(r, 800));
+    return { supported: true, ready: !!reg, active: !!reg?.active, controlled: !!navigator.serviceWorker.controller };
+  });
+  await offlinePage.reload({ waitUntil: 'load', timeout: 30000 });
+  sw.controlledAfterReload = await offlinePage.evaluate(() => !!navigator.serviceWorker.controller);
+  sw.cacheNames = await offlinePage.evaluate(async () => await caches.keys());
+  await new Promise((r) => server.close(r));
+  await offlinePage.setOfflineMode(true);
+  let offlineTitle = '';
+  try {
+    await offlinePage.goto(`${base}/app/offline-probe/`, { waitUntil: 'domcontentloaded', timeout: 20000 });
+    offlineTitle = await offlinePage.title();
+    sw.offlineBodyText = (await offlinePage.evaluate(() => document.body?.innerText || '')).replace(/\s+/g, ' ').trim().slice(0, 120);
+  } catch (e) { sw.error = String(e.message || e); }
+  sw.offlineTitle = offlineTitle;
+  try {
+    await offlinePage.goto(`${base}/app/`, { waitUntil: 'domcontentloaded', timeout: 20000 });
+    sw.offlineAppTitle = await offlinePage.title();
+  } catch (e) { sw.appError = String(e.message || e); }
+  await offlinePage.setOfflineMode(false);
+  await offlinePage.close();
+  var swResult = sw;
+} finally {
+  await browser.close();
+  if (server.listening) await new Promise((r) => server.close(r));
+}
+const badRoutes = routeResults.filter((r) => !r.h1 || r.notFound || r.overflow);
+const ok = errors.length === 0 && badRoutes.length === 0
+  && homeSnapshot.h1.length > 0 && /670/.test(homeSnapshot.stat || '')
+  && searchSnapshot.hasInput && searchSnapshot.catalogArts === 719 && searchSnapshot.catalogPaths === 20
+  && searchSnapshot.hits > 0 && searchSnapshot.recoveryLinks >= 6 && searchSnapshot.recoveryChips >= 5
+  && searchSnapshot.articleRedirect?.pathname?.includes('/article/path-career/')
+  && axes.every((a) => !a.error && a.violations === 0)
+  && swResult?.active && swResult?.controlledAfterReload && /TVCN|离线|Offline/i.test(swResult?.offlineTitle || '');
+const report = {
+  checked_at: new Date().toISOString(), ok, errors,
+  routes_tested: routeResults.length,
+  bad_routes: badRoutes,
+  home: homeSnapshot, search: searchSnapshot, axe: axes, pwa: swResult,
+  entry_js_bytes: fs.statSync(path.join(dir, 'app/tvcn-ui-v2.js')).length
+};
 fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + '\n', 'utf8');
-console.log(JSON.stringify(report, null, 2));
+console.log(JSON.stringify({ ok, errors: errors.slice(0, 5), routes: routeResults.length, badRoutes: badRoutes.slice(0, 5), home: homeSnapshot, search: searchSnapshot, axe: axes, pwa: swResult }, null, 2));
 if (!ok) process.exit(1);

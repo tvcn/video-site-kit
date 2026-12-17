@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-17T00:44:34.199Z",
+  "limit_bytes": 204800,
+  "ok": true,
+  "big_images_count": 0,
+  "big_images_bytes": 0,
+  "referenced_big_count": 0,
+  "big_images_top": [],
+  "markup": {
+    "img_total": 3691,
+    "missing_width_height": 0,
+    "missing_loading": 0,
+    "missing_decoding": 0,
+    "missing_alt": 0
+  },
+  "missing_markup_samples": []
+}

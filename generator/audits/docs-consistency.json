@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-12-16T16:34:14.641Z",
+  "audited_at": "2026-12-17T01:19:33.581Z",
   "expected": {
     "pairs": 670,
     "documents": 1340,
@@ -25,6 +25,16 @@
       "name": "readme-no-stale-462",
       "ok": true,
       "detail": "README contains stale \"462 篇\""
+    },
+    {
+      "name": "readme-sitemap-total",
+      "ok": true,
+      "detail": "README should state sitemap total 1561"
+    },
+    {
+      "name": "readme-no-stale-1686",
+      "ok": true,
+      "detail": "README still mentions stale sitemap 1,686"
     },
     {
       "name": "shell-no-stale-462",
@@ -129,13 +139,10 @@
     {
       "name": "build-manifest-files",
       "ok": true,
-      "detail": "build-manifest files=12845, out/ has 12845"
+      "detail": "build-manifest files=12862, out/ has 12862"
     }
   ],
   "errors": [],
-  "warnings": [
-    "out/ai/feed.xml missing (AI site has its own pipeline)",
-    "out/ai/en/feed.xml missing (AI site has its own pipeline)"
-  ],
+  "warnings": [],
   "ok": true
 }

@@ -71,6 +71,9 @@ const aiOut = path.join(root, 'out', 'ai');
 fs.rmSync(aiOut, { recursive: true, force: true });
 fs.cpSync(path.join(root, 'generator/ai6/site'), aiOut, { recursive: true });
 pyStep('ai6-qa', 'generator/ai6/qa_site.py', ['--site', path.join(root, 'out/ai')]);
+nodeStep('postprocess-ai', 'generator/scripts/postprocess-ai.mjs');
+// V4-33: image weight budget + img width/height/loading/decoding backfill.
+pyStep('optimize-images', 'generator/scripts/optimize-images.py');
 
 // W2-5: drop selectors absent from every rendered page, then run gates as usual.
 nodeStep('purge-css', 'generator/audits/purge-css.mjs');
@@ -96,6 +99,9 @@ nodeStep('perf-budget', 'generator/audits/perf-budget.mjs', ['--warn-only']);
 // W1-5/W7-2/W7-1: manifest, dashboard, docs consistency, unified gates.
 const duration = (Date.now() - START) / 1000;
 writeSteps();
+nodeStep('build-app-catalog', 'generator/scripts/build-app-catalog.mjs');
+nodeStep('build-metrics', 'generator/scripts/build-metrics.mjs');
+nodeStep('count-consistency', 'generator/audits/count-consistency.mjs');
 nodeStep('build-manifest', 'generator/audits/build-manifest.mjs', [`--duration=${duration.toFixed(1)}`]);
 nodeStep('summary-initial', 'generator/audits/summary.mjs');
 nodeStep('docs-consistency', 'generator/audits/docs-consistency.mjs');

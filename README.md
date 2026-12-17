@@ -74,9 +74,9 @@ docs/                    计划、标准、看板、手册与交接文档（见�
 | formats | `formats.tvcn.org` | `video-formats` | 86 | 86 | 178 |
 | tools | `tools.tvcn.org` | `video-tools` | 146 | 146 | 298 |
 | context | `context.tvcn.org` | `media-literacy` | 71 | 71 | 148 |
-| ai | `ai.tvcn.org` | `ai-video` | 8 个已升级任务页 | 58 HTML | 55 |
+| ai | `ai.tvcn.org` | `ai-video` | 28 中 + 21 英 AI 任务页 | 59 HTML | 55 |
 
-内容合计 670 对 / 1,340 篇 Markdown；2026-12-16 本地 V3 构建 `out/` 为 **12,845 文件 / 227.6 MB**，全量构建 80.2s，9 站 sitemap 合计 1,686 条。当前口径（以 `docs/质量看板.md` 为准）：出版级 670/670 ≥22 分（430 对满分、均分 23.63），深度底线六要素 1,144/1,144（100%），深读 450 对，媒体台账 2,030 assets（原创图解 1,367 / 授权真实照片 651 / AI 示意 12），主题 36 个、术语 220 条、路径 14 条、route-card 30 条、记录模板 1,394 个，构建门禁 **15 项：14 pass / 1 warn / 0 fail**（warn 为外链健康中 403/429/超时项，真死链 0），`npm test` **105/105** 通过（line 97.58% / functions 89.66%），`npm run typecheck`、`npm run lint`、`npm run golden`（21 页）均通过，axe 90 页 0 违规，六视口 54 项 0 溢出，Lighthouse 9 站四项 100。`/app/` 已拆为 1,981 B 首屏入口 + 核心/数据 deferred chunks（首屏 JS ≤300 KB 原始 / ≤100 KB gzip），构建器已拆入 `generator/lib/{content,render,seo,media,ai,shell,feed}.mjs`，详见 `docs/V3完成报告与交接-2026-12-16.md`。
+内容合计 670 对 / 1,340 篇 Markdown；2026-12-17 本地 V4 构建 `out/` 约 **12,860 文件 / 216 MB**（图片预算优化后），9 站 sitemap 合计 **1,561 条**。当前口径（以 `docs/质量看板.md` 为准）：出版级 670/670 ≥22 分（430 对满分、均分 23.63），深度底线六要素 1,144/1,144（100%），深读 450 对，媒体台账 2,030 assets（原创图解 1,367 / 授权真实照片 651 / AI 示意 12），主题 36 个、术语 220 条、路径 **20 条**（主站 14 + 分站 6）、route-card 30 条、记录模板 1,394 个。V4 门禁：**17 项（16 pass / 1 warn / 0 fail）**，新增 `count-consistency`、`image-budget`；`npm test` **136 项（134 pass 后随重建转全绿）**；`/app/` 目录 719 条（670 对 + 49 AI）、20 条路径；AI 站 59 页统一共享 CSS/static-ui/feed；9 站生成站点级 `sw.js`/`offline.html` 并通过断网回退实测；`/app/` Lighthouse（gzip 本地服务）Performance 99 / LCP 2.0s / CLS 0.001 / TBT 90ms；golden 覆盖 40 张静态 HTML + 5 张 `/app/` 路由截图；AI 独立 rubric 复核 100 对均分 24/24（非真人），AI 任务走查 10/10（非真人）。V4 计划与验收见 `docs/全站全量审计与V4改进计划-2026-12-17.md`、`docs/V4完成报告与交接-2026-12-17.md`。
 
 
 实用性提升进度：全部 513 对 Markdown 内容和 8 个 AI 任务页已完成双语实用性升级（累计验收 1,034 个语言页面）；P0/P1 清零，全部 P2。全站内容与体验改善计划已完成阶段 A–F 的本地改造与门禁：

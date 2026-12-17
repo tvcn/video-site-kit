@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "routes": {
+    "home": {
+      "url": "/app/",
+      "snapshot": "generator/golden/app-home.png",
+      "bytes": 419423,
+      "sha256": "c08844081a4bb2ac8d93334657d08b19163f24b5393e94cf44fa8cd7bb31260e"
+    },
+    "search": {
+      "url": "/app/?r=search",
+      "snapshot": "generator/golden/app-search.png",
+      "bytes": 230291,
+      "sha256": "11942aa69b2f4eb3c457216cf6ddb4c82170ceab43b896b387e6a5aaeef79935"
+    },
+    "paths": {
+      "url": "/app/?r=paths",
+      "snapshot": "generator/golden/app-paths.png",
+      "bytes": 212480,
+      "sha256": "414f2cbf54651e7c798e4f85f4db164c60acb116840410fbac4da58726a1cbc0"
+    },
+    "tools": {
+      "url": "/app/?r=tools",
+      "snapshot": "generator/golden/app-tools.png",
+      "bytes": 287326,
+      "sha256": "7e2b59dd9cafb3d31d370cf4131f496e5f3913ac070141f2327984238e1ffcd0"
+    },
+    "progress": {
+      "url": "/app/?r=progress",
+      "snapshot": "generator/golden/app-progress.png",
+      "bytes": 217714,
+      "sha256": "ddfd175aab4f2a6f55ba2e8acc2740c3f515511275d18f76a96a924cf4e0e1b3"
+    }
+  }
+}

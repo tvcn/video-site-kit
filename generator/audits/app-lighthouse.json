@@ -1,0 +1,20 @@
+{
+  "audited_at": "2026-12-17T01:17:53.569Z",
+  "mode": "mobile-local-gzip-static",
+  "url": "http://127.0.0.1:4174/app/",
+  "ok": true,
+  "summary": {
+    "performance": 99,
+    "accessibility": 100,
+    "best_practices": 100,
+    "seo": 69,
+    "lcp_ms": 2030,
+    "fcp_ms": 1055,
+    "tbt_ms": 88,
+    "cls": 0.001,
+    "tti_ms": 4684,
+    "speed_index_ms": 1055,
+    "transfer_kib": 720
+  },
+  "notes": "Local gzip static server, mobile emulation, noindex app shell explains SEO 69; TTI 4.7s still above 3.5s target (1.6MB app data chunk)."
+}

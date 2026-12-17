@@ -3,6 +3,9 @@ function tr(value) {
   if (value && typeof value === "object") return value[state.lang] || value.zh || "";
   return value == null ? "" : String(value);
 }
+function dg(zh, en) {
+  return state.lang === "zh" ? zh : en;
+}
 function t(key) { return COPY[state.lang] && COPY[state.lang][key] ? COPY[state.lang][key] : key; }
 function esc(value) {
   return String(value).replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
@@ -83,7 +86,7 @@ function applyI18n() {
   const langBtn = document.getElementById("langBtn");
   if (langBtn) {
     langBtn.innerHTML = `<span class="${state.lang === "zh" ? "on" : ""}">中</span><span> / </span><span class="${state.lang === "en" ? "on" : ""}">EN</span>`;
-    langBtn.setAttribute("aria-label", "切换语言 / Switch language");
+    langBtn.setAttribute("aria-label", "切换语言 / Switch language · 中 / EN");
   }
   const menuBtn = document.getElementById("menuBtn");
   if (menuBtn) {
@@ -144,7 +147,8 @@ function sectionHead(kicker, title, href, linkLabel) {
   return `<div class="section-head"><div><p class="eyebrow">${esc(kicker)}</p><h2 class="section-title">${esc(title)}</h2></div>${href ? `<a class="section-link" href="${href}">${esc(linkLabel)} ${iconArrow()}</a>` : ""}</div>`;
 }
 function pathCard(path) {
-  return `<a class="path-card" href="?r=path/${esc(path.id)}">
+  const target = path.urlZh ? (state.lang === "en" ? path.urlEn : path.urlZh) : (path.url || ("?r=path/" + path.id));
+  return `<a class="path-card" href="${esc(target)}">
     <span class="path-num mono">${esc(path.num)}</span>
     <span><span class="path-title">${esc(tr(path.title))}</span><span class="path-desc">${esc(tr(path.desc))}</span><span class="path-meta">${esc(tr(path.meta))}</span></span>
     <span class="path-arrow">${iconArrow()}</span>
@@ -243,9 +247,9 @@ function homeView() {
           <a class="btn btn-ghost" href="?r=sites">${esc(t("ctaSites"))}</a>
         </div>
         <div class="stats">
-          <div class="stat"><strong>${PATHS.length}</strong><span>${esc(t("statPaths"))}</span></div>
+          <div class="stat"><strong>${appPaths().length}</strong><span>${esc(t("statPaths"))}</span></div>
           <div class="stat"><strong>8</strong><span>${esc(t("statSites"))}</span></div>
-          <div class="stat"><strong>${ARTICLES.length}</strong><span>${esc(t("statPairs"))}</span></div>
+          <div class="stat"><strong>${appStat("pairs", ARTICLES.length)}</strong><span>${esc(t("statPairs"))}</span></div>
           <div class="stat"><strong>${FORMATS.length}</strong><span>${esc(t("statFormats"))}</span></div>
         </div>
       </div>
@@ -261,7 +265,7 @@ function homeView() {
     </section>
     <section class="section">
       ${sectionHead(t("pathsKicker"), t("pathsTitle"), "?r=paths", t("pathsLink"))}
-      <div class="path-grid">${PATHS.map(pathCard).join("")}</div>
+      <div class="path-grid">${appPaths().map(pathCard).join("")}</div>
     </section>
     <section class="section">
       ${sectionHead(t("sitesKicker"), t("sitesTitle"), "?r=sites", t("sitesLink"))}
@@ -296,7 +300,7 @@ function methodsView() {
 function pathsView() {
   return `<div class="wrap">
     <div class="page-head"><p class="eyebrow">${esc(t("pathsKicker"))}</p><h1>${esc(t("pathsTitle"))}</h1><p>${esc(t("heroLead"))}</p></div>
-    <div class="path-list">${PATHS.map(pathCard).join("")}</div>
+    <div class="path-list">${appPaths().map(pathCard).join("")}</div>
   </div>`;
 }
 function pathView(id) {
@@ -484,14 +488,13 @@ function searchItemHit(item, term) {
   const max = term.length <= 4 ? 1 : term.length <= 9 ? 1 : 2;
   return item._tokens.some((token) => Math.abs(token.length - term.length) <= 1 && editDistanceAtMost(token, term, max));
 }
-let SEARCH_CACHE = null;
-let SEARCH_CACHE_LANG = "";
+let SEARCH_CACHE = null, SEARCH_CACHE_LANG = "", SEARCH_CACHE_CAT = false;
 function searchIndex() {
-  if (SEARCH_CACHE && SEARCH_CACHE_LANG === state.lang) return SEARCH_CACHE;
+  if (SEARCH_CACHE && SEARCH_CACHE_LANG === state.lang && SEARCH_CACHE_CAT === Boolean(window.__TVCN_CATALOG__)) return SEARCH_CACHE;
   const items = [
     ...PATHS.map((path) => ({ type: "path", title: path.title, summary: path.desc, href: "?r=path/" + path.id, tags: tr(path.meta) })),
     ...SITES.map((site) => ({ type: "site", title: site.name, summary: site.desc, href: "?r=site/" + site.id, tags: site.domain })),
-    ...ARTICLES.map((article) => ({ type: "article", id: article.id, title: article.title, summary: article.summary, href: "?r=article/" + article.id, tags: [tr(article.kicker), article.site, article.id, SEARCH_ALIASES[article.id] || ""].join(" ") })),
+    ...appArticles().map((article) => ({ type: "article", id: article.id, title: article.title, summary: article.summary, href: article.urls ? (state.lang === "en" ? article.urls.en : article.urls.zh) : ("?r=article/" + article.id), tags: [tr(article.kicker), article.site, article.type || "article", article.deep ? "deep 深读" : "", article.id, article.slug || "", SEARCH_ALIASES[article.id] || ""].join(" ") })),
     ...FORMATS.map((format) => ({ type: "format", id: format.id, title: format.name, summary: format.when, href: "?r=format/" + format.id, tags: [tr(format.structure), tr(format.platform), format.id].join(" ") })),
     ...TOOLS.map((tool) => ({ type: "tool", id: tool.id, title: tool.name, summary: tool.use, href: "?r=tools", tags: [tr(tool.category), tr(tool.pick), tool.id, SEARCH_ALIASES[tool.id] || ""].join(" ") })),
     ...CASES.map((item) => ({ type: "case", id: item.id, title: item.title, summary: item.intro, href: "?r=case/" + item.id, tags: [tr(item.type), tr(item.platform), item.id].join(" ") })),
@@ -513,6 +516,7 @@ function searchIndex() {
   });
   SEARCH_CACHE = items;
   SEARCH_CACHE_LANG = state.lang;
+  SEARCH_CACHE_CAT = Boolean(window.__TVCN_CATALOG__);
   return items;
 }
 function typeLabel(type) {
@@ -552,7 +556,14 @@ function searchResultsHTML(items = searchMatches()) {
     const chips = state.lang === "zh" ? ["三幕", "片型", "调色", "数字人", "存储"] : ["three acts", "format", "color", "digital human", "storage"];
     return `<p class="search-hint">${esc(t("searchHint"))}</p><div class="chips">${chips.map((word) => `<button class="chip" type="button" onclick="setSearch('${esc(word)}')">${esc(word)}</button>`).join("")}</div>`;
   }
-  if (!items.length) return `<div class="empty"><p class="search-hint">${esc(t("searchEmpty"))}</p></div>`;
+  if (!items.length) {
+    const hot = appArticles().slice(0, 6).map((article) => {
+      const href = article.urls ? (state.lang === "en" ? article.urls.en : article.urls.zh) : ("?r=article/" + article.id);
+      return `<a href="${esc(href)}">${esc(tr(article.title))}</a>`;
+    }).join("");
+    const chips = (state.lang === "zh" ? ["三幕", "片型", "调色", "数字人", "存储"] : ["three acts", "format", "color", "digital human", "storage"]).map((word) => `<button class="chip" type="button" onclick="setSearch('${esc(word)}')">${esc(word)}</button>`).join("");
+    return `<div class="empty"><p class="search-hint">${esc(t("searchEmpty"))}</p><div class="chips">${chips}</div><div class="search-recovery"><p>${dg("或从这些入口重新开始", "Or restart from these")}</p><div class="search-empty-suggest">${hot}<a href="?r=paths">${esc(t("navPaths"))}</a><a href="?r=articles">${esc(t("articlesTitle"))}</a><a href="?r=search">${esc(t("searchTitle"))}</a></div></div></div>`;
+  }
   return `<p class="search-count">${items.length} ${esc(t("searchAll"))}</p><div class="search-results">${items.map((item) => `<a class="search-result" href="${item.href}"><span class="result-type">${esc(typeLabel(item.type))}</span><span><span class="result-title">${esc(tr(item.title))}</span><span class="result-summary">${esc(tr(item.summary))}</span></span>${ICONS.arrow}</a>`).join("")}</div>`;
 }
 function updateSearchResults() {
@@ -1376,15 +1387,15 @@ function progressView() {
   const siteTotal = SITES.reduce((total, site) => total + (SITE_MAPS[site.id] || []).length, 0);
   return `<div class="wrap"><div class="page-head"><p class="eyebrow">MY / PROGRESS</p><h1>${esc(t("progressTitle"))}</h1><p>${esc(t("progressLead"))}</p></div>
     <div class="progress-stats">
-      <div class="progress-stat"><b>${pathDone} / ${pathTotal}</b><span>${dg("路径节点", "Path steps")}</span><small>${dg("九条路径上的可勾选步骤；点进任一条继续。", "Checkable steps across nine paths; open any path to continue.")}</small></div>
+      <div class="progress-stat"><b>${pathDone} / ${pathTotal}</b><span>${dg("路径节点", "Path steps")}</span><small>${dg("各条路径上的可勾选步骤；点进任一条继续。", "Checkable steps across the paths; open any path to continue.")}</small></div>
       <div class="progress-stat"><b>${siteDone} / ${siteTotal}</b><span>${dg("分站地图阶段", "Site map stages")}</span><small>${dg("八个分站各三步；每一步都有一个可验证的过关条件。", "Three stages in each of eight sites; every stage has one verifiable pass condition.")}</small></div>
     </div>
     <section class="progress-section">
-      <div class="progress-section-head"><div><p class="eyebrow">PATHS / ${String(PATHS.length).padStart(2, "0")}</p><h2>${dg("九条路径", "Nine paths")}</h2></div><span>${dg("点进去继续，回来会看到进度。", "Open one to continue; progress is here when you return.")}</span></div>
-      <div class="progress-overview">${PATHS.map((path) => {
+      <div class="progress-section-head"><div><p class="eyebrow">PATHS / ${String(appPaths().length).padStart(2, "0")}</p><h2>${dg("二十条路径", "Twenty paths")}</h2></div><span>${dg("点进去继续，回来会看到进度。", "Open one to continue; progress is here when you return.")}</span></div>
+      <div class="progress-overview">${appPaths().map((path) => {
         const count = Object.keys(state.progress[path.id] || {}).length;
-        const n = path.nodes.length;
-        return `<a class="progress-path" href="?r=path/${path.id}"><strong>${esc(tr(path.title))}</strong><span>${n ? count + " / " + n : "—"}</span></a>`;
+        const n = path.nodes ? path.nodes.length : 0;
+        return `<a class="progress-path" href="${path.urlZh ? (state.lang === "en" ? path.urlEn : path.urlZh) : ("?r=path/" + path.id)}"><strong>${esc(tr(path.title))}</strong><span>${n ? count + " / " + n : "—"}</span></a>`;
       }).join("")}</div>
     </section>
     <section class="progress-section">
@@ -1407,8 +1418,8 @@ function progressView() {
 }
 function articleCard(article) {
   const image = ARTICLE_IMAGES[article.id];
-  const deep = DEEP_DIVES[article.id];
-  return `<a class="card article-card" href="?r=article/${esc(article.id)}">
+  const deep = article.deepMinutes ? { minutes: article.deepMinutes } : DEEP_DIVES[article.id];
+  return `<a class="card article-card" href="${esc(article.urls ? (state.lang === "en" ? article.urls.en : article.urls.zh) : ("?r=article/" + article.id))}">
     ${image ? `<div class="article-thumb"><img src="${esc(imgSrc(image))}" alt="${esc(tr(image.alt))}" loading="lazy" decoding="async"></div>` : ""}
     <div class="card-kicker">${esc(tr(article.kicker))}${deep ? ` <span class="card-deep">DEEP ${deep.minutes} MIN</span>` : ""}</div>
     <h3>${esc(tr(article.title))}</h3>
@@ -1418,7 +1429,7 @@ function articleCard(article) {
 }
 function siteView(id) {
   const site = SITES.find((item) => item.id === id) || SITES[0];
-  const articles = ARTICLES.filter((article) => article.site === site.id);
+  const articles = appArticles().filter((article) => article.site === site.id);
   const pathsBySite = {
     story: [{ id: "story", label: { zh: "故事、编剧与分镜", en: "Story, script and storyboard" } }, { id: "first-film", label: { zh: "7 天第一条片", en: "First film in 7 days" } }, { id: "producing", label: { zh: "从剧本到预算", en: "From script to budget" } }],
     shoot: [{ id: "live-film", label: { zh: "14 天真人短片", en: "14-day live-action short" } }, { id: "first-film", label: { zh: "7 天第一条片", en: "First film in 7 days" } }, { id: "producing", label: { zh: "拍摄前的预算与许可", en: "Budget and permits before the shoot" } }],
@@ -1495,6 +1506,8 @@ function siteView(id) {
   </div>`;
 }
 function articleKind(article) {
+  if (article && article.deep) return "deep";
+  if (article && article.type && article.type !== "article" && article.type !== "path") return "structure";
   if (DEEP_DIVES[article.id]) return "deep";
   if (FIELD_NOTES.some((note) => note.id === article.id)) return "field";
   return "structure";
@@ -1502,12 +1515,12 @@ function articleKind(article) {
 function filteredArticles() {
   const filter = state.articleFilter;
   const query = normalizeSearch(filter.query);
-  const matches = ARTICLES.filter((article) => {
+  const matches = appArticles().filter((article) => {
     if (filter.site !== "all" && article.site !== filter.site) return false;
     if (filter.depth !== "all" && articleKind(article) !== filter.depth) return false;
     if (!query) return true;
     const hay = normalizeSearch([
-      article.title.zh, article.title.en, article.summary.zh, article.summary.en,
+      tr(article.title), article.title && article.title.en || "", tr(article.summary), article.summary && article.summary.en || "",
       article.site, article.id, SEARCH_ALIASES[article.id] || ""
     ].join(" "));
     return hay.includes(query);
@@ -1534,12 +1547,12 @@ function articleFilterBar() {
     { id: "deep", label: { zh: "深读", en: "Deep dives" } },
     { id: "field", label: { zh: "现场手册", en: "Field notes" } },
     { id: "structure", label: { zh: "结构页", en: "Structure pages" } }
-  ].map((item) => ({ ...item, count: item.id === "all" ? ARTICLES.length : ARTICLES.filter((article) => articleKind(article) === item.id).length }));
+  ].map((item) => ({ ...item, count: item.id === "all" ? appArticles().length : appArticles().filter((article) => articleKind(article) === item.id).length }));
   const current = filteredArticles();
   return `<div class="filter-row" role="group" aria-label="${dg("按分站筛选", "Filter by site")}"><span class="filter-label">${dg("分站", "SITE")}</span>${siteChoices.map((site) => `<button type="button" class="filter-chip${filter.site === site.id ? " is-active" : ""}" data-filter="site:${esc(site.id)}" aria-pressed="${filter.site === site.id}" onclick="setArticleFilter('site','${esc(site.id)}')">${esc(tr(site.name))}</button>`).join("")}</div>
     <div class="filter-row" role="group" aria-label="${dg("按深度筛选", "Filter by depth")}"><span class="filter-label">${dg("深度", "DEPTH")}</span>${depthChoices.map((depth) => `<button type="button" class="filter-chip${filter.depth === depth.id ? " is-active" : ""}" data-filter="depth:${depth.id}" aria-pressed="${filter.depth === depth.id}" onclick="setArticleFilter('depth','${depth.id}')">${esc(tr(depth.label))} <b>${depth.count}</b></button>`).join("")}</div>
     <div class="filter-row"><span class="filter-label">${dg("搜索", "FIND")}</span><input class="filter-search" id="articleQuery" type="search" value="${esc(filter.query)}" aria-label="${dg("按标题、摘要或旧名筛选文章", "Filter articles by title, summary, or old name")}" placeholder="${dg("标题、摘要、旧名", "Title, summary, old name")}" oninput="setArticleQuery(this.value)"></div>
-    <div class="filter-foot"><p class="filter-count" id="articleCount" role="status" aria-live="polite">${current.length} / ${ARTICLES.length}</p><button type="button" class="filter-clear" onclick="clearArticleFilters()">${dg("清除筛选", "Clear filters")}</button></div>`;
+    <div class="filter-foot"><p class="filter-count" id="articleCount" role="status" aria-live="polite">${current.length} / ${appArticles().length}</p><button type="button" class="filter-clear" onclick="clearArticleFilters()">${dg("清除筛选", "Clear filters")}</button></div>`;
 }
 function articleResultsHTML() {
   const items = filteredArticles();
@@ -1550,7 +1563,7 @@ function renderArticleResults() {
   const results = document.getElementById("articleResults");
   if (results) results.innerHTML = articleResultsHTML();
   const count = document.getElementById("articleCount");
-  if (count) count.textContent = `${filteredArticles().length} / ${ARTICLES.length}`;
+  if (count) count.textContent = `${filteredArticles().length} / ${appArticles().length}`;
 }
 function syncArticleHash() {
   const filter = state.articleFilter;
@@ -1590,7 +1603,7 @@ function clearArticleFilters() {
 }
 function articlesView() {
   return `<div class="wrap">
-    <div class="page-head"><p class="eyebrow">ALL ARTICLES / ${String(ARTICLES.length).padStart(2, "0")}</p><h1>${esc(t("articlesTitle"))}</h1><p>${esc(t("articlesLead").replace("{n}", String(ARTICLES.length)))}</p></div>
+    <div class="page-head"><p class="eyebrow">ALL ARTICLES / ${String(appArticles().length).padStart(2, "0")}</p><h1>${esc(t("articlesTitle"))}</h1><p>${esc(t("articlesLead").replace("{n}", String(appArticles().length)))}</p></div>
     <div class="article-filters" id="articleFilters">${articleFilterBar()}</div>
     <div id="articleResults">${articleResultsHTML()}</div>
   </div>`;
@@ -1698,7 +1711,7 @@ function notFoundView() {
   </div>`;
 }
 function articleNav(article) {
-  const pool = ARTICLES.filter((item) => item.site === article.site);
+  const pool = appArticles().filter((item) => item.site === article.site);
   if (pool.length < 2) return "";
   const index = pool.findIndex((item) => item.id === article.id);
   const prev = pool[(index - 1 + pool.length) % pool.length];
@@ -2073,10 +2086,23 @@ function updateSeo(route, notFound) {
   const schemaEl = document.getElementById("routeSchema");
   if (schemaEl) schemaEl.textContent = JSON.stringify(schema);
 }
+function appArticles() {
+  const c = window.__TVCN_CATALOG__;
+  return c && Array.isArray(c.articles) && c.articles.length ? c.articles : ARTICLES;
+}
+function appPaths() {
+  return PATHS.concat(Array.isArray(window.__TVCN_EXTRA_PATHS__) ? window.__TVCN_EXTRA_PATHS__ : []);
+}
+function appStat(key, fallback) {
+  const st = window.__TVCN_STATS__;
+  return st && typeof st[key] === "number" ? st[key] : fallback;
+}
 function render() {
   const route = state.route;
   if (route.name === "article" && route.id) {
-    const target = (state.lang === "en" ? "/en/article/" : "/article/") + encodeURIComponent(route.id) + "/";
+    const cat = window.__TVCN_CATALOG__;
+    const hit = cat && Array.isArray(cat.articles) ? cat.articles.find((x) => x.id === route.id || x.slug === route.id) : null;
+    const target = hit && hit.urls ? (state.lang === "en" ? hit.urls.en : hit.urls.zh) : ((state.lang === "en" ? "/en/article/" : "/article/") + encodeURIComponent(route.id) + "/");
     location.replace(target);
     return;
   }
@@ -2200,10 +2226,10 @@ window.addEventListener("popstate", onHashChange);
 if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
   const manifest = document.createElement("link");
   manifest.rel = "manifest";
-  manifest.href = "manifest.webmanifest";
+  manifest.href = "/manifest.webmanifest";
   document.head.appendChild(manifest);
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("sw.js").catch(() => {});
+    navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {});
   });
 }
 if (window.matchMedia) {
@@ -2231,4 +2257,6 @@ function normalizeReadingTimes() {
 }
 normalizeReadingTimes();
 render();
+document.documentElement.dataset.tvcnReady = "1";
+try { window.__TVCN_READY__ = true; } catch (e) {}
 };

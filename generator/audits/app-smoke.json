@@ -1,20 +1,56 @@
 {
-  "checked_at": "2026-12-16T16:34:21.987Z",
+  "checked_at": "2026-12-17T01:17:39.059Z",
   "ok": true,
   "errors": [],
+  "routes_tested": 40,
+  "bad_routes": [],
   "home": {
-    "title": "TVCN · 影像制作知识库",
     "h1": "从第一条片，到专业交付",
-    "stat": "14路径 8专业分站 519双语文章 19片型",
-    "chunks": [
-      "/app/tvcn-ui-v2-core.js?v=20261216",
-      "/app/tvcn-ui-v2-data.js?v=20261216",
-      "/app/tvcn-ui-v2.js"
-    ]
+    "notFound": false,
+    "docTitle": "TVCN · 影像制作知识库",
+    "overflow": false,
+    "stat": "20路径 8专业分站 670双语文章 19片型"
   },
   "search": {
-    "h1": "搜索全站",
-    "hasInput": true
+    "catalogArts": 719,
+    "catalogPaths": 20,
+    "hasInput": true,
+    "hits": 15,
+    "recoveryLinks": 9,
+    "recoveryChips": 5,
+    "articleRedirect": {
+      "pathname": "/article/path-career/",
+      "h1": "职业与接单"
+    }
   },
-  "path_title": "7 天第一条片"
+  "axe": [
+    {
+      "route": "home",
+      "violations": 0,
+      "ids": []
+    },
+    {
+      "route": "search",
+      "violations": 0,
+      "ids": []
+    },
+    {
+      "route": "tools",
+      "violations": 0,
+      "ids": []
+    }
+  ],
+  "pwa": {
+    "supported": true,
+    "ready": true,
+    "active": true,
+    "controlled": true,
+    "controlledAfterReload": true,
+    "cacheNames": [
+      "tvcn-shell-main-aba7a4c58cfd"
+    ],
+    "offlineBodyText": "跳到正文 TVCN 当前处于离线状态 页面没有连上网络。TVCN 只缓存你最近访问过的页面与静态资源，不会假装整站都可以离线使用。 返回首页 · 打开交互版 Offline. TVCN caches only pages and asset",
+    "offlineTitle": "离线 · TVCN",
+    "offlineAppTitle": "TVCN · 影像制作知识库"
+  }
 }

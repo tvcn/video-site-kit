@@ -134,6 +134,22 @@ if (photoCoverage) {
   });
 } else add('photo-coverage', 'photo-coverage-audit.json', false, 'missing', {}, 'report missing');
 
+const counts = load('count-consistency.json');
+if (counts) {
+  add('count-consistency', 'count-consistency.json', Boolean(counts.ok), counts.ok ? 'pass' : 'fail', {
+    checks: (counts.checks || []).length, issues: (counts.issues || []).length,
+  }, (counts.issues || []).slice(0, 5).join('; '));
+} else add('count-consistency', 'count-consistency.json', false, 'fail', {}, 'report missing');
+
+const imageBudget = load('image-budget.json');
+if (imageBudget) {
+  const m = imageBudget.markup || {};
+  const ok = Boolean(imageBudget.ok) && imageBudget.big_images_count === 0 && m.missing_width_height === 0 && m.missing_alt === 0;
+  add('image-budget', 'image-budget.json', ok, ok ? 'pass' : 'fail', {
+    big: imageBudget.big_images_count, missing_wh: m.missing_width_height || 0, img_total: m.img_total || 0,
+  }, ok ? '' : `${imageBudget.big_images_count} images >200KB; ${m.missing_width_height} missing dimensions`);
+} else add('image-budget', 'image-budget.json', false, 'fail', {}, 'report missing');
+
 const externalLinks = load('external-link-audit.json');
 if (externalLinks) {
   const failed = Number(externalLinks.failed || 0);

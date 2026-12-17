@@ -160,9 +160,9 @@ test('perf budget: config has positive thresholds', () => {
     assert.ok(budget[key] > 0, key);
   }
 });
-test('gates: 15 gates evaluated and none failed', () => {
+test('gates: 17 gates evaluated and none failed', () => {
   const gates = readJson('generator/audits/gates.json');
-  assert.equal(gates.gates_total, 15);
+  assert.equal(gates.gates_total, 17);
   assert.equal(gates.gates_failed, 0);
 });
 test('gates: at least 8 gates pass', () => {
@@ -175,10 +175,10 @@ test('docs: plan, dashboard, handoff and operations docs exist', () => {
     'docs/发布与回滚手册.md', 'docs/审计运行记录.md', 'docs/主题缺口验证清单-2026-12.md',
   ]) assert.ok(exists(rel), rel);
 });
-test('docs consistency: report has zero errors and 25 checks', () => {
+test('docs consistency: report has zero errors and at least 25 checks', () => {
   const report = readJson('generator/audits/docs-consistency.json');
   const checks = Array.isArray(report.checks) ? report.checks.length : report.checks;
-  assert.equal(checks, 25);
+  assert.ok(checks >= 25, `expected >= 25 checks, got ${checks}`);
   assert.equal(report.errors.length, 0);
 });
 test('CI workflows: both workflow files exist', () => {

@@ -1,0 +1,615 @@
+{
+  "generated_at": "2026-12-17T01:16:15.523319+00:00",
+  "limit_bytes": 204800,
+  "optimized_images": 95,
+  "optimized": [
+    {
+      "path": "out/ai/assets/evidence/heygen.png",
+      "before": 227638,
+      "after": 65048,
+      "size": [
+        1280,
+        900
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/ai/assets/evidence/kling-40.png",
+      "before": 218240,
+      "after": 55925,
+      "size": [
+        1280,
+        800
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/ai/assets/evidence/seedance-25.png",
+      "before": 263121,
+      "after": 85317,
+      "size": [
+        1280,
+        900
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/animation/assets/og-cover.png",
+      "before": 430120,
+      "after": 108163,
+      "size": [
+        1200,
+        630
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/animation/assets/media/derived/photo-animation-kyoto-animation-studio-1a-1280.webp",
+      "before": 212004,
+      "after": 203254,
+      "size": [
+        1280,
+        1070
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/context/assets/og-cover.png",
+      "before": 430120,
+      "after": 108163,
+      "size": [
+        1200,
+        630
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/context/assets/media/derived/photo-context-film-set-of-old-village-street-langley-park-geograph-1280.webp",
+      "before": 207578,
+      "after": 203746,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/context/assets/media/derived/photo-context-film-shipping-and-receiving-department-at-lubinville-1280.webp",
+      "before": 213136,
+      "after": 199266,
+      "size": [
+        1280,
+        974
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/context/assets/media/derived/photo-context-library-and-archives-canada-building-in-october-2026-1280.webp",
+      "before": 240706,
+      "after": 201184,
+      "size": [
+        1280,
+        721
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/context/assets/media/derived/photo-context-library-of-tibetan-works-and-archives-1280.webp",
+      "before": 230746,
+      "after": 203262,
+      "size": [
+        1280,
+        854
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/context/assets/media/derived/photo-context-national-film-archive-audiovisual-institute-warsaw-1-1280.webp",
+      "before": 276568,
+      "after": 159820,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/context/assets/media/derived/photo-context-national-film-archive-audiovisual-institute-warsaw-5-1280.webp",
+      "before": 288088,
+      "after": 155962,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/context/assets/media/derived/photo-context-onomichi-cinema-museum-film-projector-ac-7-1280.webp",
+      "before": 305816,
+      "after": 161618,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/context/assets/media/derived/photo-context-studio-lighting-equipment-wmde-img-3234-edit-1280.webp",
+      "before": 277764,
+      "after": 165032,
+      "size": [
+        1280,
+        854
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/context/assets/media/derived/photo-context-studio-lighting-equipment-wmde-img-3259-edit-1280.webp",
+      "before": 407374,
+      "after": 151100,
+      "size": [
+        1280,
+        854
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/context/assets/media/derived/photo-context-studio-lighting-equipment-wmde-img-3259-edit-960.webp",
+      "before": 206348,
+      "after": 192192,
+      "size": [
+        960,
+        640
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/formats/assets/og-cover.png",
+      "before": 430120,
+      "after": 108163,
+      "size": [
+        1200,
+        630
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/formats/assets/media/derived/photo-formats-aphrodisias-theatre-from-stage-4436-1280.webp",
+      "before": 221678,
+      "after": 197124,
+      "size": [
+        1280,
+        852
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/formats/assets/media/derived/photo-formats-aphrodisias-theatre-stage-front-4440-1280.webp",
+      "before": 247982,
+      "after": 195028,
+      "size": [
+        1280,
+        852
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/formats/assets/media/derived/photo-formats-disney-animation-building-entrance-51010919125-1280.webp",
+      "before": 252874,
+      "after": 203962,
+      "size": [
+        1280,
+        854
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/formats/assets/media/derived/photo-formats-entrance-to-lime-pictures-1280.webp",
+      "before": 307690,
+      "after": 163236,
+      "size": [
+        1280,
+        762
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/formats/assets/media/derived/photo-formats-film-projector-at-plaza-theatre-1-1280.webp",
+      "before": 248974,
+      "after": 195666,
+      "size": [
+        1280,
+        944
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/formats/assets/media/derived/photo-formats-glass-studio-rai-arco-della-pace-2026-winter-olympic-1280.webp",
+      "before": 243380,
+      "after": 196656,
+      "size": [
+        1280,
+        854
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/formats/assets/media/derived/photo-formats-home-theater-projection-and-film-editing-room-los-an-1280.webp",
+      "before": 224406,
+      "after": 200734,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/formats/assets/media/derived/photo-formats-tlos-theatre-stage-building-4275-1280.webp",
+      "before": 220170,
+      "after": 200516,
+      "size": [
+        1280,
+        852
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/formats/assets/media/derived/photo-formats-tv-compound-2472287409-1280.webp",
+      "before": 239690,
+      "after": 200780,
+      "size": [
+        1280,
+        786
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/formats/assets/media/derived/photo-formats-uefa-euro-2020-television-studio-02-1280.webp",
+      "before": 260028,
+      "after": 144488,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/main/assets/animation-lip-sync.jpg",
+      "before": 237289,
+      "after": 196568,
+      "size": [
+        1200,
+        675
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/b-roll-street.jpg",
+      "before": 207193,
+      "after": 195220,
+      "size": [
+        1200,
+        675
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/budget-map.jpg",
+      "before": 215547,
+      "after": 202760,
+      "size": [
+        1200,
+        675
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/camera-move.jpg",
+      "before": 252454,
+      "after": 164786,
+      "size": [
+        1200,
+        675
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/early-cinema.jpg",
+      "before": 274889,
+      "after": 163101,
+      "size": [
+        1200,
+        675
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/lens-distance.jpg",
+      "before": 206192,
+      "after": 193635,
+      "size": [
+        1200,
+        675
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/location-scout.jpg",
+      "before": 340479,
+      "after": 204472,
+      "size": [
+        1200,
+        675
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/og-cover.png",
+      "before": 430120,
+      "after": 108163,
+      "size": [
+        1200,
+        630
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/room-tone.jpg",
+      "before": 206452,
+      "after": 193668,
+      "size": [
+        1200,
+        675
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/scene-room.jpg",
+      "before": 320326,
+      "after": 193204,
+      "size": [
+        1200,
+        675
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/shot-list-clipboard.jpg",
+      "before": 235891,
+      "after": 203521,
+      "size": [
+        1200,
+        675
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/stripboard.jpg",
+      "before": 206545,
+      "after": 194986,
+      "size": [
+        1200,
+        675
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/talking-head.jpg",
+      "before": 232380,
+      "after": 201789,
+      "size": [
+        1200,
+        675
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/media/derived/photo-main-aerial-view-of-ramanaidu-studios-1280.webp",
+      "before": 289162,
+      "after": 157656,
+      "size": [
+        1280,
+        720
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/main/assets/media/derived/photo-main-film-production-at-q22-building-in-warsaw-at-sept-4t-1280.webp",
+      "before": 275446,
+      "after": 152002,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/main/assets/media/derived/photo-main-glass-studio-rai-arco-della-pace-2026-winter-olympic-1280.webp",
+      "before": 211698,
+      "after": 191672,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/media/derived/photo-main-krzysztof-kie-lowski-film-school-wm-2024-culture-cra-1280.webp",
+      "before": 356212,
+      "after": 147246,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/main/assets/media/derived/photo-main-prawo-agaty-filmmaking-in-gda-sk-2-1280.webp",
+      "before": 237888,
+      "after": 202636,
+      "size": [
+        1280,
+        854
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/main/assets/media/derived/photo-main-warner-bros-television-studios-headquarters-1280.webp",
+      "before": 285104,
+      "after": 161302,
+      "size": [
+        1280,
+        882
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/post/assets/og-cover.png",
+      "before": 430120,
+      "after": 108163,
+      "size": [
+        1200,
+        630
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/post/assets/media/derived/photo-post-oldanimationbuilding-1280.webp",
+      "before": 244830,
+      "after": 201740,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/post/assets/media/derived/photo-post-seihav-arriving-storeb-03-color-grade-1280.webp",
+      "before": 285230,
+      "after": 159538,
+      "size": [
+        1280,
+        854
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/shoot/assets/og-cover.png",
+      "before": 430120,
+      "after": 108163,
+      "size": [
+        1200,
+        630
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/shoot/assets/media/derived/photo-shoot-1992-04-24-filmklappe-filmschindel-gedanken-2-1280.webp",
+      "before": 254570,
+      "after": 202754,
+      "size": [
+        1280,
+        721
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/shoot/assets/media/derived/photo-shoot-barrandov-filmov-ateli-ry-vjezd-od-geologick-1280.webp",
+      "before": 232268,
+      "after": 199870,
+      "size": [
+        1280,
+        882
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/shoot/assets/media/derived/photo-shoot-barrandov-slav-nsk-ho-budova-v-are-lu-ateli-r-01-1280.webp",
+      "before": 208456,
+      "after": 201986,
+      "size": [
+        1280,
+        950
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/shoot/assets/media/derived/photo-shoot-barrandov-studio-atelier-2-1280.webp",
+      "before": 214606,
+      "after": 195676,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/shoot/assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-1280.webp",
+      "before": 500072,
+      "after": 195388,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/shoot/assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-960.webp",
+      "before": 264142,
+      "after": 145118,
+      "size": [
+        960,
+        720
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/shoot/assets/media/derived/photo-shoot-barrandov-studios-prag-mittelalterau-enkulisse-m-rz-1280.webp",
+      "before": 246248,
+      "after": 198794,
+      "size": [
+        1280,
+        720
+      ],
+      "changed": false
+    },
+    {
+      "path": "out/shoot/assets/media/derived/photo-shoot-barrandov-studios-prag-steinhaufenatrappe-von-hinten-1280.webp",
+      "before": 280252,
+      "after": 154850,
+      "size": [
+        1280,
+        960
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/shoot/assets/media/derived/photo-shoot-barrandovstudio-medieval-town4-1280.webp",
+      "before": 281148,
+      "after": 153318,
+      "size": [
+        1280,
+        854
+      ],
+      "changed": true
+    },
+    {
+      "path": "out/shoot/assets/media/derived/photo-shoot-cinematography-quarter-2023-07-1689970222-1280.webp",
+      "before": 390682,
+      "after": 158540,
+      "size": [
+        1280,
+        857
+      ],
+      "changed": true
+    }
+  ],
+  "html": {
+    "files": 612,
+    "tags": 622,
+    "unresolved": 1,
+    "unresolved_sample": [
+      "main/app/index.html"
+    ]
+  }
+}

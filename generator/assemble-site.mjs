@@ -114,14 +114,22 @@ write('robots.txt', robots);
 // Cache name is derived from the build inputs, so every shell/UI change invalidates old caches.
 const fp = crypto.createHash('sha256')
   .update(fs.readFileSync(path.join(root, 'site-kit/shell/sw.js')))
+  .update(SITE_ID)
   .update(fs.readFileSync(path.join(root, 'app/tvcn-ui-v2.js')))
   .update(fs.readFileSync(path.join(root, 'app/tvcn-ui-v2-core.js')))
   .update(fs.readFileSync(path.join(root, 'app/tvcn-ui-v2-data.js')))
   .update(fs.readFileSync(path.join(root, 'site-kit/assets/reading.css')))
+  .update(fs.readFileSync(path.join(root, 'site-kit/assets/article.css')))
   .digest('hex').slice(0, 12);
-const SW_CACHE_VERSION = `tvcn-shell-${fp}`;
-const swSource = fs.readFileSync(path.join(root, 'site-kit/shell/sw.js'), 'utf8')
-  .replace(/const CACHE = "[^"]+";/, `const CACHE = "${SW_CACHE_VERSION}";`);
+const SW_CACHE_VERSION = `tvcn-shell-${SITE_ID}-${fp}`;
+const shellList = IS_MAIN
+  ? ['./app/index.html', './offline.html', './manifest.webmanifest', './assets/icon-192.png', './assets/icon-512.png', './assets/apple-touch-icon.png', './assets/tokens.css', './assets/article.css', './assets/reading.css', './assets/static-ui.zh.js', './assets/static-ui.en.js']
+  : ['./', './offline.html', './manifest.webmanifest', './assets/icon-192.png', './assets/icon-512.png', './assets/apple-touch-icon.png', './assets/tokens.css', './assets/article.css', './assets/reading.css', './assets/static-ui.zh.js', './assets/static-ui.en.js'];
+let swSource = fs.readFileSync(path.join(root, 'site-kit/shell/sw.js'), 'utf8')
+  .replace(/const CACHE = "[^"]+";/, `const CACHE = "${SW_CACHE_VERSION}";`)
+  .replace(/const SHELL = \[[\s\S]*?\];/, `const SHELL = ${JSON.stringify(shellList, null, 2)};`)
+  .replace('caches.match("./app/index.html")', IS_MAIN ? 'caches.match("./app/index.html")' : 'caches.match("./offline.html")');
+write('sw.js', swSource);
 write('.nojekyll', '');
 write('CNAME', cfg.domain);
 for (const name of ['icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'favicon-32.png', 'og-cover.png']) {
@@ -129,12 +137,25 @@ for (const name of ['icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-ico
   if (fs.existsSync(src)) copy(`assets/${name}`, src);
 }
 if (IS_MAIN) {
-  write('sw.js', swSource);
   const appMeta = data.meta || {};
   const appPairs = appMeta.articles || data.zh.length;
+  const zhPaths = contentIndexForRoutes.items.filter((x) => x.lang === 'zh' && x.type === 'path');
+  const order = ['main', 'story', 'animation', 'formats', 'context'];
+  const extraPaths = order.slice(1).flatMap((site) => zhPaths.filter((x) => x.site === site)).map((x, i) => {
+    const en = contentIndexForRoutes.items.find((y) => y.lang === 'en' && y.translation_key === x.translation_key) || x;
+    const url = (item, lang) => `https://${item.site}.tvcn.org${lang === 'en' ? '/en' : ''}/article/${item.slug}/`;
+    return {
+      id: x.slug, num: String(i + 15).padStart(2, '0'), site: x.site,
+      title: { zh: x.title, en: en.title }, desc: { zh: x.summary, en: en.summary },
+      meta: { zh: '分站专项 · 路径', en: 'Desk path · Learning route' },
+      urlZh: url(x, 'zh'), urlEn: url(en, 'en')
+    };
+  });
+  const appData = { pairs: contentIndexForRoutes.counts?.pairs || appPairs, documents: contentIndexForRoutes.counts?.documents || appPairs * 2, paths: zhPaths.length, pathsMain: zhPaths.filter((x) => x.site === 'main').length, sites: 8, ai: 49 };
   const app = fs.readFileSync(path.join(root, 'app/tvcn-ui-v2.html'), 'utf8')
     .replace('<head>', '<head>\n<base href="/">\n<meta name="robots" content="noindex,follow">')
-    .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="从第一条 60 秒短片到商业交付：故事、拍摄、后期、AI、动画、片型与工具，${appPairs} 对中英双语影像制作知识，每篇给出做法与验收。">`);
+    .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="从第一条 60 秒短片到商业交付：故事、拍摄、后期、AI、动画、片型与工具，${appPairs} 对中英双语影像制作知识，每篇给出做法与验收。">`)
+    .replace('</head>', `<script>window.__TVCN_STATS__=${JSON.stringify(appData)};window.__TVCN_EXTRA_PATHS__=${JSON.stringify(extraPaths)};</script>\n</head>`);
   write('app/index.html', app);
   for (const file of ['tvcn-ui-v2.css', 'tvcn-ui-v2.js', 'tvcn-ui-v2-core.js', 'tvcn-ui-v2-data.js']) {
     const src = path.join(root, 'app', file);

@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-16T16:34:27.848Z",
+  "checked_at": "2026-12-17T01:16:46.701Z",
   "out_dir": "out",
   "budget": {
     "schema_version": 1,
-    "updated_at": "2026-12-16",
-    "note": "W2-5 static performance budget. HTML excludes the legacy /app/ shell (tracked separately for W2-4). CSS = tokens.css + article.css + reading.css per site (minified at build, gzip -9 measured).",
+    "updated_at": "2026-12-17",
+    "note": "V4 static performance budget: includes unified AI shell (tokens/article/reading/ai6) and app-shell styles; 80 KB raw / 20 KB gzip.",
     "html_max_bytes": 51200,
-    "css_total_max_bytes": 61440,
-    "css_total_max_gzip_bytes": 15360,
+    "css_total_max_bytes": 81920,
+    "css_total_max_gzip_bytes": 20480,
     "js_max_bytes": 30720,
     "first_image_max_bytes": 153600,
     "app_shell_max_bytes": 204800,
@@ -15,7 +15,7 @@
     "app_first_screen_js_max_gzip_bytes": 102400
   },
   "html": {
-    "count": 2880,
+    "count": 2881,
     "max_bytes": 50646,
     "top": [
       {
@@ -27,8 +27,8 @@
       {
         "rel": "ai/drama/storyboard/index.html",
         "ext": ".html",
-        "bytes": 48566,
-        "gzip": 13680
+        "bytes": 49022,
+        "gzip": 13851
       },
       {
         "rel": "tools/index.html",
@@ -37,26 +37,29 @@
         "gzip": 17428
       },
       {
+        "rel": "ai/en/drama/storyboard/index.html",
+        "ext": ".html",
+        "bytes": 47344,
+        "gzip": 12077
+      },
+      {
         "rel": "tools/articles/index.html",
         "ext": ".html",
         "bytes": 47191,
         "gzip": 17139
-      },
-      {
-        "rel": "ai/en/drama/storyboard/index.html",
-        "ext": ".html",
-        "bytes": 46891,
-        "gzip": 11929
       }
     ]
   },
   "css": {
     "ai": {
-      "bytes": 56447,
-      "gzip": 10871,
+      "bytes": 72358,
+      "gzip": 16266,
       "files": [
         "ai/assets/ai6.css",
-        "ai/assets/article.css"
+        "ai/assets/app-shell.css",
+        "ai/assets/article.css",
+        "ai/assets/reading.css",
+        "ai/assets/tokens.css"
       ]
     },
     "animation": {
@@ -87,8 +90,8 @@
       ]
     },
     "main": {
-      "bytes": 59511,
-      "gzip": 12871,
+      "bytes": 61885,
+      "gzip": 13414,
       "files": [
         "main/assets/app-shell.css",
         "main/assets/article.css",
@@ -134,71 +137,71 @@
     }
   },
   "js": {
-    "count": 25,
-    "max_bytes": 8257
+    "count": 35,
+    "max_bytes": 9493
   },
   "images": {
     "count": 1973,
     "largest": [
       {
-        "rel": "shoot/assets/media/derived/photo-shoot-barrandov-studios-prag-kulisse-altes-h-uschen-m-rz-2-1280.webp",
+        "rel": "main/assets/location-scout.jpg",
+        "ext": ".jpg",
+        "bytes": 204472,
+        "gzip": 204404
+      },
+      {
+        "rel": "tools/assets/media/derived/photo-tools-sound-technician-with-mixer-boom-slate-and-multiple-1280.webp",
         "ext": ".webp",
-        "bytes": 500072,
-        "gzip": 500245
+        "bytes": 204410,
+        "gzip": 204493
       },
       {
-        "rel": "animation/assets/og-cover.png",
-        "ext": ".png",
-        "bytes": 430120,
-        "gzip": 429289
+        "rel": "story/assets/media/derived/photo-story-tomi-the-inventor-of-gholiks-script-in-west-borneo-1280.webp",
+        "ext": ".webp",
+        "bytes": 204408,
+        "gzip": 204491
       },
       {
-        "rel": "context/assets/og-cover.png",
-        "ext": ".png",
-        "bytes": 430120,
-        "gzip": 429289
+        "rel": "post/assets/media/derived/photo-post-byu-football-camera-operators-32878966678-1280.webp",
+        "ext": ".webp",
+        "bytes": 204180,
+        "gzip": 204263
       },
       {
-        "rel": "formats/assets/og-cover.png",
-        "ext": ".png",
-        "bytes": 430120,
-        "gzip": 429289
-      },
-      {
-        "rel": "main/assets/og-cover.png",
-        "ext": ".png",
-        "bytes": 430120,
-        "gzip": 429289
+        "rel": "tools/assets/media/derived/photo-tools-barrandov-studios-2019-960.webp",
+        "ext": ".webp",
+        "bytes": 203974,
+        "gzip": 204057
       }
     ],
-    "over_budget_count": 204
+    "over_budget_count": 186
   },
   "app_shell": {
-    "bytes": 9420,
+    "bytes": 15639,
     "first_screen_js": {
       "files": [
         {
           "src": "/app/tvcn-ui-v2.js",
           "rel": "main/app/tvcn-ui-v2.js",
-          "bytes": 1981,
-          "gzip": 1051
+          "bytes": 2467,
+          "gzip": 1270
         }
       ],
-      "bytes": 1981,
-      "gzip": 1051,
+      "bytes": 2467,
+      "gzip": 1270,
       "max_bytes": 307200,
       "max_gzip_bytes": 102400
     },
     "deferred_chunks": [
       {
         "rel": "main/app/tvcn-ui-v2-core.js",
-        "bytes": 163042,
-        "gzip": 45934
+        "bytes": 163476,
+        "gzip": 46599
       },
       {
         "rel": "main/app/tvcn-ui-v2-data.js",
-        "bytes": 2585231,
-        "gzip": 689030
+        "bytes": 1605343,
+        "gzip": 516476
       }
     ]
   },

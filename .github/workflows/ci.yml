@@ -16,37 +16,39 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
           submodules: false
-      # content/ is a separate repository ignored by the root repo; in CI it is
-      # mounted as a read-only checkout when the repository variable
-      # TVCN_CONTENT_REPO is configured, otherwise the job reports a clear skip.
-      - name: Check content source
-        id: content
+      - name: Checkout content repository
+        env:
+          CONTENT_TOKEN: ${{ secrets.TVCN_CONTENT_TOKEN }}
         run: |
-          if [ -d content ] && [ -f content/index.json ]; then
-            echo "present=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "present=false" >> "$GITHUB_OUTPUT"
-            echo "::warning::content/ checkout not present in this repository; configure TVCN_CONTENT_REPO to run the full build."
+          if [ -z "$CONTENT_TOKEN" ]; then
+            echo "::error::TVCN_CONTENT_TOKEN repository secret is required to check out the private content repository."
+            exit 1
           fi
+          git clone --depth 1 "https://x-access-token:${CONTENT_TOKEN}@github.com/tvcn/video-production-handbook.git" content
+          test -f content/index.json
       - uses: actions/setup-node@v4
-        if: steps.content.outputs.present == 'true'
         with:
           node-version: '24'
+          cache: npm
       - uses: actions/setup-python@v5
-        if: steps.content.outputs.present == 'true'
         with:
           python-version: '3.14'
-      - name: Install Python dependencies
-        if: steps.content.outputs.present == 'true'
-        run: python -m pip install -r generator/requirements.txt
+          cache: pip
+      - name: Install dependencies
+        run: |
+          npm ci
+          python -m pip install -r generator/requirements.txt
       - name: Full build and gates
-        if: steps.content.outputs.present == 'true'
         run: node generator/build-all.mjs
+      - name: Typecheck, lint, tests and golden
+        run: npm run check
+      - name: Interactive app smoke
+        run: npm run audit:app
       - name: Upload audit summary
         if: always()
         uses: actions/upload-artifact@v4

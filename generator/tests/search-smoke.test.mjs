@@ -15,8 +15,13 @@ const haystack = (item) => [
 ].join(' ').toLowerCase();
 const search = (q) => items.filter((item) => haystack(item).includes(q.toLowerCase()));
 
-test('search index: global zh index contains 670 items', () => {
-  assert.equal(items.length, 670);
+test('search index: global zh index contains 698 items (670 pairs + 28 AI pages)', () => {
+  assert.equal(items.length, 698);
+  assert.equal(items.filter((x) => x.site === 'ai').length, 28);
+  const enPath = path.join(root, 'out/main/search-index-global-en.json');
+  const enItems = JSON.parse(fs.readFileSync(enPath, 'utf8'));
+  assert.equal(enItems.length, 691);
+  assert.equal(enItems.filter((x) => x.site === 'ai').length, 21);
 });
 const QUERIES = [
   '曝光', '白平衡', '布光', '录音', '剪辑', '调色', '分镜', '剧本', '预算', '合同',

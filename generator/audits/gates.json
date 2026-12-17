@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T16:34:39.860Z",
+  "generated_at": "2026-12-17T01:16:49.701Z",
   "strict": false,
-  "gates_total": 15,
-  "gates_pass": 14,
+  "gates_total": 17,
+  "gates_pass": 16,
   "gates_warn": 1,
   "gates_failed": 0,
   "gates": [
@@ -31,7 +31,7 @@
         "registry_assets": 2030,
         "unregistered_rendered_images": 0,
         "errors": 0,
-        "warnings": 455,
+        "warnings": 454,
         "kind_counts": {
           "ai-illustration": 12,
           "original-diagram": 1367,
@@ -100,11 +100,14 @@
         "html_max_bytes": 50646,
         "css_sites": {
           "ai": {
-            "bytes": 56447,
-            "gzip": 10871,
+            "bytes": 72358,
+            "gzip": 16266,
             "files": [
               "ai/assets/ai6.css",
-              "ai/assets/article.css"
+              "ai/assets/app-shell.css",
+              "ai/assets/article.css",
+              "ai/assets/reading.css",
+              "ai/assets/tokens.css"
             ]
           },
           "animation": {
@@ -135,8 +138,8 @@
             ]
           },
           "main": {
-            "bytes": 59511,
-            "gzip": 12871,
+            "bytes": 61885,
+            "gzip": 13414,
             "files": [
               "main/assets/app-shell.css",
               "main/assets/article.css",
@@ -182,7 +185,7 @@
           }
         },
         "violations": 0,
-        "app_shell_bytes": 9420,
+        "app_shell_bytes": 15639,
         "sample_violations": []
       },
       "detail": ""
@@ -204,7 +207,7 @@
       "status": "pass",
       "ok": true,
       "metrics": {
-        "checks": 25,
+        "checks": 27,
         "errors": 0
       },
       "detail": ""
@@ -281,6 +284,29 @@
         "stock_photo_assets": 651,
         "rendered_stock_photo_figures": 1202,
         "issues": 0
+      },
+      "detail": ""
+    },
+    {
+      "name": "count-consistency",
+      "source": "count-consistency.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "checks": 8,
+        "issues": 0
+      },
+      "detail": ""
+    },
+    {
+      "name": "image-budget",
+      "source": "image-budget.json",
+      "status": "pass",
+      "ok": true,
+      "metrics": {
+        "big": 0,
+        "missing_wh": 0,
+        "img_total": 3691
       },
       "detail": ""
     },

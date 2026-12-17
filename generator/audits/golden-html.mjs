@@ -31,7 +31,26 @@ const targets = [
   'main/about/index.html',
   'main/recent/index.html',
   'main/en/search/index.html',
-  'main/en/index.html'
+  'main/en/index.html',
+  'ai/en/index.html',
+  'ai/brand/index.html',
+  'ai/drama/index.html',
+  'story/article/article-scene-economy/index.html',
+  'shoot/article/article-exposure-swap/index.html',
+  'post/article/case-doc-roughcut/index.html',
+  'animation/article/2d-animation/index.html',
+  'formats/article/case-sports-highlight/index.html',
+  'formats/article/brand-film/index.html',
+  'tools/article/aspect-calculator/index.html',
+  'tools/article/subtitle-cps/index.html',
+  'context/article/16mm/index.html',
+  'context/article/accessibility-caption/index.html',
+  'main/paths/index.html',
+  'main/articles/index.html',
+  'main/topics/index.html',
+  'main/en/paths/index.html',
+  'main/en/glossary/index.html',
+  'main/en/about/index.html'
 ];
 
 function slug(rel) {

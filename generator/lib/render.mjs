@@ -241,7 +241,7 @@ function pathsView(lang, prefix) {
     <span class="mono">${String(i + 1).padStart(2, '0')}</span><b>${esc(a.title)}</b><small>${esc(stripTags(a.summary))}</small>
   </a>`).join('');
   return `<div class="wrap home-view">
-    <header class="home-hero"><p class="eyebrow">PATHS / ${paths.length}</p><h1>${zh ? '9 条路径' : '9 paths'}</h1><p class="home-lead"><span>${zh ? '从任务开始' : 'Start from a job'}</span><span>${zh ? '按顺序给页面 / 动作 / 验收' : 'pages / actions / checks in order'}</span></p></header>
+    <header class="home-hero"><p class="eyebrow">PATHS / ${paths.length}</p><h1>${zh ? `${paths.length} 条路径` : `${paths.length} paths`}</h1><p class="home-lead"><span>${zh ? '从任务开始' : 'Start from a job'}</span><span>${zh ? '按顺序给页面 / 动作 / 验收' : 'pages / actions / checks in order'}</span></p></header>
     <section class="home-block"><div class="home-path-grid">${cards}</div></section>
     <section class="home-block"><div class="path-guide">
       <div><b>${zh ? '选最近的一条' : 'Pick the nearest job'}</b><span>${zh ? '不要从“我想学什么”开始，从“这周要交什么”开始。' : 'Start from what is due this week, not what you want to study.'}</span></div>
@@ -276,7 +276,7 @@ function searchView(lang, prefix, index) {
   const defaultCards = defaultPicks.map((id) => index[lang].find((x) => x.id === id)).filter(Boolean).map((x) => `<a class="search-result" href="${x.url}"><span class="result-type">${esc(siteName[x.site] || x.site)}</span><span><span class="result-title">${esc(x.title)}</span><span class="result-summary">${esc(x.summary)}</span></span></a>`).join('');
   const indexUrl = `${prefix}search-index-global-${lang}.json`;
   const siteOrder = ['main', 'story', 'shoot', 'post', 'ai', 'animation', 'formats', 'tools', 'context'];
-  const availableSites = siteOrder.filter((id) => index[lang].some((x) => x.site === id));
+  const availableSites = siteOrder.filter((id) => id === 'ai' || index[lang].some((x) => x.site === id));
   const filterChips = `<button type="button" class="search-filter is-active" data-site="" aria-pressed="true">${zh ? '全部站点' : 'All sites'}</button>${availableSites.map((id) => `<button type="button" class="search-filter" data-site="${id}" aria-pressed="false">${esc(siteName[id] || id)}</button>`).join('')}`;
   return `<div class="wrap"><div class="page-head"><p class="eyebrow">SEARCH</p><h1>${zh ? '搜索全站' : 'Search the library'}</h1></div>
     <div class="search-shell"><label class="search-box"><input id="staticSearchInput" type="search" placeholder="${zh ? '例如：三幕、手持、LUT、录音' : 'e.g. three acts, handheld, LUT, sound'}" aria-label="${zh ? '搜索全站' : 'Search the library'}" aria-describedby="searchStatus" autocomplete="off" spellcheck="false"><span class="search-kbd" aria-hidden="true">/</span></label><div class="search-filters" id="searchFilters" role="group" aria-label="${zh ? '按站点筛选' : 'Filter by site'}">${filterChips}</div><p class="search-status" id="searchStatus" role="status"></p><div id="staticSearchResults" aria-live="polite" aria-atomic="false"><p class="search-hint">${esc(searchUi.hint)}</p></div></div>
@@ -367,6 +367,7 @@ function searchView(lang, prefix, index) {
       if(!ready){out.innerHTML='<p class="search-hint">'+esc(UI.loading)+'</p>';pending=true;return}
       var lower=q.toLowerCase();
       var terms=rawTerms(lower);
+      if(terms.length){try{var rk='tvcn.v3.recentSearches';var rs=JSON.parse(localStorage.getItem(rk)||'[]');if(!Array.isArray(rs))rs=[];rs=[q].concat(rs.filter(function(x){return x!==q})).slice(0,6);localStorage.setItem(rk,JSON.stringify(rs))}catch(e){}}
       var expanded=expand(terms);
       var pool=index.filter(function(x){return !activeSite||x.site===activeSite});
       var scored=[];
@@ -446,7 +447,7 @@ function recentView(lang, prefix, items) {
     const href = a.site === 'ai' ? `https://ai.tvcn.org/${lang === 'en' ? 'en/' : ''}article/${a.id}/` : searchUrl(a, lang);
     return `<a class="article-index-card" href="${href}"><b>${esc(a.title)}</b><small>${esc(stripTags(a.summary)).slice(0, 120)}</small><small class="search-meta">${esc((zh ? site?.nameZh : site?.nameEn) || a.site)} · ${esc(date)}</small></a>`;
   }).join('\n');
-  return `<div class="wrap"><header class="article-index-head"><p class="eyebrow">UPDATES / ${items.length}</p><h1>${zh ? '最近更新' : 'Recently updated'}</h1><p>${zh ? '按最后核对日期排序的最新 50 篇指南；完整时间线见各站 Atom 订阅。' : 'The latest 50 guides by last-verified date; full timelines are in each site Atom feed.'}</p></header><div class="article-index-grid">${rows}</div></div>`;
+  return `<div class="wrap"><section class="home-block" id="readingHistory" hidden><div class="home-block-head"><div><p class="eyebrow">CONTINUE / 继续阅读</p><h2>${zh ? '你最近读过的页面' : 'Recently read on this device'}</h2></div></div><div class="search-default-grid" id="readingHistoryList"></div></section><script>(function(){try{var s=JSON.parse(localStorage.getItem('tvcn.v3.reading')||'{}');var v=s.visited||{};var rows=Object.keys(v).map(function(k){return [k,v[k]]}).filter(function(x){return x[1]&&x[1].at}).sort(function(a,b){return b[1].at-a[1].at}).slice(0,6);if(!rows.length)return;var box=document.getElementById('readingHistory'),list=document.getElementById('readingHistoryList');list.innerHTML=rows.map(function(x){var t=(x[1].title||x[0]).replace(/ · TVCN$/,'');return '<a class="article-index-card" href="'+x[0].replace(/"/g,'%22')+'"><b>'+t.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})+'</b><small class="search-meta">'+new Date(x[1].at).toLocaleDateString()+'</small></a>'}).join('');box.hidden=false}catch(e){}})();</script><header class="article-index-head"><p class="eyebrow">UPDATES / ${items.length}</p><h1>${zh ? '最近更新' : 'Recently updated'}</h1><p>${zh ? '按最后核对日期排序的最新 50 篇指南；完整时间线见各站 Atom 订阅。' : 'The latest 50 guides by last-verified date; full timelines are in each site Atom feed.'}</p></header><div class="article-index-grid">${rows}</div></div>`;
 }
 
 

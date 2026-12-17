@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-17T01:17:19.581Z",
+  "ok": true,
+  "checks": [
+    {
+      "name": "paths_page_cards",
+      "ok": true,
+      "detail": "20 cards"
+    },
+    {
+      "name": "app_catalog_articles",
+      "ok": true,
+      "detail": "719 articles"
+    },
+    {
+      "name": "app_catalog_paths",
+      "ok": true,
+      "detail": "20 paths"
+    },
+    {
+      "name": "search_index_zh",
+      "ok": true,
+      "detail": "698 items, 28 AI"
+    },
+    {
+      "name": "search_index_en",
+      "ok": true,
+      "detail": "691 items, 21 AI"
+    },
+    {
+      "name": "ai_shared_shell",
+      "ok": true,
+      "detail": "59 pages, stale 0, no-shared 0, bad-anchor 0"
+    },
+    {
+      "name": "pwa_nine_sites",
+      "ok": true,
+      "detail": "checked sw/offline/manifest for 9 sites"
+    },
+    {
+      "name": "stale_count_strings",
+      "ok": true,
+      "detail": "0 hits"
+    }
+  ],
+  "issues": []
+}

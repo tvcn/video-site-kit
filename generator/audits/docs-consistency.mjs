@@ -41,6 +41,12 @@ check('index-pairs', zhCount === pairs && enCount === pairs, `zh=${zhCount} en=$
 const readme = read('README.md');
 check('readme-pairs', readme.includes(`${pairs} 对中英 Markdown`), `README should contain "${pairs} 对中英 Markdown"`);
 check('readme-no-stale-462', !/462\s*篇/.test(readme), 'README contains stale "462 篇"');
+const siteMetrics = JSON.parse(read('generator/audits/site-metrics.json', '{}'));
+if (siteMetrics.sitemap_total) {
+  const readmePlain = readme.replace(/,/g, '');
+  check('readme-sitemap-total', readmePlain.includes(`sitemap 合计 **${siteMetrics.sitemap_total} 条**`) || readmePlain.includes(`sitemap 合计 ${siteMetrics.sitemap_total} 条`), `README should state sitemap total ${siteMetrics.sitemap_total}`);
+  check('readme-no-stale-1686', !readmePlain.includes('1686 条'), 'README still mentions stale sitemap 1,686');
+}
 check('shell-no-stale-462', !/462\s*篇/.test(read('site-kit/shell/manifest.webmanifest')), 'manifest source contains stale "462 篇"');
 
 // 3. Dashboard agrees with current counts (when dashboard exists).

@@ -316,6 +316,7 @@ function addArticleNav(html, article, lang, verified, articles, prefix) {
   const nav = `<nav class="article-pager" aria-label="${zh ? '上一篇下一篇' : 'Article navigation'}">
     ${link(prev, zh ? '← 上一篇' : '← Previous')}
     <button type="button" class="copy-link" data-copy-link>${zh ? '复制页面链接' : 'Copy link'}</button>
+    <button type="button" class="copy-link" data-copy-cite>${zh ? '复制引用' : 'Copy citation'}</button>
     <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">${zh ? '发现错误？反馈' : 'Report an issue'}</a>
     ${link(next, zh ? '下一篇 →' : 'Next →')}
   </nav>`;
@@ -583,7 +584,8 @@ for (const lang of ['zh', 'en']) {
   const altPrefix = zh ? '../' : '../../';
   const canonicalBase = zh ? `${SITE}/paths/` : `${SITE}/en/paths/`;
   const title = zh ? '学习路径 · TVCN' : 'Learning paths · TVCN';
-  const description = zh ? '9 条从真实任务开始的学习路径：按顺序读、按步骤做、按验收点检查。' : 'Nine learning paths that start from a real task: read in order, do the steps, pass the checks.';
+  const pathCount = data.zh.filter((a) => a.type === 'path').length;
+    const description = zh ? `${pathCount} 条从真实任务开始的学习路径：按顺序读、按步骤做、按验收点检查。` : `${pathCount} learning paths that start from a real task: read in order, do the steps, pass the checks.`;
   if (IS_MAIN) {
   write(`${langPrefix}paths/index.html`, page({
     lang, title, description, canonical: canonicalBase,
