@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:50:12.779Z",
+  "generated_at": "2026-12-17T04:46:29.884Z",
   "mode": "live-readonly",
   "sites_checked": 9,
   "issues": [],
@@ -13,73 +13,73 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 542,
+          "ms": 514,
           "issues": []
         },
         {
           "path": "/sitemap.xml",
           "status": 200,
-          "ms": 341,
+          "ms": 362,
           "issues": []
         },
         {
           "path": "/robots.txt",
           "status": 200,
-          "ms": 380,
+          "ms": 354,
           "issues": []
         },
         {
           "path": "/manifest.webmanifest",
           "status": 200,
-          "ms": 337,
+          "ms": 355,
           "issues": []
         },
         {
           "path": "/feed.xml",
           "status": 200,
-          "ms": 351,
+          "ms": 426,
           "issues": []
         },
         {
           "path": "/en/feed.xml",
           "status": 200,
-          "ms": 332,
+          "ms": 336,
           "issues": []
         },
         {
           "path": "/recent/",
           "status": 200,
-          "ms": 358,
+          "ms": 340,
           "issues": []
         },
         {
           "path": "/en/recent/",
           "status": 200,
-          "ms": 343,
+          "ms": 356,
           "issues": []
         },
         {
           "path": "/image-credits/",
           "status": 200,
-          "ms": 354,
+          "ms": 339,
           "issues": []
         },
         {
           "path": "/en/image-credits/",
           "status": 200,
-          "ms": 324,
+          "ms": 328,
           "issues": []
         },
         {
           "path": "/app/",
           "status": 200,
-          "ms": 340,
+          "ms": 329,
           "issues": []
         },
         {
           "path": "/article/path-career/",
           "status": 200,
-          "ms": 347,
+          "ms": 440,
           "issues": []
         }
       ]
@@ -92,43 +92,43 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 612,
+          "ms": 473,
           "issues": []
         },
         {
           "path": "/sitemap.xml",
           "status": 200,
-          "ms": 404,
+          "ms": 328,
           "issues": []
         },
         {
           "path": "/robots.txt",
           "status": 200,
-          "ms": 360,
+          "ms": 339,
           "issues": []
         },
         {
           "path": "/manifest.webmanifest",
           "status": 200,
-          "ms": 366,
+          "ms": 340,
           "issues": []
         },
         {
           "path": "/feed.xml",
           "status": 200,
-          "ms": 363,
+          "ms": 318,
           "issues": []
         },
         {
           "path": "/en/feed.xml",
           "status": 200,
-          "ms": 389,
+          "ms": 332,
           "issues": []
         },
         {
           "path": "/article/path-scene-rewrite/",
           "status": 200,
-          "ms": 511,
+          "ms": 326,
           "issues": []
         }
       ]
@@ -141,43 +141,43 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 896,
+          "ms": 476,
           "issues": []
         },
         {
           "path": "/sitemap.xml",
           "status": 200,
-          "ms": 412,
+          "ms": 324,
           "issues": []
         },
         {
           "path": "/robots.txt",
           "status": 200,
-          "ms": 447,
+          "ms": 340,
           "issues": []
         },
         {
           "path": "/manifest.webmanifest",
           "status": 200,
-          "ms": 436,
+          "ms": 338,
           "issues": []
         },
         {
           "path": "/feed.xml",
           "status": 200,
-          "ms": 369,
+          "ms": 337,
           "issues": []
         },
         {
           "path": "/en/feed.xml",
           "status": 200,
-          "ms": 349,
+          "ms": 378,
           "issues": []
         },
         {
           "path": "/article/prop-continuity/",
           "status": 200,
-          "ms": 376,
+          "ms": 331,
           "issues": []
         }
       ]
@@ -190,43 +190,43 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 595,
+          "ms": 517,
           "issues": []
         },
         {
           "path": "/sitemap.xml",
           "status": 200,
-          "ms": 340,
+          "ms": 343,
           "issues": []
         },
         {
           "path": "/robots.txt",
           "status": 200,
-          "ms": 359,
+          "ms": 336,
           "issues": []
         },
         {
           "path": "/manifest.webmanifest",
           "status": 200,
-          "ms": 350,
+          "ms": 319,
           "issues": []
         },
         {
           "path": "/feed.xml",
           "status": 200,
-          "ms": 360,
+          "ms": 344,
           "issues": []
         },
         {
           "path": "/en/feed.xml",
           "status": 200,
-          "ms": 331,
+          "ms": 332,
           "issues": []
         },
         {
           "path": "/article/audio-description/",
           "status": 200,
-          "ms": 346,
+          "ms": 344,
           "issues": []
         }
       ]
@@ -239,19 +239,19 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 675,
+          "ms": 475,
           "issues": []
         },
         {
           "path": "/sitemap.xml",
           "status": 200,
-          "ms": 340,
+          "ms": 327,
           "issues": []
         },
         {
           "path": "/robots.txt",
           "status": 200,
-          "ms": 372,
+          "ms": 367,
           "issues": []
         }
       ]
@@ -264,43 +264,43 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 547,
+          "ms": 513,
           "issues": []
         },
         {
           "path": "/sitemap.xml",
           "status": 200,
-          "ms": 339,
+          "ms": 341,
           "issues": []
         },
         {
           "path": "/robots.txt",
           "status": 200,
-          "ms": 367,
+          "ms": 346,
           "issues": []
         },
         {
           "path": "/manifest.webmanifest",
           "status": 200,
-          "ms": 362,
+          "ms": 357,
           "issues": []
         },
         {
           "path": "/feed.xml",
           "status": 200,
-          "ms": 780,
+          "ms": 352,
           "issues": []
         },
         {
           "path": "/en/feed.xml",
           "status": 200,
-          "ms": 348,
+          "ms": 343,
           "issues": []
         },
         {
           "path": "/article/path-2d-short/",
           "status": 200,
-          "ms": 472,
+          "ms": 373,
           "issues": []
         }
       ]
@@ -313,43 +313,43 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 514,
+          "ms": 472,
           "issues": []
         },
         {
           "path": "/sitemap.xml",
           "status": 200,
-          "ms": 344,
+          "ms": 360,
           "issues": []
         },
         {
           "path": "/robots.txt",
           "status": 200,
-          "ms": 380,
+          "ms": 315,
           "issues": []
         },
         {
           "path": "/manifest.webmanifest",
           "status": 200,
-          "ms": 369,
+          "ms": 329,
           "issues": []
         },
         {
           "path": "/feed.xml",
           "status": 200,
-          "ms": 387,
+          "ms": 324,
           "issues": []
         },
         {
           "path": "/en/feed.xml",
           "status": 200,
-          "ms": 427,
+          "ms": 341,
           "issues": []
         },
         {
           "path": "/article/path-first-format/",
           "status": 200,
-          "ms": 408,
+          "ms": 342,
           "issues": []
         }
       ]
@@ -362,25 +362,25 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 572,
+          "ms": 481,
           "issues": []
         },
         {
           "path": "/sitemap.xml",
           "status": 200,
-          "ms": 359,
+          "ms": 315,
           "issues": []
         },
         {
           "path": "/robots.txt",
           "status": 200,
-          "ms": 376,
+          "ms": 375,
           "issues": []
         },
         {
           "path": "/manifest.webmanifest",
           "status": 200,
-          "ms": 326,
+          "ms": 358,
           "issues": []
         },
         {
@@ -392,13 +392,13 @@
         {
           "path": "/en/feed.xml",
           "status": 200,
-          "ms": 364,
+          "ms": 351,
           "issues": []
         },
         {
           "path": "/article/article-gear-rental-math/",
           "status": 200,
-          "ms": 357,
+          "ms": 423,
           "issues": []
         }
       ]
@@ -411,43 +411,43 @@
         {
           "path": "/",
           "status": 200,
-          "ms": 511,
+          "ms": 465,
           "issues": []
         },
         {
           "path": "/sitemap.xml",
           "status": 200,
-          "ms": 354,
+          "ms": 344,
           "issues": []
         },
         {
           "path": "/robots.txt",
           "status": 200,
-          "ms": 378,
+          "ms": 346,
           "issues": []
         },
         {
           "path": "/manifest.webmanifest",
           "status": 200,
-          "ms": 329,
+          "ms": 345,
           "issues": []
         },
         {
           "path": "/feed.xml",
           "status": 200,
-          "ms": 339,
+          "ms": 318,
           "issues": []
         },
         {
           "path": "/en/feed.xml",
           "status": 200,
-          "ms": 347,
+          "ms": 356,
           "issues": []
         },
         {
           "path": "/article/path-archive-doc/",
           "status": 200,
-          "ms": 334,
+          "ms": 336,
           "issues": []
         }
       ]

@@ -166,7 +166,7 @@ powershell -ExecutionPolicy Bypass -File generator\publish.ps1 -Site story -Push
 
 状态口径以 `docs/质量看板.md`、`docs/项目总结.md` 第 0 节与 `generator/audits/dashboard.json` 为准，历史决策看 Git 历史。
 
-2026-12-17 V4 已完成本地全量构建/复验并发布上线：702 对 / 1,404 篇、1,101 张授权真实照片、`/app/` 与 9 站 PWA/搜索统一；9 个站点仓、根仓（`e0096f6a`）与内容仓（`b9f74204`）已推送，`verify-online.json` 线上复验 9 站 `ok: true` / 0 issues，线上 AI 首页新流程图解与 `/app/` 均 200。部署 HEAD：main `f31f0d73`、story `ca82c6d`、shoot `01c9864`、post `b8758f3`、ai `d04bf5f`、animation `9838310`、formats `0acd34b`、tools `8aff018`、context `6866e90`。详见 `docs/V4完成报告与交接-2026-12-17.md`。
+2026-12-17 V4 已完成本地全量构建/复验并发布上线：702 对 / 1,404 篇、1,101 张授权真实照片、`/app/` 与 9 站 PWA/搜索统一，阅读状态统一 `tvcn.v3.reading`，9 站 404/offline 与兼容页共享壳；9 个站点仓、根仓（`90f54a35`）与内容仓（`b9f74204`）已推送，`verify-online.json`（`2026-12-17T04:46:29Z`）线上复验 9 站 `ok: true` / 0 issues，线上 404/offline/兼容页/AI offline 与 `/app/` 核心已抽查通过，线上 AI 首页新流程图解与 `/app/` 均 200。部署 HEAD：main `5078855a`、story `c13981e`、shoot `38b2b80`、post `9121251`、ai `216bf00`、animation `434457b`、formats `df12eda`、tools `33d9dec`、context `df6745d`。详见 `docs/V4完成报告与交接-2026-12-17.md`。
 
 2026-12-01 V7 历史发布记录：513 对 / 1,026 篇、content-utility 513/513 P2、完整构建 101,167 内链 0 broken、8,165 文件。story canary → 九站全量已按顺序上传并核验，Pages 全部 `built`、9 站首页与 sitemap 200、sitemap 计数与本地一致。部署 HEAD：main `9c173e4`、story `ab3c520`、shoot `a11688a`、post `b848716`、ai `5960fe9`、animation `3b952d6`、formats `5fbed85`、tools `c5f2b42`、context `ff211a8`。
 
